@@ -25,21 +25,17 @@ Před auditem načti aktuální:
 - `data/italy/prompt_rework.md`
 - přesný seznam auditovaných CAP a případné schválené pracovní podklady pro tento rozsah.
 
-**Jediným produkčním zdrojem pravdy pro italské CAP je Neon**, projekt `Europe Explorer`, databáze `neondb`, tabulka `public.italy_cap_records`. Tabulka obsahuje:
-- `postcode` — CAP jako textový identifikátor;
-- `workflow_status` — provozní stav řádku;
-- `record` — celý italský záznam jako JSONB;
-- `created_at`, `updated_at`.
+**Jediným kanonickým produkčním zdrojem italských CAP JSON je GitHub**, repozitář `Wildwavestylez/travel`, adresář `data/italy/records/`. Každý CAP je uložen v samostatném souboru `<CAP>.json` s pětimístným názvem a zachovanými úvodními nulami. GitHub soubor je autoritativní pro obsah, audit, opravy i lifecycle.
 
-JSONB `record` obsahuje výhradně pole povolená aktuálním `data/italy/schema.json`, včetně kořenových polí `status` a `data_version`. Pole `record.status` musí přesně odpovídat databázovému `workflow_status`; `record.data_version` vyjadřuje verzi obsahu. Před každým blokem ověř aktuální schéma tabulky a přesný inventář přímo v Neonu. Pro čtení používej read-only přístup; schválené opravy ukládej pouze oprávněným Neon připojením.
+Neon projekt `Europe Explorer`, databáze `neondb`, tabulka `public.italy_cap_records` zůstává pouze runtime zrcadlem publikovaných V5 záznamů pro EuropeExplorer. Aplikace nadále čte pouze publikované záznamy z Neonu; její existující read path, query, připojení a načítání se nesmí měnit.
 
-Audituj celý výslovně zadaný blok, ne náhodný vzorek. Ověř přesný seznam a počet záznamů proti dostupným řádkům Neonu a výslovně zadanému rozsahu. Pracuj pouze s existujícími italskými řádky v rozsahu zadání.
+Audituj celý výslovně zadaný blok podle přesných souborů v `data/italy/records/`, ne náhodný vzorek. Ověř seznam a počet souborů proti `sequence.json` a výslovně zadanému rozsahu. Pracuj pouze s existujícími italskými JSON soubory v rozsahu zadání. Pokud soubor chybí, označ konkrétní CAP jako `BLOCKED` / `MISSING FILE`; nevytvářej jej v rámci auditu.
 
-**Závazný lifecycle podle skutečného schématu a tabulky:**
-- `placeholder` znamená, že CAP čeká na rework; `record.status` i `workflow_status` mají hodnotu `placeholder`.
-- `validated` znamená, že rework je dokončen a záznam čeká na samostatný finální audit; `record.status` i `workflow_status` mají hodnotu `validated` a `data_version` je `1`.
-- `published` znamená, že finální audit prošel a publikace byla výslovně autorizována uživatelem; `record.status` i `workflow_status` mají hodnotu `published` a `data_version` je `5`.
-- `record.status` a databázový `workflow_status` musí být vždy shodné. Po úspěšném auditu se verze `1` mění na `5` pouze při výslovném příkazu k publikaci.
+**Závazný lifecycle podle kanonického GitHub JSON:**
+- `placeholder` znamená, že CAP čeká na rework; JSON `status` má hodnotu `placeholder`.
+- `validated` znamená, že rework je dokončen a záznam čeká na samostatný finální audit; JSON `status` má hodnotu `validated` a `data_version` je `1`.
+- `published` znamená, že finální audit prošel a publikace byla výslovně autorizována uživatelem; JSON `status` má hodnotu `published` a `data_version` je `5`.
+- GitHub JSON `status` je kanonický stav. Při synchronizaci publikovaného souboru do Neonu musí `workflow_status` přesně odpovídat JSON `status`. Po úspěšném auditu se verze `1` mění na `5` pouze při výslovném příkazu k publikaci.
 - Samotný audit ani výsledek `PASS` nesmí automaticky publikovat záznam. Publikace vyžaduje samostatný výslovný příkaz uživatele.
 
 Nevymýšlej kanonickou `sequence.json`, pokud pro Itálii nebyla schválena. Nevytvářej CAP a nerozšiřuj rozsah; pracovní seznam nepovažuj automaticky za kanonickou sekvenci. Nedotýkej se českých, německých ani jiných zemských dat. Pokud není možné získat úplný inventář zadaného rozsahu, označ výsledek `BLOCKED` a uveď, co chybí. Neodhaduj počet ani rozsah.
@@ -210,20 +206,20 @@ Pracuj v jednom souvislém běhu nad celým blokem. Mechanické kontroly provád
 
 U každé skutečné vady postupuj:
 
-**najdi → ověř → bezpečně oprav → načti zpět → ověř opravu → stručně zaznamenej**
+**najdi v GitHub JSON → ověř → bezpečně oprav → ulož stejný soubor → načti zpět z GitHubu → ověř opravu → stručně zaznamenej**
 
 - Automaticky opravuj potvrzené a bezpečné chyby v existujících italských záznamech v rozsahu výslovně zadaného auditu.
-- **Výslovné oprávnění k bezpečným překladovým opravám:** pokud uživatel zadal audit/rework konkrétního rozsahu a existuje oprávněné Neon připojení, smíš bez dalšího schvalování jednotlivých oprav přímo opravit prokazatelné chyby v `translations[lang].facts[].title/text`. Zahrnuje to chybějící, prázdné, poškozené, do jiných jazyků zkopírované, významově chybné nebo jazykově vadné překlady a drobné překlepy či gramatiku. Nevytvářej další potvrzovací mezikrok a neptej se uživatele na souhlas s každým faktorem nebo jazykem.
+- **Výslovné oprávnění k bezpečným překladovým opravám:** pokud uživatel zadal audit/rework konkrétního rozsahu, smíš bez dalšího schvalování jednotlivých oprav přímo opravit prokazatelné chyby v odpovídajících GitHub JSON souborech v `translations[lang].facts[].title/text`. Zahrnuje to chybějící, prázdné, poškozené, do jiných jazyků zkopírované, významově chybné nebo jazykově vadné překlady a drobné překlepy či gramatiku. Nevytvářej další potvrzovací mezikrok a neptej se uživatele na souhlas s každým faktorem nebo jazykem.
 - Při opravě překladu páruj výhradně podle stabilního `fact.id`; vycházej ze skutečného zdrojového/master textu v `facts[].title/text`, jehož jazyk se může lišit podle záznamu. Všechny jazykové větve musí být samostatné, přirozené a významově úplné překlady; česká větev `translations.cs` navíc musí splnit minimum 350 znaků na fakt. Správný existující překlad zachovej; zejména nepřepisuj správnou nizozemskou verzi jen proto, že ostatní jazyky byly poškozeny.
 - Opravuj pouze překladová pole `title` a `text`; neměň ID, pořadí, master text, zdroje, lokace, kategorie, priority ani jiná metadata, pokud pro ně není samostatný potvrzený nález a oprávnění v tomto promptu.
-- Po každé překladové opravě načti zpět dotčený CAP a ověř všech sedm jazyků, ID, pořadí, úplnost a zachování nesouvisejících polí.
+- Po každé překladové opravě znovu načti dotčený GitHub JSON soubor a ověř všech sedm jazyků, ID, pořadí, úplnost a zachování nesouvisejících polí.
 - Pokud je chybný samotný zdrojový/master text, význam zdroje je nejasný nebo by oprava vyžadovala faktografický odhad, označ `REVIEW REQUIRED` a nepřepisuj jej automaticky.
 - Zachovávej ID a veškerý nesouvisející obsah.
 - Nejasný jednotlivý případ označ `REVIEW REQUIRED` a pokračuj; nezastavuj kvůli němu celý blok.
 - Neprováděj změny schématu, Content Standardu, rework promptu, databázové architektury, aplikačního kódu, cizích dat ani rozsahu auditu.
-- Neon `public.italy_cap_records` je jediný produkční cíl pro italské záznamy. Potvrzené opravy ukládej pouze do existujících řádků auditovaného rozsahu, zachovej všechna nesouvisející JSONB pole a ID; zápisy prováděj sekvenčně nebo v bezpečné transakci.
-- Po každé opravě načti dotčený řádek z Neonu zpět a ověř změněná pole, počet faktů, překlady i zachování ostatního obsahu.
-- Během auditních oprav ponech `workflow_status = 'validated'` beze změny. Nikdy nezapisuj `published` bez samostatného výslovného příkazu uživatele po PASS. JSONB `record` neobsahuje stav ani verzi.
+- GitHub `data/italy/records/<CAP>.json` je jediný produkční cíl pro běžné auditní opravy. Potvrzené opravy ukládej pouze do existujících souborů auditovaného rozsahu, zachovej všechna nesouvisející pole a ID.
+- Po každé opravě znovu načti dotčený soubor z GitHubu a ověř změněná pole, počet faktů, překlady i zachování ostatního obsahu.
+- Během auditních oprav ponech GitHub JSON `status = 'validated'` a `data_version = 1` beze změny. Nikdy nenastavuj `published` bez samostatného výslovného příkazu uživatele po PASS.
 - Po timeoutu nikdy neopakuj zápis naslepo; nejprve ověř, zda už proběhl.
 - Při omezení API respektuj `Retry-After`; neobcházej limity paralelními požadavky.
 
@@ -267,11 +263,10 @@ Po dokončení auditu nejprve předej uživateli report. **Publikaci, změnu `wo
 
 ### 6.1 Stav po reworku a po auditu
 
-Po reworku musí být záznam ve stavu:
-- `workflow_status = 'validated'`;
-- `record.status = 'validated'`;
-- `record.data_version = 1`;
-- JSONB `record` validní podle aktuálního `schema.json`.
+Po reworku musí být GitHub JSON ve stavu:
+- `status = 'validated'`;
+- `data_version = 1`;
+- kompletní JSON validní podle aktuálního `schema.json`.
 
 Tento stav znamená, že rework je dokončen, ale finální audit a publikace ještě neproběhly. Audit PASS tento stav sám o sobě nemění. Pokud audit skončí `FIX REQUIRED`, `REVIEW REQUIRED` nebo `BLOCKED`, záznam nesmí být publikován.
 
@@ -279,18 +274,19 @@ Tento stav znamená, že rework je dokončen, ale finální audit a publikace je
 
 Teprve když celý audit skončí `PASS` a uživatel následně výslovně požádá o publikaci, proveď následující kroky:
 
-1. **Kontrola před publikací:** znovu načti přesný auditovaný rozsah z `public.italy_cap_records`. Ověř seznam a počet CAP a potvrď, že každý určený záznam má `workflow_status='validated'`, `record.status='validated'` a `record.data_version=1`. Záznamy mimo přesný rozsah nesmí být změněny.
-2. **Publikace do Neonu:** aktualizuj pouze přesně auditované existující řádky. Nastav `workflow_status='published'`, `record.status='published'` a `record.data_version=5`. Zachovej všechna fakta, překlady, zdroje, souřadnice a ID. Nepřidávej nové CAP a neměň jiné země. Proveď zápis bezpečně a sekvenčně nebo v jedné ověřitelné transakci.
-3. **Read-back kontrola:** znovu načti publikovaný rozsah přímo z Neonu a ověř přesný seznam i počet CAP. Každý očekávaný řádek musí mít `workflow_status='published'`, `record.status='published'` a `record.data_version=5`; JSONB musí zůstat validní podle aktuálního schématu. Ověř také, že mimo auditovaný rozsah nebyl změněn žádný řádek. Pokud kontrola neprojde, nepokračuj k záloze; oznam konkrétní nesoulad a bezpečně jej vyřeš.
-4. **Záloha do Dropboxu:** po úspěšném read-back ověření vytvoř zálohu přes schválený italský postup do projektového Dropboxu. Záloha musí odpovídat přesně publikovanému auditovanému rozsahu a umožnit jeho obnovu. Před spuštěním ověř aktuální schválenou cílovou složku a mechanismus; nepřebírej Supabase Edge Function ani SQL/endpointy českého projektu. Ulož úplný export JSON, obnovovací podklady pro Neon a manifest s časem, zemí, rozsahem, počtem CAP, seznamem CAP a kontrolním hashem. Pokud pro italský Neon export není dostupný ověřený postup nebo cílová složka, zastav se a vyžádej si rozhodnutí; nevymýšlej endpoint, Dropbox cestu ani falešnou zálohu.
-5. **Ověření Dropboxu:** po vytvoření zálohy znovu ověř skutečný obsah v Dropboxu. Potvrď, že existují všechny očekávané soubory, manifest odpovídá přesnému publikovanému rozsahu a počtu CAP a kontrolní hash souhlasí s exportem. Samotné přijetí požadavku, vytvoření složky nebo úspěšný upload jednoho souboru není důkaz dokončené zálohy. Při timeoutu nejprve ověř skutečný stav; nikdy neopakuj operaci naslepo.
-6. **Report:** publikaci a zálohu vykazuj odděleně. Uveď počet a přesný seznam CAP, stav `workflow_status='published'`, výsledek read-back, přesnou Dropbox cestu a výsledek ověření souborů a hashe. Pokud publikace proběhla, ale záloha selhala nebo zůstala neověřená, výslovně uveď, že publikace je hotová, ale záloha není dokončena.
+1. **Kontrola před publikací v GitHubu:** znovu načti přesné soubory `data/italy/records/<CAP>.json` pro auditovaný rozsah. Ověř seznam a počet CAP a potvrď, že každý určený záznam má `status='validated'` a `data_version=1`. Záznamy mimo přesný rozsah nesmí být změněny.
+2. **Změna kanonických GitHub JSON:** nastav pouze přesně auditované soubory na `status='published'` a `data_version=5`. Zachovej všechna fakta, překlady, zdroje, souřadnice a ID. Nezakládej nové CAP a neměň jiné země. Po každém zápisu proveď GitHub read-back a ověř kompletní JSON.
+3. **Synchronizace do Neonu:** přenes přesný obsah každého publikovaného GitHub JSON do odpovídajícího již existujícího řádku `public.italy_cap_records`. Nastav `workflow_status='published'`; JSONB `record` musí odpovídat GitHub souboru včetně `status='published'` a `data_version=5`. Pokud odpovídající řádek neexistuje nebo je jeho stav nejednoznačný, zastav se a oznam konkrétní překážku; nevytvářej nové řádky.
+4. **Neon read-back kontrola:** znovu načti publikovaný rozsah přímo z Neonu a porovnej každý celý JSONB záznam s kanonickým GitHub souborem. Ověř přesný seznam i počet CAP, `workflow_status='published'`, `record.status='published'` a `record.data_version=5`. Ověř také, že mimo auditovaný rozsah nebyl změněn žádný řádek. Pokud kontrola neprojde, oznam konkrétní nesoulad; EuropeExplorer runtime kód ani read path neměň.
+5. **Report:** odděleně uveď publikaci v GitHubu a synchronizaci do Neonu. Uveď počet a přesný seznam CAP, výsledky GitHub read-back, výsledky Neon read-back a případné překážky. Netvrď, že synchronizace proběhla, pokud nebyla skutečně ověřena.
+
+Dropbox záloha a read-only zamykání nejsou automatickou součástí publikace. Proveď je pouze na samostatný výslovný příkaz a jen podle skutečně ověřeného italského postupu. GitHub je kanonické úložiště a historie změn; Neon je runtime zrcadlo publikovaných záznamů.
 
 ### 6.3 Read-only zamykání
 
 Read-only zamykání je samostatná operace a prováděj ho pouze na výslovný příkaz uživatele. Nikdy ho nespouštěj automaticky po auditu, publikaci ani záloze. Před změnou ověř přesný rozsah a existující schválený mechanismus; zamkni pouze požadované záznamy a následně ověř, že jsou skutečně pouze pro čtení. Neimprovizuj změny oprávnění, rolí nebo databázové architektury. Pokud ověřený italský mechanismus není dostupný, nic neměň a oznam konkrétní překážku.
 
-**Důležité:** Itálie používá Neon, nikoli český Supabase. Nepoužívej české Edge Functions, Supabase tabulky, endpointy ani databázové SQL. Dropbox záloha je povinný navazující krok po úspěšné publikaci na výslovný příkaz, ale její provedení musí vycházet ze skutečně ověřeného italského mechanismu.
+**Důležité:** Italské produkční JSON se vytvářejí, ukládají, revidují a auditují v GitHubu. Neon se používá pouze jako runtime zrcadlo publikovaných V5 záznamů pro EuropeExplorer. Nepoužívej české Supabase tabulky, Edge Functions ani endpointy. Nikdy neměň EuropeExplorer Neon read path.
 
 ---
 
