@@ -1,8 +1,8 @@
 # Auditní tahák — Mladoboleslavsko a Mnichovohradišťsko (293xx–295xx)
 
 **Kanonické ID:** `CZ-MLADOBOLESLAVSKO-MNICHOVOHRADISTSKO-293XX-295XX`  
-**Stav:** IN PROGRESS — REVIEW REQUIRED — NOT PUBLISHED  
-**Poslední checkpoint:** 2026-11-28 — překladová struktura a sémantická revize 29501 uzavřeny; doplněn reprezentativní bod EVL Bezděčín; strukturální/enum scan a reklamní scan 40/40; prověřena mapa  
+**Stav:** AUDIT COMPLETE — PUBLISHED V5 — BACKUP VERIFIED  
+**Poslední checkpoint:** 2026-11-28 — celý audit uzavřen; všech 40 PSČ publikováno jako V5/published; záloha v aplikačním Dropboxu ověřena read-back SHA-256.  
 **Rozsah:** 40 přesných PSČ podle `data/czechia/sequence.json` a `data/czechia/reference/ruian_postcodes.csv`.
 
 ## 1. Závazné podklady
@@ -217,3 +217,52 @@ Významné zdroje pro další práci:
 - Pokračovat přesně podle `sequence.json`; nevracet se k již uzavřenému PSČ bez konkrétní vady nebo nového důkazu.
 
 **Další krok:** obsahový audit 293xx–295xx je uzavřen. Všech 40 PSČ má ověřené sídlo pošty, opravené administrativní části, 328 faktů s úplnými překlady, žádné nevyřešené `location:null`, žádné zjištěné přesné duplicity a čistou strukturální/enum i reklamní kontrolu. **Publikace zůstává samostatný krok:** V5, `status=published`, import do Neonu, backup ani read-only lock se neprovedou bez výslovného pokynu uživatele. Mapová synchronizace do `explorer_map_points` je proto odložena do tohoto autorizovaného kroku.
+
+
+## 8. Publikace V5 a ověřená záloha — 2026-11-28
+
+Na výslovný pokyn uživatele byl přesný auditovaný rozsah publikován.
+
+- Rozsah: přesně 40 PSČ uvedených v oddílu 2; pouze `country_code='CZ'`.
+- Publikace: všech 40 záznamů má `data_version=5` a `status='published'`.
+- Zápisy: 40 samostatných cílených operací, sekvenčně; žádné jiné PSČ ani země nebyly změněny.
+- Read-back po publikaci: 40/40 očekávaných PSČ, všechna V5/published, žádné chybějící ani nadbytečné řádky.
+- Původní stav při auditu: 22 validated a 18 placeholder; všech 18 placeholder záznamů bylo převedeno na published výhradně na základě výslovného pokynu uživatele a pravidla oddílu 6 promptu.
+
+### 8.1 Dedikovaná zálohovací Edge Function
+
+Vytvořena a nasazena samostatná Supabase Edge Function:
+
+- Slug: `travel-backup-cz-29301-29501-audited`
+- Verze: 2
+- Stav: ACTIVE
+- Rozsah je pevně omezen na explicitní seznam 40 PSČ a `country_code=CZ`.
+- Před exportem kontroluje publikaci V5, úplnost seznamu, vazbu mapových bodů a úplnost mapových souřadnic.
+- Zahrnuje JSON export, obnovovací SQL a manifest.
+- Před nahráním proběhl read-only preview: 40 PSČ, 328 mapových bodů a 1 české validační schéma.
+
+### 8.2 Dropbox — výsledek
+
+**Záloha:** VERIFIED — read-back SHA-256 potvrzen.
+
+Složka:
+`/Apps/TRAVEL-Backup-Kalsped/TRAVEL_BACKUP/AUDITED/CZ_AUDIT_MLADABOLESLAVSKO_29301-29501_2026-11-28T19-45-39-214Z/`
+
+Obsah:
+- `backup.json` — 40 poštovních záznamů, 328 mapových bodů a 1 validační schéma; 2 917 245 bajtů.
+- `restore.sql` — obnovovací SQL pro všechny tři tabulky; 2 621 430 bajtů.
+- `manifest.json` — přesný seznam PSČ, počty, SHA-256 hashe, umístění a výsledek validace.
+
+Manifest byl načten zpět z Dropboxu. Potvrzuje:
+- `validation.status = VERIFIED`
+- `validation.readback_verified = true`
+- `validation.all_files_read_back = true`
+- shodné SHA-256 před nahráním a po opětovném načtení pro JSON i restore SQL;
+- žádný existující soubor nebyl přepsán.
+
+Hash rozsahu:
+`060c0c9ccefe80bd18042d13d7aa678809ba4af42adc57e29fb87932565326a6`
+
+Při spuštění zálohovací funkce došlo k timeoutu volajícího SQL požadavku, proto nebylo spuštění opakováno naslepo. Následná kontrola Dropboxu potvrdila vytvořenou složku a všechny tři soubory; manifest byl samostatně načten a ověřen. Záloha je tedy potvrzena podle výsledného stavu Dropboxu, nikoli podle samotného HTTP/SQL požadavku.
+
+**Konečný stav bloku:** AUDIT COMPLETE · V5 · PUBLISHED · BACKUP VERIFIED.
