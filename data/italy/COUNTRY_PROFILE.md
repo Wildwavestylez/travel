@@ -10,21 +10,19 @@ This profile explains the Italian meaning of the geographic concepts and the rel
 
 ## Canonical storage and application authority
 
-Italy's production source of truth is the Neon database, not JSON files in the GitHub repository and not the Czech Supabase project.
+**GitHub is the canonical production workspace and source of truth for Italian CAP JSON records.** Store exactly one complete record per CAP at `data/italy/records/<CAP>.json`, using a five-digit filename and preserving leading zeroes (for example, `records/00191.json`). Creation, rework, audit corrections and lifecycle changes are made to this GitHub file. The file must conform to `data/italy/schema.json`.
 
-The production table is `public.italy_cap_records` in the Neon project `Europe Explorer`, database `neondb`. Its record contract is:
+**Neon remains the runtime mirror for EuropeExplorer, not the authoring store.** The existing table is `public.italy_cap_records` in Neon project `Europe Explorer`, database `neondb`. Its record contract remains:
 - `postcode`: five-character CAP identifier stored as text;
-- `workflow_status`: database-level workflow state;
+- `workflow_status`: database-level publication state;
 - `record`: the complete Italian CAP JSON record stored as JSONB;
 - `created_at` and `updated_at`: database timestamps.
 
-The database `workflow_status` column and JSONB root `status` are paired lifecycle fields and must always match. The JSONB root `data_version` carries the content version. Allowed states are `placeholder`, `validated` and `published`; newly reworked records use `validated` with `data_version: 1`, while audited and explicitly published records use `published` with `data_version: 5`.
+The GitHub JSON root `status` is the canonical workflow state and `data_version` carries the content version. Allowed states are `placeholder`, `validated` and `published`; newly reworked records use `validated` with `data_version: 1`, while audited and explicitly published records use `published` with `data_version: 5`. When a published V5 file is synchronized to Neon, `workflow_status` must match JSON root `status` exactly. Neon must not become an independently edited competing copy.
 
-The JSONB `record` must conform to `data/italy/schema.json`, whose complete technical structure is kept 1:1 with `data/czechia/schema.json`. Country-specific Italian meaning belongs in values and descriptions, not additional JSON fields or enums.
+The JSON record must conform to `data/italy/schema.json`, whose complete technical structure is kept 1:1 with `data/czechia/schema.json`. Country-specific Italian meaning belongs in values and descriptions, not additional JSON fields or enums.
 
-Neon is authoritative for all Italian production reads and writes. GitHub contains the versioned schema, standards, prompts and supporting project files; it is not a second production database. Do not write Italian production records to Supabase, local JSON files, GitHub data files or another database as an alternative source of truth.
-
-EuropeExplorer reads Italian production content from Neon using read-only access. Do not introduce write operations into the Explorer read path or expose database credentials in client code. The publication gate requires all three values to agree: `workflow_status = 'published'`, `record.status = 'published'` and `record.data_version = 5`.
+EuropeExplorer continues to read Italian production content only from Neon using its existing read-only access and unchanged query/loading path. Do not modify application code, runtime data loading, database connections, permissions or client-side access as part of CAP production. The publication gate remains `workflow_status = 'published'`, `record.status = 'published'` and `record.data_version = 5` in Neon.
 
 
 Preserve the established TRAVEL / EuropeExplorer architecture used for Czechia and Germany wherever the underlying concept is shared. Adapt country-specific postal, geographic, administrative and source details to Italy. Do not mechanically copy Czech or German administrative semantics.
@@ -264,15 +262,15 @@ This profile establishes the geographic requirements. The exact database tables,
 
 The Italian record lifecycle must preserve the separation between content validation, audit approval and publication.
 
-- A newly reworked record is saved with `workflow_status = 'validated'`, JSONB `status = 'validated'` and `data_version = 1` after the complete JSON record passes the shared schema and content validation.
+- A newly reworked GitHub JSON is saved with root `status = 'validated'` and `data_version = 1` after the complete record passes schema and content validation. Do not write it to Neon at this stage.
 - An audit result of `PASS` confirms audit acceptance only. It does not itself publish the record.
 - Publication is permitted only after a successful final audit and the user's explicit publication instruction for the defined CAP scope.
-- Publication changes the database-level `workflow_status` and JSONB `status` to `published` and sets JSONB `data_version = 5` after the complete final audit and the user's explicit publication instruction.
-- After a publication write, read the exact records back from Neon and verify the requested CAP scope, row count, full JSON records and database workflow state. A successful write response alone is not proof of successful publication.
+- After a successful final audit and the user's explicit publication instruction, update the canonical GitHub JSON to `status = 'published'` and `data_version = 5`; then synchronize that exact JSON to the existing Neon row, setting `workflow_status = 'published'` and `record.status = 'published'`.
+- After synchronization, read the exact records back from Neon and verify the requested CAP scope, row count, full JSONB records and matching database workflow state against the canonical GitHub files. A successful write response alone is not proof of successful synchronization.
 - Do not mark a record published merely because its content looks complete, because an audit passed, or because a neighbouring record was published.
 - Read-only locking is a separate operation and must never be inferred from publication.
 
-The content record itself has no country-specific version field. Keep versioning and workflow metadata outside the shared JSON structure, in the established database/application layer.
+The shared JSON root fields `status` and `data_version` remain part of the record schema. GitHub is authoritative for these fields during production; Neon mirrors them only for published runtime records.
 
 ## Language layer
 
