@@ -1,5 +1,7 @@
 # Registr auditních taháků — Itálie
 
+> Historické taháky níže dokumentují dříve provedené audity, jejichž kontrolní read-back probíhal v Neonu. Pro všechny nové audity je závazným podkladem kanonický GitHub JSON v `data/italy/records/<CAP>.json`; Neon se používá pouze jako runtime zrcadlo publikovaných V5 záznamů. Historické výsledky nepřepisuj ani zpětně nepovažuj za audit GitHub souborů bez skutečného porovnání.
+
 **Stav:** Aktivní auditní taháky podle `data/italy/prompt_audit.md` V1.1.
 
 | Kanonické ID | Rozsah | Kanonický tahák | Stav |
