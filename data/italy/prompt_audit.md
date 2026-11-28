@@ -164,14 +164,14 @@ Ověř:
 
 Schema vyžaduje `access_point`, `representative_point` a alespoň jeden fakt. Nezmírňuj tyto požadavky ad hoc. Pokud povinný údaj nelze odpovědně doložit, označ problém a vyžádej rozhodnutí; nevyráběj falešné hodnoty.
 
-Ověř stavový lifecycle přímo v Neonu:
-- `workflow_status = 'placeholder'`: CAP čeká na rework; `record.status` musí být `placeholder`.
-- `workflow_status = 'validated'`: rework je dokončen; `record.status` musí být `validated` a `record.data_version` musí být `1`.
-- `workflow_status = 'published'`: finální audit prošel a publikaci výslovně autorizoval uživatel; `record.status` musí být `published` a `record.data_version` musí být `5`.
-- Vždy ověř shodu `record.status = workflow_status` a platnou verzi podle lifecycle.
+Zkontroluj stavový lifecycle přímo v každém GitHub JSON:
+- `status = 'placeholder'`: CAP čeká na rework.
+- `status = 'validated'`: rework je dokončen; `data_version` musí být `1`.
+- `status = 'published'`: finální audit prošel a publikaci výslovně autorizoval uživatel; `data_version` musí být `5`.
+- Vždy ověř platnou kombinaci `status` a `data_version` podle lifecycle.
 - Italské workflow nepoužívá stavy `inventory`, `researching` ani `review`.
 
-Při inventuře a auditu nikdy automaticky nepovyšuj ani nesnižuj lifecycle. Pokud je stav řádku neočekávaný nebo nejasný, zaznamenej konkrétní nález. Běžné auditní opravy zachovávají `status`, `data_version` i `workflow_status`.
+Při inventuře a auditu nikdy automaticky nepovyšuj ani nesnižuj lifecycle. Pokud je stav neočekávaný nebo nejasný, zaznamenej konkrétní nález. Běžné auditní opravy zachovávají existující `status` a `data_version`. Neon se v této fázi nekontroluje ani neupravuje.
 
 Samostatné validační běhy nebo instalace nových balíčků nejsou automaticky požadovány. Použij již dostupné bezpečné lokální kontroly a případně validaci proti aktuálnímu schématu. Nevyžaduj ani nevypisuj tokeny, hesla či přístupové klíče.
 
@@ -219,7 +219,7 @@ U každé skutečné vady postupuj:
 - Neprováděj změny schématu, Content Standardu, rework promptu, databázové architektury, aplikačního kódu, cizích dat ani rozsahu auditu.
 - GitHub `data/italy/records/<CAP>.json` je jediný produkční cíl pro běžné auditní opravy. Potvrzené opravy ukládej pouze do existujících souborů auditovaného rozsahu, zachovej všechna nesouvisející pole a ID.
 - Po každé opravě znovu načti dotčený soubor z GitHubu a ověř změněná pole, počet faktů, překlady i zachování ostatního obsahu.
-- Během auditních oprav ponech GitHub JSON `status = 'validated'` a `data_version = 1` beze změny. Nikdy nenastavuj `published` bez samostatného výslovného příkazu uživatele po PASS.
+- Během běžných auditních oprav zachovej původní GitHub JSON `status` a `data_version` beze změny. Nikdy nenastavuj `published` bez samostatného výslovného příkazu uživatele po PASS.
 - Po timeoutu nikdy neopakuj zápis naslepo; nejprve ověř, zda už proběhl.
 - Při omezení API respektuj `Retry-After`; neobcházej limity paralelními požadavky.
 
@@ -259,7 +259,7 @@ Na konci předlož stručný report:
 
 ## 6. Uzavření auditu, publikace a záloha
 
-Po dokončení auditu nejprve předej uživateli report. **Publikaci, změnu `workflow_status`, zálohu ani read-only zamykání nespouštěj automaticky. Vyčkej na výslovný příkaz uživatele.** Bezpečné překladové opravy popsané v oddílu 4 jsou naopak součástí běžného auditního oprávnění a nevyžadují samostatné schválení.
+Po dokončení auditu nejprve předej uživateli report. **Publikaci, změnu JSON `status` / `data_version`, synchronizaci do Neonu, zálohu ani read-only zamykání nespouštěj automaticky. Vyčkej na výslovný příkaz uživatele.** Bezpečné překladové opravy popsané v oddílu 4 jsou naopak součástí běžného auditního oprávnění a nevyžadují samostatné schválení.
 
 ### 6.1 Stav po reworku a po auditu
 
