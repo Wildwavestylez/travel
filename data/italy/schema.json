@@ -252,7 +252,7 @@
         "validated",
         "published"
       ],
-      "description": "Technical publication lifecycle. Must match the Neon workflow_status column exactly."
+      "description": "Canonical production lifecycle stored in the GitHub CAP JSON. When a published record is synchronized to Neon for EuropeExplorer, it must match the Neon workflow_status column exactly."
     },
     "data_version": {
       "type": "integer",
