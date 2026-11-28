@@ -63,7 +63,7 @@ Distinguish Comune from frazione, località, borgata, quartiere, rione and other
 
 This rule applies specifically to the Italian user interface. It does not change the complete geographic and administrative data stored in the CAP record.
 
-- Keep the complete list of all associated Comuni in the stored `city` field, exactly as required above. Never delete, omit or replace municipalities in the JSON or Neon record to shorten the display.
+- Keep the complete list of all associated Comuni in the stored `city` field, exactly as required above. Never delete, omit or replace municipalities in the canonical GitHub JSON to shorten the display.
 - In compact user-facing CAP lists and summary cards, display **one or at most two representative Comuni**. Choose them consistently and deliberately, using their recognisability, significance within the CAP area and geographic representativeness. Do not choose arbitrarily and do not imply that a displayed Comune is the serving post office.
 - If the CAP covers more municipalities than are displayed, append a localized equivalent of **“and X more municipalities”**, where X is the exact number of remaining Comuni (total associated Comuni minus displayed Comuni). For example, a CAP with 21 Comuni may display two names followed by “and 19 more municipalities”.
 - If a CAP has only one Comune, display that Comune normally. If it has two, both may be displayed without a remainder phrase. For larger groups, display one or two names and calculate the remainder accurately.
