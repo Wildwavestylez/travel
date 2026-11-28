@@ -17,9 +17,9 @@ All country rework workflows must also follow [`data/REWORK_QUALITY_STANDARD.md`
 
 - **Germany:** use the German storage and publication rules documented in the Germany-specific project files.
 - **Czechia:** Supabase is the single source of truth for Czech postcode records. Do not use it for another country.
-- **Italy:** Neon project **Europe Explorer**, database **neondb**, table **public.italy_cap_records** is the single source of truth for Italian CAP production records. The table stores the CAP in `postcode`, its workflow state in `workflow_status`, and the complete record as JSONB in `record`. GitHub contains Italian schemas, standards, prompts, sequence and supporting documentation—not a second production record store.
+- **Italy:** GitHub is the canonical production workspace and record store. Each CAP JSON is stored as `data/italy/records/<CAP>.json` (five-digit filename, preserving leading zeroes). The Neon project **Europe Explorer**, database **neondb**, table **public.italy_cap_records** remains the runtime data source for EuropeExplorer and receives only the explicitly published V5 records as a synchronized mirror. Do not change the application's Neon read path or use GitHub as a runtime data source.
 
-Italy uses the same three content lifecycle states as the other TRAVEL country datasets: `placeholder` (waiting for rework), `validated` (completed V1 rework, awaiting final audit), and `published` (audited V5 content). The Neon `workflow_status` column mirrors the JSONB root `record.status`; the table constraint permits only these three values and defaults to `placeholder`. Existing inventory rows were normalised to placeholder without changing their JSONB content. For Italy, rework completion is V1 / validated. Final audit PASS does not publish a record. Publication to V5 / published requires an explicit user instruction and all three publication values to agree: database `workflow_status = 'published'`, JSONB `record.status = 'published'`, and JSONB `record.data_version = 5`. EuropeExplorer reads Italian production content from Neon using read-only access and displays only records that pass this publication gate. See `data/italy/COUNTRY_PROFILE.md`, `data/italy/prompt_rework.md` and `data/italy/prompt_audit.md` for the binding country-specific rules.
+Italy uses three content lifecycle states: `placeholder` (record created / awaiting rework), `validated` (completed V1 rework, awaiting final audit), and `published` (audited V5 content). The JSON file's root `status` is the canonical workflow state. Rework completion sets `status = 'validated'` and `data_version = 1`. Final audit PASS does not publish a record. Publication requires an explicit user instruction; update the GitHub JSON to `status = 'published'`, `data_version = 5`, then synchronize that exact approved record to Neon with `workflow_status = 'published'`, `record.status = 'published'` and `record.data_version = 5`. EuropeExplorer continues to read only published V5 records from Neon using its existing read-only path. GitHub remains the editable production source; Neon remains the unchanged runtime mirror. See `data/italy/README.md`, `COUNTRY_PROFILE.md`, `prompt_create.md`, `prompt_rework.md` and `prompt_audit.md` for the binding rules.
 
 ## Core simulator rules
 
@@ -37,6 +37,6 @@ Italy uses the same three content lifecycle states as the other TRAVEL country d
 - `app/` — application code
 - `data/germany/` — German postcode/location data
 - `data/czechia/` — Czech postcode data and country-specific rules
-- `data/italy/` — Italian CAP sequence, schema, standards, prompts and country profile
+- `data/italy/` — Italian CAP sequence, schema, standards, prompts, country profile and production JSON records in `records/`
 - `routes/` — cached route data
 - `assets/` — static assets
