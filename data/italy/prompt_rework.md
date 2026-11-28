@@ -272,7 +272,7 @@ Do not invent source titles, URLs, release dates or evidence. Do not introduce s
 
 Follow this workflow for every CAP:
 
-**READ → VERIFY CAP ASSIGNMENT → VERIFY ADMINISTRATION → MAP THE FULL CAP AREA → DISCOVER → THEMATIC GAP AUDIT → GEOGRAPHIC CHECK → EDITORIAL REVIEW → ASSIGN FACTS → LOCATE MAP POINTS → TRANSLATE → VALIDATE → SAVE ONLY THROUGH AN APPROVED ITALIAN WORKFLOW → NEXT**
+**READ → VERIFY CAP ASSIGNMENT → VERIFY ADMINISTRATION → MAP THE FULL CAP AREA → DISCOVER → THEMATIC GAP AUDIT → GEOGRAPHIC CHECK → EDITORIAL REVIEW → ASSIGN FACTS → LOCATE MAP POINTS → TRANSLATE → VALIDATE → SAVE COMPLETE JSON TO GITHUB `records/<CAP>.json` → READ BACK AND VERIFY → NEXT**
 
 ### 8.1 Load common documents once
 
@@ -282,7 +282,7 @@ At the start of a work session:
 2. Load this prompt and any approved Italian source/sequence reference documents that actually exist.
 3. Record their current commit/version identifiers.
 4. Reuse them for subsequent CAPs in the same session unless a version changes, a file is incomplete or a concrete conflict appears.
-5. Do not copy Czech or German sequence contents, postal assignments or storage semantics into Italy. Use the currently committed Italian sequence/reference files and the established Neon production contract documented in Section 14; verify their current versions before use.
+5. Do not copy Czech or German sequence contents, postal assignments or storage semantics into Italy. Use the currently committed Italian sequence/reference files and the GitHub production contract documented in Section 14; verify their current versions before use.
 
 The Italian `sequence.json` has not been established by this prompt. If it does not exist or has not been formally approved, do not invent a canonical CAP sequence, infer its complete scope or treat an ad hoc list as authoritative. Report the missing prerequisite and work only within an explicitly authorised CAP scope.
 
@@ -328,7 +328,7 @@ On resumption, continue at the first unfinished step. Do not repeat completed re
 
 Perform structural and consistency checks locally whenever possible. Do not call an external service for a check that can be reliably performed against already loaded data.
 
-After editing a fact, check the affected fact and its language versions. Perform full-record validation once before saving through the established Neon workflow, not after every small edit.
+After editing a fact, check the affected fact and its language versions. Perform full-record validation once before saving the complete JSON to its GitHub file, not after every small edit.
 
 ## 9. Two-phase research — mandatory
 
@@ -562,30 +562,25 @@ The schema requires `representative_point` and at least one fact. `access_point`
 - Do not change the schema, Country Profile, Content Standard, application code, database structure or sequence as part of ordinary record rework.
 - A suspected missing CAP or sequence discrepancy is a separate research finding, not permission to expand or change the project scope.
 
-## 14. Italian storage and production lifecycle — Neon is canonical
+## 14. Italian storage and production lifecycle — GitHub is canonical
 
-Italy has an established production storage target and lifecycle. The single source of truth for Italian CAP records is the Neon project **Europe Explorer**, database **neondb**, table **public.italy_cap_records**. Do not describe the Italian workspace as preparation-only and do not treat storage as an unapproved future workflow.
+GitHub is the canonical production workspace and source of truth for Italian CAP JSON records. Each CAP has exactly one complete JSON file at `data/italy/records/<CAP>.json`, using a five-digit filename and preserving leading zeroes (for example, `data/italy/records/00191.json`). Creation, rework, audit corrections and lifecycle changes are made to this file.
 
-The table contract is:
-- `postcode`: five-character CAP identifier stored as text;
-- `workflow_status`: database-level workflow state;
-- `record`: complete Italian CAP record stored as JSONB;
-- `created_at` and `updated_at`: database timestamps.
+Neon project **Europe Explorer**, database **neondb**, table `public.italy_cap_records` remains the runtime mirror used by EuropeExplorer. The application continues to read published V5 records from Neon through its existing read-only path. **Do not change the application code, query, Neon connection, runtime loading path, database schema, permissions or client access.** Do not make EuropeExplorer read from GitHub.
 
-GitHub stores versioned schemas, standards, prompts, sequence and supporting documentation. It is not a second production record store. Do not save Italian production CAP records to GitHub data files, local JSON files, Czech Supabase, the German dataset or another database as an alternative source of truth. The EuropeExplorer application/client has read-only access to Neon; the authorised agent workflow may write through the established Neon connection under the scope and safeguards defined in this section.
+### GitHub JSON write procedure
 
-### Rework write procedure
-
-- Rework the explicitly requested existing CAP row in `public.italy_cap_records`. Do not create a new CAP row, invent a missing CAP, change the sequence, alter the table, or modify database permissions as part of ordinary rework. If the requested CAP row does not exist, stop and report the exact blocker.
-- Before writing, read the current row and confirm its postcode and current workflow state. Preserve unrelated rows and fields.
-- Validate the complete JSON record against the current `data/italy/schema.json` and the applicable Content Standard before saving.
-- Save the complete record to the JSONB `record` column and set the database `workflow_status` consistently with the content lifecycle below. Do not partially overwrite a record or silently discard existing valid content.
-- After every write, perform a fresh read-back from Neon. Verify the exact postcode, full saved JSON record and database `workflow_status`. Keep JSONB `status` identical to `workflow_status`; newly reworked records use `status: 'validated'`, `workflow_status = 'validated'` and `data_version: 1`.
-- Use only the established, authorised Neon connection. Never expose credentials or add write access to the Explorer client.
+- Open the exact existing file `data/italy/records/<CAP>.json` for rework. If it does not exist, do not silently create a replacement for an existing record; report the missing file and establish whether this is a new-record creation task governed by `prompt_create.md`.
+- For a new CAP, use the separate creation procedure in `prompt_create.md`; do not invent CAPs or bypass `sequence.json`.
+- Before editing, read the complete current file and confirm its CAP identity and lifecycle status. Preserve all valid unrelated content.
+- Validate the complete JSON against the current `data/italy/schema.json`, `COUNTRY_PROFILE.md` and `CONTENT_STANDARD.md` before saving.
+- Save the complete JSON to the same GitHub path `data/italy/records/<CAP>.json`. Do not save partial fragments, duplicate filenames, or a second competing copy.
+- After every GitHub write, fetch the file again from GitHub. Verify the exact CAP, complete JSON, status, data version, all seven language branches, fact IDs and order, and preservation of unrelated content. A successful write response alone is not proof of a correct save.
+- Keep the Neon runtime mirror unchanged during ordinary creation, rework and audit. Do not write placeholder or validated records to Neon.
 
 ### Automatic correction authority within an explicitly requested scope
 
-When the user explicitly asks to rework or audit an existing CAP or CAP range, that request authorises the agent to save confirmed, safe corrections to the existing production rows within that exact scope. **Do not ask for separate approval for each ordinary correction, fact or language.**
+When the user explicitly asks to rework or audit an existing CAP or CAP range, that request authorises confirmed, safe corrections to the corresponding GitHub JSON files within that exact scope. **Do not ask for separate approval for each ordinary correction, fact or language.**
 
 This includes:
 - correcting demonstrably wrong, copied, missing, empty, truncated, corrupted or mistranslated `translations[lang].facts[].title/text` values;
@@ -595,17 +590,31 @@ This includes:
 - correcting clear spelling, grammar, agreement, punctuation and transliteration errors in translations;
 - correcting other objectively verifiable, low-risk record errors when the applicable prompt explicitly permits that class of correction.
 
-For translations, match exclusively by stable fact ID, preserve the exact fact meaning, names, dates, nuance and uncertainty, and retain a correct existing translation (including Dutch) rather than rewriting it unnecessarily. Change only the affected `title` and `text` fields. Preserve IDs, order, master facts, sources, locations, categories, priorities, verification data and all unrelated JSONB content.
+For translations, match exclusively by stable fact ID, preserve the exact fact meaning, names, dates, nuance and uncertainty, and retain a correct existing translation (including Dutch) rather than rewriting it unnecessarily. Change only the affected `title` and `text` fields. Preserve IDs, order, master facts, sources, locations, categories, priorities, verification data and all unrelated JSON content.
 
 If the source/master text itself is factually uncertain, source evidence conflicts, a correction would require guessing, or the change would alter editorial meaning, CAP assignment, schema, database structure, sequence, publication state or another protected area, do not make that change automatically. Record the precise issue as `REVIEW REQUIRED` and ask only for the decision that is genuinely needed.
 
-After every write, read the row back from Neon and verify the changed fields, all seven language versions, fact IDs and order, and preservation of unrelated data. Keep `workflow_status` unchanged during ordinary rework and audit corrections. This authority never permits publication, backup, read-only locking, schema changes or edits outside the explicitly requested scope.
+After every write, fetch the GitHub file again and verify the changed fields, all seven language versions, fact IDs and order, and preservation of unrelated data. Keep the lifecycle status unchanged during ordinary rework and audit corrections unless the specific lifecycle step below authorises a change. This authority never permits publication, Neon synchronization, read-only locking, schema changes or edits outside the explicitly requested scope.
 
 ### Mandatory content lifecycle
 
-The database-level `workflow_status` and JSONB root `status` must always match. Use the established lifecycle values `placeholder`, `validated` and `published`: `placeholder` means the CAP awaits rework; `validated` means the rework is complete and awaits the separate final audit; `published` means the final audit passed and publication was explicitly authorised. A completed rework is saved as `workflow_status = 'validated'`, `status = 'validated'` and `data_version = 1`. A record may be set to `published` only after the complete final audit passes and the user explicitly instructs publication; at that point set both status fields to `published` and `data_version = 5`. Do not promote a record automatically or apply an unrequested lock.
+The GitHub JSON root `status` is the canonical production state. Use the established values `placeholder`, `validated` and `published`:
+- `placeholder` means the CAP record exists and awaits rework;
+- `validated` means rework is complete and awaits the separate final audit; use `data_version: 1`;
+- `published` means the final audit passed and publication was explicitly authorised; use `data_version: 5`.
 
-Do not infer Czech Supabase tables, German storage conventions, endpoints or write APIs for Italy. Do not claim that a record has been saved, validated, published or backed up unless the corresponding operation actually succeeded and, for database writes, the read-back was verified.
+A completed rework is saved to GitHub as `status: "validated"` and `data_version: 1`. A record may be changed to `published` only after the complete final audit passes and the user explicitly instructs publication. Do not promote a record automatically.
+
+### Neon synchronization and runtime protection
+
+- Neon is a published runtime mirror, not the authoring or audit workspace.
+- Only after explicit publication, synchronize the exact GitHub JSON with `status: "published"` and `data_version: 5` to its corresponding existing row in `public.italy_cap_records`.
+- During synchronization, set Neon `workflow_status = 'published'` and store the complete JSON unchanged in `record`; its `record.status` and `record.data_version` must remain `published` and `5`.
+- Read the row back from Neon and compare the complete JSONB record with the canonical GitHub file. Verify postcode, lifecycle fields and full content. If the row is absent or differs unexpectedly, stop and report the exact blocker; do not create rows or modify the runtime architecture.
+- Never synchronize `placeholder` or `validated` records. Never use Neon as the source for routine rework or audit corrections.
+- Never change EuropeExplorer application code, the Neon read query, database schema, connection, permissions or loading behaviour.
+
+Do not infer Czech Supabase tables, German storage conventions, endpoints or write APIs for Italy. Do not claim that a record has been saved, validated, published or synchronized unless the corresponding operation actually succeeded and, for GitHub or Neon writes, the required read-back was verified.
 
 ## 15. Completion checklist
 
