@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302, 40313, 40317, 40321, 40322 a 40323 doplněno devět nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech devět nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 14 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323), u 40302, 40313, 40317, 40321, 40322 a 40323 zůstává poznámka k neověřenému vstupnímu bodu pošty/výdejního místa; pokračovat 40327; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302, 40313, 40317, 40321, 40322, 40323 a 40327 doplněno deset nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech deset nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 15 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327), u 40302, 40313, 40317, 40321, 40322, 40323 a 40327 zůstává poznámka k neověřenému vstupnímu bodu pošty/výdejního místa; pokračovat 40331; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -132,7 +132,7 @@ Ověřena aktuální `sequence.json` z main:
 
 ## 11. Auditní stav k checkpointu
 
-**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 121 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
+**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 122 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
 
 ## 12. Dokončení všech původních null poloh podle geografické hierarchie
 
@@ -367,7 +367,7 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
 - PSČ 40313 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
-**Další PSČ:** 40327.
+**Další PSČ:** 40331.
 
 
 ## 24. Detailní kontrola překladů — 40317
@@ -849,7 +849,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 
 **Výsledek PSČ 40301:** zdrojová kontrola uzavřena PASS bez věcných oprav. Záznam zůstává validated / data_version=1.
 
-**Další PSČ pro věcnou kontrolu zdrojů:** 40327.
+**Další PSČ pro věcnou kontrolu zdrojů:** 40331.
 
 
 ## 46. Dodatečný tematický průzkum a doplnění — 40001 (2026-11-29)
@@ -1050,3 +1050,29 @@ Tento blok je následná kontrola již dříve auditovaných záznamů; nemění
 - Vstupní body pošty/výdejních míst zůstávají u všech čtyř záznamů neověřené; access_point je proto správně null. Tato skutečnost není zaměňována za polohu samotných faktů.
 - Celkový rozsah zůstává 24 PSČ / 121 faktů. E3 zůstává uzavřena pro 14/24 PSČ; další pokračování je 40327.
 - Stav záznamů, data_version, publikace, záloha, read-only lock ani Neon import nebyly tímto recheckem měněny.
+
+
+## 53. Věcná kontrola zdrojů a tematické doplnění — 40327 (2026-11-29)
+
+**Stav:** faktový audit 40327 — PASS. Původní čtyři faktové řady byly ověřeny; doplněn pátý fakt o druhém samostatně chráněném lidovém domě v Malečově.
+
+### Ověření existujících faktů
+1. **fact_001 — Babinské louky:** ochrana od 15. 11. 1993 na ploše 40,87 ha a významná populace zvonovce liliolistého potvrzeny AOPK ČR a oficiální mapovou vrstvou. Jde o mimořádně hodnotnou botanickou lokalitu, priority A.
+2. **fact_002 — zaniklá obec Babiny I:** místní historický projekt dokládá první zmínku 1337, demografii v letech 1880/1930, poválečné vysídlení, vojenský výcvikový prostor, demolice od roku 1967, úřední zánik obce k 1. 7. 1980 a odchod armády v roce 2004. Zdroje jsou regionální odborné zpracování a archivní dokumentace spolku Malečovský rozhled.
+3. **fact_003 — Tschubertova kaple a kamenný kříž:** potvrzeno postavení kaple Georgem Försterem roku 1813, inventární záznam z roku 1839, obnova kaple roku 2023 a příprava obnovy kříže od konce roku 2024. Odborné pokyny NPÚ byly ponechány jako podklad obnovy.
+4. **fact_004 — Malečov čp. 8:** chráněný poloroubený dům s hrázděným patrem, jádro z 18. století; NPÚ a Atlas české architektury podporují konstrukční popis i dataci.
+
+### Nový fakt
+5. **fact_005 — Malečov čp. 30:** nový fakt priority B, category architecture_and_urbanism, map_category architecture. Dům je samostatnou kulturní památkou a druhým chráněným lidovým domem v Malečově vedle čp. 8. Jádro z konce 18. století, zděné přízemí, roubené patro a vtažená pavlač se třemi ozdobně tesanými sloupky. Oficiální územní plán obce jej uvádí mezi kulturními památkami; NPÚ a Atlas české architektury podrobně popisují konstrukci. Adresní bod Malečov 30 je potvrzen v RÚIAN, PSČ 40327. Všech 7 jazykových verzí ověřeno read-backem.
+   - NPÚ Památkový katalog: https://pamatkovykatalog.cz/dum-12138045
+   - Atlas české architektury: https://www.archmap.cz/cs/objekt/49794
+   - Územní plán Malečov: https://mapy.usti.cz/uzemniplany/UP/UP_OBCE/Malecov/TEXT_Malecov.pdf
+   - RÚIAN – Malečov 30: https://regiony.kurzy.cz/katastr/o9260455/
+
+### Kontrola hranic a správních údajů
+- Přesná geografická autorita RÚIAN pro PSČ 40327 zahrnuje pouze části Malečov a Babiny I. Ostatní části obce (Čeřeniště, Proboštov, Březí, Horní Zálezly, Němčí, Pohoří, Rýdeč a Řetouň) nebyly do tohoto PSČ přenášeny.
+- Drobnější zaniklá kaplička pod hasičskou zbrojnicí v Malečově, zbořená roku 1970, byla zaznamenána, ale nebyla vyhodnocena jako samostatný fakt priority B: jde o malou zaniklou sakrální stavbu bez dochovaného objektu. Hlavní dochované a chráněné památky Malečova jsou nyní pokryty domy čp. 8 a 30.
+- Správní údaje zůstaly city Malečov, district null, county Ústí nad Labem, state Ústecký kraj. Česká pošta uvádí Poštu Partner Balíkovna 40327 na adrese Malečov 36; `access_point_verified` zůstává false, protože přesný vstupní bod nebyl samostatně ověřen.
+- Read-back: 40327 má nyní 5 faktů a 5 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků.
+- Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
+- **Nový součet rozsahu:** 24 PSČ / 122 faktů. Pokračovat věcnou kontrolou zdrojů u 40331.
