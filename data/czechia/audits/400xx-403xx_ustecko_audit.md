@@ -51,10 +51,10 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 - 40336: Tiské stěny a knoflíkářská historie Tisé.
 - 40339: bitva u Chlumce 1126, bitva Na Běhání 1426, bitva u Chlumce 1813.
 
-### Potenciální obsahové mezery k ověření a případnému doplnění
-1. **40007 — Krásné Březno / 31. 7. 1945:** samostatný fakt o výbuchu muničního skladu (nejméně 27 obětí) a následném masakru německých civilistů v Ústí. Současný 40007 obsah téma neobsahuje; 40003/fact_004 je zmiňuje jen okrajově v souvislosti s Benešovým mostem. Ověřené zdroje: město Ústí, Regionální učebnice Muzea města Ústí.
-2. **40338 — Varvažov / 16.–17. 9. 1813:** samostatná bitva, kdy rakouská vojska generála Hieronyma Colloredo-Mansfelda odrazila útok Francouzů vedených Napoleonem I. Současný záznam popisuje Varvažov a pomníky, nikoli samostatně tuto bitvu. Ověřený zdroj: oficiální městská stránka „Po stopách bitvy u Chlumce“.
-3. **40003 — Střekov / osobnosti:** současný text o hradu jmenuje Richarda Wagnera, ale oficiální městský zdroj mezi osobnostmi spojenými se Střekovem uvádí také Karla Hynka Máchu. Prověřit vhodné doplnění do existujícího faktu bez nového duplicitního faktu. Goethovu návštěvu Ústí v roce 1812 nepřisuzovat automaticky přímo hradu bez samostatného důkazu.
+### Dříve identifikované obsahové mezery — vyřešeno
+1. **40007 — Krásné Březno / 31. 7. 1945:** doplněn samostatný fact_005 o výbuchu muničního skladu a následných násilnostech; text rozlišuje nejméně 27 obětí exploze a nejméně 40 obětí následných násilností podle městských a muzejních zdrojů. Příčina exploze není prezentována jako objasněná.
+2. **40338 — Varvažov / 17. 9. 1813:** doplněn samostatný fact_007 o střetnutí rakouských vojsk generála Hieronyma Colloredo-Mansfelda s francouzskými silami. Text je oddělen od srpnové bitvy u Chlumce a Přestanova.
+3. **40003 — Střekov / osobnosti:** fact_001 rozšířen o Karla Hynka Máchu a Johanna Wolfganga Goetha. Goethova návštěva Ústí není bez důkazu vydávána za návštěvu samotného hradu.
 
 ### Zdroje pro tematický průzkum
 - https://www.usti.cz/cz/volny-cas/turistum/usti-nad-labem-se-predstavuje/
