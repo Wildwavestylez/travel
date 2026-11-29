@@ -21,9 +21,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.obecstudienka.sk/nasa-obec/historia-obce",
+        "https://www.obecstudienka.sk/nasa-obec/kostol",
+        "https://www.obecstudienka.sk/nasa-obec/osady-patriace-obci"
       ],
       "map_category": "religious_site",
       "location": null
@@ -35,9 +35,9 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s1",
-        "s4",
-        "s5"
+        "https://www.obecstudienka.sk/nasa-obec/historia-obce",
+        "https://www.snm.sk/swift_data/source/archeologicke_muzeum/zborniky/z20/ZbornikSlovenskehoNarodnehoMuzeaArcheologia20_2010_7_10.pdf",
+        "https://www.obecstudienka.sk/nasa-obec/historia-obce"
       ],
       "map_category": "archaeological_site",
       "location": null
@@ -49,8 +49,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s1",
-        "s3"
+        "https://www.obecstudienka.sk/nasa-obec/historia-obce",
+        "https://www.obecstudienka.sk/nasa-obec/osady-patriace-obci"
       ],
       "map_category": "local_culture",
       "location": {
@@ -70,9 +70,9 @@
       "category": "nature_and_landscape",
       "priority": "B",
       "sources": [
-        "s6",
-        "s7",
-        "s8"
+        "https://www.obecstudienka.sk/nasa-obec/",
+        "https://chkozahorie.sopsr.sk/sprava-chko-2/maloplosne-chranene-uzemia/cha-rudava/",
+        "https://www.vuvh.sk/wp-content/uploads/2024/07/METODIKA_MONITOR_A_HODNOTENIA_VU_PoV_SR_FINAL_2015.pdf"
       ],
       "map_category": "nature",
       "location": {
@@ -103,49 +103,41 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Studienka – História obce",
       "url": "https://www.obecstudienka.sk/nasa-obec/historia-obce",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Studienka – Kostol",
       "url": "https://www.obecstudienka.sk/nasa-obec/kostol",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Studienka – Osady patriace obci",
       "url": "https://www.obecstudienka.sk/nasa-obec/osady-patriace-obci",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Slovenské národné múzeum – Zdeněk Farkaš: Medený sekeromlat zo Studienky, Zborník SNM CIV, Archeológia 20 (2010)",
       "url": "https://www.snm.sk/swift_data/source/archeologicke_muzeum/zborniky/z20/ZbornikSlovenskehoNarodnehoMuzeaArcheologia20_2010_7_10.pdf",
       "type": "museum"
     },
     {
-      "id": "s5",
       "title": "Obec Studienka – História obce (archeologický výskum keltského sídliska)",
       "url": "https://www.obecstudienka.sk/nasa-obec/historia-obce",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Obec Studienka – Naša obec (geológia, krajina a povodie Rudavy)",
       "url": "https://www.obecstudienka.sk/nasa-obec/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Štátna ochrana prírody SR, Správa CHKO Záhorie – Chránený areál Rudava",
       "url": "https://chkozahorie.sopsr.sk/sprava-chko-2/maloplosne-chranene-uzemia/cha-rudava/",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Výskumný ústav vodného hospodárstva – metodika monitorovania a hodnotenia vodných útvarov povrchových vôd SR",
       "url": "https://www.vuvh.sk/wp-content/uploads/2024/07/METODIKA_MONITOR_A_HODNOTENIA_VU_PoV_SR_FINAL_2015.pdf",
       "type": "official"
