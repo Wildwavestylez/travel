@@ -182,18 +182,18 @@
   ],
   "photo": null,
   "verification": {
-    "plz_source": "Österreichische Post Postlexikon (aktuelles PLZ-Verzeichnis) und EDM-Liste 3899 „Österreichische Postleitzahlen“; Eintrag 1010 ist adresovací/geografické PSČ pro Wien, Innere Stadt.",
+    "plz_source": "Österreichische Post Postlexikon (aktuelles PLZ-Verzeichnis), EDM-Liste 3899 a RTR – Postleitzahlen (oficiální měsíčně aktualizovaný Open-Data zdroj). Řádek 1010 je přímo potvrzen v aktuálním EDM seznamu jako Wien, Innere Stadt. Samostatný řádkový export RTR nebyl v tomto běhu technicky dostupný.",
     "geographic_test_data": true,
     "access_point_verified": false,
     "postcode_authority": "Österreichische Post AG",
-    "postcode_source_dataset": "Österreichische Post Postlexikon – PLZ-Verzeichnis; EDM Portal Liste 3899",
+    "postcode_source_dataset": "Österreichische Post Postlexikon – PLZ-Verzeichnis; EDM Portal Liste 3899; RTR Postleitzahlen Open Data (publikační stránka)",
     "postcode_source_release": "Aktuální online seznamy ověřené 29. 11. 2026",
     "postcode_source_checked_at": "2026-11-29",
     "postcode_conflict": false,
     "postcode_conflict_note": null,
     "delivery_office_note": "Österreichische Post Filiale 1010, Fleischmarkt 19, 1010 Wien; adresa je uvedena v oficiálním seznamu Post Loop.",
     "postcode_override_reason": null,
-    "geographic_authority": "Statistik Austria (regionální členění a obec Wien); EDM-Liste 3899 (adresovací PSČ a přiřazená Ortschaft Wien, Innere Stadt)."
+    "geographic_authority": "Statistik Austria (aktuální regionální členění a obecní/ulicový/PSČ seznam); BEV Adressregister jako autoritativní zdroj adres a geokódů. BEV vyhledávací služba při kontrole hlásila dočasnou nedostupnost; konkrétní vazba poštovní pobočky byla proto doložena oficiální adresou Österreichische Post a kontrolována proti Statistik Austria."
   },
   "sources": [
     {
@@ -300,6 +300,46 @@
       "title": "Mapcarta / OpenStreetMap – Burgtheater",
       "url": "https://mapcarta.com/25055662",
       "type": "other"
+    },
+    {
+      "title": "UNESCO World Heritage Centre – Historic Centre of Vienna",
+      "url": "https://whc.unesco.org/en/list/1033/",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Wien",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_9.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Sisi Museum – Imperial Apartments at the Hofburg",
+      "url": "https://www.sisimuseum-hofburg.at/en/about-the-location/imperial-apartments",
+      "type": "museum"
+    },
+    {
+      "title": "ALBERTINA – Profile",
+      "url": "https://www.albertina.at/organisation/profil/",
+      "type": "museum"
+    },
+    {
+      "title": "Österreichische Nationalbibliothek – Prunksaal (historical archive page)",
+      "url": "https://webarchiv.onb.ac.at/web/20260219015613/https%3A/www.onb.ac.at/mehr/raumvermietungen/prunksaal-josefsplatz",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalverzeichnis Wien 2025",
+      "url": "https://www.bda.gv.at/dam/jcr%3A8169a67a-9ffd-493d-a7b3-1cd25797e285/_Wien_DML_2025.pdf",
+      "type": "official"
+    },
+    {
+      "title": "RTR – Postleitzahlen / gesetzliche Open-Data-Veröffentlichung",
+      "url": "https://www.rtr.at/TKP/aktuelles/veroeffentlichungen/veroeffentlichungen/Postleitzahlen.de.html",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister: amtlicher Adressdatenbestand",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
     }
   ],
   "translations": {
