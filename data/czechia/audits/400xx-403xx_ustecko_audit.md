@@ -741,3 +741,25 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 **Výsledek PSČ 40003:** zdrojová kontrola uzavřena PASS WITH NOTE; dvě veřejně dohledatelné historické datovací/pojmenovací nuance jsou výše zdokumentovány a hlavní texty byly zpřesněny tam, kde zdrojový rozpor odhalil skutečné nepřesné tvrzení. Záznam zůstává validated / data_version=1.
 
 **Další PSČ pro věcnou kontrolu zdrojů:** 40004.
+
+
+## 41. Věcná kontrola zdrojů — 40004
+
+**Stav:** 40004 — PASS WITH NOTE. Všechny čtyři faktové řady mají dohledatelnou věcnou oporu; u datace zámku a rozsahu přestavby kostela jsou zaznamenány rozdílné časové rozsahy různých zdrojů.
+
+### Výsledek po jednotlivých faktových řadách
+
+1. **fact_001 — zámek Trmice:** město potvrzuje vznik novogotického/romanticky historizujícího sídla a období výstavby 1856–1863; odborná karta ÚSTÍ///AUSSIG uvádí širší období 1852–1867 a připisuje návrh Heinricha von Ferstela a Friedricha Augusta Stacheho. Rozdíl může odrážet širší přípravnou a dokončovací fázi oproti hlavní výstavbě; aktuální městský rozsah 1856–1863 je ponechán, rozdíl evidován. Zdroje potvrzují také rod Wolfrumů, městské využití zámku a regionální průmyslové expozice.
+2. **fact_002 — kostel Narození Panny Marie a fara:** archivní inventář města potvrzuje farnost nejpozději v roce 1384; odborná karta potvrzuje přestavbu podle Jiřího Stibrala v letech 1897–1898 a novorenesanční podobu, včetně lavic přenesených z kostela v Mostě. Městský program rozvoje uvádí širší období stavebních úprav 1898–1924; jde o rozdílné vymezení hlavní přestavby a následných prací, nikoli o chybějící oporu. NPÚ – Památkový katalog potvrzuje barokní areál fary z let 1720–1723; přímý odkaz byl doplněn do fact_002 a root_sources.
+3. **fact_003 — Teplárna Trmice:** ČEZ potvrzuje vznik společnosti v roce 1911, zahájení stavby 1914, první provoz v roce 1916 se čtyřmi kotli a 6MW turbosoustrojím. Brožura ČEZ uvádí, že poslední kotel z období první republiky byl uveden do provozu v roce 1939, zatímco údaj 59,8 MW a přibližně sedm procent instalovaného výkonu elektráren v Čechách se vztahuje k roku 1945. Český master a všech šest překladů byly opraveny: oddělují poslední kotel z roku 1939 od instalovaného výkonu dosaženého v roce 1945. ČEZ dále potvrzuje přechod k teplárenskému provozu v roce 1976 a dnešní dodávky tepla.
+4. **fact_004 — dějiny Trmic:** oficiální městská časová osa potvrzuje připojení Trmic k Ústí nad Labem 1. 5. 1939; Program rozvoje města Trmice dokládá první zmínku 1264, převod tržního práva 1664, počátky těžby uhlí od 1742, začlenění do Ústí od 1950, obnovení samostatnosti 1. 1. 1994 a návrat statutu města v roce 1996. Přímý městský odkaz k události z roku 1939 byl doplněn do fact_004 a root_sources.
+
+### Správní údaje a zdrojová integrita
+
+- Česká pošta potvrzuje pobočku 40004 na adrese Tyršova 869, Trmice; okres Ústí nad Labem a Ústecký kraj. Metadata city/county/state (Trmice / Ústí nad Labem / Ústecký kraj) jsou správná; district zůstává null, protože pobočka leží v samostatném městě Trmice.
+- Root sources byly doplněny o NPÚ – Památkový katalog fary Trmice a oficiální městskou časovou osu Ústí nad Labem.
+- Agregovaný read-back: 4/4 faktů v každém jazyce cs/de/en/es/fr/it/nl; 0 českých master textů pod 350 znaků; 0 prázdných překladových polí; 0 chybějících root_sources; 0 duplicitních root URL.
+
+**Výsledek PSČ 40004:** zdrojová kontrola uzavřena PASS WITH NOTE; dvě rozdílná datovací vymezení jsou evidována, zatímco chybný rok výkonu teplárny byl opraven v masteru i překladech. Záznam zůstává validated / data_version=1.
+
+**Další PSČ pro věcnou kontrolu zdrojů:** 40007.
