@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum a strukturální/geografické opravy dokončeny; probíhá sémantická a stylistická kontrola překladů; věcná kontrola zdrojů a závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen po doplnění tří významných obsahových mezer v 40001; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena; věcná kontrola zdrojů uzavřena pro 8 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301), pokračovat 40302; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -41,7 +41,7 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 ## 4. Turistická úplnost — tematický průzkum
 
 ### Již pokryto v existujících záznamech
-- 40001: středověké Ústí, Spolchemie, kostely, Městské lázně, Severočeské divadlo, Větruše, podzemní kryt, Vaňovský vodopád a Vrkoč.
+- 40001: středověké a průmyslové dějiny Ústí, Spolchemie, kostely, Městské lázně, Severočeské divadlo, Větruše, podzemní kryt, Vaňovský vodopád, Vrkoč; po dodatečném průzkumu také ústecká defenestrace 1617, Mariánský most a Mariánská skála.
 - 40002: Zubrnický skanzen, Zubrnická železnice, Stadice/Přemysl Oráč, Dubický kostel sv. Barbory.
 - 40003: hrad Střekov, Masarykovo zdymadlo, parní vodárna, Benešův most, Schichtovy závody.
 - 40004: zámek Trmice a průmyslová historie.
@@ -849,3 +849,25 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 **Výsledek PSČ 40301:** zdrojová kontrola uzavřena PASS bez věcných oprav. Záznam zůstává validated / data_version=1.
 
 **Další PSČ pro věcnou kontrolu zdrojů:** 40302.
+
+
+## 46. Dodatečný tematický průzkum a doplnění — 40001 (2026-11-29)
+
+**Stav:** tematická kontrola A uzavřena pro celý rozsah 400xx–403xx; tři skutečné obsahové mezery nalezeny a doplněny do Supabase 40001.
+
+### Rozsah a metoda
+- Znovu porovnány všechny existující názvy faktů v přesném inventáři 24 PSČ (jedno cílené čtení názvů pro každé PSČ) s oficiálním turistickým a historickým přehledem města a odbornými zdroji.
+- Neprováděna plošná nová rešerše každého faktu; hledány pouze zásadní chybějící dominanty, události a osobnosti podle oddílu 3A prompt_audit.md.
+- Potvrzeno pokrytí hlavních příběhů: Stadice/Přemysl Oráč; Zubrnice; Střekov; Krásné Březno a 31. 7. 1945; bitvy 1126, 1426 a 1813 včetně samostatného střetnutí u Varvažova; Tiské stěny; Milada; Velké Březno; Fridrich Veliký a další regionální příběhy. Porta Bohemica je již věcně zmíněna v příběhu dubického kostela a vyhlídky, proto nebyla vytvořena duplicitní položka.
+
+### Potvrzené mezery a opravy
+1. **40001 / fact_001 — ústecká defenestrace 1617:** doplněny nepokoje a zabití primátora/primas Johana Ernsta Schössera; formulace výslovně uvádí, že událost předcházela pražské defenestraci 1618, ale podrobnosti pozdějších podání se rozcházejí. Český master a všech šest překladů de/en/es/fr/it/nl rozšířeny. Zdroj: https://www.usti.cz/cz/volny-cas/turistum/historicke-zajimavosti/historie-mesta.html
+2. **40001 / fact_010 — Mariánský most:** nový fakt, priorita A, kategorie architecture_and_urbanism, map_category technical_heritage. Text pokrývá návrh Romana Kouckého, výstavbu 1994–1997, otevření 1998, parametry mostu a mezinárodní ocenění/zařazení mezi deset nejkrásnějších staveb světa 90. let. Přidáno všech 7 jazyků a poloha 50.6604308, 14.0534933 (bridge, exact). Zdroje: https://www.usti.cz/cz/volny-cas/turistum/turisticke-zajimavosti-cile/technicke-zajimavosti/ustecke-mosty.html ; https://www.usti-aussig.net/stavby/karta/nazev/24-mariansky-most
+3. **40001 / fact_011 — Mariánská skála:** nový fakt, priorita C, kategorie nature_and_landscape, map_category nature. Text pokrývá znělcový masiv, výšku 265 m, třetihorní původ, Ústeckou bránu a historickou kapli Navštívení Panny Marie po moru 1680 (zbořena 1976). Přidáno všech 7 jazyků a poloha vrcholu 50.6618456, 14.0473442 (rock_formation, exact). Zdroje: https://www.usti.cz/cz/volny-cas/turistum/turisticke-zajimavosti-cile/prirodni-zajimavosti/skalni-utvary.html ; https://www.muzeumusti.cz/info/naucne-stezky/naucna-stezka-marianska-skala/ ; https://karolinum.cz/data/cascislo/4801/Praehist_2_32_2015.pdf
+
+### Ověření po zápisu
+- 40001: počet faktů zvýšen z 9 na 11; původní ID zachována, nová ID fact_010 a fact_011.
+- Read-back potvrdil oba nové fakty v českém masteru, všech sedm jazykových verzí u obou nových faktů a přítomnost všech doplněných zdrojů.
+- Read-back rozšíření fact_001 potvrdil shodu českého masteru a cs/de/en/es/fr/it/nl (7/7).
+- Všechna tři doplnění jsou uložena pouze v existujícím českém řádku 40001; status zůstává validated a data_version=1. Žádná publikace, záloha ani Neon import neprovedeny.
+- **Nový součet rozsahu:** 24 PSČ / 114 faktů. Další krok věcné kontroly zdrojů zůstává 40302; po jejím dokončení pokračovat dalšími dosud otevřenými kontrolami podle prompt_audit.md.
