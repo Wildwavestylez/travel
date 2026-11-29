@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; doplněno deset nových faktů a provedeny věcné opravy; strukturální/geografické opravy dokončeny; sémantická kontrola překladů 24/24 uzavřena; věcná kontrola zdrojů uzavřena pro 16/24 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331); u 40302, 40313, 40317, 40321, 40322, 40323, 40327 a 40331 zůstává poznámka k samostatně neověřenému vstupnímu bodu pošty/výdejního místa; další PSČ 40332; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; doplněno deset nových faktů a provedeny věcné opravy; strukturální/geografické opravy dokončeny; sémantická kontrola překladů 24/24 uzavřena; věcná kontrola zdrojů uzavřena pro 17/24 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331, 40332); u 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331 a 40332 zůstává poznámka k samostatně neověřenému vstupnímu bodu pošty/výdejního místa; další PSČ 40332; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -67,14 +67,14 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 
 ## 5. Otevřené kroky
 
-1. Dokončit věcnou kontrolu zdrojů u zbývajících 8 PSČ; pokračovat od 40332.
+1. Dokončit věcnou kontrolu zdrojů u zbývajících 7 PSČ; pokračovat od 40334.
 2. Dokončit ověření oficiálních obsluhujících pošt a správních údajů pro celý rozsah; neověřené vstupní body ponechat jako výslovné poznámky, bez odhadovaných souřadnic.
 3. Dokončit kontrolu duplicit a přiřazení faktů napříč celým blokem.
 4. Provést závěrečný souhrnný průchod technickou konzistencí a map_category pouze nad existujícími daty; již uzavřené opravy neopakovat.
 5. Provést závěrečné cílené read-backy po případných opravách a uzavřít report.
 6. Nepublikovat, nezálohovat, nezamykat ani neimportovat do Neonu bez výslovného pokynu uživatele.
 
-**Přesný další krok:** věcná kontrola zdrojů u 40332.
+**Přesný další krok:** věcná kontrola zdrojů u 40334.
 
 ## 6. Průběžné opravy provedené v Supabase (read-back ověřeno)
 
@@ -1095,3 +1095,25 @@ Tento blok je následná kontrola již dříve auditovaných záznamů; nemění
 - Správní údaje: Česká pošta potvrzuje pobočku Ústí nad Labem 16 na adrese Seifertova 567, Neštěmice, s obsluhou zásilek pro PSČ 40331. ČSÚ potvrzuje Ryjice jako obec s dominantním PSČ 40331 a adresní místa v Mojžíři i Neštěmicích s PSČ 40331. city=Ústí nad Labem, district=Neštěmice, county=Ústí nad Labem, state=Ústecký kraj ponecháno; přesný vstupní souřadnicový bod pobočky nebyl samostatně ověřen, proto se access_point nemění.
 - Tematická úplnost A pro 40331: žádná další nová památka, událost nebo osobnost splňující auditní práh nebyla doložena. Stávajících pět faktů pokrývá hlavní historické, archeologické, architektonické, průmyslové a zdravotnické téma PSČ.
 - Aktuální součet rozsahu: 24 PSČ / 122 faktů. E3 uzavřena pro 16/24 PSČ. Další PSČ: 40332. Bez publikace, zálohy, read-only locku a Neon importu.
+
+
+## 55. Věcná kontrola zdrojů a nové muzeum — 40332 (2026-11-29)
+
+**Stav:** faktový audit 40332 — PASS WITH NOTE. Ověřeno všech šest původních faktů, doplněn sedmý fakt o nově otevřeném muzeu v historické kovárně v Povrlech. Nové muzeum bylo otevřeno 1. července 2026, tedy po původním tematickém průzkumu; jde o významnou novou návštěvnickou a kulturně-historickou atrakci, která do záznamu patří.
+
+### Ověření původních faktů
+1. **fact_001 — měďárna Povrly:** oficiální historie Povrly Copper Industries potvrzuje Moritze Bondyho, založení hutní továrny roku 1898, první výrobu roku 1901, mosaz od roku 1907, hliník od roku 1909, likvidaci židovské společnosti roku 1940 a nucené ukončení živnosti roku 1943 při pokračování válečné výroby v továrně. Potvrzuje také více než tisíc zaměstnanců v 60. a 70. letech a dnešní název podniku. Zdroj: https://pci.cz/o-nas/historie
+2. **fact_002 — štola Anna u Roztok:** odborný přehled hornické lokality potvrzuje písemné doklady těžby až od první poloviny 16. století, štolu v poslední dekádě 18. století, délku kolem 235 m roku 1793, opuštění dolů 1797, pokusy o obnovu 1853–1856 a 1907, turistické zpřístupnění 1929–1935 a průzkum 1953–1956 s konečnou známou délkou přibližně 350 m. Starší těžba ve 12. století je v textu správně označena pouze jako hypotéza. Zdroj: https://web.kurzy.cz/wiki/%C5%A0tola_Anna_%28Povrly-Roztoky%29 ; https://www.velebil.net/clanky/roztoky/ ; https://www.turistika.cz/mista/stola-anna-v-ceskem-stredohori/detail
+3. **fact_003 — kostel Narození sv. Jana Křtitele v Roztokách:** NPÚ potvrzuje rok výstavby 1857, podobu osmiboké jednolodní stavby, hřbitov s náhrobky a pomníkem obětem první světové války i přístupové pískovcové schodiště. Památková ochrana platí od 25. 7. 1995. Zdroje: https://pamatkovykatalog.cz/kostel-narozeni-sv-jana-krtitele-12155366 ; https://www.vets.cz/vpm/mista/obec/8277-roztoky/
+4. **fact_004 — kostel Navštívení Panny Marie v Povrlech:** NPÚ a oficiální turistický přehled města potvrzují stavbu z roku 1936 na místě starší dřevěné kaple z roku 1808, expresionistické a historizující prvky a adresu Mírová 190/2. Text správně neoznačuje kostel za samostatnou kulturní památku. Zdroje: https://pamatkovykatalog.cz/kostel-navstiveni-panny-marie-11156941 ; https://www.usti.cz/cz/volny-cas/turistum/turisticke-zajimavosti-cile/kulturne-historicke-zajimavosti/cirkevni-pamatky/okoli.html
+5. **fact_005 — středověké Povrly:** oficiální obecní historie a městský přehled potvrzují první zprávu z roku 1186, vazbu na johanity, střídání církevních a šlechtických držitelů a středověký výběr cla. Pošta zůstává pouze veřejným orientačním bodem pro polohu historického jádra; její URL byla odstraněna ze seznamu obsahových zdrojů faktu, protože nedokládá historická tvrzení. Zdroj: https://www.povrly.cz/historie-obce-povrly-1 ; https://www.usti.cz/cz/volny-cas/turistum/turisticke-zajimavosti-cile/kulturne-historicke-zajimavosti/cirkevni-pamatky/okoli.html
+6. **fact_006 — Neštědice po roce 1945:** archivní inventář MNV Neštědice potvrzuje 603 obyvatel v prosinci 1945, 560 obyvatel a 81 domů v roce 1948, papírnu Severočeské papírny se 14 pracovními místy a zánik samostatné samosprávy sloučením s Povrly k 20. 5. 1957. Zdroj: https://www.usti.cz/images/archiv_knihy/MNV_Nestedice.pdf
+
+### Nový fakt
+7. **fact_007 — Jenatschkeho Kovárna – Muzeum Povrly:** nový fakt priority B, category architecture_and_urbanism, map_category museum. Areál v Kovářské 27/2 tvoří historická kovárna, dvoupodlažní hrázděný obytný dům, stodola a kůlna; obecní územní studie datuje hlavní budovy do třetí čtvrtiny 18. století a uvádí letopočet 1778 nad vstupem. Franz Jenatschke se do Povrlů přiženil roku 1823 a jeho rod zde provozoval kovářské řemeslo do 20. let 20. století. Obec areál odkoupila roku 2019 před hrozící demolicí a po obnově zde 1. 7. 2026 otevřela muzeum s funkční výhní, ručním měchem, kovadlinami, kovářským nářadím, historicky vybavenými světnicemi a expozicemi o dějinách Povrlů a místní měďárně. Poloha Kovářská 27/2, 40332 Povrly je ověřena podle adresního bodu RÚIAN. Zdroje: https://www.povrly.cz/jenatschkeho-kovarna-muzeum-povrly ; https://mapy.usti.cz/uzemniplany/UP/UZEMNI_STUDIE/Povrly/Povrly/US_Povrly_OV4_TEXT.pdf ; https://sever.rozhlas.cz/v-povrlech-otevreli-nove-muzeum-navstevnici-uvidi-historickou-kovarnu-i-dobove ; https://regiony.kurzy.cz/povrly/kovarska/27-2/
+
+### Read-back a geografické údaje
+- Read-back PASS: 40332 má 7 faktů a 7 položek v každé jazykové řadě CS/DE/EN/ES/FR/IT/NL; nový český master má 821 znaků a přesně odpovídá translations.cs; fact_007 má platné ID, kategorii, map_category, location.type=museum a accuracy=exact.
+- Odstraněn nesouvisející odkaz na poštu 40332 z obsahových zdrojů fact_005; zůstal pouze jako root zdroj pro orientační polohu historického jádra.
+- Správní údaje ponechány: city Povrly, district null, county Ústí nad Labem, state Ústecký kraj. Adresní rozsah 40332 zahrnuje Povrly, Roztoky a Neštědice; všechna tři sídla jsou v záznamu tematicky pokryta. Přesný vstupní bod pošty nebyl samostatně ověřen a nebyl měněn.
+- Stav záznamu zůstává status=validated, data_version=1. Celkový rozsah nyní 24 PSČ / 123 faktů. E3 uzavřena pro 17/24 PSČ. Další PSČ: **40334**. Bez publikace, zálohy, read-only locku a Neon importu.
