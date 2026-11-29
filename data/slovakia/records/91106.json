@@ -21,9 +21,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.pamiatky.sk/fileadmin/documents/ARCHIV/Monument-1-2013.pdf",
+        "https://www.pamiatkynaslovensku.sk/zablatie-trencin",
+        "https://trencin.sk/wp-content/uploads/2025/04/Verejne%CC%81-priestory-TN.pdf"
       ],
       "map_category": "architecture",
       "location": {
@@ -43,9 +43,9 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s4",
-        "s5",
-        "s6"
+        "https://www.vkmr.sk/buxus/docs/Kalend%C3%A1r%20v%C3%BDro%C4%8D%C3%AD%20v%20roku%202021.pdf",
+        "https://digilib2.phil.muni.cz/sites/default/files/pdf/AH_25_2000_16.pdf",
+        "https://csu.gov.cz/docs/107508/76e2bdb1-a105-bcc3-59d1-1dc0c7a30d09/137237072.pdf"
       ],
       "map_category": "historic_city",
       "location": null
@@ -57,7 +57,7 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s7"
+        "https://cevnad.sav.sk/aktivita_1_1/AVANS_v_roku_1996.pdf"
       ],
       "map_category": "archaeological_site",
       "location": null
@@ -69,8 +69,8 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s8",
-        "s9"
+        "https://www.pamiatkynaslovensku.sk/zablatie-trencin-kaplnka-lurdskej-panny-marie",
+        "https://www.turistika.cz/mista/trencin-zablatie-kaplnka-panny-marie-lurdskej-so-zvonickou/detail"
       ],
       "map_category": "religious_site",
       "location": {
@@ -90,8 +90,8 @@
       "category": "local_story",
       "priority": "B",
       "sources": [
-        "s10",
-        "s11"
+        "https://www.pamiatkynaslovensku.sk/rybare-trencin-zablatie-kaplnka-panny-marie",
+        "https://digilib2.phil.muni.cz/sites/default/files/pdf/AH_25_2000_16.pdf"
       ],
       "map_category": "religious_site",
       "location": {
@@ -122,85 +122,71 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Tomáš Janura – Kaštieľ rodu Serényi v Záblatí, Monument revue 1/2013",
       "url": "https://www.pamiatky.sk/fileadmin/documents/ARCHIV/Monument-1-2013.pdf",
       "type": "specialist"
     },
     {
-      "id": "s2",
       "title": "Pamiatky na Slovensku – Kaštieľ Serényiovcov v Záblatí",
       "url": "https://www.pamiatkynaslovensku.sk/zablatie-trencin",
       "type": "specialist"
     },
     {
-      "id": "s3",
       "title": "Mesto Trenčín – Manuál verejných priestorov 2024, lokálne subcentrum Záblatie",
       "url": "https://trencin.sk/wp-content/uploads/2025/04/Verejne%CC%81-priestory-TN.pdf",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Verejná knižnica Michala Rešetku – Kalendár výročí 2021, prvá zmienka o Záblatí",
       "url": "https://www.vkmr.sk/buxus/docs/Kalend%C3%A1r%20v%C3%BDro%C4%8D%C3%AD%20v%20roku%202021.pdf",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Tamara Nešporová – Trenčín a okolité sídla v stredoveku, Archaeologia historica 25/2000",
       "url": "https://digilib2.phil.muni.cz/sites/default/files/pdf/AH_25_2000_16.pdf",
       "type": "university"
     },
     {
-      "id": "s6",
       "title": "Český štatistický úrad – Trenčín, historické obce a pričlenenie Záblatia v roku 1985",
       "url": "https://csu.gov.cz/docs/107508/76e2bdb1-a105-bcc3-59d1-1dc0c7a30d09/137237072.pdf",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Milan Hanuliak a Rudolf Kujovský – Hroby z 9. storočia v Trenčíne-Záblatí, AVANS 1996",
       "url": "https://cevnad.sav.sk/aktivita_1_1/AVANS_v_roku_1996.pdf",
       "type": "university"
     },
     {
-      "id": "s8",
       "title": "Pamiatky na Slovensku – Kaplnka Lurdskej Panny Márie v Záblatí",
       "url": "https://www.pamiatkynaslovensku.sk/zablatie-trencin-kaplnka-lurdskej-panny-marie",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Turistika.cz – Kaplnka Panny Márie Lurdskej so zvonicou, GPS a opis",
       "url": "https://www.turistika.cz/mista/trencin-zablatie-kaplnka-panny-marie-lurdskej-so-zvonickou/detail",
       "type": "specialist"
     },
     {
-      "id": "s10",
       "title": "Pamiatky na Slovensku – Kaplnka Panny Márie v Rybároch",
       "url": "https://www.pamiatkynaslovensku.sk/rybare-trencin-zablatie-kaplnka-panny-marie",
       "type": "specialist"
     },
     {
-      "id": "s11",
       "title": "Tamara Nešporová – Historické osady Rybáre a Záblatie, Archaeologia historica 25/2000",
       "url": "https://digilib2.phil.muni.cz/sites/default/files/pdf/AH_25_2000_16.pdf",
       "type": "university"
     },
     {
-      "id": "s12",
       "title": "Slovenská pošta – Zoznam neautomatizovaných pôšt, Trenčín 6, PSČ 91106",
       "url": "https://tandt.posta.sk/en/files/1305/list-of-non-automated-post-offices.pdf",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Register účtovných závierok – adresa Dolné Pažite 86/76, Trenčín, PSČ 91106",
       "url": "https://www.registeruz.sk/cruz-public/domain/financialreport/show/9914697",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
