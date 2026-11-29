@@ -272,3 +272,23 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40007 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40010.
+
+
+## 19. Detailní kontrola překladů — 40010
+
+**Stav:** dokončeno pro celé PSČ 40010; všech 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala Všebořice, přenesení obecní studny ze Střížovic do Zubrnic, geologickou terminologii Střížovického vrchu a zaniklou osadu Koleč s kostelem sv. Vavřince.
+
+### Provedená oprava
+
+- **fact_003 / EN:** „hauynophyre“ není přesným ekvivalentem českého „hauyntefrit“; upraveno na popisný a geologicky přesnější termín „haüyne-bearing tephrite“. Ostatní jazyky používají odpovídající varianty Hauyntephrit / hauyntefrita / haüyne-téphrite / hauyntefrite / hauyntefriet.
+
+### Read-back a validace
+
+- Opraveno 1 překladové pole (EN text fact_003); cílený read-back potvrdil nové znění.
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40010 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40011.
