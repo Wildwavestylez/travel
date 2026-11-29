@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s2",
-        "s3",
-        "s4"
+        "https://ockov.sk/podstranka?stranka=844",
+        "https://www.pamiatkynaslovensku.sk/ockov-mohyla-nacelnika",
+        "https://www.snm.sk/swift_data/source/archeologicke_muzeum/publikacie_am/zborniky_snm_am/Zbornik%20SNM%20Archeologia%204%2C%201994.pdf"
       ],
       "map_category": "archaeological_site",
       "location": {
@@ -43,9 +43,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s2",
-        "s3",
-        "s12"
+        "https://ockov.sk/podstranka?stranka=844",
+        "https://www.pamiatkynaslovensku.sk/ockov-mohyla-nacelnika",
+        "https://www.podolie.sk/najstarsie-osidlenie-obce-a-okolia/"
       ],
       "map_category": "archaeological_site",
       "location": {
@@ -65,8 +65,8 @@
       "category": "local_story",
       "priority": "A",
       "sources": [
-        "s5",
-        "s2"
+        "https://www.pamiatkynaslovensku.sk/ockov-kastiel",
+        "https://ockov.sk/podstranka?stranka=844"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -86,10 +86,10 @@
       "category": "tourism_and_surroundings",
       "priority": "A",
       "sources": [
-        "s6",
-        "s7",
-        "s8",
-        "s14"
+        "https://www.parkminiatur.sk/park-miniatur-podolie",
+        "https://www.parkminiatur.sk/historia-parku-miniatur",
+        "https://slovakia.travel/slovenske-hrady-pokope-na-jednom-mieste-navstivte-park-miniatur-v-podoli",
+        "https://visit.trencin.sk/park-miniatur-podolie/"
       ],
       "map_category": "visitor_attraction",
       "location": {
@@ -109,9 +109,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s9",
-        "s10",
-        "s16"
+        "https://www.podolie.sk/pamiatky-v-obci/",
+        "https://podolie.fara.sk/historia-a-posobiaci-knazi/",
+        "https://www.pamiatkynaslovensku.sk/podolie-kostol-sv-juraja"
       ],
       "map_category": "religious_site",
       "location": {
@@ -131,9 +131,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s11",
-        "s13",
-        "s15"
+        "https://www.zspodolie.sk/about/?eqa=dGV4dD10ZXh0L2Fib3V0JnN1YnBhZ2U9MiZza2dkeWVhcj0yMDI1",
+        "https://www.podolie.sk/historia-podolia-a-korytneho-do-roku-1914/",
+        "https://podolie.oma.sk/u/korytnanska"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -153,9 +153,9 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s12",
-        "s13",
-        "s10"
+        "https://www.podolie.sk/najstarsie-osidlenie-obce-a-okolia/",
+        "https://www.podolie.sk/historia-podolia-a-korytneho-do-roku-1914/",
+        "https://podolie.fara.sk/historia-a-posobiaci-knazi/"
       ],
       "map_category": "historic_city",
       "location": {
@@ -186,97 +186,81 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "OMA – PSČ 916 22: Podolie a Očkov",
       "url": "https://91622.oma.sk/",
       "type": "other"
     },
     {
-      "id": "s2",
       "title": "Obec Očkov – Národná kultúrna pamiatka Mohyla",
       "url": "https://ockov.sk/podstranka?stranka=844",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Pamiatky na Slovensku – Očkov: Mohyla náčelníka",
       "url": "https://www.pamiatkynaslovensku.sk/ockov-mohyla-nacelnika",
       "type": "specialist"
     },
     {
-      "id": "s4",
       "title": "Slovenské národné múzeum – Zborník SNM, Archeológia 4 (1994): Das Velatice-Hügelgrab in Očkov",
       "url": "https://www.snm.sk/swift_data/source/archeologicke_muzeum/publikacie_am/zborniky_snm_am/Zbornik%20SNM%20Archeologia%204%2C%201994.pdf",
       "type": "museum"
     },
     {
-      "id": "s5",
       "title": "Pamiatky na Slovensku – Očkov: Kaštieľ rodu Ocskay a Krvavá krčma",
       "url": "https://www.pamiatkynaslovensku.sk/ockov-kastiel",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Park miniatúr – Park miniatúr v Podolí",
       "url": "https://www.parkminiatur.sk/park-miniatur-podolie",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Park miniatúr – História parku",
       "url": "https://www.parkminiatur.sk/historia-parku-miniatur",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Slovakia.travel – Slovenské hrady pokope na jednom mieste? Navštívte Park miniatúr v Podolí",
       "url": "https://slovakia.travel/slovenske-hrady-pokope-na-jednom-mieste-navstivte-park-miniatur-v-podoli",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Obec Podolie – Pamiatky v obci: Kostol sv. Juraja",
       "url": "https://www.podolie.sk/pamiatky-v-obci/",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Farnosť Podolie – História a pôsobiaci kňazi",
       "url": "https://podolie.fara.sk/historia-a-posobiaci-knazi/",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "ZŠ s MŠ Podolie – História obce a zvonica v Korytnom",
       "url": "https://www.zspodolie.sk/about/?eqa=dGV4dD10ZXh0L2Fib3V0JnN1YnBhZ2U9MiZza2dkeWVhcj0yMDI1",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Obec Podolie – Najstaršie osídlenie obce a okolia",
       "url": "https://www.podolie.sk/najstarsie-osidlenie-obce-a-okolia/",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Obec Podolie – História Podolia a Korytného do roku 1914",
       "url": "https://www.podolie.sk/historia-podolia-a-korytneho-do-roku-1914/",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Visit Trenčín – Park miniatúr Podolie: poloha a návštevnícke informácie",
       "url": "https://visit.trencin.sk/park-miniatur-podolie/",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "OMA – Korytňanská ulica, Podolie",
       "url": "https://podolie.oma.sk/u/korytnanska",
       "type": "other"
     },
     {
-      "id": "s16",
       "title": "Pamiatky na Slovensku – Podolie: Kostol sv. Juraja",
       "url": "https://www.pamiatkynaslovensku.sk/podolie-kostol-sv-juraja",
       "type": "specialist"
