@@ -21,8 +21,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2"
+        "https://www.trencianskaturna.sk/historia/historia-obce/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2af456bc-437d-4183-8c40-dc9f03f3d8bf"
       ],
       "map_category": "archaeological_site",
       "location": null
@@ -34,9 +34,9 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s3",
-        "s1",
-        "s5"
+        "https://www.trencianskaturna.sk/zivot-v-obci/farnost/historia-farnosti/",
+        "https://www.trencianskaturna.sk/historia/historia-obce/",
+        "https://www.trencianskaturna.sk/modules/file_storage/download.php?file=5243a39d%7C420&inline=1"
       ],
       "map_category": "religious_site",
       "location": {
@@ -56,9 +56,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s4",
-        "s5",
-        "s14"
+        "https://www.trencianskaturna.sk/historia/bitka-pri-hamroch/?lang=sk&mapa-webu=1",
+        "https://www.trencianskaturna.sk/modules/file_storage/download.php?file=5243a39d%7C420&inline=1",
+        "https://www.turistika.cz/mista/trencianska-turna-hamre-bitka-v-roku-1708/detail"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -78,9 +78,9 @@
       "category": "people",
       "priority": "A",
       "sources": [
-        "s5",
-        "s6",
-        "s7"
+        "https://www.trencianskaturna.sk/modules/file_storage/download.php?file=5243a39d%7C420&inline=1",
+        "https://www.zahorskemuzeum.sk/timon-samuel-20-7-1675-trencianska-turna-7-4-1736-kosice/",
+        "https://trencturna.edupage.org/text/?eqa=dGV4dD10ZXh0L3RleHQ0JnN1YnBhZ2U9MSZza2dkeWVhcj0yMDI2"
       ],
       "map_category": "personality",
       "location": null
@@ -92,7 +92,7 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s8"
+        "https://www.mnichovalehota.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-65-208-sk_1.pdf&original=CELELE+publik%C3%A1cia.pdf"
       ],
       "map_category": "historic_city",
       "location": {
@@ -112,8 +112,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s8",
-        "s9"
+        "https://www.mnichovalehota.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-65-208-sk_1.pdf&original=CELELE+publik%C3%A1cia.pdf",
+        "https://login.apsida.sk/c/13854/mnichova-lehota"
       ],
       "map_category": "religious_site",
       "location": {
@@ -133,7 +133,7 @@
       "category": "nature_and_landscape",
       "priority": "B",
       "sources": [
-        "s8"
+        "https://www.mnichovalehota.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-65-208-sk_1.pdf&original=CELELE+publik%C3%A1cia.pdf"
       ],
       "map_category": "nature",
       "location": null
@@ -145,8 +145,8 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s8",
-        "s10"
+        "https://www.mnichovalehota.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-65-208-sk_1.pdf&original=CELELE+publik%C3%A1cia.pdf",
+        "https://poi.oma.sk/n1560203761"
       ],
       "map_category": "technical_heritage",
       "location": {
@@ -162,103 +162,86 @@
   ],
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Trenčianska Turná – História obce",
       "url": "https://www.trencianskaturna.sk/historia/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Ústredný portál verejnej správy – Trenčianska Turná",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2af456bc-437d-4183-8c40-dc9f03f3d8bf",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Trenčianska Turná – História farnosti",
       "url": "https://www.trencianskaturna.sk/zivot-v-obci/farnost/historia-farnosti/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Trenčianska Turná – Bitka pri Hámroch",
       "url": "https://www.trencianskaturna.sk/historia/bitka-pri-hamroch/?lang=sk&mapa-webu=1",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Obec Trenčianska Turná – Územný plán obce",
       "url": "https://www.trencianskaturna.sk/modules/file_storage/download.php?file=5243a39d%7C420&inline=1",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Záhorské múzeum Skalica – Samuel Timon",
       "url": "https://www.zahorskemuzeum.sk/timon-samuel-20-7-1675-trencianska-turna-7-4-1736-kosice/",
       "type": "museum"
     },
     {
-      "id": "s7",
       "title": "ZŠ s MŠ Samuela Timona – Samuel Timon",
       "url": "https://trencturna.edupage.org/text/?eqa=dGV4dD10ZXh0L3RleHQ0JnN1YnBhZ2U9MSZza2dkeWVhcj0yMDI2",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Obec Mníchova Lehota – Cesty Lehotami sú dobré",
       "url": "https://www.mnichovalehota.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-65-208-sk_1.pdf&original=CELELE+publik%C3%A1cia.pdf",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Apsida – Kostol Najsvätejšej Trojice v Mníchovej Lehote",
       "url": "https://login.apsida.sk/c/13854/mnichova-lehota",
       "type": "specialist"
     },
     {
-      "id": "s10",
       "title": "OpenStreetMap / OMA – Železničná stanica Mníchova Lehota",
       "url": "https://poi.oma.sk/n1560203761",
       "type": "other"
     },
     {
-      "id": "s11",
       "title": "Obec Trenčianska Turná – Kontakt, PSČ 913 21",
       "url": "https://www.trencianskaturna.sk/kontakt/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Obec Mníchova Lehota – Kontakt, PSČ 913 21",
       "url": "https://www.mnichovalehota.sk/kontakt/",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Slovenská pošta – oficiálne vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Turistika.cz – Pamätník bitky pri Hámroch",
       "url": "https://www.turistika.cz/mista/trencianska-turna-hamre-bitka-v-roku-1708/detail",
       "type": "regional"
     },
     {
-      "id": "s15",
       "title": "OpenStreetMap / OMA – Obecný úrad Trenčianska Turná",
       "url": "https://poi.oma.sk/n5215873860",
       "type": "other"
     },
     {
-      "id": "s16",
       "title": "OpenStreetMap / OMA – Obecný úrad Mníchova Lehota",
       "url": "https://poi.oma.sk/n6411707354",
       "type": "other"
     },
     {
-      "id": "s17",
       "title": "PSČ 913 21 – zoznam obcí a častí",
       "url": "https://www.pscpsc.eu/cz?psc=913-21",
       "type": "other"
