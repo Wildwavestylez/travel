@@ -189,6 +189,52 @@
         "accuracy": "exact",
         "source": "https://mapcarta.com/de/W389461258"
       }
+    },
+    {
+      "id": "fact_009",
+      "title": "Servitenkirche: raně barokní chrám s poutní Peregriniho kaplí",
+      "text": "Servitenkirche v někdejší předměstské čtvrti Rossau patří k výrazným raně barokním sakrálním stavbám Vídně. Základní kámen dnešního kostela byl položen roku 1651, chrám byl vysvěcen roku 1670 a jeho vnitřní výzdoba byla dokončena roku 1677. V 18. století přibyla Peregriniho kaple, spojená s úctou k servitskému světci Peregrinu Laziosimu. Kostel je významný také architektonicky: jeho oválný centrální prostor předcházel dalším známým vídeňským barokním centrálním stavbám. Po rozsáhlé obnově dokončené roku 2022 zůstává živým duchovním a kulturním místem čtvrti.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.erzdioezese-wien.at/pages/pfarren/9059/servitenkirche/kirchenfuehrer/article/111337.html",
+        "https://religion.orf.at/stories/3216066/",
+        "https://mapcarta.com/de/W116761153"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Servitenkirche Mariae Verkündigung",
+        "address": "Servitengasse 9, 1090 Wien, Austria",
+        "lat": 48.22069,
+        "lon": 16.36364,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/de/W116761153"
+      }
+    },
+    {
+      "id": "fact_010",
+      "title": "Erinnerungsbunker v Arne-Karlsson-Parku: válečný úkryt proměněný v památník",
+      "text": "Pod Arne-Karlsson-Parkem se zachoval protiletecký kryt z druhé světové války. Místo nebylo po válce zcela odstraněno: městská část a Bezirksmuseum Alsergrund jej uchovaly jako připomínku civilního života za nacismu a válečných náletů. Po rekonstrukci byl kryt znovu otevřen v roce 2010 a dnes v něm funguje pamětní expozice „Durch die Dunkelheit und wieder zurück“. Bývalé technické vybavení, nápisy a stísněné prostory přibližují podmínky, v nichž lidé hledali ochranu. Prohlídky se konají po předchozí dohodě a mimo školní prázdniny.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.wien.gv.at/alsergrund/erinnerungsbunker-arne-karlsson-park",
+        "https://presse.wien.gv.at/presse/2011/02/14/fuehrung-durch-den-erinnerungsbunker-am-alsergrund",
+        "https://www.bezirksmuseum.at/museum/alsergrund/",
+        "https://www.wien.info/de/sehen-erleben/wien-entdecken/geheimtipps/unbekannte-orte-in-wien-362272",
+        "https://commons.wikimedia.org/wiki/File:Wien_09_Arne-Carlsson-Park_f.jpg"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Erinnerungsbunker im Arne-Karlsson-Park",
+        "address": "Arne-Karlsson-Park, 1090 Wien, Austria",
+        "lat": 48.22176,
+        "lon": 16.353654,
+        "type": "bunker",
+        "accuracy": "area_representative",
+        "source": "https://commons.wikimedia.org/wiki/File:Wien_09_Arne-Carlsson-Park_f.jpg"
+      }
     }
   ],
   "photo": null,
@@ -376,6 +422,46 @@
       "title": "Mapcarta / OpenStreetMap – Müllverbrennungsanlage Spittelau",
       "url": "https://mapcarta.com/de/W389461258",
       "type": "other"
+    },
+    {
+      "title": "Erzdiözese Wien – Servitenkirche: Kirchenführer",
+      "url": "https://www.erzdioezese-wien.at/pages/pfarren/9059/servitenkirche/kirchenfuehrer/article/111337.html",
+      "type": "official"
+    },
+    {
+      "title": "ORF Religion – Restoration of the Servite Church completed",
+      "url": "https://religion.orf.at/stories/3216066/",
+      "type": "media"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Servitenkirche",
+      "url": "https://mapcarta.com/de/W116761153",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Führungen durch den Erinnerungsbunker im Arne-Karlsson-Park",
+      "url": "https://www.wien.gv.at/alsergrund/erinnerungsbunker-arne-karlsson-park",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Führung durch den Erinnerungsbunker (2011)",
+      "url": "https://presse.wien.gv.at/presse/2011/02/14/fuehrung-durch-den-erinnerungsbunker-am-alsergrund",
+      "type": "official"
+    },
+    {
+      "title": "Bezirksmuseum Alsergrund – Sammlung und Bezirksgeschichte",
+      "url": "https://www.bezirksmuseum.at/museum/alsergrund/",
+      "type": "museum"
+    },
+    {
+      "title": "WienTourismus – Unbekannte Orte: Erinnerungsbunker",
+      "url": "https://www.wien.info/de/sehen-erleben/wien-entdecken/geheimtipps/unbekannte-orte-in-wien-362272",
+      "type": "official"
+    },
+    {
+      "title": "Wikimedia Commons – Arne-Carlsson-Park, camera location",
+      "url": "https://commons.wikimedia.org/wiki/File:Wien_09_Arne-Carlsson-Park_f.jpg",
+      "type": "other"
     }
   ],
   "translations": {
@@ -421,6 +507,16 @@
           "id": "fact_008",
           "title": "Spittelau: Hundertwasser proměnil spalovnu odpadu v městskou dominantu",
           "text": "Zařízení na energetické využití odpadu ve Spittelau bylo uvedeno do provozu roku 1971, aby dodávalo dálkové teplo mimo jiné nové Všeobecné nemocnici. Po rozsáhlém požáru v květnu 1987 byla technologie obnovena a areál získal v letech 1988–1992 uměleckou podobu podle návrhu Friedensreicha Hundertwassera. Barevná fasáda, bohatá zeleň a zlatá koule na komíně spojily technickou infrastrukturu s uměním a staly se jedním z rozpoznatelných symbolů Vídně. Zařízení dodnes vyrábí teplo a elektřinu z komunálního odpadu a jeho provoz lze poznat také při organizovaných prohlídkách."
+        },
+        {
+          "id": "fact_009",
+          "title": "Servitenkirche: raně barokní chrám s poutní Peregriniho kaplí",
+          "text": "Servitenkirche v někdejší předměstské čtvrti Rossau patří k výrazným raně barokním sakrálním stavbám Vídně. Základní kámen dnešního kostela byl položen roku 1651, chrám byl vysvěcen roku 1670 a jeho vnitřní výzdoba byla dokončena roku 1677. V 18. století přibyla Peregriniho kaple, spojená s úctou k servitskému světci Peregrinu Laziosimu. Kostel je významný také architektonicky: jeho oválný centrální prostor předcházel dalším známým vídeňským barokním centrálním stavbám. Po rozsáhlé obnově dokončené roku 2022 zůstává živým duchovním a kulturním místem čtvrti."
+        },
+        {
+          "id": "fact_010",
+          "title": "Erinnerungsbunker v Arne-Karlsson-Parku: válečný úkryt proměněný v památník",
+          "text": "Pod Arne-Karlsson-Parkem se zachoval protiletecký kryt z druhé světové války. Místo nebylo po válce zcela odstraněno: městská část a Bezirksmuseum Alsergrund jej uchovaly jako připomínku civilního života za nacismu a válečných náletů. Po rekonstrukci byl kryt znovu otevřen v roce 2010 a dnes v něm funguje pamětní expozice „Durch die Dunkelheit und wieder zurück“. Bývalé technické vybavení, nápisy a stísněné prostory přibližují podmínky, v nichž lidé hledali ochranu. Prohlídky se konají po předchozí dohodě a mimo školní prázdniny."
         }
       ]
     },
@@ -466,6 +562,16 @@
           "id": "fact_008",
           "title": "Spittelau: Hundertwasser machte aus einer Müllverbrennungsanlage ein Wahrzeichen",
           "text": "Die thermische Abfallverwertungsanlage Spittelau wurde 1971 in Betrieb genommen, um unter anderem das neue Allgemeine Krankenhaus mit Fernwärme zu versorgen. Nach einem Großbrand im Mai 1987 wurden die Technik erneuert und das Areal zwischen 1988 und 1992 nach einem Entwurf von Friedensreich Hundertwasser künstlerisch gestaltet. Die farbenfrohe Fassade, üppige Begrünung und die goldene Kugel am Schornstein verbinden technische Infrastruktur mit Kunst und machten die Anlage zu einem bekannten Wiener Wahrzeichen. Bis heute erzeugt sie aus kommunalem Abfall Wärme und Strom; der Betrieb kann auch im Rahmen organisierter Führungen besichtigt werden."
+        },
+        {
+          "id": "fact_009",
+          "title": "Servitenkirche: frühbarocker Kirchenbau mit der Wallfahrtskapelle des Peregrinus",
+          "text": "Die Servitenkirche im ehemaligen Vorort Rossau zählt zu den markanten frühbarocken Sakralbauten Wiens. Der Grundstein des heutigen Kirchengebäudes wurde 1651 gelegt, 1670 wurde die Kirche geweiht und 1677 war ihre Innenausstattung vollendet. Im 18. Jahrhundert kam die Peregrinikapelle hinzu, die mit der Verehrung des Servitenheiligen Peregrinus Laziosi verbunden ist. Auch architekturgeschichtlich ist die Kirche bedeutend: Ihr ovaler Zentralraum entstand vor mehreren bekannten barocken Zentralbauten Wiens. Nach einer umfassenden Restaurierung, die 2022 abgeschlossen wurde, bleibt sie ein lebendiger geistlicher und kultureller Ort des Viertels."
+        },
+        {
+          "id": "fact_010",
+          "title": "Erinnerungsbunker im Arne-Karlsson-Park: ein Luftschutzraum als Mahnmal",
+          "text": "Unter dem Arne-Karlsson-Park ist ein Luftschutzbunker aus dem Zweiten Weltkrieg erhalten geblieben. Die Anlage wurde nach dem Krieg nicht vollständig beseitigt, sondern von der Bezirksvertretung und dem Bezirksmuseum Alsergrund als Erinnerung an das zivile Leben unter dem Nationalsozialismus und während der Luftangriffe bewahrt. Nach einer Sanierung wurde der Bunker 2010 wieder zugänglich gemacht; heute befindet sich darin die Gedenkausstellung „Durch die Dunkelheit und wieder zurück“. Alte technische Einrichtungen, Beschriftungen und enge Räume vermitteln einen Eindruck von den Bedingungen, unter denen Menschen Schutz suchten. Führungen finden nach Vereinbarung und außerhalb der Schulferien statt."
         }
       ]
     },
@@ -511,6 +617,16 @@
           "id": "fact_008",
           "title": "Spittelau: Hundertwasser turned a waste incinerator into a city landmark",
           "text": "The Spittelau waste-to-energy plant began operating in 1971 to supply district heating, including to the new General Hospital. After a major fire in May 1987, the technology was rebuilt and, between 1988 and 1992, the site was artistically redesigned to a concept by Friedensreich Hundertwasser. Its colourful façade, abundant greenery and golden sphere atop the chimney combine technical infrastructure with art and have made it one of Vienna’s recognisable landmarks. The plant still generates heat and electricity from municipal waste, and organised tours offer an insight into its operation."
+        },
+        {
+          "id": "fact_009",
+          "title": "Servite Church: an early Baroque church with the Peregrinus pilgrimage chapel",
+          "text": "The Servite Church in the former suburb of Rossau is one of Vienna’s notable early Baroque religious buildings. The foundation stone of the present church was laid in 1651; it was consecrated in 1670, and its interior decoration was completed in 1677. The Peregrinus Chapel, associated with the Servite saint Peregrinus Laziosi, was added in the 18th century. The church is also architecturally significant: its oval central space predates several better-known Baroque central-plan churches in Vienna. Following an extensive restoration completed in 2022, it remains an active spiritual and cultural centre for the neighbourhood."
+        },
+        {
+          "id": "fact_010",
+          "title": "Erinnerungsbunker in Arne-Karlsson-Park: a wartime shelter preserved as a memorial",
+          "text": "An air-raid shelter from the Second World War survives beneath Arne-Karlsson-Park. Rather than being entirely removed after the war, it was preserved by the district and the Alsergrund District Museum as a reminder of civilian life under Nazism and during wartime air raids. Following restoration, the bunker reopened in 2010 and now houses the memorial exhibition “Durch die Dunkelheit und wieder zurück”. Former technical equipment, inscriptions and confined spaces help visitors understand the conditions in which people sought protection. Guided visits are available by prior arrangement, except during school holidays."
         }
       ]
     },
@@ -556,6 +672,16 @@
           "id": "fact_008",
           "title": "Spittelau: Hundertwasser convirtió una incineradora en un emblema urbano",
           "text": "La planta de valorización energética de residuos de Spittelau comenzó a funcionar en 1971 para suministrar calefacción urbana, entre otros destinos, al nuevo Hospital General. Tras un gran incendio en mayo de 1987, se reconstruyó la tecnología y, entre 1988 y 1992, el recinto recibió un diseño artístico de Friedensreich Hundertwasser. La fachada colorida, la abundante vegetación y la esfera dorada de la chimenea combinan infraestructura técnica y arte, y han convertido la planta en uno de los símbolos reconocibles de Viena. Hoy sigue produciendo calor y electricidad a partir de residuos municipales y ofrece visitas guiadas."
+        },
+        {
+          "id": "fact_009",
+          "title": "Iglesia de los Servitas: templo barroco temprano con la capilla de peregrinación de Peregrino",
+          "text": "La iglesia de los Servitas, situada en el antiguo suburbio de Rossau, es uno de los edificios religiosos barrocos tempranos más destacados de Viena. La primera piedra del templo actual se colocó en 1651; fue consagrado en 1670 y su decoración interior quedó terminada en 1677. En el siglo XVIII se añadió la capilla de Peregrino, vinculada a la veneración del santo servita Peregrinus Laziosi. La iglesia también posee importancia arquitectónica: su espacio central ovalado precedió a otras conocidas iglesias barrocas de planta central de Viena. Tras una amplia restauración concluida en 2022, sigue siendo un lugar espiritual y cultural activo del barrio."
+        },
+        {
+          "id": "fact_010",
+          "title": "Búnker conmemorativo del parque Arne-Karlsson: refugio de guerra convertido en memorial",
+          "text": "Bajo el parque Arne-Karlsson se conserva un refugio antiaéreo de la Segunda Guerra Mundial. Tras la guerra no fue eliminado por completo: el distrito y el Museo del Distrito de Alsergrund lo preservaron como recuerdo de la vida civil bajo el nazismo y durante los bombardeos. Después de su restauración, el búnker volvió a abrir en 2010 y alberga la exposición conmemorativa «Durch die Dunkelheit und wieder zurück». Los antiguos equipos técnicos, las inscripciones y los espacios estrechos permiten comprender las condiciones en las que la población buscaba protección. Las visitas guiadas se realizan con cita previa y fuera de las vacaciones escolares."
         }
       ]
     },
@@ -601,6 +727,16 @@
           "id": "fact_008",
           "title": "Spittelau : Hundertwasser a transformé une usine d’incinération en emblème urbain",
           "text": "L’usine de valorisation énergétique des déchets de Spittelau a été mise en service en 1971 afin de fournir du chauffage urbain, notamment au nouvel hôpital général. Après un important incendie en mai 1987, les installations techniques ont été reconstruites et le site a reçu, entre 1988 et 1992, un habillage artistique conçu par Friedensreich Hundertwasser. Sa façade colorée, sa végétation abondante et la sphère dorée au sommet de la cheminée associent infrastructure technique et art et en ont fait un emblème reconnaissable de Vienne. L’usine produit toujours de la chaleur et de l’électricité à partir des déchets municipaux et propose des visites guidées."
+        },
+        {
+          "id": "fact_009",
+          "title": "Église des Servites : un édifice du premier baroque et la chapelle de pèlerinage de Pérégrin",
+          "text": "L’église des Servites, située dans l’ancien faubourg de Rossau, compte parmi les édifices religieux du premier baroque les plus remarquables de Vienne. La première pierre de l’église actuelle fut posée en 1651 ; elle fut consacrée en 1670 et son décor intérieur achevé en 1677. La chapelle de Pérégrin, liée au culte du saint servite Pérégrin Laziosi, fut ajoutée au XVIIIe siècle. L’église présente également un intérêt architectural : son espace central ovale précède plusieurs autres célèbres églises baroques à plan centré de Vienne. Après une vaste restauration achevée en 2022, elle demeure un lieu spirituel et culturel vivant du quartier."
+        },
+        {
+          "id": "fact_010",
+          "title": "Bunker mémoriel du parc Arne-Karlsson : un abri de guerre devenu lieu de mémoire",
+          "text": "Un abri antiaérien de la Seconde Guerre mondiale a été conservé sous le parc Arne-Karlsson. Après la guerre, il n’a pas été entièrement démoli : le district et le musée d’arrondissement de l’Alsergrund l’ont préservé en mémoire de la vie civile sous le nazisme et pendant les bombardements. Restauré, le bunker a rouvert en 2010 et accueille aujourd’hui l’exposition mémorielle « Durch die Dunkelheit und wieder zurück ». Les anciens équipements techniques, les inscriptions et les espaces exigus permettent de comprendre les conditions dans lesquelles les habitants cherchaient refuge. Des visites guidées sont possibles sur rendez-vous, hors vacances scolaires."
         }
       ]
     },
@@ -646,6 +782,16 @@
           "id": "fact_008",
           "title": "Spittelau: Hundertwasser trasformò un inceneritore in un simbolo della città",
           "text": "L’impianto di termovalorizzazione di Spittelau entrò in funzione nel 1971 per fornire teleriscaldamento, tra l’altro, al nuovo Ospedale Generale. Dopo un grave incendio nel maggio 1987, la tecnologia fu ricostruita e, tra il 1988 e il 1992, il complesso venne trasformato artisticamente su progetto di Friedensreich Hundertwasser. La facciata colorata, la ricca vegetazione e la sfera dorata sul camino uniscono infrastruttura tecnica e arte, facendo dell’impianto uno dei simboli riconoscibili di Vienna. Ancora oggi produce calore ed elettricità dai rifiuti urbani e organizza visite guidate."
+        },
+        {
+          "id": "fact_009",
+          "title": "Chiesa dei Serviti: edificio del primo barocco con la cappella di pellegrinaggio di Peregrino",
+          "text": "La chiesa dei Serviti, nell’antico sobborgo di Rossau, è uno dei più notevoli edifici religiosi del primo barocco a Vienna. La prima pietra dell’attuale chiesa fu posata nel 1651; la consacrazione avvenne nel 1670 e la decorazione interna fu completata nel 1677. Nel XVIII secolo fu aggiunta la cappella di Peregrino, legata al culto del santo servita Peregrino Laziosi. La chiesa ha anche un’importanza architettonica: il suo spazio centrale ovale precede altri noti edifici barocchi a pianta centrale di Vienna. Dopo un ampio restauro concluso nel 2022, rimane un vivace luogo spirituale e culturale del quartiere."
+        },
+        {
+          "id": "fact_010",
+          "title": "Bunker commemorativo nel parco Arne-Karlsson: un rifugio bellico trasformato in memoriale",
+          "text": "Sotto il parco Arne-Karlsson si conserva un rifugio antiaereo della Seconda guerra mondiale. Dopo il conflitto non fu completamente eliminato: il distretto e il Museo distrettuale dell’Alsergrund lo preservarono come testimonianza della vita civile sotto il nazismo e durante i bombardamenti. Dopo il restauro, il bunker è stato riaperto nel 2010 e ospita oggi la mostra commemorativa «Durch die Dunkelheit und wieder zurück». Le vecchie apparecchiature tecniche, le iscrizioni e gli spazi angusti aiutano a comprendere le condizioni in cui le persone cercavano riparo. Le visite guidate si svolgono su appuntamento, esclusi i periodi di vacanza scolastica."
         }
       ]
     },
@@ -691,6 +837,16 @@
           "id": "fact_008",
           "title": "Spittelau: Hundertwasser maakte van een afvalverbrandingsinstallatie een stadsicoon",
           "text": "De afvalenergiecentrale Spittelau werd in 1971 in gebruik genomen om onder meer het nieuwe Algemene Ziekenhuis van stadsverwarming te voorzien. Na een grote brand in mei 1987 werd de techniek herbouwd en kreeg het terrein tussen 1988 en 1992 een artistieke vormgeving naar een ontwerp van Friedensreich Hundertwasser. De kleurrijke gevel, het vele groen en de gouden bol op de schoorsteen verbinden technische infrastructuur met kunst en maakten de installatie tot een herkenbaar Weens stadsicoon. De centrale produceert nog altijd warmte en elektriciteit uit huishoudelijk afval en biedt rondleidingen aan."
+        },
+        {
+          "id": "fact_009",
+          "title": "Servietenkerk: vroegbarok kerkgebouw met de pelgrimskapel van Peregrinus",
+          "text": "De Servietenkerk in de voormalige voorstad Rossau behoort tot de opvallende vroegbarokke religieuze gebouwen van Wenen. De eerste steen van de huidige kerk werd gelegd in 1651; de kerk werd ingewijd in 1670 en de inrichting van het interieur was in 1677 voltooid. In de achttiende eeuw werd de Peregrinuskapel toegevoegd, verbonden met de verering van de Servietenheilige Peregrinus Laziosi. Ook architectuurhistorisch is de kerk bijzonder: de ovale centrale ruimte dateert van vóór verschillende bekendere barokke centraalbouwkerken in Wenen. Na een omvangrijke restauratie die in 2022 werd afgerond, blijft de kerk een levendige religieuze en culturele plek in de wijk."
+        },
+        {
+          "id": "fact_010",
+          "title": "Erinnerungsbunker in het Arne-Karlsson-Park: een oorlogsschuilplaats als gedenkplek",
+          "text": "Onder het Arne-Karlsson-Park is een schuilkelder uit de Tweede Wereldoorlog bewaard gebleven. Na de oorlog werd de installatie niet volledig verwijderd: het district en het Bezirksmuseum Alsergrund behielden haar als herinnering aan het burgerleven onder het nazisme en tijdens de luchtaanvallen. Na een restauratie werd de bunker in 2010 opnieuw toegankelijk; tegenwoordig is er de herdenkingstentoonstelling ‘Durch die Dunkelheit und wieder zurück’ gevestigd. Oude technische installaties, opschriften en krappe ruimtes geven een indruk van de omstandigheden waarin mensen bescherming zochten. Rondleidingen zijn op afspraak mogelijk, behalve tijdens schoolvakanties."
         }
       ]
     }
