@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_8170d858-6cec-424b-b584-bed7b012adb4",
+        "https://zmo-zahorie.sk/dubovce/",
+        "https://dubovce.sk/wp-content/uploads/dokumenty/uzemny-plan/01-Textova-cast-Dubovce-final.pdf"
       ],
       "location": null,
       "map_category": "historic_city"
@@ -35,10 +35,10 @@
       "category": "people",
       "priority": "A",
       "sources": [
-        "s4",
-        "s5",
-        "s6",
-        "s7"
+        "https://www.vincentky.sk/nasi-svati/blahoslaveni/jan-havlik/",
+        "https://www.abuba.sk/abuba/content/nov%C3%BDm-slovensk%C3%BDm-blahoslaven%C3%BDm-sa-stal-j%C3%A1n-havl%C3%ADk",
+        "https://www.vincentky.sk/wp-content/uploads/2024/08/37-rokov-Janka-Havlika-PDF.pdf",
+        "https://tkkbs.sk/view.php?cisloclanku=20240831002"
       ],
       "location": null,
       "map_category": "personality"
@@ -50,8 +50,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s8",
-        "s9"
+        "https://radosovce.fara.sk/?page_id=160",
+        "https://poi.oma.sk/w152466509"
       ],
       "location": {
         "name": "Kostel sv. Žofie, Vlčkovany",
@@ -70,8 +70,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s8",
-        "s10"
+        "https://radosovce.fara.sk/?page_id=160",
+        "https://dubovce.sk/wp-content/uploads/dokumenty/uzemny-plan/04-zavazna-cast.pdf"
       ],
       "location": null,
       "map_category": "religious_site"
@@ -83,8 +83,8 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s8",
-        "s11"
+        "https://radosovce.fara.sk/?page_id=160",
+        "https://www.enviroportal.sk/eia/dokument/291434?uid=62dd214e619770870eb54e9331af84cee16ded73"
       ],
       "location": null,
       "map_category": "local_culture"
@@ -96,9 +96,9 @@
       "category": "geography_and_context",
       "priority": "B",
       "sources": [
-        "s2",
-        "s3",
-        "s12"
+        "https://zmo-zahorie.sk/dubovce/",
+        "https://dubovce.sk/wp-content/uploads/dokumenty/uzemny-plan/01-Textova-cast-Dubovce-final.pdf",
+        "https://www.mindop.sk/uploads/SBPMR/Mestsk%C3%BD%20rozvoj/URBANITA/URBANITA%201-2%202014.pdf"
       ],
       "location": null,
       "map_category": "viewpoint_landscape"
@@ -121,73 +121,61 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Ústredný portál verejnej správy – Dubovce",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_8170d858-6cec-424b-b584-bed7b012adb4",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "ZMO Záhorie – Dubovce",
       "url": "https://zmo-zahorie.sk/dubovce/",
       "type": "regional"
     },
     {
-      "id": "s3",
       "title": "Územný plán obce Dubovce – textová časť",
       "url": "https://dubovce.sk/wp-content/uploads/dokumenty/uzemny-plan/01-Textova-cast-Dubovce-final.pdf",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Vincentky – Ján Havlík, životopis",
       "url": "https://www.vincentky.sk/nasi-svati/blahoslaveni/jan-havlik/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Bratislavská arcidiecéza – Novým slovenským blahoslaveným sa stal Ján Havlík",
       "url": "https://www.abuba.sk/abuba/content/nov%C3%BDm-slovensk%C3%BDm-blahoslaven%C3%BDm-sa-stal-j%C3%A1n-havl%C3%ADk",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Ján Havlík – Rodné Dubovce",
       "url": "https://www.vincentky.sk/wp-content/uploads/2024/08/37-rokov-Janka-Havlika-PDF.pdf",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "TK KBS – Blahorečenie Jána Havlíka",
       "url": "https://tkkbs.sk/view.php?cisloclanku=20240831002",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Farnosť Radošovce – Dubovce, kostoly sv. Antona a sv. Žofie",
       "url": "https://radosovce.fara.sk/?page_id=160",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "OMA – Kostol sv. Žofie, Vlčkovany",
       "url": "https://poi.oma.sk/w152466509",
       "type": "other"
     },
     {
-      "id": "s10",
       "title": "Obec Dubovce – Územný plán, záväzná časť",
       "url": "https://dubovce.sk/wp-content/uploads/dokumenty/uzemny-plan/04-zavazna-cast.pdf",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Enviroportál – Správa o hodnotení Územného plánu Dubovce",
       "url": "https://www.enviroportal.sk/eia/dokument/291434?uid=62dd214e619770870eb54e9331af84cee16ded73",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "URBANITA – Sila genia loci: Dubovce",
       "url": "https://www.mindop.sk/uploads/SBPMR/Mestsk%C3%BD%20rozvoj/URBANITA/URBANITA%201-2%202014.pdf",
       "type": "specialist"
