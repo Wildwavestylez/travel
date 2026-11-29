@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302, 40313, 40317, 40321 a 40322 doplněno osm nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech osm nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 13 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322), u 40302, 40313, 40317, 40321 a 40322 zůstává poznámka k neověřenému vstupnímu bodu pošty/výdejního místa; pokračovat 40323; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302, 40313, 40317, 40321, 40322 a 40323 doplněno devět nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech devět nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 14 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323), u 40302, 40313, 40317, 40321, 40322 a 40323 zůstává poznámka k neověřenému vstupnímu bodu pošty/výdejního místa; pokračovat 40327; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -132,7 +132,7 @@ Ověřena aktuální `sequence.json` z main:
 
 ## 11. Auditní stav k checkpointu
 
-**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 120 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
+**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 121 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
 
 ## 12. Dokončení všech původních null poloh podle geografické hierarchie
 
@@ -367,7 +367,7 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
 - PSČ 40313 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
-**Další PSČ:** 40323.
+**Další PSČ:** 40327.
 
 
 ## 24. Detailní kontrola překladů — 40317
@@ -849,7 +849,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 
 **Výsledek PSČ 40301:** zdrojová kontrola uzavřena PASS bez věcných oprav. Záznam zůstává validated / data_version=1.
 
-**Další PSČ pro věcnou kontrolu zdrojů:** 40323.
+**Další PSČ pro věcnou kontrolu zdrojů:** 40327.
 
 
 ## 46. Dodatečný tematický průzkum a doplnění — 40001 (2026-11-29)
@@ -988,3 +988,29 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - Read-back: 40322 má nyní 5 faktů a 5 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků.
 - Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
 - **Nový součet rozsahu:** 24 PSČ / 120 faktů. Pokračovat věcnou kontrolou zdrojů u 40323.
+
+
+## 52. Věcná kontrola zdrojů a tematické doplnění — 40323 (2026-11-29)
+
+**Stav:** faktový audit 40323 — PASS WITH NOTE. Původní čtyři faktové řady byly ověřeny; doplněn pátý fakt o Starém zámku a dětství Žofie Chotkové.
+
+### Ověření existujících faktů
+1. **fact_001 — Nový zámek Velké Březno a anglický park:** potvrzena stavební historie let 1842–1845, vazba na rod Chotků, park a osobnost Žofie Chotkové. Zdroje státního zámku a NPÚ podporují hlavní tvrzení.
+2. **fact_002 — pivovar Březňák a Victor Cibich:** ověřena starší pivovarnická tradice doložená roku 1606, vznik moderního pivovaru v 18. století, Cibichovo působení a registrace jeho portrétu na etiketě roku 1906. Příběh o třiceti pivech týdně zůstává výslovně označen jako tradované vyprávění. Adresa pivovaru Pivovarská 116 byla ověřena proti oficiálnímu RSO/ČSÚ a patří do PSČ 40323; jeden turistický portál uvádí chybně 40322, proto nebyl použit jako autorita pro PSČ.
+3. **fact_003 — železniční stanice a muzejní trať do Zubrnic:** ponechána historická železniční vazba a muzejní provoz; bez zjištěné zásadní věcné chyby.
+4. **fact_004 — zaniklá kaple Nejsvětějšího Srdce Páně:** ověřena výstavba v letech 1892–1893 a demolice roku 1966. Text správně odlišuje zaniklou kapli od dochovaného Nového zámku a parku.
+
+### Nový fakt
+5. **fact_005 — Starý zámek Velké Březno:** nový fakt priority B, category history, map_category historical_monument. Doplněna starší vrstva šlechtického sídla: první písemná zmínka o obci 1167, barokní přestavba Harrachy ve 30. letech 18. století, převzetí panství Karlem Chotkem roku 1841 a role Starého zámku před výstavbou Nového zámku. Významná osobnost Žofie Chotková zde vyrůstala; dnes budova slouží jako domov seniorů a není běžně přístupná. Jde o samostatnou kulturní památku, nikoli o druhé označení Nového zámku. Všech 7 jazykových verzí ověřeno read-backem.
+   - NPÚ ISAD: https://isad.npu.cz/stredoveke-a-novoveke-jadro-obce-velke-brezno-617
+   - NPÚ Památkový katalog: https://pamatkovykatalog.cz/zamek-12192030
+   - Státní zámek Velké Březno: https://www.zamek-velkebrezno.cz/cs/o-zamku/historie/ze-zivota-na-zamku
+   - Obec Velké Březno: https://www.velke-brezno.cz/pro-navstevniky/fotogalerie/historicke-fotografie/centrum-obce-139cs.html?lang=cs&mapa-webu=1
+
+### Kontrola hranic a správních údajů
+- Valtířovský kostel sv. Václava a hrobka Chotků nebyly přidány: leží v části Valtířov, která podle geografické autority nepatří do PSČ 40323.
+- Historická povodeň z roku 1926 byla zaznamenána jako lokální událost, ale v tomto průchodu nebyla vyhodnocena jako samostatný fakt priority B; může být případně doplněna v dalším tematickém rozšíření.
+- Správní údaje zůstaly city Velké Březno, district null, county Ústí nad Labem, state Ústecký kraj. Oficiální poštovní detail uvádí Poštu/Balíkovnu 40323 na Děčínské 136; `access_point_verified` zůstává false, protože přesný vstupní bod nebyl nezávisle potvrzen.
+- Read-back: 40323 má nyní 5 faktů a 5 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků.
+- Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
+- **Nový součet rozsahu:** 24 PSČ / 121 faktů. Pokračovat věcnou kontrolou zdrojů u 40327.
