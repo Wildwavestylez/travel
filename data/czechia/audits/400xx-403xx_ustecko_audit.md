@@ -35,7 +35,7 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 - 24/24 bez zjištěného rozdílu mezi facts a translations.cs.
 - 24/24 bez českého master textu kratšího než 350 znaků.
 - 24/24 bez chybějícího map_category nebo prázdného seznamu zdrojů v kontrolovaném faktovém screeningu.
-- 18 faktů má location chybějící nebo null; nutno projít podle pravidla G promptu a pokusit se doplnit pouze tam, kde lze polohu obhájit. Přesný seznam: 40327/fact_003; 40332/fact_005–006; 40334/fact_001–004; 40335/fact_003–005; 40336/fact_002, fact_005; 40337/fact_002, fact_005; 40338/fact_002; 40339/fact_001–002; 40340/fact_001.
+- Po geografickém průzkumu bylo doplněno 12 původně chybějících poloh. Zbývá 6 záměrně null poloh, kde není doloženo přesné místo nebo jde o liniový/plošný příběh: 40335/fact_003 (historická solná stezka a celnice bez spolehlivého bodu), 40335/fact_005 (Kozí dráha jako liniová železniční trasa bez jednoho reprezentativního bodu), 40336/fact_005 (zaniklý Schönstein bez spolehlivých souřadnic konkrétního areálu), 40338/fact_002 (elektroporcelánka v dolní Telnici, přesná poloha továrního areálu nedoložena), 40339/fact_001 (bitva 1126 — muzeum výslovně uvádí, že přesné místo střetu není známo), 40340/fact_001 (pobyt Fridricha Velikého v Božtěšicích — konkrétní dům není doložen).
 - Zatím nebyl proveden úplný sémantický audit překladů de/en/es/fr/it/nl ani úplná kontrola mapových bodů.
 
 ## 4. Turistická úplnost — tematický průzkum
@@ -93,3 +93,29 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 - Stále neuzavřena individuální kontrola PSČ / sídel obsluhujících pošt a správních údajů z autoritativních zdrojů pro všech 24 záznamů.
 - Stále neuzavřena rychlá kontrola duplicit napříč celým blokem a poslední věcná kontrola významných faktů.
 - **Výsledek bloku zatím: FIX REQUIRED / IN PROGRESS.** Žádná publikace, změna verze/statusu, záloha ani Neon import nebyly provedeny.
+
+## 8. Geografické opravy a read-back
+
+Doplněno 12 původně null poloh, vždy s odpovídajícím typem přes schema.json, zdrojem a úrovní přesnosti:
+- 40327/fact_003 — Babiny I, area_representative.
+- 40332/fact_005 — historické jádro Povrlů, area_representative; fact_006 — bývalá papírna v Neštědicích, exact.
+- 40334/fact_001 — historické jádro Velkého Chvojna, area_representative; fact_002 — místo zaniklého kostela sv. Martina, exact; fact_003 — náves a přibližná poloha kaple sv. Antonína, area_representative; fact_004 — historické jádro a oblast požáru 1842, area_representative.
+- 40335/fact_004 — historické/průmyslové jádro Libouchce, area_representative.
+- 40336/fact_002 — historické centrum Tisé, area_representative.
+- 40337/fact_002 — Rybný potok u mostu v Krásném Lese, approximate; fact_005 — historické jádro Krásného Lesa u kostela, area_representative.
+- 40338/fact_004 — Stará pošta ve Varvažově 114, exact GPS.
+- 40339/fact_002 — návrší Na Běhání u Hrbovic, approximate (původní poloha památníku).
+
+Po opravách cílený read-back 9 dotčených PSČ: všechna doplněná location pole jsou validní, všechny odkazy ve fact.sources se nacházejí v root sources a všechny nové typy/accuracy odpovídají schema.json. Zbývá 6 výše uvedených null poloh; jejich null stav je zatím odůvodněný a nesmí být nahrazen odhadem bez důkazu.
+
+## 9. Další strukturální nález a opravy
+
+Při přímém porovnání s enum `$defs.fact_location.properties.type` v `schema.json` bylo nalezeno 6 nepovolených typů a opraveno:
+- 40011/fact_003: `valley` → `natural_feature`
+- 40317/fact_003: `beach` → `natural_feature`
+- 40321/fact_002: `valley` → `natural_feature`
+- 40336/fact_004: `legend_site` → `rock_formation`
+- 40338/fact_004: `historic_post_station` → `building`
+- 40339/fact_003: `war_memorial` → `memorial`
+
+Po read-backu všech šesti dotčených PSČ je počet neplatných location.type hodnot 0; u všech 24 PSČ je počet neplatných location.accuracy hodnot 0.
