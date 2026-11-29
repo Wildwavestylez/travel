@@ -18,9 +18,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.vadovce.sk/pamiatky/",
+        "https://www.vadovce.sk/article-item-sk/fenix-kulturna-pamiatka-roka-2023/",
+        "https://mapcarta.com/W73741281"
       ],
       "map_category": "religious_site",
       "location": {
@@ -40,9 +40,9 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s4",
-        "s5",
-        "s6"
+        "https://www.kostolne.sk/zakladne-informacie.html",
+        "https://www.kostolne.ecav.sk/kontakt",
+        "https://kopaniciarskyregion.sk/wp-content/uploads/Turisticky%CC%81-sprievodca.pdf"
       ],
       "map_category": "religious_site",
       "location": {
@@ -62,8 +62,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s7",
-        "s8"
+        "https://www.vadovce.sk/muzeum-obce/",
+        "https://www.vadovce.sk/resources/File/vyrocna-sprava-obce-vadovce-za-rok-2022.pdf"
       ],
       "map_category": "museum",
       "location": null
@@ -75,7 +75,7 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s4"
+        "https://www.kostolne.sk/zakladne-informacie.html"
       ],
       "map_category": "museum",
       "location": null
@@ -87,9 +87,9 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s9",
-        "s10",
-        "s11"
+        "https://www.vadovce.sk/resources/File/vyrocna-sprava-obce-rok-2019-t-iuz-vadovce-na-www-audit.pdf",
+        "https://slovacivraf.sk/pozemny-personal/",
+        "https://www.rafaci.cz/?pismeno=p&sekce1=cs_letci&sekce2=letci_raf"
       ],
       "map_category": "personality",
       "location": null
@@ -101,8 +101,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s12",
-        "s13"
+        "https://region.nmnv.sk/o_vadovce.html",
+        "https://mapcarta.com/N637319523"
       ],
       "map_category": "technical_heritage",
       "location": {
@@ -122,8 +122,8 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s4",
-        "s5"
+        "https://www.kostolne.sk/zakladne-informacie.html",
+        "https://www.kostolne.ecav.sk/kontakt"
       ],
       "map_category": "historic_city",
       "location": {
@@ -154,109 +154,91 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Pamiatky – obec Vaďovce",
       "url": "https://www.vadovce.sk/pamiatky/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Fénix – Kultúrna pamiatka roka 2023, obec Vaďovce",
       "url": "https://www.vadovce.sk/article-item-sk/fenix-kulturna-pamiatka-roka-2023/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Kostol sv. Michala Archanjela – poloha a identifikace",
       "url": "https://mapcarta.com/W73741281",
       "type": "regional"
     },
     {
-      "id": "s4",
       "title": "Základné informácie – obec Kostolné",
       "url": "https://www.kostolne.sk/zakladne-informacie.html",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Cirkevný zbor ECAV Kostolné – kontaktné údaje",
       "url": "https://www.kostolne.ecav.sk/kontakt",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Turistický sprievodca Kopaničiarsky región – Evanjelický kostol v Kostolnom",
       "url": "https://kopaniciarskyregion.sk/wp-content/uploads/Turisticky%CC%81-sprievodca.pdf",
       "type": "regional"
     },
     {
-      "id": "s7",
       "title": "Múzeum obce Vaďovce",
       "url": "https://www.vadovce.sk/muzeum-obce/",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Individuálna výročná správa obce Vaďovce za rok 2022",
       "url": "https://www.vadovce.sk/resources/File/vyrocna-sprava-obce-vadovce-za-rok-2022.pdf",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Individuálna výročná správa obce Vaďovce za rok 2019",
       "url": "https://www.vadovce.sk/resources/File/vyrocna-sprava-obce-rok-2019-t-iuz-vadovce-na-www-audit.pdf",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Pozemný personál – Slováci v RAF 1939–1945",
       "url": "https://slovacivraf.sk/pozemny-personal/",
       "type": "specialist"
     },
     {
-      "id": "s11",
       "title": "Adam Pilát – záznam letce československé RAF",
       "url": "https://www.rafaci.cz/?pismeno=p&sekce1=cs_letci&sekce2=letci_raf",
       "type": "specialist"
     },
     {
-      "id": "s12",
       "title": "Vaďovce – Región Nové Mesto nad Váhom",
       "url": "https://region.nmnv.sk/o_vadovce.html",
       "type": "regional"
     },
     {
-      "id": "s13",
       "title": "Železničná stanica Vaďovce – poloha",
       "url": "https://mapcarta.com/N637319523",
       "type": "regional"
     },
     {
-      "id": "s14",
       "title": "Informácie o obci Kostolné – Ústredný portál verejnej správy",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_fce5ae03-08ab-4ee8-bf6e-8dae92fb1162",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "Vaďovce – Program hospodárskeho a sociálneho rozvoja 2024–2030",
       "url": "https://www.vadovce.sk/resources/File/phsr-vadovce-2024-2030-s-vyhladom-do-roku-2040.pdf",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Kostolné – poloha obce a orientačný bod",
       "url": "https://mapcarta.com/18464394",
       "type": "regional"
     },
     {
-      "id": "s17",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "Slovenská pošta v Kostolnom – obecný web",
       "url": "https://www.kostolne.sk/slovenska-posta.html",
       "type": "official"
