@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.drietoma.sk/obec/historia/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_c87e9e7e-5e25-4f56-b9b2-2c49c09f4f04",
+        "https://www.drietoma.sk/obec/zakladne-informacie/"
       ],
       "map_category": "historic_city",
       "location": null
@@ -35,9 +35,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s4",
-        "s5",
-        "s6"
+        "https://www.drietoma.sk/obec/pamiatky/",
+        "https://www.pamiatkynaslovensku.sk/drietoma-kastiel-borcickych",
+        "https://www.pamiatkynaslovensku.sk/drietoma-kastiel-chorinskych"
       ],
       "map_category": "architecture",
       "location": null
@@ -49,8 +49,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s7",
-        "s8"
+        "https://www.pamiatkynaslovensku.sk/drietoma-kostol-sv-katariny-alexandrijskej",
+        "https://farnostdrietoma.sk/historia-farnosti/"
       ],
       "map_category": "religious_site",
       "location": {
@@ -70,8 +70,8 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s9",
-        "s10"
+        "https://chkobielekarpaty.sopsr.sk/prirodne-pamiatky/drietomske-bradlo/",
+        "https://drietomske-bradlo.oma.sk/"
       ],
       "map_category": "nature",
       "location": {
@@ -91,9 +91,9 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s11",
-        "s12",
-        "s13"
+        "https://chkobielekarpaty.sopsr.sk/prirodne-pamiatky/drietomica/",
+        "https://chkobielekarpaty.sopsr.sk/maloplosne-chranene-uzemia/pr-jachtar/",
+        "https://www.drietoma.sk/obec/prirodne-pomery/"
       ],
       "map_category": "nature",
       "location": null
@@ -105,8 +105,8 @@
       "category": "tourism_and_surroundings",
       "priority": "B",
       "sources": [
-        "s14",
-        "s15"
+        "https://www.drietoma.sk/turistika/machnac/",
+        "https://machnac.oma.sk/"
       ],
       "map_category": "viewpoint_landscape",
       "location": {
@@ -126,8 +126,8 @@
       "category": "people",
       "priority": "A",
       "sources": [
-        "s16",
-        "s17"
+        "https://www.geology.sk/wp-content/uploads/2019/10/MS_4_2011_12_Geovestnik_str_480_498.pdf",
+        "https://www.banskastiavnica.sk/wp-content/uploads/2022/04/01-2013-sn01web.pdf"
       ],
       "map_category": "personality",
       "location": null
@@ -139,8 +139,8 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s1",
-        "s18"
+        "https://www.drietoma.sk/obec/historia/",
+        "https://www.drietoma.sk/obec/historia/"
       ],
       "map_category": "local_culture",
       "location": null
@@ -163,121 +163,101 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Drietoma – História obce",
       "url": "https://www.drietoma.sk/obec/historia/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Ústredný portál verejnej správy – Informácie o obci Drietoma",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_c87e9e7e-5e25-4f56-b9b2-2c49c09f4f04",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Drietoma – Základné informácie a história osídlenia",
       "url": "https://www.drietoma.sk/obec/zakladne-informacie/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Drietoma – Pamiatky a pamätihodnosti",
       "url": "https://www.drietoma.sk/obec/pamiatky/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Pamiatky na Slovensku – Kaštieľ Borčických v Drietome",
       "url": "https://www.pamiatkynaslovensku.sk/drietoma-kastiel-borcickych",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Pamiatky na Slovensku – Kaštieľ Chorinských v Drietome",
       "url": "https://www.pamiatkynaslovensku.sk/drietoma-kastiel-chorinskych",
       "type": "specialist"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Kostol sv. Kataríny Alexandrijskej v Drietome",
       "url": "https://www.pamiatkynaslovensku.sk/drietoma-kostol-sv-katariny-alexandrijskej",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Farnosť Drietoma – História farnosti",
       "url": "https://farnostdrietoma.sk/historia-farnosti/",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Správa CHKO Biele Karpaty – Prírodná pamiatka Drietomské bradlo",
       "url": "https://chkobielekarpaty.sopsr.sk/prirodne-pamiatky/drietomske-bradlo/",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "OpenStreetMap / OMA – Drietomské bradlo, geolocation",
       "url": "https://drietomske-bradlo.oma.sk/",
       "type": "specialist"
     },
     {
-      "id": "s11",
       "title": "Správa CHKO Biele Karpaty – Prírodná pamiatka Drietomica",
       "url": "https://chkobielekarpaty.sopsr.sk/prirodne-pamiatky/drietomica/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Správa CHKO Biele Karpaty – Prírodná rezervácia Jachtár",
       "url": "https://chkobielekarpaty.sopsr.sk/maloplosne-chranene-uzemia/pr-jachtar/",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Obec Drietoma – Prírodné pomery a chránené územia",
       "url": "https://www.drietoma.sk/obec/prirodne-pomery/",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Obec Drietoma – Machnáč a turistické trasy",
       "url": "https://www.drietoma.sk/turistika/machnac/",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "OpenStreetMap / OMA – Vrchol Machnáč, location",
       "url": "https://machnac.oma.sk/",
       "type": "specialist"
     },
     {
-      "id": "s16",
       "title": "Štátny geologický ústav Dionýza Štúra – Ján Pettko (1812–1890)",
       "url": "https://www.geology.sk/wp-content/uploads/2019/10/MS_4_2011_12_Geovestnik_str_480_498.pdf",
       "type": "specialist"
     },
     {
-      "id": "s17",
       "title": "Mesto Banská Štiavnica – Ján Pettko, životopis a akademické pôsobenie",
       "url": "https://www.banskastiavnica.sk/wp-content/uploads/2022/04/01-2013-sn01web.pdf",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "Obec Drietoma – Druhá svetová vojna a oslobodenie obce",
       "url": "https://www.drietoma.sk/obec/historia/",
       "type": "official"
     },
     {
-      "id": "s19",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s20",
       "title": "Obec Drietoma – Kontakty, PSČ 913 03",
       "url": "https://www.drietoma.sk/kontakt/",
       "type": "official"
