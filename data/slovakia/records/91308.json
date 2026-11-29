@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.novabosaca.sk/obec/o-obci/",
+        "https://ttkraj.sk/nova-bosaca-kopanice-biele-karpaty-2025/",
+        "https://www.novabosaca.sk/modules/file_storage/download.php?file=262c4f9d%7C1275&inline=1"
       ],
       "map_category": "historic_city",
       "location": null
@@ -35,8 +35,8 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s1",
-        "s2"
+        "https://www.novabosaca.sk/obec/o-obci/",
+        "https://ttkraj.sk/nova-bosaca-kopanice-biele-karpaty-2025/"
       ],
       "map_category": "religious_site",
       "location": null
@@ -48,9 +48,9 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s1",
-        "s5",
-        "s6"
+        "https://www.novabosaca.sk/obec/o-obci/",
+        "https://kopanice.sk/obce/nova-bosaca/",
+        "https://odborict.upol.cz/NAETINEM/documents/articles/umb/OU_article01_Urbancova_zenske_priezvisko_271-283.pdf"
       ],
       "map_category": "religious_site",
       "location": null
@@ -62,8 +62,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s7"
+        "https://www.novabosaca.sk/obec/o-obci/",
+        "https://www.vets.cz/vpm/mista/obec/6165-nova-bosaca/"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -83,9 +83,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s7",
-        "s9",
-        "s10"
+        "https://www.vets.cz/vpm/mista/obec/6165-nova-bosaca/",
+        "https://www.leteckabadatelna.cz/havarie-a-sestrely/detail/1019/",
+        "https://zsunesco.cz/novinka/david-machala-z-8-b-uctil-pamatku-americkych-letcu-kteri-zahynuli-v-leteckem-souboji-u-obci-vyskovec-a-nova-bosaca"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -105,9 +105,9 @@
       "category": "tourism_and_surroundings",
       "priority": "A",
       "sources": [
-        "s1",
-        "s11",
-        "s12"
+        "https://www.novabosaca.sk/obec/o-obci/",
+        "https://www.hladamchatu.sk/sk-sk/kam-na-vylet/vrchy/velky-lopenik",
+        "https://www.krizom-krazom.online/rozhladna-velky-lopenik/"
       ],
       "map_category": "viewpoint_landscape",
       "location": {
@@ -127,9 +127,9 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s1",
-        "s13",
-        "s14"
+        "https://www.novabosaca.sk/obec/o-obci/",
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
+        "https://natura2000.sopsr.sk/wp-content/uploads/2025/04/Holubyho_kopanice.pdf"
       ],
       "map_category": "nature",
       "location": null
@@ -141,9 +141,9 @@
       "category": "nature_and_landscape",
       "priority": "B",
       "sources": [
-        "s1",
-        "s2",
-        "s5"
+        "https://www.novabosaca.sk/obec/o-obci/",
+        "https://ttkraj.sk/nova-bosaca-kopanice-biele-karpaty-2025/",
+        "https://kopanice.sk/obce/nova-bosaca/"
       ],
       "map_category": "nature",
       "location": null
@@ -151,85 +151,71 @@
   ],
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Nová Bošáca – O obci",
       "url": "https://www.novabosaca.sk/obec/o-obci/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Trnavský kraj – Kopaničiarske dedičstvo: Nová Bošáca vznikla z 23 roztrúsených osád",
       "url": "https://ttkraj.sk/nova-bosaca-kopanice-biele-karpaty-2025/",
       "type": "regional"
     },
     {
-      "id": "s3",
       "title": "Konsolidovaná výročná správa obce Nová Bošáca – história a pamiatky",
       "url": "https://www.novabosaca.sk/modules/file_storage/download.php?file=262c4f9d%7C1275&inline=1",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Kopanice.sk – Nová Bošáca",
       "url": "https://kopanice.sk/obce/nova-bosaca/",
       "type": "regional"
     },
     {
-      "id": "s6",
       "title": "Studia Academica Slovaca 51/2022 – etnografický výskum Nová Bošáca",
       "url": "https://odborict.upol.cz/NAETINEM/documents/articles/umb/OU_article01_Urbancova_zenske_priezvisko_271-283.pdf",
       "type": "university"
     },
     {
-      "id": "s7",
       "title": "Spolek pro vojenská pietní místa – Nová Bošáca",
       "url": "https://www.vets.cz/vpm/mista/obec/6165-nova-bosaca/",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Letecká badatelna – B-17G 42-31473 My Baby",
       "url": "https://www.leteckabadatelna.cz/havarie-a-sestrely/detail/1019/",
       "type": "specialist"
     },
     {
-      "id": "s10",
       "title": "ZŠ UNESCO – spomienka na amerických letcov nad Bielymi Karpatmi",
       "url": "https://zsunesco.cz/novinka/david-machala-z-8-b-uctil-pamatku-americkych-letcu-kteri-zahynuli-v-leteckem-souboji-u-obci-vyskovec-a-nova-bosaca",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Hľadám chatu – Veľký Lopeník",
       "url": "https://www.hladamchatu.sk/sk-sk/kam-na-vylet/vrchy/velky-lopenik",
       "type": "specialist"
     },
     {
-      "id": "s12",
       "title": "Krížom-krážom Slovenskom – Rozhľadňa Veľký Lopeník",
       "url": "https://www.krizom-krazom.online/rozhladna-velky-lopenik/",
       "type": "specialist"
     },
     {
-      "id": "s13",
       "title": "ŠOP SR – CHKO Biele Karpaty: Maloplošné chránené územia",
       "url": "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Natura 2000 – Holubyho kopanice",
       "url": "https://natura2000.sopsr.sk/wp-content/uploads/2025/04/Holubyho_kopanice.pdf",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Slovenská pošta – vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "AllSlovakia – PSČ 91308 Nová Bošáca",
       "url": "https://allslovakia.info/psc/91308",
       "type": "other"
