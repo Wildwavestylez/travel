@@ -13,7 +13,7 @@
 
 `40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331, 40332, 40334, 40335, 40336, 40337, 40338, 40339, 40340`
 
-24/24 cílových řádků nalezeno v české tabulce. Aktuální inventář po doplnění významných faktů: 112 faktů celkem; všechny záznamy mají `data_version=1`, `status=validated`; všech 24 má jazykové klíče cs/de/en/es/fr/it/nl. Všech 24 má vyplněné `content.county` a `content.state`. Všech 24 má vyplněné `content.city`; `district=null` je u záznamů, kde nebyla zjištěna relevantní část obce.
+24/24 cílových řádků nalezeno v české tabulce. Aktuální inventář po doplnění významných faktů: 116 faktů celkem; všechny záznamy mají `data_version=1`, `status=validated`; všech 24 má jazykové klíče cs/de/en/es/fr/it/nl. Všech 24 má vyplněné `content.county` a `content.state`. Všech 24 má vyplněné `content.city`; `district=null` je u záznamů, kde nebyla zjištěna relevantní část obce.
 
 ## 2. Závazné podklady a reference
 
@@ -29,13 +29,13 @@
 Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná lokální kontrola souhrnných polí.
 
 - 24/24 záznamů nalezeno.
-- 112 faktů.
+- 116 faktů.
 - 24/24 má 7 jazykových klíčů.
 - 24/24 má vyplněné county a state v JSON content.
 - 24/24 bez zjištěného rozdílu mezi facts a translations.cs.
 - 24/24 bez českého master textu kratšího než 350 znaků.
 - 24/24 bez chybějícího map_category nebo prázdného seznamu zdrojů v kontrolovaném faktovém screeningu.
-- Všech 18 původně chybějících/null poloh bylo po opětovném prostudování geografické hierarchie v prompt_rework.md doplněno konkrétním objektem nebo veřejným orientačním bodem s odpovídající přesností; cílený read-back potvrdil 0 zbývajících null poloh. Podrobnosti v oddílech 8 a 12.
+- Všech 18 původně chybějících/null poloh bylo po opětovném prostudování geografické hierarchie v prompt_rework.md doplněno konkrétním objektem nebo veřejným orientačním bodem s odpovídající přesností; cílený read-back potvrdil 0 zbývajících null poloh z původních 18; nově přidaný fact_006 v 40302 má záměrně location=null, protože pro celé údolí není doložen přesný reprezentativní bod. Podrobnosti v oddílech 8 a 12.
 - Sémantická a stylistická kontrola překladů de/en/es/fr/it/nl probíhá; první prokazatelné vady byly opraveny a cíleně ověřeny. Úplná kontrola všech textů a věcná kontrola zdrojů zůstávají otevřené.
 
 ## 4. Turistická úplnost — tematický průzkum
@@ -43,6 +43,7 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 ### Již pokryto v existujících záznamech
 - 40001: středověké a průmyslové dějiny Ústí, Spolchemie, kostely, Městské lázně, Severočeské divadlo, Větruše, podzemní kryt, Vaňovský vodopád, Vrkoč; po dodatečném průzkumu také ústecká defenestrace 1617, Mariánský most a Mariánská skála.
 - 40002: Zubrnický skanzen, Zubrnická železnice, Stadice/Přemysl Oráč, Dubický kostel sv. Barbory.
+- 40302: kostel a hrázděná zvonice v Církvicích, přívoz Církvice–Dolní Zálezly, kaple sv. Vincence v Sebuzíně, Krkavčí skála, památník Ludwigu Richterovi a Rytina soutěska.
 - 40003: hrad Střekov, Masarykovo zdymadlo, parní vodárna, Benešův most, Schichtovy závody.
 - 40004: zámek Trmice a průmyslová historie.
 - 40007: zámek Krásné Březno, kostel sv. Floriána, Lumpepark/ZOO a průmyslová historie.
@@ -88,7 +89,7 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 ## 7. Otevřený stav
 
 - Sémantický a stylistický audit překladů de/en/es/fr/it/nl je rozpracován; první opravy jsou zapsány a read-backem ověřeny (oddíl 13).
-- Geografické doplnění všech 18 původně chybějících/null poloh je dokončeno; 0 null zbývá.
+- Geografické doplnění všech 18 původně chybějících/null poloh je dokončeno; jediná současná null poloha je záměrná u nového fact_006 (Rytina soutěska), protože přesný reprezentativní bod není doložen.
 - Individuální kontrola obsluhujících pošt a správních údajů z autoritativních zdrojů pro všech 24 záznamů zůstává otevřená.
 - Zbývá úplná kontrola duplicit napříč celým blokem a věcná kontrola zdrojů.
 - **Výsledek bloku zatím: FIX REQUIRED / IN PROGRESS.** Žádná publikace, změna verze/statusu, záloha ani Neon import nebyly provedeny.
@@ -131,7 +132,7 @@ Ověřena aktuální `sequence.json` z main:
 
 ## 11. Auditní stav k checkpointu
 
-**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 112 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; 0 null zbývá. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
+**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 116 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
 
 ## 12. Dokončení všech původních null poloh podle geografické hierarchie
 
@@ -176,7 +177,7 @@ Tím je geografická výjimka G uzavřena. Neprováděla se žádná změna již
 - Cílený read-back po opravách potvrzen pro 40002, 40322, 40332, 40336, 40337, 40338, 40339, 40340 a 40323.
 - Všech 24 PSČ bylo zahrnuto do prvního průchodu; úplná věta-po-větě kontrola každého faktu a všech šesti překladů ještě není uzavřena.
 - Samostatně byly věta po větě prověřeny i nově přidané faktové řady 40007/fact_005 (události 31. 7. 1945) a 40338/fact_007 (bitva u Varvažova); všech šest překladů u obou řad zachovává hlavní fakta, chronologii a rozlišení událostí. Opravy nebyly potřeba.
-- Následný technický read-back po překladových opravách potvrdil: 24/24 řádků, 112 faktů, 0 chybných statusů/verzí, 0 chybějících jazykových klíčů, 0 rozdílů v počtech jazykových faktů, 0 prázdných cizojazyčných title/text položek a 0 null poloh.
+- Následný technický read-back po překladových opravách potvrdil: 24/24 řádků a 112 faktů v původním checkpointu před obsahovými doplněními; 0 chybných statusů/verzí, 0 chybějících jazykových klíčů, 0 rozdílů v počtech jazykových faktů, 0 prázdných cizojazyčných title/text položek a 0 null poloh v tehdejším stavu.
 - Dřívější pomocný screening poměru délky českého textu a překladů není kritériem auditu a nesmí být používán k hodnocení překladů. Podle závazné sekce E2 se kontroluje výhradně délka českého master textu v znacích (hranice 350); délka cizojazyčných textů se jako chyba neposuzuje. Tento bod nahrazuje dřívější neplatné porovnávání délek.
 
 ### Omezení a další kroky
@@ -654,10 +655,10 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - 0 chybějících nebo prázdných cizojazyčných title/text položek.
 - 0 nesouladů ID mezi českými fakty a jejich překlady.
 - 0 českých master textů kratších než 350 znaků podle pravidla E2.
-- 0 null poloh.
+- 1 záměrná null poloha (Rytina soutěska, fact_006).
 - 0 chybných statusů/verzí; všechny záznamy zůstávají ve stavu validated, data_version=1.
 
-**Závěr:** detailní sémantická a stylistická kontrola překladů E2 je dokončena pro všech 24 PSČ a 112 faktů. To není finální PASS celého auditu: nadále zbývá věcná kontrola opory zdrojů u jednotlivých tvrzení, kontrola oficiálních poštovních/správních údajů a závěrečná kontrola duplicit a tematického pokrytí. Publikace, záloha ani změna statusu nebyly provedeny.
+**Závěr:** detailní sémantická a stylistická kontrola překladů E2 je dokončena pro všech 24 PSČ a 112 původních faktů; čtyři nově doplněné fakty v 40001 a 40302 mají všech 7 jazykových verzí a cílený read-back. To není finální PASS celého auditu: nadále zbývá věcná kontrola opory zdrojů u jednotlivých tvrzení, kontrola oficiálních poštovních/správních údajů a závěrečná kontrola duplicit a tematického pokrytí. Publikace, záloha ani změna statusu nebyly provedeny.
 
 **Další krok:** zahájit věcnou kontrolu zdrojů od PSČ 40001, poté pokračovat v pořadí inventáře. Nepublikovat ani neměnit status/data_version bez uzavření všech auditních bran a výslovného pokynu uživatele.
 
