@@ -18,8 +18,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s2",
-        "s17"
+        "https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/zaujimavosti/Alzbeta%20Bathoryova.pdf",
+        "https://slovenskepovesti.eu/cachtice-zelezna-panna-alzbety-batoriovej/"
       ],
       "map_category": "personality",
       "location": {
@@ -39,10 +39,10 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s6",
-        "s7",
-        "s9"
+        "https://www.cachtice.sk/obec/historia-a-pamiatky-obce/",
+        "https://www.pamiatkynaslovensku.sk/cachtice-rimskokatolicka-fara",
+        "https://spravy.stvr.sk/2022/08/o-spolocnom-spisovnom-jazyku-slovakov-sa-rozhodlo-na-fare-v-cachticiach/",
+        "https://www.pamiatkynaslovensku.sk/cachtice-muzeum"
       ],
       "map_category": "cultural_site",
       "location": {
@@ -62,9 +62,9 @@
       "category": "architecture_and_urbanism",
       "priority": "C",
       "sources": [
-        "s4",
-        "s5",
-        "s1"
+        "https://www.pamiatkynaslovensku.sk/cachtice-kostol-sv-ladislava",
+        "https://www.pamiatkynaslovensku.sk/cachtice-kaplnka-sv-antona-paduanskeho",
+        "https://www.cachtice.sk/obec/historia-a-pamiatky-obce/"
       ],
       "map_category": "religious_site",
       "location": {
@@ -84,9 +84,9 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s8",
-        "s9",
-        "s1"
+        "https://www.pamiatkynaslovensku.sk/cachtice-draskovicov-kastiel",
+        "https://www.pamiatkynaslovensku.sk/cachtice-muzeum",
+        "https://www.cachtice.sk/obec/historia-a-pamiatky-obce/"
       ],
       "map_category": "museum",
       "location": {
@@ -106,8 +106,8 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s1",
-        "s3"
+        "https://www.cachtice.sk/obec/historia-a-pamiatky-obce/",
+        "https://slovakia.travel/cachticke-podzemie"
       ],
       "map_category": "local_culture",
       "location": {
@@ -127,8 +127,8 @@
       "category": "hidden_gem",
       "priority": "B",
       "sources": [
-        "s1",
-        "s3"
+        "https://www.cachtice.sk/obec/historia-a-pamiatky-obce/",
+        "https://slovakia.travel/cachticke-podzemie"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -148,9 +148,9 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s11",
-        "s12",
-        "s13"
+        "https://www.cachtice.sk/zivot-v-obci/turistika/naucny-chodnik/",
+        "https://www.ssj.sk/sk/clanok/106-cachticka-jaskyna",
+        "https://sss.sk/wp-content/uploads/2022/02/Spravodaj-2005-3.pdf"
       ],
       "map_category": "nature",
       "location": {
@@ -170,8 +170,8 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s1",
-        "s14"
+        "https://www.cachtice.sk/obec/historia-a-pamiatky-obce/",
+        "https://www.pamiatkynaslovensku.sk/cachtice-kalvaria"
       ],
       "map_category": "religious_site",
       "location": {
@@ -202,103 +202,86 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Čachtice – História a pamiatky obce",
       "url": "https://www.cachtice.sk/obec/historia-a-pamiatky-obce/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Štátny archív v Prešove – Čachtická pani: Alžbeta Báthoryová",
       "url": "https://www.minv.sk/swift_data/source/verejna_sprava/statny_archiv_v_presove/dokumenty/zaujimavosti/Alzbeta%20Bathoryova.pdf",
       "type": "archive"
     },
     {
-      "id": "s3",
       "title": "Slovakia.travel – Čachtické podzemie",
       "url": "https://slovakia.travel/cachticke-podzemie",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Pamiatky na Slovensku – Čachtice: Kostol sv. Ladislava",
       "url": "https://www.pamiatkynaslovensku.sk/cachtice-kostol-sv-ladislava",
       "type": "specialist"
     },
     {
-      "id": "s5",
       "title": "Pamiatky na Slovensku – Čachtice: Kaplnka sv. Antona Paduánskeho",
       "url": "https://www.pamiatkynaslovensku.sk/cachtice-kaplnka-sv-antona-paduanskeho",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Pamiatky na Slovensku – Čachtice: Rímskokatolícka fara",
       "url": "https://www.pamiatkynaslovensku.sk/cachtice-rimskokatolicka-fara",
       "type": "specialist"
     },
     {
-      "id": "s7",
       "title": "STVR – O spisovnom jazyku rozhodli na fare v Čachticiach",
       "url": "https://spravy.stvr.sk/2022/08/o-spolocnom-spisovnom-jazyku-slovakov-sa-rozhodlo-na-fare-v-cachticiach/",
       "type": "news"
     },
     {
-      "id": "s8",
       "title": "Pamiatky na Slovensku – Čachtice: Draškovičov kaštieľ",
       "url": "https://www.pamiatkynaslovensku.sk/cachtice-draskovicov-kastiel",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Pamiatky na Slovensku – Čachtice: Múzeum",
       "url": "https://www.pamiatkynaslovensku.sk/cachtice-muzeum",
       "type": "museum"
     },
     {
-      "id": "s10",
       "title": "Slovenská pošta – Zoznam pôšt s rozšíreným predajom",
       "url": "https://www.posta.sk/subory/37746/zoznam-post-s-rozsirenym-predajom.pdf",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Obec Čachtice – Náučný chodník",
       "url": "https://www.cachtice.sk/zivot-v-obci/turistika/naucny-chodnik/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Správa slovenských jaskýň – Čachtická jaskyňa",
       "url": "https://www.ssj.sk/sk/clanok/106-cachticka-jaskyna",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Slovenská speleologická spoločnosť – How the Map of Čachtice Cave Has Been Created",
       "url": "https://sss.sk/wp-content/uploads/2022/02/Spravodaj-2005-3.pdf",
       "type": "specialist"
     },
     {
-      "id": "s14",
       "title": "Pamiatky na Slovensku – Čachtice: Kalvária",
       "url": "https://www.pamiatkynaslovensku.sk/cachtice-kalvaria",
       "type": "specialist"
     },
     {
-      "id": "s15",
       "title": "Slov-Lex – vymedzenie Čachtického hradného vrchu podľa katastrálnych území",
       "url": "https://static.slov-lex.sk/static/SK/ZZ/1993/83/20221001.print.html",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Enviroportál – Obec Višňové, strategický dokument",
       "url": "https://www.enviroportal.sk/eia/dokument/378671",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Slovenské povesti – Čachtice: Železná Panna Alžbety Bátoriovej",
       "url": "https://slovenskepovesti.eu/cachtice-zelezna-panna-alzbety-batoriovej/",
       "type": "folklore"
