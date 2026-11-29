@@ -292,3 +292,18 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40010 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40011.
+
+
+## 20. Detailní kontrola překladů — 40011
+
+**Stav:** dokončeno pro celé PSČ 40011; všech 3 fakta zkontrolována proti českému master textu ve všech šesti cílových jazycích (DE/EN/ES/FR/IT/NL). Ověřeny zejména rozdíly mezi Alexandrem Erbenem a spisovatelem Karlem Jaromírem Erbenem, chronologie tří rozhleden na Brandtově výšině, architekti a časová posloupnost výstavby Severní Terasy a názvy historických parkových etap. U Bertina údolí byla ověřena návaznost jména Berty Schaffnerové, středověké těžby stříbra, štol a obnovy naučné stezky. Všechny překlady jsou významově úplné; nebyla nalezena prokazatelná chyba a nebyl proveden žádný zápis do Supabase.
+
+### Read-back a validace
+
+- 3/3 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40011 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40301.
