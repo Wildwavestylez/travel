@@ -8,7 +8,8 @@
 
 ## Inventář a základní výsledky
 
-- 45/45 PSČ v sequence.
+- 45/45 PSČ v `sequence.json`.
+- 45/45 PSČ v `sequence.json.groups` — každý kód právě jednou, žádný chybějící ani duplicitní.
 - 45/45 PSČ v kanonickém RÚIAN CSV.
 - 45/45 cílových českých řádků nalezeno v Supabase.
 - 387 faktů v cílovém bloku.
@@ -41,6 +42,6 @@ Hlavní regionální pilíře jsou v datech zastoupeny: Velká Morava (Staré M�
 
 ## Checkpoint
 
-Dokončeno: inventář 45 PSČ, RÚIAN shoda 45/45, základní metadata/fakta všech řádků, strukturální kontrola sedmi jazyků a map_category, oprava 4 českých názvů překladů s read-backem, úvodní tematická rešerše.
+Dokončeno: inventář 45 PSČ, sequence/groups/RÚIAN/Supabase shoda 45/45, základní metadata/fakta všech řádků, strukturální kontrola sedmi jazyků a map_category, oprava 4 českých názvů překladů s read-backem, úvodní tematická rešerše.
 
 Další krok: cíleně prověřit Slovácké slavnosti vína a otevřených památek pro 68601; poté pokračovat krátkými master texty a null/missing polohami podle Query Limits (jeden cílový řádek na DB operaci).
