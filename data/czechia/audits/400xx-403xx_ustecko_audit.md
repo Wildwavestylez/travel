@@ -439,3 +439,23 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40323 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40327.
+
+
+## 28. Detailní kontrola překladů — 40327
+
+**Stav:** dokončeno pro celé PSČ 40327; všech 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala botanický název a stupeň ohrožení zvonovce liliolistého, historická populační čísla a chronologii zániku Babin I, rozlišení kaple a kříže a přesnou stavební terminologii poloroubeného a hrázděného domu v Malečově.
+
+### Provedená oprava
+
+- **fact_002 / EN:** „officially declared extinct“ mohlo evokovat biologické vyhynutí. Opraveno na přesnější administrativní formulaci „officially designated as a defunct settlement“.
+
+### Read-back a validace
+
+- Opraveno 1 překladové pole (EN text fact_002); cílený read-back potvrdil nové znění.
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40327 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40331.
