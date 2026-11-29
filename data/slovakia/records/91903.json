@@ -1,4 +1,602 @@
 {
   "postcode": "91903",
-  "status": "placeholder"
+  "city": "Horné Orešany",
+  "district": null,
+  "district_type": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "representative_place": "Historické centrum Horných Orešan – okolí kostela Mena Panny Márie",
+  "representative_point": {
+    "lat": 48.466336,
+    "lon": 17.438314
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Horné Orešany: někdejší královské městečko pod Malými Karpaty",
+      "text": "Horné Orešany leží na východním úpatí Malých Karpat, na náplavovém kuželu potoka Parná. Nejstarší písemná zmínka o obci pochází z roku 1296; středověké názvy Villa Nucum Teutonicalis a Nemet Dios připomínají také zdejší německy mluvící komunitu. Roku 1388 se Orešany objevily mezi královskými majetky darovanými uherským králem Zikmundem Ctiborovi ze Ctiboríc. Od roku 1582 se obec rozvíjela jako zeměpanské městečko s tržním a jarmarečním právem. Významnou stopu zde zanechali habáni – novokřtěnci, kteří se v obci usadili roku 1547, vybudovali si dvůr a věnovali se hrnčířství. Řemeslnou tradici dokládají také cechy ševců a mlynářů z 18. a 19. století.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_8767116a-5a2a-4086-bebf-abd1ec8783df",
+        "https://www.horneoresany.sk/uploads/files/2016/Komunitny-plan-Horne-Oresany.pdf"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Historické centrum Horných Orešan – okolí kostela Mena Panny Márie",
+        "address": null,
+        "lat": 48.466336,
+        "lon": 17.438314,
+        "type": "historic_village",
+        "accuracy": "area_representative",
+        "source": "https://www.pamiatkynaslovensku.sk/horne-oresany-kostol-mena-panny-marie"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Kostel Mena Panny Márie: pozdně barokní dominanta obce",
+      "text": "Současný farní kostel začal stavět hrabě Juraj Erdődy 27. července 1758; po jeho smrti pokračoval v díle syn Krištof. Chrám vznikl z kamene a pálených cihel na vyvýšeném místě mimo řadu domů. Původně byl zasvěcen svatému Mikuláši, patronát se změnil při přestavbě roku 1844 na Meno Panny Márie – Jméno Panny Marie. Jeho interiér si uchovává jednotně řešené rokokové zařízení, včetně kazatelny z druhé poloviny 18. století s ornamentikou na řečništi a baldachýnu. Kostelní věž tehdy ještě chyběla; dokončena byla až roku 1859 a chrám slavnostně vysvětil kardinál Ján Scitovský roku 1861. Při obnově v roce 1980 byly restaurovány starší stropní fresky a pozlaceny obrazy.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://horneoresany.fara.sk/farnost/farnost-horne-oresany/historia-kostolov-v-hornych-oresanoch/",
+        "https://www.pamiatkynaslovensku.sk/horne-oresany-kostol-mena-panny-marie"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kostel Mena Panny Márie",
+        "address": "Kostolná, 919 03 Horné Orešany, Slovensko",
+        "lat": 48.466336,
+        "lon": 17.438314,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/horne-oresany-kostol-mena-panny-marie"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Kaple, kříže a Lurdská jeskyně: drobná sakrální paměť obce",
+      "text": "Horné Orešany mají vedle farního kostela také síť menších sakrálních památek, jejichž příběhy zachytily církevní vizitace. Kaple svatého Rocha vznikla v letech 1756–1761 na dolním konci obce při cestě do Dolných Orešan; podle farního přehledu ji nechal postavit rolník Juraj Plechlo v době moru a na jeho svátek se v ní konávala mše. Kaple Sedembolestné Panny Marie při cestě do Lošonce je doložena vizitací z roku 1782 a její dnešní sochu vytvořil kamenář Otto z Trstína. Kaple svatého Vendelína byla obnovena v roce 2017. U kostela nechali manželé Michal a Katarína Pašekovi roku 1930 vybudovat Lurdskou jeskyni; předtím v roce 1928 podpořili příchod kongregace Dcer Nejsvětějšího Spasitele do obce.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "https://horneoresany.fara.sk/farnost/farnost-horne-oresany/kaplnky-krize-sochy-bozie-muky/",
+        "https://www.horneoresany.sk/sub/4a_-priloha-c.-1-k-vzn-c.-1_2025.pdf"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Lurdská jeskyně u farního kostela – přibližný orientační bod",
+        "address": null,
+        "lat": 48.466336,
+        "lon": 17.438314,
+        "type": "chapel",
+        "accuracy": "approximate",
+        "source": "https://horneoresany.fara.sk/farnost/farnost-horne-oresany/kaplnky-krize-sochy-bozie-muky/"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Orešanské vinohradnictví a tradice místní koštovky",
+      "text": "Vinohradnictví patří k dlouhodobým pilířům identity Horných Orešan. Rozvoj zdejších vinic je spojován s německými kolonisty, kteří do oblasti přišli ve 14. století a přinesli zkušenosti s pěstováním révy; na konci středověku se obec označovala také jako Nemecké Orešany. Víno bylo důležitým zdrojem obživy a místní vinařský spolek v 20. století organizoval výkup hroznů i vína. Podle katalogu místní výstavy bývalo v obci 270 vinohradníků a ročně se vykupovalo přibližně 200 tun hroznů a 1 500 hektolitrů vína. Tradici po kolektivizaci pomáhala udržovat místní organizace Slovenského zväzu záhradkárov, založená roku 1985; od roku 1988 pořádá obecní výstavy vín známé jako Orešanská koštovka. Nejde jen o degustaci, ale také o každoroční přehlídku práce místních pěstitelů a vinařů.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.horneoresany.sk/uploads/files/2020/katalog-horne-oresany-2020.pdf",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_8767116a-5a2a-4086-bebf-abd1ec8783df"
+      ],
+      "map_category": "local_culture",
+      "location": {
+        "name": "Historické centrum Horných Orešan – orientační bod pro místní vinařskou tradici",
+        "address": null,
+        "lat": 48.466336,
+        "lon": 17.438314,
+        "type": "historic_village",
+        "accuracy": "area_representative",
+        "source": "https://www.pamiatkynaslovensku.sk/horne-oresany-kostol-mena-panny-marie"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Rybáreň Parina: jedna z raných pstružích líhní na Slovensku",
+      "text": "V lesnaté dolině potoka Parná vzniklo v 19. století pozoruhodné rybářské hospodářství. Gróf Móric Pálffy založil Rybáreň Parina roku 1867 jako jednu z prvních pstružích líhní na území dnešního Slovenska. První soustava zahrnovala tři větší nepravidelné rybníky a jeden obdélníkový rybník naproti hlavní budově; původní líheň stála o něco výše proti proudu. Nová budova líhně byla postavena roku 1932 a dolní rybníky přibyly roku 1962. Dnes jde o studenovodní rybářské středisko, které chová zejména pstruha potočního a duhového a produkuje také násady pro zarybňování volných vod. Název Parina vychází ze staršího pojmenování potoka Parná. Místo tak spojuje historii šlechtického hospodaření s pokračující lesnickou a rybářskou tradicí Malých Karpat.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.lesy.sk/lesy/verejnost/vyznamne-lesnicke-miesta/zoznam/rybaren-parina-2.html",
+        "https://www.lesy.sk/files/lesy/media/aktuality/aktuality-tlacove-spravy-novinky/tlacove-spravy/lsr_ts_2022_10_13_vlm_parina.pdf"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Rybáreň Parina – hlavní areál rybářského hospodářství",
+        "address": null,
+        "lat": 48.454444,
+        "lon": 17.355833,
+        "type": "farm",
+        "accuracy": "exact",
+        "source": "https://www.lesy.sk/lesy/verejnost/vyznamne-lesnicke-miesta/zoznam/rybaren-parina-2.html"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Chemická továrna na Majdáně a lesní úzkokolejky",
+      "text": "V části Majdánské nechal hrabě Jozef Pálffy roku 1880 vybudovat chemickou továrnu, která v srpnu 1883 získala povolení k zahájení výroby. Podnik zpracovával především dřevo a vyráběl dřevný líh, technický ocet, kyselinu octovou a dřevěné uhlí; už v počátcích zaměstnával přes sto lidí. Pro zásobování surovinami a odvoz výrobků vznikla rozsáhlá síť úzkorozchodných lesních drah, která spojovala továrnu s lesními sklady a později také se Smolenicemi a dalšími provozy panství. Některé úseky vedly údolím Pariny a jejich stopy jsou v krajině místy stále čitelné. Provoz továrny v Horných Orešanech skončil roku 1968, kdy byl vybudován nový závod ve Smolenicích. Příběh Majdánu ukazuje, jak šlechtické lesní hospodářství přerostlo v průmyslový podnik propojený s vlastní dopravní infrastrukturou.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.horneoresany.sk/sub/ho_spravodaj_3_23_web.pdf",
+        "https://www.horneoresany.sk/sub/ho_spravodaj_4_21_web.pdf",
+        "https://www.researchgate.net/publication/374118234_Lesne_zeleznice_a_tazba_dreva_v_lesoch_Smolenickeho_panstva"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Majdánske – orientační bod u začátku naučné trasy v prostoru bývalého průmyslového areálu",
+        "address": null,
+        "lat": 48.471772,
+        "lon": 17.382286,
+        "type": "historic_industrial_site",
+        "accuracy": "historical_approximate",
+        "source": "https://www.lesy.sk/lesy/pre-verejnost/kam-do-prirody/naucne-chodniky/naucny-chodnik-majdan.html"
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Naučná stezka Majdán a krasová krajina Kuchyňsko-orešanského krasu",
+      "text": "Lesnická naučná stezka Majdán patří k prvním podobným trasám, které vybudoval státní podnik LESY SR; otevřena byla roku 2002 a výraznou obnovou prošla v roce 2016. Nenáročná pěší trasa měří přibližně 5,9 kilometru a vede od autobusové zastávky Majdánské přes Olšovský mlýn, pramen Husí stok a lokalitu Jágerská k nádrži Parina. Přibližuje lesní hospodářství, vodní zdroje i geologii okolních Malých Karpat. Území je součástí Kuchyňsko-orešanského krasu, v němž se ve vápencích vyskytují povrchové i podzemní krasové jevy; nad pramenem Husí stok se nachází stejnojmenná horizontální jeskyně. V katastru Horných Orešan zasahují také chráněná území, mimo jiné CHKO Malé Karpaty, přírodní rezervace Lošonský háj a chráněný areál Všivavec. Stezka tak propojuje přírodní poznávání s dějinami zdejší krajiny.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "https://www.lesy.sk/lesy/pre-verejnost/kam-do-prirody/naucne-chodniky/naucny-chodnik-majdan.html",
+        "https://www.horneoresany.sk/sub/upo-horne-oresany-textova-cast-cistopis-04-2010.pdf"
+      ],
+      "map_category": "nature",
+      "location": {
+        "name": "Naučná stezka Majdán – výchozí bod u zastávky Majdánske",
+        "address": null,
+        "lat": 48.471772,
+        "lon": 17.382286,
+        "type": "landscape",
+        "accuracy": "area_representative",
+        "source": "https://www.lesy.sk/lesy/pre-verejnost/kam-do-prirody/naucne-chodniky/naucny-chodnik-majdan.html"
+      }
+    },
+    {
+      "id": "fact_008",
+      "title": "František Petrašovič: sochař a malíř narozený v Horných Orešanech",
+      "text": "V Horných Orešanech se 9. května 1913 narodil slovenský sochař a malíř František Petrašovič. Umělecké vzdělání zahájil v letech 1934–1935 na Státní průmyslové škole sochařsko-kamenické v Hořicích, poté studoval na Akademii výtvarných umění v Praze a pokračoval v Římě. Od roku 1941 působil jako svobodný umělec. Věnoval se především komorní plastice a náhrobním pomníkům; mezi jeho náměty se opakují Matka, Madona, Pieta, Rodina a Snímání z kříže. Jeho tvorbu charakterizovalo citlivé modelování a soustředění na intimní lidská témata. V poválečných letech, kdy žil v léčebně v Pezinku-Cajle, se věnoval také krajinomalbě a dekorování předmětů. V roce 2006 byla na jeho rodném domě v Horných Orešanech odhalena pamětní tabule.",
+      "category": "people",
+      "priority": "B",
+      "sources": [
+        "https://www.horneoresany.sk/sub/ho_spravodaj_1_19_web.pdf",
+        "https://kniznicapezinok.sk/wp-content/uploads/2023/01/Kalend%C3%A1rium2023.pdf"
+      ],
+      "map_category": "personality",
+      "location": null
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Slovenská pošta – oficiální vyhledávání PSČ jako primární poštovní autorita; konkrétní přiřazení 919 03 k Horným Orešanům je nezávisle doloženo oficiální adresou obecního úřadu Horné Orešany 190, 919 03 v Centrálním registru zmlúv SR a dalších úředních obecních dokumentech. Záznam nepředstírá ověření polygonální hranice doručovacího území.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Oficiální vyhledávání PSČ Slovenské pošty a úřední adresní záznamy obce Horné Orešany",
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": null,
+    "postcode_override_reason": null,
+    "geographic_authority": "Ústřední portál veřejné správy SR pro správní identitu obce; Centrálny register zmlúv SR a obecní dokumenty pro úřední adresu; LESY SR a odborné zdroje pro fyzické lokality a souřadnice."
+  },
+  "sources": [
+    {
+      "title": "Slovenská pošta – Vyhľadávanie PSČ",
+      "url": "https://www.posta.sk/psc",
+      "type": "official"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – Informácie o obci Horné Orešany",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_8767116a-5a2a-4086-bebf-abd1ec8783df",
+      "type": "official"
+    },
+    {
+      "title": "Obec Horné Orešany – Komunitný plán",
+      "url": "https://www.horneoresany.sk/uploads/files/2016/Komunitny-plan-Horne-Oresany.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Farnosť Horné Orešany – História kostolov",
+      "url": "https://horneoresany.fara.sk/farnost/farnost-horne-oresany/historia-kostolov-v-hornych-oresanoch/",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Kostol Mena Panny Márie v Horných Orešanoch",
+      "url": "https://www.pamiatkynaslovensku.sk/horne-oresany-kostol-mena-panny-marie",
+      "type": "specialist"
+    },
+    {
+      "title": "Farnosť Horné Orešany – Kaplnky, kríže, sochy a Božie muky",
+      "url": "https://horneoresany.fara.sk/farnost/farnost-horne-oresany/kaplnky-krize-sochy-bozie-muky/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Horné Orešany – Územnoplánovacia dokumentácia, príloha k VZN 1/2025",
+      "url": "https://www.horneoresany.sk/sub/4a_-priloha-c.-1-k-vzn-c.-1_2025.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Obec Horné Orešany – Katalóg vystavovaných vín, Orešanská koštovka 2020",
+      "url": "https://www.horneoresany.sk/uploads/files/2020/katalog-horne-oresany-2020.pdf",
+      "type": "official"
+    },
+    {
+      "title": "LESY SR – Významné lesnícke miesto Rybáreň Parina",
+      "url": "https://www.lesy.sk/lesy/verejnost/vyznamne-lesnicke-miesta/zoznam/rybaren-parina-2.html",
+      "type": "official"
+    },
+    {
+      "title": "LESY SR – Tlačová správa o vyhlásení Rybárne Parina",
+      "url": "https://www.lesy.sk/files/lesy/media/aktuality/aktuality-tlacove-spravy-novinky/tlacove-spravy/lsr_ts_2022_10_13_vlm_parina.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Obec Horné Orešany – Hornoorešan 3/2023, Stará fabrika na Majdáne",
+      "url": "https://www.horneoresany.sk/sub/ho_spravodaj_3_23_web.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Obec Horné Orešany – Hornoorešan 4/2021, lesné železnice",
+      "url": "https://www.horneoresany.sk/sub/ho_spravodaj_4_21_web.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Martin Neumann – Lesné železnice a ťažba dreva v lesoch Smolenického panstva",
+      "url": "https://www.researchgate.net/publication/374118234_Lesne_zeleznice_a_tazba_dreva_v_lesoch_Smolenickeho_panstva",
+      "type": "specialist"
+    },
+    {
+      "title": "LESY SR – Lesnícky náučný chodník Majdán",
+      "url": "https://www.lesy.sk/lesy/pre-verejnost/kam-do-prirody/naucne-chodniky/naucny-chodnik-majdan.html",
+      "type": "official"
+    },
+    {
+      "title": "Obec Horné Orešany – Územný plán obce",
+      "url": "https://www.horneoresany.sk/sub/upo-horne-oresany-textova-cast-cistopis-04-2010.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Obec Horné Orešany – Hornoorešan 1/2019, František Petrašovič",
+      "url": "https://www.horneoresany.sk/sub/ho_spravodaj_1_19_web.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Mestská knižnica Pezinok – Kalendárium 2023, František Petrašovič",
+      "url": "https://kniznicapezinok.sk/wp-content/uploads/2023/01/Kalend%C3%A1rium2023.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Centrálny register zmlúv SR – obec Horné Orešany, adresa 919 03",
+      "url": "https://www.crz.gov.sk/zmluva/6659342/",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Historické centrum Horných Orešan – okolí kostela Mena Panny Márie",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Horné Orešany: někdejší královské městečko pod Malými Karpaty",
+          "text": "Horné Orešany leží na východním úpatí Malých Karpat, na náplavovém kuželu potoka Parná. Nejstarší písemná zmínka o obci pochází z roku 1296; středověké názvy Villa Nucum Teutonicalis a Nemet Dios připomínají také zdejší německy mluvící komunitu. Roku 1388 se Orešany objevily mezi královskými majetky darovanými uherským králem Zikmundem Ctiborovi ze Ctiboríc. Od roku 1582 se obec rozvíjela jako zeměpanské městečko s tržním a jarmarečním právem. Významnou stopu zde zanechali habáni – novokřtěnci, kteří se v obci usadili roku 1547, vybudovali si dvůr a věnovali se hrnčířství. Řemeslnou tradici dokládají také cechy ševců a mlynářů z 18. a 19. století."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kostel Mena Panny Márie: pozdně barokní dominanta obce",
+          "text": "Současný farní kostel začal stavět hrabě Juraj Erdődy 27. července 1758; po jeho smrti pokračoval v díle syn Krištof. Chrám vznikl z kamene a pálených cihel na vyvýšeném místě mimo řadu domů. Původně byl zasvěcen svatému Mikuláši, patronát se změnil při přestavbě roku 1844 na Meno Panny Márie – Jméno Panny Marie. Jeho interiér si uchovává jednotně řešené rokokové zařízení, včetně kazatelny z druhé poloviny 18. století s ornamentikou na řečništi a baldachýnu. Kostelní věž tehdy ještě chyběla; dokončena byla až roku 1859 a chrám slavnostně vysvětil kardinál Ján Scitovský roku 1861. Při obnově v roce 1980 byly restaurovány starší stropní fresky a pozlaceny obrazy."
+        },
+        {
+          "id": "fact_003",
+          "title": "Kaple, kříže a Lurdská jeskyně: drobná sakrální paměť obce",
+          "text": "Horné Orešany mají vedle farního kostela také síť menších sakrálních památek, jejichž příběhy zachytily církevní vizitace. Kaple svatého Rocha vznikla v letech 1756–1761 na dolním konci obce při cestě do Dolných Orešan; podle farního přehledu ji nechal postavit rolník Juraj Plechlo v době moru a na jeho svátek se v ní konávala mše. Kaple Sedembolestné Panny Marie při cestě do Lošonce je doložena vizitací z roku 1782 a její dnešní sochu vytvořil kamenář Otto z Trstína. Kaple svatého Vendelína byla obnovena v roce 2017. U kostela nechali manželé Michal a Katarína Pašekovi roku 1930 vybudovat Lurdskou jeskyni; předtím v roce 1928 podpořili příchod kongregace Dcer Nejsvětějšího Spasitele do obce."
+        },
+        {
+          "id": "fact_004",
+          "title": "Orešanské vinohradnictví a tradice místní koštovky",
+          "text": "Vinohradnictví patří k dlouhodobým pilířům identity Horných Orešan. Rozvoj zdejších vinic je spojován s německými kolonisty, kteří do oblasti přišli ve 14. století a přinesli zkušenosti s pěstováním révy; na konci středověku se obec označovala také jako Nemecké Orešany. Víno bylo důležitým zdrojem obživy a místní vinařský spolek v 20. století organizoval výkup hroznů i vína. Podle katalogu místní výstavy bývalo v obci 270 vinohradníků a ročně se vykupovalo přibližně 200 tun hroznů a 1 500 hektolitrů vína. Tradici po kolektivizaci pomáhala udržovat místní organizace Slovenského zväzu záhradkárov, založená roku 1985; od roku 1988 pořádá obecní výstavy vín známé jako Orešanská koštovka. Nejde jen o degustaci, ale také o každoroční přehlídku práce místních pěstitelů a vinařů."
+        },
+        {
+          "id": "fact_005",
+          "title": "Rybáreň Parina: jedna z raných pstružích líhní na Slovensku",
+          "text": "V lesnaté dolině potoka Parná vzniklo v 19. století pozoruhodné rybářské hospodářství. Gróf Móric Pálffy založil Rybáreň Parina roku 1867 jako jednu z prvních pstružích líhní na území dnešního Slovenska. První soustava zahrnovala tři větší nepravidelné rybníky a jeden obdélníkový rybník naproti hlavní budově; původní líheň stála o něco výše proti proudu. Nová budova líhně byla postavena roku 1932 a dolní rybníky přibyly roku 1962. Dnes jde o studenovodní rybářské středisko, které chová zejména pstruha potočního a duhového a produkuje také násady pro zarybňování volných vod. Název Parina vychází ze staršího pojmenování potoka Parná. Místo tak spojuje historii šlechtického hospodaření s pokračující lesnickou a rybářskou tradicí Malých Karpat."
+        },
+        {
+          "id": "fact_006",
+          "title": "Chemická továrna na Majdáně a lesní úzkokolejky",
+          "text": "V části Majdánské nechal hrabě Jozef Pálffy roku 1880 vybudovat chemickou továrnu, která v srpnu 1883 získala povolení k zahájení výroby. Podnik zpracovával především dřevo a vyráběl dřevný líh, technický ocet, kyselinu octovou a dřevěné uhlí; už v počátcích zaměstnával přes sto lidí. Pro zásobování surovinami a odvoz výrobků vznikla rozsáhlá síť úzkorozchodných lesních drah, která spojovala továrnu s lesními sklady a později také se Smolenicemi a dalšími provozy panství. Některé úseky vedly údolím Pariny a jejich stopy jsou v krajině místy stále čitelné. Provoz továrny v Horných Orešanech skončil roku 1968, kdy byl vybudován nový závod ve Smolenicích. Příběh Majdánu ukazuje, jak šlechtické lesní hospodářství přerostlo v průmyslový podnik propojený s vlastní dopravní infrastrukturou."
+        },
+        {
+          "id": "fact_007",
+          "title": "Naučná stezka Majdán a krasová krajina Kuchyňsko-orešanského krasu",
+          "text": "Lesnická naučná stezka Majdán patří k prvním podobným trasám, které vybudoval státní podnik LESY SR; otevřena byla roku 2002 a výraznou obnovou prošla v roce 2016. Nenáročná pěší trasa měří přibližně 5,9 kilometru a vede od autobusové zastávky Majdánské přes Olšovský mlýn, pramen Husí stok a lokalitu Jágerská k nádrži Parina. Přibližuje lesní hospodářství, vodní zdroje i geologii okolních Malých Karpat. Území je součástí Kuchyňsko-orešanského krasu, v němž se ve vápencích vyskytují povrchové i podzemní krasové jevy; nad pramenem Husí stok se nachází stejnojmenná horizontální jeskyně. V katastru Horných Orešan zasahují také chráněná území, mimo jiné CHKO Malé Karpaty, přírodní rezervace Lošonský háj a chráněný areál Všivavec. Stezka tak propojuje přírodní poznávání s dějinami zdejší krajiny."
+        },
+        {
+          "id": "fact_008",
+          "title": "František Petrašovič: sochař a malíř narozený v Horných Orešanech",
+          "text": "V Horných Orešanech se 9. května 1913 narodil slovenský sochař a malíř František Petrašovič. Umělecké vzdělání zahájil v letech 1934–1935 na Státní průmyslové škole sochařsko-kamenické v Hořicích, poté studoval na Akademii výtvarných umění v Praze a pokračoval v Římě. Od roku 1941 působil jako svobodný umělec. Věnoval se především komorní plastice a náhrobním pomníkům; mezi jeho náměty se opakují Matka, Madona, Pieta, Rodina a Snímání z kříže. Jeho tvorbu charakterizovalo citlivé modelování a soustředění na intimní lidská témata. V poválečných letech, kdy žil v léčebně v Pezinku-Cajle, se věnoval také krajinomalbě a dekorování předmětů. V roce 2006 byla na jeho rodném domě v Horných Orešanech odhalena pamětní tabule."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Historisches Zentrum von Horné Orešany – rund um die Kirche Mariä Namen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Horné Orešany: eine ehemalige königliche Marktgemeinde am Fuß der Kleinen Karpaten",
+          "text": "Horné Orešany liegt am östlichen Fuß der Kleinen Karpaten auf dem Schwemmkegel des Baches Parná. Die erste schriftliche Erwähnung stammt aus dem Jahr 1296; mittelalterliche Namen wie Villa Nucum Teutonicalis und Nemet Dios erinnern an die deutschsprachige Gemeinschaft. 1388 gehörte Orešany zu den königlichen Besitzungen, die König Sigismund dem Adligen Stibor von Stiborice schenkte. Ab 1582 entwickelte sich der Ort zu einer herrschaftlichen Marktgemeinde mit Markt- und Jahrmarktrecht. Die Habaner, täuferische Glaubensflüchtlinge, ließen sich 1547 nieder, errichteten einen Hof und betrieben Töpferei. Die Zünfte der Schuhmacher und Müller belegen die örtliche Handwerkstradition."
+        },
+        {
+          "id": "fact_002",
+          "title": "Die Kirche Mariä Namen: ein spätbarockes Wahrzeichen",
+          "text": "Der Bau der Pfarrkirche begann am 27. Juli 1758 unter Graf Juraj Erdődy; nach seinem Tod führte sein Sohn Krištof das Werk fort. Die Kirche wurde aus Stein und Ziegeln auf einer Anhöhe errichtet. Ursprünglich war sie dem heiligen Nikolaus geweiht; 1844 wurde das Patrozinium in Mariä Namen geändert. Die Rokokoausstattung umfasst eine Kanzel aus der zweiten Hälfte des 18. Jahrhunderts. Der Turm wurde erst 1859 vollendet. Kardinal Ján Scitovský weihte die Kirche 1861. Bei der Restaurierung 1980 wurden ältere Deckenfresken restauriert und Gemälde vergoldet."
+        },
+        {
+          "id": "fact_003",
+          "title": "Kapellen, Kreuze und Lourdesgrotte: das sakrale Gedächtnis des Ortes",
+          "text": "Neben der Pfarrkirche besitzt Horné Orešany mehrere kleinere Sakraldenkmäler. Die Rochuskapelle entstand zwischen 1756 und 1761 am unteren Ortsende an der Straße nach Dolné Orešany. Der Überlieferung zufolge ließ sie der Bauer Juraj Plechlo während einer Pestzeit errichten; am Rochustag wurde dort eine Messe gefeiert. Die Kapelle der Sieben Schmerzen Mariens ist 1782 urkundlich belegt. Die Vendelinskapelle wurde 2017 restauriert. Eine Lourdesgrotte neben der Kirche ließen Michal und Katarína Pašek 1930 errichten; 1928 hatten sie die Niederlassung der Töchter des Allerheiligsten Erlösers unterstützt."
+        },
+        {
+          "id": "fact_004",
+          "title": "Der Weinbau von Orešany und die Tradition der örtlichen Weinverkostung",
+          "text": "Der Weinbau gehört seit Jahrhunderten zur Identität von Horné Orešany. Seine Entwicklung wird mit deutschsprachigen Siedlern verbunden, die im 14. Jahrhundert kamen; im Spätmittelalter hieß der Ort auch Nemecké Orešany, Deutsches Orešany. Wein war eine wichtige Lebensgrundlage. Im 20. Jahrhundert organisierte ein örtlicher Weinbauverein den Ankauf von Trauben und Wein. Ein lokaler Ausstellungskatalog nennt 270 Winzer und jährliche Ankäufe von rund 200 Tonnen Trauben und 1.500 Hektolitern Wein. Seit 1988 veranstaltet die örtliche Gartenbauorganisation Weinausstellungen, die als Orešanská koštovka bekannt sind."
+        },
+        {
+          "id": "fact_005",
+          "title": "Die Fischzucht Parina: eine der frühen Forellenbrutstätten der Slowakei",
+          "text": "Graf Móric Pálffy gründete Parina 1867 als eine der ersten Forellenbrutstätten im Gebiet der heutigen Slowakei. Die erste Anlage umfasste drei größere unregelmäßige Teiche und einen rechteckigen Teich gegenüber dem Hauptgebäude; die ursprüngliche Brutstätte lag weiter bachaufwärts. Ein neues Brutgebäude entstand 1932, die unteren Teiche kamen 1962 hinzu. Heute ist Parina eine Kaltwasser-Fischzucht mit Bach- und Regenbogenforellen. Außerdem produziert sie Jungfische zur Besetzung freier Gewässer. Der Name Parina geht auf eine ältere Bezeichnung des Baches Parná zurück."
+        },
+        {
+          "id": "fact_006",
+          "title": "Die Chemiefabrik in Majdán und die schmalspurigen Waldbahnen",
+          "text": "Im Ortsteil Majdánske ließ Graf Jozef Pálffy 1880 eine Chemiefabrik errichten, die im August 1883 die Genehmigung zur Produktion erhielt. Sie verarbeitete Holz zu Holzalcohol, technischem Essig, Essigsäure und Holzkohle; anfangs beschäftigte sie über hundert Menschen. Ein Netz schmalspuriger Waldbahnen verband die Fabrik mit Holzlagerplätzen, Smolenice und weiteren Betrieben des Herrschaftsguts. Einige Strecken führten durch das Tal der Parina; Spuren sind stellenweise noch erkennbar. Der Betrieb in Horné Orešany endete 1968 mit dem Bau eines neuen Werks in Smolenice."
+        },
+        {
+          "id": "fact_007",
+          "title": "Der Lehrpfad Majdán und die Karstlandschaft von Kuchyňa–Orešany",
+          "text": "Der Lehrpfad Majdán wurde 2002 eröffnet und 2016 umfassend erneuert. Die leichte Wanderroute ist etwa 5,9 Kilometer lang und führt von der Bushaltestelle Majdánske über die Mühle Olšovský mlyn, die Quelle Husí stok und Jágerská bis zum Speicherbecken Parina. Sie vermittelt Wissen über Forstwirtschaft, Wasser und Geologie. Das Gebiet gehört zum Karst von Kuchyňa–Orešany; oberhalb der Quelle Husí stok liegt eine gleichnamige horizontale Höhle. Zu den Schutzgebieten gehören das Landschaftsschutzgebiet Kleine Karpaten, das Naturreservat Lošonský háj und das geschützte Areal Všivavec."
+        },
+        {
+          "id": "fact_008",
+          "title": "František Petrašovič: ein in Horné Orešany geborener Bildhauer und Maler",
+          "text": "Am 9. Mai 1913 wurde in Horné Orešany der slowakische Bildhauer und Maler František Petrašovič geboren. Seine Ausbildung begann er 1934–1935 an der Fachschule für Bildhauerei und Steinmetzkunst in Hořice; danach studierte er in Prag und Rom. Ab 1941 arbeitete er als freischaffender Künstler. Er widmete sich vor allem kleinformatigen Plastiken und Grabdenkmälern; wiederkehrende Motive waren Mutter, Madonna, Pietà, Familie und die Kreuzabnahme. Nach dem Krieg malte er auch Landschaften und verzierte Gegenstände. 2006 wurde an seinem Geburtshaus eine Gedenktafel enthüllt."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Historic centre of Horné Orešany – around the Church of the Name of the Virgin Mary",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Horné Orešany: a former royal market town beneath the Little Carpathians",
+          "text": "Horné Orešany lies on the eastern foothills of the Little Carpathians, on the alluvial fan of the Parná stream. First recorded in 1296, it appears in medieval forms such as Villa Nucum Teutonicalis and Nemet Dios, recalling its German-speaking community. In 1388 it was among the royal estates granted by King Sigismund to Stibor of Stiborice. From 1582 it developed as a seigneurial market town with market and fair rights. Hutterite Anabaptists settled here in 1547, established a communal farmstead and practised pottery. The shoemakers’ and millers’ guilds attest to the local craft tradition."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Church of the Name of the Virgin Mary: a late-Baroque landmark",
+          "text": "Construction of the parish church began on 27 July 1758 under Count Juraj Erdődy; his son Krištof continued it after his death. Built of stone and brick on raised ground, it was originally dedicated to Saint Nicholas. Its dedication changed to the Name of the Virgin Mary during rebuilding in 1844. The interior retains Rococo furnishings, including a decorated pulpit from the second half of the eighteenth century. The tower was completed in 1859, and Cardinal Ján Scitovský consecrated the church in 1861. Restoration in 1980 included the conservation of ceiling frescoes and the gilding of paintings."
+        },
+        {
+          "id": "fact_003",
+          "title": "Chapels, crosses and a Lourdes grotto: the village’s sacred heritage",
+          "text": "Alongside its parish church, Horné Orešany has several smaller religious monuments. The Chapel of Saint Roch was built between 1756 and 1761 at the lower end of the village, beside the road to Dolné Orešany. Parish history says farmer Juraj Plechlo commissioned it during a plague period; a Mass was celebrated there on the saint’s feast day. The Chapel of Our Lady of the Seven Sorrows is documented in an 1782 visitation. The Chapel of Saint Wendelin was restored in 2017. A Lourdes grotto beside the church was built in 1930 by Michal and Katarína Pašek, who had supported the arrival of the Daughters of the Most Holy Redeemer in 1928."
+        },
+        {
+          "id": "fact_004",
+          "title": "Orešany winegrowing and the tradition of the local wine show",
+          "text": "Winegrowing has been part of Horné Orešany’s identity for centuries. Its development is associated with German-speaking settlers who arrived in the fourteenth century; in the late Middle Ages the village was also known as Nemecké Orešany, or German Orešany. Wine was an important livelihood. A local wine association organised grape and wine purchases during the twentieth century. A local exhibition catalogue records 270 winegrowers and annual purchases averaging about 200 tonnes of grapes and 1,500 hectolitres of wine. Since 1988, the local gardeners’ association has organised wine exhibitions known as Orešanská koštovka."
+        },
+        {
+          "id": "fact_005",
+          "title": "Parina fish farm: one of Slovakia’s early trout hatcheries",
+          "text": "Count Móric Pálffy founded Parina in 1867 as one of the first trout hatcheries in what is now Slovakia. The original system included three larger irregular ponds and one rectangular pond opposite the main building; the first hatchery stood farther upstream. A new hatchery building was constructed in 1932, and lower ponds were added in 1962. Today Parina is a cold-water fish farm raising mainly brown and rainbow trout. It also produces young fish for stocking open waters. The name Parina comes from an older name for the Parná stream."
+        },
+        {
+          "id": "fact_006",
+          "title": "The Majdán chemical works and narrow-gauge forest railways",
+          "text": "In Majdánske, Count Jozef Pálffy established a chemical factory in 1880; it received permission to begin production in August 1883. The works processed wood into wood alcohol, industrial vinegar, acetic acid and charcoal, employing over a hundred people in its early years. Narrow-gauge forest railways connected the factory with timber depots, Smolenice and other estate operations. Some sections ran through the Parina valley, where traces remain visible. The factory operated in Horné Orešany until 1968, when a new plant was built in Smolenice."
+        },
+        {
+          "id": "fact_007",
+          "title": "The Majdán nature trail and the Kuchyňa–Orešany karst landscape",
+          "text": "The Majdán forest educational trail opened in 2002 and was renewed in 2016. The easy walking route is about 5.9 kilometres long, leading from the Majdánske bus stop past the Olšovský mill, the Husí stok spring and Jágerská to the Parina reservoir. It introduces visitors to forestry, water resources and geology. The area forms part of the Kuchyňa–Orešany karst; a horizontal cave lies above the Husí stok spring. Protected areas include the Little Carpathians Protected Landscape Area, Lošonský háj Nature Reserve and Všivavec Protected Area."
+        },
+        {
+          "id": "fact_008",
+          "title": "František Petrašovič: sculptor and painter born in Horné Orešany",
+          "text": "The Slovak sculptor and painter František Petrašovič was born in Horné Orešany on 9 May 1913. He began his education in 1934–1935 at the State Industrial School of Sculpture and Stonework in Hořice, then studied in Prague and Rome. From 1941 he worked as an independent artist, focusing on small-scale sculpture and tomb monuments. Recurring subjects included Mother, Madonna, Pietà, Family and the Deposition from the Cross. After the war he also painted landscapes and decorated objects. A memorial plaque was unveiled on his birthplace in 2006."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Centro histórico de Horné Orešany, alrededor de la iglesia del Nombre de la Virgen María",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Horné Orešany: antigua villa real con mercado al pie de los Pequeños Cárpatos",
+          "text": "Horné Orešany se encuentra en la vertiente oriental de los Pequeños Cárpatos, sobre el cono aluvial del arroyo Parná. La primera mención escrita data de 1296; nombres medievales como Villa Nucum Teutonicalis y Nemet Dios recuerdan a su comunidad germanófona. En 1388 figuró entre los dominios reales concedidos por el rey Segismundo a Stibor de Stiborice. Desde 1582 se desarrolló como villa señorial con derecho a mercados y ferias. Los anabaptistas huteritas se establecieron aquí en 1547, construyeron un patio comunitario y se dedicaron a la alfarería. Los gremios de zapateros y molineros confirman la tradición artesanal local."
+        },
+        {
+          "id": "fact_002",
+          "title": "La iglesia del Nombre de la Virgen María: un hito del barroco tardío",
+          "text": "La construcción de la iglesia parroquial comenzó el 27 de julio de 1758 por iniciativa del conde Juraj Erdődy; tras su muerte continuó su hijo Krištof. Se levantó con piedra y ladrillo en un altozano. Originalmente estaba dedicada a san Nicolás; su advocación cambió al Nombre de la Virgen María en 1844. El interior conserva un conjunto rococó, incluida una tribuna ornamentada del siglo XVIII. La torre se terminó en 1859 y el cardenal Ján Scitovský consagró la iglesia en 1861. La restauración de 1980 incluyó la conservación de frescos y el dorado de pinturas."
+        },
+        {
+          "id": "fact_003",
+          "title": "Capillas, cruces y una gruta de Lourdes: el patrimonio religioso del pueblo",
+          "text": "Además de la iglesia parroquial, Horné Orešany conserva varios monumentos religiosos menores. La capilla de san Roque se construyó entre 1756 y 1761 junto al camino a Dolné Orešany. Según la historia parroquial, la mandó levantar el campesino Juraj Plechlo durante una época de peste; allí se celebraba misa en la festividad del santo. La capilla de Nuestra Señora de los Siete Dolores aparece en una visita de 1782. La capilla de san Vendelino fue restaurada en 2017. Michal y Katarína Pašek hicieron construir una gruta de Lourdes junto a la iglesia en 1930 y apoyaron la llegada de las Hijas del Santísimo Redentor en 1928."
+        },
+        {
+          "id": "fact_004",
+          "title": "La viticultura de Orešany y la tradición de la muestra local de vinos",
+          "text": "La viticultura forma parte de la identidad de Horné Orešany desde hace siglos. Su desarrollo se relaciona con colonos germanófonos llegados en el siglo XIV; en la Baja Edad Media el pueblo también era conocido como Nemecké Orešany, Orešany alemán. El vino fue una fuente importante de sustento. En el siglo XX, una asociación local organizaba la compra de uvas y vino. Un catálogo registra 270 viticultores y compras anuales medias de unas 200 toneladas de uva y 1.500 hectolitros de vino. Desde 1988 se organizan exposiciones conocidas como Orešanská koštovka, muestra del trabajo de viticultores y bodegueros."
+        },
+        {
+          "id": "fact_005",
+          "title": "La piscifactoría Parina: uno de los primeros criaderos de truchas de Eslovaquia",
+          "text": "El conde Móric Pálffy fundó Parina en 1867 como uno de los primeros criaderos de truchas de la actual Eslovaquia. El sistema inicial incluía tres estanques grandes e irregulares y uno rectangular frente al edificio principal; el primer criadero estaba más arriba del arroyo. En 1932 se construyó un nuevo edificio y en 1962 se añadieron los estanques inferiores. Hoy es una piscifactoría de agua fría que cría truchas comunes y arcoíris y produce alevines para repoblar aguas abiertas. El nombre Parina procede de una denominación antigua del arroyo Parná."
+        },
+        {
+          "id": "fact_006",
+          "title": "La fábrica química de Majdán y los ferrocarriles forestales de vía estrecha",
+          "text": "En Majdánske, el conde Jozef Pálffy estableció una fábrica química en 1880; recibió autorización para producir en agosto de 1883. Transformaba madera en alcohol de madera, vinagre técnico, ácido acético y carbón vegetal, y empleó a más de cien personas desde sus primeros años. Una red de ferrocarriles forestales de vía estrecha conectaba la fábrica con depósitos de madera, Smolenice y otras instalaciones del dominio. Algunos tramos recorrían el valle de Parina y sus huellas aún son visibles. La fábrica funcionó hasta 1968, cuando se construyó una nueva planta en Smolenice."
+        },
+        {
+          "id": "fact_007",
+          "title": "El sendero natural de Majdán y el paisaje kárstico de Kuchyňa–Orešany",
+          "text": "El sendero educativo forestal de Majdán se inauguró en 2002 y fue renovado en 2016. El recorrido fácil mide unos 5,9 kilómetros y va desde la parada Majdánske, pasando por el molino Olšovský mlyn, el manantial Husí stok y Jágerská, hasta el embalse de Parina. Explica la gestión forestal, los recursos hídricos y la geología. La zona forma parte del karst de Kuchyňa–Orešany; sobre el manantial Husí stok hay una cueva horizontal. Entre los espacios protegidos figuran el Área Paisajística Protegida de los Pequeños Cárpatos, la reserva Lošonský háj y el área protegida Všivavec."
+        },
+        {
+          "id": "fact_008",
+          "title": "František Petrašovič: escultor y pintor nacido en Horné Orešany",
+          "text": "El escultor y pintor eslovaco František Petrašovič nació en Horné Orešany el 9 de mayo de 1913. Inició su formación en la Escuela Industrial Estatal de Escultura y Cantería de Hořice en 1934–1935; después estudió en Praga y Roma. Desde 1941 trabajó como artista independiente, dedicado a la escultura de pequeño formato y los monumentos funerarios. Sus temas incluían Madre, Madonna, Piedad, Familia y el Descendimiento de la Cruz. Tras la guerra también pintó paisajes y decoró objetos. En 2006 se descubrió una placa conmemorativa en su casa natal."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Centre historique de Horné Orešany, autour de l’église du Nom de la Vierge Marie",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Horné Orešany : un ancien bourg royal au pied des Petites Carpates",
+          "text": "Horné Orešany se trouve sur le versant oriental des Petites Carpates, sur le cône alluvial du ruisseau Parná. La première mention écrite date de 1296 ; des noms comme Villa Nucum Teutonicalis et Nemet Dios rappellent sa communauté germanophone. En 1388, Orešany figurait parmi les domaines royaux offerts par le roi Sigismond à Stibor de Stiborice. À partir de 1582, le village devint un bourg seigneurial doté de droits de marché et de foire. Les anabaptistes huttérites s’y installèrent en 1547, construisirent une cour communautaire et pratiquèrent la poterie. Les corporations de cordonniers et de meuniers témoignent de la tradition artisanale locale."
+        },
+        {
+          "id": "fact_002",
+          "title": "L’église du Nom de la Vierge Marie : un repère du baroque tardif",
+          "text": "La construction de l’église paroissiale commença le 27 juillet 1758 à l’initiative du comte Juraj Erdődy ; son fils Krištof poursuivit les travaux après sa mort. Édifiée en pierre et en briques sur une hauteur, elle était initialement dédiée à saint Nicolas. Son vocable devint le Nom de la Vierge Marie lors de la reconstruction de 1844. L’intérieur conserve un mobilier rococo, notamment une chaire ornée du XVIIIe siècle. Le clocher fut achevé en 1859 et le cardinal Ján Scitovský consacra l’église en 1861. La restauration de 1980 comprit la conservation des fresques et la dorure de tableaux."
+        },
+        {
+          "id": "fact_003",
+          "title": "Chapelles, croix et grotte de Lourdes : le patrimoine religieux du village",
+          "text": "Outre son église paroissiale, Horné Orešany possède plusieurs petits monuments religieux. La chapelle Saint-Roch fut construite entre 1756 et 1761 près de la route de Dolné Orešany. Selon l’histoire paroissiale, le paysan Juraj Plechlo la fit bâtir pendant une période de peste ; une messe y était célébrée le jour de la fête du saint. La chapelle Notre-Dame-des-Sept-Douleurs est attestée dans une visite de 1782. La chapelle Saint-Vendelín fut restaurée en 2017. Une grotte de Lourdes près de l’église fut construite en 1930 par Michal et Katarína Pašek, qui avaient favorisé l’arrivée des Filles du Très-Saint-Rédempteur en 1928."
+        },
+        {
+          "id": "fact_004",
+          "title": "La viticulture d’Orešany et la tradition de l’exposition locale de vins",
+          "text": "La viticulture fait partie de l’identité de Horné Orešany depuis des siècles. Son développement est associé à des colons germanophones arrivés au XIVe siècle ; à la fin du Moyen Âge, le village était aussi appelé Nemecké Orešany, Orešany allemand. Le vin constituait une ressource importante. Au XXe siècle, une association locale organisait l’achat de raisins et de vin. Un catalogue d’exposition mentionne 270 viticulteurs et des achats annuels moyens d’environ 200 tonnes de raisins et 1 500 hectolitres de vin. Depuis 1988, des expositions appelées Orešanská koštovka présentent le travail des producteurs et vignerons locaux."
+        },
+        {
+          "id": "fact_005",
+          "title": "La pisciculture de Parina : l’un des premiers élevages de truites de Slovaquie",
+          "text": "Le comte Móric Pálffy fonda Parina en 1867 comme l’une des premières piscicultures de truites du territoire de l’actuelle Slovaquie. Le premier ensemble comprenait trois grands étangs irréguliers et un étang rectangulaire face au bâtiment principal ; l’écloserie initiale se trouvait plus en amont. Un nouveau bâtiment fut construit en 1932 et les étangs inférieurs furent ajoutés en 1962. Aujourd’hui, Parina élève surtout des truites fario et arc-en-ciel et produit des alevins pour le repeuplement des eaux libres. Le nom Parina provient d’une ancienne appellation du ruisseau Parná."
+        },
+        {
+          "id": "fact_006",
+          "title": "L’usine chimique de Majdán et les chemins de fer forestiers à voie étroite",
+          "text": "Dans le hameau de Majdánske, le comte Jozef Pálffy fit construire une usine chimique en 1880 ; elle reçut l’autorisation de produire en août 1883. Elle transformait le bois en alcool de bois, vinaigre technique, acide acétique et charbon de bois. Elle employait plus de cent personnes dès ses débuts. Un réseau de chemins de fer forestiers à voie étroite reliait l’usine aux dépôts de bois, à Smolenice et à d’autres installations du domaine. Certains tronçons traversaient la vallée de Parina et leurs traces restent visibles. L’usine fonctionna jusqu’en 1968, année de la construction d’un nouvel établissement à Smolenice."
+        },
+        {
+          "id": "fact_007",
+          "title": "Le sentier de Majdán et le paysage karstique de Kuchyňa–Orešany",
+          "text": "Le sentier forestier pédagogique de Majdán fut ouvert en 2002 et rénové en 2016. Cette promenade facile d’environ 5,9 kilomètres part de l’arrêt Majdánske et passe par le moulin Olšovský mlyn, la source Husí stok et Jágerská avant d’atteindre le réservoir de Parina. Elle présente la gestion forestière, l’eau et la géologie. Le secteur fait partie du karst de Kuchyňa–Orešany ; une grotte horizontale se trouve au-dessus de la source Husí stok. Les espaces protégés comprennent la zone paysagère des Petites Carpates, la réserve de Lošonský háj et le site de Všivavec."
+        },
+        {
+          "id": "fact_008",
+          "title": "František Petrašovič : sculpteur et peintre né à Horné Orešany",
+          "text": "Le sculpteur et peintre slovaque František Petrašovič est né à Horné Orešany le 9 mai 1913. Il commença sa formation à l’École industrielle d’État de sculpture et de taille de pierre de Hořice en 1934–1935, puis étudia à Prague et à Rome. À partir de 1941, il travailla comme artiste indépendant, surtout dans la sculpture de petit format et les monuments funéraires. Ses thèmes récurrents étaient la Mère, la Madone, la Pietà, la Famille et la Descente de croix. Après la guerre, il peignit aussi des paysages et décora divers objets. Une plaque commémorative fut dévoilée en 2006 sur sa maison natale."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Centro storico di Horné Orešany, intorno alla chiesa del Nome della Vergine Maria",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Horné Orešany: antico borgo reale ai piedi dei Piccoli Carpazi",
+          "text": "Horné Orešany si trova sul versante orientale dei Piccoli Carpazi, sul cono alluvionale del torrente Parná. La prima menzione scritta risale al 1296; nomi medievali come Villa Nucum Teutonicalis e Nemet Dios ricordano la comunità tedesca. Nel 1388 Orešany figurava tra i possedimenti reali donati dal re Sigismondo a Stibor di Stiborice. Dal 1582 si sviluppò come borgo signorile con diritto di mercato e fiera. Gli anabattisti hutteriti si stabilirono qui nel 1547, costruirono una corte comunitaria e si dedicarono alla ceramica. Le corporazioni di calzolai e mugnai testimoniano la tradizione artigiana locale."
+        },
+        {
+          "id": "fact_002",
+          "title": "La chiesa del Nome della Vergine Maria: un punto di riferimento tardo-barocco",
+          "text": "La costruzione della chiesa parrocchiale iniziò il 27 luglio 1758 per iniziativa del conte Juraj Erdődy; dopo la sua morte proseguì il figlio Krištof. L’edificio fu costruito in pietra e mattoni su un’altura. In origine era dedicato a san Nicola; il titolo cambiò in Nome della Vergine Maria nel 1844. L’interno conserva un arredo rococò, tra cui un pulpito decorato del XVIII secolo. La torre fu completata nel 1859 e il cardinale Ján Scitovský consacrò la chiesa nel 1861. Il restauro del 1980 comprese la conservazione degli affreschi e la doratura dei dipinti."
+        },
+        {
+          "id": "fact_003",
+          "title": "Cappelle, croci e una grotta di Lourdes: la memoria religiosa del paese",
+          "text": "Oltre alla chiesa parrocchiale, Horné Orešany conserva diversi piccoli monumenti religiosi. La cappella di san Rocco fu costruita tra il 1756 e il 1761 vicino alla strada per Dolné Orešany. Secondo la storia parrocchiale, fu fatta erigere dal contadino Juraj Plechlo durante un periodo di peste; nel giorno del santo vi si celebrava una messa. La cappella della Madonna Addolorata è attestata in una visita del 1782. La cappella di san Vendelino fu restaurata nel 2017. Una grotta di Lourdes accanto alla chiesa fu costruita nel 1930 da Michal e Katarína Pašek, che avevano sostenuto l’arrivo delle Figlie del Santissimo Redentore nel 1928."
+        },
+        {
+          "id": "fact_004",
+          "title": "La viticoltura di Orešany e la tradizione della mostra locale del vino",
+          "text": "La viticoltura fa parte dell’identità di Horné Orešany da secoli. Il suo sviluppo è legato ai coloni di lingua tedesca giunti nel XIV secolo; nel tardo Medioevo il paese era noto anche come Nemecké Orešany, Orešany tedesca. Il vino era un’importante fonte di sostentamento. Nel XX secolo un’associazione locale organizzava l’acquisto di uva e vino. Un catalogo di una mostra registra 270 viticoltori e acquisti annuali medi di circa 200 tonnellate di uva e 1.500 ettolitri di vino. Dal 1988 si tengono mostre note come Orešanská koštovka, dedicate al lavoro dei viticoltori locali."
+        },
+        {
+          "id": "fact_005",
+          "title": "La piscicoltura Parina: uno dei primi allevamenti di trote della Slovacchia",
+          "text": "Il conte Móric Pálffy fondò Parina nel 1867 come uno dei primi allevamenti di trote nell’attuale Slovacchia. Il primo impianto comprendeva tre grandi stagni irregolari e uno rettangolare di fronte all’edificio principale; l’incubatoio originario si trovava più a monte. Un nuovo edificio fu costruito nel 1932 e gli stagni inferiori furono aggiunti nel 1962. Oggi Parina alleva soprattutto trote fario e iridee e produce avannotti per il ripopolamento delle acque libere. Il nome Parina deriva da una denominazione antica del torrente Parná."
+        },
+        {
+          "id": "fact_006",
+          "title": "La fabbrica chimica di Majdán e le ferrovie forestali a scartamento ridotto",
+          "text": "A Majdánske il conte Jozef Pálffy fece costruire una fabbrica chimica nel 1880; nell’agosto 1883 lo stabilimento ricevette l’autorizzazione alla produzione. L’impianto trasformava il legno in alcol di legno, aceto tecnico, acido acetico e carbone vegetale. Fin dai primi anni impiegava oltre cento persone. Una rete di ferrovie forestali a scartamento ridotto collegava la fabbrica ai depositi di legname, a Smolenice e ad altri impianti della tenuta. Alcuni tratti attraversavano la valle di Parina e le loro tracce sono ancora visibili. La fabbrica rimase attiva fino al 1968, quando fu costruito un nuovo stabilimento a Smolenice."
+        },
+        {
+          "id": "fact_007",
+          "title": "Il sentiero naturalistico di Majdán e il paesaggio carsico di Kuchyňa–Orešany",
+          "text": "Il sentiero didattico forestale di Majdán fu inaugurato nel 2002 e rinnovato nel 2016. Il facile itinerario di circa 5,9 chilometri parte dalla fermata Majdánske e passa per il mulino Olšovský mlyn, la sorgente Husí stok e Jágerská fino al bacino di Parina. Illustra la gestione forestale, l’acqua e la geologia. La zona fa parte del carsismo di Kuchyňa–Orešany; sopra la sorgente Husí stok si trova una grotta orizzontale. Tra le aree protette figurano l’area paesaggistica dei Piccoli Carpazi, la riserva naturale Lošonský háj e l’area protetta Všivavec."
+        },
+        {
+          "id": "fact_008",
+          "title": "František Petrašovič: scultore e pittore nato a Horné Orešany",
+          "text": "Il pittore e scultore slovacco František Petrašovič nacque a Horné Orešany il 9 maggio 1913. Iniziò la formazione alla Scuola industriale statale di scultura e lavorazione della pietra di Hořice nel 1934–1935, poi studiò a Praga e Roma. Dal 1941 lavorò come artista indipendente, dedicandosi soprattutto alla scultura di piccolo formato e ai monumenti funerari. Tra i temi ricorrenti figurano Madre, Madonna, Pietà, Famiglia e Deposizione dalla croce. Nel dopoguerra dipinse anche paesaggi e decorò oggetti. Nel 2006 fu inaugurata una targa commemorativa sulla sua casa natale."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Historisch centrum van Horné Orešany, rond de kerk van de Naam van de Maagd Maria",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Horné Orešany: een voormalige koninklijke marktplaats aan de voet van de Kleine Karpaten",
+          "text": "Horné Orešany ligt aan de oostelijke voet van de Kleine Karpaten, op de puinwaaier van de beek Parná. De eerste schriftelijke vermelding dateert uit 1296; middeleeuwse namen als Villa Nucum Teutonicalis en Nemet Dios herinneren aan de Duitstalige gemeenschap. In 1388 behoorde Orešany tot de koninklijke bezittingen die koning Sigismund schonk aan Stibor van Stiborice. Vanaf 1582 ontwikkelde het dorp zich als heerlijk marktstadje met markt- en jaarmarktrechten. Hutterse anabaptisten vestigden zich in 1547, bouwden een gemeenschappelijke hofstede en pottenbakten. De schoenmakers- en molenaarsgilden tonen de plaatselijke ambachtelijke traditie."
+        },
+        {
+          "id": "fact_002",
+          "title": "De kerk van de Naam van de Maagd Maria: een laatbarok herkenningspunt",
+          "text": "De bouw van de parochiekerk begon op 27 juli 1758 op initiatief van graaf Juraj Erdődy; na zijn dood zette zijn zoon Krištof het werk voort. De kerk werd van steen en baksteen op een verhoging gebouwd. Oorspronkelijk was zij gewijd aan Sint-Nicolaas; in 1844 veranderde de naam in de Naam van de Maagd Maria. Het interieur heeft rococo-inrichting behouden, waaronder een versierde preekstoel uit de tweede helft van de achttiende eeuw. De toren werd in 1859 voltooid en kardinaal Ján Scitovský wijdde de kerk in 1861. Bij de restauratie van 1980 werden plafondfresco’s geconserveerd en schilderijen verguld."
+        },
+        {
+          "id": "fact_003",
+          "title": "Kapellen, kruisen en een Lourdesgrot: het religieuze erfgoed van het dorp",
+          "text": "Naast de parochiekerk heeft Horné Orešany verschillende kleinere religieuze monumenten. De kapel van Sint-Rochus werd tussen 1756 en 1761 gebouwd langs de weg naar Dolné Orešany. Volgens de parochiegeschiedenis liet boer Juraj Plechlo haar bouwen tijdens een pestperiode; op de feestdag van de heilige werd er een mis opgedragen. De kapel van Onze-Lieve-Vrouw van Zeven Smarten wordt vermeld in een visitatie uit 1782. De kapel van Sint-Wendelin werd in 2017 gerestaureerd. Een Lourdesgrot naast de kerk werd in 1930 gebouwd door Michal en Katarína Pašek, die in 1928 ook de komst van de Dochters van de Allerheiligste Verlosser ondersteunden."
+        },
+        {
+          "id": "fact_004",
+          "title": "De wijnbouw van Orešany en de traditie van de plaatselijke wijnkeuring",
+          "text": "Wijnbouw maakt al eeuwenlang deel uit van de identiteit van Horné Orešany. De ontwikkeling ervan wordt verbonden met Duitstalige kolonisten die in de veertiende eeuw arriveerden; in de late middeleeuwen stond het dorp ook bekend als Nemecké Orešany, Duits Orešany. Wijn was een belangrijke bron van inkomsten. In de twintigste eeuw organiseerde een plaatselijke vereniging de aankoop van druiven en wijn. Een lokale tentoonstellingscatalogus vermeldt 270 wijnbouwers en jaarlijkse aankopen van gemiddeld 200 ton druiven en 1.500 hectoliter wijn. Sinds 1988 worden wijnexposities gehouden onder de naam Orešanská koštovka."
+        },
+        {
+          "id": "fact_005",
+          "title": "Viskwekerij Parina: een van de vroege forellenkwekerijen van Slowakije",
+          "text": "Graaf Móric Pálffy stichtte Parina in 1867 als een van de eerste forellenkwekerijen in het huidige Slowakije. Het eerste complex bestond uit drie grotere, onregelmatige vijvers en één rechthoekige vijver tegenover het hoofdgebouw; de oorspronkelijke broedplaats lag verder stroomopwaarts. In 1932 werd een nieuw broedgebouw gebouwd en in 1962 kwamen de benedenste vijvers erbij. Tegenwoordig kweekt Parina vooral beekforel en regenboogforel en levert zij jonge vis voor het uitzetten in open water. De naam Parina komt van een oudere benaming voor de beek Parná."
+        },
+        {
+          "id": "fact_006",
+          "title": "De chemische fabriek in Majdán en de smalspoorboslijnen",
+          "text": "In Majdánske liet graaf Jozef Pálffy in 1880 een chemische fabriek bouwen; in augustus 1883 kreeg deze toestemming om de productie te starten. De fabriek verwerkte hout tot houtalcohol, technische azijn, azijnzuur en houtskool. Al vroeg werkten er meer dan honderd mensen. Smalspoorboslijnen verbonden de fabriek met houtdepots, Smolenice en andere bedrijven op het landgoed. Sommige trajecten liepen door de vallei van Parina; sporen zijn plaatselijk nog zichtbaar. De fabriek bleef tot 1968 in bedrijf, toen in Smolenice een nieuwe fabriek werd gebouwd."
+        },
+        {
+          "id": "fact_007",
+          "title": "Het natuurleerpad Majdán en het karstlandschap van Kuchyňa–Orešany",
+          "text": "Het natuurleerpad Majdán opende in 2002 en werd in 2016 grondig vernieuwd. De gemakkelijke wandelroute is ongeveer 5,9 kilometer lang en loopt vanaf de bushalte Majdánske langs de molen Olšovský mlyn, de bron Husí stok en Jágerská naar het stuwmeer Parina. Het pad belicht bosbeheer, waterbronnen en geologie. Het gebied maakt deel uit van het karstgebied Kuchyňa–Orešany; boven de bron Husí stok ligt een horizontale grot. Beschermde gebieden zijn onder meer het landschapsgebied Kleine Karpaten, het natuurreservaat Lošonský háj en het beschermde gebied Všivavec."
+        },
+        {
+          "id": "fact_008",
+          "title": "František Petrašovič: beeldhouwer en schilder geboren in Horné Orešany",
+          "text": "De Slowaakse beeldhouwer en schilder František Petrašovič werd op 9 mei 1913 geboren in Horné Orešany. Hij begon zijn opleiding in 1934–1935 aan de Staatsindustriële School voor beeldhouwkunst en steenbewerking in Hořice en studeerde daarna in Praag en Rome. Vanaf 1941 werkte hij als zelfstandig kunstenaar, vooral aan kleinplastiek en grafmonumenten. Terugkerende onderwerpen waren Moeder, Madonna, Piëta, Familie en de Kruisafneming. Na de oorlog schilderde hij ook landschappen en decoreerde hij voorwerpen. In 2006 werd een gedenkplaat onthuld op zijn geboortehuis."
+        }
+      ]
+    }
+  },
+  "status": "validated"
 }
