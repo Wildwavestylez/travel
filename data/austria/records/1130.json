@@ -1,4 +1,481 @@
 {
   "postcode": "1130",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Hietzing",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Hietzinger Platz",
+  "representative_point": {
+    "lat": 48.18625,
+    "lon": 16.30274
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "map_category": "castle",
+      "title": "Schönbrunn: habsburská letní rezidence a barokní celek UNESCO",
+      "text": "Schönbrunn se z někdejšího loveckého sídla proměnil v reprezentativní letní rezidenci Habsburků. Rozhodující přestavba začala v zimě 1742/43 za Marie Terezie; architekt Nikolaus Pacassi postupně upravoval interiéry i průčelí a v 70. letech 18. století následovala rozsáhlá úprava zahrad. Zámek sloužil habsburskému dvoru až do konce monarchie v roce 1918. Dnes je palác spolu se zahradami součástí světového dědictví UNESCO: představuje mimořádně zachovaný barokní soubor, v němž architektura, sochařská výzdoba a krajinné řešení tvoří jeden celek.",
+      "sources": [
+        "https://www.schoenbrunn.at/en/about-schoenbrunn/the-palace/history/architectural-history-18th-century",
+        "https://whc.unesco.org/en/list/786/"
+      ],
+      "location": {
+        "name": "Schloss Schönbrunn",
+        "address": "Schönbrunner Schloßstraße, 1130 Wien, Austria",
+        "lat": 48.1853,
+        "lon": 16.3122,
+        "type": "castle",
+        "accuracy": "approximate",
+        "source": "https://www.schoenbrunn.at/en/about-schoenbrunn/the-palace/history/architectural-history-18th-century"
+      }
+    },
+    {
+      "id": "fact_002",
+      "category": "tourism_and_surroundings",
+      "priority": "A",
+      "map_category": "visitor_attraction",
+      "title": "Tiergarten Schönbrunn: císařská menagerie z roku 1752",
+      "text": "Vídeňská zoo vznikla jako císařská menagerie v parku Schönbrunnu. Její založení inicioval manžel Marie Terezie František Štěpán Lotrinský; první návštěva téměř dokončeného zvěřince je doložena 31. července 1752, který zoo dodnes považuje za své narozeniny. Zpočátku byla určena císařské rodině a šlechtickým hostům, roku 1778 se v neděli otevřela také veřejnosti. Centrální osmiboký pavilon, dokončený roku 1759, zůstává historickým jádrem areálu. Tiergarten Schönbrunn je považován za nejstarší dosud fungující zoologickou zahradu na světě a leží uvnitř památky UNESCO Schönbrunn.",
+      "sources": [
+        "https://www.zoovienna.at/de/ueber-uns/geschichte/",
+        "https://www.zoovienna.at/besuch-und-tickets/die-geschichte-des-tiergartens/",
+        "https://www.burghauptmannschaft.at/Liegenschaften/Liegenschaften/Wien/2.---23.-Bezirk0/Tiergarten-Sch%C3%B6nbrunn.html",
+        "https://whc.unesco.org/en/list/786/"
+      ],
+      "location": {
+        "name": "Tiergarten Schönbrunn – historický centrální pavilon",
+        "address": "Maxingstraße 13b, 1130 Wien, Austria",
+        "lat": 48.1817,
+        "lon": 16.3025,
+        "type": "zoo",
+        "accuracy": "approximate",
+        "source": "https://www.burghauptmannschaft.at/Liegenschaften/Liegenschaften/Wien/2.---23.-Bezirk0/Tiergarten-Sch%C3%B6nbrunn.html"
+      }
+    },
+    {
+      "id": "fact_003",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "map_category": "architecture",
+      "title": "Hermesvilla: „zámek snů“, který František Josef daroval Sisi",
+      "text": "Hermesvilla stojí v někdejší císařské lovecké oboře Lainzer Tiergarten. Císař František Josef ji nechal vybudovat pro svou manželku Alžbětu, známou jako Sisi, v naději, že ji romantické venkovské sídlo udrží častěji ve Vídni. Architekt Carl von Hasenauer stavěl vilu v letech 1882–1886; císař ji Alžbětě daroval při dokončení roku 1886. Interiéry navrhli a vyzdobili významní umělci historismu, mezi nimiž byli Hans Makart, Franz Matsch a Gustav Klimt. Dnešní expozice Wien Museum přibližuje soukromý život císařského páru prostřednictvím původního vybavení, dokumentů a osobních předmětů.",
+      "sources": [
+        "https://www.wienmuseum.at/hermesvilla",
+        "https://www.wien.info/en/see-do/sights-from-a-to-z/hermes-villa-347678",
+        "https://www.wien.gv.at/pdf/ma49/folder-lainzer-tiergarten.pdf"
+      ],
+      "location": {
+        "name": "Hermesvilla",
+        "address": "Lainzer Tiergarten, 1130 Wien, Austria",
+        "lat": 48.1704,
+        "lon": 16.2278,
+        "type": "historic_villa",
+        "accuracy": "approximate",
+        "source": "https://www.wienmuseum.at/hermesvilla"
+      }
+    },
+    {
+      "id": "fact_004",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "map_category": "nature",
+      "title": "Lainzer Tiergarten: bývalá císařská obora proměněná v chráněnou krajinu",
+      "text": "Lainzer Tiergarten je rozsáhlá přírodní a kulturní krajina na západním okraji Vídně. Historie obory navazuje na středověké lovecké území; její dnešní rozsah se ustálil kolem roku 1780. Mohutná, přibližně 22 kilometrů dlouhá kamenná zeď byla postavena v letech 1782–1787 za Josefa II. Po rozpadu monarchie se areál od roku 1919 postupně otevíral veřejnosti. V roce 1941 získal status přírodní rezervace, roku 2005 se stal součástí Biosférického parku Wienerwald a od roku 2008 je také evropsky chráněným územím. Obora tak uchovává nejen lesní ekosystémy a volně žijící zvěř, ale i stopu někdejšího habsburského hospodaření s krajinou.",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma49/folder-lainzer-tiergarten.pdf",
+        "https://www.wienmuseum.at/hermesvilla"
+      ],
+      "location": {
+        "name": "Lainzer Tor – hlavní vstup do Lainzer Tiergarten",
+        "address": "Lainzer Tor, 1130 Wien, Austria",
+        "lat": 48.1693,
+        "lon": 16.2455,
+        "type": "nature_reserve",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/pdf/ma49/folder-lainzer-tiergarten.pdf"
+      }
+    },
+    {
+      "id": "fact_005",
+      "category": "people",
+      "priority": "A",
+      "map_category": "museum",
+      "title": "Klimtova vila v Unter St. Veit: poslední ateliér malíře",
+      "text": "Gustav Klimt si roku 1911 pronajal dům ve Feldmühlgasse v části Unter St. Veit a nechal jej upravit na ateliér. Pracoval zde v závěru života a vznikala tu jeho poslední, nedokončená díla. Dům na tomto místě existoval už kolem roku 1860; po Klimtově smrti v roce 1918 byl výrazně rozšířen a jeho vlastnická historie byla poznamenána nacistickým vyvlastňováním. Majetek byl navrácen roku 1948 a v roce 1954 přešel i se zahradou do vlastnictví Rakouské republiky. Dnešní Klimt Villa uchovává paměť ateliéru a připomíná, že významná část umělcovy pozdní tvorby vznikala právě v Hietzingu.",
+      "sources": [
+        "https://www.burghauptmannschaft.at/Liegenschaften/Liegenschaften/Wien/2.---23.-Bezirk0/Klimt-Villa.html",
+        "https://www.klimtvilla.at/kontakt/"
+      ],
+      "location": {
+        "name": "Klimt-Villa",
+        "address": "Feldmühlgasse 11, 1130 Wien, Austria",
+        "lat": 48.1902,
+        "lon": 16.2791,
+        "type": "historic_villa",
+        "accuracy": "exact",
+        "source": "https://www.burghauptmannschaft.at/Liegenschaften/Liegenschaften/Wien/2.---23.-Bezirk0/Klimt-Villa.html"
+      }
+    },
+    {
+      "id": "fact_006",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "map_category": "architecture",
+      "title": "ORF-Zentrum am Küniglberg: modernistické sídlo rakouského veřejnoprávního rozhlasu a televize",
+      "text": "Rakouský veřejnoprávní rozhlas a televize ORF získal na Küniglbergu v Hietzingu rozsáhlé společné centrum navržené architektem Rolandem Rainerem. Rainer byl pověřen projektem 8. května 1968; komplex se stavěl od konce 60. let a do provozu byl uváděn postupně v letech 1972–1975. Areál, jehož architektura propojuje technické provozy s reprezentativním prostorem a krajinou, se stal jedním z charakteristických poválečných stavebních souborů Vídně. V roce 2007 byly rozsáhlé části centra prohlášeny za památkově chráněné. Budova tak dokumentuje proměnu rozhlasové a televizní produkce v éře masových médií i poválečnou architekturu Rakouska.",
+      "sources": [
+        "https://der.orf.at/unternehmen/chronik/index.html",
+        "https://oe1.orf.at/artikel/644837/ORF-Zentrum-Kueniglberg-Wien",
+        "https://www.wien.gv.at/ma08/infodat/2020/146894.pdf"
+      ],
+      "location": {
+        "name": "ORF-Zentrum Küniglberg",
+        "address": "Würzburggasse 36a, 1130 Wien, Austria",
+        "lat": 48.1695,
+        "lon": 16.2923,
+        "type": "building",
+        "accuracy": "exact",
+        "source": "https://oe1.orf.at/artikel/644837/ORF-Zentrum-Kueniglberg-Wien"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post, Postfilialen mit Post-Webdruck (22.03.2022), uvádí Filiale 1130 na Hietzinger Hauptstraße 1a, 1130 Wien; aktuální stav ověřit v oficiálním Filialfinderu. Zdroj dokládá adresní vazbu pobočky a PSČ, nikoli polygonovou hranici PSČ.",
+    "geographic_test_data": false,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post",
+    "postcode_source_dataset": "Postfilialen mit Post-Webdruck",
+    "postcode_source_release": "22.03.2022",
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Oficiální seznam poboček s Post-Webdruck uvádí Filiale 1130, Hietzinger Hauptstraße 1a, Wien. Starší datový výpis; aktuální provozní status není tímto dokládán.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria / Stadt Wien; správní údaje odpovídají městskému obvodu Hietzing ve statutárním městě Wien. Nebyl tvrzen ani rekonstruován oficiální polygon PSČ."
+  },
+  "sources": [
+    {
+      "title": "Schönbrunn Palace – Architectural history: 18th century",
+      "url": "https://www.schoenbrunn.at/en/about-schoenbrunn/the-palace/history/architectural-history-18th-century",
+      "type": "official"
+    },
+    {
+      "title": "UNESCO World Heritage Centre – Palace and Gardens of Schönbrunn",
+      "url": "https://whc.unesco.org/en/list/786/",
+      "type": "official"
+    },
+    {
+      "title": "Tiergarten Schönbrunn – Geschichte",
+      "url": "https://www.zoovienna.at/de/ueber-uns/geschichte/",
+      "type": "official"
+    },
+    {
+      "title": "Tiergarten Schönbrunn – Die Geschichte des Tiergartens",
+      "url": "https://www.zoovienna.at/besuch-und-tickets/die-geschichte-des-tiergartens/",
+      "type": "official"
+    },
+    {
+      "title": "Burghauptmannschaft Österreich – Tiergarten Schönbrunn",
+      "url": "https://www.burghauptmannschaft.at/Liegenschaften/Liegenschaften/Wien/2.---23.-Bezirk0/Tiergarten-Sch%C3%B6nbrunn.html",
+      "type": "official"
+    },
+    {
+      "title": "Wien Museum – Hermesvilla",
+      "url": "https://www.wienmuseum.at/hermesvilla",
+      "type": "museum"
+    },
+    {
+      "title": "WienTourismus – Hermes Villa",
+      "url": "https://www.wien.info/en/see-do/sights-from-a-to-z/hermes-villa-347678",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Lainzer Tiergarten (folder)",
+      "url": "https://www.wien.gv.at/pdf/ma49/folder-lainzer-tiergarten.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Burghauptmannschaft Österreich – Klimt-Villa",
+      "url": "https://www.burghauptmannschaft.at/Liegenschaften/Liegenschaften/Wien/2.---23.-Bezirk0/Klimt-Villa.html",
+      "type": "official"
+    },
+    {
+      "title": "Klimt Villa – Kontakt und Adresse",
+      "url": "https://www.klimtvilla.at/kontakt/",
+      "type": "official"
+    },
+    {
+      "title": "ORF – Die Geschichte des Österreichischen Rundfunks",
+      "url": "https://der.orf.at/unternehmen/chronik/index.html",
+      "type": "official"
+    },
+    {
+      "title": "ORF/Ö1 – ORF-Zentrum Küniglberg, Wien",
+      "url": "https://oe1.orf.at/artikel/644837/ORF-Zentrum-Kueniglberg-Wien",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Rechnungshofbericht ORF-Standortkonsolidierung",
+      "url": "https://www.wien.gv.at/ma08/infodat/2020/146894.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Hietzinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schönbrunn: habsburská letní rezidence a barokní celek UNESCO",
+          "text": "Schönbrunn se z někdejšího loveckého sídla proměnil v reprezentativní letní rezidenci Habsburků. Rozhodující přestavba začala v zimě 1742/43 za Marie Terezie; architekt Nikolaus Pacassi postupně upravoval interiéry i průčelí a v 70. letech 18. století následovala rozsáhlá úprava zahrad. Zámek sloužil habsburskému dvoru až do konce monarchie v roce 1918. Dnes je palác spolu se zahradami součástí světového dědictví UNESCO: představuje mimořádně zachovaný barokní soubor, v němž architektura, sochařská výzdoba a krajinné řešení tvoří jeden celek."
+        },
+        {
+          "id": "fact_002",
+          "title": "Tiergarten Schönbrunn: císařská menagerie z roku 1752",
+          "text": "Vídeňská zoo vznikla jako císařská menagerie v parku Schönbrunnu. Její založení inicioval manžel Marie Terezie František Štěpán Lotrinský; první návštěva téměř dokončeného zvěřince je doložena 31. července 1752, který zoo dodnes považuje za své narozeniny. Zpočátku byla určena císařské rodině a šlechtickým hostům, roku 1778 se v neděli otevřela také veřejnosti. Centrální osmiboký pavilon, dokončený roku 1759, zůstává historickým jádrem areálu. Tiergarten Schönbrunn je považován za nejstarší dosud fungující zoologickou zahradu na světě a leží uvnitř památky UNESCO Schönbrunn."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hermesvilla: „zámek snů“, který František Josef daroval Sisi",
+          "text": "Hermesvilla stojí v někdejší císařské lovecké oboře Lainzer Tiergarten. Císař František Josef ji nechal vybudovat pro svou manželku Alžbětu, známou jako Sisi, v naději, že ji romantické venkovské sídlo udrží častěji ve Vídni. Architekt Carl von Hasenauer stavěl vilu v letech 1882–1886; císař ji Alžbětě daroval při dokončení roku 1886. Interiéry navrhli a vyzdobili významní umělci historismu, mezi nimiž byli Hans Makart, Franz Matsch a Gustav Klimt. Dnešní expozice Wien Museum přibližuje soukromý život císařského páru prostřednictvím původního vybavení, dokumentů a osobních předmětů."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lainzer Tiergarten: bývalá císařská obora proměněná v chráněnou krajinu",
+          "text": "Lainzer Tiergarten je rozsáhlá přírodní a kulturní krajina na západním okraji Vídně. Historie obory navazuje na středověké lovecké území; její dnešní rozsah se ustálil kolem roku 1780. Mohutná, přibližně 22 kilometrů dlouhá kamenná zeď byla postavena v letech 1782–1787 za Josefa II. Po rozpadu monarchie se areál od roku 1919 postupně otevíral veřejnosti. V roce 1941 získal status přírodní rezervace, roku 2005 se stal součástí Biosférického parku Wienerwald a od roku 2008 je také evropsky chráněným územím. Obora tak uchovává nejen lesní ekosystémy a volně žijící zvěř, ale i stopu někdejšího habsburského hospodaření s krajinou."
+        },
+        {
+          "id": "fact_005",
+          "title": "Klimtova vila v Unter St. Veit: poslední ateliér malíře",
+          "text": "Gustav Klimt si roku 1911 pronajal dům ve Feldmühlgasse v části Unter St. Veit a nechal jej upravit na ateliér. Pracoval zde v závěru života a vznikala tu jeho poslední, nedokončená díla. Dům na tomto místě existoval už kolem roku 1860; po Klimtově smrti v roce 1918 byl výrazně rozšířen a jeho vlastnická historie byla poznamenána nacistickým vyvlastňováním. Majetek byl navrácen roku 1948 a v roce 1954 přešel i se zahradou do vlastnictví Rakouské republiky. Dnešní Klimt Villa uchovává paměť ateliéru a připomíná, že významná část umělcovy pozdní tvorby vznikala právě v Hietzingu."
+        },
+        {
+          "id": "fact_006",
+          "title": "ORF-Zentrum am Küniglberg: modernistické sídlo rakouského veřejnoprávního rozhlasu a televize",
+          "text": "Rakouský veřejnoprávní rozhlas a televize ORF získal na Küniglbergu v Hietzingu rozsáhlé společné centrum navržené architektem Rolandem Rainerem. Rainer byl pověřen projektem 8. května 1968; komplex se stavěl od konce 60. let a do provozu byl uváděn postupně v letech 1972–1975. Areál, jehož architektura propojuje technické provozy s reprezentativním prostorem a krajinou, se stal jedním z charakteristických poválečných stavebních souborů Vídně. V roce 2007 byly rozsáhlé části centra prohlášeny za památkově chráněné. Budova tak dokumentuje proměnu rozhlasové a televizní produkce v éře masových médií i poválečnou architekturu Rakouska."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Hietzinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schönbrunn: habsburgische Sommerresidenz und barockes UNESCO-Ensemble",
+          "text": "Schönbrunn entwickelte sich aus einem Jagdsitz zur repräsentativen Sommerresidenz der Habsburger. Der entscheidende Umbau begann im Winter 1742/43 unter Maria Theresia; Architekt Nikolaus Pacassi gestaltete Innenräume und Fassaden, in den 1770er-Jahren folgte die Neugestaltung der Gärten. Bis zum Ende der Monarchie 1918 diente das Schloss dem Kaiserhof. Heute gehört es samt Gärten zum UNESCO-Welterbe und bildet ein außergewöhnlich geschlossenes barockes Ensemble aus Architektur, Skulpturenschmuck und Landschaftsgestaltung."
+        },
+        {
+          "id": "fact_002",
+          "title": "Tiergarten Schönbrunn: die kaiserliche Menagerie von 1752",
+          "text": "Der Wiener Zoo entstand als kaiserliche Menagerie im Park von Schönbrunn. Maria Theresias Gemahl Franz Stephan von Lothringen ließ sie anlegen; der erste belegte Besuch in der fast fertigen Anlage fand am 31. Juli 1752 statt. Dieser Tag gilt als Geburtstag des Zoos. Zunächst war die Menagerie der kaiserlichen Familie und adeligen Gästen vorbehalten, 1778 wurde sie sonntags auch für die Öffentlichkeit geöffnet. Der 1759 fertiggestellte achteckige Zentralpavillon bildet bis heute den historischen Kern. Der Tiergarten gilt als ältester noch bestehender Zoo der Welt und liegt im UNESCO-Welterbe Schönbrunn."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hermesvilla: das „Schloss der Träume“, das Franz Joseph Sisi schenkte",
+          "text": "Die Hermesvilla liegt im ehemaligen kaiserlichen Jagdgebiet Lainzer Tiergarten. Kaiser Franz Joseph ließ sie für seine Frau Elisabeth, genannt Sisi, errichten, in der Hoffnung, das romantische Landhaus werde sie häufiger in Wien halten. Der Architekt Carl von Hasenauer baute die Villa 1882–1886; 1886 schenkte der Kaiser sie Elisabeth. Bedeutende Künstler des Historismus, darunter Hans Makart, Franz Matsch und Gustav Klimt, gestalteten die Innenräume. Die heutige Ausstellung des Wien Museums zeigt mit originaler Ausstattung, Dokumenten und persönlichen Gegenständen das private Leben des Kaiserpaares."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lainzer Tiergarten: vom kaiserlichen Jagdrevier zum geschützten Naturraum",
+          "text": "Der Lainzer Tiergarten ist eine ausgedehnte Natur- und Kulturlandschaft am Westrand Wiens. Seine Geschichte reicht in ein mittelalterliches Jagdgebiet zurück; seine heutige Ausdehnung erhielt das Areal um 1780. Die rund 22 Kilometer lange Mauer wurde 1782–1787 unter Joseph II. errichtet. Nach dem Ende der Monarchie wurde das Gebiet ab 1919 schrittweise für die Bevölkerung geöffnet. 1941 wurde es zum Naturschutzgebiet, 2005 Teil des Biosphärenparks Wienerwald und 2008 zusätzlich Europaschutzgebiet. Die Anlage bewahrt Waldökosysteme und Wildtiere ebenso wie Spuren der habsburgischen Landschaftsnutzung."
+        },
+        {
+          "id": "fact_005",
+          "title": "Klimt-Villa in Unter St. Veit: das letzte Atelier des Malers",
+          "text": "Gustav Klimt mietete 1911 ein Haus in der Feldmühlgasse in Unter St. Veit und ließ es zu einem Atelier umbauen. Hier arbeitete er in seinen letzten Lebensjahren; seine letzten, unvollendeten Werke entstanden an diesem Ort. Ein Gebäude bestand hier bereits um 1860. Nach Klimts Tod 1918 wurde die Villa erweitert; ihre Eigentümer wurden während der NS-Zeit zum Verkauf gezwungen. 1948 wurde das Eigentum rückerstattet, 1954 gingen Haus und Garten in den Besitz der Republik Österreich über. Die heutige Klimt Villa erinnert an das Atelier und an die späte Schaffensphase des Künstlers in Hietzing."
+        },
+        {
+          "id": "fact_006",
+          "title": "ORF-Zentrum am Küniglberg: modernistischer Sitz des österreichischen Rundfunks",
+          "text": "Der Österreichische Rundfunk ORF erhielt am Küniglberg in Hietzing ein großes gemeinsames Zentrum nach Plänen des Architekten Roland Rainer. Rainer wurde am 8. Mai 1968 mit dem Projekt beauftragt; der Bau begann Ende der 1960er-Jahre und wurde 1972–1975 schrittweise in Betrieb genommen. Die Anlage verbindet technische Produktionsbereiche mit repräsentativen Räumen und ihrer landschaftlichen Umgebung und zählt zu den markanten Nachkriegsbauten Wiens. 2007 wurden große Teile des Zentrums unter Denkmalschutz gestellt. Das Gebäude dokumentiert den Wandel von Radio und Fernsehen im Zeitalter der Massenmedien sowie die österreichische Architektur der Nachkriegszeit."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Hietzinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schönbrunn: Habsburg summer residence and UNESCO Baroque ensemble",
+          "text": "Schönbrunn evolved from a hunting lodge into the Habsburgs’ grand summer residence. The decisive rebuilding began in the winter of 1742–43 under Maria Theresa; architect Nikolaus Pacassi reshaped the interiors and façades, and the gardens were redesigned in the 1770s. The palace served the imperial court until the monarchy ended in 1918. Today, the palace and gardens form part of the UNESCO World Heritage property: an exceptionally preserved Baroque ensemble in which architecture, sculpture and landscape design work together."
+        },
+        {
+          "id": "fact_002",
+          "title": "Schönbrunn Zoo: the imperial menagerie founded in 1752",
+          "text": "Vienna Zoo began as an imperial menagerie in the grounds of Schönbrunn. Maria Theresa’s husband, Francis Stephen of Lorraine, commissioned it; the first documented visit to the nearly completed menagerie took place on 31 July 1752, now celebrated as the zoo’s birthday. Initially reserved for the imperial family and aristocratic guests, it opened to the public on Sundays in 1778. The octagonal central pavilion, completed in 1759, remains its historic core. Schönbrunn Zoo is regarded as the world’s oldest zoo still in operation and lies within the Schönbrunn UNESCO World Heritage site."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hermesvilla: the ‘Palace of Dreams’ Franz Joseph gave to Sisi",
+          "text": "Hermesvilla stands in the former imperial hunting grounds of Lainzer Tiergarten. Emperor Franz Joseph commissioned it for his wife Elisabeth, known as Sisi, hoping that the romantic country residence would keep her in Vienna more often. Architect Carl von Hasenauer built the villa from 1882 to 1886; the emperor presented it to Elisabeth in 1886. Leading Historicist artists, including Hans Makart, Franz Matsch and Gustav Klimt, contributed to its interiors. The Wien Museum exhibition uses original furnishings, documents and personal objects to illuminate the couple’s private life."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lainzer Tiergarten: a former imperial hunting reserve turned protected landscape",
+          "text": "Lainzer Tiergarten is an extensive natural and cultural landscape on Vienna’s western edge. Its history reaches back to a medieval hunting ground, and the area acquired roughly its present extent around 1780. The imposing stone wall, about 22 kilometres long, was built between 1782 and 1787 under Joseph II. After the monarchy ended, the grounds gradually opened to the public from 1919. They became a nature reserve in 1941, part of the Vienna Woods Biosphere Reserve in 2005 and a European protected site in 2008. The area preserves forest ecosystems and wildlife as well as traces of Habsburg landscape management."
+        },
+        {
+          "id": "fact_005",
+          "title": "Klimt Villa in Unter St. Veit: the painter’s final studio",
+          "text": "In 1911 Gustav Klimt rented a house in Feldmühlgasse, in the Unter St. Veit area, and converted it into a studio. He worked there in the final years of his life, creating his last unfinished paintings. A building had stood on the site since around 1860. The villa was enlarged after Klimt’s death in 1918, and its owners were forced to sell during the Nazi era. The property was restituted in 1948; in 1954 the house and garden became the property of the Republic of Austria. Today’s Klimt Villa preserves the memory of the studio and the artist’s late period in Hietzing."
+        },
+        {
+          "id": "fact_006",
+          "title": "ORF Centre on Küniglberg: the modernist home of Austrian public broadcasting",
+          "text": "Austria’s public broadcaster ORF established a major shared production centre on Küniglberg in Hietzing, designed by architect Roland Rainer. Rainer received the commission on 8 May 1968; construction began in the late 1960s and the complex entered service in stages from 1972 to 1975. Its design combines technical production facilities with representative spaces and the surrounding landscape, making it one of Vienna’s notable post-war building ensembles. Large parts of the centre were listed for protection in 2007. The site documents both the transformation of radio and television in the mass-media era and post-war Austrian architecture."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Plaza Hietzinger",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schönbrunn: residencia estival de los Habsburgo y conjunto barroco de la UNESCO",
+          "text": "Schönbrunn pasó de ser un pabellón de caza a convertirse en la gran residencia estival de los Habsburgo. La reconstrucción decisiva comenzó en el invierno de 1742–1743 bajo María Teresa; el arquitecto Nikolaus Pacassi transformó los interiores y las fachadas, y los jardines se rediseñaron en la década de 1770. El palacio sirvió a la corte imperial hasta el fin de la monarquía en 1918. Hoy, el palacio y sus jardines forman parte del Patrimonio Mundial de la UNESCO: un conjunto barroco excepcionalmente conservado que integra arquitectura, escultura y paisaje."
+        },
+        {
+          "id": "fact_002",
+          "title": "Tiergarten Schönbrunn: la colección imperial de animales fundada en 1752",
+          "text": "El zoológico de Viena nació como una colección imperial de animales en el parque de Schönbrunn. Lo impulsó Francisco Esteban de Lorena, esposo de María Teresa; la primera visita documentada al recinto casi terminado tuvo lugar el 31 de julio de 1752, fecha que se celebra como aniversario del zoo. Al principio estaba reservado a la familia imperial y a invitados aristocráticos; en 1778 abrió al público los domingos. El pabellón octogonal central, terminado en 1759, sigue siendo su núcleo histórico. Se considera el zoológico más antiguo del mundo que continúa en funcionamiento y forma parte del sitio UNESCO de Schönbrunn."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hermesvilla: el «palacio de los sueños» que Francisco José regaló a Sisi",
+          "text": "Hermesvilla se encuentra en el antiguo coto de caza imperial de Lainzer Tiergarten. El emperador Francisco José mandó construirla para su esposa Isabel, conocida como Sisi, con la esperanza de que aquella residencia campestre la retuviera más tiempo en Viena. El arquitecto Carl von Hasenauer construyó la villa entre 1882 y 1886; el emperador se la regaló a Isabel en 1886. Artistas historicistas destacados, entre ellos Hans Makart, Franz Matsch y Gustav Klimt, participaron en sus interiores. La exposición del Wien Museum muestra la vida privada de la pareja mediante mobiliario original, documentos y objetos personales."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lainzer Tiergarten: antiguo coto imperial convertido en paisaje protegido",
+          "text": "Lainzer Tiergarten es un amplio paisaje natural y cultural en el extremo occidental de Viena. Su historia se remonta a un coto de caza medieval y el territorio adquirió aproximadamente su extensión actual hacia 1780. El muro de piedra, de unos 22 kilómetros, se construyó entre 1782 y 1787 bajo José II. Tras el fin de la monarquía, el recinto comenzó a abrirse al público desde 1919. Fue declarado reserva natural en 1941, pasó a formar parte de la Reserva de la Biosfera de los Bosques de Viena en 2005 y en 2008 se incorporó también a la red europea de espacios protegidos. Conserva ecosistemas forestales, fauna silvestre y huellas de la gestión paisajística de los Habsburgo."
+        },
+        {
+          "id": "fact_005",
+          "title": "Villa Klimt en Unter St. Veit: el último estudio del pintor",
+          "text": "En 1911 Gustav Klimt alquiló una casa en Feldmühlgasse, en el barrio de Unter St. Veit, y la transformó en estudio. Trabajó allí durante sus últimos años y creó sus últimas pinturas inacabadas. Ya existía un edificio en este lugar hacia 1860. La villa se amplió tras la muerte de Klimt en 1918 y sus propietarios fueron obligados a venderla durante el periodo nazi. La propiedad fue restituida en 1948 y, en 1954, la casa y el jardín pasaron a la República de Austria. La actual Klimt Villa conserva la memoria del estudio y de la última etapa creativa del artista en Hietzing."
+        },
+        {
+          "id": "fact_006",
+          "title": "Centro ORF de Küniglberg: sede modernista de la radiotelevisión pública austríaca",
+          "text": "La radiotelevisión pública austríaca ORF estableció en Küniglberg, en Hietzing, un gran centro común diseñado por el arquitecto Roland Rainer. Rainer recibió el encargo el 8 de mayo de 1968; las obras comenzaron a finales de los años sesenta y el complejo entró en funcionamiento por etapas entre 1972 y 1975. Su arquitectura combina instalaciones técnicas de producción con espacios representativos y el paisaje circundante, y constituye uno de los conjuntos destacados de la arquitectura vienesa de posguerra. En 2007 se protegieron como monumento amplias partes del centro. El lugar documenta la transformación de la radio y la televisión en la era de los medios de masas y la arquitectura austríaca de posguerra."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Place Hietzinger",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schönbrunn : résidence d’été des Habsbourg et ensemble baroque de l’UNESCO",
+          "text": "Schönbrunn est passé d’un pavillon de chasse à la grande résidence d’été des Habsbourg. La reconstruction décisive a commencé durant l’hiver 1742–1743 sous Marie-Thérèse ; l’architecte Nikolaus Pacassi a remanié les intérieurs et les façades, puis les jardins ont été réaménagés dans les années 1770. Le palais a servi la cour impériale jusqu’à la fin de la monarchie en 1918. Le palais et ses jardins sont aujourd’hui inscrits au patrimoine mondial de l’UNESCO : un ensemble baroque remarquablement préservé où architecture, sculpture et paysage forment un tout."
+        },
+        {
+          "id": "fact_002",
+          "title": "Tiergarten Schönbrunn : la ménagerie impériale fondée en 1752",
+          "text": "Le zoo de Vienne est né comme ménagerie impériale dans le parc de Schönbrunn. Son aménagement fut commandé par François-Étienne de Lorraine, époux de Marie-Thérèse ; la première visite attestée de la ménagerie presque achevée eut lieu le 31 juillet 1752, date célébrée comme l’anniversaire du zoo. D’abord réservée à la famille impériale et aux invités aristocratiques, elle ouvrit au public le dimanche à partir de 1778. Le pavillon central octogonal, achevé en 1759, demeure son cœur historique. Le Tiergarten Schönbrunn est considéré comme le plus ancien zoo encore en activité au monde et fait partie du site UNESCO de Schönbrunn."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hermesvilla : le « château des rêves » offert par François-Joseph à Sisi",
+          "text": "La Hermesvilla se trouve dans l’ancien domaine de chasse impérial du Lainzer Tiergarten. L’empereur François-Joseph la fit construire pour son épouse Élisabeth, dite Sisi, dans l’espoir que cette résidence champêtre romantique la garderait plus souvent à Vienne. L’architecte Carl von Hasenauer bâtit la villa de 1882 à 1886 ; l’empereur l’offrit à Élisabeth en 1886. Des artistes historicistes renommés, dont Hans Makart, Franz Matsch et Gustav Klimt, contribuèrent à ses intérieurs. L’exposition du Wien Museum évoque la vie privée du couple impérial grâce au mobilier d’origine, aux documents et aux objets personnels."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lainzer Tiergarten : ancien domaine de chasse impérial devenu paysage protégé",
+          "text": "Le Lainzer Tiergarten est un vaste paysage naturel et culturel à l’ouest de Vienne. Son histoire remonte à un territoire de chasse médiéval ; son étendue actuelle s’est constituée vers 1780. Le mur de pierre, long d’environ 22 kilomètres, fut construit entre 1782 et 1787 sous Joseph II. Après la fin de la monarchie, le domaine s’ouvrit progressivement au public à partir de 1919. Il devint réserve naturelle en 1941, fut intégré à la réserve de biosphère du Wienerwald en 2005 et classé également comme site européen protégé en 2008. Il conserve des écosystèmes forestiers, une faune sauvage et les traces de la gestion paysagère des Habsbourg."
+        },
+        {
+          "id": "fact_005",
+          "title": "Villa Klimt à Unter St. Veit : le dernier atelier du peintre",
+          "text": "En 1911, Gustav Klimt loua une maison dans la Feldmühlgasse, à Unter St. Veit, et la fit transformer en atelier. Il y travailla durant les dernières années de sa vie et y réalisa ses dernières œuvres inachevées. Une maison existait déjà à cet emplacement vers 1860. La villa fut agrandie après la mort de Klimt en 1918 et ses propriétaires furent contraints de la vendre sous le régime nazi. Le bien fut restitué en 1948 ; en 1954, la maison et le jardin passèrent à la République d’Autriche. La Klimt Villa actuelle conserve la mémoire de l’atelier et de la dernière période créatrice du peintre à Hietzing."
+        },
+        {
+          "id": "fact_006",
+          "title": "Centre ORF du Küniglberg : siège moderniste de l’audiovisuel public autrichien",
+          "text": "Le radiodiffuseur public autrichien ORF a installé à Küniglberg, dans le quartier de Hietzing, un grand centre commun conçu par l’architecte Roland Rainer. Rainer reçut la commande le 8 mai 1968 ; la construction commença à la fin des années 1960 et le complexe fut mis en service progressivement de 1972 à 1975. Son architecture associe des installations techniques de production à des espaces représentatifs et au paysage environnant ; elle compte parmi les ensembles marquants de l’après-guerre à Vienne. De vastes parties du centre furent classées monuments historiques en 2007. Le site témoigne de l’évolution de la radio et de la télévision à l’ère des médias de masse ainsi que de l’architecture autrichienne d’après-guerre."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Piazza Hietzinger",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schönbrunn: residenza estiva degli Asburgo e complesso barocco UNESCO",
+          "text": "Schönbrunn si trasformò da residenza di caccia nella grande residenza estiva degli Asburgo. La ricostruzione decisiva iniziò nell’inverno 1742–1743 sotto Maria Teresa; l’architetto Nikolaus Pacassi rinnovò gli interni e le facciate, mentre i giardini furono ridisegnati negli anni Settanta del Settecento. Il palazzo servì la corte imperiale fino alla fine della monarchia nel 1918. Oggi il palazzo e i giardini fanno parte del Patrimonio mondiale UNESCO: un complesso barocco eccezionalmente conservato in cui architettura, scultura e paesaggio costituiscono un insieme unitario."
+        },
+        {
+          "id": "fact_002",
+          "title": "Tiergarten Schönbrunn: il serraglio imperiale fondato nel 1752",
+          "text": "Lo zoo di Vienna nacque come serraglio imperiale nel parco di Schönbrunn. Fu voluto da Francesco Stefano di Lorena, marito di Maria Teresa; la prima visita documentata al serraglio quasi completato avvenne il 31 luglio 1752, data oggi celebrata come compleanno dello zoo. In origine era riservato alla famiglia imperiale e agli ospiti aristocratici; dal 1778 aprì al pubblico la domenica. Il padiglione centrale ottagonale, terminato nel 1759, ne costituisce ancora il nucleo storico. Il Tiergarten Schönbrunn è considerato il più antico zoo del mondo ancora in attività e si trova nel sito UNESCO di Schönbrunn."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hermesvilla: il «castello dei sogni» donato da Francesco Giuseppe a Sisi",
+          "text": "La Hermesvilla sorge nell’antica riserva di caccia imperiale del Lainzer Tiergarten. L’imperatore Francesco Giuseppe la fece costruire per la moglie Elisabetta, detta Sisi, nella speranza che la romantica residenza di campagna la trattenesse più spesso a Vienna. L’architetto Carl von Hasenauer realizzò la villa tra il 1882 e il 1886; nel 1886 l’imperatore la donò a Elisabetta. Importanti artisti dello storicismo, tra cui Hans Makart, Franz Matsch e Gustav Klimt, contribuirono agli interni. L’esposizione del Wien Museum racconta la vita privata della coppia imperiale attraverso arredi originali, documenti e oggetti personali."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lainzer Tiergarten: da riserva di caccia imperiale a paesaggio protetto",
+          "text": "Il Lainzer Tiergarten è un vasto paesaggio naturale e culturale sul margine occidentale di Vienna. La sua storia risale a un territorio di caccia medievale e l’area raggiunse all’incirca l’estensione attuale intorno al 1780. Il muro in pietra, lungo circa 22 chilometri, fu costruito tra il 1782 e il 1787 sotto Giuseppe II. Dopo la fine della monarchia, dal 1919 l’area fu gradualmente aperta al pubblico. Nel 1941 divenne riserva naturale, nel 2005 entrò nella Riserva della biosfera del Wienerwald e nel 2008 fu riconosciuta anche come area europea protetta. Conserva ecosistemi forestali, fauna selvatica e tracce della gestione del paesaggio in epoca asburgica."
+        },
+        {
+          "id": "fact_005",
+          "title": "Villa Klimt a Unter St. Veit: l’ultimo atelier del pittore",
+          "text": "Nel 1911 Gustav Klimt prese in affitto una casa nella Feldmühlgasse, nel quartiere di Unter St. Veit, e la trasformò in atelier. Vi lavorò negli ultimi anni della sua vita e realizzò qui le sue ultime opere rimaste incompiute. Sul posto esisteva già un edificio intorno al 1860. Dopo la morte di Klimt nel 1918 la villa fu ampliata; durante il nazismo i proprietari furono costretti a venderla. La proprietà fu restituita nel 1948 e nel 1954 la casa e il giardino passarono alla Repubblica d’Austria. L’attuale Klimt Villa conserva la memoria dell’atelier e dell’ultima fase creativa dell’artista a Hietzing."
+        },
+        {
+          "id": "fact_006",
+          "title": "Centro ORF sul Küniglberg: sede modernista della radiotelevisione pubblica austriaca",
+          "text": "L’emittente pubblica austriaca ORF realizzò sul Küniglberg, a Hietzing, un grande centro comune progettato dall’architetto Roland Rainer. Rainer ricevette l’incarico l’8 maggio 1968; i lavori iniziarono alla fine degli anni Sessanta e il complesso entrò in funzione gradualmente tra il 1972 e il 1975. L’architettura unisce strutture tecniche per la produzione a spazi rappresentativi e al paesaggio circostante, formando uno dei complessi più significativi dell’architettura viennese del dopoguerra. Nel 2007 ampie parti del centro furono sottoposte a tutela monumentale. Il luogo documenta la trasformazione della radio e della televisione nell’era dei mass media e l’architettura austriaca del dopoguerra."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Hietzinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schönbrunn: zomerresidentie van de Habsburgers en barok UNESCO-ensemble",
+          "text": "Schönbrunn ontwikkelde zich van jachtslot tot de grote zomerresidentie van de Habsburgers. De beslissende verbouwing begon in de winter van 1742–1743 onder Maria Theresia; architect Nikolaus Pacassi veranderde de interieurs en gevels, waarna de tuinen in de jaren 1770 opnieuw werden aangelegd. Het paleis bleef tot het einde van de monarchie in 1918 in gebruik bij het keizerlijk hof. Tegenwoordig behoren het paleis en de tuinen tot het UNESCO-werelderfgoed: een uitzonderlijk goed bewaard barok ensemble waarin architectuur, beeldhouwkunst en landschap één geheel vormen."
+        },
+        {
+          "id": "fact_002",
+          "title": "Tiergarten Schönbrunn: de keizerlijke menagerie uit 1752",
+          "text": "De dierentuin van Wenen ontstond als keizerlijke menagerie in het park van Schönbrunn. De aanleg werd opgedragen door Frans Stefan van Lotharingen, de echtgenoot van Maria Theresia; het eerste gedocumenteerde bezoek aan de bijna voltooide menagerie vond plaats op 31 juli 1752, nu gevierd als de verjaardag van de dierentuin. Aanvankelijk was zij voorbehouden aan de keizerlijke familie en aristocratische gasten; vanaf 1778 was zij op zondag ook toegankelijk voor het publiek. Het achthoekige centrale paviljoen uit 1759 vormt nog steeds de historische kern. Tiergarten Schönbrunn geldt als de oudste nog bestaande dierentuin ter wereld en ligt in het UNESCO-werelderfgoed Schönbrunn."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hermesvilla: het ‘droomkasteel’ dat Frans Jozef aan Sisi schonk",
+          "text": "De Hermesvilla ligt in het voormalige keizerlijke jachtgebied Lainzer Tiergarten. Keizer Frans Jozef liet haar bouwen voor zijn vrouw Elisabeth, bekend als Sisi, in de hoop dat het romantische buitenverblijf haar vaker in Wenen zou houden. Architect Carl von Hasenauer bouwde de villa van 1882 tot 1886; in 1886 schonk de keizer haar aan Elisabeth. Vooraanstaande kunstenaars uit het historisme, onder wie Hans Makart, Franz Matsch en Gustav Klimt, werkten aan de interieurs. De tentoonstelling van het Wien Museum belicht het privéleven van het keizerlijke paar met originele meubels, documenten en persoonlijke voorwerpen."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lainzer Tiergarten: voormalig keizerlijk jachtgebied wordt beschermd landschap",
+          "text": "Lainzer Tiergarten is een uitgestrekt natuur- en cultuurlandschap aan de westelijke rand van Wenen. De geschiedenis gaat terug tot een middeleeuws jachtgebied; rond 1780 kreeg het terrein ongeveer zijn huidige omvang. De stenen muur, ongeveer 22 kilometer lang, werd tussen 1782 en 1787 onder Jozef II gebouwd. Na het einde van de monarchie werd het gebied vanaf 1919 geleidelijk opengesteld voor het publiek. In 1941 werd het een natuurreservaat, in 2005 onderdeel van het Biosfeerpark Wienerwald en in 2008 ook een Europees beschermd gebied. Het bewaart bosecosystemen en wilde dieren, maar ook sporen van het Habsburgse landschapsbeheer."
+        },
+        {
+          "id": "fact_005",
+          "title": "Klimt Villa in Unter St. Veit: het laatste atelier van de schilder",
+          "text": "Gustav Klimt huurde in 1911 een huis in de Feldmühlgasse in de wijk Unter St. Veit en liet het tot atelier verbouwen. Hij werkte er in de laatste jaren van zijn leven en maakte er zijn laatste, onvoltooide schilderijen. Op deze plek stond al rond 1860 een gebouw. Na Klimts dood in 1918 werd de villa uitgebreid; tijdens het naziregime werden de eigenaars gedwongen het pand te verkopen. Het eigendom werd in 1948 teruggegeven en in 1954 kwamen huis en tuin in handen van de Republiek Oostenrijk. De huidige Klimt Villa bewaart de herinnering aan het atelier en aan de late creatieve periode van de kunstenaar in Hietzing."
+        },
+        {
+          "id": "fact_006",
+          "title": "ORF-centrum op de Küniglberg: modernistische thuisbasis van de Oostenrijkse publieke omroep",
+          "text": "De Oostenrijkse publieke omroep ORF vestigde op de Küniglberg in Hietzing een groot gezamenlijk productiecentrum, ontworpen door architect Roland Rainer. Rainer kreeg de opdracht op 8 mei 1968; de bouw begon aan het einde van de jaren zestig en het complex werd tussen 1972 en 1975 gefaseerd in gebruik genomen. De architectuur combineert technische productieruimten met representatieve ruimtes en het omliggende landschap en is een van de markante naoorlogse bouwensembles van Wenen. Grote delen van het centrum werden in 2007 beschermd als monument. De locatie documenteert zowel de ontwikkeling van radio en televisie in het massamediale tijdperk als de naoorlogse Oostenrijkse architectuur."
+        }
+      ]
+    }
+  }
 }
