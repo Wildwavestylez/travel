@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s3",
-        "s5",
-        "s18"
+        "https://www.pobedim.sk/obec/historia-a-pamiatky/archeologia/",
+        "https://cevnad.sav.sk/aktivita_1_1/SZ_03.pdf",
+        "https://varak.hu/latnivalo/index/2736-Pobedeny-Var/"
       ],
       "map_category": "archaeological_site",
       "location": {
@@ -43,8 +43,8 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s3",
-        "s5"
+        "https://www.pobedim.sk/obec/historia-a-pamiatky/archeologia/",
+        "https://cevnad.sav.sk/aktivita_1_1/SZ_03.pdf"
       ],
       "map_category": "archaeological_site",
       "location": {
@@ -64,9 +64,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s6",
-        "s7",
-        "s4"
+        "https://www.pobedim.sk/obec/historia-a-pamiatky/kostol-sv-michala-archanjela/",
+        "https://www.pamiatkynaslovensku.sk/pobedim-kostol-sv-michala-archanjela",
+        "https://www.pobedim.sk/obec/historia-a-pamiatky/historia-obce/"
       ],
       "map_category": "religious_site",
       "location": {
@@ -86,8 +86,8 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s8",
-        "s2"
+        "https://www.pobedim.sk/obec/historia-a-pamiatky/osobnosti/jan-holly-27sk.html",
+        "https://www.uvo.gov.sk/vestnik-a-registre/vestnik/oznamenie/detail/1412897"
       ],
       "map_category": "personality",
       "location": {
@@ -107,9 +107,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s12",
-        "s13",
-        "s14"
+        "https://www.rommuz.cz/file/other/odborna-verejnost/bulletin/bulletin_mrk_26_2017.pdf",
+        "https://www.stvr.sk/radio/archiv/11316/2437317",
+        "https://www.holocaust.cz/dejiny/pronasledovani-a-genocida-romu/pronasledovani-a-genocida-romu-v-ceskych-zemich/romove-v-ceskoslovensku-pred-nemeckou-okupaci/pogrom-v-pobedimi/"
       ],
       "map_category": "historical_monument",
       "location": null
@@ -121,8 +121,8 @@
       "category": "tourism_and_surroundings",
       "priority": "C",
       "sources": [
-        "s9",
-        "s11"
+        "https://www.pobedim.sk/obec/historia-a-pamiatky/rolnicky-dom/",
+        "https://www.piestanskydennik.sk/2010/07/07/rolnicka-historia-v-obci-pobedim/"
       ],
       "map_category": "museum",
       "location": {
@@ -142,9 +142,9 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s4",
-        "s10",
-        "s11"
+        "https://www.pobedim.sk/obec/historia-a-pamiatky/historia-obce/",
+        "https://www.pobedim.sk/obec/historia-a-pamiatky/historicka-fotogaleria-obce/narodne-kulturne-pamiatky-mlyn-616sk.html",
+        "https://www.piestanskydennik.sk/2010/07/07/rolnicka-historia-v-obci-pobedim/"
       ],
       "map_category": "technical_heritage",
       "location": null
@@ -152,109 +152,91 @@
   ],
   "sources": [
     {
-      "id": "s1",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "ÚVO – Obec Pobedim, adresa a PSČ 91623",
       "url": "https://www.uvo.gov.sk/vestnik-a-registre/vestnik/oznamenie/detail/1412897",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Pobedim – Archeológia",
       "url": "https://www.pobedim.sk/obec/historia-a-pamiatky/archeologia/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Pobedim – História obce",
       "url": "https://www.pobedim.sk/obec/historia-a-pamiatky/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Archeologický ústav SAV – Pobedimské Hradištia",
       "url": "https://cevnad.sav.sk/aktivita_1_1/SZ_03.pdf",
       "type": "university"
     },
     {
-      "id": "s6",
       "title": "Obec Pobedim – Kostol sv. Michala archanjela",
       "url": "https://www.pobedim.sk/obec/historia-a-pamiatky/kostol-sv-michala-archanjela/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Pobedim: Kostol sv. Michala",
       "url": "https://www.pamiatkynaslovensku.sk/pobedim-kostol-sv-michala-archanjela",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Obec Pobedim – Ján Hollý",
       "url": "https://www.pobedim.sk/obec/historia-a-pamiatky/osobnosti/jan-holly-27sk.html",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Obec Pobedim – Roľnícky dom",
       "url": "https://www.pobedim.sk/obec/historia-a-pamiatky/rolnicky-dom/",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Obec Pobedim – Národné kultúrne pamiatky: mlyn",
       "url": "https://www.pobedim.sk/obec/historia-a-pamiatky/historicka-fotogaleria-obce/narodne-kulturne-pamiatky-mlyn-616sk.html",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Piešťanský denník – Roľnícka história v obci Pobedim",
       "url": "https://www.piestanskydennik.sk/2010/07/07/rolnicka-historia-v-obci-pobedim/",
       "type": "regional"
     },
     {
-      "id": "s12",
       "title": "Pavel Baloun – Protromský pogrom v Pobedimi v roce 1928, Bulletin Muzea romské kultury 26/2017",
       "url": "https://www.rommuz.cz/file/other/odborna-verejnost/bulletin/bulletin_mrk_26_2017.pdf",
       "type": "university"
     },
     {
-      "id": "s13",
       "title": "STVR – Pobedim 1928",
       "url": "https://www.stvr.sk/radio/archiv/11316/2437317",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Holocaust.cz – Pogrom v Pobedimi",
       "url": "https://www.holocaust.cz/dejiny/pronasledovani-a-genocida-romu/pronasledovani-a-genocida-romu-v-ceskych-zemich/romove-v-ceskoslovensku-pred-nemeckou-okupaci/pogrom-v-pobedimi/",
       "type": "specialist"
     },
     {
-      "id": "s15",
       "title": "Velemjáró – Pobedény/Pobedim: souřadnice obce",
       "url": "https://velemjaro.sk/telepulestar/pobedeny",
       "type": "other"
     },
     {
-      "id": "s16",
       "title": "Pamiatky na Slovensku – Kostel sv. Michala: poloha a souřadnice",
       "url": "https://www.pamiatkynaslovensku.sk/pobedim-kostol-sv-michala-archanjela",
       "type": "specialist"
     },
     {
-      "id": "s17",
       "title": "Vypadni.sk – Roľnícky dom: poloha a návštěvnické informace",
       "url": "https://www.vypadni.sk/sk/rolnicky-dom-v-pobedime",
       "type": "regional"
     },
     {
-      "id": "s18",
       "title": "Várak.hu – Pobedimské hradiště: poloha",
       "url": "https://varak.hu/latnivalo/index/2736-Pobedeny-Var/",
       "type": "specialist"
