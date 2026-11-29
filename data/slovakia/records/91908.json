@@ -1,4 +1,569 @@
 {
   "postcode": "91908",
-  "status": "placeholder"
+  "city": "Boleráz",
+  "district": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "representative_place": "Historické centrum Bolerázu u farního kostela sv. Michaela archanděla",
+  "representative_point": {
+    "lat": 48.465876,
+    "lon": 17.490343
+  },
+  "access_point": {
+    "lat": 48.465876,
+    "lon": 17.490343
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Bolerázská skupina a pravěké osídlení obce",
+      "text": "Boleráz dal jméno starší vývojové fázi kultury s kanelovanou keramikou, kterou Bohuslav Novotný typologicky vymezil roku 1958 a Evžen F. Neústupný dále definoval roku 1959. Tato skupina se rozšířila na jihozápadním Slovensku, Moravě, ve Slezsku, části Polska, Dolním Rakousku, Burgenlandu a Korutanech. V katastru Bolerázu je doloženo nejméně pět jejích sídlišť, žádné však nebylo systematicky prozkoumáno. Archeologické nálezy dokládají také solutréenský jaspisový artefakt, velkomoravské výšinné sídliště a základy románského kostela s pohřebištěm z 11.–12. století. Jde o mimořádně vrstevnatou archeologickou krajinu, nikoli o jedno izolované naleziště.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.boleraz.sk/obec-2/historia/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_6f2ae1b2-310c-4a3c-a583-fe78bb57bbb7",
+        "https://www.apsida.sk/c/1887/boleraz"
+      ],
+      "location": {
+        "name": "Archeologické lokality v katastri Bolerázu – orientačný bod pri farskom kostole",
+        "lat": 48.465876,
+        "lon": 17.490343,
+        "type": "archaeological_site",
+        "accuracy": "area_representative",
+        "source": "https://www.pamiatkynaslovensku.sk/boleraz-kostol-sv-michala-archanjela",
+        "address": null
+      },
+      "map_category": "archaeological_site"
+    },
+    {
+      "id": "fact_002",
+      "title": "Hradisko Zámok: opevněné sídliště starší doby bronzové",
+      "text": "Na terénní vyvýšenině Zámok jihozápadně od Bolerázu stálo výšinné opevněné sídliště starší doby bronzové, datované přibližně kolem roku 1500 př. n. l. Jeho obranu tvořil val s palisádou a příkopem. Nálezy dokládají život v opevněném sídlišti v době rozvoje metalurgie a specializovaných řemesel. Podle obecní historie se obyvatelé postupně přesunuli do nižších poloh blíže k vodnímu toku, nikoli po nepřátelském útoku. Pozdější navážení odpadu poškodilo části lokality a výzkum zůstává omezený. Zámok je důležitým bodem pro pochopení pravěkého osídlení Trnavské pahorkatiny.",
+      "category": "heritage_and_monuments",
+      "priority": "C",
+      "sources": [
+        "https://www.boleraz.sk/obec-2/historia/",
+        "https://www.pamiatkynaslovensku.sk/boleraz-hradisko-zamok"
+      ],
+      "location": {
+        "name": "Výšinné hradisko Zámok, Boleráz",
+        "lat": 48.465637,
+        "lon": 17.493273,
+        "type": "archaeological_site",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/boleraz-hradisko-zamok",
+        "address": null
+      },
+      "map_category": "archaeological_site"
+    },
+    {
+      "id": "fact_003",
+      "title": "Boleráz a Klčovany: středověké listiny, tržní práva a znovuosídlení",
+      "text": "Boleráz je písemně doložen 11. května 1240, kdy král Béla IV. daroval výnosy z obce trnavským klariskám; roku 1247 následovala listina o darování samotné vsi a v roce 1256 byly vymezeny její hranice. V této listině se objevuje také tehdejší název Klčovan Kulchvan. Klčovany jsou samostatně doloženy už roku 1231, ale po tureckém nájezdu roku 1530 zpustly a v letech 1566–1567 byly znovu osídleny. Boleráz se od roku 1590 rozvíjel jako zeměpanské městečko, roku 1617 se zde vybíralo mýto a v roce 1634 bylo rozšířeno tržní a jarmareční právo. Obě obce byly spojeny do jedné samosprávy roku 1960.",
+      "category": "history",
+      "priority": "C",
+      "sources": [
+        "https://www.boleraz.sk/obec-2/historia/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_6f2ae1b2-310c-4a3c-a583-fe78bb57bbb7"
+      ],
+      "location": {
+        "name": "Historické centrum Bolerázu – orientačný bod pre dejiny obce a Klčovian",
+        "lat": 48.465876,
+        "lon": 17.490343,
+        "type": "historic_settlement",
+        "accuracy": "area_representative",
+        "source": "https://www.boleraz.sk/obec-2/historia/",
+        "address": null
+      },
+      "map_category": "historic_city"
+    },
+    {
+      "id": "fact_004",
+      "title": "Bolerázská fajansa a tradice džbánkářství",
+      "text": "Boleráz patřil mezi významná střediska západoslovenského džbánkářství, které se zde rozvinulo v 18. století díky potomkům habánských řemeslníků. Výraznou roli hrála rodina Kittových, doložená v obci od poslední třetiny 18. století, a také rod Odlerových. Místní dílny přebíraly tvary a dekory od holíčské manufaktury, ale vytvořily vlastní rozpoznatelný rukopis: červeně malovanou keramiku, velké žluté květy a kopretiny, zelené stromkové motivy a dekor označovaný jako „mykáčik“. Některé výrobky se vypalovaly „na třetí oheň“. Bolerázské fajánsové talíře a poklopy jsou součástí sbírek Slovenského národního muzea na Červeném Kameni. Tradice zde přetrvala do přelomu 19. a 20. století.",
+      "category": "culture_and_industry",
+      "priority": "C",
+      "sources": [
+        "https://www.ludovakultura.sk/en/polozka-encyklopedie/dzbankarstvo/",
+        "https://bratislavskykraj.sk/wp-content/uploads/2023/02/bsk-tradicia-keramiky-v-bratislavkej-zupe-a-jej-kreativne-reflexie-2017-web.pdf",
+        "https://uluv.sk/casopis-rud/4-2013/z-holica-k-bolerazskym-dzbankarom/"
+      ],
+      "location": {
+        "name": "Boleráz – historické centrum miestnej džbankárskej tradície",
+        "lat": 48.465876,
+        "lon": 17.490343,
+        "type": "historic_settlement",
+        "accuracy": "area_representative",
+        "source": "https://uluv.sk/casopis-rud/4-2013/z-holica-k-bolerazskym-dzbankarom/",
+        "address": null
+      },
+      "map_category": "local_culture"
+    },
+    {
+      "id": "fact_005",
+      "title": "Farní kostel sv. Michaela archanděla v Bolerázu",
+      "text": "Současný barokní farní kostel sv. Michaela archanděla vznikl po zboření staršího chrámu v roce 1786; základní kámen nové stavby byl položen téhož roku a kostel byl dokončen roku 1787. Jednolodní stavba s věží a barokním vybavením stojí v historickém jádru obce. Hlavní oltář je datován rokem 1767, tedy obdobím před výstavbou dnešního chrámu, a připomíná kontinuitu farního života mezi starším a novým kostelem. Sv. Michal se objevil také na novější obecní pečeti. Kostel je hlavní sakrální dominantou Bolerázu a navazuje na mnohem starší křesťanskou tradici doloženou románským kostelem z 11.–12. století.",
+      "category": "architecture_and_urbanism",
+      "priority": "C",
+      "sources": [
+        "https://www.boleraz.sk/obec-2/historia/",
+        "https://www.boleraz.sk/obec-2/pamiatky-a-pamatihodnosti/",
+        "https://www.pamiatkynaslovensku.sk/boleraz-kostol-sv-michala-archanjela"
+      ],
+      "location": {
+        "name": "Kostol svätého Michala Archanjela, Boleráz",
+        "lat": 48.465876,
+        "lon": 17.490343,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/boleraz-kostol-sv-michala-archanjela",
+        "address": null
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_006",
+      "title": "Kostel Narození Panny Marie v Klčovanech",
+      "text": "Klčovany, dnes místní část obce Boleráz, mají vlastní sakrální historii. První kostelík je v obecní chronologii doložen roku 1733 a stál v prostoru dnešního hřbitova. Současný kostel Narození Panny Marie vznikl v polovině 19. století; místní historický přehled uvádí rok 1856, zatímco stručný profil obce uvádí 1868, proto je bezpečnější držet se datace do poloviny století. Jednolodní stavba s věží tvoří duchovní centrum Klčovan. Připomíná, že dnešní obec vznikla spojením dvou původně samostatných sídel, která si zachovala vlastní místní identitu i po správním sloučení v roce 1960.",
+      "category": "architecture_and_urbanism",
+      "priority": "C",
+      "sources": [
+        "https://www.boleraz.sk/obec-2/historia/",
+        "https://www.pamiatkynaslovensku.sk/klcovany-kostol-narodenia-panny-marie",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_6f2ae1b2-310c-4a3c-a583-fe78bb57bbb7"
+      ],
+      "location": {
+        "name": "Kostol Narodenia Panny Márie, Klčovany",
+        "lat": 48.455751,
+        "lon": 17.502001,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/klcovany-kostol-narodenia-panny-marie",
+        "address": null
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_007",
+      "title": "Bolerázská škrobárna a vznik známých slovenských potravinářských značek",
+      "text": "Průmyslová výroba v Bolerázu má kořeny v podniku založeném roku 1912; místní škrobárna začala po první světové válce zpracovávat škrob a v letech 1924–1927 přešla na výrobu z kukuřice. Po druhé světové válce se závod Slovenské škrobárne stal důležitým výrobcem pudinkových prášků BB, Zlatý klas a Amyl. V 60. letech se k nim přidaly kukuřičný škrob Gustin a bramborový Solamyl. Po roce 1989 závod prošel změnami vlastníků; v roce 1993 získal Dr. Oetker značky a receptury a v roce 2015 přešla společnost AMYLUM SLOVAKIA pod Tate & Lyle. Bolerázský provoz dnes funguje jako kukuřičný mokrý mlýn a dodává potravinářské a průmyslové suroviny i na zahraniční trhy.",
+      "category": "culture_and_industry",
+      "priority": "C",
+      "sources": [
+        "https://www.oetker.sk/inspiration/zlaty-klas/cesta-k-zlatej-tradicii",
+        "https://hnonline.sk/prakticke-hn/244260-potravinarske-skroby-solamyl-a-gustin",
+        "https://www.tateandlyle.com/about-us/our-locations",
+        "https://www.tateandlyle.com/tate-lyle-boleraz",
+        "https://www.antimon.gov.sk/koncentracie-pmu-schvalil-koncentraciu-spolocnosti-tate-lyle-a-amylum-slovakia/",
+        "https://www.enviroportal.sk/eia/dokument/360133?uid=92fa9ebac53c4aba453b627aee252a474ff0078f"
+      ],
+      "location": {
+        "name": "Železničná stanica Boleráz – orientačný bod pri priemyselnom areáli Tate & Lyle",
+        "lat": 48.47022,
+        "lon": 17.49847,
+        "type": "railway_station",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/N1040818111",
+        "address": null
+      },
+      "map_category": "technical_heritage"
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "https://www.posta.sk/subory/37746/zoznam-post-s-rozsirenym-predajom.pdf",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Zoznam pôšt s rozšíreným predajom; oficiálna adresa obce Boleráz a údaje o miestnych častiach",
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": null,
+    "postcode_override_reason": null,
+    "geographic_authority": "Ústredný portál verejnej správy a oficiálna stránka obce Boleráz; polohy objektov doložené zdrojmi uvedenými pri jednotlivých faktoch."
+  },
+  "sources": [
+    {
+      "title": "Slovenská pošta – Zoznam pôšt s rozšíreným predajom",
+      "url": "https://www.posta.sk/subory/37746/zoznam-post-s-rozsirenym-predajom.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Obec Boleráz – oficiálna adresa a kontakt",
+      "url": "https://www.boleraz.sk/kontakt/",
+      "type": "official"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – Informácie o obci Boleráz",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_6f2ae1b2-310c-4a3c-a583-fe78bb57bbb7",
+      "type": "official"
+    },
+    {
+      "title": "Obec Boleráz – História obce",
+      "url": "https://www.boleraz.sk/obec-2/historia/",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Boleráz, hradisko Zámok",
+      "url": "https://www.pamiatkynaslovensku.sk/boleraz-hradisko-zamok",
+      "type": "specialist"
+    },
+    {
+      "title": "Apsida – Boleráz, zaniknutý románsky kostol",
+      "url": "https://www.apsida.sk/c/1887/boleraz",
+      "type": "specialist"
+    },
+    {
+      "title": "Centrum pre tradičnú ľudovú kultúru – Džbankárstvo",
+      "url": "https://www.ludovakultura.sk/en/polozka-encyklopedie/dzbankarstvo/",
+      "type": "official"
+    },
+    {
+      "title": "Bratislavský samosprávny kraj – Tradícia keramiky v Bratislavskej župe",
+      "url": "https://bratislavskykraj.sk/wp-content/uploads/2023/02/bsk-tradicia-keramiky-v-bratislavkej-zupe-a-jej-kreativne-reflexie-2017-web.pdf",
+      "type": "regional"
+    },
+    {
+      "title": "ÚĽUV – Z Holíča k bolerázskym džbankárom",
+      "url": "https://uluv.sk/casopis-rud/4-2013/z-holica-k-bolerazskym-dzbankarom/",
+      "type": "specialist"
+    },
+    {
+      "title": "Obec Boleráz – Pamiatky a pamätihodnosti",
+      "url": "https://www.boleraz.sk/obec-2/pamiatky-a-pamatihodnosti/",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Boleráz, Kostol sv. Michala Archanjela",
+      "url": "https://www.pamiatkynaslovensku.sk/boleraz-kostol-sv-michala-archanjela",
+      "type": "specialist"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Klčovany, Kostol Narodenia Panny Márie",
+      "url": "https://www.pamiatkynaslovensku.sk/klcovany-kostol-narodenia-panny-marie",
+      "type": "specialist"
+    },
+    {
+      "title": "Dr. Oetker – Zlatý klas: cesta k zlatej tradícii",
+      "url": "https://www.oetker.sk/inspiration/zlaty-klas/cesta-k-zlatej-tradicii",
+      "type": "official"
+    },
+    {
+      "title": "HN – Potravinárske škroby Solamyl a Gustin",
+      "url": "https://hnonline.sk/prakticke-hn/244260-potravinarske-skroby-solamyl-a-gustin",
+      "type": "news"
+    },
+    {
+      "title": "Tate & Lyle – Our Locations: Boleraz",
+      "url": "https://www.tateandlyle.com/about-us/our-locations",
+      "type": "official"
+    },
+    {
+      "title": "Tate & Lyle – Tate & Lyle Boleraz",
+      "url": "https://www.tateandlyle.com/tate-lyle-boleraz",
+      "type": "official"
+    },
+    {
+      "title": "Protimonopolný úrad SR – Schválenie koncentrácie Tate & Lyle a AMYLUM SLOVAKIA",
+      "url": "https://www.antimon.gov.sk/koncentracie-pmu-schvalil-koncentraciu-spolocnosti-tate-lyle-a-amylum-slovakia/",
+      "type": "official"
+    },
+    {
+      "title": "Enviroportál MŽP SR – Objekt odvodnenia a sušenia škrobu, Tate & Lyle Boleraz",
+      "url": "https://www.enviroportal.sk/eia/dokument/360133?uid=92fa9ebac53c4aba453b627aee252a474ff0078f",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Železničná stanica Boleráz",
+      "url": "https://mapcarta.com/N1040818111",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Historické centrum Bolerázu u farního kostela sv. Michaela archanděla",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Bolerázská skupina a pravěké osídlení obce",
+          "text": "Boleráz dal jméno starší vývojové fázi kultury s kanelovanou keramikou, kterou Bohuslav Novotný typologicky vymezil roku 1958 a Evžen F. Neústupný dále definoval roku 1959. Tato skupina se rozšířila na jihozápadním Slovensku, Moravě, ve Slezsku, části Polska, Dolním Rakousku, Burgenlandu a Korutanech. V katastru Bolerázu je doloženo nejméně pět jejích sídlišť, žádné však nebylo systematicky prozkoumáno. Archeologické nálezy dokládají také solutréenský jaspisový artefakt, velkomoravské výšinné sídliště a základy románského kostela s pohřebištěm z 11.–12. století. Jde o mimořádně vrstevnatou archeologickou krajinu, nikoli o jedno izolované naleziště."
+        },
+        {
+          "id": "fact_002",
+          "title": "Hradisko Zámok: opevněné sídliště starší doby bronzové",
+          "text": "Na terénní vyvýšenině Zámok jihozápadně od Bolerázu stálo výšinné opevněné sídliště starší doby bronzové, datované přibližně kolem roku 1500 př. n. l. Jeho obranu tvořil val s palisádou a příkopem. Nálezy dokládají život v opevněném sídlišti v době rozvoje metalurgie a specializovaných řemesel. Podle obecní historie se obyvatelé postupně přesunuli do nižších poloh blíže k vodnímu toku, nikoli po nepřátelském útoku. Pozdější navážení odpadu poškodilo části lokality a výzkum zůstává omezený. Zámok je důležitým bodem pro pochopení pravěkého osídlení Trnavské pahorkatiny."
+        },
+        {
+          "id": "fact_003",
+          "title": "Boleráz a Klčovany: středověké listiny, tržní práva a znovuosídlení",
+          "text": "Boleráz je písemně doložen 11. května 1240, kdy král Béla IV. daroval výnosy z obce trnavským klariskám; roku 1247 následovala listina o darování samotné vsi a v roce 1256 byly vymezeny její hranice. V této listině se objevuje také tehdejší název Klčovan Kulchvan. Klčovany jsou samostatně doloženy už roku 1231, ale po tureckém nájezdu roku 1530 zpustly a v letech 1566–1567 byly znovu osídleny. Boleráz se od roku 1590 rozvíjel jako zeměpanské městečko, roku 1617 se zde vybíralo mýto a v roce 1634 bylo rozšířeno tržní a jarmareční právo. Obě obce byly spojeny do jedné samosprávy roku 1960."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bolerázská fajansa a tradice džbánkářství",
+          "text": "Boleráz patřil mezi významná střediska západoslovenského džbánkářství, které se zde rozvinulo v 18. století díky potomkům habánských řemeslníků. Výraznou roli hrála rodina Kittových, doložená v obci od poslední třetiny 18. století, a také rod Odlerových. Místní dílny přebíraly tvary a dekory od holíčské manufaktury, ale vytvořily vlastní rozpoznatelný rukopis: červeně malovanou keramiku, velké žluté květy a kopretiny, zelené stromkové motivy a dekor označovaný jako „mykáčik“. Některé výrobky se vypalovaly „na třetí oheň“. Bolerázské fajánsové talíře a poklopy jsou součástí sbírek Slovenského národního muzea na Červeném Kameni. Tradice zde přetrvala do přelomu 19. a 20. století."
+        },
+        {
+          "id": "fact_005",
+          "title": "Farní kostel sv. Michaela archanděla v Bolerázu",
+          "text": "Současný barokní farní kostel sv. Michaela archanděla vznikl po zboření staršího chrámu v roce 1786; základní kámen nové stavby byl položen téhož roku a kostel byl dokončen roku 1787. Jednolodní stavba s věží a barokním vybavením stojí v historickém jádru obce. Hlavní oltář je datován rokem 1767, tedy obdobím před výstavbou dnešního chrámu, a připomíná kontinuitu farního života mezi starším a novým kostelem. Sv. Michal se objevil také na novější obecní pečeti. Kostel je hlavní sakrální dominantou Bolerázu a navazuje na mnohem starší křesťanskou tradici doloženou románským kostelem z 11.–12. století."
+        },
+        {
+          "id": "fact_006",
+          "title": "Kostel Narození Panny Marie v Klčovanech",
+          "text": "Klčovany, dnes místní část obce Boleráz, mají vlastní sakrální historii. První kostelík je v obecní chronologii doložen roku 1733 a stál v prostoru dnešního hřbitova. Současný kostel Narození Panny Marie vznikl v polovině 19. století; místní historický přehled uvádí rok 1856, zatímco stručný profil obce uvádí 1868, proto je bezpečnější držet se datace do poloviny století. Jednolodní stavba s věží tvoří duchovní centrum Klčovan. Připomíná, že dnešní obec vznikla spojením dvou původně samostatných sídel, která si zachovala vlastní místní identitu i po správním sloučení v roce 1960."
+        },
+        {
+          "id": "fact_007",
+          "title": "Bolerázská škrobárna a vznik známých slovenských potravinářských značek",
+          "text": "Průmyslová výroba v Bolerázu má kořeny v podniku založeném roku 1912; místní škrobárna začala po první světové válce zpracovávat škrob a v letech 1924–1927 přešla na výrobu z kukuřice. Po druhé světové válce se závod Slovenské škrobárne stal důležitým výrobcem pudinkových prášků BB, Zlatý klas a Amyl. V 60. letech se k nim přidaly kukuřičný škrob Gustin a bramborový Solamyl. Po roce 1989 závod prošel změnami vlastníků; v roce 1993 získal Dr. Oetker značky a receptury a v roce 2015 přešla společnost AMYLUM SLOVAKIA pod Tate & Lyle. Bolerázský provoz dnes funguje jako kukuřičný mokrý mlýn a dodává potravinářské a průmyslové suroviny i na zahraniční trhy."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Historischer Ortskern von Boleráz an der Pfarrkirche des Erzengels Michael",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Die Boleráz-Gruppe und die prähistorische Besiedlung",
+          "text": "Boleráz gab einer frühen Entwicklungsstufe der Kultur mit kannelierter Keramik ihren Namen. Bohuslav Novotný definierte die Gruppe 1958, Evžen F. Neústupný präzisierte sie 1959. Sie verbreitete sich in der Südwestslowakei, Mähren, Schlesien, Teilen Polens, Niederösterreich, dem Burgenland und Kärnten. Im Gemeindegebiet sind mindestens fünf Siedlungen dieser Gruppe belegt, aber keine systematisch erforscht. Funde belegen außerdem einen solutréenzeitlichen Jaspisartefakt, eine großmährische Höhensiedlung und die Fundamente einer romanischen Kirche mit Gräberfeld aus dem 11.–12. Jahrhundert."
+        },
+        {
+          "id": "fact_002",
+          "title": "Die Höhensiedlung Zámok: befestigter Platz der älteren Bronzezeit",
+          "text": "Auf der Erhebung Zámok südwestlich von Boleráz befand sich eine befestigte Höhensiedlung der älteren Bronzezeit, datiert um 1500 v. Chr. Ihre Verteidigung bestand aus einem Wall mit Palisade und Graben. Funde belegen das Leben in einer befestigten Siedlung zur Zeit der Entwicklung von Metallurgie und spezialisierten Handwerken. Laut Ortsgeschichte zogen die Bewohner allmählich in tiefer gelegene Bereiche näher am Wasser, nicht nach einem feindlichen Angriff. Spätere Erd- und Abfallaufschüttungen beschädigten Teile des Areals; die Forschung bleibt begrenzt. Zámok ist wichtig für das Verständnis der Vorgeschichte der Trnava-Hügellandschaft."
+        },
+        {
+          "id": "fact_003",
+          "title": "Boleráz und Klčovany: mittelalterliche Urkunden, Marktrechte und Wiederbesiedlung",
+          "text": "Boleráz ist seit dem 11. Mai 1240 schriftlich belegt, als König Béla IV. die Einkünfte des Ortes den Klarissen von Trnava schenkte. 1247 folgte die Schenkung des Dorfes selbst, 1256 wurden seine Grenzen festgelegt. In dieser Beschreibung erscheint auch der frühere Name von Klčovany, Kulchvan. Klčovany ist seit 1231 belegt, wurde nach einem türkischen Angriff 1530 entvölkert und 1566–1567 neu besiedelt. Boleráz entwickelte sich ab 1590 zu einem herrschaftlichen Marktstädtchen; 1617 wurde Maut erhoben und 1634 wurden Markt- und Jahrmarktrechte erweitert. Beide Orte wurden 1960 zu einer Gemeinde zusammengeschlossen."
+        },
+        {
+          "id": "fact_004",
+          "title": "Die Fayence von Boleráz und die Krugmachertradition",
+          "text": "Boleráz war ein bedeutendes Zentrum der westslowakischen Krugmacherei, die sich im 18. Jahrhundert durch Nachkommen der Hutterer-Handwerker entwickelte. Wichtig waren die Familien Kitt und Odler. Die Werkstätten übernahmen Formen und Dekore der Holíč-Manufaktur, entwickelten aber einen eigenen Stil: rot bemalte Keramik, große gelbe Blüten und Margeriten, grüne Baumornamente und das sogenannte „mykáčik“-Dekor. Einige Stücke wurden im „dritten Feuer“ gebrannt. Bolerázer Fayence gelangte auch in die Sammlungen des Slowakischen Nationalmuseums auf Burg Červený Kameň. Die Werkstatttradition bestand bis zum Übergang vom 19. zum 20. Jahrhundert."
+        },
+        {
+          "id": "fact_005",
+          "title": "Die Pfarrkirche des Erzengels Michael in Boleráz",
+          "text": "Die heutige Barockkirche des Erzengels Michael entstand nach dem Abriss des älteren Gotteshauses im Jahr 1786. Im selben Jahr wurde der Grundstein gelegt; 1787 war der Neubau fertiggestellt. Der einschiffige Bau mit Turm und barocker Ausstattung steht im historischen Ortskern. Der Hauptaltar ist auf 1767 datiert und damit älter als das heutige Gebäude; er erinnert an die Kontinuität des Pfarrlebens zwischen dem früheren und dem neuen Gotteshaus. St. Michael erscheint auch auf einem jüngeren Gemeindesiegel. Die Kirche ist das wichtigste sakrale Wahrzeichen von Boleráz und setzt eine ältere christliche Tradition fort, die bereits durch eine romanische Kirche aus dem 11.–12. Jahrhundert belegt ist."
+        },
+        {
+          "id": "fact_006",
+          "title": "Die Kirche Mariä Geburt in Klčovany",
+          "text": "Klčovany, heute ein Ortsteil von Boleráz, besitzt eine eigene sakrale Geschichte. Eine erste kleine Kirche ist in der Ortschronik für 1733 belegt; sie stand im Bereich des heutigen Friedhofs. Die heutige Kirche Mariä Geburt entstand in der Mitte des 19. Jahrhunderts. Die lokale Chronologie nennt 1856, das Kurzprofil der Gemeinde 1868; daher ist die Datierung in die Jahrhundertmitte die sicherste gemeinsame Formulierung. Der einschiffige Bau mit Turm bildet das religiöse Zentrum von Klčovany. Er erinnert daran, dass die heutige Gemeinde aus zwei ursprünglich selbstständigen Siedlungen entstand, die ihre lokale Identität auch nach der Verwaltungsvereinigung von 1960 bewahrten."
+        },
+        {
+          "id": "fact_007",
+          "title": "Die Stärkefabrik von Boleráz und bekannte slowakische Lebensmittelmarken",
+          "text": "Die Industriegeschichte von Boleráz reicht zu einem 1912 gegründeten Unternehmen zurück. Die örtliche Stärkefabrik nahm nach dem Ersten Weltkrieg die Produktion auf und stellte zwischen 1924 und 1927 auf Maisstärke um. Nach dem Zweiten Weltkrieg wurde Slovenské škrobárne zu einem wichtigen Hersteller von Puddingpulvern wie BB, Zlatý klas und Amyl. In den 1960er Jahren kamen Gustin aus Maisstärke und Solamyl aus Kartoffelstärke hinzu. Nach 1989 wechselte der Betrieb mehrfach den Eigentümer; Dr. Oetker erwarb Marken und Rezepturen 1993, 2015 ging AMYLUM SLOVAKIA an Tate & Lyle über. Der Standort arbeitet heute als Mais-Nassmühle und liefert Lebensmittel- und Industriegrundstoffe auch ins Ausland."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Historic centre of Boleráz by the Parish Church of St Michael the Archangel",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "The Boleráz group and the village’s prehistoric settlement",
+          "text": "Boleráz gave its name to an early phase of the culture with fluted pottery. Bohuslav Novotný defined the group in 1958 and Evžen F. Neústupný refined it in 1959. It spread across south-western Slovakia, Moravia, Silesia, parts of Poland, Lower Austria, Burgenland and Carinthia. At least five settlements of the group are documented in Boleráz, although none has been systematically excavated. Archaeological evidence also includes a Solutrean jasper artefact, a Great Moravian hilltop settlement and the foundations of a Romanesque church with a burial ground dating from the 11th–12th centuries."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Zámok hillfort: a fortified settlement of the Early Bronze Age",
+          "text": "A fortified hilltop settlement of the Early Bronze Age stood on the Zámok rise southwest of Boleráz, dating to around 1500 BC. Its defences included an earthwork with a palisade and ditch. Finds document life in a fortified settlement during the development of metallurgy and specialist crafts. According to the municipal history, inhabitants gradually moved to lower ground closer to the watercourse rather than leaving after an enemy attack. Later dumping and earthworks damaged parts of the site, and research remains limited. Zámok is important for understanding prehistoric settlement in the Trnava Hills."
+        },
+        {
+          "id": "fact_003",
+          "title": "Boleráz and Klčovany: medieval charters, market rights and resettlement",
+          "text": "Boleráz is documented from 11 May 1240, when King Béla IV granted the village’s revenues to the Poor Clares of Trnava. A charter granting the village itself followed in 1247, and its boundaries were defined in 1256. That description also records the earlier name of Klčovany, Kulchvan. Klčovany is independently documented from 1231, but was depopulated after a Turkish raid in 1530 and resettled in 1566–1567. From 1590 Boleráz developed as a lordly market town; tolls were collected from 1617 and market and fair privileges were extended in 1634. The two settlements were joined into one municipality in 1960."
+        },
+        {
+          "id": "fact_004",
+          "title": "Boleráz faience and the tradition of jug making",
+          "text": "Boleráz was an important centre of western Slovak jug making, which developed in the 18th century through descendants of Hutterite craftsmen. The Kitt and Odler families were important local makers. Workshops adopted forms and patterns from the Holíč manufactory but developed a recognisable style: red-painted pottery, large yellow flowers and daisies, green tree motifs and a decoration known as “mykáčik”. Some pieces were fired using the “third firing” technique. Boleráz faience is preserved in the collections of the Slovak National Museum at Červený Kameň Castle. The workshop tradition continued until the turn of the 19th and 20th centuries."
+        },
+        {
+          "id": "fact_005",
+          "title": "The Parish Church of St Michael the Archangel in Boleráz",
+          "text": "The present Baroque Church of St Michael the Archangel was built after the older church was demolished in 1786. The foundation stone was laid that year and the new building was completed in 1787. The single-nave church with a tower and Baroque furnishings stands in the historic centre. Its main altar is dated 1767, predating the present building and recalling continuity between the earlier and newer parish churches. St Michael also appears on a later municipal seal. The church is Boleráz’s principal religious landmark and continues a much older Christian tradition, already evidenced by a Romanesque church from the 11th–12th centuries."
+        },
+        {
+          "id": "fact_006",
+          "title": "The Church of the Nativity of the Virgin Mary in Klčovany",
+          "text": "Klčovany, now part of Boleráz, has its own religious history. A first small church is recorded in the local chronology in 1733; it stood in the area of the present cemetery. The current Church of the Nativity of the Virgin Mary was built in the mid-19th century. The local chronology gives 1856, while the municipality’s short profile gives 1868, so a mid-century date is the safest shared description. The single-nave building with a tower forms the religious centre of Klčovany. It recalls that today’s municipality was formed by joining two formerly independent settlements, which retained their local identities after the administrative merger in 1960."
+        },
+        {
+          "id": "fact_007",
+          "title": "Boleráz’s starch factory and the origins of well-known Slovak food brands",
+          "text": "Boleráz’s industrial history goes back to a company founded in 1912. The local starch factory began production after the First World War and switched to maize starch between 1924 and 1927. After the Second World War, Slovenské škrobárne became an important producer of pudding powders such as BB, Zlatý klas and Amyl. In the 1960s it added the maize starch Gustin and potato starch Solamyl. After 1989 the plant changed owners several times; Dr. Oetker acquired the brands and recipes in 1993, and AMYLUM SLOVAKIA passed to Tate & Lyle in 2015. The site now operates as a corn wet mill and supplies food and industrial ingredients to overseas markets."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Centro histórico de Boleráz junto a la iglesia parroquial de San Miguel Arcángel",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "El grupo de Boleráz y el poblamiento prehistórico del municipio",
+          "text": "Boleráz dio nombre a una fase temprana de la cultura de la cerámica acanalada. Bohuslav Novotný definió el grupo en 1958 y Evžen F. Neústupný lo precisó en 1959. Se extendió por el suroeste de Eslovaquia, Moravia, Silesia, partes de Polonia, Baja Austria, Burgenland y Carintia. En Boleráz se conocen al menos cinco asentamientos de este grupo, aunque ninguno ha sido excavado sistemáticamente. Las pruebas arqueológicas incluyen también un artefacto de jaspe solutrense, un asentamiento elevado de época de la Gran Moravia y los cimientos de una iglesia románica con cementerio de los siglos XI–XII."
+        },
+        {
+          "id": "fact_002",
+          "title": "El castro de Zámok: asentamiento fortificado de la Edad del Bronce antigua",
+          "text": "En la elevación de Zámok, al suroeste de Boleráz, hubo un asentamiento fortificado de la Edad del Bronce antigua, fechado hacia 1500 a. C. Sus defensas incluían un terraplén con empalizada y foso. Los hallazgos documentan la vida en un poblado fortificado durante el desarrollo de la metalurgia y de los oficios especializados. Según la historia municipal, sus habitantes se trasladaron gradualmente a zonas más bajas y cercanas al agua, no por un ataque enemigo. Vertidos y movimientos de tierra posteriores dañaron parte del yacimiento y la investigación sigue siendo limitada. Zámok es importante para comprender el poblamiento prehistórico de las colinas de Trnava."
+        },
+        {
+          "id": "fact_003",
+          "title": "Boleráz y Klčovany: documentos medievales, derechos de mercado y repoblación",
+          "text": "Boleráz aparece documentada desde el 11 de mayo de 1240, cuando el rey Bela IV donó sus ingresos a las clarisas de Trnava. En 1247 siguió una carta de donación de la aldea y en 1256 se definieron sus límites. Esa descripción menciona también el antiguo nombre de Klčovany, Kulchvan. Klčovany aparece por separado desde 1231, pero quedó despoblada tras una incursión turca en 1530 y fue repoblada en 1566–1567. Desde 1590 Boleráz se desarrolló como villa señorial de mercado; allí se cobraban peajes desde 1617 y los derechos de mercado y feria se ampliaron en 1634. Los dos asentamientos se unieron en un solo municipio en 1960."
+        },
+        {
+          "id": "fact_004",
+          "title": "La loza de Boleráz y la tradición de los alfareros de jarras",
+          "text": "Boleráz fue un centro importante de la alfarería de jarras del oeste de Eslovaquia, desarrollada en el siglo XVIII por descendientes de artesanos huteritas. Destacaron las familias Kitt y Odler. Los talleres adoptaron formas y motivos de la manufactura de Holíč, pero desarrollaron un estilo propio: cerámica pintada de rojo, grandes flores amarillas y margaritas, motivos verdes de árboles y la decoración llamada “mykáčik”. Algunas piezas se cocían mediante la técnica del “tercer fuego”. La loza de Boleráz se conserva en las colecciones del Museo Nacional Eslovaco del castillo de Červený Kameň. La tradición continuó hasta el cambio entre los siglos XIX y XX."
+        },
+        {
+          "id": "fact_005",
+          "title": "La iglesia parroquial de San Miguel Arcángel en Boleráz",
+          "text": "La actual iglesia barroca de San Miguel Arcángel se construyó después de demoler el templo anterior en 1786. Ese mismo año se colocó la primera piedra y el nuevo edificio quedó terminado en 1787. La iglesia de una sola nave, con torre y mobiliario barroco, se encuentra en el centro histórico. El altar mayor lleva la fecha de 1767, anterior al edificio actual, y recuerda la continuidad entre la iglesia antigua y la nueva. San Miguel también aparece en un sello municipal posterior. La iglesia es el principal monumento religioso de Boleráz y continúa una tradición cristiana mucho más antigua, documentada ya por una iglesia románica de los siglos XI–XII."
+        },
+        {
+          "id": "fact_006",
+          "title": "La iglesia de la Natividad de la Virgen María en Klčovany",
+          "text": "Klčovany, hoy parte de Boleráz, conserva una historia religiosa propia. La cronología local documenta una primera pequeña iglesia en 1733, situada en la zona del cementerio actual. La iglesia actual de la Natividad de la Virgen María se construyó a mediados del siglo XIX. La cronología local indica 1856, mientras que el perfil municipal breve da 1868; por ello, la datación a mediados de siglo es la formulación común más segura. El edificio de una sola nave y torre constituye el centro religioso de Klčovany. Recuerda que el municipio actual surgió de la unión de dos asentamientos antes independientes, que conservaron su identidad local tras la fusión administrativa de 1960."
+        },
+        {
+          "id": "fact_007",
+          "title": "La fábrica de almidón de Boleráz y el origen de conocidas marcas eslovacas",
+          "text": "La historia industrial de Boleráz se remonta a una empresa fundada en 1912. La fábrica local comenzó a producir almidón después de la Primera Guerra Mundial y entre 1924 y 1927 pasó a utilizar maíz. Tras la Segunda Guerra Mundial, Slovenské škrobárne se convirtió en un importante fabricante de preparados para pudín como BB, Zlatý klas y Amyl. En los años sesenta añadió el almidón de maíz Gustin y el de patata Solamyl. Después de 1989 la fábrica cambió varias veces de propietario; Dr. Oetker adquirió las marcas y recetas en 1993 y AMYLUM SLOVAKIA pasó a Tate & Lyle en 2015. La planta funciona hoy como molino húmedo de maíz y suministra ingredientes alimentarios e industriales a mercados extranjeros."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Centre historique de Boleráz près de l’église paroissiale Saint-Michel-Archange",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Le groupe de Boleráz et le peuplement préhistorique de la commune",
+          "text": "Boleráz a donné son nom à une phase ancienne de la culture de la céramique cannelée. Bohuslav Novotný a défini le groupe en 1958 et Evžen F. Neústupný l’a précisé en 1959. Il s’est diffusé dans le sud-ouest de la Slovaquie, en Moravie, en Silésie, dans certaines régions de Pologne, en Basse-Autriche, au Burgenland et en Carinthie. Au moins cinq habitats de ce groupe sont attestés à Boleráz, mais aucun n’a été fouillé systématiquement. Les données archéologiques comprennent aussi un artefact en jaspe du Solutréen, un habitat de hauteur de l’époque de la Grande-Moravie et les fondations d’une église romane avec cimetière des XIe–XIIe siècles."
+        },
+        {
+          "id": "fact_002",
+          "title": "L’oppidum de Zámok : habitat fortifié de l’âge du bronze ancien",
+          "text": "Sur la hauteur de Zámok, au sud-ouest de Boleráz, se trouvait un habitat fortifié de l’âge du bronze ancien, daté d’environ 1500 av. J.-C. Ses défenses comprenaient un rempart avec palissade et fossé. Les découvertes témoignent de la vie dans un habitat fortifié à une époque de développement de la métallurgie et des métiers spécialisés. Selon l’histoire communale, les habitants se déplacèrent progressivement vers des terrains plus bas, près du cours d’eau, et non à la suite d’une attaque ennemie. Des dépôts et des terrassements ultérieurs ont endommagé une partie du site et les recherches restent limitées. Zámok aide à comprendre le peuplement préhistorique des collines de Trnava."
+        },
+        {
+          "id": "fact_003",
+          "title": "Boleráz et Klčovany : chartes médiévales, droits de marché et repeuplement",
+          "text": "Boleráz est attesté par écrit depuis le 11 mai 1240, lorsque le roi Béla IV donna les revenus du village aux clarisses de Trnava. Une charte de donation du village suivit en 1247 et ses limites furent définies en 1256. Cette description mentionne aussi l’ancien nom de Klčovany, Kulchvan. Klčovany est attesté séparément dès 1231, mais fut dépeuplé après une incursion turque en 1530 et repeuplé en 1566–1567. À partir de 1590, Boleráz se développa comme bourg seigneurial ; un péage y était perçu dès 1617 et les droits de marché et de foire furent élargis en 1634. Les deux localités furent réunies en une seule commune en 1960."
+        },
+        {
+          "id": "fact_004",
+          "title": "La faïence de Boleráz et la tradition des potiers de cruches",
+          "text": "Boleráz fut un centre important de la poterie de cruches de l’ouest de la Slovaquie, développée au XVIIIe siècle par les descendants d’artisans huttérites. Les familles Kitt et Odler y jouèrent un rôle majeur. Les ateliers reprirent les formes et les décors de la manufacture de Holíč, tout en développant un style reconnaissable : céramique peinte en rouge, grandes fleurs jaunes et marguerites, motifs d’arbres verts et décor dit « mykáčik ». Certaines pièces étaient cuites selon la technique du « troisième feu ». La faïence de Boleráz est conservée dans les collections du Musée national slovaque au château de Červený Kameň. La tradition se maintint jusqu’au tournant des XIXe et XXe siècles."
+        },
+        {
+          "id": "fact_005",
+          "title": "L’église paroissiale Saint-Michel-Archange de Boleráz",
+          "text": "L’actuelle église baroque Saint-Michel-Archange fut construite après la démolition de l’ancien édifice en 1786. La première pierre fut posée la même année et le nouvel édifice achevé en 1787. L’église à nef unique, dotée d’une tour et d’un mobilier baroque, se trouve dans le centre historique. Le maître-autel porte la date de 1767, antérieure au bâtiment actuel, et rappelle la continuité entre l’ancienne et la nouvelle église paroissiale. Saint Michel figure aussi sur un sceau communal plus récent. L’église est le principal repère religieux de Boleráz et prolonge une tradition chrétienne plus ancienne, déjà attestée par une église romane des XIe–XIIe siècles."
+        },
+        {
+          "id": "fact_006",
+          "title": "L’église de la Nativité de la Vierge Marie à Klčovany",
+          "text": "Klčovany, aujourd’hui partie de Boleráz, possède sa propre histoire religieuse. Une première petite église est mentionnée en 1733 dans la chronologie locale ; elle se trouvait dans la zone de l’actuel cimetière. L’église actuelle de la Nativité de la Vierge Marie fut construite au milieu du XIXe siècle. La chronologie locale indique 1856, tandis que le profil succinct de la commune donne 1868 ; la datation au milieu du siècle est donc la formulation commune la plus sûre. L’édifice à nef unique et tour constitue le centre religieux de Klčovany. Il rappelle que la commune actuelle est issue de la réunion de deux localités autrefois indépendantes, qui ont conservé leur identité après la fusion administrative de 1960."
+        },
+        {
+          "id": "fact_007",
+          "title": "La féculerie de Boleráz et l’origine de marques alimentaires slovaques connues",
+          "text": "L’histoire industrielle de Boleráz remonte à une entreprise fondée en 1912. La féculerie locale commença à produire de l’amidon après la Première Guerre mondiale et passa à l’amidon de maïs entre 1924 et 1927. Après la Seconde Guerre mondiale, Slovenské škrobárne devint un important fabricant de poudres à pudding comme BB, Zlatý klas et Amyl. Dans les années 1960, elle ajouta l’amidon de maïs Gustin et l’amidon de pomme de terre Solamyl. Après 1989, l’usine changea plusieurs fois de propriétaire ; Dr. Oetker acquit les marques et recettes en 1993, puis AMYLUM SLOVAKIA passa à Tate & Lyle en 2015. Le site fonctionne aujourd’hui comme une usine de mouture humide du maïs et fournit des ingrédients alimentaires et industriels à l’étranger."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Centro storico di Boleráz presso la chiesa parrocchiale di San Michele Arcangelo",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Il gruppo di Boleráz e il popolamento preistorico del comune",
+          "text": "Boleráz ha dato il nome a una fase antica della cultura della ceramica scanalata. Bohuslav Novotný definì il gruppo nel 1958 ed Evžen F. Neústupný lo precisò nel 1959. Si diffuse nella Slovacchia sud-occidentale, in Moravia, Slesia, in parti della Polonia, nella Bassa Austria, nel Burgenland e in Carinzia. Nel territorio di Boleráz sono documentati almeno cinque insediamenti del gruppo, ma nessuno è stato indagato sistematicamente. Le prove archeologiche comprendono anche un manufatto in diaspro del Solutreano, un insediamento fortificato dell’epoca della Grande Moravia e le fondamenta di una chiesa romanica con cimitero dei secoli XI–XII."
+        },
+        {
+          "id": "fact_002",
+          "title": "Il castelliere di Zámok: insediamento fortificato dell’età del Bronzo antico",
+          "text": "Sull’altura di Zámok, a sud-ovest di Boleráz, sorgeva un insediamento fortificato dell’età del Bronzo antico, datato intorno al 1500 a.C. Le difese comprendevano un terrapieno con palizzata e fossato. I reperti documentano la vita in un insediamento fortificato in un periodo di sviluppo della metallurgia e dei mestieri specializzati. Secondo la storia comunale, gli abitanti si trasferirono gradualmente in zone più basse, più vicine al corso d’acqua, e non a causa di un attacco nemico. Depositi e lavori di sterro successivi danneggiarono parte del sito e le ricerche restano limitate. Zámok è importante per comprendere il popolamento preistorico delle colline di Trnava."
+        },
+        {
+          "id": "fact_003",
+          "title": "Boleráz e Klčovany: documenti medievali, diritti di mercato e ripopolamento",
+          "text": "Boleráz è documentata dall’11 maggio 1240, quando il re Béla IV donò le entrate del villaggio alle clarisse di Trnava. Nel 1247 seguì l’atto di donazione del villaggio e nel 1256 furono definiti i suoi confini. In quella descrizione compare anche il nome antico di Klčovany, Kulchvan. Klčovany è documentata separatamente dal 1231, ma fu spopolata dopo un’incursione turca nel 1530 e ripopolata nel 1566–1567. Dal 1590 Boleráz si sviluppò come borgo signorile di mercato; dal 1617 vi si riscuoteva il pedaggio e nel 1634 furono ampliati i diritti di mercato e fiera. I due insediamenti furono uniti in un solo comune nel 1960."
+        },
+        {
+          "id": "fact_004",
+          "title": "La maiolica di Boleráz e la tradizione dei vasai di brocche",
+          "text": "Boleráz fu un importante centro della produzione di brocche nella Slovacchia occidentale, sviluppatasi nel XVIII secolo grazie ai discendenti degli artigiani hutteriti. Ebbero un ruolo importante le famiglie Kitt e Odler. Le botteghe ripresero forme e decorazioni della manifattura di Holíč, ma svilupparono uno stile proprio: ceramiche dipinte in rosso, grandi fiori gialli e margherite, motivi di alberi verdi e una decorazione detta “mykáčik”. Alcuni pezzi erano cotti con la tecnica del “terzo fuoco”. La maiolica di Boleráz è conservata nelle collezioni del Museo nazionale slovacco nel castello di Červený Kameň. La tradizione continuò fino al passaggio tra XIX e XX secolo."
+        },
+        {
+          "id": "fact_005",
+          "title": "La chiesa parrocchiale di San Michele Arcangelo a Boleráz",
+          "text": "L’attuale chiesa barocca di San Michele Arcangelo fu costruita dopo la demolizione della chiesa precedente nel 1786. La prima pietra fu posata nello stesso anno e il nuovo edificio fu completato nel 1787. La chiesa a navata unica, con torre e arredi barocchi, si trova nel centro storico. L’altare maggiore reca la data 1767, precedente all’edificio attuale, e ricorda la continuità della vita parrocchiale tra la chiesa antica e quella nuova. San Michele compare anche su un sigillo comunale successivo. La chiesa è il principale punto di riferimento religioso di Boleráz e continua una tradizione cristiana più antica, già attestata da una chiesa romanica dei secoli XI–XII."
+        },
+        {
+          "id": "fact_006",
+          "title": "La chiesa della Natività della Vergine Maria a Klčovany",
+          "text": "Klčovany, oggi parte del comune di Boleráz, conserva una propria storia religiosa. La cronologia locale documenta una prima piccola chiesa nel 1733, situata nell’area dell’attuale cimitero. La chiesa della Natività della Vergine Maria oggi esistente fu costruita a metà del XIX secolo. La cronologia locale indica il 1856, mentre il profilo sintetico del comune riporta il 1868; la datazione a metà secolo è quindi la formulazione comune più sicura. L’edificio a navata unica e con torre costituisce il centro religioso di Klčovany. Ricorda che il comune attuale nacque dall’unione di due insediamenti un tempo indipendenti, che conservarono la propria identità locale anche dopo la fusione amministrativa del 1960."
+        },
+        {
+          "id": "fact_007",
+          "title": "La fabbrica di amido di Boleráz e l’origine di note marche alimentari slovacche",
+          "text": "La storia industriale di Boleráz risale a un’impresa fondata nel 1912. La fabbrica locale iniziò a produrre amido dopo la Prima guerra mondiale e tra il 1924 e il 1927 passò all’amido di mais. Dopo la Seconda guerra mondiale Slovenské škrobárne divenne un importante produttore di preparati per budino come BB, Zlatý klas e Amyl. Negli anni Sessanta aggiunse l’amido di mais Gustin e quello di patate Solamyl. Dopo il 1989 lo stabilimento cambiò più volte proprietà; Dr. Oetker acquistò marchi e ricette nel 1993 e nel 2015 AMYLUM SLOVAKIA passò a Tate & Lyle. Il sito di Boleráz opera oggi come impianto di macinazione umida del mais e fornisce ingredienti alimentari e industriali anche ai mercati esteri."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Historisch centrum van Boleráz bij de parochiekerk van Sint-Michaël de Aartsengel",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "De Boleráz-groep en de prehistorische bewoning van de gemeente",
+          "text": "Boleráz gaf zijn naam aan een vroege fase van de cultuur met gegroefde keramiek. Bohuslav Novotný definieerde de groep in 1958 en Evžen F. Neústupný werkte de definitie in 1959 verder uit. De groep verspreidde zich over Zuidwest-Slowakije, Moravië, Silezië, delen van Polen, Neder-Oostenrijk, Burgenland en Karinthië. In Boleráz zijn minstens vijf nederzettingen van de groep bekend, maar geen ervan is systematisch opgegraven. Archeologisch bewijs omvat ook een Solutréen-jaspisartefact, een Groot-Moravische hoogtenederzetting en de fundamenten van een romaanse kerk met begraafplaats uit de 11e–12e eeuw."
+        },
+        {
+          "id": "fact_002",
+          "title": "De Zámok-heuvelvesting: versterkte nederzetting uit de vroege bronstijd",
+          "text": "Op de verhoging Zámok ten zuidwesten van Boleráz lag een versterkte nederzetting uit de vroege bronstijd, gedateerd rond 1500 v.Chr. De verdedigingswerken bestonden uit een wal met palissade en gracht. Vondsten documenteren het leven in een versterkte nederzetting in een periode waarin metallurgie en gespecialiseerde ambachten zich ontwikkelden. Volgens de gemeentelijke geschiedenis trokken de bewoners geleidelijk naar lager gelegen plaatsen dichter bij de waterloop, niet na een vijandelijke aanval. Latere ophogingen met grond en afval beschadigden delen van het terrein en het onderzoek blijft beperkt. Zámok is belangrijk voor het begrip van de prehistorische bewoning van de heuvels van Trnava."
+        },
+        {
+          "id": "fact_003",
+          "title": "Boleráz en Klčovany: middeleeuwse oorkonden, marktrechten en herbevolking",
+          "text": "Boleráz wordt sinds 11 mei 1240 schriftelijk vermeld, toen koning Béla IV de inkomsten van het dorp aan de clarissen van Trnava schonk. In 1247 volgde een oorkonde over de schenking van het dorp zelf en in 1256 werden de grenzen vastgelegd. In die beschrijving staat ook de oudere naam van Klčovany, Kulchvan. Klčovany wordt afzonderlijk al in 1231 vermeld, maar raakte ontvolkt na een Turkse inval in 1530 en werd in 1566–1567 opnieuw bevolkt. Vanaf 1590 ontwikkelde Boleráz zich als een heerlijk marktstadje; vanaf 1617 werd er tol geheven en in 1634 werden markt- en jaarmarktrechten uitgebreid. De twee nederzettingen werden in 1960 samengevoegd tot één gemeente."
+        },
+        {
+          "id": "fact_004",
+          "title": "De faience van Boleráz en de traditie van kruikenmakers",
+          "text": "Boleráz was een belangrijk centrum van de West-Slowaakse kruikenmakerij, die in de 18e eeuw werd ontwikkeld door afstammelingen van Hutterse ambachtslieden. De families Kitt en Odler speelden een grote rol. De werkplaatsen namen vormen en motieven over van de manufactuur in Holíč, maar ontwikkelden een eigen herkenbare stijl: rood beschilderd aardewerk, grote gele bloemen en madeliefjes, groene boommotieven en het zogenaamde “mykáčik”-decor. Sommige stukken werden volgens de techniek van het “derde vuur” gebakken. Boleráz-faience is bewaard in de collecties van het Slowaaks Nationaal Museum op kasteel Červený Kameň. De werkplaatstraditie bleef bestaan tot de overgang van de 19e naar de 20e eeuw."
+        },
+        {
+          "id": "fact_005",
+          "title": "De parochiekerk van Sint-Michaël de Aartsengel in Boleráz",
+          "text": "De huidige barokke kerk van Sint-Michaël de Aartsengel werd gebouwd nadat de oudere kerk in 1786 was afgebroken. In datzelfde jaar werd de eerste steen gelegd; de nieuwe kerk was in 1787 voltooid. Het eenbeukige gebouw met toren en barok interieur staat in het historische centrum. Het hoofdaltaar draagt de datum 1767 en is dus ouder dan het huidige gebouw; het herinnert aan de continuïteit van het parochieleven tussen de oude en de nieuwe kerk. Sint-Michaël staat ook op een later gemeentelijk zegel. De kerk is het belangrijkste religieuze herkenningspunt van Boleráz en zet een oudere christelijke traditie voort, die al blijkt uit een romaanse kerk uit de 11e–12e eeuw."
+        },
+        {
+          "id": "fact_006",
+          "title": "De kerk van de Geboorte van de Maagd Maria in Klčovany",
+          "text": "Klčovany, tegenwoordig een deel van Boleráz, heeft een eigen religieuze geschiedenis. In de lokale chronologie wordt in 1733 een eerste kleine kerk vermeld; deze stond op de plek van de huidige begraafplaats. De huidige kerk van de Geboorte van de Maagd Maria werd in het midden van de 19e eeuw gebouwd. De lokale chronologie noemt 1856, terwijl het korte gemeentelijke profiel 1868 vermeldt; daarom is de datering in het midden van de eeuw de veiligste gezamenlijke formulering. Het eenbeukige gebouw met toren vormt het religieuze centrum van Klčovany. Het herinnert eraan dat de huidige gemeente ontstond door de samenvoeging van twee voorheen zelfstandige nederzettingen, die hun lokale identiteit behielden na de bestuurlijke fusie van 1960."
+        },
+        {
+          "id": "fact_007",
+          "title": "De zetmeelfabriek van Boleráz en de oorsprong van bekende Slowaakse voedingsmerken",
+          "text": "De industriële geschiedenis van Boleráz gaat terug tot een onderneming die in 1912 werd opgericht. De plaatselijke zetmeelfabriek begon na de Eerste Wereldoorlog met de productie van zetmeel en schakelde tussen 1924 en 1927 over op maïszetmeel. Na de Tweede Wereldoorlog werd Slovenské škrobárne een belangrijke producent van puddingpoeders zoals BB, Zlatý klas en Amyl. In de jaren zestig kwamen daar de maïszetmeelproducten Gustin en aardappelzetmeel Solamyl bij. Na 1989 wisselde de fabriek meerdere keren van eigenaar; Dr. Oetker verwierf de merken en recepten in 1993 en AMYLUM SLOVAKIA ging in 2015 over naar Tate & Lyle. De vestiging in Boleráz werkt tegenwoordig als natte maïsmolen en levert voedsel- en industriële ingrediënten aan buitenlandse markten."
+        }
+      ]
+    }
+  },
+  "district_type": null,
+  "status": "validated"
 }
