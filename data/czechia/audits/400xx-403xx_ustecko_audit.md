@@ -502,3 +502,18 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40332 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40334.
+
+
+## 31. Detailní kontrola překladů — 40334
+
+**Stav:** dokončeno pro celé PSČ 40334; všech 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala rod Kölblů a majetkové převody po Bílé hoře, odlišení staršího kostela od barokní stavby sv. Martina a požáru z roku 1842, popis zaniklé kaple sv. Antonína i přesné počty domů, které požár zničil a které přežily. Překlady zachovávají chronologii a rozlišení jednotlivých sakrálních staveb; nebyla nalezena prokazatelná chyba a nebyl proveden žádný zápis do Supabase.
+
+### Read-back a validace
+
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40334 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40335.
