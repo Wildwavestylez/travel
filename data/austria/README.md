@@ -54,20 +54,16 @@ GitHub is the authoritative working and publication source. Rework and audit are
 
 A record's status describes that individual record only. It does not describe the completion of the sequence, country methodology or another record. Do not mark a record `validated` or `published` merely because its file exists.
 
-## Current execution
+## Using the production sequence
 
-The sequence is complete and is not a pending task. Continue production by taking the next assigned PLZ from `sequence.json` and creating or reworking its corresponding record file according to `schema.json` and `prompt_rework.md`. Run the separate audit only after the record is complete and technically validated. Do not regenerate or replace the sequence as part of ordinary record rework.
+The populated `sequence.json` is the canonical inventory and work order. Select the requested or next assigned PLZ from this file and work on its corresponding record using `schema.json`, `CONTENT_STANDARD.md` and `prompt_rework.md`. The separate audit, V5 preparation, approval and publication steps follow the established record lifecycle above.
 
-If a current repository check discovers a real discrepancy in the sequence, document the exact codes and evidence first. Change the canonical inventory only after the discrepancy has been investigated and the sequence update is explicitly approved.
+Ordinary record production does not require rebuilding, repopulating or changing the sequence. A sequence change is a separate inventory-maintenance operation: identify the exact discrepancy, verify it against the competent postal and geographic sources, and make a reviewed update only when the evidence supports it.
 
-## Status and documentation maintenance
+## Documentation scope
 
-Project documents describe the current approved production system, not an earlier setup snapshot. When a task is completed, update the relevant status documentation in the same work session. Never leave completed work described as pending, empty, a scaffold or a future step. When the current state has not been checked, say **not verified** rather than asserting that work is missing or unfinished. Distinguish clearly between:
+This README records stable project decisions, the approved production architecture and the verified state of durable project inputs. It is not a live task tracker and must not be used to report temporary work-in-progress, the next record being processed, or short-lived task states.
 
-- **COMPLETE** — completion is confirmed by the repository or an explicit project decision.
-- **VERIFIED** — the current file/data state has been checked.
-- **IN PROGRESS** — work is actively underway.
-- **NOT VERIFIED** — the current state has not been checked; this is not evidence that the work is missing.
-- **BLOCKED** — a specific dependency prevents progress; name the dependency.
+Record lifecycle values (`placeholder`, `validated`, `published`) belong to the individual JSON records and describe their actual data state. They must not be used as labels for the country project, the sequence or the documentation.
 
-Do not infer a global completion state from one file or one record. Do not carry forward historical setup notes as current status after the underlying work has been completed.
+Do not add transient progress labels such as “in progress”, “pending”, “not yet done” or “to be completed” to this country-level documentation. A short production task may be completed in the same session; its temporary state does not belong in a durable project specification. Update this README only when a lasting project decision, production rule or durable input changes. Never preserve an obsolete setup note after the underlying setup work has been completed.
