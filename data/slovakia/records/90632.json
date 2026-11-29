@@ -18,7 +18,7 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s2"
+        "https://www.jablonica.sk/obec/historia-obce/najstarsie-osidlenie/"
       ],
       "map_category": "archaeological_site",
       "location": null
@@ -30,9 +30,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.jablonica.sk/obec/informacie-o-obci/",
+        "https://www.jablonica.sk/obec/historia-obce/najstarsie-osidlenie/",
+        "https://www.jablonica.sk/obec/historia-obce/jablonica-po-bitke-pri-mohaci/"
       ],
       "map_category": "historic_city",
       "location": null
@@ -44,9 +44,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s1",
-        "s4",
-        "s15"
+        "https://www.jablonica.sk/obec/informacie-o-obci/",
+        "https://www.jablonica.sk/obec/pamiatky/kastiel-/",
+        "https://www.pamiatkynaslovensku.sk/jablonica"
       ],
       "map_category": "castle",
       "location": {
@@ -65,8 +65,8 @@
       "category": "architecture_and_urbanism",
       "priority": "A",
       "sources": [
-        "s1",
-        "s5"
+        "https://www.jablonica.sk/obec/informacie-o-obci/",
+        "https://www.jablonica.sk/obec/pamiatky/kostol-sv-stefana/"
       ],
       "map_category": "religious_site",
       "location": {
@@ -85,8 +85,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s6",
-        "s14"
+        "https://www.jablonica.sk/obec/pamiatky/drobna-sakralna-architektura/",
+        "https://www.pamiatkynaslovensku.sk/jablonica-kalvaria"
       ],
       "map_category": "religious_site",
       "location": {
@@ -105,8 +105,8 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s7",
-        "s13"
+        "https://www.jablonica.sk/obec/pamiatky/prirodna-pamiatka-zrubarka/",
+        "https://78ef84f30f.clvaw-cdnwnd.com/c1d4a765182a68e37dc3793cca53be95/200008148-2e78f2e792/Datab%C3%A1za%20Podhoran.pdf"
       ],
       "map_category": "nature",
       "location": {
@@ -125,8 +125,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s8",
-        "s9"
+        "https://www.jablonica.sk/obec/historia-obce/udalosti-pocas-ii-svetovej-vojny/",
+        "https://www.jablonica.sk/obec/pamiatky/pamatniky-vojnovych-udalosti/"
       ],
       "map_category": "historical_monument",
       "location": null
@@ -134,103 +134,86 @@
   ],
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Jablonica – Informácie o obci",
       "url": "https://www.jablonica.sk/obec/informacie-o-obci/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Jablonica – Najstaršie osídlenie",
       "url": "https://www.jablonica.sk/obec/historia-obce/najstarsie-osidlenie/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Jablonica – Jablonica po bitke pri Moháči",
       "url": "https://www.jablonica.sk/obec/historia-obce/jablonica-po-bitke-pri-mohaci/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Jablonica – Kaštieľ",
       "url": "https://www.jablonica.sk/obec/pamiatky/kastiel-/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Obec Jablonica – Kostol sv. Štefana",
       "url": "https://www.jablonica.sk/obec/pamiatky/kostol-sv-stefana/",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Obec Jablonica – Drobná sakrálna architektúra",
       "url": "https://www.jablonica.sk/obec/pamiatky/drobna-sakralna-architektura/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Obec Jablonica – Prírodná pamiatka Zrubárka",
       "url": "https://www.jablonica.sk/obec/pamiatky/prirodna-pamiatka-zrubarka/",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Obec Jablonica – Udalosti počas II. svetovej vojny",
       "url": "https://www.jablonica.sk/obec/historia-obce/udalosti-pocas-ii-svetovej-vojny/",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Obec Jablonica – Pamätníky vojnových udalostí",
       "url": "https://www.jablonica.sk/obec/pamiatky/pamatniky-vojnovych-udalosti/",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Obec Jablonica – Štatistické údaje",
       "url": "https://www.jablonica.sk/obec/statisticke-udaje/",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "ÚDZS – zoznam poskytovateľov, PSČ 90632",
       "url": "https://www.udzs-sk.sk/wp-content/uploads/2025/09/Tabulka-KPZS_1.9.2025.pdf",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Podhoran – Databáza lokalít a súradníc",
       "url": "https://78ef84f30f.clvaw-cdnwnd.com/c1d4a765182a68e37dc3793cca53be95/200008148-2e78f2e792/Datab%C3%A1za%20Podhoran.pdf",
       "type": "regional"
     },
     {
-      "id": "s14",
       "title": "Pamiatky na Slovensku – Jablonica, Kalvária",
       "url": "https://www.pamiatkynaslovensku.sk/jablonica-kalvaria",
       "type": "specialist"
     },
     {
-      "id": "s15",
       "title": "Pamiatky na Slovensku – Jablonica, kaštieľ",
       "url": "https://www.pamiatkynaslovensku.sk/jablonica",
       "type": "specialist"
     },
     {
-      "id": "s16",
       "title": "Moja farnosť – Kostol sv. Štefana Kráľa, poloha",
       "url": "https://mojafarnost.sk/kostoly/kostol-jablonica-sv-stefana-krala",
       "type": "other"
     },
     {
-      "id": "s17",
       "title": "Obec Jablonica – Obecný úrad, adresa a PSČ",
       "url": "https://www.jablonica.sk/obecny-urad-1/samosprava-1/obecny-urad/",
       "type": "official"
