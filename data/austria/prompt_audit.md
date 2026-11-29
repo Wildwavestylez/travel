@@ -1,5 +1,11 @@
 # TRAVEL — AUSTRIA PLZ FINAL AUDIT PROMPT
 
+## Production sequence baseline
+
+The canonical `data/austria/sequence.json` is already populated and is the approved production inventory/work order. It contains **2,234 unique four-digit geographic PLZ strings**, from `1010` through `9992`, with `mode: "production"` and `count: 2234`. It is not an empty scaffold and does not require preparation or population before an audit can proceed.
+
+Use the committed sequence to confirm membership and exact audit scope. Do not regenerate, repopulate or modify it as part of a record audit. A `placeholder` status applies only to an individual record file and means that record is not yet audit-ready; it says nothing about the readiness or completeness of the sequence.
+
 ## Authority, completeness and separation
 
 This is the complete, approved Austrian final-audit instruction. It defines the final audit requirements and is used together with `schema.json`, `COUNTRY_PROFILE.md`, `CONTENT_STANDARD.md` and `prompt_rework.md`.
