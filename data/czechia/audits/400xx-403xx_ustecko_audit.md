@@ -419,3 +419,23 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40322 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40323.
+
+
+## 27. Detailní kontrola překladů — 40323
+
+**Stav:** dokončeno pro celé PSČ 40323; všech 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala titul nejvyššího purkrabího Karla Chotka, historické stavební fáze zámku, rodinnou vazbu Žofie Chotkové a Františka Ferdinanda d’Este, tradovanou historku Victora Cibicha, parametry železniční tratě do Zubrnic a zaniklou zámeckou kapli.
+
+### Provedená oprava
+
+- **fact_001 / EN, ES, FR, IT, NL:** překlady uváděly Žofii Chotkovou jako manželku arcivévody, ale vypouštěly důležitou informaci z českého masteru, že František Ferdinand d’Este byl následníkem trůnu. Doplněno odpovídajícími idiomatickými formulacemi o dědici/následníkovi trůnu; německá verze tuto informaci zachovávala již před opravou.
+
+### Read-back a validace
+
+- Opraveno 5 překladových polí (text fact_001 v EN/ES/FR/IT/NL); cílený read-back potvrdil doplnění informace o následníkovi trůnu ve všech pěti jazycích.
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40323 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40327.
