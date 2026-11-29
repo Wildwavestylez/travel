@@ -21,8 +21,8 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s1",
-        "s2"
+        "https://www.trencianskestankovce.sk/obec/o-obci/historia/",
+        "https://www.trencianskestankovce.sk/modules/file_storage/download.php?file=8225cad8%7C865&inline=1"
       ],
       "map_category": "historic_city",
       "location": {
@@ -42,8 +42,8 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s1",
-        "s2"
+        "https://www.trencianskestankovce.sk/obec/o-obci/historia/",
+        "https://www.trencianskestankovce.sk/modules/file_storage/download.php?file=8225cad8%7C865&inline=1"
       ],
       "map_category": "archaeological_site",
       "location": null
@@ -55,10 +55,10 @@
       "category": "people",
       "priority": "A",
       "sources": [
-        "s2",
-        "s3",
-        "s4",
-        "s14"
+        "https://www.trencianskestankovce.sk/modules/file_storage/download.php?file=8225cad8%7C865&inline=1",
+        "https://www.trencianskestankovce.sk/e_download.php?file=data%2Feditor%2F163sk_2.PDF&original=Konsolidovan%C3%A1+v%C3%BDro%C4%8Dn%C3%A1+spr%C3%A1va+2018.PDF",
+        "https://hbl.lzmk.hr/clanak/lipsky-jan",
+        "https://www.vets.cz/vpm/52993-pomnik-obetiam-1-a-2-svetovej-vojny/"
       ],
       "map_category": "personality",
       "location": {
@@ -78,9 +78,9 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s1",
-        "s5",
-        "s6"
+        "https://www.trencianskestankovce.sk/obec/o-obci/historia/",
+        "https://www.pamiatkynaslovensku.sk/male-stankovce-trencianske-stankovce-evanjelicky-kostol",
+        "https://www.trencianskestankovce.sk/obec/o-obci/architektura/"
       ],
       "map_category": "religious_site",
       "location": {
@@ -100,9 +100,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s7",
-        "s8",
-        "s9"
+        "https://www.opatovce.sk/obec/historia-symboly-obce/",
+        "https://www.opatovce.sk/obec/zakladne-informacie/",
+        "https://www.opatovce.sk/content/articles/00/vyrocna-sprava-za-rok-2018.pdf"
       ],
       "map_category": "historic_city",
       "location": null
@@ -114,9 +114,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s9",
-        "s10",
-        "s11"
+        "https://www.opatovce.sk/content/articles/00/vyrocna-sprava-za-rok-2018.pdf",
+        "https://www.opatovce.sk/content/articles/59/uzemny-plan-obce-opatovce.pdf",
+        "https://poi.oma.sk/w781367821"
       ],
       "map_category": "religious_site",
       "location": {
@@ -136,8 +136,8 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s12",
-        "s13"
+        "https://www.velkebierovce.sk/content/articles/01/vyrocna-sprava-obce-rok-2023.pdf",
+        "https://www.pamiatkynaslovensku.sk/velke-bierovce-kostol-sv-vendelina"
       ],
       "map_category": "religious_site",
       "location": {
@@ -157,10 +157,10 @@
       "category": "local_story",
       "priority": "B",
       "sources": [
-        "s15",
-        "s16",
-        "s17",
-        "s18"
+        "https://krivosud-bodovka.sk/obec/historia-obce/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_4e313007-fb42-4211-9cbc-3ba737150ba4",
+        "https://www.minv.sk/swift_data/source/verejna_sprava/odbor_archivov_a_registratur/archivnictvo/slovenska_archivistika/sa_2000_2020/SA%202001-1%20z%20Wordu.pdf",
+        "https://krivosud-bodovka.sk/obec/sucasnost/"
       ],
       "map_category": "local_culture",
       "location": null
@@ -168,145 +168,121 @@
   ],
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Trenčianske Stankovce – História",
       "url": "https://www.trencianskestankovce.sk/obec/o-obci/historia/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Program rozvoja obce Trenčianske Stankovce do roku 2030",
       "url": "https://www.trencianskestankovce.sk/modules/file_storage/download.php?file=8225cad8%7C865&inline=1",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Trenčianske Stankovce – Konsolidovaná výročná správa 2018",
       "url": "https://www.trencianskestankovce.sk/e_download.php?file=data%2Feditor%2F163sk_2.PDF&original=Konsolidovan%C3%A1+v%C3%BDro%C4%8Dn%C3%A1+spr%C3%A1va+2018.PDF",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Hrvatski biografski leksikon – Ján Lipský",
       "url": "https://hbl.lzmk.hr/clanak/lipsky-jan",
       "type": "university"
     },
     {
-      "id": "s5",
       "title": "Pamiatky na Slovensku – Evanjelický kostol v Malých Stankovciach",
       "url": "https://www.pamiatkynaslovensku.sk/male-stankovce-trencianske-stankovce-evanjelicky-kostol",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Obec Trenčianske Stankovce – Architektúra",
       "url": "https://www.trencianskestankovce.sk/obec/o-obci/architektura/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Obec Opatovce – História, symboly obce",
       "url": "https://www.opatovce.sk/obec/historia-symboly-obce/",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Obec Opatovce – Základné informácie",
       "url": "https://www.opatovce.sk/obec/zakladne-informacie/",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Obec Opatovce – Individuálna výročná správa 2018",
       "url": "https://www.opatovce.sk/content/articles/00/vyrocna-sprava-za-rok-2018.pdf",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Obec Opatovce – Územný plán obce",
       "url": "https://www.opatovce.sk/content/articles/59/uzemny-plan-obce-opatovce.pdf",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "OpenStreetMap / OMA – Kaplnka Svätej rodiny, Opatovce",
       "url": "https://poi.oma.sk/w781367821",
       "type": "other"
     },
     {
-      "id": "s12",
       "title": "Obec Veľké Bierovce – Individuálna výročná správa 2023",
       "url": "https://www.velkebierovce.sk/content/articles/01/vyrocna-sprava-obce-rok-2023.pdf",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Pamiatky na Slovensku – Kostol sv. Vendelína, Veľké Bierovce",
       "url": "https://www.pamiatkynaslovensku.sk/velke-bierovce-kostol-sv-vendelina",
       "type": "specialist"
     },
     {
-      "id": "s14",
       "title": "Spolek pro vojenská pietní místa – hrob Jána Lipského",
       "url": "https://www.vets.cz/vpm/52993-pomnik-obetiam-1-a-2-svetovej-vojny/",
       "type": "specialist"
     },
     {
-      "id": "s15",
       "title": "Obec Krivosúd-Bodovka – História obce",
       "url": "https://krivosud-bodovka.sk/obec/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Ústredný portál verejnej správy – Krivosúd-Bodovka",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_4e313007-fb42-4211-9cbc-3ba737150ba4",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Ministerstvo vnútra SR – Slovenská archivistika 2001: historické zvony",
       "url": "https://www.minv.sk/swift_data/source/verejna_sprava/odbor_archivov_a_registratur/archivnictvo/slovenska_archivistika/sa_2000_2020/SA%202001-1%20z%20Wordu.pdf",
       "type": "archive"
     },
     {
-      "id": "s18",
       "title": "Obec Krivosúd-Bodovka – Súčasnosť a Bodovské rybníky",
       "url": "https://krivosud-bodovka.sk/obec/sucasnost/",
       "type": "official"
     },
     {
-      "id": "s19",
       "title": "Obec Trenčianske Stankovce – Kontakt, PSČ 913 11",
       "url": "https://www.trencianskestankovce.sk/kontakty/",
       "type": "official"
     },
     {
-      "id": "s20",
       "title": "Obec Opatovce – Kontakt, PSČ 913 11",
       "url": "https://www.opatovce.sk/obecny-urad/kontakt/",
       "type": "official"
     },
     {
-      "id": "s21",
       "title": "Obec Veľké Bierovce – oficiálne dokumenty s PSČ 913 11",
       "url": "https://www.velkebierovce.sk/downloads/uradna_tabula/2018/zamer_predat_pozemky_obce_velke_bierovce_z_dovodu_hodneho_osobitneho_zretela.pdf",
       "type": "official"
     },
     {
-      "id": "s22",
       "title": "Obec Krivosúd-Bodovka – Kontakt, PSČ 913 11",
       "url": "https://krivosud-bodovka.sk/kontakt/",
       "type": "official"
     },
     {
-      "id": "s23",
       "title": "Slovenská pošta – oficiálne vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s24",
       "title": "PSČ 913 11 – prehľad priradených obcí a častí",
       "url": "https://www.pscpsc.eu/cz/seznam-psc",
       "type": "other"
