@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; 15 nových faktů doplněno a jeden chybný záznam přeřazen z 40334 do 40002; aktuální součet 127 faktů; E2 překlady 24/24 uzavřeny; E3 věcná kontrola zdrojů 24/24 uzavřena; finální technický read-back 24/24 PASS (127 faktů, 7 jazyků, zdrojové vazby a lokality bez strukturálních závad); 0 prázdných poloh; zůstávají pouze poznámky k samostatnému ověření vstupního bodu pošty/výdejního místa u 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331 a 40332; stav databáze ponechán validated/data_version=1; publikace a záloha neprovedeny.
+**Stav:** PASS WITH NOTE — tematický průzkum všech 24 PSČ uzavřen; 15 nových faktů doplněno a jeden chybný záznam přeřazen z 40334 do 40002; aktuální součet 127 faktů; E2 překlady 24/24 PASS; E3 věcná kontrola zdrojů 24/24 PASS; finální technický read-back 24/24 PASS (127 faktů, 7 jazyků, zdrojové vazby a faktové lokality bez strukturálních závad); 0 prázdných faktových poloh; 9 záznamů mají access_point=null a access_point_verified=false, protože přesná poloha vstupních dveří nebo výdejního místa nebyla samostatně ověřena — pole je podle schema.json volitelné a null je správný stav, nikoli blokující vada; databáze ponechána validated/data_version=1; publikace a záloha neprovedeny.
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -1237,4 +1237,4 @@ Rozsah obsahuje 24/24 PSČ a 127 faktů. Následující kontroly v agregaci cel�
 
 Všech 24 záznamů zůstává `status=validated`, `data_version=1`. Sekvence a skupiny zůstávají 24/24 bez rozdílu. Nebyla provedena publikace, záloha, read-only lock ani Neon import.
 
-**Konečný stav:** E2 překlady 24/24 PASS; E3 věcná kontrola zdrojů 24/24 PASS (u 40337 a 40340 evidovány výše popsané nuance); souhrnný technický read-back 24/24 PASS. Auditní status zůstává **IN_PROGRESS / REVIEW REQUIRED** pouze kvůli samostatným poznámkám k ověření přístupových bodů pošty/výdejních míst uvedeným v záhlaví, nikoli kvůli obsahu faktů nebo zdrojovým vazbám. Publikaci ani zálohu nespouštět bez výslovného pokynu.
+**Konečný stav:** E2 překlady 24/24 PASS; E3 věcná kontrola zdrojů 24/24 PASS (u 40337 a 40340 evidovány výše popsané nuance); souhrnný technický read-back 24/24 PASS. Auditní status je **PASS WITH NOTE**. Devět záznamů ponechává `access_point=null` a `access_point_verified=false`, protože přesné vstupní dveře/výdejní místo nebyly samostatně ověřeny; podle schema.json je `access_point` volitelný a null je korektní. Faktové polohy jsou kompletní (0 null). Publikaci ani zálohu nespouštět bez výslovného pokynu.
