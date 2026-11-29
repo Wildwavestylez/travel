@@ -1,4 +1,664 @@
 {
   "postcode": "1030",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Landstraße",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Oberes Belvedere",
+  "representative_point": {
+    "lat": 48.19154,
+    "lon": 16.3809
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Belvedere: barokní palác prince Evžena a místo podpisu státní smlouvy",
+      "text": "Princ Evžen Savojský nechal v letech 1712–1723 vybudovat letní rezidenci tvořenou Dolním a Horním Belvederem podle návrhů Johanna Lukase von Hildebrandta. Zahrady propojují oba paláce v jeden z nejvýznamnějších barokních souborů Vídně. V Mramorovém sále Horního Belvederu byla 15. května 1955 podepsána Rakouská státní smlouva. Po deseti letech okupace tím Rakousko obnovilo plnou státní suverenitu; právě balkon paláce se stal symbolem návratu samostatnosti.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.belvedere.at/en/belvedere/history-and-architecture",
+        "https://www.belvedere.at/sites/default/files/media-directories/Belvedere_PM_LANG_en_1.pdf",
+        "https://www.bmeia.gv.at/oev-wien/about-austria/history/"
+      ],
+      "map_category": "castle",
+      "location": {
+        "name": "Oberes Belvedere",
+        "address": "Prinz-Eugen-Straße 27, 1030 Wien, Austria",
+        "lat": 48.19154,
+        "lon": 16.3809,
+        "type": "architectural_ensemble",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W5887599"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Klimtův Polibek: zlatý vrchol vídeňské secese",
+      "text": "Gustav Klimt vytvořil obraz Polibek (Liebespaar) přibližně v letech 1907–1909, na vrcholu svého takzvaného zlatého období. Při práci použil skutečné plátky zlata, stříbra a platiny, které dávají objímajícímu se páru charakteristický třpyt. Obraz byl poprvé představen na vídeňské Kunstschau v roce 1908 a ještě téhož roku jej zakoupil stát pro Moderní galerii. Dnes patří k nejznámějším dílům stálé expozice Horního Belvederu a k ikonám rakouského umění.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://sammlung.belvedere.at/objects/6678/der-kuss-liebespaar",
+        "https://www.belvedere.at/en/picture",
+        "https://www.belvedere.at/sites/default/files/2025-11/PM_WienerModerne_EN.pdf"
+      ],
+      "map_category": "museum",
+      "location": {
+        "name": "Polibek – stálá expozice Horního Belvederu",
+        "address": "Prinz-Eugen-Straße 27, 1030 Wien, Austria",
+        "lat": 48.19154,
+        "lon": 16.3809,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W5887599"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Botanická zahrada: císařská lékárnická zahrada od roku 1754",
+      "text": "Botanická zahrada Vídeňské univerzity vznikla roku 1754 z podnětu Marie Terezie jako lékárnická zahrada pro potřeby lékařské fakulty. Na dnešním místě ve třetím vídeňském obvodu se tak začala rozvíjet sbírka rostlin určená k výuce botaniky a medicíny. Z původního barokního Hortus Medicus se postupně stal vědecký i veřejně přístupný areál o rozloze přibližně osmi hektarů. Dnes spojuje krajinářské prvky 19. století se systematickými a geograficky uspořádanými sbírkami rostlin.",
+      "category": "nature_and_landscape",
+      "priority": "B",
+      "sources": [
+        "https://botanischergarten.univie.ac.at/en/the-garden/history"
+      ],
+      "map_category": "park_garden",
+      "location": {
+        "name": "Botanická zahrada Vídeňské univerzity",
+        "address": "Rennweg 14, 1030 Wien, Austria",
+        "lat": 48.19228,
+        "lon": 16.38354,
+        "type": "garden",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W149732361"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Hundertwasserhaus: obytný dům, který odmítl pravé úhly",
+      "text": "Hundertwasserhaus vznikl v letech 1983–1985 jako městský nájemní dům podle umělecké koncepce Friedensreicha Hundertwassera a architektonického návrhu Petera Pelikana; původním spoluautorem byl Josef Krawina. Fasádu tvoří nepravidelné plochy, žádná okna nepůsobí stejně a na střechách i terasách rostou stromy a další vegetace. Dům má 50 bytů a stal se jedním z nejznámějších příkladů architektury, která se snaží propojit městské bydlení s přírodou. Jde o obývaný dům, interiéry nejsou běžně přístupné veřejnosti.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "https://www.hundertwasser.at/english/oeuvre/arch/arch_hundertwasserhaus.html",
+        "https://hundertwasser.com/en/architecture/871_arch44_wohnhausanlage_der_gemeinde_wien_-_hundertwasser-haus_1106"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Hundertwasserhaus",
+        "address": "Kegelgasse 36–38, 1030 Wien, Austria",
+        "lat": 48.20742,
+        "lon": 16.39407,
+        "type": "building",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W134545546"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Heeresgeschichtliches Museum: nejstarší rakouská muzejní budova svého druhu",
+      "text": "Vídeňský Arsenal vznikl po revoluci let 1848–1849 jako vojenský komplex určený k zabezpečení habsburské moci. Jeho dominantní budovu navrhli architekti Ludwig Förster a Theophil Hansen; dokončena byla roku 1856. Byla od počátku koncipována jako muzeum, a proto je považována za nejstarší rakouskou budovu postavenou přímo pro muzejní účely. Její historizující architektura kombinuje byzantské, maurské a gotické prvky a předjímá reprezentativní styl pozdější vídeňské Ringstraße.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "https://www.wien.info/en/see-do/sights-from-a-to-z/museum-military-history-352862",
+        "https://www.hgm.at/en/visit-our-museums/museum-of-military-history"
+      ],
+      "map_category": "museum",
+      "location": {
+        "name": "Heeresgeschichtliches Museum",
+        "address": "Arsenal 1, 1030 Wien, Austria",
+        "lat": 48.18424,
+        "lon": 16.3888,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/36822062"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "St. Marx: Mozartovo pohřebiště s hrobem, jehož přesné místo neznáme",
+      "text": "Hřbitov St. Marx byl založen roku 1784 na příkaz Josefa II. jako jeden z nových komunálních hřbitovů za tehdejšími hranicemi města. Pohřbívalo se zde do roku 1874 a dochovala se řada biedermeierovských náhrobků. Wolfgang Amadeus Mozart zde byl po smrti roku 1791 uložen do neoznačeného hrobu pro chudé; přesné místo jeho pohřbení už dnes nelze určit. Současný Mozartův památník proto označuje pietní místo, nikoli archeologicky potvrzený hrob. Areál je dnes chráněným parkem a kulturní památkou.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.wien.gv.at/en/leisure/sankt-marx-cemetery",
+        "https://presse.wien.gv.at/2008/10/31/restaurierung-des-biedermeierfriedhofs-st-marx",
+        "https://www.wien.gv.at/kultur/restaurierung-st-marxer-friedhof"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "St. Marxer Friedhof",
+        "address": "Leberstraße 6–8, 1030 Wien, Austria",
+        "lat": 48.18258,
+        "lon": 16.40189,
+        "type": "historic_cemetery",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W9760054"
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Rochusmarkt: od středověké obchodní cesty k živému trhu",
+      "text": "Na místě dnešního Rochusmarktu vedla už roku 1192 významná obchodní cesta. Koncem 18. století se zde rozvinul tehdejší Augustinermarkt, který se postupně proměnil v květinový a potravinový trh. Současnou podobu získal Rochusmarkt při přestavbě v roce 1988. Přestože má rozlohu jen přibližně 3 500 metrů čtverečních, patří k nejnavštěvovanějším vídeňským trhům. Jeho nabídka kombinuje regionální zemědělské produkty, sýry, ovoce, zeleninu a menší gastronomické podniky.",
+      "category": "local_story",
+      "priority": "B",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/rochusmarkt-1030"
+      ],
+      "map_category": "local_culture",
+      "location": {
+        "name": "Rochusmarkt",
+        "address": "Rochusmarkt, 1030 Wien, Austria",
+        "lat": 48.20271,
+        "lon": 16.39079,
+        "type": "market",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W30995666"
+      }
+    },
+    {
+      "id": "fact_008",
+      "title": "Ruská pravoslavná katedrála sv. Mikuláše",
+      "text": "Ruská pravoslavná katedrála sv. Mikuláše byla postavena v letech 1893–1899 podle plánů Grigorije Kotova pod vedením Luigiho Giacomelliho. Je výrazným příkladem pozdně historizující rusko-byzantské architektury a její věže i členitá fasáda se odlišují od okolní městské zástavby. Katedrála je sídlem vídeňské pravoslavné farnosti sv. Mikuláše i Ruské pravoslavné diecéze Vídeň a Rakousko. Její význam tak přesahuje místní náboženský život a představuje důležitou stopu rusko-rakouských kulturních vazeb.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "https://www.wien.info/en/russian-orthodox-cathedral-130404"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Ruská pravoslavná katedrála sv. Mikuláše",
+        "address": "Jauresgasse 2, 1030 Wien, Austria",
+        "lat": 48.19745,
+        "lon": 16.38503,
+        "type": "cathedral",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W252718387"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon a EDM-Liste 3899; aktuální EDM záznam výslovně přiřazuje 1030 k Ortschaft Wien, Landstraße. RTR zveřejňuje měsíční PLZ Open Data; samostatný export RTR nebyl v tomto běhu technicky dostupný.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post AG",
+    "postcode_source_dataset": "Österreichische Post Postlexikon – PLZ-Verzeichnis; EDM Portal Liste 3899; RTR Postleitzahlen Open Data (publikační stránka)",
+    "postcode_source_release": "Aktuální online seznamy ověřené 29. 11. 2026",
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Österreichische Post Filiale 1030, Hetzgasse 35, 1030 Wien; adresa a přiřazení PLZ Filiale 1030 jsou uvedeny v oficiálním seznamu Postfilialen a v seznamu Post Express International Schwerpunktfilialen (duben 2025).",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria (regionální členění a obec Wien); EDM-Liste 3899 (adresovací PSČ a přiřazená Ortschaft Wien, Landstraße). BEV Adressregister je autoritativní adresní zdroj, ale jeho online vyhledávání při kontrole hlásilo dočasnou nedostupnost."
+  },
+  "sources": [
+    {
+      "title": "EDM Portal – Aktuelle Liste 3899: Österreichische Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&trigger=true&ubastyle_lang=de",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit PLZ und Adresse",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Post Express International Schwerpunktfilialen (April 2025)",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Geschaeftlich/Versenden/Paket/Post-Express-International-Schwerpunktfilialen-042025.pdf?rev=e6e7fd95-21fe-451d-b750-995484eeea85",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Regionale Gliederungen",
+      "url": "https://www.statistik.at/services/tools/regionale-internationale-daten/regionale-daten-und-gliederungen/regionale-gliederungen",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "RTR – Postleitzahlen / Open Data",
+      "url": "https://www.rtr.at/TKP/aktuelles/veroeffentlichungen/veroeffentlichungen/Postleitzahlen.de.html",
+      "type": "official"
+    },
+    {
+      "title": "Belvedere – History and Architecture",
+      "url": "https://www.belvedere.at/en/belvedere/history-and-architecture",
+      "type": "official"
+    },
+    {
+      "title": "Belvedere – Marble Hall and State Treaty",
+      "url": "https://www.belvedere.at/sites/default/files/media-directories/Belvedere_PM_LANG_en_1.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Austrian Foreign Ministry – History of Austria",
+      "url": "https://www.bmeia.gv.at/oev-wien/about-austria/history/",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Upper Belvedere",
+      "url": "https://mapcarta.com/W5887599",
+      "type": "other"
+    },
+    {
+      "title": "Belvedere Collection – The Kiss (Lovers)",
+      "url": "https://sammlung.belvedere.at/objects/6678/der-kuss-liebespaar",
+      "type": "museum"
+    },
+    {
+      "title": "Belvedere – Upper Belvedere collection and visitor information",
+      "url": "https://www.belvedere.at/en/picture",
+      "type": "official"
+    },
+    {
+      "title": "Belvedere – Vienna Modernism press material",
+      "url": "https://www.belvedere.at/sites/default/files/2025-11/PM_WienerModerne_EN.pdf",
+      "type": "official"
+    },
+    {
+      "title": "University of Vienna – Botanical Garden history",
+      "url": "https://botanischergarten.univie.ac.at/en/the-garden/history",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Botanical Garden of the University of Vienna",
+      "url": "https://mapcarta.com/W149732361",
+      "type": "other"
+    },
+    {
+      "title": "Hundertwasser Foundation – Hundertwasser House",
+      "url": "https://www.hundertwasser.at/english/oeuvre/arch/arch_hundertwasserhaus.html",
+      "type": "official"
+    },
+    {
+      "title": "Hundertwasser – project data and history",
+      "url": "https://hundertwasser.com/en/architecture/871_arch44_wohnhausanlage_der_gemeinde_wien_-_hundertwasser-haus_1106",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Hundertwasserhaus",
+      "url": "https://mapcarta.com/W134545546",
+      "type": "other"
+    },
+    {
+      "title": "Wien.info – Museum of Military History",
+      "url": "https://www.wien.info/en/see-do/sights-from-a-to-z/museum-military-history-352862",
+      "type": "official"
+    },
+    {
+      "title": "Museum of Military History – official visitor information",
+      "url": "https://www.hgm.at/en/visit-our-museums/museum-of-military-history",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Museum of Military History",
+      "url": "https://mapcarta.com/36822062",
+      "type": "other"
+    },
+    {
+      "title": "City of Vienna – St. Marx Cemetery Park and Mozart's grave",
+      "url": "https://www.wien.gv.at/en/leisure/sankt-marx-cemetery",
+      "type": "official"
+    },
+    {
+      "title": "City of Vienna – Restoration of St. Marx Biedermeier Cemetery",
+      "url": "https://presse.wien.gv.at/2008/10/31/restaurierung-des-biedermeierfriedhofs-st-marx",
+      "type": "official"
+    },
+    {
+      "title": "City of Vienna – St. Marx Cemetery restoration project",
+      "url": "https://www.wien.gv.at/kultur/restaurierung-st-marxer-friedhof",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – St. Marx Cemetery",
+      "url": "https://mapcarta.com/W9760054",
+      "type": "other"
+    },
+    {
+      "title": "City of Vienna – Rochusmarkt",
+      "url": "https://www.wien.gv.at/freizeit/rochusmarkt-1030",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Rochusmarkt",
+      "url": "https://mapcarta.com/W30995666",
+      "type": "other"
+    },
+    {
+      "title": "Wien.info – Russian Orthodox Cathedral of St. Nicholas",
+      "url": "https://www.wien.info/en/russian-orthodox-cathedral-130404",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Russian Orthodox Cathedral",
+      "url": "https://mapcarta.com/W252718387",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Oberes Belvedere",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Belvedere: barokní palác prince Evžena a místo podpisu státní smlouvy",
+          "text": "Princ Evžen Savojský nechal v letech 1712–1723 vybudovat letní rezidenci tvořenou Dolním a Horním Belvederem podle návrhů Johanna Lukase von Hildebrandta. Zahrady propojují oba paláce v jeden z nejvýznamnějších barokních souborů Vídně. V Mramorovém sále Horního Belvederu byla 15. května 1955 podepsána Rakouská státní smlouva. Po deseti letech okupace tím Rakousko obnovilo plnou státní suverenitu; právě balkon paláce se stal symbolem návratu samostatnosti."
+        },
+        {
+          "id": "fact_002",
+          "title": "Klimtův Polibek: zlatý vrchol vídeňské secese",
+          "text": "Gustav Klimt vytvořil obraz Polibek (Liebespaar) přibližně v letech 1907–1909, na vrcholu svého takzvaného zlatého období. Při práci použil skutečné plátky zlata, stříbra a platiny, které dávají objímajícímu se páru charakteristický třpyt. Obraz byl poprvé představen na vídeňské Kunstschau v roce 1908 a ještě téhož roku jej zakoupil stát pro Moderní galerii. Dnes patří k nejznámějším dílům stálé expozice Horního Belvederu a k ikonám rakouského umění."
+        },
+        {
+          "id": "fact_003",
+          "title": "Botanická zahrada: císařská lékárnická zahrada od roku 1754",
+          "text": "Botanická zahrada Vídeňské univerzity vznikla roku 1754 z podnětu Marie Terezie jako lékárnická zahrada pro potřeby lékařské fakulty. Na dnešním místě ve třetím vídeňském obvodu se tak začala rozvíjet sbírka rostlin určená k výuce botaniky a medicíny. Z původního barokního Hortus Medicus se postupně stal vědecký i veřejně přístupný areál o rozloze přibližně osmi hektarů. Dnes spojuje krajinářské prvky 19. století se systematickými a geograficky uspořádanými sbírkami rostlin."
+        },
+        {
+          "id": "fact_004",
+          "title": "Hundertwasserhaus: obytný dům, který odmítl pravé úhly",
+          "text": "Hundertwasserhaus vznikl v letech 1983–1985 jako městský nájemní dům podle umělecké koncepce Friedensreicha Hundertwassera a architektonického návrhu Petera Pelikana; původním spoluautorem byl Josef Krawina. Fasádu tvoří nepravidelné plochy, žádná okna nepůsobí stejně a na střechách i terasách rostou stromy a další vegetace. Dům má 50 bytů a stal se jedním z nejznámějších příkladů architektury, která se snaží propojit městské bydlení s přírodou. Jde o obývaný dům, interiéry nejsou běžně přístupné veřejnosti."
+        },
+        {
+          "id": "fact_005",
+          "title": "Heeresgeschichtliches Museum: nejstarší rakouská muzejní budova svého druhu",
+          "text": "Vídeňský Arsenal vznikl po revoluci let 1848–1849 jako vojenský komplex určený k zabezpečení habsburské moci. Jeho dominantní budovu navrhli architekti Ludwig Förster a Theophil Hansen; dokončena byla roku 1856. Byla od počátku koncipována jako muzeum, a proto je považována za nejstarší rakouskou budovu postavenou přímo pro muzejní účely. Její historizující architektura kombinuje byzantské, maurské a gotické prvky a předjímá reprezentativní styl pozdější vídeňské Ringstraße."
+        },
+        {
+          "id": "fact_006",
+          "title": "St. Marx: Mozartovo pohřebiště s hrobem, jehož přesné místo neznáme",
+          "text": "Hřbitov St. Marx byl založen roku 1784 na příkaz Josefa II. jako jeden z nových komunálních hřbitovů za tehdejšími hranicemi města. Pohřbívalo se zde do roku 1874 a dochovala se řada biedermeierovských náhrobků. Wolfgang Amadeus Mozart zde byl po smrti roku 1791 uložen do neoznačeného hrobu pro chudé; přesné místo jeho pohřbení už dnes nelze určit. Současný Mozartův památník proto označuje pietní místo, nikoli archeologicky potvrzený hrob. Areál je dnes chráněným parkem a kulturní památkou."
+        },
+        {
+          "id": "fact_007",
+          "title": "Rochusmarkt: od středověké obchodní cesty k živému trhu",
+          "text": "Na místě dnešního Rochusmarktu vedla už roku 1192 významná obchodní cesta. Koncem 18. století se zde rozvinul tehdejší Augustinermarkt, který se postupně proměnil v květinový a potravinový trh. Současnou podobu získal Rochusmarkt při přestavbě v roce 1988. Přestože má rozlohu jen přibližně 3 500 metrů čtverečních, patří k nejnavštěvovanějším vídeňským trhům. Jeho nabídka kombinuje regionální zemědělské produkty, sýry, ovoce, zeleninu a menší gastronomické podniky."
+        },
+        {
+          "id": "fact_008",
+          "title": "Ruská pravoslavná katedrála sv. Mikuláše",
+          "text": "Ruská pravoslavná katedrála sv. Mikuláše byla postavena v letech 1893–1899 podle plánů Grigorije Kotova pod vedením Luigiho Giacomelliho. Je výrazným příkladem pozdně historizující rusko-byzantské architektury a její věže i členitá fasáda se odlišují od okolní městské zástavby. Katedrála je sídlem vídeňské pravoslavné farnosti sv. Mikuláše i Ruské pravoslavné diecéze Vídeň a Rakousko. Její význam tak přesahuje místní náboženský život a představuje důležitou stopu rusko-rakouských kulturních vazeb."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Oberes Belvedere",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Belvedere: Prinz Eugens Barockpalast und Ort des Staatsvertrags",
+          "text": "Prinz Eugen von Savoyen ließ zwischen 1712 und 1723 eine Sommerresidenz aus Unterem und Oberem Belvedere nach Entwürfen von Johann Lukas von Hildebrandt errichten. Die Gärten verbinden beide Paläste zu einem der bedeutendsten Barockensembles Wiens. Im Marmorsaal des Oberen Belvedere wurde am 15. Mai 1955 der Österreichische Staatsvertrag unterzeichnet. Nach zehn Jahren Besatzung erlangte Österreich damit seine volle staatliche Souveränität zurück; der Balkon des Palastes wurde zum Symbol der wiedergewonnenen Unabhängigkeit."
+        },
+        {
+          "id": "fact_002",
+          "title": "Klimts Kuss: der goldene Höhepunkt der Wiener Secession",
+          "text": "Gustav Klimt schuf das Gemälde Der Kuss (Liebespaar) etwa 1907 bis 1909 auf dem Höhepunkt seiner sogenannten Goldenen Periode. Er verwendete echtes Blattgold, Silber und Platin, die dem sich umarmenden Paar seinen charakteristischen Glanz verleihen. Das Bild wurde 1908 erstmals auf der Wiener Kunstschau gezeigt und noch im selben Jahr vom Staat für die Moderne Galerie erworben. Heute zählt es zu den bekanntesten Werken der Dauerausstellung im Oberen Belvedere und zu den Ikonen österreichischer Kunst."
+        },
+        {
+          "id": "fact_003",
+          "title": "Botanischer Garten: kaiserlicher Arzneigarten seit 1754",
+          "text": "Der Botanische Garten der Universität Wien entstand 1754 auf Initiative Maria Theresias als Arzneigarten für die medizinische Fakultät. Am heutigen Standort im dritten Wiener Gemeindebezirk entwickelte sich damit eine Pflanzensammlung für den Unterricht in Botanik und Medizin. Aus dem barocken Hortus Medicus wurde im Laufe der Zeit eine wissenschaftliche und öffentlich zugängliche Anlage von rund acht Hektar. Heute verbindet der Garten Elemente eines Landschaftsgartens des 19. Jahrhunderts mit systematisch und pflanzengeografisch geordneten Sammlungen."
+        },
+        {
+          "id": "fact_004",
+          "title": "Hundertwasserhaus: ein Wohnhaus ohne rechte Winkel",
+          "text": "Das Hundertwasserhaus wurde 1983 bis 1985 als Gemeindebau nach der künstlerischen Konzeption Friedensreich Hundertwassers und den architektonischen Plänen Peter Pelikans errichtet; ursprünglicher Mitautor war Josef Krawina. Die Fassade besteht aus unregelmäßigen Flächen, kein Fenster wirkt wie das andere, und auf Dächern sowie Terrassen wachsen Bäume und andere Pflanzen. Das Haus umfasst 50 Wohnungen und gilt als eines der bekanntesten Beispiele einer Architektur, die städtisches Wohnen mit Natur verbinden will. Es ist bewohnt; die Innenräume sind normalerweise nicht öffentlich zugänglich."
+        },
+        {
+          "id": "fact_005",
+          "title": "Heeresgeschichtliches Museum: Österreichs ältester eigens errichteter Museumsbau",
+          "text": "Das Wiener Arsenal entstand nach der Revolution von 1848/49 als Militärkomplex zur Sicherung der habsburgischen Herrschaft. Das markante Museumsgebäude wurde von Ludwig Förster und Theophil Hansen entworfen und 1856 fertiggestellt. Es war von Anfang an als Museum geplant und gilt daher als ältester österreichischer Bau, der eigens für Museumszwecke errichtet wurde. Seine historistische Architektur verbindet byzantinische, maurische und gotische Elemente und nahm den repräsentativen Stil der späteren Wiener Ringstraße vorweg."
+        },
+        {
+          "id": "fact_006",
+          "title": "St. Marx: Mozarts Begräbnisstätte mit unbekanntem Grabplatz",
+          "text": "Der Friedhof St. Marx wurde 1784 auf Anordnung Josephs II. als einer der neuen kommunalen Friedhöfe außerhalb der damaligen Stadtgrenzen angelegt. Bis 1874 fanden hier Bestattungen statt; zahlreiche Biedermeier-Grabmäler sind erhalten geblieben. Wolfgang Amadeus Mozart wurde nach seinem Tod 1791 in einem nicht gekennzeichneten Armengrab beigesetzt. Der genaue Ort seiner Bestattung lässt sich heute nicht mehr feststellen. Das heutige Mozart-Denkmal markiert daher einen Erinnerungsort und kein archäologisch bestätigtes Grab. Das Gelände ist heute ein geschützter Park und ein Kulturdenkmal."
+        },
+        {
+          "id": "fact_007",
+          "title": "Rochusmarkt: vom mittelalterlichen Handelsweg zum lebendigen Markt",
+          "text": "Auf dem Gelände des heutigen Rochusmarkts verlief bereits 1192 ein bedeutender Handelsweg. Gegen Ende des 18. Jahrhunderts entwickelte sich hier der damalige Augustinermarkt, der sich allmählich zu einem Blumen- und Lebensmittelmarkt wandelte. Seine heutige Gestalt erhielt der Rochusmarkt bei einem Umbau im Jahr 1988. Obwohl er nur rund 3.500 Quadratmeter groß ist, zählt er zu den meistbesuchten Märkten Wiens. Sein Angebot verbindet regionale Landwirtschaftsprodukte, Käse, Obst, Gemüse und kleine Gastronomiebetriebe."
+        },
+        {
+          "id": "fact_008",
+          "title": "Russisch-orthodoxe Kathedrale des heiligen Nikolaus",
+          "text": "Die russisch-orthodoxe Kathedrale des heiligen Nikolaus wurde 1893 bis 1899 nach Plänen von Grigori Kotow unter der Leitung von Luigi Giacomelli errichtet. Sie ist ein bedeutendes Beispiel des späthistoristischen russisch-byzantinischen Stils; ihre Türme und die gegliederte Fassade heben sich deutlich von der umliegenden Stadtbebauung ab. Die Kathedrale ist Sitz der russisch-orthodoxen Kirchengemeinde zum heiligen Nikolaus in Wien sowie der russisch-orthodoxen Diözese Wien und Österreich. Ihre Bedeutung reicht damit über das lokale religiöse Leben hinaus."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Upper Belvedere",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Belvedere: Prince Eugene’s Baroque palace and the site of the State Treaty",
+          "text": "Prince Eugene of Savoy commissioned a summer residence consisting of the Lower and Upper Belvedere, built between 1712 and 1723 to designs by Johann Lukas von Hildebrandt. The gardens link the two palaces into one of Vienna’s most important Baroque ensembles. On 15 May 1955, the Austrian State Treaty was signed in the Marble Hall of the Upper Belvedere. After ten years of occupation, Austria thereby regained full state sovereignty; the palace balcony became a symbol of the country’s restored independence."
+        },
+        {
+          "id": "fact_002",
+          "title": "Klimt’s The Kiss: the golden high point of the Vienna Secession",
+          "text": "Gustav Klimt painted The Kiss (Lovers) around 1907–1909, at the height of his so-called Golden Period. He used real gold, silver and platinum leaf, giving the embracing couple its characteristic shimmer. The painting was first presented at the Vienna Kunstschau in 1908 and was acquired by the state for the Modern Gallery that same year. Today it is one of the best-known works in the Upper Belvedere’s permanent exhibition and an icon of Austrian art."
+        },
+        {
+          "id": "fact_003",
+          "title": "Botanical Garden: an imperial medicinal garden founded in 1754",
+          "text": "The University of Vienna’s Botanical Garden was established in 1754 at the initiative of Maria Theresa as a medicinal garden for the Faculty of Medicine. At its present location in Vienna’s third district, a plant collection was created to support teaching in botany and medicine. The Baroque Hortus Medicus gradually developed into a scientific and publicly accessible garden of around eight hectares. Today it combines features of a nineteenth-century landscape garden with systematic and plant-geographical collections."
+        },
+        {
+          "id": "fact_004",
+          "title": "Hundertwasser House: a residential building that rejected right angles",
+          "text": "Hundertwasser House was built from 1983 to 1985 as a municipal apartment building, based on the artistic concept of Friedensreich Hundertwasser and the architectural plans of Peter Pelikan; Josef Krawina was an original co-author. Its façade is made up of irregular surfaces, no two windows look alike, and trees and other vegetation grow on the roofs and terraces. The building contains 50 apartments and is one of the best-known examples of architecture seeking to connect urban living with nature. It is still inhabited, so the interiors are not normally open to the public."
+        },
+        {
+          "id": "fact_005",
+          "title": "Museum of Military History: Austria’s oldest purpose-built museum building",
+          "text": "Vienna’s Arsenal was created after the 1848–49 Revolution as a military complex intended to secure Habsburg rule. The prominent museum building was designed by Ludwig Förster and Theophil Hansen and completed in 1856. It was conceived as a museum from the outset and is considered Austria’s oldest building designed specifically for museum use. Its historicist architecture combines Byzantine, Moorish and Gothic elements and anticipated the grand style of the later Vienna Ringstrasse."
+        },
+        {
+          "id": "fact_006",
+          "title": "St. Marx: Mozart’s burial ground, where the exact grave is unknown",
+          "text": "St. Marx Cemetery was established in 1784 on the orders of Joseph II as one of the new municipal cemeteries outside the city limits of the time. Burials continued here until 1874, and many Biedermeier gravestones have survived. After his death in 1791, Wolfgang Amadeus Mozart was buried in an unmarked pauper’s grave. The exact location of his burial can no longer be identified. The present Mozart memorial therefore marks a place of remembrance, not an archaeologically confirmed grave. The site is now a protected park and cultural monument."
+        },
+        {
+          "id": "fact_007",
+          "title": "Rochusmarkt: from a medieval trade route to a lively market",
+          "text": "A major trade route already crossed the site of today’s Rochusmarkt in 1192. Toward the end of the eighteenth century, the Augustinermarkt developed here and gradually became a flower and food market. Rochusmarkt received its present layout during a redevelopment in 1988. Although it covers only about 3,500 square metres, it is one of Vienna’s most visited markets. Its offer combines regional farm produce, cheese, fruit, vegetables and small food businesses."
+        },
+        {
+          "id": "fact_008",
+          "title": "Russian Orthodox Cathedral of St. Nicholas",
+          "text": "The Russian Orthodox Cathedral of St. Nicholas was built between 1893 and 1899 to plans by Grigori Kotov under the direction of Luigi Giacomelli. It is an important example of late Historicist Russian-Byzantine architecture; its towers and articulated façade stand out from the surrounding cityscape. The cathedral is the seat of the Russian Orthodox parish of St. Nicholas in Vienna and of the Russian Orthodox Diocese of Vienna and Austria. Its significance therefore extends beyond local religious life."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Belvedere Superior",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Belvedere: el palacio barroco del príncipe Eugenio y lugar del Tratado de Estado",
+          "text": "El príncipe Eugenio de Saboya encargó una residencia de verano formada por el Belvedere Inferior y el Superior, construidos entre 1712 y 1723 según los diseños de Johann Lukas von Hildebrandt. Los jardines unen ambos palacios en uno de los conjuntos barrocos más importantes de Viena. El 15 de mayo de 1955 se firmó el Tratado de Estado austríaco en la Sala de Mármol del Belvedere Superior. Tras diez años de ocupación, Austria recuperó así su plena soberanía; el balcón del palacio se convirtió en símbolo de la independencia restablecida."
+        },
+        {
+          "id": "fact_002",
+          "title": "El Beso de Klimt: el apogeo dorado de la Secesión vienesa",
+          "text": "Gustav Klimt pintó El Beso (Los amantes) hacia 1907–1909, en el apogeo de su llamado Periodo Dorado. Utilizó auténticas láminas de oro, plata y platino, que dan a la pareja abrazada su brillo característico. La obra se presentó por primera vez en la Kunstschau de Viena en 1908 y ese mismo año fue adquirida por el Estado para la Galería Moderna. Hoy es una de las obras más conocidas de la exposición permanente del Belvedere Superior y un icono del arte austríaco."
+        },
+        {
+          "id": "fact_003",
+          "title": "Jardín Botánico: jardín medicinal imperial fundado en 1754",
+          "text": "El Jardín Botánico de la Universidad de Viena se creó en 1754 por iniciativa de María Teresa como jardín medicinal para la Facultad de Medicina. En su ubicación actual, en el tercer distrito de Viena, nació una colección de plantas destinada a la enseñanza de la botánica y la medicina. El Hortus Medicus barroco evolucionó gradualmente hasta convertirse en un jardín científico y de acceso público de unas ocho hectáreas. Hoy combina elementos de un jardín paisajístico del siglo XIX con colecciones sistemáticas y geográficas de plantas."
+        },
+        {
+          "id": "fact_004",
+          "title": "Casa Hundertwasser: un edificio residencial que rechazó los ángulos rectos",
+          "text": "La Casa Hundertwasser se construyó entre 1983 y 1985 como edificio municipal de viviendas, siguiendo el concepto artístico de Friedensreich Hundertwasser y los planos arquitectónicos de Peter Pelikan; Josef Krawina fue coautor inicial. La fachada está formada por superficies irregulares, ninguna ventana parece igual y en los tejados y terrazas crecen árboles y vegetación. El edificio tiene 50 viviendas y es uno de los ejemplos más conocidos de arquitectura que busca unir la vida urbana con la naturaleza. Sigue habitado y sus interiores no suelen estar abiertos al público."
+        },
+        {
+          "id": "fact_005",
+          "title": "Museo de Historia Militar: el edificio museístico construido expresamente más antiguo de Austria",
+          "text": "El Arsenal de Viena se creó después de la Revolución de 1848–1849 como complejo militar destinado a asegurar el poder de los Habsburgo. El destacado edificio del museo fue diseñado por Ludwig Förster y Theophil Hansen y terminado en 1856. Se concibió como museo desde el principio y se considera el edificio austríaco más antiguo construido específicamente para uso museístico. Su arquitectura historicista combina elementos bizantinos, moriscos y góticos y anticipó el estilo monumental de la posterior Ringstraße vienesa."
+        },
+        {
+          "id": "fact_006",
+          "title": "St. Marx: el cementerio de Mozart, cuyo lugar exacto se desconoce",
+          "text": "El cementerio de St. Marx se estableció en 1784 por orden de José II como uno de los nuevos cementerios municipales situados entonces fuera de la ciudad. Se realizaron enterramientos hasta 1874 y se conservan numerosas lápidas del periodo Biedermeier. Tras su muerte en 1791, Wolfgang Amadeus Mozart fue enterrado en una fosa para pobres sin identificar. Hoy ya no es posible determinar el lugar exacto de su sepultura. Por ello, el monumento actual a Mozart señala un lugar de recuerdo, no una tumba confirmada arqueológicamente. El recinto es hoy un parque protegido y un monumento cultural."
+        },
+        {
+          "id": "fact_007",
+          "title": "Rochusmarkt: de ruta comercial medieval a mercado animado",
+          "text": "En 1192 ya atravesaba el lugar del actual Rochusmarkt una importante ruta comercial. A finales del siglo XVIII surgió aquí el antiguo Augustinermarkt, que poco a poco se convirtió en mercado de flores y alimentos. El Rochusmarkt adquirió su diseño actual con una remodelación en 1988. Aunque ocupa solo unos 3.500 metros cuadrados, es uno de los mercados más visitados de Viena. Su oferta combina productos agrícolas regionales, quesos, frutas, verduras y pequeños establecimientos gastronómicos."
+        },
+        {
+          "id": "fact_008",
+          "title": "Catedral ortodoxa rusa de San Nicolás",
+          "text": "La catedral ortodoxa rusa de San Nicolás se construyó entre 1893 y 1899 según los planos de Grigori Kotov y bajo la dirección de Luigi Giacomelli. Es un ejemplo destacado de la arquitectura ruso-bizantina del historicismo tardío; sus torres y su fachada articulada contrastan con el entorno urbano. La catedral es la sede de la parroquia ortodoxa rusa de San Nicolás en Viena y de la diócesis ortodoxa rusa de Viena y Austria. Su importancia, por tanto, supera la vida religiosa local."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Belvédère supérieur",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Belvedere : le palais baroque du prince Eugène et le lieu du traité d’État",
+          "text": "Le prince Eugène de Savoie fit construire entre 1712 et 1723 une résidence d’été composée du Belvédère inférieur et du Belvédère supérieur, d’après les plans de Johann Lukas von Hildebrandt. Les jardins relient les deux palais en l’un des ensembles baroques les plus importants de Vienne. Le 15 mai 1955, le traité d’État autrichien fut signé dans la salle de marbre du Belvédère supérieur. Après dix années d’occupation, l’Autriche retrouva ainsi sa pleine souveraineté ; le balcon du palais devint un symbole de l’indépendance retrouvée."
+        },
+        {
+          "id": "fact_002",
+          "title": "Le Baiser de Klimt : l’apogée doré de la Sécession viennoise",
+          "text": "Gustav Klimt peignit Le Baiser (Les Amants) vers 1907–1909, au sommet de sa période dite dorée. Il utilisa de véritables feuilles d’or, d’argent et de platine, qui donnent au couple enlacé son éclat caractéristique. L’œuvre fut présentée pour la première fois à la Kunstschau de Vienne en 1908 et acquise la même année par l’État pour la Galerie moderne. Elle compte aujourd’hui parmi les œuvres les plus célèbres de l’exposition permanente du Belvédère supérieur et parmi les icônes de l’art autrichien."
+        },
+        {
+          "id": "fact_003",
+          "title": "Jardin botanique : un jardin médicinal impérial fondé en 1754",
+          "text": "Le jardin botanique de l’Université de Vienne fut créé en 1754 à l’initiative de Marie-Thérèse comme jardin médicinal pour la faculté de médecine. À son emplacement actuel, dans le troisième arrondissement, une collection de plantes fut constituée pour l’enseignement de la botanique et de la médecine. Le Hortus Medicus baroque devint progressivement un jardin scientifique et accessible au public d’environ huit hectares. Aujourd’hui, il associe des éléments d’un jardin paysager du XIXe siècle à des collections systématiques et phytogéographiques."
+        },
+        {
+          "id": "fact_004",
+          "title": "Hundertwasserhaus : un immeuble résidentiel qui refuse les angles droits",
+          "text": "La Hundertwasserhaus fut construite entre 1983 et 1985 comme immeuble municipal, selon le concept artistique de Friedensreich Hundertwasser et les plans de l’architecte Peter Pelikan ; Josef Krawina en fut le coauteur initial. Sa façade se compose de surfaces irrégulières, aucune fenêtre ne semble identique et des arbres ainsi que d’autres plantes poussent sur les toits et les terrasses. L’immeuble compte 50 appartements et constitue l’un des exemples les plus connus d’une architecture cherchant à rapprocher habitat urbain et nature. Il est habité et ses intérieurs ne sont normalement pas ouverts au public."
+        },
+        {
+          "id": "fact_005",
+          "title": "Musée d’histoire militaire : le plus ancien bâtiment muséal construit à cet effet en Autriche",
+          "text": "L’Arsenal de Vienne fut créé après la révolution de 1848–1849 comme complexe militaire destiné à assurer le pouvoir des Habsbourg. Le bâtiment emblématique du musée fut conçu par Ludwig Förster et Theophil Hansen et achevé en 1856. Prévu comme musée dès l’origine, il est considéré comme le plus ancien bâtiment autrichien construit spécifiquement à des fins muséales. Son architecture historiciste associe des éléments byzantins, mauresques et gothiques et annonce le style monumental de la future Ringstraße viennoise."
+        },
+        {
+          "id": "fact_006",
+          "title": "St. Marx : le cimetière de Mozart, dont l’emplacement exact reste inconnu",
+          "text": "Le cimetière St. Marx fut créé en 1784 sur ordre de Joseph II parmi les nouveaux cimetières communaux alors situés hors des limites de la ville. Les inhumations s’y poursuivirent jusqu’en 1874 et de nombreuses pierres tombales Biedermeier ont été conservées. Après sa mort en 1791, Wolfgang Amadeus Mozart fut enterré dans une fosse commune non marquée pour indigents. L’emplacement exact de sa sépulture ne peut plus être identifié. Le monument actuel à Mozart est donc un lieu de mémoire et non une tombe confirmée par l’archéologie. Le site est aujourd’hui un parc protégé et un monument culturel."
+        },
+        {
+          "id": "fact_007",
+          "title": "Rochusmarkt : d’une route commerciale médiévale à un marché animé",
+          "text": "Une importante route commerciale traversait déjà le site de l’actuel Rochusmarkt en 1192. À la fin du XVIIIe siècle, l’ancien Augustinermarkt s’y développa et devint peu à peu un marché aux fleurs et aux denrées alimentaires. Le Rochusmarkt reçut son aménagement actuel lors d’une rénovation en 1988. Bien qu’il ne couvre qu’environ 3 500 mètres carrés, il compte parmi les marchés les plus fréquentés de Vienne. Son offre associe produits agricoles régionaux, fromages, fruits, légumes et petits établissements de restauration."
+        },
+        {
+          "id": "fact_008",
+          "title": "Cathédrale orthodoxe russe Saint-Nicolas",
+          "text": "La cathédrale orthodoxe russe Saint-Nicolas fut construite de 1893 à 1899 d’après les plans de Grigori Kotov, sous la direction de Luigi Giacomelli. Elle constitue un exemple important de l’architecture russo-byzantine de l’historicisme tardif ; ses tours et sa façade structurée se distinguent nettement du tissu urbain environnant. La cathédrale est le siège de la paroisse orthodoxe russe Saint-Nicolas de Vienne ainsi que du diocèse orthodoxe russe de Vienne et d’Autriche. Son importance dépasse donc la seule vie religieuse locale."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Belvedere Superiore",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Belvedere: il palazzo barocco del principe Eugenio e il luogo del Trattato di Stato",
+          "text": "Il principe Eugenio di Savoia fece costruire tra il 1712 e il 1723 una residenza estiva composta dal Belvedere Inferiore e dal Belvedere Superiore, su progetto di Johann Lukas von Hildebrandt. I giardini collegano i due palazzi in uno dei più importanti complessi barocchi di Vienna. Il 15 maggio 1955, nella Sala di Marmo del Belvedere Superiore fu firmato il Trattato di Stato austriaco. Dopo dieci anni di occupazione, l’Austria riacquistò così la piena sovranità; il balcone del palazzo divenne simbolo dell’indipendenza riconquistata."
+        },
+        {
+          "id": "fact_002",
+          "title": "Il Bacio di Klimt: il culmine dorato della Secessione viennese",
+          "text": "Gustav Klimt dipinse Il Bacio (Gli amanti) intorno al 1907–1909, al culmine del suo cosiddetto Periodo d’oro. Utilizzò vere lamine d’oro, d’argento e di platino, che conferiscono alla coppia abbracciata il suo caratteristico splendore. Il dipinto fu presentato per la prima volta alla Kunstschau di Vienna nel 1908 e nello stesso anno fu acquistato dallo Stato per la Galleria Moderna. Oggi è una delle opere più note della collezione permanente del Belvedere Superiore e un’icona dell’arte austriaca."
+        },
+        {
+          "id": "fact_003",
+          "title": "Orto botanico: giardino medicinale imperiale fondato nel 1754",
+          "text": "L’Orto botanico dell’Università di Vienna fu fondato nel 1754 su iniziativa di Maria Teresa come giardino medicinale per la Facoltà di Medicina. Nell’attuale sede del terzo distretto viennese nacque così una raccolta di piante destinata all’insegnamento della botanica e della medicina. L’Hortus Medicus barocco si trasformò gradualmente in un giardino scientifico e aperto al pubblico di circa otto ettari. Oggi unisce elementi di un giardino paesaggistico ottocentesco a collezioni sistematiche e fitogeografiche."
+        },
+        {
+          "id": "fact_004",
+          "title": "Hundertwasserhaus: una casa che rifiuta gli angoli retti",
+          "text": "La Hundertwasserhaus fu costruita tra il 1983 e il 1985 come edificio residenziale comunale, secondo il progetto artistico di Friedensreich Hundertwasser e i piani architettonici di Peter Pelikan; Josef Krawina fu coautore iniziale. La facciata è composta da superfici irregolari, nessuna finestra sembra uguale alle altre e sugli tetti e sulle terrazze crescono alberi e altra vegetazione. L’edificio comprende 50 appartamenti ed è uno degli esempi più noti di architettura che cerca di unire vita urbana e natura. È ancora abitato e gli interni normalmente non sono aperti al pubblico."
+        },
+        {
+          "id": "fact_005",
+          "title": "Museo di Storia Militare: il più antico edificio museale austriaco progettato come tale",
+          "text": "L’Arsenale di Vienna fu realizzato dopo la rivoluzione del 1848–1849 come complesso militare destinato a proteggere il potere asburgico. L’edificio principale del museo fu progettato da Ludwig Förster e Theophil Hansen e completato nel 1856. Conceputo fin dall’inizio come museo, è considerato il più antico edificio austriaco costruito appositamente per uso museale. La sua architettura storicista combina elementi bizantini, moreschi e gotici e anticipa lo stile monumentale della successiva Ringstraße viennese."
+        },
+        {
+          "id": "fact_006",
+          "title": "St. Marx: il cimitero di Mozart, con una tomba di cui non si conosce il punto esatto",
+          "text": "Il cimitero di St. Marx fu istituito nel 1784 per ordine di Giuseppe II come uno dei nuovi cimiteri comunali allora situati fuori dai confini della città. Le sepolture continuarono fino al 1874 e si sono conservate numerose lapidi Biedermeier. Dopo la morte nel 1791, Wolfgang Amadeus Mozart fu sepolto in una fossa per indigenti priva di contrassegni. Oggi non è più possibile individuare il punto esatto della sepoltura. Il monumento attuale a Mozart è quindi un luogo della memoria, non una tomba confermata archeologicamente. L’area è oggi un parco protetto e un monumento culturale."
+        },
+        {
+          "id": "fact_007",
+          "title": "Rochusmarkt: da via commerciale medievale a vivace mercato",
+          "text": "Nel 1192 sul sito dell’attuale Rochusmarkt passava già un’importante via commerciale. Alla fine del XVIII secolo vi si sviluppò l’antico Augustinermarkt, che gradualmente divenne un mercato di fiori e generi alimentari. Il Rochusmarkt assunse l’aspetto attuale con la ristrutturazione del 1988. Sebbene occupi solo circa 3.500 metri quadrati, è uno dei mercati più frequentati di Vienna. La sua offerta combina prodotti agricoli regionali, formaggi, frutta, verdura e piccoli esercizi gastronomici."
+        },
+        {
+          "id": "fact_008",
+          "title": "Cattedrale ortodossa russa di San Nicola",
+          "text": "La cattedrale ortodossa russa di San Nicola fu costruita tra il 1893 e il 1899 su progetto di Grigori Kotov e sotto la direzione di Luigi Giacomelli. È un importante esempio di architettura russo-bizantina dello storicismo tardo; le sue torri e la facciata articolata si distinguono dal tessuto urbano circostante. La cattedrale è sede della parrocchia ortodossa russa di San Nicola a Vienna e della diocesi ortodossa russa di Vienna e Austria. La sua importanza va quindi oltre la vita religiosa locale."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Oberes Belvedere",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Belvedere: het barokke paleis van prins Eugenius en de plaats van het Staatsverdrag",
+          "text": "Prins Eugenius van Savoye liet tussen 1712 en 1723 een zomerresidentie bouwen, bestaande uit het Unteres en Oberes Belvedere, naar ontwerpen van Johann Lukas von Hildebrandt. De tuinen verbinden beide paleizen tot een van de belangrijkste barokke ensembles van Wenen. Op 15 mei 1955 werd in de Marmeren Zaal van het Oberes Belvedere het Oostenrijkse Staatsverdrag ondertekend. Na tien jaar bezetting herwon Oostenrijk daarmee zijn volledige staatssoevereiniteit; het balkon van het paleis werd een symbool van de herwonnen onafhankelijkheid."
+        },
+        {
+          "id": "fact_002",
+          "title": "Klimts De Kus: het gouden hoogtepunt van de Weense Secession",
+          "text": "Gustav Klimt schilderde De Kus (Geliefden) rond 1907–1909, op het hoogtepunt van zijn zogenaamde Gouden Periode. Hij gebruikte echt bladgoud, zilver en platina, die het omhelzende paar hun kenmerkende glans geven. Het schilderij werd in 1908 voor het eerst getoond op de Weense Kunstschau en werd datzelfde jaar door de staat aangekocht voor de Moderne Galerie. Tegenwoordig is het een van de bekendste werken in de vaste tentoonstelling van het Oberes Belvedere en een icoon van de Oostenrijkse kunst."
+        },
+        {
+          "id": "fact_003",
+          "title": "Botanische tuin: keizerlijke medicinale tuin opgericht in 1754",
+          "text": "De Botanische Tuin van de Universiteit van Wenen werd in 1754 op initiatief van Maria Theresia opgericht als medicinale tuin voor de medische faculteit. Op de huidige locatie in het derde Weense district ontstond zo een plantencollectie voor onderwijs in botanie en geneeskunde. De barokke Hortus Medicus ontwikkelde zich geleidelijk tot een wetenschappelijke en voor het publiek toegankelijke tuin van ongeveer acht hectare. Tegenwoordig combineert de tuin elementen van een negentiende-eeuwse landschapstuin met systematische en plantgeografische collecties."
+        },
+        {
+          "id": "fact_004",
+          "title": "Hundertwasserhaus: een woongebouw dat rechte hoeken afwees",
+          "text": "Het Hundertwasserhaus werd tussen 1983 en 1985 gebouwd als gemeentelijk woongebouw, volgens het artistieke concept van Friedensreich Hundertwasser en de bouwplannen van Peter Pelikan; Josef Krawina was oorspronkelijk medeontwerper. De gevel bestaat uit onregelmatige vlakken, geen enkel raam lijkt hetzelfde en op daken en terrassen groeien bomen en andere planten. Het gebouw telt 50 woningen en is een van de bekendste voorbeelden van architectuur die stedelijk wonen met natuur probeert te verbinden. Het is nog bewoond; de interieurs zijn normaal gesproken niet toegankelijk voor het publiek."
+        },
+        {
+          "id": "fact_005",
+          "title": "Museum voor Militaire Geschiedenis: het oudste speciaal als museum gebouwde museumgebouw van Oostenrijk",
+          "text": "Het Weense Arsenal werd na de revolutie van 1848–1849 aangelegd als militair complex om de macht van de Habsburgers veilig te stellen. Het opvallende museumgebouw werd ontworpen door Ludwig Förster en Theophil Hansen en voltooid in 1856. Het was vanaf het begin als museum bedoeld en geldt daarom als het oudste Oostenrijkse gebouw dat speciaal voor museumgebruik werd ontworpen. De historistische architectuur combineert Byzantijnse, Moorse en gotische elementen en liep vooruit op de monumentale stijl van de latere Weense Ringstraße."
+        },
+        {
+          "id": "fact_006",
+          "title": "St. Marx: de begraafplaats van Mozart, maar de exacte plek is onbekend",
+          "text": "De begraafplaats St. Marx werd in 1784 op bevel van Jozef II aangelegd als een van de nieuwe gemeentelijke begraafplaatsen buiten de toenmalige stadsgrenzen. Er werd tot 1874 begraven en veel Biedermeier-grafstenen zijn bewaard gebleven. Na zijn dood in 1791 werd Wolfgang Amadeus Mozart in een ongemarkeerd armengraf begraven. De exacte plaats van zijn graf kan tegenwoordig niet meer worden vastgesteld. Het huidige Mozartmonument markeert daarom een herdenkingsplek en geen archeologisch bevestigde grafplaats. Het terrein is nu een beschermd park en cultureel monument."
+        },
+        {
+          "id": "fact_007",
+          "title": "Rochusmarkt: van middeleeuwse handelsroute tot levendige markt",
+          "text": "In 1192 liep er al een belangrijke handelsroute over de plek van de huidige Rochusmarkt. Tegen het einde van de achttiende eeuw ontstond hier de toenmalige Augustinermarkt, die geleidelijk uitgroeide tot een bloemen- en levensmiddelenmarkt. De Rochusmarkt kreeg zijn huidige inrichting bij een herontwikkeling in 1988. Hoewel de markt slechts ongeveer 3.500 vierkante meter beslaat, is hij een van de drukst bezochte markten van Wenen. Het aanbod combineert regionale landbouwproducten, kaas, fruit, groenten en kleine horecazaken."
+        },
+        {
+          "id": "fact_008",
+          "title": "Russisch-orthodoxe Sint-Nicolaaskathedraal",
+          "text": "De Russisch-orthodoxe Sint-Nicolaaskathedraal werd tussen 1893 en 1899 gebouwd naar plannen van Grigori Kotov, onder leiding van Luigi Giacomelli. Ze is een belangrijk voorbeeld van laat-historistische Russisch-Byzantijnse architectuur; de torens en de gelede gevel onderscheiden zich duidelijk van de omliggende bebouwing. De kathedraal is de zetel van de Russisch-orthodoxe parochie van Sint-Nicolaas in Wenen en van het Russisch-orthodoxe bisdom Wenen en Oostenrijk. Haar betekenis reikt daarmee verder dan het plaatselijke religieuze leven."
+        }
+      ]
+    }
+  }
 }
