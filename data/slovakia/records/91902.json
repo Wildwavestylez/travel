@@ -1,4 +1,544 @@
 {
   "postcode": "91902",
-  "status": "placeholder"
+  "city": "Dolné Orešany",
+  "district": null,
+  "district_type": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "representative_place": "Historické centrum Dolných Orešan – okolí opevněného kostela Nanebevzetí Panny Marie",
+  "representative_point": {
+    "lat": 48.438749885,
+    "lon": 17.428516746
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Orešany: středověké městečko na panství Červený Kameň",
+      "text": "Nejstarší zachovaná písemná zmínka o Orešanech pochází z roku 1235, kdy se obec objevuje v soupisu majetku panství Červený Kameň. Její jméno souvisí s ořešáky, které se pěstovaly v zahradách, sadech a vinohradech; středověké listiny zachycují podobu Nucum Slavonicalis, tedy Slovenské Orešany, zatímco Horní Orešany bývaly označovány jako Německé. V pozdním středověku zde žilo slovensky i německy mluvící obyvatelstvo a v 16. století získala obec postavení zeměpanského městečka s vlastním erbem, samosprávou a právem pořádat čtyři výroční jarmarky. V 17. století se zde usadili také habánští hrnčíři a džbánkáři; jejich přítomnost připomíná dodnes místní název polí Habánske.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.dolneoresany.sk/obec-1/historia-obce/",
+        "https://www.fdo.sk/historia/"
+      ],
+      "map_category": "local_culture",
+      "location": {
+        "name": "Historické centrum Dolných Orešan – okolí farního kostela",
+        "address": null,
+        "lat": 48.438749885,
+        "lon": 17.428516746,
+        "type": "historic_village",
+        "accuracy": "area_representative",
+        "source": "https://vvvw.apsida.sk/c/6821/dolne-oresany"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Kostel Nanebevzetí Panny Marie: gotická pevnost s korunou svatého Štěpána",
+      "text": "Dominantou Dolných Orešan je opevněný gotický kostel Nanebevzetí Panny Marie, jehož předchůdce stál na místě už ve druhé polovině 13. století. Současný jednolodní chrám s polygonálním presbytářem vznikl v polovině 14. století; kolem roku 1470 dostala loď síťovou žebrovou klenbu a interiér nástěnné malby. Kvůli válečnému nebezpečí byly zesíleny zdi a doplněny střílny, v letech 1518–1521 přibyla mohutná západní věž a v 16. století také obranná ohradní zeď. Zcela výjimečným detailem je zakončení věže: místo obvyklého kříže nese polštář se svatoštěpánskou korunou. V chrámu se dochovaly gotické klenby, kružbová okna, pastoforium i malby; při výzkumu v letech 2017–2018 byly odhaleny další stavební a výtvarné vrstvy. Obnova fasád a střechy byla dokončena do roku 2024.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://vvvw.apsida.sk/c/6821/dolne-oresany",
+        "https://www.fdo.sk/historia/",
+        "https://naucnechodniky.eu/naucny-chodnik-slepy-vrch/?print=pdf"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kostel Nanebevzetí Panny Marie",
+        "address": "Dolné Orešany 1, 919 02 Dolné Orešany, Slovensko",
+        "lat": 48.438749885,
+        "lon": 17.428516746,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://vvvw.apsida.sk/c/6821/dolne-oresany"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Stĺp hanby z roku 1654 a někdejší soudní pravomoc městečka",
+      "text": "V centru Dolných Orešan, nedaleko opevněného kostela, stojí kamenný pranýř známý jako Stĺp hanby. Pochází z roku 1654 a připomíná dobu, kdy obec nebyla jen poddanskou vesnicí, ale měla také omezenou městskou a soudní samosprávu. Místní soud mohl řešit drobnější spory, majetkové pře a krádeže; provinilci, zejména zloději, bývali připoutáni k pranýři na veřejném prostranství, kde byli vystaveni potupě a někdy i tělesnému trestu. Výroční trhy, právo volit rychtáře a vlastní obecní vedení patřily k výsadám někdejšího zeměpanského městečka. Pranýř je hmatatelným dokladem této místní právní autonomie a jednou z nejvýraznějších drobných historických památek obce.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "https://www.dolneoresany.sk/zivot-v-obci/fotogaleria/stlp-hanby-284sk.html",
+        "https://www.fdo.sk/historia/",
+        "https://vvvw.apsida.sk/c/6821/dolne-oresany"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Stĺp hanby – u farního kostela v centru obce",
+        "address": null,
+        "lat": 48.438749885,
+        "lon": 17.428516746,
+        "type": "monument",
+        "accuracy": "approximate",
+        "source": "https://www.dolneoresany.sk/zivot-v-obci/fotogaleria/stlp-hanby-284sk.html"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Kaple Nejsvětější Trojice a křížová cesta z roku 1925",
+      "text": "Na dolním konci Dolných Orešan stojí barokní kaple Nejsvětější Trojice, postavená roku 1715 jako poděkování za to, že se obci vyhnula morová epidemie, která zasáhla okolní sídla. V interiéru je obraz Nejsvětější Trojice a sošky svatého Rocha a svaté Rozálie, tradičních patronů proti moru. Kaple je jednoduchou jedn prostorovou stavbou s polygonálním závěrem a zachovala si barokní oltářní prostor; obnovena byla roku 1946. Roku 1925 vznikla kolem ní mezi lipami čtrnáctizastavení křížová cesta. Jednotlivé malé kapličky obsahují polychromované reliéfy, jejichž značky odkazují na mnichovskou dílnu Mayerische-Kirchliche-Kunstanstallt. Místo je dodnes využíváno k náboženskému životu obce a tvoří chráněný památkový celek.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.dolneoresany.sk/zivot-v-obci/fotogaleria/kaplnka-2sk.html",
+        "https://www.pamiatkynaslovensku.sk/dolne-oresany-kaplnka-najsvatejsej-trojice",
+        "https://www.trnava-vuc.sk/wp-content/uploads/2022/05/4762-1-sakralne-cykloturisticke-trasy-v-okoli-dunaja-svk.pdf"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kaple Nejsvětější Trojice a křížová cesta",
+        "address": null,
+        "lat": 48.441795,
+        "lon": 17.43319,
+        "type": "chapel",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/dolne-oresany-kaplnka-najsvatejsej-trojice"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Slepý vrch: raně keltské hradiště z 5. století př. n. l.",
+      "text": "Na vrcholu Slepého vrchu (544 m) v Orešianských vrších se nachází významné raně laténské hradiště z 5. století př. n. l. Archeologický výzkum zde doložil opevněné sídlo o rozloze přibližně dvou hektarů, chráněné dvěma pásy valů. Na terasách uvnitř i pod opevněním stály obytné a řemeslné objekty; nálezy železných a bronzových předmětů, kovářských a hutnických dílen i doklady zpracování železné rudy ukazují, že šlo o důležité centrum keltského osídlení středního Podunají. Zánik sídla byl zřejmě násilný: archeologové odkryli zbraně, lidské kosti a stopy rozsáhlého požáru. Lokalita leží na rozhraní katastrů Dolných a Horných Orešan; obec Dolné Orešany ji uvádí ve svém katastru, zatímco odborná archeologická zpráva ji označuje jako Horné Orešany – Slepý vrch. Proto ji chápeme jako společnou hraniční krajinnou zajímavost, nikoli jako jednoznačně přiřazené místo pouze jedné obce.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.dolneoresany.sk/obec-1/keltske-hradisko/",
+        "https://archeol.sav.sk/docs_vyskumy2008/vyskumy_Pieta_Oresany.pdf",
+        "https://www.kamnavylet.sk/sk/atrakcia/keltske-hradisko-na-slepom-vrchu",
+        "https://naucnechodniky.eu/naucny-chodnik-slepy-vrch/?print=pdf",
+        "https://www.vugk.sk/files/sk/slovensky/ugkk/geodezia-kartografia/standardizacia-geografickeho-nazvoslovia/nazvy-katastralnych-uzemi/ku_sr_9_2020.pdf"
+      ],
+      "map_category": "archaeological_site",
+      "location": {
+        "name": "Slepý vrch – vrcholové keltské hradiště na rozhraní katastrů",
+        "address": null,
+        "lat": 48.45815,
+        "lon": 17.41275,
+        "type": "archaeological_site",
+        "accuracy": "area_representative",
+        "source": "https://archeol.sav.sk/docs_vyskumy2008/vyskumy_Pieta_Oresany.pdf"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Orešanské červené víno a podnikatelský příběh Joža Belici",
+      "text": "Vinohradnictví formovalo Dolné Orešany po staletí. Pěstování révy na svazích Malých Karpat je doloženo už ve středověku a listina z roku 1579 chválí zdejší červené víno; v 16. století se průměrná produkce odhaduje přibližně na 5 000 okovů. Na přelomu 19. a 20. století však vinice těžce poškodila révokazová nákaza a další choroby. Zásadní obrat přinesl místní rodák Jozef „Jožo“ Belica: roku 1932 začal vykupovat hrozny od pěstitelů z Dolných i Horných Orešan za výhodnější ceny a v roce 1935 vybudoval asi dva kilometry za obcí ve vinohradech lisovnu a velkou vinnou pivnici. Postupně zde vznikly čtyři betonové nádrže o celkové kapacitě uváděné ve zdroji jako 600 hektolitrů a podnik zaměstnával patnáct místních lidí. Belica propagoval orešanské víno po celém Československu a roku 1939 nechal natočit propagační film o vinobraní a obci, který se však nedochoval.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.dolneoresany.sk/obec-1/historia-obce/",
+        "https://www.fdo.sk/historia/",
+        "https://www.ainova.sk/wp-content/uploads/2020/06/Zbornik_zaostren%C3%A9-na-kult%C3%BArne-dedi%C4%8Dstvo.pdf"
+      ],
+      "map_category": "local_culture",
+      "location": null
+    },
+    {
+      "id": "fact_007",
+      "title": "Kolerický cintorín: paměť opakovaných morových epidemií",
+      "text": "Dějiny Dolných Orešan poznamenaly opakované morové epidemie, které v 19. století zasáhly obec mimořádně tvrdě. Roku 1809 zemřelo podle obecní kroniky 97 obyvatel a v následujícím roce dalších 67. Největší pohroma přišla roku 1831: pro oběti moru byl vymezen samostatný hřbitov zvaný Kolerický cintorín, položený „nad mlýny“ mimo tehdejší zástavbu. Epidemie se vracely i později; v letech 1848–1849 zemřelo dalších 47 lidí a roku 1866 podle obecního historického přehledu 53 obyvatel. Místní název Kolerický připomíná chorobu, která opakovaně měnila demografii i každodenní život podkarpatské vinařské obce. Přesná poloha historického pohřebiště není v použitých pramenech spolehlivě určena, proto mu nepřiřazujeme vymyšlené souřadnice.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.dolneoresany.sk/obec-1/historia-obce/historia-obce-275sk.html",
+        "https://www.fdo.sk/historia/"
+      ],
+      "map_category": "historical_monument",
+      "location": null
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Slovenská pošta – oficiální vyhledávání PSČ; kód 919 02 je doložen také oficiální adresou Obecního úřadu Dolné Orešany 210 a evidencí na Slovensko.sk. Rozsah poštovního území byl porovnán s obecním profilem a územními údaji; 919 02 odpovídá obci Dolné Orešany.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Oficiální vyhledávání PSČ Slovenské pošty a ověřené adresní údaje obce",
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": null,
+    "postcode_override_reason": null,
+    "geographic_authority": "ŠÚ SR (údaje o obci citované v obecním rozvojovém programu), oficiální obecní a státní územní evidence; ÚGKK SR pro katastrální území; Apsida a odborné mapové zdroje pro polohu jednotlivých památek."
+  },
+  "sources": [
+    {
+      "title": "Slovenská pošta – Vyhľadávanie PSČ",
+      "url": "https://www.posta.sk/psc",
+      "type": "official"
+    },
+    {
+      "title": "Obec Dolné Orešany – Obecný úrad, oficiální adresa 919 02",
+      "url": "https://www.dolneoresany.sk/institucie/obecny-urad/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Dolné Orešany – Historie obce",
+      "url": "https://www.dolneoresany.sk/obec-1/historia-obce/",
+      "type": "official"
+    },
+    {
+      "title": "Farnost Nanebevzetí Panny Marie – Historie farnosti",
+      "url": "https://www.fdo.sk/historia/",
+      "type": "official"
+    },
+    {
+      "title": "Apsida – Kostel Nanebevzetí Panny Marie v Dolných Orešanech",
+      "url": "https://vvvw.apsida.sk/c/6821/dolne-oresany",
+      "type": "specialist"
+    },
+    {
+      "title": "Obec Dolné Orešany – Stĺp hanby",
+      "url": "https://www.dolneoresany.sk/zivot-v-obci/fotogaleria/stlp-hanby-284sk.html",
+      "type": "official"
+    },
+    {
+      "title": "Obec Dolné Orešany – Kaplnka Najsvätejšej Trojice",
+      "url": "https://www.dolneoresany.sk/zivot-v-obci/fotogaleria/kaplnka-2sk.html",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Kaplnka Najsvätejšej Trojice v Dolných Orešanoch",
+      "url": "https://www.pamiatkynaslovensku.sk/dolne-oresany-kaplnka-najsvatejsej-trojice",
+      "type": "specialist"
+    },
+    {
+      "title": "Obec Dolné Orešany – Keltské hradisko",
+      "url": "https://www.dolneoresany.sk/obec-1/keltske-hradisko/",
+      "type": "official"
+    },
+    {
+      "title": "Archeologický ústav SAV – Horné Orešany, Slepý vrch: výskum laténskeho hradiska",
+      "url": "https://archeol.sav.sk/docs_vyskumy2008/vyskumy_Pieta_Oresany.pdf",
+      "type": "university"
+    },
+    {
+      "title": "KamNaVylet – Keltské hradisko na Slepom vrchu, GPS",
+      "url": "https://www.kamnavylet.sk/sk/atrakcia/keltske-hradisko-na-slepom-vrchu",
+      "type": "regional"
+    },
+    {
+      "title": "Obec Dolné Orešany – Fakty a čísla",
+      "url": "https://www.dolneoresany.sk/obec-1/fakty-a-cisla/",
+      "type": "official"
+    },
+    {
+      "title": "AINOVA – Zaostrené na kultúrne dedičstvo: príbeh vinára Jozefa Belicu",
+      "url": "https://www.ainova.sk/wp-content/uploads/2020/06/Zbornik_zaostren%C3%A9-na-kult%C3%BArne-dedi%C4%8Dstvo.pdf",
+      "type": "university"
+    },
+    {
+      "title": "Náučné chodníky – Náučný chodník Slepý vrch",
+      "url": "https://naucnechodniky.eu/naucny-chodnik-slepy-vrch/?print=pdf",
+      "type": "specialist"
+    },
+    {
+      "title": "Trnavský samosprávny kraj – Sakrálne cykloturistické trasy v okolí Dunaja",
+      "url": "https://www.trnava-vuc.sk/wp-content/uploads/2022/05/4762-1-sakralne-cykloturisticke-trasy-v-okoli-dunaja-svk.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Slovensko.sk – Obecný úrad Dolné Orešany, adresa a PSČ",
+      "url": "https://www.slovensko.sk/sk/institucie/miestne-urady/institucia/_9f16ec92-9963-4c2f-bcd8-e5ed72ddd2e8",
+      "type": "official"
+    },
+    {
+      "title": "ÚGKK SR – Zoznam katastrálnych území SR",
+      "url": "https://www.vugk.sk/files/sk/slovensky/ugkk/geodezia-kartografia/standardizacia-geografickeho-nazvoslovia/nazvy-katastralnych-uzemi/ku_sr_9_2020.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Obec Dolné Orešany – Kolerický cintorín a dejiny morových epidémií",
+      "url": "https://www.dolneoresany.sk/obec-1/historia-obce/historia-obce-275sk.html",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Historické centrum Dolných Orešan – okolí opevněného kostela Nanebevzetí Panny Marie",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Orešany: středověké městečko na panství Červený Kameň",
+          "text": "Nejstarší zachovaná písemná zmínka o Orešanech pochází z roku 1235, kdy se obec objevuje v soupisu majetku panství Červený Kameň. Její jméno souvisí s ořešáky, které se pěstovaly v zahradách, sadech a vinohradech; středověké listiny zachycují podobu Nucum Slavonicalis, tedy Slovenské Orešany, zatímco Horní Orešany bývaly označovány jako Německé. V pozdním středověku zde žilo slovensky i německy mluvící obyvatelstvo a v 16. století získala obec postavení zeměpanského městečka s vlastním erbem, samosprávou a právem pořádat čtyři výroční jarmarky. V 17. století se zde usadili také habánští hrnčíři a džbánkáři; jejich přítomnost připomíná dodnes místní název polí Habánske."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kostel Nanebevzetí Panny Marie: gotická pevnost s korunou svatého Štěpána",
+          "text": "Dominantou Dolných Orešan je opevněný gotický kostel Nanebevzetí Panny Marie, jehož předchůdce stál na místě už ve druhé polovině 13. století. Současný jednolodní chrám s polygonálním presbytářem vznikl v polovině 14. století; kolem roku 1470 dostala loď síťovou žebrovou klenbu a interiér nástěnné malby. Kvůli válečnému nebezpečí byly zesíleny zdi a doplněny střílny, v letech 1518–1521 přibyla mohutná západní věž a v 16. století také obranná ohradní zeď. Zcela výjimečným detailem je zakončení věže: místo obvyklého kříže nese polštář se svatoštěpánskou korunou. V chrámu se dochovaly gotické klenby, kružbová okna, pastoforium i malby; při výzkumu v letech 2017–2018 byly odhaleny další stavební a výtvarné vrstvy. Obnova fasád a střechy byla dokončena do roku 2024."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stĺp hanby z roku 1654 a někdejší soudní pravomoc městečka",
+          "text": "V centru Dolných Orešan, nedaleko opevněného kostela, stojí kamenný pranýř známý jako Stĺp hanby. Pochází z roku 1654 a připomíná dobu, kdy obec nebyla jen poddanskou vesnicí, ale měla také omezenou městskou a soudní samosprávu. Místní soud mohl řešit drobnější spory, majetkové pře a krádeže; provinilci, zejména zloději, bývali připoutáni k pranýři na veřejném prostranství, kde byli vystaveni potupě a někdy i tělesnému trestu. Výroční trhy, právo volit rychtáře a vlastní obecní vedení patřily k výsadám někdejšího zeměpanského městečka. Pranýř je hmatatelným dokladem této místní právní autonomie a jednou z nejvýraznějších drobných historických památek obce."
+        },
+        {
+          "id": "fact_004",
+          "title": "Kaple Nejsvětější Trojice a křížová cesta z roku 1925",
+          "text": "Na dolním konci Dolných Orešan stojí barokní kaple Nejsvětější Trojice, postavená roku 1715 jako poděkování za to, že se obci vyhnula morová epidemie, která zasáhla okolní sídla. V interiéru je obraz Nejsvětější Trojice a sošky svatého Rocha a svaté Rozálie, tradičních patronů proti moru. Kaple je jednoduchou jedn prostorovou stavbou s polygonálním závěrem a zachovala si barokní oltářní prostor; obnovena byla roku 1946. Roku 1925 vznikla kolem ní mezi lipami čtrnáctizastavení křížová cesta. Jednotlivé malé kapličky obsahují polychromované reliéfy, jejichž značky odkazují na mnichovskou dílnu Mayerische-Kirchliche-Kunstanstallt. Místo je dodnes využíváno k náboženskému životu obce a tvoří chráněný památkový celek."
+        },
+        {
+          "id": "fact_005",
+          "title": "Slepý vrch: raně keltské hradiště z 5. století př. n. l.",
+          "text": "Na vrcholu Slepého vrchu (544 m) v Orešianských vrších se nachází významné raně laténské hradiště z 5. století př. n. l. Archeologický výzkum zde doložil opevněné sídlo o rozloze přibližně dvou hektarů, chráněné dvěma pásy valů. Na terasách uvnitř i pod opevněním stály obytné a řemeslné objekty; nálezy železných a bronzových předmětů, kovářských a hutnických dílen i doklady zpracování železné rudy ukazují, že šlo o důležité centrum keltského osídlení středního Podunají. Zánik sídla byl zřejmě násilný: archeologové odkryli zbraně, lidské kosti a stopy rozsáhlého požáru. Lokalita leží na rozhraní katastrů Dolných a Horných Orešan; obec Dolné Orešany ji uvádí ve svém katastru, zatímco odborná archeologická zpráva ji označuje jako Horné Orešany – Slepý vrch. Proto ji chápeme jako společnou hraniční krajinnou zajímavost, nikoli jako jednoznačně přiřazené místo pouze jedné obce."
+        },
+        {
+          "id": "fact_006",
+          "title": "Orešanské červené víno a podnikatelský příběh Joža Belici",
+          "text": "Vinohradnictví formovalo Dolné Orešany po staletí. Pěstování révy na svazích Malých Karpat je doloženo už ve středověku a listina z roku 1579 chválí zdejší červené víno; v 16. století se průměrná produkce odhaduje přibližně na 5 000 okovů. Na přelomu 19. a 20. století však vinice těžce poškodila révokazová nákaza a další choroby. Zásadní obrat přinesl místní rodák Jozef „Jožo“ Belica: roku 1932 začal vykupovat hrozny od pěstitelů z Dolných i Horných Orešan za výhodnější ceny a v roce 1935 vybudoval asi dva kilometry za obcí ve vinohradech lisovnu a velkou vinnou pivnici. Postupně zde vznikly čtyři betonové nádrže o celkové kapacitě uváděné ve zdroji jako 600 hektolitrů a podnik zaměstnával patnáct místních lidí. Belica propagoval orešanské víno po celém Československu a roku 1939 nechal natočit propagační film o vinobraní a obci, který se však nedochoval."
+        },
+        {
+          "id": "fact_007",
+          "title": "Kolerický cintorín: paměť opakovaných morových epidemií",
+          "text": "Dějiny Dolných Orešan poznamenaly opakované morové epidemie, které v 19. století zasáhly obec mimořádně tvrdě. Roku 1809 zemřelo podle obecní kroniky 97 obyvatel a v následujícím roce dalších 67. Největší pohroma přišla roku 1831: pro oběti moru byl vymezen samostatný hřbitov zvaný Kolerický cintorín, položený „nad mlýny“ mimo tehdejší zástavbu. Epidemie se vracely i později; v letech 1848–1849 zemřelo dalších 47 lidí a roku 1866 podle obecního historického přehledu 53 obyvatel. Místní název Kolerický připomíná chorobu, která opakovaně měnila demografii i každodenní život podkarpatské vinařské obce. Přesná poloha historického pohřebiště není v použitých pramenech spolehlivě určena, proto mu nepřiřazujeme vymyšlené souřadnice."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Historisches Zentrum von Dolné Orešany – Umgebung der befestigten Mariä-Himmelfahrtskirche",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Mittelalterlicher Marktflecken auf der Herrschaft Červený Kameň",
+          "text": "Die älteste erhaltene schriftliche Erwähnung von Orešany stammt aus dem Jahr 1235, als der Ort in einem Verzeichnis der Besitzungen der Herrschaft Červený Kameň erscheint. Der Name geht auf Walnussbäume zurück, die in Gärten, Obstgärten und Weinbergen angebaut wurden. Mittelalterliche Urkunden nennen den Ort Nucum Slavonicalis, also Slowakisch-Orešany; das benachbarte Horné Orešany wurde dagegen als Deutsch-Orešany bezeichnet. Im Spätmittelalter lebten hier slowakisch- und deutschsprachige Einwohner. Im 16. Jahrhundert erhielt die Gemeinde den Status eines grundherrlichen Marktfleckens mit eigenem Wappen, Selbstverwaltung und dem Recht auf vier Jahrmärkte jährlich. Im 17. Jahrhundert siedelten sich auch Habaner Töpfer und Krugmacher an; an sie erinnert bis heute der Flurname Habánske."
+        },
+        {
+          "id": "fact_002",
+          "title": "Mariä-Himmelfahrtskirche: eine gotische Wehrkirche mit der Stephanskrone",
+          "text": "Das Wahrzeichen von Dolné Orešany ist die befestigte gotische Kirche Mariä Himmelfahrt, deren Vorgänger bereits in der zweiten Hälfte des 13. Jahrhunderts an dieser Stelle stand. Der heutige einschiffige Bau mit polygonalem Chor entstand Mitte des 14. Jahrhunderts; um 1470 erhielt das Langhaus ein Netzrippengewölbe und Wandmalereien. Wegen der Kriegsgefahr wurden die Mauern verstärkt und Schießscharten angelegt. 1518–1521 kam der mächtige Westturm hinzu, im 16. Jahrhundert auch eine befestigte Umfassungsmauer. Besonders ungewöhnlich ist der Turmabschluss: Statt eines Kreuzes trägt er ein Kissen mit der Stephanskrone. Im Inneren blieben gotische Gewölbe, Maßwerkfenster, ein Sakramentshäuschen und Malereien erhalten. Forschungen 2017–2018 legten weitere Bau- und Kunstschichten frei; die Erneuerung der Fassaden und des Dachs war bis 2024 abgeschlossen."
+        },
+        {
+          "id": "fact_003",
+          "title": "Pranger von 1654 und die frühere Gerichtsbarkeit des Marktfleckens",
+          "text": "Im Zentrum von Dolné Orešany, unweit der befestigten Kirche, steht ein steinerner Pranger, der als Stĺp hanby – Säule der Schande – bekannt ist. Er stammt aus dem Jahr 1654 und erinnert an eine Zeit, in der die Gemeinde nicht nur ein Untertanendorf war, sondern auch über begrenzte städtische und gerichtliche Selbstverwaltung verfügte. Das örtliche Gericht konnte kleinere Streitigkeiten, Eigentumsfragen und Diebstähle behandeln. Schuldige, vor allem Diebe, wurden an den Pranger gebunden und öffentlich der Schande ausgesetzt; gelegentlich kam auch körperliche Bestrafung hinzu. Jahrmärkte, die Wahl des Richters und eine eigene Gemeindeverwaltung gehörten zu den Privilegien des grundherrlichen Marktfleckens. Der Pranger ist ein greifbares Zeugnis dieser lokalen Rechtsautonomie und eines der markantesten kleinen Geschichtsdenkmäler des Ortes."
+        },
+        {
+          "id": "fact_004",
+          "title": "Dreifaltigkeitskapelle und Kreuzweg von 1925",
+          "text": "Am unteren Ende von Dolné Orešany steht die barocke Dreifaltigkeitskapelle, die 1715 aus Dank dafür errichtet wurde, dass der Ort von einer Pestepidemie verschont blieb, die benachbarte Siedlungen heimsuchte. Im Inneren befinden sich ein Bild der Heiligen Dreifaltigkeit sowie Statuen des heiligen Rochus und der heiligen Rosalia, traditioneller Pestpatrone. Die Kapelle ist ein einfacher einschiffiger Sakralbau mit polygonalem Abschluss und hat ihren barocken Altarraum bewahrt; 1946 wurde sie restauriert. 1925 entstand zwischen Linden ein Kreuzweg mit vierzehn Stationen. Die kleinen Kapellen enthalten polychrome Reliefs, deren Marken auf die Münchner Werkstatt Mayerische-Kirchliche-Kunstanstallt verweisen. Der Ort dient weiterhin dem religiösen Leben der Gemeinde und bildet ein geschütztes Denkmalensemble."
+        },
+        {
+          "id": "fact_005",
+          "title": "Slepý vrch: eine frühkeltische Befestigung aus dem 5. Jahrhundert v. Chr.",
+          "text": "Auf dem Gipfel des Slepý vrch (544 m) in den Orešany-Bergen liegt eine bedeutende früh-latènezeitliche Befestigungsanlage aus dem 5. Jahrhundert v. Chr. Archäologische Untersuchungen belegten eine etwa zwei Hektar große befestigte Siedlung, die durch zwei Wallringe geschützt war. Auf Terrassen innerhalb und unterhalb der Befestigung lagen Wohn- und Handwerksbereiche. Funde aus Eisen und Bronze, Schmiede- und Verhüttungswerkstätten sowie Hinweise auf die Verarbeitung von Eisenerz zeigen, dass es sich um ein wichtiges Zentrum keltischer Besiedlung im mittleren Donauraum handelte. Das Ende der Siedlung war vermutlich gewaltsam: Es wurden Waffen, menschliche Knochen und Spuren eines großen Brandes entdeckt. Der Fundplatz liegt an der Grenze der Katastralgebiete Dolné und Horné Orešany. Die Gemeinde Dolné Orešany führt ihn in ihrem Kataster, während der archäologische Fachbericht ihn als Horné Orešany – Slepý vrch bezeichnet. Wir behandeln ihn daher als gemeinsames Landschafts- und Grenzgebiet, nicht als eindeutig nur einer Gemeinde zugehörig."
+        },
+        {
+          "id": "fact_006",
+          "title": "Orešany-Rotwein und die Unternehmergeschichte von Jožo Belica",
+          "text": "Der Weinbau prägte Dolné Orešany über Jahrhunderte. Der Rebanbau an den Hängen der Kleinen Karpaten ist seit dem Mittelalter belegt; eine Urkunde von 1579 lobt den örtlichen Rotwein. Für das 16. Jahrhundert wird die durchschnittliche Produktion auf etwa 5.000 Okov geschätzt. Um 1900 wurden die Weinberge jedoch durch die Reblaus und weitere Krankheiten schwer geschädigt. Einen entscheidenden Aufschwung brachte der aus dem Ort stammende Jozef „Jožo“ Belica: 1932 begann er, Trauben von Winzern aus Dolné und Horné Orešany zu günstigeren Preisen aufzukaufen. 1935 errichtete er rund zwei Kilometer außerhalb des Dorfes in den Weinbergen eine Kelterei und einen großen Weinkeller. Nach und nach entstanden dort vier Betonbehälter mit einer im Quelltext angegebenen Gesamtkapazität von 600 Hektolitern; der Betrieb beschäftigte fünfzehn Einheimische. Belica machte den Orešany-Wein in der ganzen Tschechoslowakei bekannt und ließ 1939 einen Werbefilm über die Weinlese und den Ort drehen, der allerdings nicht erhalten blieb."
+        },
+        {
+          "id": "fact_007",
+          "title": "Kolerický-Friedhof: Erinnerung an wiederkehrende Pestepidemien",
+          "text": "Die Geschichte von Dolné Orešany wurde von wiederkehrenden Pestepidemien geprägt, die den Ort im 19. Jahrhundert besonders hart trafen. Laut der Gemeindegeschichte starben 1809 97 Einwohner und im folgenden Jahr weitere 67. Die schwerste Katastrophe kam 1831: Für die Pestopfer wurde ein eigener Friedhof angelegt, der Kolerický cintorín genannt wurde und „oberhalb der Mühlen“ außerhalb der damaligen Bebauung lag. Die Epidemien kehrten später zurück; 1848–1849 starben weitere 47 Menschen und 1866 laut dem örtlichen historischen Überblick 53 Einwohner. Der Name Kolerický bewahrt die Erinnerung an eine Krankheit, die Bevölkerungsstruktur und Alltag des Weinbauortes wiederholt veränderte. Da die genaue Lage des historischen Friedhofs in den verwendeten Quellen nicht zuverlässig bestimmt ist, weisen wir ihm keine erfundenen Koordinaten zu."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Historic centre of Dolné Orešany – around the fortified Church of the Assumption",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "A medieval market town on the Červený Kameň estate",
+          "text": "The oldest surviving written reference to Orešany dates to 1235, when the settlement appears in an inventory of the Červený Kameň estate. Its name is connected with walnut trees once grown in gardens, orchards and vineyards. Medieval records use Nucum Slavonicalis, meaning Slovak Orešany, while neighbouring Horné Orešany was called German Orešany. In the late Middle Ages, Slovak- and German-speaking communities lived here. In the 16th century the settlement became a seigneurial market town with its own coat of arms, self-government and the right to hold four annual fairs. In the 17th century, Hutterite Anabaptist potters and jug-makers, known locally as Habaners, also settled here; their presence survives in the field name Habánske."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Church of the Assumption: a Gothic fortified church crowned with St Stephen’s Crown",
+          "text": "The landmark of Dolné Orešany is the fortified Gothic Church of the Assumption of the Virgin Mary, whose predecessor stood here in the second half of the 13th century. The present single-nave church with a polygonal sanctuary was built in the mid-14th century; around 1470 the nave received a net rib vault and wall paintings. As a response to military threats, the walls were strengthened and loopholes added. A massive western tower followed in 1518–1521, and a defensive enclosure wall was built in the 16th century. The tower has an exceptionally unusual finial: a cushion bearing the Crown of St Stephen instead of the usual cross. Gothic vaults, tracery windows, a sacrament house and paintings survive inside. Research in 2017–2018 revealed further building and artistic layers; restoration of the façades and roof was completed by 2024."
+        },
+        {
+          "id": "fact_003",
+          "title": "The 1654 Pillory and the town’s former judicial rights",
+          "text": "In the centre of Dolné Orešany, close to the fortified church, stands a stone pillory known as the Stĺp hanby, or Pillar of Shame. Dating from 1654, it recalls a time when the settlement was not merely a feudal village but also enjoyed limited municipal and judicial self-government. The local court could deal with minor disputes, property matters and theft. Offenders, especially thieves, were tied to the pillory and exposed to public humiliation; physical punishment was sometimes also used. Annual fairs, the right to elect a local magistrate and a separate municipal administration were among the privileges of the seigneurial market town. The pillory is a tangible reminder of this local legal autonomy and one of the village’s most distinctive small historic monuments."
+        },
+        {
+          "id": "fact_004",
+          "title": "The Chapel of the Holy Trinity and the 1925 Stations of the Cross",
+          "text": "At the lower end of Dolné Orešany stands the Baroque Chapel of the Holy Trinity, built in 1715 in gratitude that the village had been spared a plague epidemic affecting neighbouring settlements. Inside are an image of the Holy Trinity and statues of St Roch and St Rosalia, traditional patrons against plague. The chapel is a simple single-space building with a polygonal apse and has retained its Baroque altar space; it was restored in 1946. In 1925, a fourteen-station Way of the Cross was created among the lime trees around it. The small shrine-like stations contain polychrome reliefs whose maker’s marks point to the Mayerische-Kirchliche-Kunstanstallt workshop in Munich. The site remains part of the village’s religious life and forms a protected heritage ensemble."
+        },
+        {
+          "id": "fact_005",
+          "title": "Slepý vrch: an early Celtic hillfort from the 5th century BC",
+          "text": "On the summit of Slepý vrch (544 m) in the Orešany Hills lies an important early La Tène hillfort dating to the 5th century BC. Archaeological research has identified a fortified settlement of about two hectares, protected by two lines of ramparts. Residential and craft areas occupied terraces inside and below the fortifications. Finds of iron and bronze objects, blacksmithing and smelting workshops, and evidence of iron-ore processing show that this was an important centre of Celtic settlement in the Middle Danube region. The settlement appears to have met a violent end: weapons, human bones and traces of a major fire were discovered. The site lies on the boundary between the cadastral territories of Dolné and Horné Orešany. The municipality of Dolné Orešany includes it in its own cadastral area, while the archaeological report labels it Horné Orešany – Slepý vrch. We therefore treat it as a shared borderland landscape feature, not as a site unambiguously belonging to only one municipality."
+        },
+        {
+          "id": "fact_006",
+          "title": "Orešany red wine and the entrepreneurial story of Jožo Belica",
+          "text": "Winegrowing shaped Dolné Orešany for centuries. Vine cultivation on the slopes of the Little Carpathians is documented from the Middle Ages, and a 1579 charter praised the local red wine. Average production in the 16th century is estimated at about 5,000 okovs, an old liquid measure. Around 1900, however, vineyards were devastated by phylloxera and other diseases. A major revival came through local-born Jozef “Jožo” Belica: in 1932 he began buying grapes from growers in Dolné and Horné Orešany at more favourable prices. In 1935 he built a large press house and wine cellar among the vineyards about two kilometres outside the village. The complex gradually included four concrete tanks with a total capacity reported by the source as 600 hectolitres and employed fifteen local people. Belica promoted Orešany wine throughout Czechoslovakia and commissioned a promotional film about the harvest and village in 1939; the film has not survived."
+        },
+        {
+          "id": "fact_007",
+          "title": "Kolerický Cemetery: a memorial to repeated plague epidemics",
+          "text": "The history of Dolné Orešany was marked by repeated plague epidemics that hit the village particularly hard in the 19th century. According to the municipal history, 97 inhabitants died in 1809 and another 67 the following year. The worst outbreak came in 1831, when a separate cemetery for plague victims was laid out; it became known as Kolerický cintorín and was situated “above the mills”, outside the settlement of that time. Epidemics returned later: a further 47 people died in 1848–1849 and, according to the local historical account, 53 in 1866. The name Kolerický preserves the memory of a disease that repeatedly changed the population and daily life of this foothill wine-growing community. Because the precise location of the historic cemetery cannot be reliably established from the sources consulted, no coordinates are assigned."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Centro histórico de Dolné Orešany: entorno de la iglesia fortificada de la Asunción",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Una villa medieval con privilegios de mercado en el señorío de Červený Kameň",
+          "text": "La referencia escrita conservada más antigua de Orešany data de 1235, cuando el asentamiento aparece en un inventario de propiedades del señorío de Červený Kameň. Su nombre está relacionado con los nogales que se cultivaban en jardines, huertos y viñedos. Los documentos medievales utilizan Nucum Slavonicalis, es decir, Orešany eslovaco, mientras que la vecina Horné Orešany se denominaba Orešany alemán. En la Baja Edad Media convivían aquí comunidades de habla eslovaca y alemana. En el siglo XVI el asentamiento obtuvo la condición de villa señorial con escudo propio, autogobierno y derecho a celebrar cuatro ferias anuales. En el siglo XVII también se establecieron aquí alfareros y fabricantes de jarras anabaptistas huteritas, conocidos como habanos; su presencia pervive en el topónimo de los campos Habánske."
+        },
+        {
+          "id": "fact_002",
+          "title": "Iglesia de la Asunción: fortaleza gótica coronada con la corona de san Esteban",
+          "text": "El principal monumento de Dolné Orešany es la iglesia fortificada gótica de la Asunción de la Virgen María, cuyo edificio predecesor ya existía en la segunda mitad del siglo XIII. La iglesia actual, de una sola nave y presbiterio poligonal, se construyó a mediados del siglo XIV; hacia 1470 la nave recibió una bóveda de crucería reticulada y pinturas murales. Ante las amenazas militares se reforzaron los muros y se añadieron aspilleras. Entre 1518 y 1521 se levantó una poderosa torre occidental y en el siglo XVI se construyó también un muro perimetral defensivo. La torre presenta un remate excepcional: en lugar de la cruz habitual lleva un cojín con la corona de san Esteban. En el interior se conservan bóvedas góticas, ventanas con tracería, un sagrario pétreo y pinturas. Las investigaciones de 2017–2018 revelaron nuevas fases constructivas y artísticas; la restauración de las fachadas y del tejado concluyó en 2024."
+        },
+        {
+          "id": "fact_003",
+          "title": "El rollo de 1654 y la antigua jurisdicción municipal",
+          "text": "En el centro de Dolné Orešany, cerca de la iglesia fortificada, se encuentra un rollo de piedra conocido como Stĺp hanby, la columna de la vergüenza. Data de 1654 y recuerda una época en la que el asentamiento no era solo una aldea sometida, sino que también disfrutaba de una autonomía municipal y judicial limitada. El tribunal local podía resolver disputas menores, asuntos de propiedad y robos. Los infractores, especialmente los ladrones, eran atados al rollo y expuestos a la humillación pública; en ocasiones también recibían castigos físicos. Las ferias anuales, el derecho a elegir al juez local y una administración municipal propia figuraban entre los privilegios de la villa señorial. El rollo es un testimonio tangible de esta autonomía jurídica local y uno de los pequeños monumentos históricos más singulares del pueblo."
+        },
+        {
+          "id": "fact_004",
+          "title": "La capilla de la Santísima Trinidad y el vía crucis de 1925",
+          "text": "En el extremo inferior de Dolné Orešany se encuentra la capilla barroca de la Santísima Trinidad, construida en 1715 como agradecimiento porque la epidemia de peste que afectó a las localidades vecinas pasó de largo por el pueblo. En su interior hay una imagen de la Trinidad y estatuas de san Roque y santa Rosalía, protectores tradicionales contra la peste. La capilla es un edificio sencillo de un solo espacio y remate poligonal, que conserva su ámbito de altar barroco; fue restaurada en 1946. En 1925 se creó entre los tilos un vía crucis de catorce estaciones. Las pequeñas capillas contienen relieves policromados cuyas marcas remiten al taller muniqués Mayerische-Kirchliche-Kunstanstallt. El lugar sigue formando parte de la vida religiosa de la comunidad y constituye un conjunto patrimonial protegido."
+        },
+        {
+          "id": "fact_005",
+          "title": "Slepý vrch: un castro celta temprano del siglo V a. C.",
+          "text": "En la cima de Slepý vrch (544 m), en las colinas de Orešany, se encuentra un importante castro de la fase laténica temprana, fechado en el siglo V a. C. La investigación arqueológica identificó un asentamiento fortificado de unas dos hectáreas, protegido por dos líneas de murallas. En terrazas dentro y debajo de las defensas se situaban áreas residenciales y artesanales. Los hallazgos de objetos de hierro y bronce, talleres de herrería y fundición y pruebas de procesamiento de mineral de hierro muestran que fue un centro importante del poblamiento celta en la región del Danubio medio. El asentamiento parece haber terminado violentamente: se encontraron armas, huesos humanos y huellas de un gran incendio. El yacimiento se encuentra en el límite entre los términos catastrales de Dolné y Horné Orešany. El municipio de Dolné Orešany lo incluye en su catastro, mientras que el informe arqueológico lo denomina Horné Orešany – Slepý vrch. Por ello lo tratamos como un elemento paisajístico compartido de frontera, no como un lugar perteneciente inequívocamente a un solo municipio."
+        },
+        {
+          "id": "fact_006",
+          "title": "El vino tinto de Orešany y la historia empresarial de Jožo Belica",
+          "text": "La viticultura ha marcado Dolné Orešany durante siglos. El cultivo de la vid en las laderas de los Pequeños Cárpatos está documentado desde la Edad Media y un documento de 1579 elogiaba el vino tinto local. La producción media del siglo XVI se estima en unos 5.000 okovs, una antigua medida de líquidos. Sin embargo, hacia 1900 los viñedos quedaron gravemente dañados por la filoxera y otras enfermedades. La recuperación llegó gracias al vecino Jozef «Jožo» Belica: en 1932 empezó a comprar uvas a los viticultores de Dolné y Horné Orešany a precios más favorables. En 1935 construyó una gran prensa y una bodega entre los viñedos, a unos dos kilómetros del pueblo. El complejo llegó a incluir cuatro depósitos de hormigón con una capacidad total que la fuente cifra en 600 hectolitros y dio empleo a quince vecinos. Belica promocionó el vino de Orešany por toda Checoslovaquia y encargó en 1939 una película publicitaria sobre la vendimia y el pueblo, que no se ha conservado."
+        },
+        {
+          "id": "fact_007",
+          "title": "El cementerio Kolerický: memoria de las epidemias de peste",
+          "text": "La historia de Dolné Orešany estuvo marcada por repetidas epidemias de peste que golpearon con especial dureza al pueblo durante el siglo XIX. Según la historia municipal, en 1809 murieron 97 habitantes y otros 67 al año siguiente. La peor epidemia llegó en 1831, cuando se delimitó un cementerio separado para las víctimas; recibió el nombre de Kolerický cintorín y se encontraba «por encima de los molinos», fuera del caserío de entonces. Las epidemias regresaron más tarde: otras 47 personas murieron en 1848–1849 y, según el relato histórico local, 53 en 1866. El nombre Kolerický conserva la memoria de una enfermedad que transformó repetidamente la población y la vida cotidiana de esta comunidad vitícola de las estribaciones. Como las fuentes consultadas no permiten determinar con fiabilidad la ubicación exacta del antiguo cementerio, no se le asignan coordenadas."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Centre historique de Dolné Orešany – autour de l’église fortifiée de l’Assomption",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Un bourg médiéval doté de privilèges de marché sur le domaine de Červený Kameň",
+          "text": "La plus ancienne mention écrite conservée d’Orešany date de 1235, lorsque le lieu apparaît dans un inventaire des biens du domaine de Červený Kameň. Son nom est lié aux noyers autrefois cultivés dans les jardins, les vergers et les vignobles. Les documents médiévaux emploient Nucum Slavonicalis, c’est-à-dire Orešany slovaque, tandis que le village voisin de Horné Orešany était appelé Orešany allemand. À la fin du Moyen Âge, des communautés de langue slovaque et allemande vivaient ici. Au XVIe siècle, le village obtint le statut de bourg seigneurial, avec ses armoiries, son autonomie et le droit d’organiser quatre foires annuelles. Au XVIIe siècle s’y installèrent également des potiers et fabricants de cruches anabaptistes huttérites, appelés Habans ; leur présence est encore évoquée par le nom des champs Habánske."
+        },
+        {
+          "id": "fact_002",
+          "title": "L’église de l’Assomption : une forteresse gothique surmontée de la couronne de saint Étienne",
+          "text": "Le monument emblématique de Dolné Orešany est l’église fortifiée gothique de l’Assomption de la Vierge Marie, dont un prédécesseur existait déjà dans la seconde moitié du XIIIe siècle. L’édifice actuel, à nef unique et chevet polygonal, fut construit au milieu du XIVe siècle ; vers 1470, la nef reçut une voûte réticulée et des peintures murales. Face aux menaces militaires, les murs furent renforcés et percés de meurtrières. Une puissante tour occidentale fut ajoutée entre 1518 et 1521, puis une enceinte défensive au XVIe siècle. Le sommet de la tour est exceptionnel : au lieu de la croix habituelle, il porte un coussin surmonté de la couronne de saint Étienne. L’intérieur conserve des voûtes gothiques, des fenêtres à remplage, un tabernacle de pierre et des peintures. Les recherches de 2017–2018 ont révélé d’autres phases architecturales et artistiques ; la restauration des façades et de la toiture s’est achevée en 2024."
+        },
+        {
+          "id": "fact_003",
+          "title": "Le pilori de 1654 et l’ancienne juridiction du bourg",
+          "text": "Au centre de Dolné Orešany, près de l’église fortifiée, se dresse un pilori de pierre appelé Stĺp hanby, la colonne de la honte. Il date de 1654 et rappelle l’époque où le village n’était pas seulement une localité soumise, mais disposait aussi d’une autonomie municipale et judiciaire limitée. Le tribunal local pouvait régler les petits litiges, les questions de propriété et les vols. Les coupables, surtout les voleurs, étaient attachés au pilori et exposés à l’humiliation publique ; des châtiments corporels étaient parfois également infligés. Les foires annuelles, le droit d’élire le juge local et une administration communale propre figuraient parmi les privilèges du bourg seigneurial. Le pilori est un témoignage concret de cette autonomie juridique locale et l’un des petits monuments historiques les plus singuliers du village."
+        },
+        {
+          "id": "fact_004",
+          "title": "La chapelle de la Sainte-Trinité et le chemin de croix de 1925",
+          "text": "À l’extrémité basse de Dolné Orešany se trouve la chapelle baroque de la Sainte-Trinité, construite en 1715 en remerciement parce que le village avait été épargné par une épidémie de peste qui avait touché les localités voisines. À l’intérieur se trouvent une image de la Trinité et des statues de saint Roch et de sainte Rosalie, protecteurs traditionnels contre la peste. La chapelle est un édifice simple à espace unique et chevet polygonal, qui a conservé son espace d’autel baroque ; elle fut restaurée en 1946. En 1925, un chemin de croix de quatorze stations fut aménagé parmi les tilleuls. Les petites chapelles contiennent des reliefs polychromes dont les marques renvoient à l’atelier munichois Mayerische-Kirchliche-Kunstanstallt. Le lieu participe toujours à la vie religieuse de la communauté et constitue un ensemble patrimonial protégé."
+        },
+        {
+          "id": "fact_005",
+          "title": "Slepý vrch : un oppidum celtique ancien du Ve siècle av. J.-C.",
+          "text": "Au sommet de Slepý vrch (544 m), dans les collines d’Orešany, se trouve un important site fortifié du début de La Tène, daté du Ve siècle av. J.-C. Les recherches archéologiques ont identifié un habitat fortifié d’environ deux hectares, protégé par deux lignes de remparts. Des espaces résidentiels et artisanaux occupaient des terrasses à l’intérieur et au-dessous des fortifications. Les objets en fer et en bronze, les ateliers de forge et de métallurgie ainsi que les indices de traitement du minerai de fer montrent qu’il s’agissait d’un centre important du peuplement celtique dans le moyen bassin du Danube. La fin de l’établissement semble avoir été violente : des armes, des ossements humains et des traces d’un grand incendie ont été découverts. Le site se trouve à la limite des territoires cadastraux de Dolné et Horné Orešany. La commune de Dolné Orešany l’inclut dans son cadastre, tandis que le rapport archéologique le désigne comme Horné Orešany – Slepý vrch. Nous le présentons donc comme un élément paysager commun de frontière, et non comme un lieu appartenant sans ambiguïté à une seule commune."
+        },
+        {
+          "id": "fact_006",
+          "title": "Le vin rouge d’Orešany et l’histoire entrepreneuriale de Jožo Belica",
+          "text": "La viticulture façonne Dolné Orešany depuis des siècles. La culture de la vigne sur les pentes des Petites Carpates est attestée depuis le Moyen Âge et un acte de 1579 louait le vin rouge local. La production moyenne du XVIe siècle est estimée à environ 5 000 okovs, une ancienne mesure de liquide. Vers 1900, les vignobles furent toutefois gravement touchés par le phylloxéra et d’autres maladies. Le renouveau vint de Jozef « Jožo » Belica, originaire du village : en 1932, il commença à acheter les raisins des viticulteurs de Dolné et Horné Orešany à des prix plus avantageux. En 1935, il construisit un grand pressoir et une vaste cave à vin dans les vignobles, à environ deux kilomètres du village. Le complexe comprit progressivement quatre cuves en béton, pour une capacité totale indiquée par la source de 600 hectolitres, et employa quinze habitants. Belica fit connaître le vin d’Orešany dans toute la Tchécoslovaquie et commanda en 1939 un film promotionnel sur les vendanges et le village, aujourd’hui perdu."
+        },
+        {
+          "id": "fact_007",
+          "title": "Le cimetière Kolerický : mémoire des épidémies de peste",
+          "text": "L’histoire de Dolné Orešany fut marquée par des épidémies de peste répétées, qui frappèrent particulièrement durement le village au XIXe siècle. Selon l’histoire communale, 97 habitants moururent en 1809 et 67 autres l’année suivante. La catastrophe la plus grave survint en 1831 : un cimetière distinct fut délimité pour les victimes de la peste. Appelé Kolerický cintorín, il se trouvait « au-dessus des moulins », en dehors du village de l’époque. Les épidémies revinrent ensuite : 47 personnes supplémentaires moururent en 1848–1849 et, selon le récit historique local, 53 en 1866. Le nom Kolerický conserve le souvenir d’une maladie qui transforma à plusieurs reprises la démographie et la vie quotidienne de cette communauté viticole du piémont. Les sources consultées ne permettant pas d’établir de façon fiable l’emplacement exact de l’ancien cimetière, aucune coordonnée ne lui est attribuée."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Centro storico di Dolné Orešany – area della chiesa fortificata dell’Assunzione",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Un borgo medievale con privilegi di mercato nel dominio di Červený Kameň",
+          "text": "La più antica menzione scritta conservata di Orešany risale al 1235, quando l’insediamento compare in un inventario dei beni del dominio di Červený Kameň. Il nome è legato ai noci che un tempo venivano coltivati in giardini, frutteti e vigneti. I documenti medievali riportano Nucum Slavonicalis, cioè Orešany slovacca, mentre la vicina Horné Orešany era chiamata Orešany tedesca. Nel tardo Medioevo qui vivevano comunità di lingua slovacca e tedesca. Nel XVI secolo l’insediamento ottenne lo status di borgo signorile, con stemma proprio, autogoverno e diritto di organizzare quattro fiere annuali. Nel XVII secolo si stabilirono qui anche vasai e fabbricanti di brocche anabattisti hutteriti, detti Habani; la loro presenza è ricordata ancora oggi dal toponimo dei campi Habánske."
+        },
+        {
+          "id": "fact_002",
+          "title": "La chiesa dell’Assunzione: una fortezza gotica coronata dalla corona di santo Stefano",
+          "text": "Il monumento principale di Dolné Orešany è la chiesa fortificata gotica dell’Assunzione della Vergine Maria, il cui predecessore esisteva già nella seconda metà del XIII secolo. L’edificio attuale, a navata unica e presbiterio poligonale, fu costruito a metà del XIV secolo; intorno al 1470 la navata ricevette una volta a costoloni reticolata e affreschi. Di fronte alle minacce militari, le mura furono rinforzate e dotate di feritoie. Tra il 1518 e il 1521 fu aggiunta una possente torre occidentale e nel XVI secolo anche un muro difensivo di cinta. La sommità della torre è eccezionale: al posto della consueta croce reca un cuscino con la corona di santo Stefano. All’interno si conservano volte gotiche, finestre traforate, un tabernacolo in pietra e dipinti. Le ricerche del 2017–2018 hanno rivelato ulteriori fasi architettoniche e artistiche; il restauro delle facciate e del tetto è stato completato entro il 2024."
+        },
+        {
+          "id": "fact_003",
+          "title": "La gogna del 1654 e l’antica giurisdizione del borgo",
+          "text": "Nel centro di Dolné Orešany, vicino alla chiesa fortificata, si trova una gogna in pietra nota come Stĺp hanby, la colonna della vergogna. Risale al 1654 e ricorda il periodo in cui l’insediamento non era soltanto un villaggio soggetto al signore, ma godeva anche di una limitata autonomia municipale e giudiziaria. Il tribunale locale poteva occuparsi di controversie minori, questioni di proprietà e furti. I colpevoli, soprattutto i ladri, venivano legati alla gogna ed esposti all’umiliazione pubblica; talvolta erano inflitte anche punizioni corporali. Le fiere annuali, il diritto di eleggere il giudice locale e un’amministrazione comunale autonoma erano tra i privilegi del borgo signorile. La gogna è una testimonianza tangibile di questa autonomia giuridica locale e uno dei piccoli monumenti storici più caratteristici del paese."
+        },
+        {
+          "id": "fact_004",
+          "title": "La cappella della Santissima Trinità e la Via Crucis del 1925",
+          "text": "All’estremità bassa di Dolné Orešany sorge la cappella barocca della Santissima Trinità, costruita nel 1715 per ringraziare che il paese fosse stato risparmiato da un’epidemia di peste che colpì gli insediamenti vicini. All’interno si trovano un’immagine della Trinità e statue di san Rocco e santa Rosalia, tradizionali protettori contro la peste. La cappella è un semplice edificio a vano unico con abside poligonale e conserva il suo spazio d’altare barocco; fu restaurata nel 1946. Nel 1925, tra i tigli circostanti, venne realizzata una Via Crucis con quattordici stazioni. Le piccole edicole contengono rilievi policromi i cui marchi rimandano alla bottega monacense Mayerische-Kirchliche-Kunstanstallt. Il luogo continua a far parte della vita religiosa della comunità e costituisce un complesso monumentale protetto."
+        },
+        {
+          "id": "fact_005",
+          "title": "Slepý vrch: un insediamento fortificato celtico del V secolo a.C.",
+          "text": "Sulla cima dello Slepý vrch (544 m), nelle colline di Orešany, si trova un importante insediamento fortificato del primo periodo di La Tène, datato al V secolo a.C. Le indagini archeologiche hanno individuato un abitato fortificato di circa due ettari, protetto da due linee di bastioni. Terrazze all’interno e sotto le fortificazioni ospitavano aree residenziali e artigianali. Reperti in ferro e bronzo, officine di fabbri e metallurgiche e prove della lavorazione del minerale di ferro indicano che si trattava di un importante centro del popolamento celtico nel medio bacino del Danubio. La fine dell’insediamento sembra essere stata violenta: sono state rinvenute armi, ossa umane e tracce di un grande incendio. Il sito si trova al confine tra i territori catastali di Dolné e Horné Orešany. Il comune di Dolné Orešany lo include nel proprio catasto, mentre il rapporto archeologico lo indica come Horné Orešany – Slepý vrch. Lo consideriamo quindi un elemento paesaggistico condiviso di confine, non un luogo attribuibile senza ambiguità a un solo comune."
+        },
+        {
+          "id": "fact_006",
+          "title": "Il vino rosso di Orešany e la storia imprenditoriale di Jožo Belica",
+          "text": "La viticoltura ha caratterizzato Dolné Orešany per secoli. La coltivazione della vite sui pendii dei Piccoli Carpazi è documentata fin dal Medioevo e un documento del 1579 elogiava il vino rosso locale. La produzione media del XVI secolo è stimata in circa 5.000 okov, un’antica misura per liquidi. Intorno al 1900, tuttavia, i vigneti furono gravemente danneggiati dalla fillossera e da altre malattie. Una svolta arrivò grazie a Jozef “Jožo” Belica, originario del paese: nel 1932 iniziò ad acquistare l’uva dai viticoltori di Dolné e Horné Orešany a prezzi più vantaggiosi. Nel 1935 costruì un grande torchio e una cantina vinicola tra i vigneti, a circa due chilometri dal paese. Il complesso arrivò gradualmente a comprendere quattro vasche di cemento con una capacità totale indicata dalla fonte in 600 ettolitri e impiegava quindici abitanti del luogo. Belica promosse il vino di Orešany in tutta la Cecoslovacchia e nel 1939 commissionò un film promozionale sulla vendemmia e sul paese, oggi perduto."
+        },
+        {
+          "id": "fact_007",
+          "title": "Il cimitero Kolerický: memoria delle epidemie di peste",
+          "text": "La storia di Dolné Orešany fu segnata da ripetute epidemie di peste, che colpirono duramente il paese nel XIX secolo. Secondo la storia comunale, nel 1809 morirono 97 abitanti e altri 67 l’anno successivo. La catastrofe più grave arrivò nel 1831, quando venne delimitato un cimitero separato per le vittime della peste, chiamato Kolerický cintorín e situato “sopra i mulini”, fuori dall’abitato dell’epoca. Le epidemie tornarono in seguito: altre 47 persone morirono nel 1848–1849 e, secondo il resoconto storico locale, 53 nel 1866. Il nome Kolerický conserva la memoria di una malattia che trasformò più volte la popolazione e la vita quotidiana di questa comunità viticola pedemontana. Poiché le fonti consultate non consentono di stabilire con certezza la posizione esatta del vecchio cimitero, non gli vengono attribuite coordinate."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Historisch centrum van Dolné Orešany – rond de versterkte Maria-Hemelvaartkerk",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Een middeleeuws marktstadje op het domein Červený Kameň",
+          "text": "De oudste bewaard gebleven schriftelijke vermelding van Orešany dateert uit 1235, toen de plaats voorkomt in een inventaris van bezittingen van het domein Červený Kameň. De naam hangt samen met walnotenbomen die vroeger in tuinen, boomgaarden en wijngaarden werden geteeld. Middeleeuwse oorkonden gebruiken Nucum Slavonicalis, oftewel Slowaaks Orešany; het naburige Horné Orešany werd daarentegen Duits Orešany genoemd. In de late middeleeuwen woonden hier zowel Slowaaks- als Duitstalige gemeenschappen. In de 16e eeuw kreeg de nederzetting de status van een heerlijk marktstadje, met een eigen wapenschild, zelfbestuur en het recht om jaarlijks vier markten te houden. In de 17e eeuw vestigden zich hier ook Hutterse anabaptistische pottenbakkers en kruikenmakers, plaatselijk bekend als Habans; hun aanwezigheid leeft voort in de veldnaam Habánske."
+        },
+        {
+          "id": "fact_002",
+          "title": "De Maria-Hemelvaartkerk: een gotische vestingkerk met de kroon van Sint-Stefanus",
+          "text": "Het herkenningspunt van Dolné Orešany is de versterkte gotische Maria-Hemelvaartkerk, waarvan de voorganger hier al in de tweede helft van de 13e eeuw stond. De huidige eenbeukige kerk met veelhoekig koor werd halverwege de 14e eeuw gebouwd; rond 1470 kreeg het schip een netvormig ribgewelf en muurschilderingen. Vanwege militaire dreiging werden de muren versterkt en schietgaten aangebracht. Tussen 1518 en 1521 kwam er een zware westtoren bij en in de 16e eeuw ook een verdedigingsmuur rond het terrein. De bekroning van de toren is uitzonderlijk: in plaats van een gebruikelijk kruis staat er een kussen met de kroon van Sint-Stefanus. Binnen zijn gotische gewelven, maaswerkvensters, een stenen sacramentshuisje en schilderingen bewaard gebleven. Onderzoek in 2017–2018 bracht verdere bouw- en kunsthistorische lagen aan het licht; het herstel van gevels en dak was in 2024 voltooid."
+        },
+        {
+          "id": "fact_003",
+          "title": "De schandpaal uit 1654 en de vroegere rechtspraak van het marktstadje",
+          "text": "In het centrum van Dolné Orešany, vlak bij de versterkte kerk, staat een stenen schandpaal die bekendstaat als Stĺp hanby, de pilaar van de schande. Hij dateert uit 1654 en herinnert aan een tijd waarin de nederzetting niet alleen een horig dorp was, maar ook beperkte gemeentelijke en rechterlijke zelfstandigheid bezat. De plaatselijke rechtbank kon kleinere geschillen, eigendomskwesties en diefstallen behandelen. Overtreders, vooral dieven, werden aan de schandpaal vastgebonden en publiekelijk te kijk gezet; soms volgde ook lijfstraf. Jaarmarkten, het recht om een plaatselijke rechter te kiezen en een eigen gemeentebestuur behoorden tot de privileges van het heerlijke marktstadje. De schandpaal is een tastbare herinnering aan deze plaatselijke rechtsautonomie en een van de opvallendste kleine historische monumenten van het dorp."
+        },
+        {
+          "id": "fact_004",
+          "title": "De kapel van de Heilige Drie-eenheid en de kruisweg uit 1925",
+          "text": "Aan de benedenkant van Dolné Orešany staat de barokke kapel van de Heilige Drie-eenheid, gebouwd in 1715 uit dankbaarheid omdat het dorp gespaard bleef tijdens een pestepidemie die naburige plaatsen trof. Binnen bevinden zich een afbeelding van de Drie-eenheid en beelden van Sint-Rochus en Sint-Rosalia, traditionele beschermheiligen tegen de pest. De kapel is een eenvoudig gebouw met één ruimte en een veelhoekige afsluiting; het barokke altaargedeelte is bewaard gebleven. In 1946 werd de kapel gerestaureerd. In 1925 werd tussen de lindebomen eromheen een kruisweg met veertien staties aangelegd. De kleine kapelvormige staties bevatten polychrome reliëfs waarvan de merktekens verwijzen naar de Münchense werkplaats Mayerische-Kirchliche-Kunstanstallt. De plek speelt nog steeds een rol in het religieuze leven van de gemeenschap en vormt een beschermd erfgoedensemble."
+        },
+        {
+          "id": "fact_005",
+          "title": "Slepý vrch: een vroeg-Keltische versterkte nederzetting uit de 5e eeuw v.Chr.",
+          "text": "Op de top van Slepý vrch (544 m) in de Orešany-heuvels ligt een belangrijke vroeg-La-Tène-versterkte nederzetting uit de 5e eeuw v.Chr. Archeologisch onderzoek heeft een versterkte woonplaats van ongeveer twee hectare aangetoond, beschermd door twee wallen. Op terrassen binnen en onder de verdedigingswerken lagen woon- en ambachtszones. Vondsten van ijzeren en bronzen voorwerpen, smederijen en smeltwerkplaatsen en aanwijzingen voor ijzerertsverwerking laten zien dat dit een belangrijk centrum van Keltische bewoning in het Midden-Donaugebied was. De nederzetting lijkt gewelddadig ten onder te zijn gegaan: er zijn wapens, menselijke botten en sporen van een grote brand gevonden. De vindplaats ligt op de grens van de kadastrale gebieden Dolné en Horné Orešany. De gemeente Dolné Orešany rekent haar tot haar eigen kadaster, terwijl het archeologische rapport de locatie aanduidt als Horné Orešany – Slepý vrch. Daarom behandelen we haar als een gedeeld grenslandschap, niet als een plaats die ondubbelzinnig slechts bij één gemeente hoort."
+        },
+        {
+          "id": "fact_006",
+          "title": "De rode wijn van Orešany en het ondernemersverhaal van Jožo Belica",
+          "text": "Wijnbouw heeft Dolné Orešany eeuwenlang gevormd. De druiventeelt op de hellingen van de Kleine Karpaten is al sinds de middeleeuwen gedocumenteerd en een oorkonde uit 1579 prees de plaatselijke rode wijn. De gemiddelde productie in de 16e eeuw wordt geschat op ongeveer 5.000 okovs, een oude inhoudsmaat voor vloeistoffen. Rond 1900 werden de wijngaarden echter zwaar getroffen door druifluis en andere ziekten. Een belangrijke opleving kwam dankzij de plaatselijke Jozef ‘Jožo’ Belica: in 1932 begon hij druiven van telers uit Dolné en Horné Orešany tegen gunstigere prijzen op te kopen. In 1935 bouwde hij tussen de wijngaarden, ongeveer twee kilometer buiten het dorp, een grote persruimte en wijnkelder. Het complex kreeg geleidelijk vier betonnen tanks met een totale capaciteit die de bron opgeeft als 600 hectoliter en bood werk aan vijftien plaatselijke bewoners. Belica promootte de wijn uit Orešany in heel Tsjechoslowakije en liet in 1939 een promotiefilm over de oogst en het dorp maken; die film is niet bewaard gebleven."
+        },
+        {
+          "id": "fact_007",
+          "title": "De begraafplaats Kolerický: herinnering aan terugkerende pestepidemieën",
+          "text": "De geschiedenis van Dolné Orešany werd getekend door terugkerende pestepidemieën, die het dorp in de 19e eeuw bijzonder hard troffen. Volgens de gemeentegeschiedenis stierven in 1809 97 inwoners en het jaar daarop nog eens 67. De zwaarste ramp kwam in 1831: voor de pestslachtoffers werd een aparte begraafplaats aangelegd, bekend als Kolerický cintorín en gelegen ‘boven de molens’, buiten de toenmalige bebouwing. De epidemieën keerden later terug: in 1848–1849 stierven nog eens 47 mensen en volgens het lokale historische overzicht 53 in 1866. De naam Kolerický bewaart de herinnering aan een ziekte die de bevolking en het dagelijks leven van deze wijnbouwgemeenschap aan de voet van de bergen herhaaldelijk veranderde. Omdat de geraadpleegde bronnen de precieze ligging van de historische begraafplaats niet betrouwbaar vaststellen, worden er geen coördinaten aan toegekend."
+        }
+      ]
+    }
+  },
+  "status": "validated"
 }
