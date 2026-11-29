@@ -537,3 +537,23 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40335 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40336.
+
+
+## 33. Detailní kontrola překladů — 40336
+
+**Stav:** dokončeno pro celé PSČ 40336; všech 5 faktů zkontrolováno proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala geologické a horolezecké názvosloví Tiských stěn, technologii kovových knoflíků, josefínské reformy a správní historii farnosti, folklorní příběh Leduquina s výslovným upozorněním na nedoložený poklad a historii zaniklého Schönsteinu.
+
+### Provedená oprava
+
+- **fact_002 / DE, EN, FR, NL:** původní formulace vynechávaly podstatné jméno „knoflíky“ u mosazných a litinových výrobků, takže nebylo jasné, že se stále jedná o druhy knoflíků. Texty byly opraveny na „Knöpfe aus Messing und Gusseisen“, „buttons made of brass and cast iron“, „boutons en laiton et en fonte“ a „knopen van messing en gietijzer“. Španělská a italská verze tuto informaci již vyjadřovaly správně.
+
+### Read-back a validace
+
+- Opraveno 4 překladová pole (text fact_002 v DE/EN/FR/NL); cílený read-back potvrdil nové znění.
+- 5/5 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40336 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40337.
