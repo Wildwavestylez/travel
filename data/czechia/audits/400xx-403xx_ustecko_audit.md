@@ -660,3 +660,31 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 **Závěr:** detailní sémantická a stylistická kontrola překladů E2 je dokončena pro všech 24 PSČ a 112 faktů. To není finální PASS celého auditu: nadále zbývá věcná kontrola opory zdrojů u jednotlivých tvrzení, kontrola oficiálních poštovních/správních údajů a závěrečná kontrola duplicit a tematického pokrytí. Publikace, záloha ani změna statusu nebyly provedeny.
 
 **Další krok:** zahájit věcnou kontrolu zdrojů od PSČ 40001, poté pokračovat v pořadí inventáře. Nepublikovat ani neměnit status/data_version bez uzavření všech auditních bran a výslovného pokynu uživatele.
+
+
+## 38. Věcná kontrola zdrojů — 40001
+
+**Stav:** 40001 — PASS WITH NOTE. Provedeno ověření všech devíti faktových řad proti přímým zdrojům; ověřeny také správní údaje a poštovní obsluha.
+
+### Výsledek po jednotlivých faktových řadách
+
+1. **fact_001 — historické a dopravní dějiny města:** oficiální historie města potvrzuje první písemnou zmínku 1056/1057, královské město od roku 1249, paroplavbu od 1841, železnici od 1851 a postavení největšího přístavu Rakousko-Uherska na přelomu 19. a 20. století. Obsahově podloženo.
+2. **fact_002 — Spolchemie a její historické správní budovy:** město potvrzuje chemickou výrobu od 1808 a založení Spolku v roce 1856; Brána do Čech dokládá původní budovu ředitelství z roku 1895, architekta Roberta Langse, nástěnnou malbu Josefa Reinera z roku 1900, využití pro výzkumný ústav od 1952, novou správní budovu z let 1929–1930, devět pater a dochovaný páternoster. Obsahově podloženo. Odkaz Brána do Čech byl sjednocen na kanonickou adresu /413/0/1.
+3. **fact_003 — kostel Nanebevzetí Panny Marie a šikmá věž:** oficiální městský průvodce potvrzuje stavbu kostela od 1318, přestavbu presbytáře po husitských válkách v roce 1483 a vychýlení věže o 2,09 m po spojeneckém náletu v dubnu 1945. Obsahově podloženo; stránka RBM online je doplňková, ale při přímém otevření vracela 403.
+4. **fact_004 — kostel sv. Vojtěcha a dominikánský klášter:** městský průvodce uvádí Broggiovu barokní přestavbu v letech 1714–1731. Specializovaná karta ÚSTÍ///AUSSIG uvádí, že kostel získal barokní podobu v letech 1718–1722, zatímco širší stavební etapa je vedena 1704–1734. Jde o rozdílné vymezení širší stavební/periody a užší fáze získání barokní podoby; aktuální formulace má oporu v oficiálním městském zdroji, ale datum zůstává evidováno jako zdrojová nuance k případnému zpřesnění.
+5. **fact_005 — městské lázně a termální pramen:** oficiální městská stránka potvrzuje otevření v červnu 1908, vrt z roku 1912 do hloubky 357,3 m, teplotu 31,7 °C, vydatnost 10 l/s i historizující novorománský sloh. Obsahově podloženo. Odkaz Brána do Čech byl sjednocen na kanonickou adresu /1778/0/1.
+6. **fact_006 — Severočeské divadlo:** odborná karta potvrzuje výstavbu 1907–1909, architekta Alexandera Grafa, neobarokní sloh se secesními prvky, plánovaný sál pro zhruba 800 osob, 42 návrhů, náklady jeden milion rakouských korun a otevření 21. 9. 1909. Obsahově podloženo.
+7. **fact_007 — Větruše a lanová dráha:** město potvrzuje restauraci z roku 1847, novou budovu dokončenou 7. 10. 1897, 30m věž, rekonstrukci a napojení lanovkou od 2010; DPMÚL potvrzuje zahájení provozu 7. 12. 2010, dvě kabiny, délku 330,4 m a převýšení 50,1 m. Odborná karta ÚSTÍ///AUSSIG doplňuje architektonický historismus. Obsahově podloženo.
+8. **fact_008 — podzemní kryt a popraviště:** město potvrzuje zahájení stavby krytu v roce 1942, 750 m štol a přestavbu v letech 1952–1956; Oblastní muzeum potvrzuje využití pro expozici od 2013, ochranu přibližně 2 000 osob v dubnu 1945 a současné uzavření. NPÚ – Památkový katalog datuje městské popraviště pravděpodobně do druhé poloviny 16. století. Původní označení „středověké popraviště“ bylo proto opraveno v českém masteru i všech šesti překladech na městské popraviště z druhé poloviny 16. století. Obsahově podloženo po opravě.
+9. **fact_009 — Vaňovský vodopád a Vrkoč:** město potvrzuje výšku vodopádu 12 m a sloupcový rozpad čediče u Vrkoče; AOPK potvrzuje chráněné území a geologický charakter čedičové žíly. Obsahově podloženo.
+
+### Správní údaje a zdrojová integrita
+
+- Česká pošta pro pobočku 40001 potvrzuje název Ústí nad Labem 1, adresu Masarykova 3120/34, místní část Ústí nad Labem-centrum, okres Ústí nad Labem a Ústecký kraj.
+- Read-back potvrdil 9/9 faktů ve všech sedmi jazykových větvích, 0 českých master textů pod 350 znaků, 0 prázdných překladových polí, 0 nesouladů ID a 0 faktových zdrojů chybějících v root_sources.
+- V root_sources nebyly zjištěny duplicitní URL. Byly doplněny přímé odkazy na městskou stránku Ústeckého podzemí, odbornou kartu Větruše a Památkový katalog popraviště; oba odkazy Brána do Čech byly sjednoceny na kanonické URL.
+- Pobočka České pošty a správní údaje odpovídají oficiálnímu záznamu.
+
+**Výsledek PSČ 40001:** zdrojová kontrola uzavřena s jednou evidovanou datovací nuancí u fact_004; věcná oprava provedena u fact_008. Záznam zůstává validated / data_version=1.
+
+**Další PSČ pro věcnou kontrolu zdrojů:** 40002.
