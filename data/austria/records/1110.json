@@ -114,6 +114,97 @@
       ],
       "map_category": "historic_city",
       "location": null
+    },
+    {
+      "id": "fact_006",
+      "category": "history",
+      "priority": "A",
+      "map_category": "historical_monument",
+      "title": "Friedhof der Namenlosen: poslední místo obětí, které vyplavila Dunaj",
+      "text": "U přístavu Albern leží Friedhof der Namenlosen, pohřebiště lidí, jejichž těla Dunaj vyplavil na břeh a jejichž totožnost často nebylo možné zjistit. První pohřby se zde konaly roku 1840; původní část opakovaně ničily povodně. Nový hřbitov vznikl roku 1900 za ochranným valem a roku 1935 k němu přibyla kaple Vzkříšení. Mezi lety 1900 a 1940 zde bylo pohřbeno 104 obětí, z nichž pouze 43 se podařilo identifikovat. Po vybudování přístavu Albern v roce 1939 se změnily proudové poměry Dunaje a vyplavování těl téměř ustalo. Poslední pohřeb se uskutečnil roku 1940; o pietní místo dnes pečují město a Hafen Wien.",
+      "sources": [
+        "https://www.wien.gv.at/religion/friedhof-der-namenlosen",
+        "https://www.friedhof-der-namenlosen.at/geschichte",
+        "https://fof-ohlsdorf.de/144s12_friedhof-der-namenlosen-wien"
+      ],
+      "location": {
+        "name": "Friedhof der Namenlosen",
+        "address": "Alberner Hafenzufahrtsstraße, 1110 Wien, Austria",
+        "lat": 48.159757,
+        "lon": 16.502674,
+        "type": "cemetery",
+        "accuracy": "exact",
+        "source": "https://commons.wikimedia.org/wiki/File:Friedhof_der_Namenlosen.jpg"
+      }
+    },
+    {
+      "id": "fact_007",
+      "category": "history",
+      "priority": "A",
+      "map_category": "technical_heritage",
+      "title": "Alberner Hafen: obilný přístav vybudovaný za nacistického režimu nucenou prací",
+      "text": "Výstavba přístavu Albern začala roku 1939 v rámci nacistických plánů na přeměnu Vídně ve významné hospodářské a zásobovací centrum. Přístav měl sloužit především k vykládce a skladování obilí dováženého po Dunaji z jihovýchodní Evropy; z původně plánovaných tří přístavních bazénů byl dokončen pouze jeden. V letech 1939–1941 zde vzniklo pět velkých obilních sil, které dodnes určují podobu areálu. Na stavbě a v přístavním provozu byli nasazeni nuceně nasazení civilisté i váleční zajatci; Hafen Wien uvádí více než 700 civilních nuceně nasazených pracovníků a neznámý počet zajatců. Historie přístavu tak připomíná nejen logistický význam Dunaje, ale také násilné hospodářské využívání lidí za nacistické vlády.",
+      "sources": [
+        "https://presse.wien.gv.at/presse/2022/10/24/wien-holding-hamburg-des-ostens-die-entwicklung-des-wirtschaftsstandorts-hafen-wien-im-kritischen-rueckblick",
+        "https://magazin.wienmuseum.at/alberner-hafen",
+        "https://presse.wien.gv.at/presse/2023/12/07/hafen-wien-buchpraesentation-hamburg-des-ostens-der-ausbau-des-wiener-hafens-in-der-ns-zeit",
+        "https://www.hafenwien.com/en/company/"
+      ],
+      "location": {
+        "name": "Alberner Hafen – přístavní bazén",
+        "address": "Molostraße 1, 1110 Wien, Austria",
+        "lat": 48.15972,
+        "lon": 16.501731,
+        "type": "harbor",
+        "accuracy": "approximate",
+        "source": "https://www.felbermayr.cc/fileadmin/user_upload/Schwergutterminal_Albern.pdf"
+      }
+    },
+    {
+      "id": "fact_008",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "castle",
+      "title": "Schloss Kaiserebersdorf: středověký hrad proměněný v habsburský lovecký zámek",
+      "text": "Na místě dnešního Schloss Kaiserebersdorf stála už ve 13. století opevněná rezidence šlechtického rodu Ebersdorfů; hrad je písemně doložen roku 1269. Roku 1499 přešel do rukou Habsburků, kteří jej přestavěli na lovecký a reprezentační zámek. Archeologický a stavebněhistorický výzkum zde odhalil zbytky středověkého opevnění včetně příkopů, palisád, věží a obvodových zdí. Po ztrátě dvorské funkce v 18. století sloužil areál jako chudobinec, kasárna a sklad vojenských stejnokrojů. Dnes je v historickém komplexu umístěna část věznice Wien-Simmering, takže někdejší šlechtické sídlo zůstává veřejnosti převážně nepřístupné.",
+      "sources": [
+        "https://www.wien.gv.at/kultur/kulturgut-burgen-ebersdorf",
+        "https://presse.wien.gv.at/2010/11/29/stadtarchaeologie-zeigt-geschichte-des-schlosses-kaiserebersdorf",
+        "https://archaeologie-wien.at/abgeschlossene-grabungen/11-bezirk/schloss-kaiserebersdorf",
+        "https://stadtarchaeologie.at/wp-content/uploads/2020/03/MSW_03_Kaiserebersdorf_Band-IA.pdf"
+      ],
+      "location": {
+        "name": "Schloss Kaiserebersdorf",
+        "address": "Kaiser-Ebersdorfer Straße 297, 1110 Wien, Austria",
+        "lat": 48.1592,
+        "lon": 16.4731,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.wien.gv.at/kultur/kulturgut-burgen-ebersdorf"
+      }
+    },
+    {
+      "id": "fact_009",
+      "category": "history",
+      "priority": "B",
+      "map_category": "historic_city",
+      "title": "Simmeringer Haide: místo prvního motorového letu v Rakousku",
+      "text": "Simmeringer Haide byla na počátku 20. století jedním z nejdůležitějších míst rodícího se rakouského letectví. Dne 23. října 1909 zde francouzský průkopník Louis Blériot, který o několik měsíců dříve jako první přeletěl letadlem kanál La Manche, předvedl motorový let před mimořádně početným publikem. Podle dobových a pozdějších vídeňských pramenů přihlíželo přibližně 300 000 lidí; přítomen byl také císař František Josef I. Šlo o první úspěšný motorový let v Rakousku. Simmeringer Haide sloužila jako rané vídeňské letištní a letecké pole jen krátce: kolem roku 1911 získalo přednost vhodnější místo v Aspernu. Událost dodnes připomínají názvy ulic Blériotgasse a Etrichstraße.",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma21/kaiserebersdorf-historisch.pdf",
+        "https://presse.wien.gv.at/2009/09/18/wienbibliothek-hebt-ab-schau-ueber-wiens-fluggeschichte",
+        "https://www.filmarchiv.at/de/filmarchiv-on/video/f_0315NVRsTfoDInUyTDwwhS",
+        "https://www.thuernlhof.at/Data/Sites/1/_myweb/120_jahre_simmering/festschrift-kern-ansicht-75-76.pdf"
+      ],
+      "location": {
+        "name": "Simmeringer Haide – historické letecké pole (orientační oblast)",
+        "address": "Simmeringer Haide, 1110 Wien, Austria",
+        "lat": 48.164,
+        "lon": 16.455,
+        "type": "historic_monument",
+        "accuracy": "historical_approximate",
+        "source": "https://www.wien.gv.at/pdf/ma21/kaiserebersdorf-historisch.pdf"
+      }
     }
   ],
   "photo": null,
@@ -251,6 +342,91 @@
       "title": "Stadt Wien – Simmering district committee history",
       "url": "https://presse.wien.gv.at/historische-rk/1976/-/asset_publisher/wlyuW1CMwd9x/content/november-1976",
       "type": "archive"
+    },
+    {
+      "title": "Stadt Wien – Friedhof der Namenlosen",
+      "url": "https://www.wien.gv.at/religion/friedhof-der-namenlosen",
+      "type": "official"
+    },
+    {
+      "title": "Friedhof der Namenlosen – Geschichte",
+      "url": "https://www.friedhof-der-namenlosen.at/geschichte",
+      "type": "primary"
+    },
+    {
+      "title": "OHLSDORF – Der Wiener Friedhof der Namenlosen",
+      "url": "https://fof-ohlsdorf.de/144s12_friedhof-der-namenlosen-wien",
+      "type": "specialist"
+    },
+    {
+      "title": "Wien Holding – Entwicklung des Hafenstandorts Wien im kritischen Rückblick",
+      "url": "https://presse.wien.gv.at/presse/2022/10/24/wien-holding-hamburg-des-ostens-die-entwicklung-des-wirtschaftsstandorts-hafen-wien-im-kritischen-rueckblick",
+      "type": "official"
+    },
+    {
+      "title": "Wien Museum – Alberner Hafen",
+      "url": "https://magazin.wienmuseum.at/alberner-hafen",
+      "type": "museum"
+    },
+    {
+      "title": "Stadt Wien – Buchpräsentation zur Geschichte des Hafenausbaus in der NS-Zeit",
+      "url": "https://presse.wien.gv.at/presse/2023/12/07/hafen-wien-buchpraesentation-hamburg-des-ostens-der-ausbau-des-wiener-hafens-in-der-ns-zeit",
+      "type": "official"
+    },
+    {
+      "title": "Hafen Wien – Port of Albern and location data",
+      "url": "https://www.hafenwien.com/en/company/",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Wien Kulturgut: Burg Ebersdorf / Schloss Kaiserebersdorf",
+      "url": "https://www.wien.gv.at/kultur/kulturgut-burgen-ebersdorf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Geschichte des Schlosses Kaiserebersdorf",
+      "url": "https://presse.wien.gv.at/2010/11/29/stadtarchaeologie-zeigt-geschichte-des-schlosses-kaiserebersdorf",
+      "type": "official"
+    },
+    {
+      "title": "Forschungsgesellschaft Wiener Stadtarchäologie – Schloss Kaiserebersdorf",
+      "url": "https://archaeologie-wien.at/abgeschlossene-grabungen/11-bezirk/schloss-kaiserebersdorf",
+      "type": "specialist"
+    },
+    {
+      "title": "Stadtarchäologie Wien – Die archäologischen und bauhistorischen Untersuchungen im Schloss Kaiserebersdorf",
+      "url": "https://stadtarchaeologie.at/wp-content/uploads/2020/03/MSW_03_Kaiserebersdorf_Band-IA.pdf",
+      "type": "specialist"
+    },
+    {
+      "title": "Stadt Wien – Das historische Kaiserebersdorf und die Simmeringer Haide",
+      "url": "https://www.wien.gv.at/pdf/ma21/kaiserebersdorf-historisch.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Wienbibliothek: Fluggeschichte und Simmeringer Haide",
+      "url": "https://presse.wien.gv.at/2009/09/18/wienbibliothek-hebt-ab-schau-ueber-wiens-fluggeschichte",
+      "type": "archive"
+    },
+    {
+      "title": "Filmarchiv Austria – Flugpionier Louis Blériot, erster Flug in Österreich",
+      "url": "https://www.filmarchiv.at/de/filmarchiv-on/video/f_0315NVRsTfoDInUyTDwwhS",
+      "type": "museum"
+    },
+    {
+      "title": "120 Jahre Simmering – Festschrift, Luftfahrt in Simmering",
+      "url": "https://www.thuernlhof.at/Data/Sites/1/_myweb/120_jahre_simmering/festschrift-kern-ansicht-75-76.pdf",
+      "type": "regional"
+    },
+    {
+      "title": "Felbermayr – Fact Sheet Hafen Albern",
+      "url": "https://www.felbermayr.cc/fileadmin/user_upload/Schwergutterminal_Albern.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Wikimedia Commons – Friedhof der Namenlosen, object location",
+      "url": "https://commons.wikimedia.org/wiki/File:Friedhof_der_Namenlosen.jpg",
+      "type": "other"
     }
   ],
   "translations": {
@@ -281,6 +457,26 @@
           "id": "fact_005",
           "title": "Simmering: od středověké vesnice k jedenáctému vídeňskému obvodu",
           "text": "Jméno Simmering se v písemných pramenech objevuje už roku 1130 v podobě Simmanningen. Východní část dnešního obvodu měla dlouho venkovský charakter; Kaiserebersdorf se vyvíjel jako samostatná obec s vlastním zámkem a hospodářským zázemím. Dne 21. prosince 1891 bylo začlenění Simmeringu a Kaiserebersdorfu do Vídně právně dokončeno a 5. ledna 1892 se sešel první okresní výbor nového 11. obvodu. Současné hranice byly stanoveny roku 1955. Průmysl, plynárna, hřbitovy a pozdější obytné čtvrti vytvořily z někdejšího předměstí jednu z nejrozmanitějších částí Vídně."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof der Namenlosen: poslední místo obětí, které vyplavila Dunaj",
+          "text": "U přístavu Albern leží Friedhof der Namenlosen, pohřebiště lidí, jejichž těla Dunaj vyplavil na břeh a jejichž totožnost často nebylo možné zjistit. První pohřby se zde konaly roku 1840; původní část opakovaně ničily povodně. Nový hřbitov vznikl roku 1900 za ochranným valem a roku 1935 k němu přibyla kaple Vzkříšení. Mezi lety 1900 a 1940 zde bylo pohřbeno 104 obětí, z nichž pouze 43 se podařilo identifikovat. Po vybudování přístavu Albern v roce 1939 se změnily proudové poměry Dunaje a vyplavování těl téměř ustalo. Poslední pohřeb se uskutečnil roku 1940; o pietní místo dnes pečují město a Hafen Wien."
+        },
+        {
+          "id": "fact_007",
+          "title": "Alberner Hafen: obilný přístav vybudovaný za nacistického režimu nucenou prací",
+          "text": "Výstavba přístavu Albern začala roku 1939 v rámci nacistických plánů na přeměnu Vídně ve významné hospodářské a zásobovací centrum. Přístav měl sloužit především k vykládce a skladování obilí dováženého po Dunaji z jihovýchodní Evropy; z původně plánovaných tří přístavních bazénů byl dokončen pouze jeden. V letech 1939–1941 zde vzniklo pět velkých obilních sil, které dodnes určují podobu areálu. Na stavbě a v přístavním provozu byli nasazeni nuceně nasazení civilisté i váleční zajatci; Hafen Wien uvádí více než 700 civilních nuceně nasazených pracovníků a neznámý počet zajatců. Historie přístavu tak připomíná nejen logistický význam Dunaje, ale také násilné hospodářské využívání lidí za nacistické vlády."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schloss Kaiserebersdorf: středověký hrad proměněný v habsburský lovecký zámek",
+          "text": "Na místě dnešního Schloss Kaiserebersdorf stála už ve 13. století opevněná rezidence šlechtického rodu Ebersdorfů; hrad je písemně doložen roku 1269. Roku 1499 přešel do rukou Habsburků, kteří jej přestavěli na lovecký a reprezentační zámek. Archeologický a stavebněhistorický výzkum zde odhalil zbytky středověkého opevnění včetně příkopů, palisád, věží a obvodových zdí. Po ztrátě dvorské funkce v 18. století sloužil areál jako chudobinec, kasárna a sklad vojenských stejnokrojů. Dnes je v historickém komplexu umístěna část věznice Wien-Simmering, takže někdejší šlechtické sídlo zůstává veřejnosti převážně nepřístupné."
+        },
+        {
+          "id": "fact_009",
+          "title": "Simmeringer Haide: místo prvního motorového letu v Rakousku",
+          "text": "Simmeringer Haide byla na počátku 20. století jedním z nejdůležitějších míst rodícího se rakouského letectví. Dne 23. října 1909 zde francouzský průkopník Louis Blériot, který o několik měsíců dříve jako první přeletěl letadlem kanál La Manche, předvedl motorový let před mimořádně početným publikem. Podle dobových a pozdějších vídeňských pramenů přihlíželo přibližně 300 000 lidí; přítomen byl také císař František Josef I. Šlo o první úspěšný motorový let v Rakousku. Simmeringer Haide sloužila jako rané vídeňské letištní a letecké pole jen krátce: kolem roku 1911 získalo přednost vhodnější místo v Aspernu. Událost dodnes připomínají názvy ulic Blériotgasse a Etrichstraße."
         }
       ]
     },
@@ -311,6 +507,26 @@
           "id": "fact_005",
           "title": "Simmering: vom mittelalterlichen Dorf zum elften Wiener Gemeindebezirk",
           "text": "Der Name Simmering ist 1130 erstmals schriftlich als Simmanningen belegt. Der östliche Teil des heutigen Bezirks blieb lange ländlich; Kaiserebersdorf entwickelte sich als eigene Gemeinde mit Schloss und landwirtschaftlichem Umfeld. Die Eingemeindung von Simmering und Kaiserebersdorf wurde am 21. Dezember 1891 rechtswirksam; am 5. Jänner 1892 trat der erste Bezirksausschuss des neuen elften Bezirks zusammen. Die heutigen Bezirksgrenzen wurden 1955 festgelegt. Industrie, Gaswerk, Friedhöfe und spätere Wohnviertel prägten den heutigen Bezirk."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof der Namenlosen: letzte Ruhestätte der Opfer, die die Donau ans Ufer trug",
+          "text": "Beim Alberner Hafen liegt der Friedhof der Namenlosen, auf dem Menschen bestattet wurden, deren Leichen die Donau ans Ufer gespült hatte und deren Identität oft ungeklärt blieb. Die ersten Bestattungen fanden 1840 statt; der ältere Friedhofsteil wurde wiederholt durch Hochwasser zerstört. Der neue Friedhof entstand 1900 hinter dem Schutzdamm, 1935 kam die Auferstehungskapelle hinzu. Zwischen 1900 und 1940 wurden hier 104 Wasserleichen beigesetzt, von denen nur 43 identifiziert werden konnten. Mit dem Bau des Alberner Hafens 1939 veränderten sich die Strömungsverhältnisse, sodass kaum noch Leichen angeschwemmt wurden. Die letzte Beerdigung fand 1940 statt. Heute erhalten die Stadt Wien und der Hafen Wien die Gedenkstätte."
+        },
+        {
+          "id": "fact_007",
+          "title": "Alberner Hafen: ein Getreidehafen, der unter dem NS-Regime mit Zwangsarbeit errichtet wurde",
+          "text": "Der Bau des Alberner Hafens begann 1939 im Rahmen der nationalsozialistischen Pläne, Wien zu einem bedeutenden Wirtschafts- und Versorgungszentrum auszubauen. Der Hafen sollte vor allem Getreide aufnehmen und lagern, das über die Donau aus Südosteuropa eingeführt wurde; von den ursprünglich drei geplanten Hafenbecken wurde nur eines fertiggestellt. Zwischen 1939 und 1941 entstanden fünf große Getreidespeicher, die das Gelände bis heute prägen. Beim Bau und im Hafenbetrieb wurden zivile Zwangsarbeiterinnen und Zwangsarbeiter sowie Kriegsgefangene eingesetzt. Hafen Wien nennt mehr als 700 zivile Zwangsarbeitskräfte und eine unbekannte Zahl von Gefangenen. Die Geschichte des Hafens erinnert daher sowohl an die logistische Bedeutung der Donau als auch an die gewaltsame Ausbeutung von Menschen unter der NS-Herrschaft."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schloss Kaiserebersdorf: aus einer mittelalterlichen Burg wird ein habsburgisches Jagdschloss",
+          "text": "An der Stelle des heutigen Schlosses Kaiserebersdorf stand bereits im 13. Jahrhundert ein befestigter Sitz der Adelsfamilie Ebersdorf; die Burg ist 1269 erstmals urkundlich belegt. 1499 gelangte sie an die Habsburger, die sie zu einem Jagd- und Repräsentationsschloss umbauten. Archäologische und bauhistorische Untersuchungen legten Reste der mittelalterlichen Befestigung frei, darunter Gräben, Palisaden, Türme und Ringmauern. Nachdem das Schloss im 18. Jahrhundert seine höfische Funktion verloren hatte, diente es als Armenhaus, Kaserne und Monturdepot. Heute befindet sich in dem historischen Gebäudekomplex ein Teil der Justizanstalt Wien-Simmering; das ehemalige Adelsschloss ist daher größtenteils nicht öffentlich zugänglich."
+        },
+        {
+          "id": "fact_009",
+          "title": "Simmeringer Haide: Schauplatz des ersten Motorflugs in Österreich",
+          "text": "Die Simmeringer Haide war zu Beginn des 20. Jahrhunderts einer der wichtigsten Schauplätze der entstehenden österreichischen Luftfahrt. Am 23. Oktober 1909 führte der französische Flugpionier Louis Blériot hier einen Motorflug vor einem außergewöhnlich großen Publikum vor; wenige Monate zuvor hatte er als erster Mensch den Ärmelkanal mit einem Flugzeug überquert. Wiener Quellen nennen rund 300.000 Zuschauerinnen und Zuschauer, darunter Kaiser Franz Joseph I. Es handelte sich um den ersten erfolgreichen Motorflug in Österreich. Als frühes Wiener Flugfeld wurde die Simmeringer Haide nur kurze Zeit genutzt: Um 1911 erhielt der günstigere Standort Aspern den Vorzug. Bis heute erinnern die Straßennamen Blériotgasse und Etrichstraße an dieses Ereignis."
         }
       ]
     },
@@ -341,6 +557,26 @@
           "id": "fact_005",
           "title": "Simmering: from a medieval village to Vienna’s eleventh municipal district",
           "text": "The name Simmering appears in records as early as 1130 in the form Simmanningen. The eastern part of today’s district remained rural for a long time; Kaiserebersdorf developed as a separate village with its own palace and agricultural surroundings. The incorporation of Simmering and Kaiserebersdorf into Vienna became effective on 21 December 1891, and the first district committee met on 5 January 1892. The present district boundaries were set in 1955. Industry, the gasworks, cemeteries and later housing developments shaped the district."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof der Namenlosen: a resting place for victims washed ashore by the Danube",
+          "text": "Near Albern harbour lies the Cemetery of the Nameless, where people whose bodies had been carried ashore by the Danube were buried, often without their identities being known. The first burials took place in 1840; floods repeatedly damaged the original cemetery. A new section was established behind the flood embankment in 1900, and the Resurrection Chapel was added in 1935. Between 1900 and 1940, 104 victims were buried here, of whom only 43 were identified. The construction of Albern harbour in 1939 changed the river currents and almost stopped bodies from being washed ashore. The last burial took place in 1940. The City of Vienna and Hafen Wien now maintain this memorial site."
+        },
+        {
+          "id": "fact_007",
+          "title": "Albern harbour: a grain port built with forced labour under Nazi rule",
+          "text": "Construction of Albern harbour began in 1939 as part of Nazi plans to turn Vienna into a major economic and supply centre. The port was intended primarily for unloading and storing grain transported along the Danube from southeastern Europe; only one of the three originally planned basins was completed. Five large grain silos were built between 1939 and 1941 and still define the site. Civilian forced labourers and prisoners of war were used in construction and port operations. Hafen Wien reports more than 700 civilian forced labourers and an unknown number of prisoners. The harbour’s history therefore recalls both the Danube’s logistical importance and the coercive exploitation of people under Nazi rule."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schloss Kaiserebersdorf: a medieval castle transformed into a Habsburg hunting lodge",
+          "text": "A fortified residence of the Ebersdorf noble family stood on the site of Schloss Kaiserebersdorf as early as the 13th century; the castle is documented in writing in 1269. It passed to the Habsburgs in 1499, who converted it into a hunting and representative residence. Archaeological and architectural research uncovered remains of the medieval fortifications, including ditches, palisades, towers and enclosing walls. After losing its court function in the 18th century, the complex served as a poorhouse, barracks and military uniform depot. Part of Vienna-Simmering prison is now housed in the historic complex, so the former aristocratic residence is largely closed to the public."
+        },
+        {
+          "id": "fact_009",
+          "title": "Simmeringer Haide: the site of Austria’s first powered flight",
+          "text": "At the beginning of the 20th century, Simmeringer Haide was one of the key sites in the emergence of Austrian aviation. On 23 October 1909, French aviation pioneer Louis Blériot demonstrated a powered flight here before an exceptionally large crowd; only a few months earlier, he had become the first person to fly across the English Channel. Viennese sources report around 300,000 spectators, including Emperor Franz Joseph I. It was the first successful powered flight in Austria. Simmeringer Haide served as an early Viennese airfield only briefly: around 1911, the more suitable site at Aspern was preferred. The street names Blériotgasse and Etrichstraße still commemorate the event."
         }
       ]
     },
@@ -371,6 +607,26 @@
           "id": "fact_005",
           "title": "Simmering: de pueblo medieval al undécimo distrito municipal de Viena",
           "text": "El nombre Simmering aparece en documentos de 1130 como Simmanningen. La parte oriental del distrito actual mantuvo durante mucho tiempo un carácter rural; Kaiserebersdorf se desarrolló como localidad independiente con palacio y entorno agrícola. La incorporación de Simmering y Kaiserebersdorf a Viena entró en vigor el 21 de diciembre de 1891 y el primer comité del nuevo distrito se reunió el 5 de enero de 1892. Los límites actuales se fijaron en 1955. La industria, la fábrica de gas, los cementerios y los barrios residenciales posteriores dieron forma al distrito."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof der Namenlosen: lugar de descanso de las víctimas arrastradas por el Danubio",
+          "text": "Junto al puerto de Albern se encuentra el Cementerio de los Sin Nombre, donde fueron enterradas personas cuyos cuerpos había arrastrado el Danubio hasta la orilla y cuya identidad a menudo no pudo determinarse. Los primeros entierros tuvieron lugar en 1840; las inundaciones dañaron repetidamente el cementerio original. La nueva sección se creó detrás del dique de protección en 1900 y en 1935 se añadió la capilla de la Resurrección. Entre 1900 y 1940 fueron enterradas aquí 104 víctimas, de las cuales solo 43 pudieron ser identificadas. La construcción del puerto de Albern en 1939 modificó las corrientes del río y casi puso fin a la llegada de cadáveres. El último entierro tuvo lugar en 1940. Hoy la ciudad y Hafen Wien mantienen este lugar conmemorativo."
+        },
+        {
+          "id": "fact_007",
+          "title": "Puerto de Albern: un puerto cerealista construido mediante trabajo forzado bajo el nazismo",
+          "text": "La construcción del puerto de Albern comenzó en 1939 como parte de los planes nazis para convertir Viena en un importante centro económico y de abastecimiento. El puerto debía recibir y almacenar principalmente cereales transportados por el Danubio desde el sudeste de Europa; de las tres dársenas previstas originalmente solo se terminó una. Entre 1939 y 1941 se construyeron cinco grandes silos que todavía caracterizan el recinto. En las obras y en la actividad portuaria se empleó a trabajadores civiles forzados y prisioneros de guerra. Hafen Wien menciona más de 700 trabajadores civiles forzados y un número desconocido de prisioneros. La historia del puerto recuerda tanto la importancia logística del Danubio como la explotación coercitiva de personas bajo el régimen nazi."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schloss Kaiserebersdorf: de castillo medieval a residencia de caza de los Habsburgo",
+          "text": "En el emplazamiento del actual Schloss Kaiserebersdorf ya existía en el siglo XIII una residencia fortificada de la familia noble Ebersdorf; el castillo aparece documentado por escrito en 1269. En 1499 pasó a manos de los Habsburgo, que lo transformaron en residencia de caza y representación. Las investigaciones arqueológicas y arquitectónicas descubrieron restos de las fortificaciones medievales, incluidos fosos, empalizadas, torres y murallas. Tras perder su función cortesana en el siglo XVIII, el conjunto sirvió como hospicio, cuartel y depósito de uniformes militares. Hoy alberga una parte de la prisión de Viena-Simmering, por lo que la antigua residencia nobiliaria permanece en gran medida cerrada al público."
+        },
+        {
+          "id": "fact_009",
+          "title": "Simmeringer Haide: escenario del primer vuelo a motor de Austria",
+          "text": "A comienzos del siglo XX, Simmeringer Haide fue uno de los lugares clave en el nacimiento de la aviación austríaca. El 23 de octubre de 1909, el pionero francés Louis Blériot realizó aquí una demostración de vuelo a motor ante una multitud excepcional; pocos meses antes se había convertido en la primera persona en cruzar el canal de la Mancha en avión. Las fuentes vienesas hablan de unos 300.000 espectadores, entre ellos el emperador Francisco José I. Fue el primer vuelo a motor realizado con éxito en Austria. Simmeringer Haide se utilizó como campo de aviación de Viena durante poco tiempo: hacia 1911 se prefirió el emplazamiento más adecuado de Aspern. Los nombres de las calles Blériotgasse y Etrichstraße siguen recordando aquel acontecimiento."
         }
       ]
     },
@@ -401,6 +657,26 @@
           "id": "fact_005",
           "title": "Simmering : d’un village médiéval au onzième arrondissement de Vienne",
           "text": "Le nom Simmering apparaît dans les documents dès 1130 sous la forme Simmanningen. La partie orientale de l’arrondissement actuel conserva longtemps un caractère rural ; Kaiserebersdorf se développa comme commune indépendante avec son château et son environnement agricole. Le rattachement de Simmering et de Kaiserebersdorf à Vienne prit effet le 21 décembre 1891 et le premier comité du nouvel arrondissement se réunit le 5 janvier 1892. Les limites actuelles furent fixées en 1955. L’industrie, l’usine à gaz, les cimetières et les quartiers résidentiels ultérieurs ont façonné cet arrondissement."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof der Namenlosen : le dernier lieu de repos des victimes charriées par le Danube",
+          "text": "Près du port d’Albern se trouve le cimetière des Sans-Nom, où furent enterrées des personnes dont le Danube avait rejeté les corps sur la rive et dont l’identité restait souvent inconnue. Les premières inhumations eurent lieu en 1840 ; les crues endommagèrent à plusieurs reprises l’ancien cimetière. Un nouveau secteur fut aménagé derrière la digue en 1900 et la chapelle de la Résurrection fut ajoutée en 1935. Entre 1900 et 1940, 104 victimes y furent enterrées, dont seulement 43 purent être identifiées. La construction du port d’Albern en 1939 modifia les courants du fleuve et les corps cessèrent presque d’être rejetés à cet endroit. La dernière inhumation eut lieu en 1940. La ville de Vienne et Hafen Wien entretiennent aujourd’hui ce lieu de mémoire."
+        },
+        {
+          "id": "fact_007",
+          "title": "Port d’Albern : un port céréalier construit par le travail forcé sous le régime nazi",
+          "text": "La construction du port d’Albern commença en 1939 dans le cadre des projets nazis visant à faire de Vienne un grand centre économique et d’approvisionnement. Le port devait principalement recevoir et stocker des céréales acheminées par le Danube depuis l’Europe du Sud-Est ; un seul des trois bassins initialement prévus fut achevé. Cinq grands silos à céréales furent construits entre 1939 et 1941 et marquent encore le site. Des travailleurs civils forcés et des prisonniers de guerre furent employés à la construction et à l’exploitation du port. Hafen Wien fait état de plus de 700 travailleurs civils forcés et d’un nombre inconnu de prisonniers. L’histoire du port rappelle ainsi l’importance logistique du Danube, mais aussi l’exploitation violente des personnes sous le régime nazi."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schloss Kaiserebersdorf : d’un château médiéval à un pavillon de chasse des Habsbourg",
+          "text": "À l’emplacement de l’actuel Schloss Kaiserebersdorf se trouvait déjà au XIIIe siècle une résidence fortifiée de la famille noble d’Ebersdorf ; le château est attesté par écrit en 1269. Il passa aux Habsbourg en 1499, qui le transformèrent en résidence de chasse et de représentation. Les recherches archéologiques et architecturales ont révélé des vestiges des fortifications médiévales, notamment des fossés, palissades, tours et remparts. Après avoir perdu sa fonction de résidence de cour au XVIIIe siècle, le complexe servit d’hospice, de caserne et de dépôt d’uniformes militaires. Une partie de la prison de Vienne-Simmering occupe aujourd’hui les bâtiments historiques ; l’ancienne résidence noble est donc en grande partie inaccessible au public."
+        },
+        {
+          "id": "fact_009",
+          "title": "Simmeringer Haide : le lieu du premier vol motorisé en Autriche",
+          "text": "Au début du XXe siècle, Simmeringer Haide fut l’un des principaux lieux de naissance de l’aviation autrichienne. Le 23 octobre 1909, le pionnier français Louis Blériot y effectua une démonstration de vol motorisé devant une foule exceptionnelle ; quelques mois auparavant, il était devenu le premier homme à traverser la Manche en avion. Les sources viennoises évoquent environ 300 000 spectateurs, parmi lesquels l’empereur François-Joseph Ier. Il s’agissait du premier vol motorisé réussi en Autriche. Simmeringer Haide ne servit que brièvement de terrain d’aviation viennois : vers 1911, le site plus adapté d’Aspern fut préféré. Les rues Blériotgasse et Etrichstraße rappellent encore cet événement."
         }
       ]
     },
@@ -431,6 +707,26 @@
           "id": "fact_005",
           "title": "Simmering: da villaggio medievale all’undicesimo distretto di Vienna",
           "text": "Il nome Simmering compare nei documenti già nel 1130 nella forma Simmanningen. La parte orientale dell’attuale distretto mantenne a lungo un carattere rurale; Kaiserebersdorf si sviluppò come comune indipendente con castello e ambiente agricolo. L’incorporazione di Simmering e Kaiserebersdorf a Vienna divenne effettiva il 21 dicembre 1891 e il primo comitato del nuovo distretto si riunì il 5 gennaio 1892. I confini attuali furono fissati nel 1955. Industria, gasometro, cimiteri e quartieri residenziali successivi hanno plasmato il distretto odierno."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof der Namenlosen: l’ultima dimora delle vittime trascinate a riva dal Danubio",
+          "text": "Vicino al porto di Albern si trova il Cimitero degli Anonimi, dove furono sepolte persone i cui corpi erano stati trascinati a riva dal Danubio e la cui identità spesso non poteva essere accertata. Le prime sepolture risalgono al 1840; le inondazioni danneggiarono ripetutamente il cimitero originario. Una nuova sezione fu realizzata dietro l’argine nel 1900 e nel 1935 venne aggiunta la Cappella della Resurrezione. Tra il 1900 e il 1940 vi furono sepolte 104 vittime, delle quali soltanto 43 furono identificate. La costruzione del porto di Albern nel 1939 modificò le correnti del fiume e quasi interruppe il fenomeno dei corpi trascinati a riva. L’ultima sepoltura avvenne nel 1940. Oggi la città e Hafen Wien si occupano del luogo commemorativo."
+        },
+        {
+          "id": "fact_007",
+          "title": "Porto di Albern: uno scalo cerealicolo costruito con il lavoro forzato sotto il regime nazista",
+          "text": "La costruzione del porto di Albern iniziò nel 1939 nell’ambito dei piani nazisti per trasformare Vienna in un importante centro economico e di approvvigionamento. Il porto doveva servire soprattutto allo scarico e allo stoccaggio dei cereali trasportati sul Danubio dall’Europa sud-orientale; delle tre darsene inizialmente previste ne fu completata soltanto una. Tra il 1939 e il 1941 furono costruiti cinque grandi silos per cereali, che ancora oggi caratterizzano l’area. Nei lavori di costruzione e nelle attività portuali furono impiegati civili sottoposti al lavoro forzato e prigionieri di guerra. Hafen Wien segnala oltre 700 lavoratori civili forzati e un numero imprecisato di prigionieri. La storia del porto ricorda così sia l’importanza logistica del Danubio sia lo sfruttamento coercitivo delle persone sotto il nazismo."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schloss Kaiserebersdorf: da castello medievale a residenza di caccia degli Asburgo",
+          "text": "Sul sito dell’attuale Schloss Kaiserebersdorf sorgeva già nel XIII secolo una residenza fortificata della famiglia nobile degli Ebersdorf; il castello è documentato per la prima volta nel 1269. Nel 1499 passò agli Asburgo, che lo trasformarono in una residenza di caccia e rappresentanza. Le ricerche archeologiche e storico-architettoniche hanno portato alla luce resti delle fortificazioni medievali, tra cui fossati, palizzate, torri e mura perimetrali. Dopo aver perso la funzione di residenza di corte nel XVIII secolo, il complesso fu utilizzato come ospizio, caserma e deposito di uniformi militari. Oggi una parte del carcere di Vienna-Simmering occupa gli edifici storici, perciò l’antica residenza nobiliare è in gran parte chiusa al pubblico."
+        },
+        {
+          "id": "fact_009",
+          "title": "Simmeringer Haide: il luogo del primo volo a motore in Austria",
+          "text": "All’inizio del XX secolo, Simmeringer Haide fu uno dei luoghi più importanti per la nascita dell’aviazione austriaca. Il 23 ottobre 1909 il pioniere francese Louis Blériot vi effettuò una dimostrazione di volo a motore davanti a un pubblico eccezionalmente numeroso; pochi mesi prima era diventato il primo uomo ad attraversare la Manica in aeroplano. Le fonti viennesi parlano di circa 300.000 spettatori, tra cui l’imperatore Francesco Giuseppe I. Fu il primo volo a motore riuscito in Austria. Simmeringer Haide fu utilizzata come campo d’aviazione viennese solo per breve tempo: intorno al 1911 si preferì la sede più adatta di Aspern. I nomi delle vie Blériotgasse ed Etrichstraße ricordano ancora l’evento."
         }
       ]
     },
@@ -461,6 +757,26 @@
           "id": "fact_005",
           "title": "Simmering: van middeleeuws dorp tot het elfde stadsdistrict van Wenen",
           "text": "De naam Simmering verschijnt al in 1130 in schriftelijke bronnen als Simmanningen. Het oostelijke deel van het huidige district bleef lang landelijk; Kaiserebersdorf ontwikkelde zich als zelfstandige gemeente met een kasteel en agrarische omgeving. De inlijving van Simmering en Kaiserebersdorf bij Wenen werd op 21 december 1891 rechtsgeldig; op 5 januari 1892 kwam het eerste districtscomité van het nieuwe elfde district bijeen. De huidige districtsgrenzen werden in 1955 vastgesteld. Industrie, gasfabriek, begraafplaatsen en latere woonwijken vormden het district."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof der Namenlosen: laatste rustplaats voor slachtoffers die de Donau aan land spoelde",
+          "text": "Bij de haven van Albern ligt de Friedhof der Namenlosen, waar mensen werden begraven van wie de lichamen door de Donau aan land waren gespoeld en van wie de identiteit vaak onbekend bleef. De eerste begrafenissen vonden plaats in 1840; overstromingen beschadigden het oude gedeelte herhaaldelijk. Achter de beschermende dijk werd in 1900 een nieuw gedeelte aangelegd en in 1935 kwam daar de Verrijzeniskapel bij. Tussen 1900 en 1940 werden hier 104 slachtoffers begraven, van wie er slechts 43 konden worden geïdentificeerd. Door de aanleg van de haven van Albern in 1939 veranderden de stromingen en spoelden er vrijwel geen lichamen meer aan. De laatste begrafenis vond plaats in 1940. De stad Wenen en Hafen Wien onderhouden deze herdenkingsplek."
+        },
+        {
+          "id": "fact_007",
+          "title": "Haven Albern: een graanhaven die onder het naziregime met dwangarbeid werd gebouwd",
+          "text": "De aanleg van de haven van Albern begon in 1939 als onderdeel van de naziplannen om van Wenen een belangrijk economisch en bevoorradingscentrum te maken. De haven was vooral bedoeld voor het lossen en opslaan van graan dat via de Donau uit Zuidoost-Europa werd aangevoerd; van de oorspronkelijk geplande drie havenbekkens werd er slechts één voltooid. Tussen 1939 en 1941 verrezen vijf grote graansilo’s, die het terrein nog altijd bepalen. Bij de bouw en de havenactiviteiten werden burgers die tot dwangarbeid waren gedwongen en krijgsgevangenen ingezet. Hafen Wien vermeldt meer dan 700 civiele dwangarbeiders en een onbekend aantal gevangenen. De geschiedenis van de haven herinnert daarmee zowel aan het logistieke belang van de Donau als aan de gewelddadige uitbuiting van mensen onder het naziregime."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schloss Kaiserebersdorf: van middeleeuwse burcht tot jachtslot van de Habsburgers",
+          "text": "Op de plek van het huidige Schloss Kaiserebersdorf stond al in de 13e eeuw een versterkte residentie van de adellijke familie Ebersdorf; de burcht wordt in 1269 voor het eerst schriftelijk vermeld. In 1499 kwam zij in handen van de Habsburgers, die het complex verbouwden tot jacht- en representatieslot. Archeologisch en bouwhistorisch onderzoek bracht resten van de middeleeuwse verdedigingswerken aan het licht, waaronder grachten, palissaden, torens en muren. Nadat het slot in de 18e eeuw zijn functie aan het hof verloor, diende het als armenhuis, kazerne en opslagplaats voor militaire uniformen. Tegenwoordig is een deel van de gevangenis Wien-Simmering in het historische complex gevestigd, waardoor de voormalige adellijke residentie grotendeels niet toegankelijk is voor het publiek."
+        },
+        {
+          "id": "fact_009",
+          "title": "Simmeringer Haide: de plek van de eerste gemotoriseerde vlucht in Oostenrijk",
+          "text": "Aan het begin van de 20e eeuw was Simmeringer Haide een van de belangrijkste plaatsen in de opkomst van de Oostenrijkse luchtvaart. Op 23 oktober 1909 gaf de Franse luchtvaartpionier Louis Blériot hier een demonstratievlucht voor een uitzonderlijk groot publiek; enkele maanden eerder was hij als eerste mens met een vliegtuig het Kanaal overgestoken. Weense bronnen spreken van ongeveer 300.000 toeschouwers, onder wie keizer Frans Jozef I. Het was de eerste geslaagde gemotoriseerde vlucht in Oostenrijk. Simmeringer Haide werd slechts korte tijd als vroeg Weens vliegveld gebruikt: rond 1911 kreeg de geschiktere locatie Aspern de voorkeur. De straatnamen Blériotgasse en Etrichstraße herinneren nog altijd aan deze gebeurtenis."
         }
       ]
     }
