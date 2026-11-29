@@ -256,3 +256,19 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40004 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40007.
+
+
+## 18. Detailní kontrola překladů — 40007
+
+**Stav:** dokončeno pro celé PSČ 40007; všech 5 faktů zkontrolováno proti českému master textu ve všech šesti cílových jazycích (DE/EN/ES/FR/IT/NL). Zvláštní pozornost byla věnována faktu o výbuchu muničního skladu a následném násilí z 31. 7. 1945. Všech šest překladů zachovává oddělení nejméně 27 obětí samotné exploze od nejméně 40 obětí následných násilností, uvádí nejistotu celkového počtu a netvrdí neprokázanou příčinu výbuchu. Ověřeny také historické osoby a jména, chronologie zámku a kostela, údaje o Lumpeparku, průmyslové historii a přístavu. Překlady jsou významově úplné; v tomto průchodu nebyla nalezena další prokazatelná chyba a nebyl proveden žádný zápis do Supabase.
+
+### Read-back a validace
+
+- 5/5 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- Překlady fact_005 zachovávají rozdíl mezi explozí a následným poválečným násilím ve všech šesti jazycích.
+- PSČ 40007 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40010.
