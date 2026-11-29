@@ -127,7 +127,7 @@ Check:
 - every content record eligible for audit has `status = 'validated'` before audit;
 - `status` is changed to `published` only after that record has passed all applicable audit checks;
 - `data_version` is preserved exactly and is not changed during audit;
-- fact IDs are unique and stable; every `facts[].sources[]` URL matches a top-level `sources[].url`;
+- fact IDs are unique and stable; every `facts[].sources[]` entry is a direct URL matching exactly one top-level `sources[].url`; top-level source entries contain only the schema-defined `title`, `url` and `type` fields; `location.source` remains a separate direct URL;
 - facts, translations, sources and locations remain aligned;
 - no accidental duplicate files, duplicate postcode records or corrupted JSON exist.
 
