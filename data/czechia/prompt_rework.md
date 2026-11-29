@@ -44,6 +44,23 @@ This workflow is for Czech records only. Work exclusively with the intended Czec
 
 The repository holds the Czech rules, schema and shared reference inventory. Supabase is the production storage for prepared Czech postcode JSON records.
 
+## Neon import — zásada bez vytváření větví (POVINNÉ)
+
+Toto pravidlo platí pro obnovu/import auditovaných českých PSČ ze záloh Supabase/Dropbox do Neon Europe Explorer.
+
+1. **Nevytvářej Neon branches pro běžný import ani obnovu.** Nevytvářej chráněné (`protected`) ani nechráněné větve, snapshot branches či dočasné rollback větve. Vytváření větví může mít kvótní i finanční dopad. Větev lze vytvořit pouze tehdy, když si ji uživatel výslovně vyžádá a předem odsouhlasí případné náklady/limity.
+2. **Importuj do existující cílové větve Production.** Před zápisem ověř projekt, větev, databázi, tabulku a skutečné schéma. Nepřepínej se automaticky na jinou větev a nevytvářej novou databázi ani tabulky.
+3. **Před importem ověř přesný rozsah a kolize.** Načti ověřený `backup.json`, ověř jeho manifest/hash a seznam zdrojových ID. V cílové tabulce zkontroluj pouze přesná cílová PSČ a zdrojová ID. Pokud existuje jakákoli kolize nebo nejasná identita, zastav a nic nezapisuj.
+4. **Použij pouze insert-only postup.** Vkládej jen chybějící záznamy. Nikdy automaticky neprováděj UPDATE, DELETE, TRUNCATE, DROP, upsert ani přepis existujících řádků. Konfliktní řádky nesmí být tiše nahrazeny obsahem zálohy.
+5. **Dávkuj střídmě a transakčně.** Použij malé, přiměřené dávky a `ON CONFLICT DO NOTHING` pouze jako dodatečnou pojistku, nikoli jako náhradu předimportní kontroly kolizí. Zápisy prováděj sekvenčně; při chybě nejprve ověř skutečný stav, nikdy neopakuj dávku naslepo.
+6. **Po importu proveď read-back.** Ověř přesný počet PSČ, stav a verzi publikace, počet faktů, všech sedm jazyků, geografické polohy a administrativní údaje. Pro každý importovaný řádek proveď hluboké porovnání JSONB proti zdrojovému JSON; očekávaný výsledek je nulový počet rozdílů.
+7. **Zachovej původní zálohu.** Import nesmí měnit ani mazat Dropbox backup. GitHub dokumentaci a auditní registr aktualizuj až po úspěšném read-backu.
+8. **Žádné automatické ochranné mechanismy navíc.** Nezakládej větve, ochrany větví, databázové snapshoty ani další placené prostředky, pokud nejsou součástí výslovně schváleného postupu uživatele.
+
+**Výchozí režim:** ověřená záloha → kontrola přesného cíle a kolizí → insert-only do existující Production → hluboký read-back → dokumentace. **Žádná nová Neon větev.**
+
+---
+
 ## Provozní efektivita, limity API a bezpečné pokračování (POVINNÉ)
 
 Tato pravidla platí pro celý rework a mají přednost před opakováním již provedených kroků. Jejich cílem je snížit počet externích požadavků a zabránit chybám typu `429 Too Many Requests`, aniž by se snižovala požadovaná kvalita.
