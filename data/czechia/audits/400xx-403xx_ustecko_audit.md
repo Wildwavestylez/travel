@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen a doplněn podle nově ověřených památek, událostí a změn poštovního přiřazení; celkem 15 nových faktů, jeden existující fakt byl přeřazen z 40334 do správného PSČ 40002; nyní 127 faktů; strukturální/geografické opravy dokončeny; sémantická kontrola překladů 24/24 uzavřena; věcná kontrola zdrojů uzavřena pro 21/24 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331, 40332, 40334, 40335, 40336, 40337); u 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331 a 40332 zůstává poznámka k samostatně neověřenému vstupnímu bodu pošty/výdejního místa; další dávka 40338–40340; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; 15 nových faktů doplněno a jeden chybný záznam přeřazen z 40334 do 40002; aktuální součet 127 faktů; E2 překlady 24/24 uzavřeny; E3 věcná kontrola zdrojů 24/24 uzavřena; finální technický read-back 24/24 PASS (127 faktů, 7 jazyků, zdrojové vazby a lokality bez strukturálních závad); 0 prázdných poloh; zůstávají pouze poznámky k samostatnému ověření vstupního bodu pošty/výdejního místa u 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331 a 40332; stav databáze ponechán validated/data_version=1; publikace a záloha neprovedeny.
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -29,13 +29,13 @@
 Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná lokální kontrola souhrnných polí.
 
 - 24/24 záznamů nalezeno.
-- 116 faktů.
+- 116 faktů při prvním strukturálním screeningu; po obsahových doplněních a přesunu záznamu aktuálně 127 faktů.
 - 24/24 má 7 jazykových klíčů.
 - 24/24 má vyplněné county a state v JSON content.
 - 24/24 bez zjištěného rozdílu mezi facts a translations.cs.
 - 24/24 bez českého master textu kratšího než 350 znaků.
 - 24/24 bez chybějícího map_category nebo prázdného seznamu zdrojů v kontrolovaném faktovém screeningu.
-- Všech 18 původně chybějících/null poloh bylo po opětovném prostudování geografické hierarchie v prompt_rework.md doplněno konkrétním objektem nebo veřejným orientačním bodem s odpovídající přesností; cílený read-back potvrdil 0 zbývajících null poloh z původních 18; nově přidaný fact_006 v 40302 má záměrně location=null, protože pro celé údolí není doložen přesný reprezentativní bod. Podrobnosti v oddílech 8 a 12.
+- Všech 18 původně chybějících/null poloh bylo doplněno. Následný rework doplnil také polohy nových faktů, včetně Rytina soutěsky (40302/fact_006) jako area_representative podle GPS bodu publikovaného iTras; závěrečný read-back potvrzuje 0 null poloh v celém bloku 127 faktů. Podrobnosti v oddílech 8, 12 a 58.
 - Sémantická a stylistická kontrola překladů de/en/es/fr/it/nl probíhá; první prokazatelné vady byly opraveny a cíleně ověřeny. Úplná kontrola všech textů a věcná kontrola zdrojů zůstávají otevřené.
 
 ## 4. Turistická úplnost — tematický průzkum
@@ -1156,7 +1156,7 @@ Tento blok je následná kontrola již dříve auditovaných záznamů; nemění
 - 40337/fact_003: chybný zdroj Povrly odstraněn z faktu i root sources; read-back potvrzen.
 - Záznamy zůstávají `status=validated`, `data_version=1`. Bez publikace, zálohy, read-only locku a Neon importu.
 
-**Aktuální postup:** E3 věcná kontrola zdrojů uzavřena pro 21/24 PSČ. Další dávka: **40338–40340** (3 PSČ; konec inventáře). Poté zbývají pouze závěrečné kontroly celého bloku.
+**Aktuální postup:** E3 věcná kontrola zdrojů uzavřena pro 24/24 PSČ; závěrečný technický read-back celého bloku PASS. Zůstávají pouze výslovně evidované poznámky k samostatnému ověření vstupních bodů pošt/výdejních míst; bez publikace a zálohy.
 
 
 ## 56. Oprava přiřazení Lučního Chvojna a doplnění památek — 40002 a 40334 (2026-11-29)
@@ -1179,3 +1179,62 @@ Tento blok je následná kontrola již dříve auditovaných záznamů; nemění
 - 40334: 6/6 faktů ve všech sedmi jazycích; 0 duplicitních ID; 0 prázdných title/text v CS/DE/EN/ES/FR/IT/NL; české master texty fact_005, fact_006 a fact_007 přesně odpovídají translations.cs. Původní fact_003 již není v 40334.
 - Nové faktové lokality používají povolené typy a odpovídající přesnosti: kostel exact, socha approximate, Žďár area_representative, kaple historical_approximate, pivovar historical_approximate. Žádné jiné existující souřadnice nebyly měněny.
 - Celkový součet: 24 PSČ / 127 faktů. E3 zůstává uzavřena pro 21/24 PSČ; zbývá dávka **40338–40340**. Bez publikace, zálohy, read-only locku a Neon importu.
+
+
+## 57. E3 — závěrečná dávka věcné kontroly zdrojů: 40338–40340
+
+**Dávka:** 3 PSČ načtena a kontrolována společně; 16/16 faktů ověřeno. E3 tímto uzavřena pro celý rozsah 24/24 PSČ.
+
+### 40338 — Telnice / Varvažov — PASS
+- 7/7 faktů ověřeno proti obecním, městským, památkovým a regionálním zdrojům. Telnice a Varvažov: historie těžby a rod Ledebourů, porcelánka, kostel sv. Josefa, observatoř a vývoj sídel potvrzeny obecními a odbornými zdroji.
+- Bitva u Varvažova 16.–17. 9. 1813 je samostatnou událostí, nikoli součástí bitvy u Chlumce/Přestanova 29.–30. 8. 1813. Oficiální zdroje Ústí a Chlumce potvrzují odlišné časové i místní vymezení.
+- **Oprava fact_004:** původní text nesprávně uváděl, že pruský pomník z roku 1817 i rakouský pomník z roku 1825 připomínají tutéž bitvu u Chlumce. Text a všech šest překladů byly opraveny: pruský pomník připomíná srpnovou bitvu u Chlumce, rakouský pomník samostatné střetnutí u Varvažova 17. 9. 1813.
+- Fact_007 popis bitvy u Varvažova a rakouského pomníku odpovídá oficiálnímu historickému vymezení. Zdroje: https://www.telnice.cz/obec/historie/ ; https://www.usti.cz/dejiny/obce/ul-9-1.htm ; https://www.mesto-chlumec.cz/o-chlumci/mesto-tri-bitev/
+
+### 40339 — Chlumec / Stradov / Žandov — PASS
+- 5/5 faktů ověřeno. Oficiální město Chlumec potvrzuje bitvu 18. 2. 1126 (smrt Oty II. a zajetí Lothara III.), husitskou bitvu 16. 6. 1426 na návrší Na Běhání a hlavní střetnutí 29.–30. 8. 1813.
+- Jubilejní památník na Horce: NPÚ a město potvrzují rok 1913, architekta Julia Schmiedla/Schmiedela, sochaře Johanna Adolfa Mayerla a fresky Karla Krattnera. Kostel sv. Havla: městský zdroj potvrzuje stavbu 1847–1852, varhany bratří Fellerů z roku 1823 a náhrobky Kölblů z let 1606–1619.
+- Zdroje: https://www.mesto-chlumec.cz/o-chlumci/mesto-tri-bitev/ ; https://www.mesto-chlumec.cz/o-chlumci/historie-a-pamatky/pamatky/ ; https://pamatkovykatalog.cz/jubilejni-pamatnik-bitvy-r-1813-12137097
+
+### 40340 — Božtěšice / Skorotice / Strážky / Habrovice — PASS WITH NOTE
+- 4/4 faktů ověřeno. Město Ústí potvrzuje, že v noci 28. 9. 1756 přespal v Božtěšicích pruský král Fridrich Veliký. Územní studie města potvrzuje ve Strážkách požár roku 1836, po němž zůstalo pět domů, kapli sv. Floriána z roku 1846 a opravu v roce 2005.
+- Skorotice: prameny se rozcházejí v přesném datování dnešního kostela sv. Václava. Městský turistický přehled a databáze Cimiterium uvádějí 1748–1755; archivní inventář farnosti uvádí nový kostel v roce 1763; místní kronikářský výzkum uvádí položení základního kamene 1749 a dokončení 1754. Český master i překlady proto používají bezpečné „v polovině 18. století“, bez falešné přesnosti.
+- Habrovice: odborný přehled Hrady.cz uvádí, že se ves v 16. století dostala ke Kelblům z Geisingu a Bernard Kelbl si pravděpodobně po roce 1561 nechal postavit sídlo; připouští možnost staršího původu stavby. Master i překlady byly zpřesněny tak, aby netvrdily neprokázané přesné datum stavby.
+- Zdroje: https://www.usti.cz/dejiny/obce/ul-9-1.htm ; https://www.usti.cz/dejiny/obce/ul-9-11.htm ; https://archiv.usti.cz/files/fondy-pomucky/elektronicke-archivni-pomucky/cirkevni-fondy/cf_fara-skorotice.pdf ; https://www.skoroticejinak.cz/kronika-obce-skorotice/ ; https://mapy.usti.cz/uzemniplany/UP/UZEMNI_STUDIE/UstinadLabem/Strazky/US_Strazky_Z2-11_TEXT.pdf ; https://www.hrady.cz/tvrz-habrovice
+
+### Read-back závěrečné dávky
+- 3/3 PSČ, 16/16 faktů; 0 krátkých master textů; 0 faktů bez zdrojů.
+- 0 chybějících faktových zdrojů v root sources; 0 duplicitních root URL; 0 duplicitních faktových URL.
+- 7/7 jazykových řad má správný počet faktů; české master texty odpovídají translations.cs.
+- 0 null poloh; 0 chybějících root zdrojů pro location.source; všechny použité location.type a accuracy jsou povolené podle schema.json.
+- 40338/fact_004: český master a všech šest překladů opraveny a synchronizovány.
+- 40340/fact_002 a fact_004: český master a všech šest překladů upraveny kvůli zdrojovým nuancím a ověřeny.
+- Všechny tři záznamy zůstávají `status=validated`, `data_version=1`.
+
+## 58. Závěrečný souhrnný read-back a technické opravy celého rozsahu
+
+Při agregované kontrole všech 24 PSČ byla zjištěna a opravena další vrstva nesouladů, která nebyla viditelná při jednotlivých dávkách:
+
+- 7 českých překladů mělo starší text než odpovídající master: 40001/fact_008, 40003/fact_001 a fact_005, 40004/fact_003, 40010/fact_002 a fact_003, 40302/fact_002. Všech 7 položek bylo synchronizováno přímo z master textů a cíleně ověřeno.
+- Bylo odstraněno 6 duplicitních root source entries napříč 40002, 40302 a 40313; po dalších doplněních byl dedupe znovu proveden také pro 40334.
+- Doplněny chybějící root source metadata pro faktové zdroje v 40313 a 40334.
+- U čtyř lokalit byly doplněny chybějící vazby location.source do faktových i root zdrojů: 40001/fact_002 (Spolchemie), 40001/fact_005 (Městské lázně), 40002/fact_003 (Královské pole) a 40010/fact_004 (zaniklý kostel sv. Vavřince).
+- 40302/fact_006 — Rytina soutěska: původní null location nahrazena obhajitelným reprezentativním bodem soutěsky 50.5988694, 14.0826508; accuracy `area_representative`, typ `natural_feature`, zdroj GPS: https://itras.cz/souteska-rytina/. Souřadnice reprezentují dlouhé údolí, nejsou vydávány za přesný bod celého přírodního útvaru.
+
+### Finální agregovaná kontrola Supabase — PASS
+Rozsah obsahuje 24/24 PSČ a 127 faktů. Následující kontroly v agregaci celého bloku vrátily nulu:
+
+- české master texty kratší než 350 znaků;
+- fakta bez vlastního zdroje;
+- faktové URL chybějící v root sources;
+- duplicitní root URL a duplicitní faktové URL;
+- rozdíly počtu faktů mezi sedmi jazykovými řadami;
+- nesynchronizované české překlady vůči master textům;
+- prázdné překlady a rozdíly ID mezi jazykovými řadami;
+- null locations a neúplné location objekty;
+- location.source URL chybějící v root sources;
+- nepovolené category, priority, location.type a location.accuracy podle schema.json.
+
+Všech 24 záznamů zůstává `status=validated`, `data_version=1`. Sekvence a skupiny zůstávají 24/24 bez rozdílu. Nebyla provedena publikace, záloha, read-only lock ani Neon import.
+
+**Konečný stav:** E2 překlady 24/24 PASS; E3 věcná kontrola zdrojů 24/24 PASS (u 40337 a 40340 evidovány výše popsané nuance); souhrnný technický read-back 24/24 PASS. Auditní status zůstává **IN_PROGRESS / REVIEW REQUIRED** pouze kvůli samostatným poznámkám k ověření přístupových bodů pošty/výdejních míst uvedeným v záhlaví, nikoli kvůli obsahu faktů nebo zdrojovým vazbám. Publikaci ani zálohu nespouštět bez výslovného pokynu.
