@@ -171,7 +171,7 @@ Tím je geografická výjimka G uzavřena. Neprováděla se žádná změna již
 
 ### Read-back a rozsah
 
-- Změněné překladové položky: 22 jazykových textových polí v 8 faktových řadách.
+- Změněné překladové položky: 22 překladových polí v 8 faktových řadách.
 - Cílený read-back po opravách potvrzen pro 40002, 40322, 40332, 40336, 40338, 40339, 40340 a 40323.
 - Všech 24 PSČ bylo zahrnuto do prvního průchodu; úplná věta-po-větě kontrola každého faktu a všech šesti překladů ještě není uzavřena.
 - Screening poměru délky českého textu a překladů nenašel chybějící ani extrémně krátké překladové položky; pod hranicí 62 % českého počtu slov nebyl žádný text. Pod hranicí 78 % se objevily pouze faktové řady 40338/fact_002 a 40338/fact_006; první zachovává hlavní fakta, druhá byla opravena výše.
