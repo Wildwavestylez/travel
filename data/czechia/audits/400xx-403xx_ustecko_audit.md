@@ -1116,4 +1116,44 @@ Tento blok je následná kontrola již dříve auditovaných záznamů; nemění
 - Read-back PASS: 40332 má 7 faktů a 7 položek v každé jazykové řadě CS/DE/EN/ES/FR/IT/NL; nový český master má 821 znaků a přesně odpovídá translations.cs; fact_007 má platné ID, kategorii, map_category, location.type=museum a accuracy=exact.
 - Odstraněn nesouvisející odkaz na poštu 40332 z obsahových zdrojů fact_005; zůstal pouze jako root zdroj pro orientační polohu historického jádra.
 - Správní údaje ponechány: city Povrly, district null, county Ústí nad Labem, state Ústecký kraj. Adresní rozsah 40332 zahrnuje Povrly, Roztoky a Neštědice; všechna tři sídla jsou v záznamu tematicky pokryta. Přesný vstupní bod pošty nebyl samostatně ověřen a nebyl měněn.
-- Stav záznamu zůstává status=validated, data_version=1. Celkový rozsah nyní 24 PSČ / 123 faktů. E3 uzavřena pro 17/24 PSČ. Další PSČ: **40334**. Bez publikace, zálohy, read-only locku a Neon importu.
+- Stav záznamu zůstává status=validated, data_version=1. Celkový rozsah nyní 24 PSČ / 123 faktů. E3 uzavřena pro 17/24 PSČ. Další PSČ: **40338**. Bez publikace, zálohy, read-only locku a Neon importu.
+
+
+## 44. E3 — věcná kontrola zdrojů: 40334–40337
+
+**Dávka:** 4 PSČ načtena jedním cíleným databázovým dotazem; faktové texty, přiřazené zdroje a root zdroje vyhodnoceny společně. Kontrola uzavřena pro všechna čtyři PSČ.
+
+### 40334 — Velké Chvojno — PASS
+- 4/4 faktů ověřeny proti obecnímu historickému přehledu a Programu rozvoje obce. Obecní zdroj přímo potvrzuje vznik vsi ve 13. století, zmínku 1352, Kölbly, tvrz z roku 1591, školu 1717, kostel sv. Martina (1713, Petr Versa, zboření 1977), kapli sv. Antonína (1767, zboření 1973–1974) a požár 31. 8. 1842 s výjimkou čp. 6, 7 a 8 a ztrátou 34 stavení.
+- Poštovní URL byla odstraněna z faktových zdrojů fact_001, fact_003 a fact_004, protože dokládá poštovní provoz/adresu, nikoli historická tvrzení. Zůstává pouze v root sources pro poštovní a geografickou evidenci.
+- Hlavní zdroje: https://www.obecvelkechvojno.cz/o-obci/informace-o-obci/historie/ ; https://www.obecvelkechvojno.cz/e_download.php?file=data%2Feditor%2F326cs_1.pdf&original=Pl%C3%A1n+rozvoje+obce+2024_2030.pdf
+
+### 40335 — Libouchec — PASS
+- 5/5 faktů ověřeno. Oficiální obecní historie potvrzuje Solnou stezku, celnici, poštovní úřad a finanční stráž od roku 1856, průmyslové obory a výrobce včetně sametu Botschen (1870), strojírny Pehr (cca 1880) a pohonu mlýnským kolem ještě v roce 1945; obecní zdroj uvádí také stavbu místní dráhy v letech 1871–1872.
+- Oficiální web zámku a jeho historicko-architektonický přehled potvrzují založení nového panského dvora a renesanční tvrze Günterem z Bünau po dělení majetku roku 1579, saskou renesanci, krátké rezidenční využití a pozdější hospodářské využití. Definitivní podoba dvora je doložena nejspíše až rokem 1611; záznam používá opatrné datování.
+- Kostel sv. Tří králů a varhany Fellerů jsou doloženy obecním zdrojem, Nocí kostelů a odbornými/archivními záznamy. Kozí dráha je doložena obecními materiály, KŽC a Českými drahami.
+- Poštovní URL odstraněna z faktových zdrojů fact_004; zůstává v root sources pouze pro poštovní evidenci.
+- Hlavní zdroje: https://www.libouchec.cz/obec/o-obci/historie/ ; https://www.zameklibouchec.cz/historie-panskych-sidel-v-obci-libouchec/ ; https://www.zameklibouchec.cz/architektonicky-vyvoj-panskeho-dvora-nove-tvrze-zamku-v-libouchci/
+
+### 40336 — Tisá — PASS
+- 5/5 faktů ověřeno proti obecním, odborným a regionálním zdrojům. Tiské stěny: turistické a horolezecké využití, první doložené výstupy 1907 a filmové využití doloženy obecními/turistickými a regionálními zdroji. Knoflíkářská tradice: 800 pracovníků koncem 19. století doloženo TYSSA; počátky výroby, 1783 první továrna, rozvoj provozů a ukončení výroby 2001 doloženy historickým průvodcem obce a dalšími zdroji. Kostel sv. Anny je doložen Nocí kostelů, NPÚ a archivem.
+- **Oprava věcné chronologie fact_005:** původní formulace spojovala nepřesně období 1554–1557 a „polovinu 17. století“. Obecní historický průvodce potvrzuje, že část panství se Schönsteinem připadla Güntherovi z Bünau roku 1554; tvrz a dvůr byly vybudovány v jeho éře. Roku 1631 schönsteinské objekty zničil císařský oddíl Chorvatů a při následném švédském vpádu byly vypáleny obě vsi. Text byl opraven, český master má 799 znaků a všech šest překladů DE/EN/ES/FR/IT/NL bylo synchronizováno. Do fact_005 a root sources byl doplněn přímý oficiální zdroj obce: https://www.tisa.cz/assets/File.ashx?id_dokumenty=108088&id_org=16711
+- Poštovní URL odstraněna z faktových zdrojů fact_002; zůstává v root sources pouze pro poštovní evidenci.
+- Hlavní zdroje: https://www.tisa.cz/assets/File.ashx?id_dokumenty=108088&id_org=16711 ; https://tyssa.cz/nas-pribeh/ ; https://www.usti.cz/cz/volny-cas/turistum/tipy-vylet/pesi-vylety/tiske-steny.html
+
+### 40337 — Petrovice / Krásný Les — PASS WITH NOTE
+- 5/5 faktů ověřeno. Sammellager Schönwald: lexikon Terezínské iniciativy potvrzuje existenci tábora 1941–1945, přibližně 103 osob a 55 úmrtí v terezínském ghettu; další zdroje potvrzují nucené soustředění a poválečné demolice. Povodeň 8.–9. 7. 1927: SOVA Krásný Les výslovně potvrzuje Rybný potok, 32 domů, dvě oběti, více než dvě desítky hospodářských zvířat, 209 mm srážek a škodu 10 milionů korun. Kostel sv. Mikuláše v Petrovicích: archivní pomůcka farnosti potvrzuje první písemnou zmínku 1382 a požár 1639; další odborný zdroj potvrzuje novostavbu 1793, poškození střechy 1988 a prosklené zastřešení 2015. Kostel Nanebevzetí Panny Marie a dějiny Krásného Lesa potvrzují NPÚ, odborná studie a místní historické zdroje.
+- Z faktových zdrojů fact_003 byl odstraněn chybný odkaz na historii obce Povrly, který se netýká kostela v Petrovicích. Zůstaly relevantní archivní, památkové a regionální zdroje; root source byl odstraněn, protože nebyl použit jinde.
+- Poznámka: oficiální stránka EDPP pro historické povodně zmiňuje 209 mm srážek na toku Řasnice, zatímco místní historický zdroj SOVA výslovně popisuje povodeň v Krásném Lese na Ryb­ném potoce. Evidenční list EDPP potvrzuje samostatný profil Rybný potok v Krásném Lese. Pro tvrzení o průběhu povodně je proto jako hlavní podklad použit místní historický zdroj SOVA; rozdíl v názvu toku na obecné stránce EDPP je zaznamenán, nikoli přenesen do faktového textu.
+- Hlavní zdroje: https://ghetto-terezin.de/lexikon/schoenwald-sammellager ; https://www.sovaobnova.cz/index.php?id=178&type=Post ; https://archiv.usti.cz/files/fondy-pomucky/elektronicke-archivni-pomucky/cirkevni-fondy/cf_fara-petrovice.pdf ; https://pamatkovykatalog.cz/kostel-sv-mikulase-3070289
+
+### Souhrnný read-back dávky
+- 4/4 PSČ, 19/19 faktů; žádný český master kratší než 350 znaků.
+- 0 faktů bez zdrojů; 0 faktových URL chybějících v root sources; 0 duplicitních root URL.
+- 7/7 jazykových řad má správný počet faktů u všech čtyř PSČ; 0 rozdílů počtu mezi jazyky.
+- 0 zbývajících poštovních URL ve faktových zdrojích; poštovní zdroje zůstávají na root úrovni.
+- 40336/fact_005: český master a překlady cs/de/en/es/fr/it/nl načteny zpět a ověřeny po opravě.
+- 40337/fact_003: chybný zdroj Povrly odstraněn z faktu i root sources; read-back potvrzen.
+- Záznamy zůstávají `status=validated`, `data_version=1`. Bez publikace, zálohy, read-only locku a Neon importu.
+
+**Aktuální postup:** E3 věcná kontrola zdrojů uzavřena pro 21/24 PSČ. Další dávka: **40338–40340** (3 PSČ; konec inventáře). Poté zbývají pouze závěrečné kontroly celého bloku.
