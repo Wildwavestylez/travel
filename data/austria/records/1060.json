@@ -1,4 +1,520 @@
 {
   "postcode": "1060",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Mariahilf",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Haus des Meeres",
+  "representative_point": {
+    "lat": 48.19758,
+    "lon": 16.35296
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Theater an der Wien: divadlo otevřené roku 1801, spojené s Beethovenem",
+      "text": "Emanuel Schikaneder otevřel Theater an der Wien 13. června 1801 jako velké předměstské divadlo s kapacitou téměř 2 000 diváků. Roku 1803 zde Ludwig van Beethoven uvedl oratorium Kristus na hoře Olivetské, Druhou symfonii a Klavírní koncert c moll; v roce 1805 tu zazněla také první verze jeho opery Fidelio. Divadlo se stalo důležitým místem vídeňského hudebního života na přelomu klasicismu a romantismu.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "map_category": "cultural_site",
+      "location": {
+        "name": "Theater an der Wien",
+        "address": "Linke Wienzeile 6, 1060 Wien, Austria",
+        "lat": 48.19949,
+        "lon": 16.36432,
+        "type": "theatre",
+        "accuracy": "exact",
+        "source": "https://www.theater-wien.at/de/impressum"
+      },
+      "sources": [
+        "https://www.theater-wien.at/de/ueber-uns/geschichte",
+        "https://www.theater-wien.at/de/impressum"
+      ]
+    },
+    {
+      "id": "fact_002",
+      "title": "Haydnhaus: poslední domov skladatele Josepha Haydna",
+      "text": "Joseph Haydn si po úspěšných koncertních cestách do Anglie pořídil dům v tehdejším předměstí Gumpendorf a po přestavbě se do něj nastěhoval roku 1797. Žil zde až do smrti 31. května 1809. V domě vznikala mimo jiné oratoria Stvoření a Roční doby; dnes je Haydnhaus součástí Wien Museum a připomíná poslední životní období skladatele i kulturní prostředí tehdejšího Gumpendorfu.",
+      "category": "people",
+      "priority": "A",
+      "map_category": "museum",
+      "location": {
+        "name": "Haydnhaus",
+        "address": "Haydngasse 19, 1060 Wien, Austria",
+        "lat": 48.19426,
+        "lon": 16.345,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://www.wienmuseum.at/haydnhaus"
+      },
+      "sources": [
+        "https://www.wienmuseum.at/haydnhaus",
+        "https://www.wienmuseum.at/haydnhaus_presse"
+      ]
+    },
+    {
+      "id": "fact_003",
+      "title": "Haus des Meeres: akvárium v bývalé nacistické protiletadlové věži",
+      "text": "Haus des Meeres sídlí v bývalé protiletadlové a pozorovací věži (Flakturm), kterou nacistický režim nechal v Esterházyparku postavit od října 1943 do července 1944; na stavbě pracovali také nuceně nasazení dělníci z okolních zemí. První rakouské mořské akvárium se v části věže otevřelo 7. června 1958. Dnešní zoologická instituce tak využívá válečnou stavbu k opačnému účelu: vzdělávání o zvířatech a ochraně přírody. V budově je také malé muzeum věnované původní funkci věže.",
+      "category": "history",
+      "priority": "A",
+      "map_category": "museum",
+      "location": {
+        "name": "Haus des Meeres – bývalá Flakturm v Esterházyparku",
+        "address": "Fritz-Grünbaum-Platz 1, 1060 Wien, Austria",
+        "lat": 48.19758,
+        "lon": 16.35296,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://www.haus-des-meeres.at/zoo/lageplan-und-anfahrt"
+      },
+      "sources": [
+        "https://www.haus-des-meeres.at/en/history/493",
+        "https://www.haus-des-meeres.at/geschichte/573",
+        "https://www.haus-des-meeres.at/zoo/lageplan-und-anfahrt"
+      ]
+    },
+    {
+      "id": "fact_004",
+      "title": "Naschmarkt: vídeňský trh s kořeny v 18. století",
+      "text": "Naschmarkt existuje od roku 1774, původně však ležel v prostoru dnešní Wiedner Hauptstraße. Jeho rané označení Aschenmarkt souviselo s někdejším místem ukládání popela a odpadu; název Naschmarkt se začal prosazovat na počátku 19. století. Při regulaci a zakrývání řeky Wien byl trh přesunut na dnešní místo a v roce 1916 zde zahájil provoz v podobě plánované podle urbanistického konceptu Otto Wagnera. Tržní pavilony a stánky z počátku 20. století dodnes tvoří charakteristický celek na hranici obvodů Wieden a Mariahilf.",
+      "category": "history",
+      "priority": "A",
+      "map_category": "local_culture",
+      "location": {
+        "name": "Naschmarkt – část v Mariahilfu",
+        "address": "Naschmarkt, 1060 Wien, Austria",
+        "lat": 48.19835,
+        "lon": 16.36258,
+        "type": "market",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/W29320733"
+      },
+      "sources": [
+        "https://www.wien.gv.at/freizeit/naschmarkt",
+        "https://presse.wien.gv.at/presse/2016/08/25/100-jahre-naschmarkt-grosses-fest-am-2-und-3-september",
+        "https://www.wien.gv.at/freizeit/maerkte-historisches"
+      ]
+    },
+    {
+      "id": "fact_005",
+      "title": "Majolikahaus: květinová fasáda Otto Wagnera ve stylu vídeňské secese",
+      "text": "Obytný a obchodní dům na adrese Linke Wienzeile 40 navrhl Otto Wagner v letech 1898–1899. Jeho fasádu pokrývají barevné keramické obklady s rostlinnými motivy, podle nichž získal název Majolikahaus. Budova patří k nejznámějším příkladům vídeňské secese a ukazuje, jak Wagner spojil moderní městské bydlení s dekorativním uměním. Je součástí souboru domů na Wienzeile, které proměnily nábřeží regulované řeky Wien v reprezentativní městskou třídu.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "architecture",
+      "location": {
+        "name": "Majolikahaus",
+        "address": "Linke Wienzeile 40, 1060 Wien, Austria",
+        "lat": 48.19749,
+        "lon": 16.35919,
+        "type": "building",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W93656069"
+      },
+      "sources": [
+        "https://www.wien.info/de/wienzeilen-haeuser-von-otto-wagner-126412",
+        "https://www.wien.info/de/kunst-kultur/jugendstil/architektur-jugendstil-339264",
+        "https://mapcarta.com/W93656069"
+      ]
+    },
+    {
+      "id": "fact_006",
+      "title": "Fillgraderstiege: secesní schodiště překonávající výškový rozdíl čtvrti",
+      "text": "Fillgraderstiege vznikla v letech 1905–1907 podle návrhu architekta Maxe Hegeleho. Kamenné schodiště s kovovými prvky v secesním stylu překonává prudký terénní rozdíl mezi Mariahilfer Straße a Linke Wienzeile a propojuje Fillgradergasse s Theobaldgasse. Její konstrukce i dekorativní detaily ukazují, jak se ve Vídni na přelomu století proměňovala i běžná městská infrastruktura v architektonicky promyšlené veřejné dílo. Fillgraderstiege je vedena v oficiálním seznamu památek jako chráněný objekt.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "map_category": "architecture",
+      "location": {
+        "name": "Fillgraderstiege",
+        "address": "Fillgradergasse 10, 1060 Wien, Austria",
+        "lat": 48.20007,
+        "lon": 16.35927,
+        "type": "architectural_ensemble",
+        "accuracy": "exact",
+        "source": "https://www.bda.gv.at/dam/jcr%3A1dc39c5b-7101-4cd7-b589-a6329b067d9f/Verordnung_Wien_6_Mariahilf_Berichtigung.pdf"
+      },
+      "sources": [
+        "https://presse.wien.gv.at/presse/2004/08/30/die-schoensten-stiegen-von-wien-und-europa",
+        "https://www.bda.gv.at/dam/jcr%3A1dc39c5b-7101-4cd7-b589-a6329b067d9f/Verordnung_Wien_6_Mariahilf_Berichtigung.pdf"
+      ]
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon führt 1060 als Wiener PLZ; die offizielle Postfilialen-Liste nennt die Filiale 1060 an der Gumpendorfer Straße 83–85. Das Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis der Statistik Austria ordnet Straßen und Adressen im Bezirk Mariahilf der PLZ 1060 zu. Das BEV-Adressregister war am 29.11.2026 wegen einer Service-Störung nicht erreichbar; deshalb wird keine PLZ-Polygonabgrenzung behauptet.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post AG",
+    "postcode_source_dataset": "Österreichische Post Postlexikon – PLZ-Verzeichnis; offizielle Postfilialen-Liste; Statistik Austria Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis",
+    "postcode_source_release": "Postfilialen mit Post-Webdruck, Stand 2022; Statistik Austria Verzeichnis 2026; Postlexikon online geprüft 29.11.2026",
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Offizielle Österreichische-Post-Liste nennt die Filiale 1060, Gumpendorfer Straße 83–85, 1060 Wien. Statistik Austria führt Straßen im Bezirk Mariahilf mit PLZ 1060; das BEV-Adressregister war während der Prüfung nicht verfügbar.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria, Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis 2026 sowie Politische Bezirke 2026; BEV Adressregister als zuständige Adressevidenz (Service am 29.11.2026 nicht verfügbar); Stadt Wien für den Gemeindebezirk Mariahilf."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Postlexikon",
+      "url": "https://www.post.at/g/c/postlexikon",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis (2026)",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_9.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Politische Bezirke, Gebietsstand 2026",
+      "url": "https://www.statistik.at/verzeichnis/reglisten/polbezirke.pdf",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 6. Bezirk Mariahilf",
+      "url": "https://www.wien.gv.at/mariahilf/",
+      "type": "official"
+    },
+    {
+      "title": "Theater an der Wien – Geschichte",
+      "url": "https://www.theater-wien.at/de/ueber-uns/geschichte",
+      "type": "primary"
+    },
+    {
+      "title": "Theater an der Wien – Impressum und Adresse",
+      "url": "https://www.theater-wien.at/de/impressum",
+      "type": "official"
+    },
+    {
+      "title": "Wien Museum – Haydnhaus",
+      "url": "https://www.wienmuseum.at/haydnhaus",
+      "type": "museum"
+    },
+    {
+      "title": "Wien Museum – Haydnhaus Presseinformationen",
+      "url": "https://www.wienmuseum.at/haydnhaus_presse",
+      "type": "museum"
+    },
+    {
+      "title": "Haus des Meeres – Geschichte des Flakturms und Aquariums",
+      "url": "https://www.haus-des-meeres.at/en/history/493",
+      "type": "primary"
+    },
+    {
+      "title": "Haus des Meeres – Flakturm-Museum",
+      "url": "https://www.haus-des-meeres.at/geschichte/573",
+      "type": "primary"
+    },
+    {
+      "title": "Haus des Meeres – Adresse und Anfahrt",
+      "url": "https://www.haus-des-meeres.at/zoo/lageplan-und-anfahrt",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Naschmarkt",
+      "url": "https://www.wien.gv.at/freizeit/naschmarkt",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 100 Jahre Naschmarkt",
+      "url": "https://presse.wien.gv.at/presse/2016/08/25/100-jahre-naschmarkt-grosses-fest-am-2-und-3-september",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Geschichte der Wiener Märkte",
+      "url": "https://www.wien.gv.at/freizeit/maerkte-historisches",
+      "type": "official"
+    },
+    {
+      "title": "WienTourismus – Otto Wagners Wienzeilen-Häuser",
+      "url": "https://www.wien.info/de/wienzeilen-haeuser-von-otto-wagner-126412",
+      "type": "official"
+    },
+    {
+      "title": "WienTourismus – Jugendstilarchitektur",
+      "url": "https://www.wien.info/de/kunst-kultur/jugendstil/architektur-jugendstil-339264",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Majolikahaus",
+      "url": "https://mapcarta.com/W93656069",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Fillgraderstiege, Geschichte",
+      "url": "https://presse.wien.gv.at/presse/2004/08/30/die-schoensten-stiegen-von-wien-und-europa",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Verordnung Wien 6 / Mariahilf",
+      "url": "https://www.bda.gv.at/dam/jcr%3A1dc39c5b-7101-4cd7-b589-a6329b067d9f/Verordnung_Wien_6_Mariahilf_Berichtigung.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Naschmarkt",
+      "url": "https://mapcarta.com/W29320733",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Haus des Meeres",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Theater an der Wien: divadlo otevřené roku 1801, spojené s Beethovenem",
+          "text": "Emanuel Schikaneder otevřel Theater an der Wien 13. června 1801 jako velké předměstské divadlo s kapacitou téměř 2 000 diváků. Roku 1803 zde Ludwig van Beethoven uvedl oratorium Kristus na hoře Olivetské, Druhou symfonii a Klavírní koncert c moll; v roce 1805 tu zazněla také první verze jeho opery Fidelio. Divadlo se stalo důležitým místem vídeňského hudebního života na přelomu klasicismu a romantismu."
+        },
+        {
+          "id": "fact_002",
+          "title": "Haydnhaus: poslední domov skladatele Josepha Haydna",
+          "text": "Joseph Haydn si po úspěšných koncertních cestách do Anglie pořídil dům v tehdejším předměstí Gumpendorf a po přestavbě se do něj nastěhoval roku 1797. Žil zde až do smrti 31. května 1809. V domě vznikala mimo jiné oratoria Stvoření a Roční doby; dnes je Haydnhaus součástí Wien Museum a připomíná poslední životní období skladatele i kulturní prostředí tehdejšího Gumpendorfu."
+        },
+        {
+          "id": "fact_003",
+          "title": "Haus des Meeres: akvárium v bývalé nacistické protiletadlové věži",
+          "text": "Haus des Meeres sídlí v bývalé protiletadlové a pozorovací věži (Flakturm), kterou nacistický režim nechal v Esterházyparku postavit od října 1943 do července 1944; na stavbě pracovali také nuceně nasazení dělníci z okolních zemí. První rakouské mořské akvárium se v části věže otevřelo 7. června 1958. Dnešní zoologická instituce tak využívá válečnou stavbu k opačnému účelu: vzdělávání o zvířatech a ochraně přírody. V budově je také malé muzeum věnované původní funkci věže."
+        },
+        {
+          "id": "fact_004",
+          "title": "Naschmarkt: vídeňský trh s kořeny v 18. století",
+          "text": "Naschmarkt existuje od roku 1774, původně však ležel v prostoru dnešní Wiedner Hauptstraße. Jeho rané označení Aschenmarkt souviselo s někdejším místem ukládání popela a odpadu; název Naschmarkt se začal prosazovat na počátku 19. století. Při regulaci a zakrývání řeky Wien byl trh přesunut na dnešní místo a v roce 1916 zde zahájil provoz v podobě plánované podle urbanistického konceptu Otto Wagnera. Tržní pavilony a stánky z počátku 20. století dodnes tvoří charakteristický celek na hranici obvodů Wieden a Mariahilf."
+        },
+        {
+          "id": "fact_005",
+          "title": "Majolikahaus: květinová fasáda Otto Wagnera ve stylu vídeňské secese",
+          "text": "Obytný a obchodní dům na adrese Linke Wienzeile 40 navrhl Otto Wagner v letech 1898–1899. Jeho fasádu pokrývají barevné keramické obklady s rostlinnými motivy, podle nichž získal název Majolikahaus. Budova patří k nejznámějším příkladům vídeňské secese a ukazuje, jak Wagner spojil moderní městské bydlení s dekorativním uměním. Je součástí souboru domů na Wienzeile, které proměnily nábřeží regulované řeky Wien v reprezentativní městskou třídu."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fillgraderstiege: secesní schodiště překonávající výškový rozdíl čtvrti",
+          "text": "Fillgraderstiege vznikla v letech 1905–1907 podle návrhu architekta Maxe Hegeleho. Kamenné schodiště s kovovými prvky v secesním stylu překonává prudký terénní rozdíl mezi Mariahilfer Straße a Linke Wienzeile a propojuje Fillgradergasse s Theobaldgasse. Její konstrukce i dekorativní detaily ukazují, jak se ve Vídni na přelomu století proměňovala i běžná městská infrastruktura v architektonicky promyšlené veřejné dílo. Fillgraderstiege je vedena v oficiálním seznamu památek jako chráněný objekt."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Haus des Meeres",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Theater an der Wien: 1801 eröffnetes Theater und Ort von Beethovens Musik",
+          "text": "Emanuel Schikaneder eröffnete das Theater an der Wien am 13. Juni 1801 als großes Vorstadttheater mit fast 2.000 Plätzen. 1803 erklangen hier Beethovens Oratorium Christus am Ölberge, die Zweite Symphonie und das Klavierkonzert in c-Moll; 1805 wurde auch die erste Fassung seiner Oper Fidelio aufgeführt. Das Theater wurde zu einem wichtigen Ort des Wiener Musiklebens am Übergang von Klassik und Romantik."
+        },
+        {
+          "id": "fact_002",
+          "title": "Haydnhaus: das letzte Wohnhaus von Joseph Haydn",
+          "text": "Nach erfolgreichen Konzertreisen nach England erwarb Joseph Haydn ein Haus im damaligen Vorort Gumpendorf und zog nach dem Umbau 1797 ein. Hier lebte er bis zu seinem Tod am 31. Mai 1809; unter anderem entstanden hier die Oratorien Die Schöpfung und Die Jahreszeiten. Heute ist das Haydnhaus ein Standort des Wien Museums und erinnert an die letzten Lebensjahre des Komponisten."
+        },
+        {
+          "id": "fact_003",
+          "title": "Haus des Meeres: ein Aquarium in einem ehemaligen NS-Flakturm",
+          "text": "Das Haus des Meeres befindet sich in einem ehemaligen Flak- und Leitturm, den das NS-Regime von Oktober 1943 bis Juli 1944 im Esterházypark errichten ließ; daran waren auch Zwangsarbeiter aus Nachbarländern beteiligt. Österreichs erstes Meerwasseraquarium wurde am 7. Juni 1958 in einem Teil des Turms eröffnet. Heute dient der Kriegsbau der zoologischen Bildung und dem Naturschutz; ein kleines Museum dokumentiert seine ursprüngliche Funktion."
+        },
+        {
+          "id": "fact_004",
+          "title": "Naschmarkt: ein Wiener Markt mit Wurzeln im 18. Jahrhundert",
+          "text": "Den Naschmarkt gibt es seit 1774, ursprünglich lag er im Bereich der heutigen Wiedner Hauptstraße. Der frühe Name Aschenmarkt bezog sich auf einen Ablagerungsplatz für Asche und Abfälle; Naschmarkt setzte sich im frühen 19. Jahrhundert durch. Im Zuge der Regulierung des Wienflusses wurde der Markt verlegt und 1916 am heutigen Standort nach einem Konzept Otto Wagners eröffnet. Die historischen Marktstände prägen bis heute das Gebiet zwischen Wieden und Mariahilf."
+        },
+        {
+          "id": "fact_005",
+          "title": "Majolikahaus: Otto Wagners florale Jugendstilfassade",
+          "text": "Das Wohn- und Geschäftshaus Linke Wienzeile 40 wurde 1898–1899 nach Plänen von Otto Wagner errichtet. Seine Fassade ist mit farbigen Keramikfliesen und Pflanzenmotiven bedeckt, von denen sich der Name Majolikahaus ableitet. Das Gebäude zählt zu den bekanntesten Beispielen des Wiener Jugendstils und verbindet modernes Wohnen mit dekorativer Kunst."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fillgraderstiege: eine Jugendstiltreppe am steilen Hang",
+          "text": "Die Fillgraderstiege wurde 1905–1907 nach einem Entwurf des Architekten Max Hegele errichtet. Die Steintreppe mit Jugendstil-Metallelementen überwindet den Höhenunterschied zwischen Mariahilfer Straße und Linker Wienzeile und verbindet Fillgradergasse mit Theobaldgasse. Sie zeigt, wie um 1900 auch städtische Infrastruktur zu einem gestalteten öffentlichen Bauwerk werden konnte; sie ist als Denkmal geschützt."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "House of the Sea",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Theater an der Wien: a theatre opened in 1801 and linked to Beethoven",
+          "text": "Emanuel Schikaneder opened the Theater an der Wien on 13 June 1801 as a large suburban theatre with almost 2,000 seats. In 1803 it presented Beethoven’s oratorio Christ on the Mount of Olives, his Second Symphony and his Piano Concerto in C minor; in 1805 the first version of Fidelio was performed there. The theatre became an important venue in Vienna’s musical life during the transition from Classicism to Romanticism."
+        },
+        {
+          "id": "fact_002",
+          "title": "Haydnhaus: the final home of composer Joseph Haydn",
+          "text": "After successful concert tours in England, Joseph Haydn acquired a house in the then-suburb of Gumpendorf and moved in after alterations in 1797. He lived there until his death on 31 May 1809; works created there included the oratorios The Creation and The Seasons. Today the Haydnhaus is a Wien Museum site recalling the composer’s final years."
+        },
+        {
+          "id": "fact_003",
+          "title": "Haus des Meeres: an aquarium inside a former Nazi anti-aircraft tower",
+          "text": "Haus des Meeres occupies a former anti-aircraft and observation tower built by the Nazi regime in Esterházypark from October 1943 to July 1944, using forced labourers from neighbouring countries. Austria’s first saltwater aquarium opened in part of the tower on 7 June 1958. Today the wartime structure is used for zoological education and nature conservation, and a small museum documents its original function."
+        },
+        {
+          "id": "fact_004",
+          "title": "Naschmarkt: a Vienna market with roots in the eighteenth century",
+          "text": "The Naschmarkt dates back to 1774, although it originally stood near today’s Wiedner Hauptstraße. Its early name, Aschenmarkt, referred to a former ash and waste dump; Naschmarkt became common in the early nineteenth century. During regulation of the Wien River, the market moved and opened at its present location in 1916 following an urban design concept by Otto Wagner. Historic stalls still define the area between Wieden and Mariahilf."
+        },
+        {
+          "id": "fact_005",
+          "title": "Majolikahaus: Otto Wagner’s floral Art Nouveau façade",
+          "text": "The residential and commercial building at Linke Wienzeile 40 was designed by Otto Wagner and built in 1898–1899. Its façade is covered with colourful ceramic tiles bearing floral motifs, which gave it the name Majolikahaus. It is one of the best-known examples of Viennese Art Nouveau, combining modern urban housing with decorative art."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fillgraderstiege: an Art Nouveau staircase across a steep hillside",
+          "text": "The Fillgraderstiege was built in 1905–1907 to a design by architect Max Hegele. The stone staircase with Art Nouveau metalwork overcomes the steep level difference between Mariahilfer Straße and Linke Wienzeile and connects Fillgradergasse with Theobaldgasse. It shows how urban infrastructure could become a carefully designed public work around 1900; the staircase is protected as a monument."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Casa del Mar",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Theater an der Wien: teatro inaugurado en 1801 y vinculado a Beethoven",
+          "text": "Emanuel Schikaneder inauguró el Theater an der Wien el 13 de junio de 1801 como un gran teatro suburbano con casi 2.000 localidades. En 1803 se interpretaron allí el oratorio Cristo en el Monte de los Olivos de Beethoven, su Segunda sinfonía y el Concierto para piano en do menor; en 1805 se presentó la primera versión de Fidelio. El teatro fue un lugar importante de la vida musical vienesa durante la transición del clasicismo al romanticismo."
+        },
+        {
+          "id": "fact_002",
+          "title": "Haydnhaus: la última residencia de Joseph Haydn",
+          "text": "Tras sus giras por Inglaterra, Joseph Haydn adquirió una casa en el entonces suburbio de Gumpendorf y se instaló en ella después de reformarla en 1797. Vivió allí hasta su muerte, el 31 de mayo de 1809; en la casa compuso, entre otras obras, los oratorios La creación y Las estaciones. Hoy el Haydnhaus forma parte del Wien Museum y recuerda los últimos años del compositor."
+        },
+        {
+          "id": "fact_003",
+          "title": "Haus des Meeres: un acuario en una antigua torre antiaérea nazi",
+          "text": "Haus des Meeres ocupa una antigua torre antiaérea y de observación que el régimen nazi construyó en Esterházypark entre octubre de 1943 y julio de 1944, utilizando también trabajadores forzados de países vecinos. El primer acuario de agua marina de Austria abrió en una parte de la torre el 7 de junio de 1958. Hoy el edificio bélico se utiliza para la educación zoológica y la protección de la naturaleza, y alberga un pequeño museo sobre su función original."
+        },
+        {
+          "id": "fact_004",
+          "title": "Naschmarkt: un mercado vienés con raíces en el siglo XVIII",
+          "text": "El Naschmarkt existe desde 1774, aunque originalmente estaba cerca de la actual Wiedner Hauptstraße. Su antiguo nombre, Aschenmarkt, aludía a un depósito de cenizas y residuos; Naschmarkt se popularizó a comienzos del siglo XIX. Durante la regulación del río Wien, el mercado se trasladó y abrió en su ubicación actual en 1916 según un concepto urbanístico de Otto Wagner. Sus puestos históricos siguen caracterizando la zona entre Wieden y Mariahilf."
+        },
+        {
+          "id": "fact_005",
+          "title": "Majolikahaus: la fachada floral modernista de Otto Wagner",
+          "text": "El edificio residencial y comercial de Linke Wienzeile 40 fue diseñado por Otto Wagner y construido entre 1898 y 1899. Su fachada está cubierta de azulejos cerámicos de colores con motivos vegetales, de los que procede el nombre Majolikahaus. Es uno de los ejemplos más conocidos del modernismo vienés y combina vivienda urbana moderna con arte decorativo."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fillgraderstiege: una escalera modernista que salva una fuerte pendiente",
+          "text": "La Fillgraderstiege se construyó entre 1905 y 1907 según el proyecto del arquitecto Max Hegele. Esta escalera de piedra con elementos metálicos modernistas salva el desnivel entre Mariahilfer Straße y Linke Wienzeile y conecta Fillgradergasse con Theobaldgasse. Muestra cómo la infraestructura urbana podía convertirse en una obra pública cuidadosamente diseñada hacia 1900; está protegida como monumento."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Maison de la Mer",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Theater an der Wien : un théâtre inauguré en 1801 et lié à Beethoven",
+          "text": "Emanuel Schikaneder inaugura le Theater an der Wien le 13 juin 1801 comme un grand théâtre de faubourg de près de 2 000 places. En 1803, on y présente l’oratorio Le Christ au mont des Oliviers de Beethoven, sa Deuxième Symphonie et son Concerto pour piano en ut mineur ; en 1805, la première version de Fidelio y est également donnée. Le théâtre devient un lieu important de la vie musicale viennoise au passage du classicisme au romantisme."
+        },
+        {
+          "id": "fact_002",
+          "title": "Haydnhaus : la dernière demeure de Joseph Haydn",
+          "text": "Après ses tournées en Angleterre, Joseph Haydn acquiert une maison dans le faubourg de Gumpendorf et s’y installe en 1797 après des travaux. Il y vit jusqu’à sa mort, le 31 mai 1809 ; il y compose notamment les oratorios La Création et Les Saisons. Aujourd’hui, le Haydnhaus est un site du Wien Museum qui évoque les dernières années du compositeur."
+        },
+        {
+          "id": "fact_003",
+          "title": "Haus des Meeres : un aquarium dans une ancienne tour antiaérienne nazie",
+          "text": "Le Haus des Meeres occupe une ancienne tour antiaérienne et de contrôle construite par le régime nazi dans l’Esterházypark d’octobre 1943 à juillet 1944, avec le recours à des travailleurs forcés des pays voisins. Le premier aquarium d’eau de mer d’Autriche y ouvrit le 7 juin 1958. Aujourd’hui, le bâtiment de guerre sert à l’éducation zoologique et à la protection de la nature ; un petit musée présente sa fonction d’origine."
+        },
+        {
+          "id": "fact_004",
+          "title": "Naschmarkt : un marché viennois dont les origines remontent au XVIIIe siècle",
+          "text": "Le Naschmarkt existe depuis 1774, mais se trouvait à l’origine près de l’actuelle Wiedner Hauptstraße. Son ancien nom, Aschenmarkt, évoquait un dépôt de cendres et de déchets ; le nom Naschmarkt s’imposa au début du XIXe siècle. Lors de la régulation de la rivière Wien, le marché fut déplacé et ouvrit à son emplacement actuel en 1916 selon un concept urbain d’Otto Wagner. Ses étals historiques caractérisent encore la zone entre Wieden et Mariahilf."
+        },
+        {
+          "id": "fact_005",
+          "title": "Majolikahaus : la façade florale Art nouveau d’Otto Wagner",
+          "text": "L’immeuble résidentiel et commercial du 40 Linke Wienzeile fut conçu par Otto Wagner et construit en 1898–1899. Sa façade est recouverte de carreaux de céramique colorés aux motifs végétaux, qui lui ont donné le nom de Majolikahaus. C’est l’un des exemples les plus connus de l’Art nouveau viennois, associant habitat urbain moderne et art décoratif."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fillgraderstiege : un escalier Art nouveau franchissant une forte pente",
+          "text": "La Fillgraderstiege fut construite en 1905–1907 d’après un projet de Max Hegele. Cet escalier de pierre aux éléments métalliques Art nouveau franchit le dénivelé entre la Mariahilfer Straße et la Linke Wienzeile et relie la Fillgradergasse à la Theobaldgasse. Il montre qu’autour de 1900, l’infrastructure urbaine pouvait devenir une œuvre publique soigneusement conçue ; l’escalier est protégé au titre des monuments."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Casa del Mare",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Theater an der Wien: teatro inaugurato nel 1801 e legato a Beethoven",
+          "text": "Emanuel Schikaneder inaugurò il Theater an der Wien il 13 giugno 1801 come grande teatro suburbano con quasi 2.000 posti. Nel 1803 vi furono eseguiti l’oratorio Cristo sul monte degli Ulivi di Beethoven, la Seconda sinfonia e il Concerto per pianoforte in do minore; nel 1805 vi fu rappresentata la prima versione di Fidelio. Il teatro divenne un luogo importante della vita musicale viennese nel passaggio dal classicismo al romanticismo."
+        },
+        {
+          "id": "fact_002",
+          "title": "Haydnhaus: l’ultima casa di Joseph Haydn",
+          "text": "Dopo le tournée in Inghilterra, Joseph Haydn acquistò una casa nell’allora sobborgo di Gumpendorf e vi si trasferì nel 1797 dopo i lavori. Vi abitò fino alla morte, il 31 maggio 1809; qui compose anche gli oratori La Creazione e Le Stagioni. Oggi l’Haydnhaus è una sede del Wien Museum e ricorda gli ultimi anni del compositore."
+        },
+        {
+          "id": "fact_003",
+          "title": "Haus des Meeres: acquario in un’ex torre antiaerea nazista",
+          "text": "L’Haus des Meeres occupa un’ex torre antiaerea e di osservazione fatta costruire dal regime nazista nell’Esterházypark tra ottobre 1943 e luglio 1944, anche con il lavoro forzato di persone provenienti dai paesi vicini. Il primo acquario marino dell’Austria fu inaugurato in una parte della torre il 7 giugno 1958. Oggi l’edificio bellico è utilizzato per l’educazione zoologica e la tutela della natura; un piccolo museo ne racconta la funzione originaria."
+        },
+        {
+          "id": "fact_004",
+          "title": "Naschmarkt: mercato viennese con radici nel XVIII secolo",
+          "text": "Il Naschmarkt esiste dal 1774, ma inizialmente si trovava nell’area dell’attuale Wiedner Hauptstraße. Il nome antico Aschenmarkt era legato a un deposito di cenere e rifiuti; Naschmarkt si diffuse all’inizio del XIX secolo. Durante la regolazione del fiume Wien, il mercato fu trasferito e aprì nella sede attuale nel 1916 secondo un progetto urbanistico di Otto Wagner. Le bancarelle storiche caratterizzano ancora la zona tra Wieden e Mariahilf."
+        },
+        {
+          "id": "fact_005",
+          "title": "Majolikahaus: la facciata floreale Liberty di Otto Wagner",
+          "text": "L’edificio residenziale e commerciale al numero 40 di Linke Wienzeile fu progettato da Otto Wagner e costruito nel 1898–1899. La facciata è ricoperta di piastrelle ceramiche colorate con motivi vegetali, da cui deriva il nome Majolikahaus. È uno degli esempi più noti dello stile Liberty viennese e unisce abitazione urbana moderna e arte decorativa."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fillgraderstiege: una scalinata Liberty che supera un forte dislivello",
+          "text": "La Fillgraderstiege fu costruita tra il 1905 e il 1907 su progetto di Max Hegele. La scalinata in pietra con elementi metallici Liberty supera il dislivello tra Mariahilfer Straße e Linke Wienzeile e collega Fillgradergasse a Theobaldgasse. Mostra come intorno al 1900 anche un’infrastruttura urbana potesse diventare un’opera pubblica curata dal punto di vista architettonico; è protetta come monumento."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Huis van de Zee",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Theater an der Wien: theater geopend in 1801 en verbonden met Beethoven",
+          "text": "Emanuel Schikaneder opende het Theater an der Wien op 13 juni 1801 als een groot voorstadstheater met bijna 2.000 zitplaatsen. In 1803 werden er Beethovens oratorium Christus op de Olijfberg, zijn Tweede symfonie en zijn Pianoconcert in c-klein uitgevoerd; in 1805 klonk er ook de eerste versie van Fidelio. Het theater werd een belangrijke plek in het Weense muziekleven tijdens de overgang van classicisme naar romantiek."
+        },
+        {
+          "id": "fact_002",
+          "title": "Haydnhaus: het laatste woonhuis van Joseph Haydn",
+          "text": "Na succesvolle concertreizen door Engeland kocht Joseph Haydn een huis in de toenmalige voorstad Gumpendorf en nam er na een verbouwing in 1797 zijn intrek. Hij woonde er tot zijn overlijden op 31 mei 1809; onder meer de oratoria Die Schöpfung en Die Jahreszeiten ontstonden er. Tegenwoordig is het Haydnhaus een locatie van het Wien Museum en herinnert het aan de laatste levensjaren van de componist."
+        },
+        {
+          "id": "fact_003",
+          "title": "Haus des Meeres: aquarium in een voormalige nazi-luchtafweertoren",
+          "text": "Haus des Meeres is gevestigd in een voormalige luchtafweer- en waarnemingstoren die het naziregime van oktober 1943 tot juli 1944 in het Esterházypark liet bouwen, mede met dwangarbeiders uit buurlanden. Het eerste zeewateraquarium van Oostenrijk opende op 7 juni 1958 in een deel van de toren. Tegenwoordig wordt het oorlogsgebouw gebruikt voor zoölogische educatie en natuurbescherming; een klein museum toont de oorspronkelijke functie."
+        },
+        {
+          "id": "fact_004",
+          "title": "Naschmarkt: een Weense markt met wortels in de achttiende eeuw",
+          "text": "De Naschmarkt bestaat sinds 1774, maar lag oorspronkelijk in de buurt van de huidige Wiedner Hauptstraße. De vroegere naam Aschenmarkt verwees naar een opslagplaats voor as en afval; de naam Naschmarkt raakte aan het begin van de negentiende eeuw ingeburgerd. Tijdens de regulering van de rivier de Wien verhuisde de markt en opende hij in 1916 op de huidige locatie volgens een stedenbouwkundig ontwerp van Otto Wagner. De historische marktkramen bepalen nog steeds het gebied tussen Wieden en Mariahilf."
+        },
+        {
+          "id": "fact_005",
+          "title": "Majolikahaus: de bloemrijke jugendstilgevel van Otto Wagner",
+          "text": "Het woon- en winkelgebouw aan Linke Wienzeile 40 werd ontworpen door Otto Wagner en gebouwd in 1898–1899. De gevel is bedekt met kleurrijke keramische tegels met bloemmotieven; daaraan dankt het gebouw de naam Majolikahaus. Het is een bekend voorbeeld van de Weense jugendstil en combineert moderne stadswoningen met decoratieve kunst."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fillgraderstiege: een jugendstiltrap die een steile helling overbrugt",
+          "text": "De Fillgraderstiege werd in 1905–1907 gebouwd naar een ontwerp van Max Hegele. De stenen trap met jugendstil-metalen details overbrugt het hoogteverschil tussen de Mariahilfer Straße en de Linke Wienzeile en verbindt Fillgradergasse met Theobaldgasse. De trap laat zien hoe rond 1900 ook stedelijke infrastructuur een zorgvuldig ontworpen openbaar bouwwerk kon worden; hij is beschermd als monument."
+        }
+      ]
+    }
+  }
 }
