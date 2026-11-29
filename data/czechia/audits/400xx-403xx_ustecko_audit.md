@@ -1014,3 +1014,39 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - Read-back: 40323 má nyní 5 faktů a 5 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků.
 - Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
 - **Nový součet rozsahu:** 24 PSČ / 121 faktů. Pokračovat věcnou kontrolou zdrojů u 40327.
+
+
+## 50. Následný zdrojový a lokační recheck – dávka 40317, 40321, 40322 a 40323 (29. 11. 2026)
+
+Tento blok je následná kontrola již dříve auditovaných záznamů; nemění počet uzavřených PSČ v E3 ani celkový počet faktů. Ověření se zaměřilo na přesnost formulací, přímou podporu tvrzení, zdrojové odkazy, polohy a správnost překladu ve všech sedmi jazycích.
+
+### 40317 – Chabařovice
+- fact_002 – hornická stávka 1882: text nyní transparentně rozlišuje odhady podle rozsahu započítaných účastníků. Jedna studie uvádí přibližně 11 000 horníků, širší syntéza severočeského revíru kolem 20 000 stávkujících při zapojení dalších profesí. Městský zdroj nadále dokládá význam Chabařovic pro stávku.
+- fact_005 – kostel sv. Václava v Roudníkách: text nyní uvádí rozdílné vrstvy datace. Státní archeologický seznam NPÚ datuje pozdně gotický kostel do roku 1480; oficiální městský popis uvádí románský původ ve 2. polovině 14. století a přestavbu do dnešní gotické podoby roku 1711. Doplněn přímý městský zdroj. Nepoužívaný sekundární wiki odkaz byl odstraněn.
+- Z root zdrojů byl odstraněn nevyužitý wiki záznam a odstraněn nesouvisející odkaz na naučnou stezku Pod Vysokým Ostrým. Zdroje faktů jsou bez duplicit a všechny jsou přítomny v root sources.
+
+### 40321 – Brná
+- fact_001 – kaple sv. Anny: NPÚ Památkový katalog uvádí rok 1750, regionální turistický portál 1756. V textu zůstává rok 1750 podle přímého záznamu NPÚ; rozdíl je zaznamenán jako pramenná nuance.
+- fact_002 – Průčelská rokle: text rozlišuje dvě různé výškové charakteristiky Průčelského vodopádu – městský turistický popis uvádí přibližně 15 m, popis naučné stezky přibližně 6 m pro viditelný stupeň. Výří vodopád je uveden samostatně s celkovou výškou přibližně 48 m a doplněn přímý specializovaný zdroj. Nadmořské pásmo rokle je sjednoceno s městským přírodovědným přehledem.
+- fact_005 – hostinec Herzig a pobyt Karla Maye: původně chybějící poloha byla doplněna jako přibližný orientační bod u kaple sv. Anny. Bod není vydáván za přesné místo bývalého hostince; accuracy=approximate.
+- Opraveny dva nepovolené typy root sources na hodnoty povolené schématem.
+
+### 40322 – Svádov
+- fact_001 – kostel sv. Jakuba: upřesněno, že náhrobní deska patří Václavu Bílému z Vartenberka († 1378). Opraven chybný odkaz na muzejní sborník: místo nesprávného čísla 6/2001 je nyní použit správný soubor 03/2001; doplněna městská publikace Historie a památky města Ústí nad Labem z roku 2007.
+- fact_002 – Hradiště: odstraněna chybná formulace „raně středověké pohřebiště“. NPÚ dokládá pohřebiště z 12.–13. století v poloze Za hřbitovem, prozkoumané roku 1932; odkryto bylo 9 kostrových hrobů a nalezeny 3 bronzové esovité záušnice. Text zároveň rozlišuje tento nález od bronzového depotu lužické kultury z roku 1897 a od kachle se sv. Václavem nalezeného roku 1896.
+- fact_003 – svádovské jahody: vypuštěna nepodložená přesná hranice pěstování ředkviček „do 70. let“. Začátek pěstování jahod v roce 1968 je doložen rozhovorem s pěstitelskou rodinou; regionální ocenění v letech 2019, 2020 a 2022 dokládá regionální katalog výrobců.
+- fact_004 – přívoz a loděnice: doplněno přesné období loděnice 1850–1880; zachováno rozlišení obnovení přívozu v roce 2015 a ukončení provozu v srpnu 2023.
+- fact_005 – Anton Tscherney: původně chybějící poloha byla doplněna jako přibližný orientační bod u kostela sv. Jakuba ve Svádově. Nejde o tvrzení, že se narodil přímo v kostele; přesný rodný dům nebyl doložen.
+- Pošta Ústí nad Labem 20 na adrese Vítězná 96 byla trvale uzavřena k 1. 7. 2023. Záznam tuto skutečnost výslovně uvádí; access_point zůstává null a access_point_verified=false.
+
+### 40323 – Velké Březno
+- fact_003 – železnice do Zubrnic: text nyní výslovně rozlišuje obnovení veřejného železničního provozu na úseku Velké Březno–Zubrnice dne 28. 10. 2010 od pravidelného turistického provozu linky T3 od roku 2016. Doplněn přímý zdroj obce Malé Březno.
+- fact_005 – Starý zámek: odstraněn sekundární wiki zdroj; doplněn přímý zdroj Domova Velké Březno pro současné využití objektu. Doplněn také chybějící zdroj ČSÚ RSO pro geografický údaj.
+
+### Společný technický read-back dávky
+- 40317: 6 faktů; 40321: 5; 40322: 5; 40323: 5. Každý záznam má shodný počet faktů v CS/DE/EN/ES/FR/IT/NL.
+- U všech 4 PSČ: žádný český master text kratší než 350 znaků; žádný nesoulad českého masteru s českým překladem; žádné duplicitní root URL ani duplicitní faktové zdroje; žádný faktový zdroj chybějící v root sources; žádná chybějící poloha faktu ani chybějící zdroj polohy.
+- U všech 4 PSČ: 0 neplatných typů zdrojů a 0 neplatných location.type / location.accuracy hodnot podle schema.json.
+- Vstupní body pošty/výdejních míst zůstávají u všech čtyř záznamů neověřené; access_point je proto správně null. Tato skutečnost není zaměňována za polohu samotných faktů.
+- Celkový rozsah zůstává 24 PSČ / 121 faktů. E3 zůstává uzavřena pro 14/24 PSČ; další pokračování je 40327.
+- Stav záznamů, data_version, publikace, záloha, read-only lock ani Neon import nebyly tímto recheckem měněny.
