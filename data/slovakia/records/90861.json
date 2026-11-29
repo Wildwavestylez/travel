@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://popudinskemocidlany.sk/obec/historia-obce/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_26815c0f-96e8-4089-91a6-6d5ad0be5c7f",
+        "https://popudinskemocidlany.sk/wp-content/uploads/dokumenty/smernice-poriadky/POH-Obce-Popudinske-Mocidlany.pdf"
       ],
       "location": null,
       "map_category": "historic_city"
@@ -35,8 +35,8 @@
       "category": "culture_and_industry",
       "priority": "A",
       "sources": [
-        "s1",
-        "s4"
+        "https://popudinskemocidlany.sk/obec/historia-obce/",
+        "https://zmo-zahorie.sk/popudinske-mocidlany/"
       ],
       "location": null,
       "map_category": "local_culture"
@@ -48,8 +48,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s4",
-        "s5"
+        "https://zmo-zahorie.sk/popudinske-mocidlany/",
+        "https://www.dokostola.sk/kostol/410188-sv-stefana"
       ],
       "location": {
         "name": "Kostel sv. Štefana Uhorského, Popudiny",
@@ -68,8 +68,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s4",
-        "s6"
+        "https://zmo-zahorie.sk/popudinske-mocidlany/",
+        "https://popudinskemocidlany.sk/obec/symboly-obce/"
       ],
       "location": {
         "name": "Kostel sv. Šimona a Judy, Močidľany",
@@ -88,8 +88,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s7",
-        "s8"
+        "https://www.pamiatkynaslovensku.sk/popudiny-popudinske-mocidlany-zidovsky-cintorin",
+        "https://www.esjf-cemeteries.org/survey/popudiny-jewish-cemetery/"
       ],
       "location": {
         "name": "Židovský cintorín, Popudiny",
@@ -108,8 +108,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s4",
-        "s9"
+        "https://zmo-zahorie.sk/popudinske-mocidlany/",
+        "https://kriz.epocha.sk/zidovske-cintoriny/zidovsky-cintorin-popudiny"
       ],
       "location": null,
       "map_category": "religious_site"
@@ -121,8 +121,8 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s2",
-        "s10"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_26815c0f-96e8-4089-91a6-6d5ad0be5c7f",
+        "https://www.juls.savba.sk/ediela/ks/2012/5/ks2012-5.pdf"
       ],
       "location": null,
       "map_category": "local_culture"
@@ -145,61 +145,51 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Popudinské Močidľany – História obce",
       "url": "https://popudinskemocidlany.sk/obec/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Ústredný portál verejnej správy – Popudinské Močidľany",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_26815c0f-96e8-4089-91a6-6d5ad0be5c7f",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Popudinské Močidľany – Program odpadového hospodárstva",
       "url": "https://popudinskemocidlany.sk/wp-content/uploads/dokumenty/smernice-poriadky/POH-Obce-Popudinske-Mocidlany.pdf",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "ZMO Záhorie – Popudinské Močidľany",
       "url": "https://zmo-zahorie.sk/popudinske-mocidlany/",
       "type": "regional"
     },
     {
-      "id": "s5",
       "title": "DoKostola.sk – Kostol sv. Štefana Uhorského, Popudiny",
       "url": "https://www.dokostola.sk/kostol/410188-sv-stefana",
       "type": "other"
     },
     {
-      "id": "s6",
       "title": "Obec Popudinské Močidľany – Symboly obce a pamiatky",
       "url": "https://popudinskemocidlany.sk/obec/symboly-obce/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Židovský cintorín Popudiny",
       "url": "https://www.pamiatkynaslovensku.sk/popudiny-popudinske-mocidlany-zidovsky-cintorin",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "ESJF – Popudiny Jewish Cemetery Survey",
       "url": "https://www.esjf-cemeteries.org/survey/popudiny-jewish-cemetery/",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Epocha – Sakrálne pamiatky Popudiny a Močidľany",
       "url": "https://kriz.epocha.sk/zidovske-cintoriny/zidovsky-cintorin-popudiny",
       "type": "specialist"
     },
     {
-      "id": "s10",
       "title": "Jazykovedné štúdie – Pôvod miestneho mena Močidľany",
       "url": "https://www.juls.savba.sk/ediela/ks/2012/5/ks2012-5.pdf",
       "type": "academic"
