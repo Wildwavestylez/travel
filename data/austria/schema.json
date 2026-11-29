@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "TRAVEL Austria postcode stop",
-  "description": "Canonical TRAVEL Austria postcode record. The technical JSON structure, field names, data types, required content fields, controlled values and seven-language layout match the shared Czechia TRAVEL schema. Austrian records additionally use the same three-state production lifecycle as Slovakia (placeholder, validated, published) and optional data_version. Only the Austrian four-digit postcode constraint and country-specific meanings/source descriptions differ. See data/austria/COUNTRY_PROFILE.md and CONTENT_STANDARD.md.",
+  "description": "Canonical TRAVEL Austria postcode record. The technical JSON structure, field names, data types, required content fields, controlled values and seven-language layout match the shared Czechia TRAVEL schema. Austrian records additionally use the same three-state production lifecycle as Slovakia (placeholder, validated, published) and optional data_version. Only the Austrian four-digit postcode constraint and country-specific meanings/source descriptions differ. See data/austria/COUNTRY_PROFILE.md and CONTENT_STANDARD.md. The canonical Austrian production sequence is already populated: 2,234 unique geographic PLZ strings from 1010 through 9992. This inventory is not an empty scaffold or a pending preparation step; sequence maintenance is separate from record lifecycle.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -626,7 +626,7 @@
       "description": "Geografická poloha konkrétního faktu podle rakouského CONTENT_STANDARD.md a sdílených pravidel TRAVEL. Uveď location, pokud lze určit přesnou, přibližnou, reprezentativní nebo orientační polohu; null ponech pouze tehdy, když nelze odpovědně určit žádný smysluplný bod. Nikdy automaticky nekopíruj representative_point ani access_point."
     }
   },
-  "$comment": "AUSTRIA CONTENT STANDARD: Austria uses the shared TRAVEL technical record structure, field names, data types, controlled values, fact/map categories, location-type identifiers and seven-language structure. Only the Austrian four-digit PLZ pattern and country-specific postal, geographic, administrative and source meanings differ. Do not change the shared structure ad hoc. Austrian geographic-only inventory and online-first source rules are defined in data/austria/COUNTRY_PROFILE.md and CONTENT_STANDARD.md.",
+  "$comment": "AUSTRIA CONTENT STANDARD: Austria uses the shared TRAVEL technical record structure, field names, data types, controlled values, fact/map categories, location-type identifiers and seven-language structure. Only the Austrian four-digit PLZ pattern and country-specific postal, geographic, administrative and source meanings differ. Do not change the shared structure ad hoc. Austrian geographic-only inventory and online-first source rules are defined in data/austria/COUNTRY_PROFILE.md and CONTENT_STANDARD.md. The current production inventory at data/austria/sequence.json is populated with 2,234 unique four-digit PLZ entries (1010–9992); do not treat sequence creation or population as a pending task. Record-level placeholder status is independent of sequence readiness.",
   "allOf": [
     {
       "if": {
