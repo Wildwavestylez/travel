@@ -21,8 +21,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s1",
-        "s2"
+        "https://www.pamiatkynaslovensku.sk/brodske-kostol-sv-antona",
+        "https://brodske.sk/wp-content/uploads/2021/06/Uzemny-plan-obce-Brodske.pdf"
       ],
       "map_category": "religious_site",
       "location": {
@@ -42,8 +42,8 @@
       "category": "culture_and_industry",
       "priority": "A",
       "sources": [
-        "s3",
-        "s4"
+        "https://brodske.sk/aktuality/historia/habani/",
+        "https://bratislavskykraj.sk/wp-content/uploads/2023/02/bsk-tradicia-keramiky-v-bratislavkej-zupe-a-jej-kreativne-reflexie-2017-web.pdf"
       ],
       "map_category": "local_culture",
       "location": null
@@ -55,7 +55,7 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s5"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2120d979-b1ab-402a-9c40-34b7e4b3e848"
       ],
       "map_category": "historic_city",
       "location": null
@@ -67,9 +67,9 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s6",
-        "s7",
-        "s8"
+        "https://www.litcentrum.sk/author/92185/section/author-curriculum",
+        "https://www.zahorskemuzeum.sk/en/culen-konstantin-26-2-1904-brodske-7-4-1964-new-york-usa/",
+        "https://czechmycology.org/_cm/CM442.pdf"
       ],
       "map_category": "personality",
       "location": null
@@ -81,9 +81,9 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s2",
-        "s9",
-        "s10"
+        "https://brodske.sk/wp-content/uploads/2021/06/Uzemny-plan-obce-Brodske.pdf",
+        "https://www.vets.cz/vpm/16033-pomnik-obetiam-1-a-2-svetovej-vojny/",
+        "https://brodske.sk/wp-content/uploads/2021/06/Uzemny-plan-obce-Brodske.pdf"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -103,8 +103,8 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s2",
-        "s11"
+        "https://brodske.sk/wp-content/uploads/2021/06/Uzemny-plan-obce-Brodske.pdf",
+        "https://chkozahorie.sopsr.sk/ramsarska-lokalita-niva-moravy/"
       ],
       "map_category": "nature",
       "location": null
@@ -127,85 +127,71 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Pamiatky na Slovensku – Kostol sv. Antona Pustovníka, Brodské",
       "url": "https://www.pamiatkynaslovensku.sk/brodske-kostol-sv-antona",
       "type": "specialist"
     },
     {
-      "id": "s2",
       "title": "Obec Brodské – Územný plán obce",
       "url": "https://brodske.sk/wp-content/uploads/2021/06/Uzemny-plan-obce-Brodske.pdf",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Brodské – Habáni",
       "url": "https://brodske.sk/aktuality/historia/habani/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Bratislavský samosprávny kraj – Tradícia keramiky v Bratislavskej župe",
       "url": "https://bratislavskykraj.sk/wp-content/uploads/2023/02/bsk-tradicia-keramiky-v-bratislavkej-zupe-a-jej-kreativne-reflexie-2017-web.pdf",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Ústredný portál verejnej správy – Informácie o obci Brodské",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2120d979-b1ab-402a-9c40-34b7e4b3e848",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Slovenské literárne centrum – Konštantín Čulen",
       "url": "https://www.litcentrum.sk/author/92185/section/author-curriculum",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Záhorské múzeum – Konštantín Čulen",
       "url": "https://www.zahorskemuzeum.sk/en/culen-konstantin-26-2-1904-brodske-7-4-1964-new-york-usa/",
       "type": "museum"
     },
     {
-      "id": "s8",
       "title": "Pavel Lizoň a Dagmar Berja – Aurel Dermek (1925–1989) in memoriam, Česká mykologie",
       "url": "https://czechmycology.org/_cm/CM442.pdf",
       "type": "university"
     },
     {
-      "id": "s9",
       "title": "Spolek pro vojenská pietní místa – Pomník obetiam 1. a 2. svetovej vojny, Brodské",
       "url": "https://www.vets.cz/vpm/16033-pomnik-obetiam-1-a-2-svetovej-vojny/",
       "type": "specialist"
     },
     {
-      "id": "s10",
       "title": "Obec Brodské – Územný plán, pomník obetiam svetových vojen",
       "url": "https://brodske.sk/wp-content/uploads/2021/06/Uzemny-plan-obce-Brodske.pdf",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Správa CHKO Záhorie – Ramsarská lokalita Niva Moravy",
       "url": "https://chkozahorie.sopsr.sk/ramsarska-lokalita-niva-moravy/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Slovenská pošta – Zoznam vybraných pôšt, PSČ Brodské 90885",
       "url": "https://www.posta.sk/en/files/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Obec Brodské – Kontakty, adresa Školská 1030/2, 908 85",
       "url": "https://brodske.sk/samosprava/obecny-urad/",
       "type": "official"
