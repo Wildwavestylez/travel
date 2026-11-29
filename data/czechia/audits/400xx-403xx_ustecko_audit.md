@@ -1216,8 +1216,8 @@ Tento blok je následná kontrola již dříve auditovaných záznamů; nemění
 Při agregované kontrole všech 24 PSČ byla zjištěna a opravena další vrstva nesouladů, která nebyla viditelná při jednotlivých dávkách:
 
 - 7 českých překladů mělo starší text než odpovídající master: 40001/fact_008, 40003/fact_001 a fact_005, 40004/fact_003, 40010/fact_002 a fact_003, 40302/fact_002. Všech 7 položek bylo synchronizováno přímo z master textů a cíleně ověřeno.
-- Bylo odstraněno 6 duplicitních root source entries napříč 40002, 40302 a 40313; po dalších doplněních byl dedupe znovu proveden také pro 40334.
-- Doplněny chybějící root source metadata pro faktové zdroje v 40313 a 40334.
+- Bylo odstraněno 8 duplicitních root source entries: 6 předchozích duplicit v 40002, 40302 a 40313 a 2 opakované položky v 40334, které byly po doplnění znovu sloučeny; finální počet duplicit je 0.
+- Doplněna chybějící root source metadata pro faktový zdroj v 40313; u 40334 byly ověřeny a sjednoceny dvě faktové URL s existujícími root položkami.
 - U čtyř lokalit byly doplněny chybějící vazby location.source do faktových i root zdrojů: 40001/fact_002 (Spolchemie), 40001/fact_005 (Městské lázně), 40002/fact_003 (Královské pole) a 40010/fact_004 (zaniklý kostel sv. Vavřince).
 - 40302/fact_006 — Rytina soutěska: původní null location nahrazena obhajitelným reprezentativním bodem soutěsky 50.5988694, 14.0826508; accuracy `area_representative`, typ `natural_feature`, zdroj GPS: https://itras.cz/souteska-rytina/. Souřadnice reprezentují dlouhé údolí, nejsou vydávány za přesný bod celého přírodního útvaru.
 
