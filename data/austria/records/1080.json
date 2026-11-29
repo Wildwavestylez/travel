@@ -1,4 +1,458 @@
 {
   "postcode": "1080",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Josefstadt",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Theater in der Josefstadt",
+  "representative_point": {
+    "lat": 48.20975,
+    "lon": 16.35091
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Josefstadt: pět historických předměstí a nejmenší vídeňský obvod",
+      "text": "Osmý vídeňský obvod vznikl sloučením pěti dříve samostatných obcí: Josefstadt, Altlerchenfeld, Alsergrund, Breitenfeld a Strozzigrund. Předměstí Josefstadt dostalo jméno roku 1700 na počest tehdejšího korunního prince Josefa, pozdějšího císaře Josefa I. Při začlenění předměstí do Vídně roku 1850 se oblast stala součástí 7. obvodu; po správní úpravě v roce 1861 získala dnešní číslo 8. S rozlohou přibližně 1,1 km² je Josefstadt nejmenším vídeňským městským obvodem.",
+      "category": "history",
+      "priority": "A",
+      "map_category": "historic_city",
+      "location": null,
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-8.pdf",
+        "https://www.wien.gv.at/josefstadt/",
+        "https://www.wien.gv.at/statistik/bezirk-josefstadt"
+      ]
+    },
+    {
+      "id": "fact_002",
+      "title": "Theater in der Josefstadt: nejstarší nepřetržitě hrané vídeňské divadlo",
+      "text": "Divadlo bylo otevřeno 24. října 1788 jako malá předměstská scéna v zahradě hostince Zum goldenen Strauß na Josefstädter Straße. Kvůli rostoucímu zájmu publika byl původní sál nahrazen novou budovou podle návrhu Josefa Kornhäusela, otevřenou 3. října 1822. Slavnostní večer zahájil Ludwig van Beethoven osobním dirigováním své předehry Zasvěcení domu. Na scéně působili také Johann Nestroy a Ferdinand Raimund; roku 1924 divadlo zásadně přestavěl Max Reinhardt. Dnes je považováno za nejstarší stále provozované divadlo ve Vídni.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "map_category": "cultural_site",
+      "location": {
+        "name": "Theater in der Josefstadt",
+        "address": "Josefstädter Straße 26, 1080 Wien, Austria",
+        "lat": 48.20975,
+        "lon": 16.35091,
+        "type": "theatre",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W96759014"
+      },
+      "sources": [
+        "https://www.josefstadt.org/theater/spielstaetten/theater-in-der-josefstadt.html",
+        "https://www.wien.info/de/kunst-kultur/musik-buehne/theater/theater-in-der-josefstadt-361188",
+        "https://www.josefstadt.org/service/mein-besuch/anfahrt-parken.html"
+      ]
+    },
+    {
+      "id": "fact_003",
+      "title": "Piaristenkirche Maria Treu: barokní chrám s freskami Franze Antona Maulbertsche",
+      "text": "Piaristé začali budovat svůj areál na dnešním Jodok-Fink-Platz na konci 17. století; základní kámen kostela Maria Treu byl položen roku 1716. Hrubá stavba podle plánů Johanna Lukase von Hildebrandta byla dokončena roku 1721 a chrám se následně dále rozšiřoval a vybavoval. Monumentální klenbu pokrývají fresky Franze Antona Maulbertsche z let 1752–1753, považované za vrcholné dílo vídeňského barokního malířství. Kostel byl konsekrován roku 1771 a dodnes je centrem nejstarší piaristické farnosti na světě.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "map_category": "religious_site",
+      "location": {
+        "name": "Piaristenkirche Maria Treu",
+        "address": "Piaristengasse 43, 1080 Wien, Austria",
+        "lat": 48.21058,
+        "lon": 16.34923,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/de/W96408927"
+      },
+      "sources": [
+        "https://www.piaristen.at/Piaristen_in_Austria.pdf",
+        "https://api-brucknerlex.acdh.oeaw.ac.at/article/d1e8077",
+        "https://www.bda.gv.at/dam/jcr%3A8169a67a-9ffd-493d-a7b3-1cd25797e285/_Wien_DML_2025.pdf"
+      ]
+    },
+    {
+      "id": "fact_004",
+      "title": "Palais Strozzi: zahradní palác, po němž se jmenuje Strozzigrund",
+      "text": "Hraběnka Maria Katharina Strozzi získala roku 1699 pozemky na tehdejším Dürren Lerchenfeld a do roku 1702 zde nechala vybudovat menší zahradní palác, původně zamýšlený jako letní sídlo. Nevyužitá část jejího pozemku se postupně proměnila v předměstí Strozzigrund, jehož jméno se zachovalo v názvu dnešního obvodního území. Po Strozzině smrti přešel palác několikrát do jiných rukou; roku 1753 jej Marie Terezie darovala dvorskému kancléři Johannu Karlu hraběti Chotkovi. V letech 1841–1919 zde sídlil státní ústav pro vzdělávání dívek a od roku 2015 v budově působí Institut für Höhere Studien.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "map_category": "architecture",
+      "location": {
+        "name": "Palais Strozzi",
+        "address": "Josefstädter Straße 39, 1080 Wien, Austria",
+        "lat": 48.20952,
+        "lon": 16.3479,
+        "type": "building",
+        "accuracy": "exact",
+        "source": "https://baugeschichte.at/Josefst%C3%A4dter_Stra%C3%9Fe_39_%28Wien%29"
+      },
+      "sources": [
+        "https://www.ihs.ac.at/de/ueber-uns/palais-strozzi/",
+        "https://www.bda.gv.at/dam/jcr%3A8169a67a-9ffd-493d-a7b3-1cd25797e285/_Wien_DML_2025.pdf",
+        "https://kontaminiertes-erbe-bik.lbg.ac.at/karte/"
+      ]
+    },
+    {
+      "id": "fact_005",
+      "title": "Schönbornpark: veřejný park v někdejší zahradě šlechtického paláce",
+      "text": "Dnešní Schönbornpark vznikl na pozemcích zahradního paláce Schönborn, který nechal na počátku 18. století vybudovat říšský vicekancléř Friedrich Karl von Schönborn. Zahrada původně tvořila rozsáhlé soukromé zázemí paláce; po postupné městské zástavbě se její plocha zmenšila. Vídeňská obec koupila zbývající areál roku 1862 a otevřela jej veřejnosti jako park. Dnes má přibližně jeden hektar a jeho podobu určují vzrostlé stromy, husté živé ploty a menší zahradní prostory. Za druhé světové války zde vznikl také bunkr a změnila se síť cest.",
+      "category": "nature_and_landscape",
+      "priority": "B",
+      "map_category": "park_garden",
+      "location": {
+        "name": "Schönbornpark",
+        "address": "Schönbornpark, 1080 Wien, Austria",
+        "lat": 48.21243,
+        "lon": 16.35064,
+        "type": "park",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/de/W28272436"
+      },
+      "sources": [
+        "https://www.wien.gv.at/freizeit/schoenbornpark",
+        "https://www.wien.gv.at/freizeit/parknamen-bedeutung",
+        "https://www.bda.gv.at/dam/jcr%3A8169a67a-9ffd-493d-a7b3-1cd25797e285/_Wien_DML_2025.pdf"
+      ]
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon führt 1080 als Wiener PLZ; die offizielle Postfilialen-Liste nennt die Filiale 1080 an der Bennogasse 1. Das Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis der Statistik Austria ordnet Straßen im Bezirk Josefstadt der PLZ 1080 zu. Das BEV-Adressregister war am 29.11.2026 wegen einer Service-Störung nicht erreichbar; eine PLZ-Polygonabgrenzung wird daher nicht behauptet.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post AG",
+    "postcode_source_dataset": "Österreichische Post Postlexikon – PLZ-Verzeichnis; offizielle Postfilialen-Liste; Statistik Austria Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis",
+    "postcode_source_release": "Postfilialen mit Post-Webdruck, Stand 2022; Statistik Austria Verzeichnis 2026; Postlexikon online geprüft 29.11.2026",
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Offizielle Österreichische-Post-Liste nennt die Filiale 1080, Bennogasse 1, 1080 Wien. Eine zweite interne Filiale 1082 befindet sich in der Maria-Treu-Gasse 4; sie ist nicht als 1080er Filiale zu verwechseln. Statistik Austria führt Straßen im Bezirk Josefstadt mit PLZ 1080.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria, Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis 2026 sowie Politische Bezirke 2026; BEV Adressregister als zuständige Adressevidenz (Service am 29.11.2026 nicht verfügbar); Stadt Wien für den Gemeindebezirk Josefstadt."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Postlexikon",
+      "url": "https://www.post.at/g/c/postlexikon",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis (2026)",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_9.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Politische Bezirke, Gebietsstand 2026",
+      "url": "https://www.statistik.at/verzeichnis/reglisten/polbezirke.pdf",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Geschichte des 8. Bezirks",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-8.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 8. Bezirk Josefstadt",
+      "url": "https://www.wien.gv.at/josefstadt/",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Josefstadt in Zahlen",
+      "url": "https://www.wien.gv.at/statistik/bezirk-josefstadt",
+      "type": "official"
+    },
+    {
+      "title": "Theater in der Josefstadt – Geschichte und Spielstätte",
+      "url": "https://www.josefstadt.org/theater/spielstaetten/theater-in-der-josefstadt.html",
+      "type": "primary"
+    },
+    {
+      "title": "WienTourismus – Theater in der Josefstadt",
+      "url": "https://www.wien.info/de/kunst-kultur/musik-buehne/theater/theater-in-der-josefstadt-361188",
+      "type": "official"
+    },
+    {
+      "title": "Theater in der Josefstadt – Anfahrt und Adresse",
+      "url": "https://www.josefstadt.org/service/mein-besuch/anfahrt-parken.html",
+      "type": "primary"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Theater in der Josefstadt",
+      "url": "https://mapcarta.com/W96759014",
+      "type": "other"
+    },
+    {
+      "title": "Piaristenorden – Geschichte der Piaristen und Maria Treu",
+      "url": "https://www.piaristen.at/Piaristen_in_Austria.pdf",
+      "type": "primary"
+    },
+    {
+      "title": "Österreichisches Musiklexikon – Piaristenkirche Maria Treu",
+      "url": "https://api-brucknerlex.acdh.oeaw.ac.at/article/d1e8077",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalverzeichnis Wien 2025",
+      "url": "https://www.bda.gv.at/dam/jcr%3A8169a67a-9ffd-493d-a7b3-1cd25797e285/_Wien_DML_2025.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Piaristenkirche Maria Treu",
+      "url": "https://mapcarta.com/de/W96408927",
+      "type": "other"
+    },
+    {
+      "title": "Institut für Höhere Studien – Geschichte des Palais Strozzi",
+      "url": "https://www.ihs.ac.at/de/ueber-uns/palais-strozzi/",
+      "type": "primary"
+    },
+    {
+      "title": "Landesarchiv BIK – Palais Strozzi, Geschichte und Nutzung",
+      "url": "https://kontaminiertes-erbe-bik.lbg.ac.at/karte/",
+      "type": "other"
+    },
+    {
+      "title": "Baugeschichte – Palais Strozzi, Josefstädter Straße 39",
+      "url": "https://baugeschichte.at/Josefst%C3%A4dter_Stra%C3%9Fe_39_%28Wien%29",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Schönbornpark",
+      "url": "https://www.wien.gv.at/freizeit/schoenbornpark",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Wiener Parknamen",
+      "url": "https://www.wien.gv.at/freizeit/parknamen-bedeutung",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Schönbornpark",
+      "url": "https://mapcarta.com/de/W28272436",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Theater in der Josefstadt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Josefstadt: pět historických předměstí a nejmenší vídeňský obvod",
+          "text": "Osmý vídeňský obvod vznikl sloučením pěti dříve samostatných obcí: Josefstadt, Altlerchenfeld, Alsergrund, Breitenfeld a Strozzigrund. Předměstí Josefstadt dostalo jméno roku 1700 na počest tehdejšího korunního prince Josefa, pozdějšího císaře Josefa I. Při začlenění předměstí do Vídně roku 1850 se oblast stala součástí 7. obvodu; po správní úpravě v roce 1861 získala dnešní číslo 8. S rozlohou přibližně 1,1 km² je Josefstadt nejmenším vídeňským městským obvodem."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theater in der Josefstadt: nejstarší nepřetržitě hrané vídeňské divadlo",
+          "text": "Divadlo bylo otevřeno 24. října 1788 jako malá předměstská scéna v zahradě hostince Zum goldenen Strauß na Josefstädter Straße. Kvůli rostoucímu zájmu publika byl původní sál nahrazen novou budovou podle návrhu Josefa Kornhäusela, otevřenou 3. října 1822. Slavnostní večer zahájil Ludwig van Beethoven osobním dirigováním své předehry Zasvěcení domu. Na scéně působili také Johann Nestroy a Ferdinand Raimund; roku 1924 divadlo zásadně přestavěl Max Reinhardt. Dnes je považováno za nejstarší stále provozované divadlo ve Vídni."
+        },
+        {
+          "id": "fact_003",
+          "title": "Piaristenkirche Maria Treu: barokní chrám s freskami Franze Antona Maulbertsche",
+          "text": "Piaristé začali budovat svůj areál na dnešním Jodok-Fink-Platz na konci 17. století; základní kámen kostela Maria Treu byl položen roku 1716. Hrubá stavba podle plánů Johanna Lukase von Hildebrandta byla dokončena roku 1721 a chrám se následně dále rozšiřoval a vybavoval. Monumentální klenbu pokrývají fresky Franze Antona Maulbertsche z let 1752–1753, považované za vrcholné dílo vídeňského barokního malířství. Kostel byl konsekrován roku 1771 a dodnes je centrem nejstarší piaristické farnosti na světě."
+        },
+        {
+          "id": "fact_004",
+          "title": "Palais Strozzi: zahradní palác, po němž se jmenuje Strozzigrund",
+          "text": "Hraběnka Maria Katharina Strozzi získala roku 1699 pozemky na tehdejším Dürren Lerchenfeld a do roku 1702 zde nechala vybudovat menší zahradní palác, původně zamýšlený jako letní sídlo. Nevyužitá část jejího pozemku se postupně proměnila v předměstí Strozzigrund, jehož jméno se zachovalo v názvu dnešního obvodního území. Po Strozzině smrti přešel palác několikrát do jiných rukou; roku 1753 jej Marie Terezie darovala dvorskému kancléři Johannu Karlu hraběti Chotkovi. V letech 1841–1919 zde sídlil státní ústav pro vzdělávání dívek a od roku 2015 v budově působí Institut für Höhere Studien."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schönbornpark: veřejný park v někdejší zahradě šlechtického paláce",
+          "text": "Dnešní Schönbornpark vznikl na pozemcích zahradního paláce Schönborn, který nechal na počátku 18. století vybudovat říšský vicekancléř Friedrich Karl von Schönborn. Zahrada původně tvořila rozsáhlé soukromé zázemí paláce; po postupné městské zástavbě se její plocha zmenšila. Vídeňská obec koupila zbývající areál roku 1862 a otevřela jej veřejnosti jako park. Dnes má přibližně jeden hektar a jeho podobu určují vzrostlé stromy, husté živé ploty a menší zahradní prostory. Za druhé světové války zde vznikl také bunkr a změnila se síť cest."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Theater in der Josefstadt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Josefstadt: fünf historische Vorstädte und Wiens kleinster Bezirk",
+          "text": "Der achte Wiener Gemeindebezirk entstand aus fünf ehemals selbstständigen Gemeinden: Josefstadt, Altlerchenfeld, Alsergrund, Breitenfeld und Strozzigrund. Die Vorstadt Josefstadt erhielt ihren Namen 1700 zu Ehren des damaligen Kronprinzen Joseph, des späteren Kaisers Joseph I. Bei der Eingemeindung 1850 gehörte das Gebiet zunächst zum siebten Bezirk; nach einer neuen Verwaltungseinteilung 1861 erhielt es die heutige Nummer acht. Mit rund 1,1 km² ist die Josefstadt der flächenmäßig kleinste Wiener Bezirk."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theater in der Josefstadt: Wiens ältestes durchgehend bespieltes Theater",
+          "text": "Das Theater wurde am 24. Oktober 1788 als kleine Vorstadtbühne im Garten des Gasthauses Zum goldenen Strauß eröffnet. Wegen des Publikumsandrangs ersetzte ein Neubau nach Plänen Josef Kornhäusels den ursprünglichen Saal; er wurde am 3. Oktober 1822 eröffnet. Ludwig van Beethoven dirigierte zur Eröffnung persönlich seine Ouvertüre Die Weihe des Hauses. Auch Johann Nestroy und Ferdinand Raimund wirkten hier; 1924 ließ Max Reinhardt das Theater umfassend umbauen. Heute gilt es als Wiens ältestes noch bespieltes Theater."
+        },
+        {
+          "id": "fact_003",
+          "title": "Piaristenkirche Maria Treu: ein Barocktempel mit Fresken von Franz Anton Maulbertsch",
+          "text": "Die Piaristen begannen Ende des 17. Jahrhunderts mit dem Bau ihrer Anlage am heutigen Jodok-Fink-Platz; der Grundstein der Kirche Maria Treu wurde 1716 gelegt. Der Rohbau nach Plänen von Johann Lukas von Hildebrandt war 1721 fertig. Die monumentale Kuppel schmücken Fresken von Franz Anton Maulbertsch aus den Jahren 1752–1753, die zu den Höhepunkten der Wiener Barockmalerei zählen. Die Kirche wurde 1771 konsekriert und ist bis heute das Zentrum der ältesten Piaristenpfarre der Welt."
+        },
+        {
+          "id": "fact_004",
+          "title": "Palais Strozzi: ein Gartenpalais, das dem Strozzigrund seinen Namen gab",
+          "text": "Gräfin Maria Katharina Strozzi erwarb 1699 Grundstücke im damaligen Dürren Lerchenfeld und ließ dort bis 1702 ein kleines Gartenpalais errichten, zunächst als Sommersitz. Nicht für den Palast benötigte Grundstücke entwickelten sich zur Vorstadt Strozzigrund, deren Name im heutigen Bezirksteil erhalten blieb. Nach Strozzis Tod wechselte das Palais mehrfach den Besitzer; 1753 schenkte Maria Theresia es dem Hofkanzler Johann Karl Graf Chotek. Von 1841 bis 1919 befand sich hier eine staatliche Bildungsanstalt für Mädchen; seit 2015 ist das Institut für Höhere Studien im Gebäude untergebracht."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schönbornpark: ein öffentlicher Park im ehemaligen Garten eines Adelspalais",
+          "text": "Der heutige Schönbornpark entstand auf dem Gelände des Gartenpalais Schönborn, das der Reichsvizekanzler Friedrich Karl von Schönborn zu Beginn des 18. Jahrhunderts errichten ließ. Der Garten war zunächst ein weitläufiger privater Bereich des Palais; durch die Stadtbebauung wurde seine Fläche später verkleinert. Die Stadt Wien kaufte das verbliebene Areal 1862 und eröffnete es als öffentlichen Park. Heute ist der Park rund einen Hektar groß und wird von alten Bäumen und dichten Hecken geprägt. Während des Zweiten Weltkriegs wurde hier auch ein Bunker errichtet und das Wegenetz verändert."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Theater in der Josefstadt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Josefstadt: five historic suburbs and Vienna’s smallest district",
+          "text": "Vienna’s eighth municipal district grew out of five formerly independent communities: Josefstadt, Altlerchenfeld, Alsergrund, Breitenfeld and Strozzigrund. The suburb of Josefstadt received its name in 1700 in honour of Crown Prince Joseph, later Emperor Joseph I. When the suburbs were incorporated into Vienna in 1850, the area initially became part of the seventh district; after a new administrative division in 1861 it received its present number, eight. At around 1.1 km², Josefstadt is Vienna’s smallest district by area."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theater in der Josefstadt: Vienna’s oldest continuously operating theatre",
+          "text": "The theatre opened on 24 October 1788 as a small suburban stage in the garden of the Zum goldenen Strauß inn. Growing audiences led to a new building designed by Josef Kornhäusel, opened on 3 October 1822. Ludwig van Beethoven personally conducted his overture The Consecration of the House at the opening. Johann Nestroy and Ferdinand Raimund also performed here; in 1924 Max Reinhardt carried out a major refurbishment. It is now regarded as Vienna’s oldest continuously operating theatre."
+        },
+        {
+          "id": "fact_003",
+          "title": "Piarist Church of Maria Treu: a Baroque church with frescoes by Franz Anton Maulbertsch",
+          "text": "The Piarists began building their complex at today’s Jodok-Fink-Platz in the late seventeenth century; the foundation stone of Maria Treu church was laid in 1716. The shell, designed by Johann Lukas von Hildebrandt, was completed in 1721. Its monumental vault features frescoes by Franz Anton Maulbertsch from 1752–1753, considered a high point of Viennese Baroque painting. The church was consecrated in 1771 and remains the centre of the world’s oldest Piarist parish."
+        },
+        {
+          "id": "fact_004",
+          "title": "Palais Strozzi: the garden palace that gave Strozzigrund its name",
+          "text": "Countess Maria Katharina Strozzi acquired land in the former Dürren Lerchenfeld in 1699 and had a small garden palace built there by 1702, initially as a summer residence. The unused parts of her estate gradually developed into the suburb of Strozzigrund, whose name survives in the district’s local geography. After Strozzi’s death the palace changed hands several times; in 1753 Maria Theresa gave it to court chancellor Johann Karl Count Chotek. From 1841 to 1919 it housed a state educational institution for girls; since 2015 it has been home to the Institute for Advanced Studies."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schönbornpark: a public park in the former garden of an aristocratic palace",
+          "text": "Today’s Schönbornpark occupies the grounds of the Schönborn garden palace, built in the early eighteenth century by Imperial Vice-Chancellor Friedrich Karl von Schönborn. The garden was originally a large private part of the estate; later urban development reduced its area. The City of Vienna purchased the remaining grounds in 1862 and opened them as a public park. Today it covers about one hectare and is characterised by mature trees and dense hedges. A bunker was also built here during the Second World War, and the path layout was altered."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Theater in der Josefstadt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Josefstadt: cinco antiguos suburbios y el distrito más pequeño de Viena",
+          "text": "El octavo distrito municipal de Viena surgió de cinco localidades antes independientes: Josefstadt, Altlerchenfeld, Alsergrund, Breitenfeld y Strozzigrund. El suburbio de Josefstadt recibió su nombre en 1700 en honor al príncipe heredero José, futuro emperador José I. Al incorporarse los suburbios a Viena en 1850, la zona pasó inicialmente al séptimo distrito; tras la reorganización de 1861 recibió el número actual, ocho. Con unos 1,1 km², Josefstadt es el distrito más pequeño de Viena por superficie."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theater in der Josefstadt: el teatro en funcionamiento continuo más antiguo de Viena",
+          "text": "El teatro abrió el 24 de octubre de 1788 como pequeño escenario suburbano en el jardín de la posada Zum goldenen Strauß. El aumento del público llevó a construir un nuevo edificio diseñado por Josef Kornhäusel, inaugurado el 3 de octubre de 1822. Ludwig van Beethoven dirigió personalmente su obertura La consagración de la casa en la inauguración. También actuaron Johann Nestroy y Ferdinand Raimund; en 1924 Max Reinhardt llevó a cabo una importante reforma. Hoy se considera el teatro más antiguo de Viena que sigue en funcionamiento."
+        },
+        {
+          "id": "fact_003",
+          "title": "Iglesia Piarista Maria Treu: templo barroco con frescos de Franz Anton Maulbertsch",
+          "text": "Los escolapios comenzaron a construir su complejo en el actual Jodok-Fink-Platz a finales del siglo XVII; la primera piedra de la iglesia Maria Treu se colocó en 1716. La estructura principal, diseñada por Johann Lukas von Hildebrandt, quedó terminada en 1721. La bóveda monumental está cubierta por frescos de Franz Anton Maulbertsch de 1752–1753, considerados una obra cumbre del barroco vienés. La iglesia fue consagrada en 1771 y sigue siendo el centro de la parroquia escolapia más antigua del mundo."
+        },
+        {
+          "id": "fact_004",
+          "title": "Palais Strozzi: el palacio ajardinado que dio nombre a Strozzigrund",
+          "text": "La condesa Maria Katharina Strozzi adquirió terrenos en el antiguo Dürren Lerchenfeld en 1699 y mandó construir allí un pequeño palacio ajardinado antes de 1702, inicialmente como residencia de verano. Las parcelas no utilizadas dieron origen al suburbio de Strozzigrund, cuyo nombre pervive en la geografía del distrito. Tras la muerte de Strozzi, el palacio cambió varias veces de propietario; en 1753 María Teresa lo entregó al canciller Johann Karl, conde Chotek. Entre 1841 y 1919 albergó una institución estatal de educación femenina; desde 2015 es sede del Instituto de Estudios Avanzados."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schönbornpark: parque público en el antiguo jardín de un palacio aristocrático",
+          "text": "El actual Schönbornpark ocupa los terrenos del palacio ajardinado Schönborn, construido a comienzos del siglo XVIII por el vicecanciller imperial Friedrich Karl von Schönborn. El jardín era una amplia zona privada del palacio, pero el crecimiento urbano redujo su extensión. La ciudad de Viena compró el terreno restante en 1862 y lo abrió como parque público. Hoy ocupa alrededor de una hectárea y se caracteriza por árboles maduros y setos densos. Durante la Segunda Guerra Mundial se construyó allí un búnker y se modificó la red de caminos."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Theater in der Josefstadt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Josefstadt : cinq anciens faubourgs et le plus petit arrondissement de Vienne",
+          "text": "Le huitième arrondissement municipal de Vienne est issu de cinq anciennes communes indépendantes : Josefstadt, Altlerchenfeld, Alsergrund, Breitenfeld et Strozzigrund. Le faubourg de Josefstadt reçut son nom en 1700 en l’honneur du prince héritier Joseph, futur empereur Joseph Ier. Lors de l’intégration des faubourgs en 1850, le territoire fut d’abord rattaché au septième arrondissement ; après la réorganisation de 1861, il reçut son numéro actuel, le huitième. Avec environ 1,1 km², Josefstadt est le plus petit arrondissement de Vienne par sa superficie."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theater in der Josefstadt : le plus ancien théâtre de Vienne encore en activité continue",
+          "text": "Le théâtre ouvrit le 24 octobre 1788 comme petite scène de faubourg dans le jardin de l’auberge Zum goldenen Strauß. L’affluence conduisit à construire un nouvel édifice conçu par Josef Kornhäusel, inauguré le 3 octobre 1822. Ludwig van Beethoven dirigea personnellement son ouverture La Consécration de la maison lors de l’inauguration. Johann Nestroy et Ferdinand Raimund s’y produisirent également ; en 1924, Max Reinhardt entreprit une importante rénovation. Il est aujourd’hui considéré comme le plus ancien théâtre de Vienne toujours en activité."
+        },
+        {
+          "id": "fact_003",
+          "title": "Église piariste Maria Treu : un temple baroque orné de fresques de Franz Anton Maulbertsch",
+          "text": "Les piaristes commencèrent à construire leur ensemble sur l’actuelle Jodok-Fink-Platz à la fin du XVIIe siècle ; la première pierre de l’église Maria Treu fut posée en 1716. Le gros œuvre, conçu par Johann Lukas von Hildebrandt, fut achevé en 1721. Sa voûte monumentale est ornée de fresques de Franz Anton Maulbertsch datant de 1752–1753, considérées comme un sommet de la peinture baroque viennoise. L’église fut consacrée en 1771 et demeure le centre de la plus ancienne paroisse piariste du monde."
+        },
+        {
+          "id": "fact_004",
+          "title": "Palais Strozzi : le palais-jardin qui donna son nom au Strozzigrund",
+          "text": "La comtesse Maria Katharina Strozzi acquit en 1699 des terrains dans l’ancien Dürren Lerchenfeld et y fit construire avant 1702 un petit palais-jardin, d’abord conçu comme résidence d’été. Les terrains non utilisés donnèrent naissance au faubourg de Strozzigrund, dont le nom subsiste dans la géographie du quartier. Après la mort de Strozzi, le palais changea plusieurs fois de propriétaire ; en 1753, Marie-Thérèse l’offrit au chancelier Johann Karl, comte Chotek. De 1841 à 1919, il accueillit un établissement public d’enseignement pour jeunes filles ; depuis 2015, il abrite l’Institut für Höhere Studien."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schönbornpark : un parc public dans l’ancien jardin d’un palais aristocratique",
+          "text": "Le Schönbornpark actuel occupe le terrain du palais-jardin Schönborn, construit au début du XVIIIe siècle par le vice-chancelier impérial Friedrich Karl von Schönborn. Le jardin constituait à l’origine un vaste espace privé ; l’urbanisation en réduisit ensuite la superficie. La ville de Vienne acheta le terrain restant en 1862 et l’ouvrit au public comme parc. Aujourd’hui, il couvre environ un hectare et se caractérise par de grands arbres et des haies denses. Un bunker y fut également construit pendant la Seconde Guerre mondiale et le réseau des allées fut modifié."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Theater in der Josefstadt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Josefstadt: cinque antichi sobborghi e il distretto più piccolo di Vienna",
+          "text": "L’ottavo distretto municipale di Vienna nacque dall’unione di cinque comuni un tempo indipendenti: Josefstadt, Altlerchenfeld, Alsergrund, Breitenfeld e Strozzigrund. Il sobborgo di Josefstadt ricevette il nome nel 1700 in onore del principe ereditario Joseph, futuro imperatore Giuseppe I. Quando i sobborghi furono incorporati a Vienna nel 1850, l’area entrò inizialmente nel settimo distretto; dopo la riorganizzazione del 1861 ottenne l’attuale numero otto. Con circa 1,1 km², Josefstadt è il distretto più piccolo di Vienna per superficie."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theater in der Josefstadt: il teatro di Vienna più antico ancora in attività continuativa",
+          "text": "Il teatro aprì il 24 ottobre 1788 come piccolo palcoscenico suburbano nel giardino della locanda Zum goldenen Strauß. La crescita del pubblico portò a un nuovo edificio progettato da Josef Kornhäusel, inaugurato il 3 ottobre 1822. Ludwig van Beethoven diresse personalmente la sua ouverture La consacrazione della casa. Qui si esibirono anche Johann Nestroy e Ferdinand Raimund; nel 1924 Max Reinhardt realizzò un’importante ristrutturazione. Oggi è considerato il teatro più antico di Vienna ancora in attività."
+        },
+        {
+          "id": "fact_003",
+          "title": "Chiesa dei Piaristi Maria Treu: tempio barocco con affreschi di Franz Anton Maulbertsch",
+          "text": "I Piaristi iniziarono a costruire il loro complesso nell’attuale Jodok-Fink-Platz alla fine del XVII secolo; la prima pietra della chiesa Maria Treu fu posata nel 1716. La struttura principale, progettata da Johann Lukas von Hildebrandt, fu completata nel 1721. La volta monumentale è ricoperta dagli affreschi di Franz Anton Maulbertsch del 1752–1753, considerati un capolavoro della pittura barocca viennese. La chiesa fu consacrata nel 1771 ed è tuttora il centro della più antica parrocchia piarista del mondo."
+        },
+        {
+          "id": "fact_004",
+          "title": "Palais Strozzi: il palazzo-giardino che diede il nome allo Strozzigrund",
+          "text": "La contessa Maria Katharina Strozzi acquistò nel 1699 alcuni terreni nell’antico Dürren Lerchenfeld e vi fece costruire entro il 1702 un piccolo palazzo-giardino, inizialmente destinato a residenza estiva. I terreni non utilizzati diedero origine al sobborgo di Strozzigrund, il cui nome sopravvive nella geografia del quartiere. Dopo la morte di Strozzi, il palazzo passò più volte di proprietà; nel 1753 Maria Teresa lo donò al cancelliere Johann Karl conte Chotek. Dal 1841 al 1919 ospitò un istituto statale per l’istruzione femminile; dal 2015 è sede dell’Institut für Höhere Studien."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schönbornpark: parco pubblico nell’antico giardino di un palazzo aristocratico",
+          "text": "L’attuale Schönbornpark occupa il terreno del palazzo-giardino Schönborn, fatto costruire all’inizio del XVIII secolo dal vicecancelliere imperiale Friedrich Karl von Schönborn. Il giardino era inizialmente una vasta area privata, ma l’urbanizzazione ne ridusse l’estensione. La città di Vienna acquistò l’area rimanente nel 1862 e la aprì al pubblico come parco. Oggi misura circa un ettaro ed è caratterizzato da alberi maturi e fitte siepi. Durante la Seconda guerra mondiale vi fu costruito anche un bunker e il tracciato dei sentieri fu modificato."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Theater in der Josefstadt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Josefstadt: vijf historische voorsteden en het kleinste district van Wenen",
+          "text": "Het achtste Weense stadsdistrict ontstond uit vijf voormalige zelfstandige gemeenten: Josefstadt, Altlerchenfeld, Alsergrund, Breitenfeld en Strozzigrund. De voorstad Josefstadt kreeg haar naam in 1700 ter ere van kroonprins Joseph, de latere keizer Jozef I. Toen de voorsteden in 1850 bij Wenen werden gevoegd, viel het gebied aanvankelijk onder het zevende district; na de herindeling van 1861 kreeg het het huidige nummer acht. Met ongeveer 1,1 km² is Josefstadt het kleinste Weense district naar oppervlakte."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theater in der Josefstadt: het oudste nog continu bespeelde theater van Wenen",
+          "text": "Het theater opende op 24 oktober 1788 als klein voorstadstoneel in de tuin van herberg Zum goldenen Strauß. Door de groeiende belangstelling kwam er een nieuw gebouw van Josef Kornhäusel, geopend op 3 oktober 1822. Ludwig van Beethoven dirigeerde persoonlijk zijn ouverture Die Weihe des Hauses bij de opening. Ook Johann Nestroy en Ferdinand Raimund traden er op; in 1924 verbouwde Max Reinhardt het theater ingrijpend. Het geldt tegenwoordig als het oudste nog actieve theater van Wenen."
+        },
+        {
+          "id": "fact_003",
+          "title": "Piaristenkirche Maria Treu: barokke kerk met fresco’s van Franz Anton Maulbertsch",
+          "text": "De piaristen begonnen aan het einde van de zeventiende eeuw met de bouw van hun complex aan het huidige Jodok-Fink-Platz; de eerste steen van de kerk Maria Treu werd in 1716 gelegd. Het hoofdgebouw naar ontwerp van Johann Lukas von Hildebrandt was in 1721 voltooid. De monumentale gewelven zijn versierd met fresco’s van Franz Anton Maulbertsch uit 1752–1753, een hoogtepunt van de Weense barokschilderkunst. De kerk werd in 1771 ingewijd en is nog altijd het centrum van de oudste piaristenparochie ter wereld."
+        },
+        {
+          "id": "fact_004",
+          "title": "Palais Strozzi: het tuinpaleis waaraan Strozzigrund zijn naam dankt",
+          "text": "Gravin Maria Katharina Strozzi kocht in 1699 grond in het toenmalige Dürren Lerchenfeld en liet daar vóór 1702 een klein tuinpaleis bouwen, aanvankelijk als zomerverblijf. De niet gebruikte grond ontwikkelde zich tot de voorstad Strozzigrund; de naam leeft voort in de lokale geografie van het district. Na Strozzi’s dood wisselde het paleis meerdere keren van eigenaar; in 1753 schonk Maria Theresia het aan hofkanselier Johann Karl graaf Chotek. Van 1841 tot 1919 was er een staatsopleiding voor meisjes gevestigd; sinds 2015 is het de zetel van het Institut für Höhere Studien."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schönbornpark: openbaar park in de voormalige tuin van een adellijk paleis",
+          "text": "Het huidige Schönbornpark ligt op het terrein van het tuinpaleis Schönborn, dat aan het begin van de achttiende eeuw werd gebouwd door rijksvicekanselier Friedrich Karl von Schönborn. De tuin was oorspronkelijk een groot privégebied; door de groei van de stad werd het terrein later kleiner. De stad Wenen kocht het resterende gebied in 1862 en opende het als openbaar park. Het park is ongeveer één hectare groot en wordt gekenmerkt door oude bomen en dichte heggen. Tijdens de Tweede Wereldoorlog werd er ook een bunker gebouwd en veranderde het padennetwerk."
+        }
+      ]
+    }
+  }
 }
