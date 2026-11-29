@@ -20,7 +20,8 @@
       "sources": [
         "s1",
         "s2",
-        "s3"
+        "s3",
+        "s18"
       ],
       "location": null,
       "map_category": "historical_monument"
@@ -33,7 +34,8 @@
       "priority": "B",
       "sources": [
         "s1",
-        "s4"
+        "s4",
+        "s19"
       ],
       "location": {
         "name": "Kaštieľ rodiny Szokolóczi",
@@ -65,8 +67,7 @@
       "priority": "B",
       "sources": [
         "s5",
-        "s6",
-        "s7"
+        "s6"
       ],
       "location": {
         "name": "Kostel svatých Petra a Pavla",
@@ -87,7 +88,8 @@
       "sources": [
         "s2",
         "s3",
-        "s8"
+        "s8",
+        "s16"
       ],
       "location": null,
       "map_category": "viewpoint_landscape"
@@ -99,17 +101,18 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
+        "s3",
         "s9",
         "s10",
-        "s11"
+        "s17"
       ],
       "location": {
-        "name": "Vrchol Prieľačina – orientační bod v prostoru rezervace",
+        "name": "Vrchol Prieľačina – orientační bod na hřebeni",
         "lat": 48.70694,
         "lon": 17.99194,
-        "type": "nature_reserve",
-        "accuracy": "area_representative",
-        "source": "https://www.skgeodesy.sk/files/sk/slovensky/ugkk/rezortne-periodika/nazvoslovne_informacie/ni47.pdf"
+        "type": "hill",
+        "accuracy": "exact",
+        "source": "https://soaringweb.org/TP/Dubnica/control_points.html"
       },
       "map_category": "nature"
     },
@@ -188,12 +191,6 @@
       "type": "specialist"
     },
     {
-      "id": "s7",
-      "title": "Kostol v Hôrke nad Váhom – Rádio Regina Západ, STVR",
-      "url": "https://reginazapad.stvr.sk/relacie-a-rubriky/aktualne-rubriky/dominanty/207126/kostol-v-horke-nad-vahom",
-      "type": "news"
-    },
-    {
       "id": "s8",
       "title": "O obci – geografické podmínky a Hôrčanská dolina",
       "url": "https://horkanadvahom.obecnyarchiv.sk/default/default/3847_o-obci.html",
@@ -240,6 +237,30 @@
       "title": "PSČ 916 32 – Hôrka nad Váhom",
       "url": "https://www.pscpsc.eu/sk/postove-smerovacie-cislo/horka-nad-vahom%2C916-32",
       "type": "other"
+    },
+    {
+      "id": "s16",
+      "title": "Výročná správa obce Hôrka nad Váhom 2022",
+      "url": "https://horkanadvahom.sk/wp-content/uploads/dokumenty/vyrocne-spravy/vyrocna-sprava-2022-plkkuk.pdf",
+      "type": "official"
+    },
+    {
+      "id": "s17",
+      "title": "Preliačina – souřadnice vrcholu, Worldwide Soaring Turnpoint Exchange",
+      "url": "https://soaringweb.org/TP/Dubnica/control_points.html",
+      "type": "other"
+    },
+    {
+      "id": "s18",
+      "title": "Z histórie obce Hôrka nad Váhom – Farnosť Hrádok",
+      "url": "https://hradok.fara.sk/z-historie-obce-horka-nad-vahom/",
+      "type": "official"
+    },
+    {
+      "id": "s19",
+      "title": "Kaštieľ rodiny Szokolóczi – Turistika.cz",
+      "url": "https://www.turistika.cz/mista/horka-nad-vahom-kastiel-rodiny-szokoloczi/detail",
+      "type": "specialist"
     }
   ],
   "translations": {
