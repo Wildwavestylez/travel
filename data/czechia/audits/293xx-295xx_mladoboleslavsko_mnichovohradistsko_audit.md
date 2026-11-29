@@ -1,8 +1,8 @@
 # Auditní tahák — Mladoboleslavsko a Mnichovohradišťsko (293xx–295xx)
 
 **Kanonické ID:** `CZ-MLADOBOLESLAVSKO-MNICHOVOHRADISTSKO-293XX-295XX`  
-**Stav:** REOPENED — ADMINISTRATIVE SCHEMA MISMATCH — 40/40 PSČ PUBLISHED V5  
-**Poslední checkpoint:** 2026-11-29 — navazující kontrola turistické úplnosti doplnila 3 zásadní fakty do 29301 a 1 osobnost do 29501; všech 7 jazyků a 4 mapové body ověřeny read-backem. Všech 40 PSČ zůstává V5/published. Záloha z 2026-11-28 je ověřena, ale tyto čtyři nové položky neobsahuje; nová záloha nebyla spuštěna, protože vyžaduje výslovný pokyn uživatele.  
+**Stav:** AUDIT PASS — ADMINISTRATIVE JSON VERIFIED — 40/40 PSČ PUBLISHED V5  
+**Poslední checkpoint:** 2026-11-29 — navazující kontrola turistické úplnosti doplnila 3 zásadní fakty do 29301 a 1 osobnost do 29501; všech 7 jazyků a 4 nové mapové body ověřeny read-backem. Následný cílený read-back všech 40 PSČ potvrdil `content.city`, `content.county` a `content.state` vyplněné 40/40; okres 39× Mladá Boleslav a 1× Praha-východ. Všech 40 PSČ zůstává V5/published. Záloha z 2026-11-28 je ověřena, ale čtyři nová fakta/mapové body neobsahuje; nová záloha nebyla spuštěna, protože vyžaduje výslovný pokyn uživatele.  
 **Rozsah:** 40 přesných PSČ podle `data/czechia/sequence.json` a `data/czechia/reference/ruian_postcodes.csv`.
 
 ## 1. Závazné podklady
@@ -263,7 +263,7 @@ Významné zdroje pro další práci:
 6. **Reklamní scan proveden pro všech 40 PSČ a všech 7 jazyků:** hledání explicitních CTA a komerčních frází (rezervujte/kupte nyní, slevové kódy, speciální nabídky, sledujte nás, subscribe apod.) nevrátilo žádnou shodu. Scan je lexikální kontrola; případné obecné formulace o návštěvě a vstupném se posuzují v sémantické revizi.
 7. **Oficiální sídla obsluhujících pošt prověřena pro všech 40 PSČ** proti seznamu pošt České pošty a detailům aktuálních poboček; adresní místa a části obcí byly porovnány s RÚIAN/ČSÚ. `content.city` odpovídá fyzické obci pobočky ve všech 40 záznamech; nebylo nutné měnit žádnou hodnotu `city`, `county` ani `state`. Byly však doplněny čtyři chybějící hodnoty `district` a `district_type=municipal_part`: `29301` Mladá Boleslav II, `29430` Dolní Cetno (obec Niměřice), `29471` Benátky nad Jizerou I a `29479` Střížovice (obec Kropáčova Vrutice). Zbylých 36 hodnot `district:null` je správně, protože adresa pošty leží v hlavní části příslušné obce. Zdroje České pošty a územního členění jsou připojeny k dotčeným záznamům.
 8. **Strukturální a enum scan proveden pro všech 40 českých PSČ:** 0 duplicitních ID uvnitř záznamů, 0 chybějících povinných polí u faktů, 0 master textů pod 350 znaků, 0 chybějících překladových ID v kterémkoli ze 7 jazyků, 0 neplatných hodnot `category`, `map_category`, `location.type` a `location.accuracy`. Počty faktů a jazykových sad souhlasí; 29413 byl výslovně ověřen s `country_code='CZ'`, protože v DB existuje i nesouvisející německý záznam se stejným PSČ.
-9. **Mapové body prověřeny, synchronizace odložena:** `explorer_map_points` obsahuje 9 272 českých bodů, ale pro všech 40 auditovaných PSČ má 0 řádků. Kontrolní vzorek existujícího bodu 10000 ukazuje vazbu na `status=published`, `data_version=5`; auditovaná oblast zůstává na V1 a nebyla publikována. Do mapové tabulky se proto nyní nic nevkládá ani nepřepisuje — synchronizace je blokována pravidlem nevydávat V5/published bez výslovného pokynu.
+9. **Mapové body — historický a aktuální stav:** před následnou publikací/synchronizací byl v původním průchodu zaznamenán nulový počet bodů pro auditovaný blok. Po výslovném publikování V5 byly do `explorer_map_points` doplněny body podle aktuálního produkčního postupu. Read-back 2026-11-29 potvrdil u 29301 celkem 19 mapových bodů (včetně 3 nových) a u 29501 celkem 20 mapových bodů (včetně 1 nového). V tomto následném kroku nebyly měněny žádné další mapové body.
 
 ## 8. Pravidla dokončení
 
