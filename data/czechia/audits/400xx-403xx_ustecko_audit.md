@@ -307,3 +307,23 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40011 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40301.
+
+
+## 21. Detailní kontrola překladů — 40301
+
+**Stav:** dokončeno pro celé PSČ 40301; všech 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Ověřeny zejména nejisté autorství projektu železniční budovy a výslovné upozornění, že atribuce Negrellimu či Schnirchovi není doložena; geologický a historický popis Mlynářova kamene; nejisté datování kaple sv. Anny a přesné vysvětlení sousoší sv. Anny Samotřetí; význam názvu „České Merano“ a německého historického označení obce.
+
+### Provedená oprava
+
+- **fact_003 / NL:** chybný a neidiomatický titul „De Sint-Ann kapel“ opraven na správné nizozemské složené slovo „De Sint-Annakapel“.
+
+### Read-back a validace
+
+- Opraveno 1 překladové pole (NL title fact_003); cílený read-back potvrdil nové znění.
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40301 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40302.
