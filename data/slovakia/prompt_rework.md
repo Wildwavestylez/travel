@@ -382,10 +382,10 @@ Before saving, compare the seven versions side by side for factual equivalence, 
 
 Prefer primary and official sources, the institution responsible for the subject, the relevant municipality or region, national-park administration, Slovak heritage authority, museums, archives, universities and specialist institutions. Use reputable specialist and regional sources for corroboration and detail.
 
-- Every fact's `sources` array contains source IDs only (for example `s1`, `s2`), each matching exactly one `id` in the top-level `sources` registry.
+- Every fact's `sources` array contains direct URLs only; each URL must exactly match one `url` in the top-level `sources` registry.
 - Every source must support the specific claim for which it is cited.
 - A source mentioning only the wider town/region does not prove a specific site's location or a fact's claims.
-- Each top-level source registry entry contains `id`, `title`, `url` and `type`; do not duplicate registry entries.
+- Each top-level source registry entry contains `title`, `url` and `type`; do not duplicate URLs or registry entries.
 - The `location.source` URL remains a direct URL and must directly support the chosen map point.
 - Use direct, valid and traceable URLs.
 - Never invent facts, citations, source URLs, authors or publication details.
@@ -400,7 +400,7 @@ Use a photo only if it genuinely represents the record or an important fact and 
 
 Follow the exact Slovak schema for every field, required property, type, enum and nullability. Do not add research notes, candidate lists, coverage ledgers, editorial comments or unsupported metadata to production JSON unless the schema explicitly permits them. Keep working notes outside the production record.
 
-Every fact-level source ID must resolve to exactly one matching top-level `sources[].id`, whose URL supports the cited claim. Every non-null fact location must have the exact required structure and controlled values. Every translation must preserve the corresponding fact identity and order. Do not alter the shared record architecture.
+Every fact-level source URL must resolve to exactly one matching top-level `sources[].url`, and that source must support the cited claim. Every non-null fact location must have the exact required structure and controlled values. Every translation must preserve the corresponding fact identity and order. Do not alter the shared record architecture.
 
 ## 10. Basic validation, save and completion
 
@@ -420,7 +420,7 @@ Perform one final basic validation pass after the editorial, geographic and tran
 - every fact has an explicit `location` property and exactly one valid `map_category`;
 - every non-null location has valid WGS84 coordinates, name, type, accuracy and supporting location source;
 - `null` is retained only after applying the full fallback hierarchy;
-- every fact-level source ID resolves to exactly one top-level `sources[].id`, and the registry URL supports the cited claim;
+- every fact-level source URL resolves to exactly one top-level `sources[].url`, and the registry source supports the cited claim;
 - the Czech original and all seven language versions are complete, aligned by fact ID/order and independently understandable;
 - IDs are unique and conform to the schema;
 - photo metadata is valid or `null`;
