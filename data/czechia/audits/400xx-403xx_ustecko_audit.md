@@ -203,3 +203,19 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - Žádná další oprava nebyla nutná. PSČ 40001 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40002.
+
+
+## 15. Detailní kontrola překladů — 40002
+
+**Stav:** dokončeno pro celé PSČ 40002; všech 4 fakta porovnána s českým masterem ve všech šesti cílových jazycích (DE/EN/ES/FR/IT/NL). Kontrolovány názvy a vlastní jména, správné pojmenování Českého středohoří, historická chronologie, legendární versus doložené události, názvy filmů, železniční terminologie, čísla a kulturní klasifikace. Překlady jsou významově úplné a odpovídají českému masteru; v tomto průchodu nebyla nalezena další prokazatelná chyba, proto nebyl proveden žádný zápis do Supabase.
+
+### Read-back a validace
+
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- Dřívější oprava názvů Českého středohoří v FR a IT u fact_001 zůstává správná a byla při kontrole potvrzena.
+- PSČ 40002 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40003.
