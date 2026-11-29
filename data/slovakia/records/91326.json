@@ -21,11 +21,11 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s2",
-        "s3",
-        "s5",
-        "s6",
-        "s16"
+        "https://www.slovensko.sk/sk/lokality/_353d3919-c01a-46c1-b434-bb272884064c",
+        "https://motesice.sk/chov-koni-v-motesiciach",
+        "https://www.motesice.sk/wp-content/uploads/2018/06/pr-motesice-2015-_2023_verejne-prerokovanie.pdf",
+        "https://poi.oma.sk/n6556886184",
+        "https://www.furioso.sk/"
       ],
       "map_category": "sports_venue",
       "location": {
@@ -45,10 +45,10 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s2",
-        "s4",
-        "s5",
-        "s7"
+        "https://www.slovensko.sk/sk/lokality/_353d3919-c01a-46c1-b434-bb272884064c",
+        "https://motesice.sk/zivot-v-motesiciach-po-oslobodeni",
+        "https://www.motesice.sk/wp-content/uploads/2018/06/pr-motesice-2015-_2023_verejne-prerokovanie.pdf",
+        "https://poi.oma.sk/w282950595"
       ],
       "map_category": "architecture",
       "location": {
@@ -68,9 +68,9 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s2",
-        "s5",
-        "s8"
+        "https://www.slovensko.sk/sk/lokality/_353d3919-c01a-46c1-b434-bb272884064c",
+        "https://www.motesice.sk/wp-content/uploads/2018/06/pr-motesice-2015-_2023_verejne-prerokovanie.pdf",
+        "https://www.pamiatkynaslovensku.sk/dolne-motesice-kostol-narodenia-panny-marie"
       ],
       "map_category": "religious_site",
       "location": {
@@ -90,8 +90,8 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s9",
-        "s10"
+        "https://neporadza.sk/podstranka?stranka=347",
+        "https://poi.oma.sk/n7144640601"
       ],
       "map_category": "personality",
       "location": {
@@ -111,8 +111,8 @@
       "category": "local_story",
       "priority": "C",
       "sources": [
-        "s9",
-        "s11"
+        "https://neporadza.sk/podstranka?stranka=347",
+        "https://poi.oma.sk/n6839502508"
       ],
       "map_category": "viewpoint_landscape",
       "location": {
@@ -132,8 +132,8 @@
       "category": "heritage_and_monuments",
       "priority": "D",
       "sources": [
-        "s9",
-        "s12"
+        "https://neporadza.sk/podstranka?stranka=347",
+        "https://poi.oma.sk/w129366312"
       ],
       "map_category": "religious_site",
       "location": {
@@ -153,8 +153,8 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s13",
-        "s14"
+        "https://petrovalehota.sk/podstranka?stranka=3238",
+        "https://apsida.sk/c/15555/petrova-lehota"
       ],
       "map_category": "religious_site",
       "location": {
@@ -170,97 +170,81 @@
   ],
   "sources": [
     {
-      "id": "s1",
       "title": "Slovenská pošta – oficiálne vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Ústredný portál verejnej správy – Motešice, miestne časti a pamiatky",
       "url": "https://www.slovensko.sk/sk/lokality/_353d3919-c01a-46c1-b434-bb272884064c",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Motešice – Chov koní v Motešiciach",
       "url": "https://motesice.sk/chov-koni-v-motesiciach",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Motešice – Život v Motešiciach po oslobodení",
       "url": "https://motesice.sk/zivot-v-motesiciach-po-oslobodeni",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Obec Motešice – Program rozvoja obce 2015–2023",
       "url": "https://www.motesice.sk/wp-content/uploads/2018/06/pr-motesice-2015-_2023_verejne-prerokovanie.pdf",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "OpenStreetMap / OMA – Žrebčín Motešice, súradnice a poloha",
       "url": "https://poi.oma.sk/n6556886184",
       "type": "other"
     },
     {
-      "id": "s7",
       "title": "OpenStreetMap / OMA – Kaštieľ Horné Motešice, súradnice a poloha",
       "url": "https://poi.oma.sk/w282950595",
       "type": "other"
     },
     {
-      "id": "s8",
       "title": "Pamiatky na Slovensku – Kostol Narodenia Panny Márie, Dolné Motešice",
       "url": "https://www.pamiatkynaslovensku.sk/dolne-motesice-kostol-narodenia-panny-marie",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Obec Neporadza – história obce, Alfonz Bednár a dvojkríž na Hôrke",
       "url": "https://neporadza.sk/podstranka?stranka=347",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "OpenStreetMap / OMA – Pamätník Alfonza Bednára, Rožňová Neporadza",
       "url": "https://poi.oma.sk/n7144640601",
       "type": "other"
     },
     {
-      "id": "s11",
       "title": "OpenStreetMap / OMA – vrch Hôrka, Rožňová Neporadza",
       "url": "https://poi.oma.sk/n6839502508",
       "type": "other"
     },
     {
-      "id": "s12",
       "title": "OpenStreetMap / OMA – Kaplnka Panny Márie, Kráľovnej anjelov, Bošianska Neporadza",
       "url": "https://poi.oma.sk/w129366312",
       "type": "other"
     },
     {
-      "id": "s13",
       "title": "Obec Petrova Lehota – História obce",
       "url": "https://petrovalehota.sk/podstranka?stranka=3238",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Apsida – Kostol sv. Michala archanjela, Petrova Lehota",
       "url": "https://apsida.sk/c/15555/petrova-lehota",
       "type": "specialist"
     },
     {
-      "id": "s15",
       "title": "OpenStreetMap / OMA – Obecný úrad Motešice, súradnice a poloha",
       "url": "https://poi.oma.sk/n6538980777",
       "type": "other"
     },
     {
-      "id": "s16",
       "title": "Žrebčín Motešice – oficiálna stránka areálu a jazdeckých aktivít",
       "url": "https://www.furioso.sk/",
       "type": "official"
