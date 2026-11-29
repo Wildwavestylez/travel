@@ -21,7 +21,7 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1"
+        "https://katov.eu/obec/dejiny-obce/"
       ],
       "location": null,
       "map_category": "historic_city"
@@ -33,7 +33,7 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s2"
+        "https://katov.eu/obec/dejiny-obce/"
       ],
       "location": null,
       "map_category": "local_culture"
@@ -45,8 +45,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s3",
-        "s4"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_1c057d60-301e-429d-abe7-5a1750b7c8d3",
+        "https://prietrzka.sk/wp-content/uploads/2021/02/V%C3%BDro%C4%8Dn%C3%A1-spr%C3%A1va-2017.pdf"
       ],
       "location": null,
       "map_category": "historic_city"
@@ -58,9 +58,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s5",
-        "s6",
-        "s7"
+        "https://www.pamiatkynaslovensku.sk/prietrzka-lurdska-jaskyna-pri-kostole",
+        "https://zmo-zahorie.sk/prietrzka/",
+        "https://prietrzka.sk/"
       ],
       "location": {
         "name": "Kostel sv. Rozálie, Prietržka",
@@ -79,8 +79,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s8",
-        "s9"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_25845127-0e9b-4904-9792-e6bf234df3c0",
+        "https://zmo-zahorie.sk/vradiste/"
       ],
       "location": null,
       "map_category": "archaeological_site"
@@ -92,9 +92,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s10",
-        "s11",
-        "s12"
+        "https://www.vradiste.sk/18191/kostol-sv-anny",
+        "https://www.pamiatkynaslovensku.sk/vradiste-kostol-sv-anny",
+        "https://www.vradiste.sk/data/news_files/vradiste.sk/51877/SoHSEAUPDVradistefinal.pdf"
       ],
       "location": {
         "name": "Kostel sv. Anny, Vrádište",
@@ -113,8 +113,8 @@
       "category": "people",
       "priority": "A",
       "sources": [
-        "s13",
-        "s14"
+        "https://www.zahorskemuzeum.sk/en/bajan-juraj-paulin-12-4-1721-vradiste-15-7-1792-skalica/",
+        "https://ezahorie.sk/index.php?Itemid=92&catid=82%3Aosobnosti&id=3847%3Abajan-paulin-juraj&lang=en&option=com_content&view=article"
       ],
       "location": null,
       "map_category": "personality"
@@ -137,97 +137,81 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Kátov – Dejiny obce",
       "url": "https://katov.eu/obec/dejiny-obce/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Kátov – Ľudový kroj",
       "url": "https://katov.eu/obec/dejiny-obce/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Ústredný portál verejnej správy – Prietržka",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_1c057d60-301e-429d-abe7-5a1750b7c8d3",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Prietržka – Výročná správa 2017",
       "url": "https://prietrzka.sk/wp-content/uploads/2021/02/V%C3%BDro%C4%8Dn%C3%A1-spr%C3%A1va-2017.pdf",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Pamiatky na Slovensku – Kostol sv. Rozálie, Prietržka",
       "url": "https://www.pamiatkynaslovensku.sk/prietrzka-lurdska-jaskyna-pri-kostole",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "ZMO Záhorie – Prietržka",
       "url": "https://zmo-zahorie.sk/prietrzka/",
       "type": "regional"
     },
     {
-      "id": "s7",
       "title": "Obec Prietržka – Oficiálne stránky",
       "url": "https://prietrzka.sk/",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Ústredný portál verejnej správy – Vrádište",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_25845127-0e9b-4904-9792-e6bf234df3c0",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "ZMO Záhorie – Vrádište",
       "url": "https://zmo-zahorie.sk/vradiste/",
       "type": "regional"
     },
     {
-      "id": "s10",
       "title": "Obec Vrádište – Kostol sv. Anny",
       "url": "https://www.vradiste.sk/18191/kostol-sv-anny",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Pamiatky na Slovensku – Kostol sv. Anny, Vrádište",
       "url": "https://www.pamiatkynaslovensku.sk/vradiste-kostol-sv-anny",
       "type": "specialist"
     },
     {
-      "id": "s12",
       "title": "Obec Vrádište – Územný plán a hodnotenie kultúrnych pamiatok",
       "url": "https://www.vradiste.sk/data/news_files/vradiste.sk/51877/SoHSEAUPDVradistefinal.pdf",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Záhorské múzeum – Juraj Paulín Bajan",
       "url": "https://www.zahorskemuzeum.sk/en/bajan-juraj-paulin-12-4-1721-vradiste-15-7-1792-skalica/",
       "type": "museum"
     },
     {
-      "id": "s14",
       "title": "eZáhorie – Paulín Juraj Bajan",
       "url": "https://ezahorie.sk/index.php?Itemid=92&catid=82%3Aosobnosti&id=3847%3Abajan-paulin-juraj&lang=en&option=com_content&view=article",
       "type": "regional"
     },
     {
-      "id": "s15",
       "title": "Slovenská pošta – zoznam pôšt",
       "url": "https://www.posta.sk/subory/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Úrad geodézie, kartografie a katastra SR – Register adries",
       "url": "https://www.minv.sk/?register-adries",
       "type": "official"
