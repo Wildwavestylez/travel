@@ -626,3 +626,37 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40339 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40340.
+
+
+## 37. Detailní kontrola překladů — 40340 a souhrn E2
+
+**Stav:** dokončeno pro celé PSČ 40340; všechna 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala návštěvu Fridricha II. Velikého v Božtěšicích, odlišení doložených událostí od místních pověstí ve Skoroticích, historický požár Strážek a vznik kaple sv. Floriána a stavební/architektonickou terminologii tvrze v Habrovicích.
+
+### Provedená oprava
+
+- **fact_001 / DE, ES, FR, IT, NL:** doplněno, že dobrou pověst měla místní zelenina obecně a zvláště proslulé byly božtěšické okurky, které se vyvážely. Anglická verze již tento rozdíl zachovávala.
+
+### Read-back a validace 40340
+
+- Opraveno 5 překladových polí (text fact_001 v DE/ES/FR/IT/NL); cílený read-back potvrdil nové znění.
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40340 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+### Souhrnný read-back E2 — celý rozsah 400xx–403xx
+
+Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný read-back v Supabase:
+
+- 24/24 cílových záznamů, 112/112 českých faktů.
+- Všech 7 jazykových větví cs/de/en/es/fr/it/nl přítomno; počty faktů v každém jazyce odpovídají českému masteru u všech 24 záznamů.
+- 0 chybějících nebo prázdných cizojazyčných title/text položek.
+- 0 nesouladů ID mezi českými fakty a jejich překlady.
+- 0 českých master textů kratších než 350 znaků podle pravidla E2.
+- 0 null poloh.
+- 0 chybných statusů/verzí; všechny záznamy zůstávají ve stavu validated, data_version=1.
+
+**Závěr:** detailní sémantická a stylistická kontrola překladů E2 je dokončena pro všech 24 PSČ a 112 faktů. To není finální PASS celého auditu: nadále zbývá věcná kontrola opory zdrojů u jednotlivých tvrzení, kontrola oficiálních poštovních/správních údajů a závěrečná kontrola duplicit a tematického pokrytí. Publikace, záloha ani změna statusu nebyly provedeny.
+
+**Další krok:** zahájit věcnou kontrolu zdrojů od PSČ 40001, poté pokračovat v pořadí inventáře. Nepublikovat ani neměnit status/data_version bez uzavření všech auditních bran a výslovného pokynu uživatele.
