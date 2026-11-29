@@ -168,12 +168,14 @@ Tím je geografická výjimka G uzavřena. Neprováděla se žádná změna již
 - **40340 / fact_001:** všech šest překladů vynechávalo závěrečnou větu, která propojuje královskou návštěvu s každodenní historií zemědělské vsi. Doplněno v DE/EN/ES/FR/IT/NL.
 - **40338 / fact_006:** překlady vynechávaly důležité demografické údaje (1 104 obyvatel v roce 1930, 722 v roce 1950); EN/ES/FR/IT/NL navíc vynechaly údaj o přibližně 32 000 tunách vytěženého uhlí v roce 1907. Doplněno; německá verze údaj o těžbě již obsahovala.
 - **40323 / fact_001:** ve španělštině byl titul Karla Chotka „nejvyšší purkrabí“ nepřesně přeložen jako „gobernador supremo“. Opraveno na „gran burgrave“.
+- **40337 / fact_001:** španělské „centro de concentración“ mohlo mylně evokovat koncentrační tábor; vzhledem k českému „sběrné středisko“ opraveno na přesnější „centro de internamiento“.
 
 ### Read-back a rozsah
 
-- Změněné překladové položky: 22 překladových polí v 8 faktových řadách.
-- Cílený read-back po opravách potvrzen pro 40002, 40322, 40332, 40336, 40338, 40339, 40340 a 40323.
+- Změněné překladové položky: 23 překladových polí v 9 faktových řadách.
+- Cílený read-back po opravách potvrzen pro 40002, 40322, 40332, 40336, 40337, 40338, 40339, 40340 a 40323.
 - Všech 24 PSČ bylo zahrnuto do prvního průchodu; úplná věta-po-větě kontrola každého faktu a všech šesti překladů ještě není uzavřena.
+- Následný technický read-back po překladových opravách potvrdil: 24/24 řádků, 112 faktů, 0 chybných statusů/verzí, 0 chybějících jazykových klíčů, 0 rozdílů v počtech jazykových faktů, 0 prázdných cizojazyčných title/text položek a 0 null poloh.
 - Screening poměru délky českého textu a překladů nenašel chybějící ani extrémně krátké překladové položky; pod hranicí 62 % českého počtu slov nebyl žádný text. Pod hranicí 78 % se objevily pouze faktové řady 40338/fact_002 a 40338/fact_006; první zachovává hlavní fakta, druhá byla opravena výše.
 
 ### Omezení a další kroky
