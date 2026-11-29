@@ -688,3 +688,32 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 **Výsledek PSČ 40001:** zdrojová kontrola uzavřena s jednou evidovanou datovací nuancí u fact_004; věcná oprava provedena u fact_008. Záznam zůstává validated / data_version=1.
 
 **Další PSČ pro věcnou kontrolu zdrojů:** 40002.
+
+
+## 39. Věcná kontrola zdrojů — 40002
+
+**Stav:** faktové zdroje 40002 — PASS; správní údaje a poštovní obsluha — PASS WITH NOTE.
+
+### Výsledek po jednotlivých faktových řadách
+
+1. **fact_001 — Muzeum v přírodě Zubrnice:** Národní muzeum v přírodě potvrzuje historickou náves, roubenou chmelařskou usedlost čp. 61, školu, obchod, kostel, mlýn v Mlýnském údolí a status vesnické památkové rezervace od 1995. Historická stránka muzea popisuje poválečný odsun, úbytek obyvatel, hrozbu demolic v 60. letech a vznik muzea od 1977. Obsahově podloženo. Odkaz na historii muzea byl sjednocen na kanonickou variantu s www.
+2. **fact_002 — Zubrnická železnice:** provozovatel a město potvrzují výstavbu tratě 1889–1890, trasu Velké Březno–Lovečkovice–Verneřice–Úštěk, mimořádné stoupání, uzavření pravidelného provozu v roce 1978 a obnovení turistického provozu od 2010. Muzejní expozice dokládá vozidla Tatra Dm6 a maďarskou drezínu spojovanou s filmy Ostře sledované vlaky a Rebelové. Doplněn přímý odkaz provozovatele na historii tratě. Obsahově podloženo.
+3. **fact_003 — Stadice a Královské pole:** oficiální městské zdroje potvrzují pověst o Přemyslu Oráčovi jako legendu, pomník z roku 1841 z podnětu Nosticů, architekta F. Staumanna, reliéfy Josefa Maxe a status národní kulturní památky od 1962. Nepotvrzená legenda je v textu výslovně označena jako pověst, nikoli historický fakt. Obsahově podloženo. Nedostupný duplicitní odkaz Brána do Čech byl odstraněn; městské zdroje pokrývají tvrzení přímo.
+4. **fact_004 — kostel sv. Barbory v Dubicích:** oficiální obecní stránka a Památkový katalog potvrzují stavbu z roku 1579, luterský původ, přestavbu po rekatolizaci v roce 1643, požár roku 1820, zvon z roku 1595 od Brikcího z Cimperka, dochované stavební prvky a vyhlídkovou polohu nad Labem/Portou Bohemicou. Obsahově podloženo.
+
+### Správní údaje a poštovní obsluha
+
+- RÚIAN export pro PSČ 40002 potvrzuje platné PSČ s 3 264 adresními místy a pokrytím více obcí, včetně Zubrnic, Stadic a Dubic. Rozsah faktů napříč několika obcemi proto odpovídá skutečnému územnímu rozsahu kódu.
+- Pobočka „Ústí nad Labem 2“ je doložena na adrese Předmostí 1545/5 v Ústí nad Labem. Adresu potvrzují dokumenty v Registru smluv; RÚIAN/adresní zdroj ji lokalizuje do Ústí nad Labem-centrum. Seznam poboček uvádí pro tuto provozovnu PSČ 40002.
+- Aktuální detailní stránka České pošty pro identifikátor 40002 nebyla dostupná; proto zůstává administrativní část označena PASS WITH NOTE, nikoli bezvýhradným PASS. Nejsou zjištěny důvody pro změnu city/county/state/district; hodnoty zůstávají Ústí nad Labem / Ústí nad Labem / Ústecký kraj / Ústí nad Labem-centrum.
+- Root sources byly doplněny o přímý odkaz provozovatele železnice a dokument Registru smluv k pobočce Ústí nad Labem 2; duplicitní a neověřitelný odkaz Brána do Čech byl odstraněn.
+
+### Read-back a validace
+
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků; 0 prázdných překladových polí.
+- 0 faktových zdrojů chybějících v root_sources; 0 duplicitních root URL.
+
+**Výsledek PSČ 40002:** faktová část uzavřena PASS; správní/poštovní část PASS WITH NOTE kvůli nedostupnosti aktuálního detailu České pošty pro 40002. Záznam zůstává validated / data_version=1.
+
+**Další PSČ pro věcnou kontrolu zdrojů:** 40003.
