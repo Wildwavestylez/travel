@@ -347,3 +347,23 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40302 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40313.
+
+
+## 23. Detailní kontrola překladů — 40313
+
+**Stav:** dokončeno pro celé PSČ 40313; všech 3 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Ověřeny historické vrstvy kostela Nejsvětější Trojice a starší věže, majetková posloupnost řehlovického statku a tvrze, Bedřich z Bílé a poprava roku 1621, dále přenosná zvonička vidlák a její původ v Hliňanech.
+
+### Provedená oprava
+
+- **fact_002 / NL:** obecné „Boheemse Opstand“ zpřesněno na „Opstand van de Boheemse standen“, aby nizozemská verze správně vystihla české stavovské povstání.
+
+### Read-back a validace
+
+- Opraveno 1 překladové pole (NL text fact_002); cílený read-back potvrdil nové znění.
+- 3/3 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40313 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40317.
