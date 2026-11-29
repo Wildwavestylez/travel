@@ -1,4 +1,687 @@
 {
   "postcode": "1120",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Meidling",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Meidlinger Markt",
+  "representative_point": {
+    "lat": 48.18067,
+    "lon": 16.33313
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "category": "history",
+      "priority": "A",
+      "map_category": "historic_city",
+      "title": "Meidling: pět historických předměstí spojených do jednoho vídeňského obvodu",
+      "text": "Dnešní 12. vídeňský obvod vznikl spojením několika původně samostatných sídel a předměstí. Jméno Meidling se v písemných pramenech objevuje ve 12. století jako Murlingen, zatímco Hetzendorf je doložen už roku 1114. Vedle Unter- a Obermeidlingu patřily k historickým částem také Gaudenzdorf, Altmannsdorf a Hetzendorf. V roce 1892 byly tyto obce a předměstí začleněny do Vídně a vytvořily nový 12. obvod. Jeho dnešní podoba proto spojuje někdejší vinařské vesnice, průmyslová předměstí, železniční koridory i rozsáhlé obytné čtvrti.",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-12-2024.pdf",
+        "https://presse.wien.gv.at/1990/04/26/meidling-feiert-100-geburtstag"
+      ],
+      "location": {
+        "name": "Meidling – historické centrum obvodu",
+        "address": "Meidlinger Markt, 1120 Wien, Austria",
+        "lat": 48.18067,
+        "lon": 16.33313,
+        "type": "historic_district",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/de/W25793720"
+      }
+    },
+    {
+      "id": "fact_002",
+      "category": "history",
+      "priority": "A",
+      "map_category": "cultural_site",
+      "title": "Theresienbad: vídeňské lázně založené u sirného pramene objeveného roku 1755",
+      "text": "Historie Theresienbadu sahá do poloviny 18. století. Roku 1755 objevil majitel pozemku Abbé Pohl, že voda ze zdejší studny obsahuje síru a hodí se ke koupelím i pitným kú­rám. Císařovna Marie Terezie nechala koupit pozemek se zámečkem a pramenem a zřídit dřevěný lázeňský dům; do roku 1778 sloužil pouze císařské rodině, poté byl zpřístupněn veřejnosti. V 19. století se areál rozvíjel jako veřejné lázně a obec Unter-Meidling jej roku 1881 převzala do svého vlastnictví. Původní zařízení zničilo bombardování roku 1944. Nové městské lázně byly otevřeny roku 1955 a později rozšířeny o krytý bazén; dnešní provoz navazuje na více než 250 let dlouhou tradici místa.",
+      "sources": [
+        "https://presse.wien.gv.at/presse/2009/02/16/staedtisches-theresienbad-mit-neuem-energieeinspar-contracting",
+        "https://presse.wien.gv.at/historische-rk/1980/-/asset_publisher/wlyuW1CMwd9x/content/august-1980",
+        "https://www.wien.gv.at/freizeit/theresienbad"
+      ],
+      "location": {
+        "name": "Theresienbad",
+        "address": "Hufelandgasse 3, 1120 Wien, Austria",
+        "lat": 48.181868,
+        "lon": 16.328036,
+        "type": "swimming_pool",
+        "accuracy": "exact",
+        "source": "https://www.places2swim.com/locations/theresienbad-in-vienna-wien-vienna-austria/9151a9c6-f764-4ed5-b4d3-acae1498aed6"
+      }
+    },
+    {
+      "id": "fact_003",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "map_category": "local_culture",
+      "title": "Meidlinger Markt: živé tržiště, které slouží čtvrti už od roku 1873",
+      "text": "Meidlinger Markt byl otevřen 15. května 1873, ještě před začleněním Meidlingu do Vídně. Založila jej obecní samospráva Unter-Meidling jako místo každodenního zásobování rychle rostoucího předměstí. Původní dřevěné stánky nahradila při rozsáhlé přestavbě roku 1926 pevná jednotná skupina 24 stánkových bloků, z nichž každý obsahoval čtyři až šest prodejních jednotek. Po útlumu vídeňských tržišť na počátku 21. století následovala obnova a modernizace; dnes trh kombinuje tradiční prodej potravin, farmářské trhy a gastronomii. Jeho více než 150letá kontinuita z něj činí jedno z výrazných společenských center Meidlingu.",
+      "sources": [
+        "https://presse.wien.gv.at/presse/2023/09/14/morgen-150-jahre-meidlinger-markt",
+        "https://www.wien.gv.at/freizeit/meidlinger-markt-1120",
+        "https://www.wien.gv.at/recht/landesrecht-wien/rechtsvorschriften/pdf/abl/abl2018038s6-67.pdf"
+      ],
+      "location": {
+        "name": "Meidlinger Markt",
+        "address": "Niederhofstraße / Rosaliagasse, 1120 Wien, Austria",
+        "lat": 48.18067,
+        "lon": 16.33313,
+        "type": "market",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/de/W25793720"
+      }
+    },
+    {
+      "id": "fact_004",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "map_category": "castle",
+      "title": "Schloss Hetzendorf: barokní letní sídlo, které se proměnilo v módní školu",
+      "text": "Schloss Hetzendorf vyrostl na místě staršího Thunhofu; dnešní barokní podobu získal především v první polovině 18. století. Roku 1742 přešel do majetku dvorské komory a při přestavbách se na jeho podobě podíleli významní barokní architekti včetně Johanna Lukase von Hildebrandta, Antona Johanna Ospela a Nicolause Pacassiho. Zámecká kaple Nejsvětější Trojice vznikla v letech 1743–1745 a její interiér zdobí fresky. Po pádu monarchie přešel areál do majetku republiky. Od roku 1946 zde sídlí Modeschule Wien, městská škola zaměřená na módu a oděvní tvorbu. Zámecké místnosti a části parku se využívají také pro kulturní a společenské akce.",
+      "sources": [
+        "https://www.wien.gv.at/bildung/modeschule-schloss",
+        "https://www.wien.gv.at/bildung/modeschule-vermietung",
+        "https://www.buk.buwog.com/historical/pfarrerstoeckl-schloss-hetzendorf-wien",
+        "https://www.alleburgen.de/bd.php?id=23909"
+      ],
+      "location": {
+        "name": "Schloss Hetzendorf",
+        "address": "Hetzendorfer Straße 79, 1120 Wien, Austria",
+        "lat": 48.16585,
+        "lon": 16.30822,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.alleburgen.de/bd.php?id=23909"
+      }
+    },
+    {
+      "id": "fact_005",
+      "category": "history",
+      "priority": "B",
+      "map_category": "historic_city",
+      "title": "Khleslplatz v Altmannsdorfu: zachované jádro někdejší vinařské vesnice",
+      "text": "Altmannsdorf býval samostatnou vesnicí na jižním okraji Vídně a jeho jméno je písemně doloženo roku 1136. Jeho historická struktura se dochovala především na Khleslplatzu, jehož trojúhelníkový půdorys připomíná někdejší vesnickou náves typu Angerdorf. Místo bylo po staletí spojeno s vinařstvím a zemědělstvím; ještě v 17. století bylo Altmannsdorf popisováno jako významná vinařská obec. Roku 1443 převzal zdejší vrchnostenské panství řád bosých augustiniánů. Starý hospodářský dvůr byl v 19. století přestavován a sloužil mimo jiné jako obecní hostinec. Nejstarší kostelní stavbou dnešního 12. obvodu byla podle městských podkladů původní kaple sv. Osvalda, písemně doložená roku 1422.",
+      "sources": [
+        "https://dms.wien.gv.at/share/proxy/alfresco-noauth/api/internal/shared/node/YzI0ZTZhNWYtMzhlNy00ZjNmLThmZTAtN2UzMGQ5ZjYwMTIzLTAxYmI4ZGM0LWQxZmUtNDAzNi05MGMzLWY4NmNlMmI1MDRhYw-dfc86711-63f3-4bb6-b135-090601681cc7/content/Ver%C3%B6ffentlichung_8387_Vorlagebericht.pdf?a=true&c=force",
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-12-2024.pdf"
+      ],
+      "location": {
+        "name": "Khleslplatz – historické jádro Altmannsdorfu",
+        "address": "Khleslplatz, 1120 Wien, Austria",
+        "lat": 48.16256,
+        "lon": 16.32211,
+        "type": "historic_square",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/de/N3570491509"
+      }
+    },
+    {
+      "id": "fact_006",
+      "category": "history",
+      "priority": "B",
+      "map_category": "historical_monument",
+      "title": "Friedhof Meidling: hřbitov s kořeny v morové epidemii roku 1679",
+      "text": "Dějiny městského hřbitova v Meidlingu začaly slibem místní obce z roku 1679, kdy během velké morové epidemie přislíbila postavit kapli. Kaple sv. Jana Nepomuckého byla dokončena roku 1733 a stála v prostoru dnešní Niederhofstraße. S růstem obce přestala stačit a v letech 1842–1845 ji nahradil nový kostel na dnešním Migazziplatzu. Současný Friedhof Meidling byl otevřen roku 1862 poté, co starší pohřebiště dosáhla kapacitních limitů. Areál má přes 130 000 m² a přibližně 17 230 hrobových míst. Významnou součástí je památník obětí únorových bojů roku 1934, který připomíná násilí rakouské občanské války.",
+      "sources": [
+        "https://www.bestattungwien.at/de/web/friedhofe-wien/friedhof-meidling",
+        "https://www.friedhoefewien.at/documents/3959668/4771740/Meidling%2BDetailplan%2BUrnenhain.pdf/dc9ed76c-f240-837b-fb87-394ecc754d72?t=1652878774055"
+      ],
+      "location": {
+        "name": "Friedhof Meidling",
+        "address": "Haidackergasse 6, 1120 Wien, Austria",
+        "lat": 48.1733668,
+        "lon": 16.3407983,
+        "type": "cemetery",
+        "accuracy": "exact",
+        "source": "https://tng.adler-wien.eu/showmap.php?cemeteryID=19"
+      }
+    },
+    {
+      "id": "fact_007",
+      "category": "history",
+      "priority": "A",
+      "map_category": "technical_heritage",
+      "title": "Kabelwerk Meidling: průmyslový gigant, nucená práce a nové městské centrum",
+      "text": "Továrna Kabel- und Drahtwerke AG vznikla v Meidlingu roku 1903 na adrese Oswaldgasse 33 a během 20. století se stala jedním z nejvýznamnějších podniků obvodu i jeho největším zaměstnavatelem; v době rozkvětu zde pracovalo přes 700 lidí. Za nacistického režimu se však areál stal také místem nucené práce. V letech 1942–1945 zde fungoval tábor pro maďarské Židy; podle dokumentů citovaných městem žilo v době jedné inspekce v táboře 50 lidí, včetně sedmi dětí. Výroba byla definitivně ukončena v prosinci 1997 a přibližně osm hektarů brownfieldu se proměnilo v nové městské čtvrti s bydlením a veřejnými prostory. V květnu 2026 byla na místě odhalena pamětní deska připomínající nuceně nasazené.",
+      "sources": [
+        "https://www.wien.gv.at/meidling/gedenktafel-kabelwerk",
+        "https://presse.wien.gv.at/presse/2026/05/13/kaup-hasler-zankl-gedenktafel-erinnert-am-kabelwerk-meidling-an-ns-zwangsarbeit",
+        "https://smartcity.wien.gv.at/kabelwerk/",
+        "https://www.kabelwerk.at/info/geschichte-und-entwicklung/",
+        "https://www.bda.gv.at/dam/jcr%3Af9cf741d-120d-493b-9693-e3e5043f1b99/Katalog%20NS-Opferorte_Stand%20J%C3%83%C2%A4nner%202022_BF.pdf"
+      ],
+      "location": {
+        "name": "Kabelwerk – pamětní deska nucené práce",
+        "address": "Oswaldgasse 33, 1120 Wien, Austria",
+        "lat": 48.16557,
+        "lon": 16.32576,
+        "type": "memorial_site",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/de/N139091915"
+      }
+    },
+    {
+      "id": "fact_008",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "technical_heritage",
+      "title": "Bahnhof Wien Meidling: železniční stanice z roku 1841, která převzala část role Südbahnhofu",
+      "text": "Železniční stanice Meidling vznikla v souvislosti s otevřením trati Wien–Gloggnitz dne 20. června 1841. Z původní zastávky se postupně stal významný přestupní uzel: roku 1860 se zde propojily jižní a západní železniční směry a v dalších desetiletích přibyly další tratě. Stanice se stala důležitou součástí vídeňské příměstské dopravy; od roku 1962 tudy vede hlavní trasa vídeňské S-Bahn. Po zbourání Südbahnhofu a výstavbě nového hlavního nádraží převzala Meidling v prosinci 2009 funkci hlavního jižního dálkového železničního uzlu. Dnešní modernizovaný komplex propojuje dálkové vlaky, S-Bahn, metro U6, tramvaje a autobusy a patří k nejdůležitějším dopravním bodům jižní Vídně.",
+      "sources": [
+        "https://bahnhof.oebb.at/de/wien/wien-meidling",
+        "https://www.s-bahn.wien/dam/jcr%3Adf90b815-e733-430f-81a1-5e4f2959b428/SBW_130x100_Tafeln_230811-komprimiert.pdf",
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-12-2024.pdf"
+      ],
+      "location": {
+        "name": "Bahnhof Wien Meidling",
+        "address": "Eichenstraße, 1120 Wien, Austria",
+        "lat": 48.17453,
+        "lon": 16.33397,
+        "type": "railway_station",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/de/17889088"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post führt die Filiale 1120 an der Bonygasse 8, Stiege 2; die Post-Standortliste mit Post-Webdruck und die offizielle Phila-Punkte-Liste bestätigen die Zuordnung des Filialstandorts zum PLZ-Code 1120. Statistik Austria und die Stadt Wien ordnen die Adresse und das Gebiet der Gemeinde Wien und dem 12. Gemeindebezirk Meidling zu. Eine vollständige amtliche PLZ-Polygonabgrenzung wird nicht behauptet.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post AG",
+    "postcode_source_dataset": "Österreichische Post – Postfilialen mit Post-Webdruck; Österreichische Post – Phila-Punkte; Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis",
+    "postcode_source_release": "Postfilialen mit Post-Webdruck 2022; Phila-Punkte, Stand 01.01.2024; Statistik Austria Verzeichnis 2026",
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Österreichische Post listet die Filiale 1120 an der Bonygasse 8, Stiege 2, 1120 Wien. Weitere Filialstandorte mit eigenen internen Postleitzahlen im Bezirk sind nicht mit der geografischen PLZ 1120 gleichzusetzen.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis 2026; Stadt Wien – Meidling in Zahlen 2024; BEV Adressregister als zuständige Adressevidenz."
+  },
+  "sources": [
+    {
+      "title": "Stadt Wien – Meidling in Zahlen 2024",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-12-2024.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Meidling feiert 100. Geburtstag",
+      "url": "https://presse.wien.gv.at/1990/04/26/meidling-feiert-100-geburtstag",
+      "type": "archive"
+    },
+    {
+      "title": "Stadt Wien – Theresienbad: Geschichte und Modernisierung",
+      "url": "https://presse.wien.gv.at/presse/2009/02/16/staedtisches-theresienbad-mit-neuem-energieeinspar-contracting",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Theresienbad feiert Jubiläum",
+      "url": "https://presse.wien.gv.at/historische-rk/1980/-/asset_publisher/wlyuW1CMwd9x/content/august-1980",
+      "type": "archive"
+    },
+    {
+      "title": "Stadt Wien – Theresienbad, offizieller Standort und Betrieb",
+      "url": "https://www.wien.gv.at/freizeit/theresienbad",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 150 Jahre Meidlinger Markt",
+      "url": "https://presse.wien.gv.at/presse/2023/09/14/morgen-150-jahre-meidlinger-markt",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Meidlinger Markt",
+      "url": "https://www.wien.gv.at/freizeit/meidlinger-markt-1120",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Marktgebietsplan Meidlinger Markt",
+      "url": "https://www.wien.gv.at/recht/landesrecht-wien/rechtsvorschriften/pdf/abl/abl2018038s6-67.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Modeschule Schloss Hetzendorf",
+      "url": "https://www.wien.gv.at/bildung/modeschule-schloss",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Schloss Hetzendorf: Vermietung und Erreichbarkeit",
+      "url": "https://www.wien.gv.at/bildung/modeschule-vermietung",
+      "type": "official"
+    },
+    {
+      "title": "BUWOG – Pfarrerstöckl Schloss Hetzendorf",
+      "url": "https://www.buk.buwog.com/historical/pfarrerstoeckl-schloss-hetzendorf-wien",
+      "type": "specialist"
+    },
+    {
+      "title": "Alle Burgen – Schloss Hetzendorf, Lage und Baugeschichte",
+      "url": "https://www.alleburgen.de/bd.php?id=23909",
+      "type": "specialist"
+    },
+    {
+      "title": "Stadt Wien – Historischer Ortskern Altmannsdorf, Planbericht",
+      "url": "https://dms.wien.gv.at/share/proxy/alfresco-noauth/api/internal/shared/node/YzI0ZTZhNWYtMzhlNy00ZjNmLThmZTAtN2UzMGQ5ZjYwMTIzLTAxYmI4ZGM0LWQxZmUtNDAzNi05MGMzLWY4NmNlMmI1MDRhYw-dfc86711-63f3-4bb6-b135-090601681cc7/content/Ver%C3%B6ffentlichung_8387_Vorlagebericht.pdf?a=true&c=force",
+      "type": "official"
+    },
+    {
+      "title": "Friedhöfe Wien – Friedhof Meidling: Geschichte und Standort",
+      "url": "https://www.bestattungwien.at/de/web/friedhofe-wien/friedhof-meidling",
+      "type": "official"
+    },
+    {
+      "title": "Friedhöfe Wien – Detailplan Friedhof Meidling",
+      "url": "https://www.friedhoefewien.at/documents/3959668/4771740/Meidling%2BDetailplan%2BUrnenhain.pdf/dc9ed76c-f240-837b-fb87-394ecc754d72?t=1652878774055",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Gedenktafel am Kabelwerk erinnert an NS-Zwangsarbeit",
+      "url": "https://www.wien.gv.at/meidling/gedenktafel-kabelwerk",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Gedenktafel am Kabelwerk, Mai 2026",
+      "url": "https://presse.wien.gv.at/presse/2026/05/13/kaup-hasler-zankl-gedenktafel-erinnert-am-kabelwerk-meidling-an-ns-zwangsarbeit",
+      "type": "official"
+    },
+    {
+      "title": "Smart City Wien – Geschichte des Kabelwerks",
+      "url": "https://smartcity.wien.gv.at/kabelwerk/",
+      "type": "official"
+    },
+    {
+      "title": "Kabelwerk – Geschichte und Entwicklung",
+      "url": "https://www.kabelwerk.at/info/geschichte-und-entwicklung/",
+      "type": "primary"
+    },
+    {
+      "title": "Bundesdenkmalamt – Katalog der NS-Opferorte",
+      "url": "https://www.bda.gv.at/dam/jcr%3Af9cf741d-120d-493b-9693-e3e5043f1b99/Katalog%20NS-Opferorte_Stand%20J%C3%83%C2%A4nner%202022_BF.pdf",
+      "type": "official"
+    },
+    {
+      "title": "ÖBB – Bahnhof Wien Meidling",
+      "url": "https://bahnhof.oebb.at/de/wien/wien-meidling",
+      "type": "official"
+    },
+    {
+      "title": "ÖBB-Infrastruktur – Die S-Bahn Wien: Seit 60 Jahren ein Erfolg",
+      "url": "https://www.s-bahn.wien/dam/jcr%3Adf90b815-e733-430f-81a1-5e4f2959b428/SBW_130x100_Tafeln_230811-komprimiert.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Meidlinger Markt, location",
+      "url": "https://mapcarta.com/de/W25793720",
+      "type": "other"
+    },
+    {
+      "title": "Places2Swim – Theresienbad coordinates",
+      "url": "https://www.places2swim.com/locations/theresienbad-in-vienna-wien-vienna-austria/9151a9c6-f764-4ed5-b4d3-acae1498aed6",
+      "type": "other"
+    },
+    {
+      "title": "Alle Burgen – Schloss Hetzendorf coordinates",
+      "url": "https://www.alleburgen.de/bd.php?id=23909",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Khleslplatz",
+      "url": "https://mapcarta.com/de/N3570491509",
+      "type": "other"
+    },
+    {
+      "title": "ADLER Genealogische Gesellschaft – Friedhof Meidling coordinates",
+      "url": "https://tng.adler-wien.eu/showmap.php?cemeteryID=19",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Kabelwerk Wien-Meidling",
+      "url": "https://mapcarta.com/de/N139091915",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Bahnhof Wien Meidling",
+      "url": "https://mapcarta.com/de/17889088",
+      "type": "other"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Phila-Punkte (2024)",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Phila-Punkte-2024.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis (2026)",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_9.pdf",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Meidlinger Markt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Meidling: pět historických předměstí spojených do jednoho vídeňského obvodu",
+          "text": "Dnešní 12. vídeňský obvod vznikl spojením několika původně samostatných sídel a předměstí. Jméno Meidling se v písemných pramenech objevuje ve 12. století jako Murlingen, zatímco Hetzendorf je doložen už roku 1114. Vedle Unter- a Obermeidlingu patřily k historickým částem také Gaudenzdorf, Altmannsdorf a Hetzendorf. V roce 1892 byly tyto obce a předměstí začleněny do Vídně a vytvořily nový 12. obvod. Jeho dnešní podoba proto spojuje někdejší vinařské vesnice, průmyslová předměstí, železniční koridory i rozsáhlé obytné čtvrti."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theresienbad: vídeňské lázně založené u sirného pramene objeveného roku 1755",
+          "text": "Historie Theresienbadu sahá do poloviny 18. století. Roku 1755 objevil majitel pozemku Abbé Pohl, že voda ze zdejší studny obsahuje síru a hodí se ke koupelím i pitným kúrám. Císařovna Marie Terezie nechala koupit pozemek se zámečkem a pramenem a zřídit dřevěný lázeňský dům; do roku 1778 sloužil pouze císařské rodině, poté byl zpřístupněn veřejnosti. V 19. století se areál rozvíjel jako veřejné lázně a obec Unter-Meidling jej roku 1881 převzala do svého vlastnictví. Původní zařízení zničilo bombardování roku 1944. Nové městské lázně byly otevřeny roku 1955 a později rozšířeny o krytý bazén; dnešní provoz navazuje na více než 250 let dlouhou tradici místa."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meidlinger Markt: živé tržiště, které slouží čtvrti už od roku 1873",
+          "text": "Meidlinger Markt byl otevřen 15. května 1873, ještě před začleněním Meidlingu do Vídně. Založila jej obecní samospráva Unter-Meidling jako místo každodenního zásobování rychle rostoucího předměstí. Původní dřevěné stánky nahradila při rozsáhlé přestavbě roku 1926 pevná jednotná skupina 24 stánkových bloků, z nichž každý obsahoval čtyři až šest prodejních jednotek. Po útlumu vídeňských tržišť na počátku 21. století následovala obnova a modernizace; dnes trh kombinuje tradiční prodej potravin, farmářské trhy a gastronomii. Jeho více než 150letá kontinuita z něj činí jedno z výrazných společenských center Meidlingu."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Hetzendorf: barokní letní sídlo, které se proměnilo v módní školu",
+          "text": "Schloss Hetzendorf vyrostl na místě staršího Thunhofu; dnešní barokní podobu získal především v první polovině 18. století. Roku 1742 přešel do majetku dvorské komory a při přestavbách se na jeho podobě podíleli významní barokní architekti včetně Johanna Lukase von Hildebrandta, Antona Johanna Ospela a Nicolause Pacassiho. Zámecká kaple Nejsvětější Trojice vznikla v letech 1743–1745 a její interiér zdobí fresky. Po pádu monarchie přešel areál do majetku republiky. Od roku 1946 zde sídlí Modeschule Wien, městská škola zaměřená na módu a oděvní tvorbu. Zámecké místnosti a části parku se využívají také pro kulturní a společenské akce."
+        },
+        {
+          "id": "fact_005",
+          "title": "Khleslplatz v Altmannsdorfu: zachované jádro někdejší vinařské vesnice",
+          "text": "Altmannsdorf býval samostatnou vesnicí na jižním okraji Vídně a jeho jméno je písemně doloženo roku 1136. Jeho historická struktura se dochovala především na Khleslplatzu, jehož trojúhelníkový půdorys připomíná někdejší vesnickou náves typu Angerdorf. Místo bylo po staletí spojeno s vinařstvím a zemědělstvím; ještě v 17. století bylo Altmannsdorf popisováno jako významná vinařská obec. Roku 1443 převzal zdejší vrchnostenské panství řád bosých augustiniánů. Starý hospodářský dvůr byl v 19. století přestavován a sloužil mimo jiné jako obecní hostinec. Nejstarší kostelní stavbou dnešního 12. obvodu byla podle městských podkladů původní kaple sv. Osvalda, písemně doložená roku 1422."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof Meidling: hřbitov s kořeny v morové epidemii roku 1679",
+          "text": "Dějiny městského hřbitova v Meidlingu začaly slibem místní obce z roku 1679, kdy během velké morové epidemie přislíbila postavit kapli. Kaple sv. Jana Nepomuckého byla dokončena roku 1733 a stála v prostoru dnešní Niederhofstraße. S růstem obce přestala stačit a v letech 1842–1845 ji nahradil nový kostel na dnešním Migazziplatzu. Současný Friedhof Meidling byl otevřen roku 1862 poté, co starší pohřebiště dosáhla kapacitních limitů. Areál má přes 130 000 m² a přibližně 17 230 hrobových míst. Významnou součástí je památník obětí únorových bojů roku 1934, který připomíná násilí rakouské občanské války."
+        },
+        {
+          "id": "fact_007",
+          "title": "Kabelwerk Meidling: průmyslový gigant, nucená práce a nové městské centrum",
+          "text": "Továrna Kabel- und Drahtwerke AG vznikla v Meidlingu roku 1903 na adrese Oswaldgasse 33 a během 20. století se stala jedním z nejvýznamnějších podniků obvodu i jeho největším zaměstnavatelem; v době rozkvětu zde pracovalo přes 700 lidí. Za nacistického režimu se však areál stal také místem nucené práce. V letech 1942–1945 zde fungoval tábor pro maďarské Židy; podle dokumentů citovaných městem žilo v době jedné inspekce v táboře 50 lidí, včetně sedmi dětí. Výroba byla definitivně ukončena v prosinci 1997 a přibližně osm hektarů brownfieldu se proměnilo v nové městské čtvrti s bydlením a veřejnými prostory. V květnu 2026 byla na místě odhalena pamětní deska připomínající nuceně nasazené."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bahnhof Wien Meidling: železniční stanice z roku 1841, která převzala část role Südbahnhofu",
+          "text": "Železniční stanice Meidling vznikla v souvislosti s otevřením trati Wien–Gloggnitz dne 20. června 1841. Z původní zastávky se postupně stal významný přestupní uzel: roku 1860 se zde propojily jižní a západní železniční směry a v dalších desetiletích přibyly další tratě. Stanice se stala důležitou součástí vídeňské příměstské dopravy; od roku 1962 tudy vede hlavní trasa vídeňské S-Bahn. Po zbourání Südbahnhofu a výstavbě nového hlavního nádraží převzala Meidling v prosinci 2009 funkci hlavního jižního dálkového železničního uzlu. Dnešní modernizovaný komplex propojuje dálkové vlaky, S-Bahn, metro U6, tramvaje a autobusy a patří k nejdůležitějším dopravním bodům jižní Vídně."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Meidlinger Markt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Meidling: fünf historische Vororte werden zu einem Wiener Bezirk",
+          "text": "Der heutige 12. Wiener Gemeindebezirk entstand durch den Zusammenschluss mehrerer ursprünglich selbstständiger Siedlungen und Vororte. Der Name Meidling erscheint im 12. Jahrhundert in schriftlichen Quellen als Murlingen, während Hetzendorf bereits 1114 urkundlich erwähnt wird. Neben Unter- und Obermeidling gehörten auch Gaudenzdorf, Altmannsdorf und Hetzendorf zu den historischen Bezirksteilen. 1892 wurden diese Gemeinden und Vororte nach Wien eingemeindet und bildeten den neuen 12. Bezirk. Das heutige Meidling vereint daher ehemalige Weinbauorte, Industrievororte, Eisenbahnkorridore und große Wohngebiete."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theresienbad: Wiener Badeanstalt an einer 1755 entdeckten Schwefelquelle",
+          "text": "Die Geschichte des Theresienbades reicht bis in die Mitte des 18. Jahrhunderts zurück. 1755 entdeckte der Grundstücksbesitzer Abbé Pohl, dass das Wasser seines Brunnens Schwefel enthielt und sich zum Baden und Trinken eignete. Kaiserin Maria Theresia ließ das Grundstück mit dem kleinen Schloss und der Quelle kaufen und ein hölzernes Badehaus errichten. Bis 1778 blieb es der kaiserlichen Familie vorbehalten, danach wurde es öffentlich zugänglich. Im 19. Jahrhundert entwickelte sich die Anlage zum öffentlichen Bad; 1881 erwarb die Gemeinde Unter-Meidling das Gelände. Die ursprüngliche Anlage wurde 1944 durch Bomben zerstört. Das neue städtische Bad eröffnete 1955 und wurde später um ein Hallenbad erweitert. Der heutige Betrieb setzt eine mehr als 250-jährige Ortsgeschichte fort."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meidlinger Markt: ein lebendiger Markt seit 1873",
+          "text": "Der Meidlinger Markt wurde am 15. Mai 1873 eröffnet – noch bevor Meidling nach Wien eingemeindet wurde. Die Gemeindevertretung von Unter-Meidling gründete ihn zur täglichen Versorgung des rasch wachsenden Vorortes. Bei einer umfassenden Sanierung 1926 ersetzten feste, einheitliche Standgruppen die ursprünglichen Holzhütten; die Anlage umfasste danach 24 Gruppen mit jeweils vier bis sechs Marktständen. Nach einem Rückgang des Interesses an Wiener Märkten zu Beginn des 21. Jahrhunderts wurde der Markt erneuert und modernisiert. Heute verbindet er traditionellen Lebensmittelhandel, Bauernmarkt und Gastronomie. Seine mehr als 150-jährige Kontinuität macht ihn zu einem wichtigen sozialen Mittelpunkt Meidlings."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Hetzendorf: ein barockes Lustschloss wird zur Modeschule",
+          "text": "Schloss Hetzendorf entstand an der Stelle des älteren Thunhofs und erhielt seine barocke Gestalt vor allem in der ersten Hälfte des 18. Jahrhunderts. 1742 ging es in den Besitz der Hofkammer über; an den Umbauten wirkten bedeutende Barockarchitekten wie Johann Lukas von Hildebrandt, Anton Johann Ospel und Nicolaus Pacassi mit. Die Schlosskapelle zur Heiligsten Dreifaltigkeit wurde 1743 bis 1745 errichtet und ist mit Fresken geschmückt. Nach dem Ende der Monarchie ging die Anlage in den Besitz der Republik über. Seit 1946 befindet sich hier die Modeschule Wien. Schlossräume und Teile des Parks werden außerdem für kulturelle und gesellschaftliche Veranstaltungen genutzt."
+        },
+        {
+          "id": "fact_005",
+          "title": "Khleslplatz in Altmannsdorf: der erhaltene Kern eines ehemaligen Weinbaudorfes",
+          "text": "Altmannsdorf war einst ein selbstständiges Dorf am südlichen Stadtrand Wiens; sein Name ist 1136 erstmals schriftlich belegt. Seine historische Struktur ist vor allem am Khleslplatz erhalten, dessen dreieckiger Grundriss an ein Angerdorf erinnert. Über Jahrhunderte prägten Weinbau und Landwirtschaft den Ort; noch im 17. Jahrhundert galt Altmannsdorf als bedeutendes Weinbaudorf. 1443 übernahm der Orden der Unbeschuhten Augustiner die Grundherrschaft. Der alte Gutshof wurde im 19. Jahrhundert umgebaut und diente unter anderem als Gemeindegasthaus. Die ursprüngliche Oswaldkapelle, 1422 urkundlich erwähnt, gilt laut städtischen Unterlagen als ältester Kirchenbau des heutigen 12. Bezirks."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof Meidling: ein Friedhof mit Wurzeln in der Pestepidemie von 1679",
+          "text": "Die Geschichte des Meidlinger Friedhofs begann mit einem Gelübde der Gemeinde aus dem Jahr 1679, als sie während der großen Pestepidemie den Bau einer Kapelle versprach. Die Kapelle zum heiligen Johannes Nepomuk wurde 1733 fertiggestellt und stand im Bereich der heutigen Niederhofstraße. Mit dem Wachstum des Ortes wurde sie zu klein und 1842 bis 1845 durch eine neue Kirche am heutigen Migazziplatz ersetzt. Der heutige Friedhof Meidling wurde 1862 eröffnet, nachdem die älteren Begräbnisstätten ihre Kapazitätsgrenzen erreicht hatten. Das Gelände umfasst mehr als 130.000 Quadratmeter und rund 17.230 Grabstellen. Ein Denkmal für die Opfer der Februarkämpfe 1934 erinnert an die Gewalt des österreichischen Bürgerkriegs."
+        },
+        {
+          "id": "fact_007",
+          "title": "Kabelwerk Meidling: Industriegigant, Zwangsarbeit und ein neues Stadtquartier",
+          "text": "Das Kabel- und Drahtwerke AG errichtete 1903 an der Oswaldgasse 33 in Meidling eine Fabrik, die im 20. Jahrhundert zu einem der bedeutendsten Betriebe und zum wichtigsten Arbeitgeber des Bezirks wurde; in der Hochphase arbeiteten hier mehr als 700 Menschen. Während der NS-Herrschaft war das Gelände zugleich ein Ort der Zwangsarbeit. Von 1942 bis 1945 bestand hier ein Lager für ungarische Jüdinnen und Juden. Laut den von der Stadt zitierten Dokumenten lebten zum Zeitpunkt einer Inspektion 50 Menschen dort, darunter sieben Kinder. Die Produktion wurde im Dezember 1997 endgültig eingestellt. Auf dem rund acht Hektar großen Industriegelände entstand ein neues Stadtquartier mit Wohnungen und öffentlichen Räumen. Im Mai 2026 wurde eine Gedenktafel für die Zwangsarbeiterinnen und Zwangsarbeiter enthüllt."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bahnhof Wien Meidling: ein Bahnhof von 1841 übernimmt einen Teil der Südbahnhof-Funktion",
+          "text": "Der Bahnhof Meidling entstand im Zusammenhang mit der Eröffnung der Wien-Gloggnitzer Bahn am 20. Juni 1841. Aus der ursprünglichen Haltestelle entwickelte sich schrittweise ein wichtiger Eisenbahnknoten: 1860 trafen hier die südlichen und westlichen Bahnverbindungen zusammen, in den folgenden Jahrzehnten kamen weitere Strecken hinzu. Der Bahnhof wurde zu einem wichtigen Teil des Wiener Vorortverkehrs; seit 1962 führt die Stammstrecke der Wiener S-Bahn hier vorbei. Nach dem Abriss des Südbahnhofs und dem Bau des neuen Hauptbahnhofs übernahm Meidling im Dezember 2009 die Funktion des wichtigsten südlichen Fernverkehrsknotens. Der modernisierte Komplex verbindet Fernzüge, S-Bahn, U6, Straßenbahnen und Busse und zählt zu den bedeutendsten Verkehrspunkten im Süden Wiens."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Meidlinger Markt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Meidling: five historic suburbs brought together as one Vienna district",
+          "text": "Today’s 12th district of Vienna was formed by joining several settlements and suburbs that had once been independent. The name Meidling appears in written sources in the 12th century as Murlingen, while Hetzendorf is documented as early as 1114. Alongside Unter- and Obermeidling, the historic areas included Gaudenzdorf, Altmannsdorf and Hetzendorf. In 1892 these communities and suburbs were incorporated into Vienna and formed the new 12th district. Present-day Meidling therefore brings together former wine-growing villages, industrial suburbs, railway corridors and extensive residential neighbourhoods."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theresienbad: Vienna baths founded beside a sulphur spring discovered in 1755",
+          "text": "The history of Theresienbad reaches back to the mid-18th century. In 1755, the landowner Abbé Pohl discovered that water from a local well contained sulphur and was suitable for bathing and drinking cures. Empress Maria Theresa had the property, its small hunting lodge and the spring purchased and a wooden bathhouse built. Until 1778 it was reserved for the imperial family; afterwards it opened to the public. During the 19th century it developed into a public bathing establishment, and the municipality of Unter-Meidling acquired the site in 1881. The original facility was destroyed by bombing in 1944. The new municipal baths opened in 1955 and were later expanded with an indoor pool. Today’s facility continues a local bathing tradition more than 250 years old."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meidlinger Markt: a lively neighbourhood market since 1873",
+          "text": "Meidlinger Markt opened on 15 May 1873, before Meidling was incorporated into Vienna. It was established by the municipal authorities of Unter-Meidling to supply the rapidly growing suburb with everyday goods. A major renovation in 1926 replaced the original wooden stalls with permanent, uniform groups of market buildings; the site then contained 24 groups, each with four to six stalls. After interest in Vienna’s markets declined in the early 2000s, the market was renewed and modernised. Today it combines traditional food shops, farmers’ markets and restaurants. Its continuity of more than 150 years makes it one of Meidling’s important social meeting places."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Hetzendorf: a Baroque summer residence transformed into a fashion school",
+          "text": "Schloss Hetzendorf was built on the site of the earlier Thunhof and acquired its Baroque appearance mainly during the first half of the 18th century. It passed into the ownership of the Court Chamber in 1742, and important Baroque architects including Johann Lukas von Hildebrandt, Anton Johann Ospel and Nicolaus Pacassi contributed to its alterations. The palace chapel of the Holy Trinity was built between 1743 and 1745 and is decorated with frescoes. After the monarchy ended, the complex became property of the Republic. Since 1946 it has housed the City of Vienna’s fashion school, Modeschule Wien. Palace rooms and parts of the grounds are also used for cultural and social events."
+        },
+        {
+          "id": "fact_005",
+          "title": "Khleslplatz in Altmannsdorf: the preserved heart of a former wine-growing village",
+          "text": "Altmannsdorf was once an independent village on Vienna’s southern outskirts; its name is first documented in writing in 1136. Its historic layout survives especially around Khleslplatz, whose triangular plan recalls a traditional Angerdorf village green. Wine-growing and agriculture shaped the settlement for centuries; even in the 17th century Altmannsdorf was described as an important wine-growing village. In 1443 the Order of the Discalced Augustinians took over the local estate. The old manor farm was remodelled in the 19th century and served, among other purposes, as a municipal inn. According to City of Vienna records, the original St Oswald’s Chapel, documented in 1422, was the oldest church building in today’s 12th district."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof Meidling: a cemetery rooted in the plague epidemic of 1679",
+          "text": "The history of Meidling Cemetery began with a pledge made by the local community in 1679, during the great plague epidemic, to build a chapel. The Chapel of St John of Nepomuk was completed in 1733 in the area of today’s Niederhofstraße. As the settlement grew, it became too small and was replaced in 1842–1845 by a new church at today’s Migazziplatz. The present Friedhof Meidling opened in 1862 after the older burial grounds reached capacity. It covers more than 130,000 square metres and contains around 17,230 graves. A memorial to the victims of the February fighting of 1934 is a notable feature, recalling the violence of the Austrian Civil War."
+        },
+        {
+          "id": "fact_007",
+          "title": "Kabelwerk Meidling: an industrial giant, forced labour and a new urban neighbourhood",
+          "text": "Kabel- und Drahtwerke AG established a factory at Oswaldgasse 33 in Meidling in 1903. During the 20th century it became one of the district’s most important companies and its largest employer, with more than 700 workers at its peak. Under Nazi rule, however, the site also became a place of forced labour. From 1942 to 1945 a camp for Hungarian Jews operated here. Documents cited by the City of Vienna record that 50 people, including seven children, were living in the camp at the time of one inspection. Production finally ended in December 1997. The roughly eight-hectare industrial brownfield was transformed into a new urban neighbourhood with homes and public spaces. A memorial plaque commemorating the forced labourers was unveiled here in May 2026."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bahnhof Wien Meidling: an 1841 railway station that took over part of the Südbahnhof’s role",
+          "text": "Meidling station was established in connection with the opening of the Vienna–Gloggnitz railway on 20 June 1841. The original stop gradually became an important railway junction: southern and western rail routes met here in 1860, and further lines were added in subsequent decades. The station became an important part of Vienna’s suburban transport network; the main S-Bahn route has passed through it since 1962. After the Südbahnhof was demolished and the new central station was built, Meidling took over the role of Vienna’s principal southern long-distance rail hub in December 2009. Today the modernised complex connects long-distance trains, S-Bahn, the U6 metro, trams and buses and is one of southern Vienna’s key transport hubs."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Meidlinger Markt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Meidling: cinco antiguos suburbios reunidos en un distrito de Viena",
+          "text": "El actual distrito 12 de Viena nació de la unión de varios asentamientos y suburbios que antes eran independientes. El nombre Meidling aparece en documentos del siglo XII como Murlingen, mientras que Hetzendorf está documentado ya en 1114. Además de Unter- y Obermeidling, las zonas históricas incluían Gaudenzdorf, Altmannsdorf y Hetzendorf. En 1892 estas localidades se incorporaron a Viena y formaron el nuevo distrito 12. El Meidling actual reúne así antiguos pueblos vitivinícolas, suburbios industriales, corredores ferroviarios y amplios barrios residenciales."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theresienbad: baños vieneses fundados junto a un manantial sulfuroso descubierto en 1755",
+          "text": "La historia de Theresienbad se remonta a mediados del siglo XVIII. En 1755, el propietario del terreno, Abbé Pohl, descubrió que el agua de un pozo local contenía azufre y servía para bañarse y para tratamientos por ingestión. La emperatriz María Teresa hizo comprar la propiedad, el pequeño pabellón de caza y el manantial, y ordenó construir una casa de baños de madera. Hasta 1778 estuvo reservada a la familia imperial; después se abrió al público. Durante el siglo XIX se convirtió en un establecimiento de baños público y en 1881 el municipio de Unter-Meidling adquirió el terreno. La instalación original fue destruida por los bombardeos de 1944. Los nuevos baños municipales abrieron en 1955 y más tarde incorporaron una piscina cubierta. El centro actual continúa una tradición local de más de 250 años."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meidlinger Markt: un mercado de barrio activo desde 1873",
+          "text": "Meidlinger Markt abrió el 15 de mayo de 1873, antes de que Meidling se incorporara a Viena. Fue creado por las autoridades municipales de Unter-Meidling para abastecer diariamente al suburbio en rápido crecimiento. En una gran reforma de 1926, los puestos originales de madera fueron sustituidos por grupos permanentes y uniformes; el recinto pasó a contar con 24 grupos, cada uno con cuatro a seis puestos. Tras el descenso del interés por los mercados vieneses a comienzos del siglo XXI, el mercado fue renovado y modernizado. Hoy combina comercios tradicionales de alimentación, mercados agrícolas y gastronomía. Su continuidad de más de 150 años lo convierte en uno de los centros sociales importantes de Meidling."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Hetzendorf: residencia barroca transformada en escuela de moda",
+          "text": "Schloss Hetzendorf se levantó en el lugar del antiguo Thunhof y adquirió su aspecto barroco principalmente durante la primera mitad del siglo XVIII. En 1742 pasó a ser propiedad de la Cámara de la Corte y en sus reformas participaron importantes arquitectos barrocos, entre ellos Johann Lukas von Hildebrandt, Anton Johann Ospel y Nicolaus Pacassi. La capilla palaciega de la Santísima Trinidad se construyó entre 1743 y 1745 y está decorada con frescos. Tras el fin de la monarquía, el conjunto pasó a ser propiedad de la República. Desde 1946 alberga la escuela municipal de moda Modeschule Wien. Algunas salas y partes del parque también se utilizan para actos culturales y sociales."
+        },
+        {
+          "id": "fact_005",
+          "title": "Khleslplatz en Altmannsdorf: el núcleo conservado de un antiguo pueblo vitivinícola",
+          "text": "Altmannsdorf fue antiguamente un pueblo independiente en el extremo sur de Viena; su nombre aparece documentado por primera vez en 1136. Su estructura histórica se conserva sobre todo alrededor de Khleslplatz, cuya planta triangular recuerda a una plaza de pueblo del tipo Angerdorf. La viticultura y la agricultura marcaron el lugar durante siglos; todavía en el siglo XVII Altmannsdorf era descrito como un pueblo vitivinícola importante. En 1443 la Orden de los Agustinos Descalzos asumió el señorío local. La antigua granja señorial fue reformada en el siglo XIX y sirvió, entre otras funciones, como posada municipal. Según los documentos de la ciudad, la capilla original de San Osvaldo, mencionada en 1422, fue el edificio religioso más antiguo del actual distrito 12."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof Meidling: un cementerio con raíces en la peste de 1679",
+          "text": "La historia del cementerio de Meidling comenzó con una promesa de la comunidad local en 1679, durante la gran epidemia de peste, de construir una capilla. La capilla de San Juan Nepomuceno se terminó en 1733 en la zona de la actual Niederhofstraße. Al crecer el asentamiento, se quedó pequeña y entre 1842 y 1845 fue sustituida por una nueva iglesia en el actual Migazziplatz. El actual Friedhof Meidling abrió en 1862, después de que los cementerios anteriores alcanzaran su capacidad. Ocupa más de 130.000 metros cuadrados y cuenta con unas 17.230 sepulturas. Destaca el monumento a las víctimas de los combates de febrero de 1934, que recuerda la violencia de la guerra civil austríaca."
+        },
+        {
+          "id": "fact_007",
+          "title": "Kabelwerk Meidling: gigante industrial, trabajo forzado y un nuevo barrio urbano",
+          "text": "Kabel- und Drahtwerke AG estableció una fábrica en Oswaldgasse 33, Meidling, en 1903. Durante el siglo XX se convirtió en una de las empresas más importantes del distrito y en su mayor empleador, con más de 700 trabajadores en su época de mayor actividad. Sin embargo, bajo el régimen nazi el recinto también fue un lugar de trabajo forzado. Entre 1942 y 1945 funcionó allí un campo para judíos húngaros. Según documentos citados por la ciudad, en el momento de una inspección vivían allí 50 personas, incluidos siete niños. La producción terminó definitivamente en diciembre de 1997. El antiguo recinto industrial, de unas ocho hectáreas, se transformó en un nuevo barrio con viviendas y espacios públicos. En mayo de 2026 se inauguró allí una placa conmemorativa de los trabajadores forzados."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bahnhof Wien Meidling: estación ferroviaria de 1841 que asumió parte de la función del Südbahnhof",
+          "text": "La estación de Meidling nació con la apertura de la línea ferroviaria Viena–Gloggnitz el 20 de junio de 1841. La parada original se convirtió gradualmente en un importante nudo ferroviario: en 1860 confluyeron allí las conexiones ferroviarias del sur y del oeste, y en las décadas siguientes se añadieron otras líneas. La estación pasó a ser una parte importante del transporte suburbano de Viena; desde 1962 la atraviesa la línea principal de la S-Bahn. Tras la demolición del Südbahnhof y la construcción de la nueva estación central, Meidling asumió en diciembre de 2009 la función de principal nudo ferroviario de larga distancia del sur de la ciudad. El complejo modernizado conecta trenes de larga distancia, S-Bahn, metro U6, tranvías y autobuses y es uno de los puntos de transporte más importantes del sur de Viena."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Meidlinger Markt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Meidling : cinq anciens faubourgs réunis en un seul arrondissement de Vienne",
+          "text": "Le 12e arrondissement actuel de Vienne est né de la réunion de plusieurs localités et faubourgs autrefois indépendants. Le nom de Meidling apparaît dans les sources écrites au XIIe siècle sous la forme Murlingen, tandis que Hetzendorf est attesté dès 1114. Outre Unter- et Obermeidling, les quartiers historiques comprenaient Gaudenzdorf, Altmannsdorf et Hetzendorf. En 1892, ces communes et faubourgs furent intégrés à Vienne et formèrent le nouveau 12e arrondissement. Le Meidling actuel associe ainsi d’anciens villages viticoles, des faubourgs industriels, des corridors ferroviaires et de vastes quartiers résidentiels."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theresienbad : des bains viennois fondés près d’une source sulfureuse découverte en 1755",
+          "text": "L’histoire du Theresienbad remonte au milieu du XVIIIe siècle. En 1755, le propriétaire du terrain, l’abbé Pohl, découvrit que l’eau d’un puits local contenait du soufre et convenait aux bains ainsi qu’aux cures par boisson. L’impératrice Marie-Thérèse fit acheter la propriété, le petit pavillon de chasse et la source, puis fit construire un établissement thermal en bois. Jusqu’en 1778, il fut réservé à la famille impériale avant d’être ouvert au public. Au XIXe siècle, le site devint un établissement de bains public et la commune d’Unter-Meidling l’acquit en 1881. L’installation d’origine fut détruite par les bombardements de 1944. Les nouveaux bains municipaux ouvrirent en 1955 et furent ensuite agrandis avec une piscine couverte. L’établissement actuel prolonge une tradition locale de plus de 250 ans."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meidlinger Markt : un marché de quartier vivant depuis 1873",
+          "text": "Le Meidlinger Markt ouvrit le 15 mai 1873, avant l’intégration de Meidling à Vienne. Il fut créé par les autorités communales d’Unter-Meidling pour approvisionner au quotidien le faubourg en pleine croissance. Lors d’une rénovation majeure en 1926, les étals en bois d’origine furent remplacés par des groupes de constructions permanentes et uniformes ; le marché comptait alors 24 groupes de quatre à six étals chacun. Après le recul de l’intérêt pour les marchés viennois au début du XXIe siècle, le site fut rénové et modernisé. Il associe aujourd’hui commerces alimentaires traditionnels, marché fermier et restauration. Sa continuité de plus de 150 ans en fait l’un des principaux lieux de rencontre de Meidling."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Hetzendorf : une résidence baroque devenue école de mode",
+          "text": "Le Schloss Hetzendorf fut construit à l’emplacement de l’ancien Thunhof et acquit son apparence baroque principalement durant la première moitié du XVIIIe siècle. En 1742, il passa dans les biens de la Chambre de la Cour ; d’importants architectes baroques, dont Johann Lukas von Hildebrandt, Anton Johann Ospel et Nicolaus Pacassi, participèrent à ses transformations. La chapelle palatiale de la Sainte-Trinité fut édifiée entre 1743 et 1745 et décorée de fresques. Après la fin de la monarchie, le domaine devint propriété de la République. Depuis 1946, il abrite la Modeschule Wien, l’école de mode de la ville. Les salles du château et certaines parties du parc accueillent également des manifestations culturelles et sociales."
+        },
+        {
+          "id": "fact_005",
+          "title": "Khleslplatz à Altmannsdorf : le cœur préservé d’un ancien village viticole",
+          "text": "Altmannsdorf était autrefois un village indépendant à la périphérie sud de Vienne ; son nom est attesté par écrit pour la première fois en 1136. Son plan historique est surtout préservé autour de Khleslplatz, dont la forme triangulaire rappelle une place de village de type Angerdorf. La viticulture et l’agriculture ont marqué le lieu pendant des siècles ; au XVIIe siècle encore, Altmannsdorf était décrit comme un important village viticole. En 1443, l’ordre des Augustins déchaussés prit possession de la seigneurie locale. L’ancienne ferme seigneuriale fut remaniée au XIXe siècle et servit notamment d’auberge communale. Selon les documents municipaux, la chapelle primitive Saint-Oswald, attestée en 1422, était le plus ancien édifice religieux de l’actuel 12e arrondissement."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof Meidling : un cimetière dont l’histoire remonte à la peste de 1679",
+          "text": "L’histoire du cimetière de Meidling commença par un vœu de la communauté locale en 1679, pendant la grande épidémie de peste : elle promit de construire une chapelle. La chapelle Saint-Jean-Népomucène fut achevée en 1733 dans le secteur de l’actuelle Niederhofstraße. Avec la croissance de la localité, elle devint trop petite et fut remplacée entre 1842 et 1845 par une nouvelle église sur l’actuel Migazziplatz. Le cimetière actuel de Meidling ouvrit en 1862, après que les anciens lieux d’inhumation eurent atteint leur capacité. Il couvre plus de 130 000 mètres carrés et compte environ 17 230 sépultures. Un monument aux victimes des combats de février 1934 rappelle la violence de la guerre civile autrichienne."
+        },
+        {
+          "id": "fact_007",
+          "title": "Kabelwerk Meidling : géant industriel, travail forcé et nouveau quartier urbain",
+          "text": "La société Kabel- und Drahtwerke AG établit une usine en 1903 au 33 Oswaldgasse, à Meidling. Au XXe siècle, elle devint l’une des entreprises les plus importantes de l’arrondissement et son principal employeur, avec plus de 700 salariés à son apogée. Sous le régime nazi, le site fut également un lieu de travail forcé. De 1942 à 1945, un camp destiné à des Juifs hongrois y fonctionna. Selon des documents cités par la ville, 50 personnes, dont sept enfants, y vivaient au moment d’une inspection. La production cessa définitivement en décembre 1997. L’ancien site industriel d’environ huit hectares fut transformé en nouveau quartier urbain avec logements et espaces publics. En mai 2026, une plaque commémorative dédiée aux travailleurs forcés y fut dévoilée."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bahnhof Wien Meidling : une gare de 1841 qui reprend une partie du rôle du Südbahnhof",
+          "text": "La gare de Meidling fut créée à l’occasion de l’ouverture de la ligne ferroviaire Vienne–Gloggnitz, le 20 juin 1841. Le simple arrêt d’origine devint progressivement un important nœud ferroviaire : les liaisons du sud et de l’ouest s’y rejoignirent en 1860, puis d’autres lignes furent ajoutées au cours des décennies suivantes. La gare devint un élément important du réseau suburbain viennois ; la ligne principale du S-Bahn la traverse depuis 1962. Après la démolition du Südbahnhof et la construction de la nouvelle gare centrale, Meidling reprit en décembre 2009 le rôle de principal nœud ferroviaire longue distance du sud de Vienne. Le complexe modernisé relie trains longue distance, S-Bahn, métro U6, tramways et bus et constitue l’un des principaux pôles de transport du sud de la ville."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Meidlinger Markt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Meidling: cinque antichi sobborghi riuniti in un unico distretto di Vienna",
+          "text": "L’attuale 12º distretto di Vienna nacque dall’unione di diversi insediamenti e sobborghi un tempo indipendenti. Il nome Meidling compare nelle fonti scritte del XII secolo nella forma Murlingen, mentre Hetzendorf è documentato già nel 1114. Oltre a Unter- e Obermeidling, le zone storiche comprendevano Gaudenzdorf, Altmannsdorf e Hetzendorf. Nel 1892 questi comuni e sobborghi furono incorporati a Vienna e formarono il nuovo 12º distretto. L’odierna Meidling riunisce quindi antichi villaggi vitivinicoli, sobborghi industriali, corridoi ferroviari e vasti quartieri residenziali."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theresienbad: le terme viennesi nate accanto a una sorgente sulfurea scoperta nel 1755",
+          "text": "La storia del Theresienbad risale alla metà del XVIII secolo. Nel 1755 il proprietario del terreno, l’abate Pohl, scoprì che l’acqua di un pozzo locale conteneva zolfo ed era adatta ai bagni e alle cure da bere. L’imperatrice Maria Teresa fece acquistare la proprietà, il piccolo casino di caccia e la sorgente, e fece costruire uno stabilimento balneare in legno. Fino al 1778 fu riservato alla famiglia imperiale, poi venne aperto al pubblico. Nel XIX secolo divenne un bagno pubblico e nel 1881 il comune di Unter-Meidling acquistò l’area. L’impianto originario fu distrutto dai bombardamenti del 1944. I nuovi bagni comunali aprirono nel 1955 e furono successivamente ampliati con una piscina coperta. La struttura odierna prosegue una tradizione locale di oltre 250 anni."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meidlinger Markt: un vivace mercato di quartiere dal 1873",
+          "text": "Il Meidlinger Markt fu inaugurato il 15 maggio 1873, prima che Meidling fosse incorporata a Vienna. Fu fondato dall’amministrazione comunale di Unter-Meidling per rifornire quotidianamente il sobborgo in rapida crescita. Durante un’importante ristrutturazione nel 1926, le originarie bancarelle di legno furono sostituite da gruppi di strutture permanenti e uniformi; il mercato comprendeva allora 24 gruppi con quattro-sei banchi ciascuno. Dopo il calo d’interesse per i mercati viennesi all’inizio del XXI secolo, il mercato fu rinnovato e modernizzato. Oggi combina negozi alimentari tradizionali, mercati agricoli e ristorazione. La sua continuità di oltre 150 anni lo rende uno dei principali luoghi d’incontro sociale di Meidling."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Hetzendorf: residenza barocca trasformata in scuola di moda",
+          "text": "Schloss Hetzendorf sorse sul sito dell’antico Thunhof e acquisì l’aspetto barocco soprattutto nella prima metà del XVIII secolo. Nel 1742 passò alla Hofkammer e ai suoi ampliamenti contribuirono importanti architetti barocchi, tra cui Johann Lukas von Hildebrandt, Anton Johann Ospel e Nicolaus Pacassi. La cappella palatina della Santissima Trinità fu costruita tra il 1743 e il 1745 ed è decorata con affreschi. Dopo la fine della monarchia, il complesso passò alla Repubblica. Dal 1946 ospita la Modeschule Wien, la scuola di moda della città. Le sale del castello e alcune parti del parco vengono inoltre utilizzate per eventi culturali e sociali."
+        },
+        {
+          "id": "fact_005",
+          "title": "Khleslplatz ad Altmannsdorf: il nucleo conservato di un antico villaggio vitivinicolo",
+          "text": "Altmannsdorf era un tempo un villaggio indipendente alla periferia meridionale di Vienna; il suo nome è attestato per iscritto per la prima volta nel 1136. La struttura storica è conservata soprattutto intorno a Khleslplatz, la cui pianta triangolare ricorda la piazza di un villaggio di tipo Angerdorf. Per secoli la viticoltura e l’agricoltura hanno caratterizzato il luogo; ancora nel XVII secolo Altmannsdorf era descritto come un importante villaggio vitivinicolo. Nel 1443 l’Ordine degli Agostiniani Scalzi assunse la signoria locale. L’antica tenuta fu ristrutturata nel XIX secolo e servì, tra l’altro, come locanda comunale. Secondo i documenti della città, la cappella originaria di Sant’Osvaldo, menzionata nel 1422, era il più antico edificio religioso dell’attuale 12º distretto."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof Meidling: un cimitero le cui origini risalgono alla peste del 1679",
+          "text": "La storia del cimitero di Meidling cominciò con un voto della comunità locale nel 1679, durante la grande epidemia di peste: fu promessa la costruzione di una cappella. La cappella di San Giovanni Nepomuceno fu completata nel 1733 nell’area dell’attuale Niederhofstraße. Con la crescita dell’abitato divenne troppo piccola e tra il 1842 e il 1845 fu sostituita da una nuova chiesa nell’attuale Migazziplatz. L’odierno Friedhof Meidling aprì nel 1862, dopo che i cimiteri precedenti avevano raggiunto la capienza massima. Si estende su oltre 130.000 metri quadrati e comprende circa 17.230 sepolture. Un monumento alle vittime dei combattimenti del febbraio 1934 ricorda la violenza della guerra civile austriaca."
+        },
+        {
+          "id": "fact_007",
+          "title": "Kabelwerk Meidling: gigante industriale, lavoro forzato e un nuovo quartiere urbano",
+          "text": "Nel 1903 la Kabel- und Drahtwerke AG fondò uno stabilimento in Oswaldgasse 33 a Meidling. Nel corso del XX secolo divenne una delle imprese più importanti del distretto e il suo principale datore di lavoro, con oltre 700 dipendenti nel periodo di massimo sviluppo. Durante il regime nazista, tuttavia, l’area fu anche un luogo di lavoro forzato. Dal 1942 al 1945 vi funzionò un campo per ebrei ungheresi. Secondo documenti citati dalla città, al momento di un’ispezione vi vivevano 50 persone, tra cui sette bambini. La produzione cessò definitivamente nel dicembre 1997. L’area industriale dismessa di circa otto ettari fu trasformata in un nuovo quartiere con abitazioni e spazi pubblici. Nel maggio 2026 vi è stata inaugurata una targa commemorativa per i lavoratori forzati."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bahnhof Wien Meidling: una stazione del 1841 che ha assunto parte del ruolo del Südbahnhof",
+          "text": "La stazione di Meidling nacque con l’apertura della linea ferroviaria Vienna–Gloggnitz il 20 giugno 1841. La fermata originaria si trasformò gradualmente in un importante nodo ferroviario: nel 1860 vi si incontrarono i collegamenti ferroviari meridionali e occidentali e nei decenni successivi furono aggiunte altre linee. La stazione divenne una parte importante del trasporto suburbano viennese; dal 1962 vi passa la linea principale della S-Bahn. Dopo la demolizione del Südbahnhof e la costruzione della nuova stazione centrale, nel dicembre 2009 Meidling assunse il ruolo di principale nodo ferroviario a lunga percorrenza della Vienna meridionale. Il complesso modernizzato collega treni a lunga percorrenza, S-Bahn, metropolitana U6, tram e autobus ed è uno dei più importanti nodi di trasporto del sud della città."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Meidlinger Markt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Meidling: vijf historische voorsteden samengevoegd tot één Weens district",
+          "text": "Het huidige 12e district van Wenen ontstond door de samenvoeging van verschillende nederzettingen en voorsteden die vroeger zelfstandig waren. De naam Meidling komt in schriftelijke bronnen uit de 12e eeuw voor als Murlingen, terwijl Hetzendorf al in 1114 wordt vermeld. Naast Unter- en Obermeidling behoorden ook Gaudenzdorf, Altmannsdorf en Hetzendorf tot de historische delen. In 1892 werden deze gemeenten en voorsteden bij Wenen gevoegd en vormden zij het nieuwe 12e district. Het huidige Meidling verenigt daardoor voormalige wijndorpen, industriële voorsteden, spoorwegcorridors en uitgestrekte woonwijken."
+        },
+        {
+          "id": "fact_002",
+          "title": "Theresienbad: Weense baden bij een zwavelbron die in 1755 werd ontdekt",
+          "text": "De geschiedenis van Theresienbad gaat terug tot het midden van de 18e eeuw. In 1755 ontdekte grondeigenaar Abbé Pohl dat het water uit een plaatselijke put zwavel bevatte en geschikt was om in te baden en te drinken als kuur. Keizerin Maria Theresia liet het terrein met het kleine jachtslot en de bron aankopen en een houten badhuis bouwen. Tot 1778 was het voorbehouden aan de keizerlijke familie; daarna werd het opengesteld voor het publiek. In de 19e eeuw ontwikkelde het zich tot een openbaar bad en in 1881 kocht de gemeente Unter-Meidling het terrein. De oorspronkelijke inrichting werd in 1944 door bombardementen verwoest. Het nieuwe gemeentelijke bad opende in 1955 en werd later uitgebreid met een binnenzwembad. De huidige voorziening zet een plaatselijke badtraditie van meer dan 250 jaar voort."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meidlinger Markt: een levendige buurtmarkt sinds 1873",
+          "text": "De Meidlinger Markt opende op 15 mei 1873, nog voordat Meidling bij Wenen werd ingelijfd. Het gemeentebestuur van Unter-Meidling richtte de markt op om de snel groeiende voorstad dagelijks van levensmiddelen te voorzien. Bij een grote renovatie in 1926 werden de oorspronkelijke houten kramen vervangen door vaste, uniforme groepen marktbouwwerken; het terrein telde daarna 24 groepen met elk vier tot zes marktkramen. Nadat de belangstelling voor Weense markten aan het begin van de 21e eeuw was teruggelopen, werd de markt vernieuwd en gemoderniseerd. Tegenwoordig combineert zij traditionele levensmiddelenwinkels, boerenmarkten en horeca. De continuïteit van meer dan 150 jaar maakt de markt tot een belangrijk sociaal ontmoetingspunt in Meidling."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Hetzendorf: een barok zomerverblijf dat een modeschool werd",
+          "text": "Schloss Hetzendorf werd gebouwd op de plek van het oudere Thunhof en kreeg zijn barokke uiterlijk vooral in de eerste helft van de 18e eeuw. In 1742 kwam het in bezit van de Hofkammer; belangrijke barokarchitecten zoals Johann Lukas von Hildebrandt, Anton Johann Ospel en Nicolaus Pacassi werkten mee aan de verbouwingen. De paleiskapel van de Heilige Drie-eenheid werd tussen 1743 en 1745 gebouwd en is met fresco’s versierd. Na het einde van de monarchie werd het complex eigendom van de republiek. Sinds 1946 is hier de Modeschule Wien gevestigd, de modeschool van de stad. De paleiszalen en delen van het park worden ook gebruikt voor culturele en sociale evenementen."
+        },
+        {
+          "id": "fact_005",
+          "title": "Khleslplatz in Altmannsdorf: de bewaard gebleven kern van een voormalig wijndorp",
+          "text": "Altmannsdorf was ooit een zelfstandig dorp aan de zuidelijke rand van Wenen; de naam wordt voor het eerst schriftelijk vermeld in 1136. De historische structuur is vooral rond Khleslplatz bewaard gebleven. De driehoekige vorm herinnert aan een traditioneel dorpsplein van het type Angerdorf. Wijnbouw en landbouw bepaalden het dorp eeuwenlang; zelfs in de 17e eeuw werd Altmannsdorf beschreven als een belangrijk wijndorp. In 1443 nam de Orde van de Ongeschoeide Augustijnen het plaatselijke landgoed over. De oude herenboerderij werd in de 19e eeuw verbouwd en diende onder meer als gemeentelijke herberg. Volgens gemeentelijke documenten was de oorspronkelijke Oswaldkapel, vermeld in 1422, het oudste kerkgebouw van het huidige 12e district."
+        },
+        {
+          "id": "fact_006",
+          "title": "Friedhof Meidling: een begraafplaats met wortels in de pestepidemie van 1679",
+          "text": "De geschiedenis van de begraafplaats van Meidling begon met een belofte van de plaatselijke gemeenschap in 1679, tijdens de grote pestepidemie, om een kapel te bouwen. De kapel van Sint-Jan van Nepomuk werd in 1733 voltooid in de omgeving van de huidige Niederhofstraße. Toen de nederzetting groeide, werd zij te klein en werd zij tussen 1842 en 1845 vervangen door een nieuwe kerk aan het huidige Migazziplatz. De huidige Friedhof Meidling opende in 1862 nadat de oudere begraafplaatsen hun capaciteit hadden bereikt. Het terrein beslaat meer dan 130.000 vierkante meter en telt ongeveer 17.230 graven. Een monument voor de slachtoffers van de gevechten in februari 1934 herinnert aan het geweld van de Oostenrijkse Burgeroorlog."
+        },
+        {
+          "id": "fact_007",
+          "title": "Kabelwerk Meidling: industriële reus, dwangarbeid en een nieuwe stadswijk",
+          "text": "Kabel- und Drahtwerke AG vestigde in 1903 een fabriek aan de Oswaldgasse 33 in Meidling. In de 20e eeuw groeide het bedrijf uit tot een van de belangrijkste ondernemingen van het district en de grootste werkgever, met op het hoogtepunt meer dan 700 werknemers. Onder het naziregime was het terrein echter ook een plaats van dwangarbeid. Van 1942 tot 1945 was hier een kamp voor Hongaarse Joden gevestigd. Volgens door de stad aangehaalde documenten woonden er ten tijde van een inspectie 50 mensen, onder wie zeven kinderen. De productie werd in december 1997 definitief beëindigd. Het voormalige industrieterrein van ongeveer acht hectare veranderde in een nieuwe stadswijk met woningen en openbare ruimten. In mei 2026 werd hier een gedenkplaat voor de dwangarbeiders onthuld."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bahnhof Wien Meidling: een station uit 1841 dat een deel van de rol van het Südbahnhof overnam",
+          "text": "Het station Meidling ontstond bij de opening van de spoorlijn Wenen–Gloggnitz op 20 juni 1841. De oorspronkelijke halte groeide geleidelijk uit tot een belangrijk spoorwegknooppunt: in 1860 kwamen hier de zuidelijke en westelijke spoorverbindingen samen en in de daaropvolgende decennia werden meer lijnen toegevoegd. Het station werd een belangrijk onderdeel van het Weense voorstadsvervoer; sinds 1962 loopt de hoofdroute van de Weense S-Bahn erlangs. Na de afbraak van het Südbahnhof en de bouw van het nieuwe centraal station nam Meidling in december 2009 de functie van belangrijkste zuidelijke knooppunt voor langeafstandstreinen over. Het gemoderniseerde complex verbindt langeafstandstreinen, S-Bahn, metrolijn U6, trams en bussen en is een van de belangrijkste vervoersknooppunten in het zuiden van Wenen."
+        }
+      ]
+    }
+  }
 }
