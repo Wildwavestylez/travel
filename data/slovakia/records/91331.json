@@ -21,8 +21,8 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s4",
-        "s3"
+        "https://www.tnos.sk/buxus/docs/ORA%20ET%20ARS%20Skalka%202016%20OKNO%20205x280mm%20final%20web.pdf",
+        "https://www.skalkanadvahom.sk/obec/historia-obce/zemianske-rody-v-novej-vsi/"
       ],
       "map_category": "archaeological_site",
       "location": null
@@ -34,8 +34,8 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s5",
-        "s6"
+        "https://www.vhu.sk/113-vyrocie-narodenia-jozefa-gabcika-hrdinu-protinacistickeho-odboja/",
+        "https://kvvplzen.cz/files/media15b90f3ebea935.pdf.upl/kniha-Pozor-skacu-veterani.pdf"
       ],
       "map_category": "personality",
       "location": null
@@ -47,8 +47,8 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s8",
-        "s9"
+        "https://www.pamiatkynaslovensku.sk/skala-skalka-nad-vahom-kostol-sv-imricha-uhorskeho",
+        "https://poi.oma.sk/w149434290"
       ],
       "map_category": "religious_site",
       "location": {
@@ -68,10 +68,10 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s7",
-        "s10",
-        "s11",
-        "s12"
+        "https://www.skalkanadvahom.sk/modules/file_storage/download.php?file=36c3c85f%7C61&inline=1",
+        "https://www.pravda.sk/zahrada/rady-a-tipy/clanok/790477-lesna-skola-domskola-rozhovor",
+        "https://lesnyklubtrencin.sk/kontakt/",
+        "https://jana-kassova.vercel.app/co-ponukam/tantra-pre-zeny/ochutnavka_tantry"
       ],
       "map_category": "technical_heritage",
       "location": {
@@ -91,7 +91,7 @@
       "category": "people",
       "priority": "C",
       "sources": [
-        "s3"
+        "https://www.skalkanadvahom.sk/obec/historia-obce/zemianske-rody-v-novej-vsi/"
       ],
       "map_category": "personality",
       "location": null
@@ -103,8 +103,8 @@
       "category": "heritage_and_monuments",
       "priority": "D",
       "sources": [
-        "s13",
-        "s14"
+        "https://www.pamiatkynaslovensku.sk/ujazd-skalka-nad-vahom-kaplnka-sv-anny",
+        "https://www.masvrsatec.sk/docs/spravodaj/spravodaj-01_2014.pdf"
       ],
       "map_category": "religious_site",
       "location": {
@@ -124,8 +124,8 @@
       "category": "heritage_and_monuments",
       "priority": "D",
       "sources": [
-        "s14",
-        "s15"
+        "https://www.masvrsatec.sk/docs/spravodaj/spravodaj-01_2014.pdf",
+        "https://poi.oma.sk/n12615192365"
       ],
       "map_category": "religious_site",
       "location": {
@@ -145,7 +145,7 @@
       "category": "heritage_and_monuments",
       "priority": "D",
       "sources": [
-        "s14"
+        "https://www.masvrsatec.sk/docs/spravodaj/spravodaj-01_2014.pdf"
       ],
       "map_category": "religious_site",
       "location": null
@@ -168,97 +168,81 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Slovenská pošta – List of non-automated post offices",
       "url": "https://tandt.posta.sk/en/files/1305/list-of-non-automated-post-offices.pdf",
       "type": "primary"
     },
     {
-      "id": "s2",
       "title": "Obec Skalka nad Váhom – oficiální kontaktní údaje",
       "url": "https://www.skalkanadvahom.sk/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Skalka nad Váhom – historie obce a zemianské rody v Novej Vsi",
       "url": "https://www.skalkanadvahom.sk/obec/historia-obce/zemianske-rody-v-novej-vsi/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Okno nielen do archeológie – odborný příspěvek o Chochelu",
       "url": "https://www.tnos.sk/buxus/docs/ORA%20ET%20ARS%20Skalka%202016%20OKNO%20205x280mm%20final%20web.pdf",
       "type": "specialist"
     },
     {
-      "id": "s5",
       "title": "Vojenský historický ústav – Jozef Gabčík a protinacistický odboj",
       "url": "https://www.vhu.sk/113-vyrocie-narodenia-jozefa-gabcika-hrdinu-protinacistickeho-odboja/",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Vojensko-historická publikace Pozor, skáču veteráni",
       "url": "https://kvvplzen.cz/files/media15b90f3ebea935.pdf.upl/kniha-Pozor-skacu-veterani.pdf",
       "type": "specialist"
     },
     {
-      "id": "s7",
       "title": "Program hospodárskeho a sociálneho rozvoja obce Skalka nad Váhom",
       "url": "https://www.skalkanadvahom.sk/modules/file_storage/download.php?file=36c3c85f%7C61&inline=1",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Pamiatky na Slovensku – Kostol sv. Imricha Uhorského",
       "url": "https://www.pamiatkynaslovensku.sk/skala-skalka-nad-vahom-kostol-sv-imricha-uhorskeho",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "OpenStreetMap / OMA – kostol sv. Imricha, Skala",
       "url": "https://poi.oma.sk/w149434290",
       "type": "other"
     },
     {
-      "id": "s10",
       "title": "Pravda – Starý mlyn a současná lesní školka v Skalce nad Váhom",
       "url": "https://www.pravda.sk/zahrada/rady-a-tipy/clanok/790477-lesna-skola-domskola-rozhovor",
       "type": "news"
     },
     {
-      "id": "s11",
       "title": "Lesný klub Trenčín – adresa Starého mlýna",
       "url": "https://lesnyklubtrencin.sk/kontakt/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Starý mlyn Skalka nad Váhom – zveřejněné GPS souřadnice",
       "url": "https://jana-kassova.vercel.app/co-ponukam/tantra-pre-zeny/ochutnavka_tantry",
       "type": "other"
     },
     {
-      "id": "s13",
       "title": "Pamiatky na Slovensku – Kaplnka sv. Anny v Újazde",
       "url": "https://www.pamiatkynaslovensku.sk/ujazd-skalka-nad-vahom-kaplnka-sv-anny",
       "type": "specialist"
     },
     {
-      "id": "s14",
       "title": "MAS Vršatec – rozhovor o místních kaplích a vymezení katastru",
       "url": "https://www.masvrsatec.sk/docs/spravodaj/spravodaj-01_2014.pdf",
       "type": "regional"
     },
     {
-      "id": "s15",
       "title": "OpenStreetMap / OMA – kaple Panny Marie Fatimské v části Skala",
       "url": "https://poi.oma.sk/n12615192365",
       "type": "other"
     },
     {
-      "id": "s16",
       "title": "OpenStreetMap / OMA – obecní úřad, Skala 103",
       "url": "https://poi.oma.sk/n7194192915",
       "type": "other"
