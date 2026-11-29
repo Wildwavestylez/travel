@@ -6,14 +6,14 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302, 40313, 40317, 40321, 40322, 40323 a 40327 doplněno deset nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech deset nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 15 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327), u 40302, 40313, 40317, 40321, 40322, 40323 a 40327 zůstává poznámka k neověřenému vstupnímu bodu pošty/výdejního místa; pokračovat 40331; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; doplněno deset nových faktů a provedeny věcné opravy; strukturální/geografické opravy dokončeny; sémantická kontrola překladů 24/24 uzavřena; věcná kontrola zdrojů uzavřena pro 16/24 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331); u 40302, 40313, 40317, 40321, 40322, 40323, 40327 a 40331 zůstává poznámka k samostatně neověřenému vstupnímu bodu pošty/výdejního místa; další PSČ 40332; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
 
 `40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331, 40332, 40334, 40335, 40336, 40337, 40338, 40339, 40340`
 
-24/24 cílových řádků nalezeno v české tabulce. Aktuální inventář po doplnění významných faktů: 116 faktů celkem; všechny záznamy mají `data_version=1`, `status=validated`; všech 24 má jazykové klíče cs/de/en/es/fr/it/nl. Všech 24 má vyplněné `content.county` a `content.state`. Všech 24 má vyplněné `content.city`; `district=null` je u záznamů, kde nebyla zjištěna relevantní část obce.
+24/24 cílových řádků nalezeno v české tabulce. Aktuální inventář po doplnění významných faktů: 122 faktů celkem; všechny záznamy mají `data_version=1`, `status=validated`; všech 24 má jazykové klíče cs/de/en/es/fr/it/nl. Všech 24 má vyplněné `content.county` a `content.state`. Všech 24 má vyplněné `content.city`; `district=null` je u záznamů, kde nebyla zjištěna relevantní část obce.
 
 ## 2. Závazné podklady a reference
 
@@ -67,15 +67,14 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 
 ## 5. Otevřené kroky
 
-1. Dokončit individuální sémantickou a stylistickou kontrolu všech faktů v de/en/es/fr/it/nl; opravit pouze prokazatelné významové nebo jazykové vady.
-2. Provést věcnou kontrolu zdrojů u každého faktu a ověřit, že citované stránky skutečně podporují přiřazená tvrzení.
-3. Zkontrolovat oficiální sídla obsluhujících pošt a správní údaje pro 24 PSČ.
-4. Dokončit kontrolu duplicit a přiřazení faktů napříč celým blokem.
-5. Dokončit map_category a technickou konzistenci; geografické polohy a enumy již byly opraveny a ověřeny.
-6. Provést závěrečnou validaci a cílené read-backy po opravách.
-7. Dokončit report. Nepublikovat, nezálohovat a nezamykat bez výslovného pokynu uživatele.
+1. Dokončit věcnou kontrolu zdrojů u zbývajících 8 PSČ; pokračovat od 40332.
+2. Dokončit ověření oficiálních obsluhujících pošt a správních údajů pro celý rozsah; neověřené vstupní body ponechat jako výslovné poznámky, bez odhadovaných souřadnic.
+3. Dokončit kontrolu duplicit a přiřazení faktů napříč celým blokem.
+4. Provést závěrečný souhrnný průchod technickou konzistencí a map_category pouze nad existujícími daty; již uzavřené opravy neopakovat.
+5. Provést závěrečné cílené read-backy po případných opravách a uzavřít report.
+6. Nepublikovat, nezálohovat, nezamykat ani neimportovat do Neonu bez výslovného pokynu uživatele.
 
-**Přesný další krok:** pokračovat v individuální sémantické kontrole překladů a po jejím dokončení provést věcnou kontrolu zdrojů.
+**Přesný další krok:** věcná kontrola zdrojů u 40332.
 
 ## 6. Průběžné opravy provedené v Supabase (read-back ověřeno)
 
@@ -1076,3 +1075,23 @@ Tento blok je následná kontrola již dříve auditovaných záznamů; nemění
 - Read-back: 40327 má nyní 5 faktů a 5 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků.
 - Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
 - **Nový součet rozsahu:** 24 PSČ / 122 faktů. Pokračovat věcnou kontrolou zdrojů u 40331.
+
+
+## 54. Věcná kontrola zdrojů a oprava chronologie — 40331 (2026-11-29)
+
+**Stav:** faktový audit 40331 — PASS WITH NOTE. Všech pěti faktů bylo ověřeno proti jejich zdrojům; jedna konkrétní chronologická nepřesnost ve faktu o ryjickém sanatoriu byla opravena v českém master textu i ve všech šesti překladech.
+
+### Ověření faktů
+1. **fact_001 — kostel sv. Šimona a Judy v Mojžíři:** městský turistický přehled potvrzuje první zprávu z roku 1352, starší existenci kostela a fary, úpravu pro luteránské bohoslužby v letech 1593–1598, přestavbu 1846, restauraci 1877, sochu sv. Donáta z roku 1640 a barokní faru. Samostatná městská studie varhan potvrzuje stavbu nástroje bratry Fellerovými roku 1850 a rekvizici cínového prospektového principálu roku 1918 s náhradou roku 1928. Zdroje: https://www.usti.cz/cz/volny-cas/turistum/turisticke-zajimavosti-cile/kulturne-historicke-zajimavosti/cirkevni-pamatky/usti-nad-labem.html ; https://www.usti.cz/dejiny/19stol/ul-5-40.htm
+2. **fact_002 — lidová architektura Mojžíře:** městský přehled popisuje domy čp. 24 a 20 i další dochované příklady; NPÚ eviduje historický intravilán Mojžíře jako území s archeologickými nálezy. Použitá reprezentativní poloha označuje historické jádro, nikoli jediný konkrétní dům. Zdroje: https://www.usti.cz/cz/volny-cas/turistum/turisticke-zajimavosti-cile/kulturne-historicke-zajimavosti/lidova-architektura/mojzir.html ; https://pamatkovykatalog.cz/dum-12138753 ; https://isad.npu.cz/mojzir-historicky-intravil-34939
+3. **fact_003 — povodeň a pohřebiště v Neštěmicích:** oficiální historie města potvrzuje povodeň 29. 3. 1845, téměř desetimetrový vzestup Labe, odkrytí pohřebiště lužické kultury, záchranu nádob Franzem Böhmem a jejich předání Václavu Hankovi. Tentýž zdroj potvrzuje další archeologické nálezy v prostoru Tonasa včetně slovanského pohřebiště z 9.–10. století. Zdroje: https://www.usti.cz/dejiny/obce/ul-9-8.htm ; https://nestemice.cz/historicke/strucna-historie.html ; https://isad.npu.cz/nestemice-610
+4. **fact_004 — cukrovar, Solvayova továrna a labský přístav:** historické stránky Neštěmic potvrzují cukrovar z let 1890–1893, soukromý přístav z roku 1892 s osmi stanovišti, předválečnou produkci kolem 110 000 tun a přibližně 800 zaměstnanců, vznik Solvayových závodů roku 1905 a první výrobu sody v únoru 1908. Současný areál a jeho adresu dokládá provozovatel Tonaso. Zdroj: https://nestemice.cz/historicke/strucna-historie.html ; https://tonaso.cz/o-zone/ ; https://esonul.cz/kontakt/
+5. **fact_005 — dělnické sanatorium v Ryjicích:** obec Ryjice potvrzuje přípravu projektu roku 1895, otevření pavilonu Hellenenheim roku 1902, navýšení kapacity z 26 na 50 lůžek, zapojení Ústřední bratrské pokladny roku 1906, pozdější kapacitu 160 lůžek, památkovou ochranu a současné využití. Odborný přehled ÚSTÍ///AUSSIG datuje počátky péče o pacienty do roku 1898 a vlastní výstavbu sanatoria pro horníky do roku 1905; uvádí také autora Antona Kunerta a secesní sloh. Původní tvrzení o položení základního kamene roku 1897 a otevření prvního pavilonu roku 1898 nebylo těmito zdroji podloženo a zaměňovalo počátek péče s otevřením Hellenenheimu. Text proto nově rozlišuje přípravu projektu (1895), počátek péče (1898), otevření prvního pavilonu (1902) a vlastní výstavbu sanatoria (1905). Zdroje: https://www.ryjice.cz/historie-obce ; https://usti-aussig.net/stavby/karta/nazev/275-sanatorium-v-ryjicich
+
+### Oprava a read-back
+- Opraven 40331 / fact_005: odstraněna nepodložená posloupnost „základní kámen 1897 – první pavilon 1898“; český master nyní rozlišuje doložené milníky 1895, 1898, 1902, 1905 a 1906.
+- Aktualizováno všech 6 cizojazyčných textů DE/EN/ES/FR/IT/NL. Po dvou sekvenčních zápisech proběhl cílený read-back.
+- Read-back PASS: 40331 zůstává status=validated, data_version=1; 5/5 faktů ve všech 7 jazykových řadách; translations.cs přesně odpovídá českému masteru; opravený český text má 831 znaků; žádné ID, zdroje, polohy, kategorie ani ostatní fakta nebyly změněny.
+- Správní údaje: Česká pošta potvrzuje pobočku Ústí nad Labem 16 na adrese Seifertova 567, Neštěmice, s obsluhou zásilek pro PSČ 40331. ČSÚ potvrzuje Ryjice jako obec s dominantním PSČ 40331 a adresní místa v Mojžíři i Neštěmicích s PSČ 40331. city=Ústí nad Labem, district=Neštěmice, county=Ústí nad Labem, state=Ústecký kraj ponecháno; přesný vstupní souřadnicový bod pobočky nebyl samostatně ověřen, proto se access_point nemění.
+- Tematická úplnost A pro 40331: žádná další nová památka, událost nebo osobnost splňující auditní práh nebyla doložena. Stávajících pět faktů pokrývá hlavní historické, archeologické, architektonické, průmyslové a zdravotnické téma PSČ.
+- Aktuální součet rozsahu: 24 PSČ / 122 faktů. E3 uzavřena pro 16/24 PSČ. Další PSČ: 40332. Bez publikace, zálohy, read-only locku a Neon importu.
