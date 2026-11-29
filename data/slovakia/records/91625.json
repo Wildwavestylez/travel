@@ -21,8 +21,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2"
+        "https://www.potvorice.sk/o-obci.html",
+        "https://region.nmnv.sk/o_potvorice.html"
       ],
       "location": null,
       "map_category": "archaeological_site"
@@ -34,9 +34,9 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s1",
-        "s3",
-        "s4"
+        "https://www.potvorice.sk/o-obci.html",
+        "https://www.e-obce.sk/obec/potvorice/2-historia.html",
+        "https://www.juls.savba.sk/ediela/ks/2015/4/KS4-2015.pdf"
       ],
       "location": null,
       "map_category": "historical_monument"
@@ -48,9 +48,9 @@
       "category": "local_story",
       "priority": "A",
       "sources": [
-        "s1",
-        "s3",
-        "s5"
+        "https://www.potvorice.sk/o-obci.html",
+        "https://www.e-obce.sk/obec/potvorice/2-historia.html",
+        "https://www.nove-mesto.sk/resources/File/1_koncepcia-rozvoja-cestovneho-ruchu-mesta-nmnv-a-jeho-blizkeho-okolia-do-roku-2030.pdf"
       ],
       "location": {
         "name": "Potvorice – historické sídlo v nivě Váhu",
@@ -70,9 +70,9 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s1",
-        "s5",
-        "s6"
+        "https://www.potvorice.sk/o-obci.html",
+        "https://www.nove-mesto.sk/resources/File/1_koncepcia-rozvoja-cestovneho-ruchu-mesta-nmnv-a-jeho-blizkeho-okolia-do-roku-2030.pdf",
+        "https://www.e-obce.sk/obec/potvorice/4-kulturne_dedicstvo.html"
       ],
       "location": null,
       "map_category": "local_culture"
@@ -84,8 +84,8 @@
       "category": "architecture_and_urbanism",
       "priority": "A",
       "sources": [
-        "s1",
-        "s7"
+        "https://www.potvorice.sk/o-obci.html",
+        "https://www.pamiatkynaslovensku.sk/potvorice-zvonica"
       ],
       "location": {
         "name": "Barokně-klasicistní zvonica Potvorice",
@@ -105,8 +105,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s1",
-        "s5"
+        "https://www.potvorice.sk/o-obci.html",
+        "https://www.nove-mesto.sk/resources/File/1_koncepcia-rozvoja-cestovneho-ruchu-mesta-nmnv-a-jeho-blizkeho-okolia-do-roku-2030.pdf"
       ],
       "location": null,
       "map_category": "religious_site"
@@ -129,61 +129,51 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Potvorice – O obci a história obce",
       "url": "https://www.potvorice.sk/o-obci.html",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Región Nové Mesto nad Váhom – Potvorice",
       "url": "https://region.nmnv.sk/o_potvorice.html",
       "type": "regional"
     },
     {
-      "id": "s3",
       "title": "E-OBCE – Potvorice: História",
       "url": "https://www.e-obce.sk/obec/potvorice/2-historia.html",
       "type": "specialist"
     },
     {
-      "id": "s4",
       "title": "Jazykovedný ústav Ľ. Štúra SAV – Kultúra slova 4/2015",
       "url": "https://www.juls.savba.sk/ediela/ks/2015/4/KS4-2015.pdf",
       "type": "university"
     },
     {
-      "id": "s5",
       "title": "Mesto Nové Mesto nad Váhom – Koncepcia rozvoja cestovného ruchu do roku 2030",
       "url": "https://www.nove-mesto.sk/resources/File/1_koncepcia-rozvoja-cestovneho-ruchu-mesta-nmnv-a-jeho-blizkeho-okolia-do-roku-2030.pdf",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "E-OBCE – Potvorice: Kultúrne dedičstvo",
       "url": "https://www.e-obce.sk/obec/potvorice/4-kulturne_dedicstvo.html",
       "type": "specialist"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Potvorice: zvonica",
       "url": "https://www.pamiatkynaslovensku.sk/potvorice-zvonica",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "PSČ pobočky Potvorice 916 25 – pscpsc.eu",
       "url": "https://www.pscpsc.eu/sk/pobocka-posty/potvorice%2C916-25",
       "type": "other"
     },
     {
-      "id": "s10",
       "title": "OMA – Potvorice: obec a geografické údaje",
       "url": "https://potvorice.oma.sk/",
       "type": "other"
