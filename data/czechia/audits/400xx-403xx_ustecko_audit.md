@@ -6,14 +6,14 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS — tematický průzkum a úvodní strukturální screening dokončeny; plný audit, geografické kontroly, překlady a opravy otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum a strukturální/geografické opravy dokončeny; probíhá sémantická a stylistická kontrola překladů; věcná kontrola zdrojů a závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
 
 `40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331, 40332, 40334, 40335, 40336, 40337, 40338, 40339, 40340`
 
-24/24 cílových řádků nalezeno v české tabulce. Počáteční screening: 110 faktů celkem; všechny záznamy mají `data_version=1`, `status=validated`; všech 24 má jazykové klíče cs/de/en/es/fr/it/nl. Všech 24 má vyplněné `content.county` a `content.state`. Všech 24 má vyplněné `content.city`; `district=null` je u záznamů, kde nebyla zjištěna relevantní část obce.
+24/24 cílových řádků nalezeno v české tabulce. Aktuální inventář po doplnění významných faktů: 112 faktů celkem; všechny záznamy mají `data_version=1`, `status=validated`; všech 24 má jazykové klíče cs/de/en/es/fr/it/nl. Všech 24 má vyplněné `content.county` a `content.state`. Všech 24 má vyplněné `content.city`; `district=null` je u záznamů, kde nebyla zjištěna relevantní část obce.
 
 ## 2. Závazné podklady a reference
 
@@ -35,8 +35,8 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 - 24/24 bez zjištěného rozdílu mezi facts a translations.cs.
 - 24/24 bez českého master textu kratšího než 350 znaků.
 - 24/24 bez chybějícího map_category nebo prázdného seznamu zdrojů v kontrolovaném faktovém screeningu.
-- Po geografickém průzkumu bylo doplněno 12 původně chybějících poloh. Zbývá 6 záměrně null poloh, kde není doloženo přesné místo nebo jde o liniový/plošný příběh: 40335/fact_003 (historická solná stezka a celnice bez spolehlivého bodu), 40335/fact_005 (Kozí dráha jako liniová železniční trasa bez jednoho reprezentativního bodu), 40336/fact_005 (zaniklý Schönstein bez spolehlivých souřadnic konkrétního areálu), 40338/fact_002 (elektroporcelánka v dolní Telnici, přesná poloha továrního areálu nedoložena), 40339/fact_001 (bitva 1126 — muzeum výslovně uvádí, že přesné místo střetu není známo), 40340/fact_001 (pobyt Fridricha Velikého v Božtěšicích — konkrétní dům není doložen).
-- Zatím nebyl proveden úplný sémantický audit překladů de/en/es/fr/it/nl ani úplná kontrola mapových bodů.
+- Všech 18 původně chybějících/null poloh bylo po opětovném prostudování geografické hierarchie v prompt_rework.md doplněno konkrétním objektem nebo veřejným orientačním bodem s odpovídající přesností; cílený read-back potvrdil 0 zbývajících null poloh. Podrobnosti v oddílech 8 a 12.
+- Sémantická a stylistická kontrola překladů de/en/es/fr/it/nl probíhá; první prokazatelné vady byly opraveny a cíleně ověřeny. Úplná kontrola všech textů a věcná kontrola zdrojů zůstávají otevřené.
 
 ## 4. Turistická úplnost — tematický průzkum
 
@@ -66,16 +66,15 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 
 ## 5. Otevřené kroky
 
-1. Dokončit tematické rozhodnutí a připravit případné nové/opravené fakty v přesných primárních PSČ.
-2. Zkontrolovat oficiální sídla obsluhujících pošt a správní údaje pro 24 PSČ.
-3. Dokončit geografické posouzení 18 null/missing poloh podle pravidel promptu; nepřepisovat již existující neprázdné polohy.
-4. Provést kontrolu duplicit a přiřazení faktů napříč celým blokem.
-5. Zkontrolovat sémantiku všech cizojazyčných překladů de/en/es/fr/it/nl a opravit pouze prokazatelné vady.
-6. Ověřit map_category a technickou konzistenci; zkontrolovat mapové body pouze přes ID cílových PSČ.
-7. Provést zbývající věcné kontroly a cílené read-backy pouze po skutečných opravách.
-8. Dokončit report. Nepublikovat, nezálohovat a nezamykat bez výslovného pokynu uživatele.
+1. Dokončit individuální sémantickou a stylistickou kontrolu všech faktů v de/en/es/fr/it/nl; opravit pouze prokazatelné významové nebo jazykové vady.
+2. Provést věcnou kontrolu zdrojů u každého faktu a ověřit, že citované stránky skutečně podporují přiřazená tvrzení.
+3. Zkontrolovat oficiální sídla obsluhujících pošt a správní údaje pro 24 PSČ.
+4. Dokončit kontrolu duplicit a přiřazení faktů napříč celým blokem.
+5. Dokončit map_category a technickou konzistenci; geografické polohy a enumy již byly opraveny a ověřeny.
+6. Provést závěrečnou validaci a cílené read-backy po opravách.
+7. Dokončit report. Nepublikovat, nezálohovat a nezamykat bez výslovného pokynu uživatele.
 
-**Přesný další krok:** dokončit ověření kandidátních mezer 40007/fakt o událostech 31. 7. 1945, 40338/bitva u Varvažova a 40003/osobnostní doplnění; poté postupovat po jednotlivých PSČ podle QUERY_LIMITS.
+**Přesný další krok:** pokračovat v individuální sémantické kontrole překladů a po jejím dokončení provést věcnou kontrolu zdrojů.
 
 ## 6. Průběžné opravy provedené v Supabase (read-back ověřeno)
 
@@ -88,10 +87,10 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 
 ## 7. Otevřený stav
 
-- Stále neuzavřen sémantický audit všech překladů de/en/es/fr/it/nl; technická úplnost a ID/počty jsou ověřeny.
-- Stále neuzavřeno geografické doplnění/odůvodnění 18 původně null/missing `facts[].location` (přesný seznam v oddílu 3).
-- Stále neuzavřena individuální kontrola PSČ / sídel obsluhujících pošt a správních údajů z autoritativních zdrojů pro všech 24 záznamů.
-- Stále neuzavřena rychlá kontrola duplicit napříč celým blokem a poslední věcná kontrola významných faktů.
+- Sémantický a stylistický audit překladů de/en/es/fr/it/nl je rozpracován; první opravy jsou zapsány a read-backem ověřeny (oddíl 13).
+- Geografické doplnění všech 18 původně chybějících/null poloh je dokončeno; 0 null zbývá.
+- Individuální kontrola obsluhujících pošt a správních údajů z autoritativních zdrojů pro všech 24 záznamů zůstává otevřená.
+- Zbývá úplná kontrola duplicit napříč celým blokem a věcná kontrola zdrojů.
 - **Výsledek bloku zatím: FIX REQUIRED / IN PROGRESS.** Žádná publikace, změna verze/statusu, záloha ani Neon import nebyly provedeny.
 
 ## 8. Geografické opravy a read-back
@@ -132,7 +131,7 @@ Ověřena aktuální `sequence.json` z main:
 
 ## 11. Auditní stav k checkpointu
 
-**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář, sequence/groups, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Nové/opravené významné fakty a 12 poloh byly uloženy a cíleně ověřeny. Zbývá sémantická a stylistická kontrola všech stávajících cizojazyčných textů a úplná kontrola věcné opory existujících zdrojů; 6 null poloh je ponecháno pouze tam, kde není doložitelný jednoznačný bod nebo jde o liniový/plošný příběh. Záznamy zůstávají ve stavu `validated`, `data_version=1`; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
+**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 112 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; 0 null zbývá. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
 
 ## 12. Dokončení všech původních null poloh podle geografické hierarchie
 
@@ -153,3 +152,30 @@ Po zápisu proběhl cílený read-back všech 6 faktů:
 - původních 6 null poloh: **0 zbývá**.
 
 Tím je geografická výjimka G uzavřena. Neprováděla se žádná změna již neprázdných poloh.
+
+
+## 13. První průchod sémantickou a stylistickou kontrolou překladů
+
+**Stav:** IN PROGRESS — nejde o finální PASS. Proveden první průchod nad všemi 24 PSČ; následně byly detailně prověřeny problematické faktové řady a porovnány i délky překladů s českým master textem. Délkový screening sám o sobě není důkazem správnosti; slouží pouze k vytipování možných vynechávek.
+
+### Opravené nálezy v Supabase
+
+- **40002 / fact_001:** francouzský a italský název chybně zaměňoval České středohoří za Krušné hory / Ore Mountains. Opraveny oba názvy tak, aby správně označovaly České středohoří.
+- **40322 / fact_003:** ve španělštině opravena shoda rodu a čísla u spojení o místních ředkvičkách („eran especialmente conocidos los rábanos locales“).
+- **40332 / fact_001:** nizozemské „voor de oorlog“ mohlo znamenat „před válkou“ místo „pro válečné potřeby“. Opraveno na „voor de oorlogsinspanning“.
+- **40336 / fact_002:** španělský překlad vynechával závěrečnou informaci, že kovové knoflíky a drobné výrobky po dvě století formovaly obec i obživu obyvatel. Doplněno.
+- **40339 / fact_002:** španělská, francouzská, italská a nizozemská verze vynechávaly rozlišení mezi replikou památníku v Chabařovicích a skutečným bojištěm v někdejší krajině Hrbovic. Doplněno.
+- **40340 / fact_001:** všech šest překladů vynechávalo závěrečnou větu, která propojuje královskou návštěvu s každodenní historií zemědělské vsi. Doplněno v DE/EN/ES/FR/IT/NL.
+- **40338 / fact_006:** překlady vynechávaly důležité demografické údaje (1 104 obyvatel v roce 1930, 722 v roce 1950); EN/ES/FR/IT/NL navíc vynechaly údaj o přibližně 32 000 tunách vytěženého uhlí v roce 1907. Doplněno; německá verze údaj o těžbě již obsahovala.
+- **40323 / fact_001:** ve španělštině byl titul Karla Chotka „nejvyšší purkrabí“ nepřesně přeložen jako „gobernador supremo“. Opraveno na „gran burgrave“.
+
+### Read-back a rozsah
+
+- Změněné překladové položky: 22 jazykových textových polí v 8 faktových řadách.
+- Cílený read-back po opravách potvrzen pro 40002, 40322, 40332, 40336, 40338, 40339, 40340 a 40323.
+- Všech 24 PSČ bylo zahrnuto do prvního průchodu; úplná věta-po-větě kontrola každého faktu a všech šesti překladů ještě není uzavřena.
+- Screening poměru délky českého textu a překladů nenašel chybějící ani extrémně krátké překladové položky; pod hranicí 62 % českého počtu slov nebyl žádný text. Pod hranicí 78 % se objevily pouze faktové řady 40338/fact_002 a 40338/fact_006; první zachovává hlavní fakta, druhá byla opravena výše.
+
+### Omezení a další kroky
+
+Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pokračovat detailní kontrolou všech překladů, zvláštní pozornost věnovat chronologii, číselným údajům, názvům institucí a míst, negacím a vynechaným závěrečným větám. Poté provést věcnou kontrolu URL zdrojů a správních údajů. Status zůstává validated, data_version=1; bez publikace, zálohy a read-only zámku.
