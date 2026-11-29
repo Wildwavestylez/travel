@@ -1,8 +1,8 @@
 # Auditní tahák — Mladoboleslavsko a Mnichovohradišťsko (293xx–295xx)
 
 **Kanonické ID:** `CZ-MLADOBOLESLAVSKO-MNICHOVOHRADISTSKO-293XX-295XX`  
-**Stav:** AUDIT COMPLETE — PUBLISHED V5 — BACKUP VERIFIED  
-**Poslední checkpoint:** 2026-11-28 — celý audit uzavřen; všech 40 PSČ publikováno jako V5/published; záloha v aplikačním Dropboxu ověřena read-back SHA-256.  
+**Stav:** AUDIT COMPLETE — PUBLISHED V5 — 4 DOPLNĚNÍ OVĚŘENA — BACKUP 2026-11-28 PŘEDCHÁZÍ DOPLNĚNÍM  
+**Poslední checkpoint:** 2026-11-29 — navazující kontrola turistické úplnosti doplnila 3 zásadní fakty do 29301 a 1 osobnost do 29501; všech 7 jazyků a 4 mapové body ověřeny read-backem. Všech 40 PSČ zůstává V5/published. Záloha z 2026-11-28 je ověřena, ale tyto čtyři nové položky neobsahuje; nová záloha nebyla spuštěna, protože vyžaduje výslovný pokyn uživatele.  
 **Rozsah:** 40 přesných PSČ podle `data/czechia/sequence.json` a `data/czechia/reference/ruian_postcodes.csv`.
 
 ## 1. Závazné podklady
@@ -156,6 +156,38 @@ Doplněno 18 původně chybějících poloh:
 
 Počet původních `location:null`: 28. Původně otevřených sedm případů bylo nyní doplněno orientačními nebo historicky přibližnými body podle hierarchie v `prompt_rework.md`; **všech 7 vyřešeno, žádný z těchto případů nezůstává `null`**.
 
+
+### 4.8 Navazující kontrola turistické úplnosti — 2026-11-29
+
+Po původním uzavření auditu byly při nové rešerši nalezeny čtyři zásadní mezery. Doplnění bylo provedeno do existujících publikovaných záznamů; nebyla měněna verze V5 ani status.
+
+**29301 Mladá Boleslav — nové fakty fact_017 až fact_019:**
+
+- **fact_017 — Sbor českých bratří:** renesanční památka Mattea Borgorelliho, dokončená roku 1554; významné centrum Jednoty bratrské. Český master nad 350 znaků; všech 7 jazyků.
+- **fact_018 — Letecké muzeum Metoděje Vlacha a počátky boleslavského létání:** Metoděj Vlach a jeho letoun z roku 1912, doplněn kontext konstruktéra Otto Hieronima. Český master nad 350 znaků; všech 7 jazyků.
+- **fact_019 — Památník Contrail:** památník 37 příslušníkům RAF spojeným s Mladoboleslavskem, odhalený 24. 9. 2026 před leteckým muzeem. Český master nad 350 znaků; všech 7 jazyků.
+
+**29501 Mnichovo Hradiště — nový fakt fact_020:**
+
+- **Karel Mattuš (1836–1919):** právník, staročeský politik, dlouholetý starosta Mladé Boleslavi, poslanec Českého zemského sněmu a Říšské rady, později ředitel Zemské banky a předseda Národního výboru. Rodný dům Palackého 38. Významnost B podle Biografického slovníku českých zemí. Český master nad 350 znaků; všech 7 jazyků.
+
+**Read-back a mapová kontrola:**
+- 29301: 19 faktů; fact_017–fact_019 potvrzeny ve všech sedmi jazykových polích; 19 mapových bodů, z toho 3 nové.
+- 29501: 20 faktů; fact_020 potvrzen ve všech sedmi jazykových polích; 20 mapových bodů, z toho 1 nový.
+- Všechny nové body mají shodné ID, titul, map_category a souřadnice s příslušnými fakty.
+- Oba záznamy zůstaly `data_version=5`, `status=published`.
+- Nové položky mají ověřené zdroje a polohy; žádný existující fakt nebyl přepsán ani odstraněn.
+- Celkový počet faktů v auditovaném bloku se zvýšil z 328 na **332**.
+
+**Zdroje nových nálezů:**
+- Sbor českých bratří: https://www.ticmladaboleslav.cz/sbor-ceskych-bratri-155 ; https://www.kulturamb.cz/kam-za-kulturou/sbor-ceskych-bratri
+- Letecké muzeum a Metoděj Vlach: https://www.muzeummb.cz/letecke-muzeum-metodeje-vlacha/expozice/metodej-vlach ; https://www.letecke-muzeum-metodeje-vlacha.cz/o-muzeu/historie/
+- Památník RAF Contrail: https://www.muzeummb.cz/aktualne/5244 ; https://www.mladaboleslav.cz/mlada-boleslav-odhalila-pamatnik-37-prislusnikum-raf-spojenym-s-regionem/
+- Karel Mattuš: https://biography.hiu.cas.cz/wiki/MATTU%C5%A0_Karel_1836%E2%80%931919 ; https://www.mnichovohradistsko.cz/mlada-boleslav-ziskala-dokumenty-z-pozustalosti-mnichovohradistskeho-rodaka-karla-mattuse
+
+**Záloha:** existující záloha z 2026-11-28 zůstává ověřena pro tehdejších 328 faktů/mapových bodů. Čtyři nově doplněné položky v ní nejsou. Nová záloha nebyla spuštěna — podle závazného promptu se spouští pouze na výslovný pokyn uživatele.
+
+
 ## 5. Geolokační doplnění všech původních location:null
 
 Podle závazné hierarchie v `prompt_rework.md` a `CONTENT_STANDARD.md` nebyla přesná souřadnice podmínkou. Pokud konkrétní naleziště nebo historický objekt neměl bezpečně doložený bod, byl zvolen skutečný veřejný orientační bod v obci nebo doložený konec historické trasy. Název `location.name` vždy označuje skutečný fyzický bod, nikoli předstírané místo nálezu. Přesnost je označena `approximate` nebo `historical_approximate`; žádný orientační bod není prezentován jako přesné naleziště.
@@ -265,4 +297,4 @@ Hash rozsahu:
 
 Při spuštění zálohovací funkce došlo k timeoutu volajícího SQL požadavku, proto nebylo spuštění opakováno naslepo. Následná kontrola Dropboxu potvrdila vytvořenou složku a všechny tři soubory; manifest byl samostatně načten a ověřen. Záloha je tedy potvrzena podle výsledného stavu Dropboxu, nikoli podle samotného HTTP/SQL požadavku.
 
-**Konečný stav bloku:** AUDIT COMPLETE · V5 · PUBLISHED · BACKUP VERIFIED.
+**Konečný stav bloku:** AUDIT COMPLETE · 40/40 PSČ · V5 · PUBLISHED · 332 FAKTŮ. Záloha 2026-11-28 ověřena pro původní stav 328 faktů; nové 4 položky čekají na zálohu až po výslovném pokynu uživatele.
