@@ -1,4 +1,631 @@
 {
   "postcode": "1140",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Penzing",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Penzinger Platz",
+  "representative_point": {
+    "lat": 48.1918,
+    "lon": 16.318
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "religious_site",
+      "title": "Kirche am Steinhof: Otto Wagnerův manifest vídeňské secese",
+      "text": "Kostel sv. Leopolda na Baumgartner Höhe vznikl v letech 1904–1907 jako součást velkého psychiatrického léčebného areálu Am Steinhof. Architekt Otto Wagner navrhl nejen stavbu, ale také její vybavení; při návrhu zohlednil potřeby pacientů, například hygienu, přehlednost prostoru a dobrou viditelnost oltáře. Mramorové obložení, zlacená kopule a moderní ornament spojují praktické řešení s výraznou uměleckou formou. Interiér doplňují vitráže a mozaiky podle návrhů Kolomana Mosera. Kostel patří k nejvýznamnějším stavbám vídeňské secese a bývá označován za první moderní kostel v Evropě.",
+      "sources": [
+        "https://www.wienmuseum.at/otto_wagner_kirche_am_steinhof",
+        "https://www.erzdioezese-wien.at/unit/virc/de/sehenswuerdigkeiten/standorte/article/91863.html",
+        "https://www.bda.gv.at/dam/jcr%3A276e3a9b-c711-4abe-9b08-44916a54c321/Wien_XIV_Am_Steinhof_Otto-Wagner-Spital_Denkmalanlage.pdf"
+      ],
+      "location": {
+        "name": "Otto Wagner Kirche am Steinhof",
+        "address": "Baumgartner Höhe 1, 1140 Wien, Austria",
+        "lat": 48.2106,
+        "lon": 16.2573,
+        "type": "church",
+        "accuracy": "approximate",
+        "source": "https://www.wienmuseum.at/otto_wagner_kirche_am_steinhof"
+      }
+    },
+    {
+      "id": "fact_002",
+      "category": "history",
+      "priority": "A",
+      "map_category": "museum",
+      "title": "Gedenkstätte Steinhof: připomínka nacistických vražd pacientů a dětí",
+      "text": "Za nacistického režimu se psychiatrická léčebna Am Steinhof stala jedním z hlavních vídeňských center takzvané „eutanazie“, tedy systematického vraždění lidí označených režimem za „nežádoucí“. V rámci akce T4 bylo v letech 1940–1941 z ústavu deportováno více než 3 200 pacientů, kteří byli zavražděni v centru Hartheim. V letech 1940–1945 fungovalo v areálu dětské oddělení Am Spiegelgrund, kde nacisté zavraždili přibližně 800 dětí a mladistvých. Gedenkstätte Steinhof v pavilonu V byla otevřena v roce 2002 a prostřednictvím dokumentů, svědectví přeživších a výzkumu připomíná oběti i odpovědnost zdravotnických institucí.",
+      "sources": [
+        "https://www.doew.at/erkennen/ausstellungen/gedenkstaette-steinhof",
+        "https://www.gedenkstaettesteinhof.at/de/content/hintergrund"
+      ],
+      "location": {
+        "name": "Gedenkstätte Steinhof – Pavillon V",
+        "address": "Baumgartner Höhe 1, 1140 Wien, Austria",
+        "lat": 48.2097,
+        "lon": 16.259,
+        "type": "memorial_site",
+        "accuracy": "approximate",
+        "source": "https://www.gedenkstaettesteinhof.at/de/content/hintergrund"
+      }
+    },
+    {
+      "id": "fact_003",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "map_category": "museum",
+      "title": "Technisches Museum Wien: dějiny techniky od parního stroje po moderní průmysl",
+      "text": "Kořeny Technického muzea ve Vídni sahají k císařské sbírce průmyslových výrobků, doložené už roku 1807. Samostatné muzeum techniky a průmyslu bylo založeno roku 1908 u příležitosti šedesátého výročí vlády císaře Františka Josefa I. Základní kámen budovy na Mariahilfer Straße byl položen roku 1909; její železobetonová konstrukce patřila k raným příkladům této technologie v Rakousku. Muzeum bylo otevřeno v roce 1918, po znárodnění znovu otevřelo v roce 1945 a po rozsáhlé rekonstrukci opět v roce 1999. Sbírky a interaktivní expozice ukazují, jak technické vynálezy proměňovaly každodenní život, dopravu, výrobu i komunikaci.",
+      "sources": [
+        "https://www.burghauptmannschaft.at/en/Properties/Properties/Vienna/2nd-23rd-District-Vienna/Technisches-Museum.html",
+        "https://www.technischesmuseum.at/information/kontakt",
+        "https://www.bmwkms.gv.at/themen/kunst-und-kultur/kulturinstitutionen-des-bundes/bundesmuseen/tmw.html"
+      ],
+      "location": {
+        "name": "Technisches Museum Wien",
+        "address": "Mariahilfer Straße 212, 1140 Wien, Austria",
+        "lat": 48.1907,
+        "lon": 16.3179,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://www.technischesmuseum.at/information/kontakt"
+      }
+    },
+    {
+      "id": "fact_004",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "architecture",
+      "title": "Otto Wagner Villa: letní palác architekta, později ateliér Ernsta Fuchse",
+      "text": "Architekt Otto Wagner si v tehdejším předměstí Hütteldorf nechal roku 1888 postavit vlastní letní rezidenci, dnes známou jako Otto Wagner Villa I. Stavba se historistním pojetím inspirovala renesanční architekturou a Palladiem; Wagner ji navrhl jako reprezentativní dům pro rodinu i společenské události. Ve 20. století vila prošla dramatickými změnami vlastnictví a za nacistického režimu byla zkonfiskována. Na počátku 70. let ji získal malíř Ernst Fuchs, který ji citlivě upravil a doplnil vlastními uměleckými prvky. Dnes zde sídlí Ernst Fuchs Museum, kde se setkává architektura Wagnerovy éry s tvorbou představitele vídeňského fantazijního realismu.",
+      "sources": [
+        "https://ernstfuchsmuseum.at/die-otto-wagner-villa/",
+        "https://ernstfuchsmuseum.at/die-villa/",
+        "https://www.wien.info/de/sehen-erleben/sehenswuerdigkeiten-a-z/fuchs-museum-346478",
+        "https://presse.wien.gv.at/1991/07/10/150-geburtstag-von-otto-wagner"
+      ],
+      "location": {
+        "name": "Otto Wagner Villa I – Ernst Fuchs Museum",
+        "address": "Hüttelbergstraße 26, 1140 Wien, Austria",
+        "lat": 48.2058,
+        "lon": 16.2468,
+        "type": "historic_villa",
+        "accuracy": "exact",
+        "source": "https://ernstfuchsmuseum.at/"
+      }
+    },
+    {
+      "id": "fact_005",
+      "category": "nature_and_landscape",
+      "priority": "B",
+      "map_category": "park_garden",
+      "title": "Dehnepark: romantická krajinná zahrada s umělou ruinou",
+      "text": "Dehnepark v Penzingu vznikl jako romanticky komponovaný krajinný park na okraji Vídeňského lesa. Původně patřil kněžně Marii Antonii Paarové, rozené Liechtensteinové; kolem roku 1850 přešel do vlastnictví dvorního cukráře Augusta Dehneho, po němž nese dnešní jméno. Městský park má přibližně 12 hektarů a zachoval si členitý terén, rybník, staré stromy i pozoruhodnou Ruinenvillu – umělou gotizující stavbu, která byla součástí romantické zahradní kompozice. Místo dnes slouží jako lesopark a odpočinková oblast, v níž se historická zahradní tvorba prolíná s přírodním prostředím.",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/naherholungsgebiet-dehnepark",
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-14-2024.pdf",
+        "https://wua-wien.at/images/stories/publikationen/gstettnfuehrer-2020.pdf"
+      ],
+      "location": {
+        "name": "Dehnepark – Teich und Ruinenvilla",
+        "address": "Dehnegasse, 1140 Wien, Austria",
+        "lat": 48.203,
+        "lon": 16.2563,
+        "type": "park",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/freizeit/naherholungsgebiet-dehnepark"
+      }
+    },
+    {
+      "id": "fact_006",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "architecture",
+      "title": "Fuhrmannhaus: nejstarší dochovaný dům Hütteldorfu z roku 1560",
+      "text": "Fuhrmannhaus v Hütteldorfu je podle historického přehledu města nejstarším domem této někdejší samostatné obce; jeho vznik je kladen do roku 1560. Dům stojí na Linzer Straße na západním okraji historického jádra a připomíná dobu, kdy byl Hütteldorf samostatným sídlem na cestě z Vídně směrem do západních zemí. Jeho název odkazuje na formanům a dopravnímu provozu, který byl pro starou silniční trasu důležitý. Objekt je dnes využíván pro kulturní a společenské aktivity, takže historická stavba zůstává součástí živé místní identity.",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-14-2024.pdf",
+        "https://www.fuhrmannhaus.com/kontakt.html"
+      ],
+      "location": {
+        "name": "Fuhrmannhaus",
+        "address": "Linzer Straße 404–406, 1140 Wien, Austria",
+        "lat": 48.2035,
+        "lon": 16.2568,
+        "type": "historic_building",
+        "accuracy": "approximate",
+        "source": "https://www.fuhrmannhaus.com/kontakt.html"
+      }
+    },
+    {
+      "id": "fact_007",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "map_category": "museum",
+      "title": "Bezirksmuseum Penzing a Wiener Ziegelmuseum: paměť předměstí i cihelného řemesla",
+      "text": "Bezirksmuseum Penzing sídlí v bývalé obecní radnici z roku 1873 na Penzinger Straße 59. Muzeum bylo založeno roku 1962 a jeho expozice mapují pět historických obcí, z nichž vznikl dnešní 14. obvod: Penzing, Breitensee, Baumgarten, Hütteldorf a Hadersdorf-Weidlingau. V několika desítkách místností jsou rekonstruovány staré obchody a řemeslné dílny, včetně dílny výrobce hudebních nástrojů; samostatné části připomínají osobnosti jako Otto Wagner a Gustav Klimt. Ve stejné budově působí také Wiener Ziegelmuseum, které dokumentuje výrobu cihel a stavební keramiku, tedy řemeslo zásadní pro růst Vídně v 19. století.",
+      "sources": [
+        "https://www.bezirksmuseum.at/museum/penzing/",
+        "https://www.bezirksmuseum.at/besuchen/oeffnungszeiten-und-kontakt/",
+        "https://www.wien.gv.at/kultur/museen-bezirke"
+      ],
+      "location": {
+        "name": "Bezirksmuseum Penzing und Wiener Ziegelmuseum",
+        "address": "Penzinger Straße 59, 1140 Wien, Austria",
+        "lat": 48.1916,
+        "lon": 16.3186,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://www.bezirksmuseum.at/besuchen/oeffnungszeiten-und-kontakt/"
+      }
+    },
+    {
+      "id": "fact_008",
+      "category": "history",
+      "priority": "A",
+      "map_category": "historic_city",
+      "title": "Penzing: pět historických obcí spojených do jednoho vídeňského obvodu",
+      "text": "Dnešní 14. vídeňský obvod vznikl z několika původně samostatných obcí a předměstí: Penzingu, Breitensee, Baumgartenu, Hütteldorfu a Hadersdorf-Weidlingau. Penzing je písemně doložen už roku 1120, zatímco Hütteldorf se v pramenech objevuje ve 12. století. V roce 1892 byly tehdejší obce Penzing, Breitensee, Baumgarten a Hütteldorf připojeny k Vídni a začleněny do tehdejšího 13. obvodu. V roce 1938 se část Hietzingu severně od Wienflussu stala součástí nově vymezeného 14. obvodu. Dnešní Penzing proto zahrnuje historicky odlišné vesnické celky, průmyslová předměstí i rozsáhlé zelené oblasti na úpatí Vídeňského lesa.",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-14-2024.pdf",
+        "https://www.wien.gv.at/penzing/",
+        "https://www.wien.gv.at/kultur/kulturgut-burgen-huetteldorf"
+      ],
+      "location": {
+        "name": "Penzinger Platz – historické centrum Penzingu",
+        "address": "Penzinger Platz, 1140 Wien, Austria",
+        "lat": 48.1918,
+        "lon": 16.318,
+        "type": "historic_district",
+        "accuracy": "area_representative",
+        "source": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-14-2024.pdf"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post, offizieller seznam Filialen mit Post-Webdruck (22.03.2022), uvádí pobočku 1140 na Felbigergasse 37, 1140 Wien; další adresy poboček 1142 a 1143 jsou uvedeny odděleně. Jde o doklad adresní vazby poštovního místa, nikoli polygonové hranice PSČ.",
+    "geographic_test_data": false,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post",
+    "postcode_source_dataset": "Postfilialen mit Post-Webdruck",
+    "postcode_source_release": "22.03.2022",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Seznam Österreichische Post uvádí pobočku 1140 na Felbigergasse 37, Wien. Zdroj je z března 2022; aktuální provozní stav nebyl tímto dokumentem potvrzen.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria / Stadt Wien; správní metadata odpovídají městskému obvodu Penzing ve statutárním městě Wien. Přesná polygonová hranice PSČ nebyla tvrzena."
+  },
+  "sources": [
+    {
+      "title": "Wien Museum – Otto Wagner Kirche am Steinhof",
+      "url": "https://www.wienmuseum.at/otto_wagner_kirche_am_steinhof",
+      "type": "museum"
+    },
+    {
+      "title": "Erzdiözese Wien – Otto-Wagner-Kirche am Steinhof",
+      "url": "https://www.erzdioezese-wien.at/unit/virc/de/sehenswuerdigkeiten/standorte/article/91863.html",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalanlage Am Steinhof / Otto-Wagner-Spital",
+      "url": "https://www.bda.gv.at/dam/jcr%3A276e3a9b-c711-4abe-9b08-44916a54c321/Wien_XIV_Am_Steinhof_Otto-Wagner-Spital_Denkmalanlage.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Dokumentationsarchiv des österreichischen Widerstandes – Gedenkstätte Steinhof",
+      "url": "https://www.doew.at/erkennen/ausstellungen/gedenkstaette-steinhof",
+      "type": "archive"
+    },
+    {
+      "title": "Gedenkstätte Steinhof – Hintergrund und Ausstellungsgeschichte",
+      "url": "https://www.gedenkstaettesteinhof.at/de/content/hintergrund",
+      "type": "official"
+    },
+    {
+      "title": "Burghauptmannschaft Österreich – Technisches Museum",
+      "url": "https://www.burghauptmannschaft.at/en/Properties/Properties/Vienna/2nd-23rd-District-Vienna/Technisches-Museum.html",
+      "type": "official"
+    },
+    {
+      "title": "Technisches Museum Wien – Kontakt und Adresse",
+      "url": "https://www.technischesmuseum.at/information/kontakt",
+      "type": "museum"
+    },
+    {
+      "title": "Bundesministerium – Technisches Museum Wien",
+      "url": "https://www.bmwkms.gv.at/themen/kunst-und-kultur/kulturinstitutionen-des-bundes/bundesmuseen/tmw.html",
+      "type": "official"
+    },
+    {
+      "title": "Ernst Fuchs Museum – Die Otto Wagner Villa",
+      "url": "https://ernstfuchsmuseum.at/die-otto-wagner-villa/",
+      "type": "museum"
+    },
+    {
+      "title": "Ernst Fuchs Museum – Die Villa",
+      "url": "https://ernstfuchsmuseum.at/die-villa/",
+      "type": "museum"
+    },
+    {
+      "title": "WienTourismus – Ernst Fuchs Museum",
+      "url": "https://www.wien.info/de/sehen-erleben/sehenswuerdigkeiten-a-z/fuchs-museum-346478",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 150. Geburtstag von Otto Wagner",
+      "url": "https://presse.wien.gv.at/1991/07/10/150-geburtstag-von-otto-wagner",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Erholungsgebiet Dehnepark",
+      "url": "https://www.wien.gv.at/freizeit/naherholungsgebiet-dehnepark",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Penzing in Zahlen 2024",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-14-2024.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Umweltanwaltschaft – Gstettnführer Wien (Dehnepark)",
+      "url": "https://wua-wien.at/images/stories/publikationen/gstettnfuehrer-2020.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Fuhrmannhaus – Kontakt und Standort",
+      "url": "https://www.fuhrmannhaus.com/kontakt.html",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Bezirksmuseen – Bezirksmuseum Penzing",
+      "url": "https://www.bezirksmuseum.at/museum/penzing/",
+      "type": "museum"
+    },
+    {
+      "title": "Wiener Bezirksmuseen – Öffnungszeiten und Kontakt",
+      "url": "https://www.bezirksmuseum.at/besuchen/oeffnungszeiten-und-kontakt/",
+      "type": "museum"
+    },
+    {
+      "title": "Stadt Wien – Museen und Sammlungen in den Bezirken",
+      "url": "https://www.wien.gv.at/kultur/museen-bezirke",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Penzing",
+      "url": "https://www.wien.gv.at/penzing/",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Burg Hütteldorf",
+      "url": "https://www.wien.gv.at/kultur/kulturgut-burgen-huetteldorf",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Penzinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kirche am Steinhof: Otto Wagnerův manifest vídeňské secese",
+          "text": "Kostel sv. Leopolda na Baumgartner Höhe vznikl v letech 1904–1907 jako součást velkého psychiatrického léčebného areálu Am Steinhof. Architekt Otto Wagner navrhl nejen stavbu, ale také její vybavení; při návrhu zohlednil potřeby pacientů, například hygienu, přehlednost prostoru a dobrou viditelnost oltáře. Mramorové obložení, zlacená kopule a moderní ornament spojují praktické řešení s výraznou uměleckou formou. Interiér doplňují vitráže a mozaiky podle návrhů Kolomana Mosera. Kostel patří k nejvýznamnějším stavbám vídeňské secese a bývá označován za první moderní kostel v Evropě."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gedenkstätte Steinhof: připomínka nacistických vražd pacientů a dětí",
+          "text": "Za nacistického režimu se psychiatrická léčebna Am Steinhof stala jedním z hlavních vídeňských center takzvané „eutanazie“, tedy systematického vraždění lidí označených režimem za „nežádoucí“. V rámci akce T4 bylo v letech 1940–1941 z ústavu deportováno více než 3 200 pacientů, kteří byli zavražděni v centru Hartheim. V letech 1940–1945 fungovalo v areálu dětské oddělení Am Spiegelgrund, kde nacisté zavraždili přibližně 800 dětí a mladistvých. Gedenkstätte Steinhof v pavilonu V byla otevřena v roce 2002 a prostřednictvím dokumentů, svědectví přeživších a výzkumu připomíná oběti i odpovědnost zdravotnických institucí."
+        },
+        {
+          "id": "fact_003",
+          "title": "Technisches Museum Wien: dějiny techniky od parního stroje po moderní průmysl",
+          "text": "Kořeny Technického muzea ve Vídni sahají k císařské sbírce průmyslových výrobků, doložené už roku 1807. Samostatné muzeum techniky a průmyslu bylo založeno roku 1908 u příležitosti šedesátého výročí vlády císaře Františka Josefa I. Základní kámen budovy na Mariahilfer Straße byl položen roku 1909; její železobetonová konstrukce patřila k raným příkladům této technologie v Rakousku. Muzeum bylo otevřeno v roce 1918, po znárodnění znovu otevřelo v roce 1945 a po rozsáhlé rekonstrukci opět v roce 1999. Sbírky a interaktivní expozice ukazují, jak technické vynálezy proměňovaly každodenní život, dopravu, výrobu i komunikaci."
+        },
+        {
+          "id": "fact_004",
+          "title": "Otto Wagner Villa: letní palác architekta, později ateliér Ernsta Fuchse",
+          "text": "Architekt Otto Wagner si v tehdejším předměstí Hütteldorf nechal roku 1888 postavit vlastní letní rezidenci, dnes známou jako Otto Wagner Villa I. Stavba se historistním pojetím inspirovala renesanční architekturou a Palladiem; Wagner ji navrhl jako reprezentativní dům pro rodinu i společenské události. Ve 20. století vila prošla dramatickými změnami vlastnictví a za nacistického režimu byla zkonfiskována. Na počátku 70. let ji získal malíř Ernst Fuchs, který ji citlivě upravil a doplnil vlastními uměleckými prvky. Dnes zde sídlí Ernst Fuchs Museum, kde se setkává architektura Wagnerovy éry s tvorbou představitele vídeňského fantazijního realismu."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dehnepark: romantická krajinná zahrada s umělou ruinou",
+          "text": "Dehnepark v Penzingu vznikl jako romanticky komponovaný krajinný park na okraji Vídeňského lesa. Původně patřil kněžně Marii Antonii Paarové, rozené Liechtensteinové; kolem roku 1850 přešel do vlastnictví dvorního cukráře Augusta Dehneho, po němž nese dnešní jméno. Městský park má přibližně 12 hektarů a zachoval si členitý terén, rybník, staré stromy i pozoruhodnou Ruinenvillu – umělou gotizující stavbu, která byla součástí romantické zahradní kompozice. Místo dnes slouží jako lesopark a odpočinková oblast, v níž se historická zahradní tvorba prolíná s přírodním prostředím."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fuhrmannhaus: nejstarší dochovaný dům Hütteldorfu z roku 1560",
+          "text": "Fuhrmannhaus v Hütteldorfu je podle historického přehledu města nejstarším domem této někdejší samostatné obce; jeho vznik je kladen do roku 1560. Dům stojí na Linzer Straße na západním okraji historického jádra a připomíná dobu, kdy byl Hütteldorf samostatným sídlem na cestě z Vídně směrem do západních zemí. Jeho název odkazuje na formanům a dopravnímu provozu, který byl pro starou silniční trasu důležitý. Objekt je dnes využíván pro kulturní a společenské aktivity, takže historická stavba zůstává součástí živé místní identity."
+        },
+        {
+          "id": "fact_007",
+          "title": "Bezirksmuseum Penzing a Wiener Ziegelmuseum: paměť předměstí i cihelného řemesla",
+          "text": "Bezirksmuseum Penzing sídlí v bývalé obecní radnici z roku 1873 na Penzinger Straße 59. Muzeum bylo založeno roku 1962 a jeho expozice mapují pět historických obcí, z nichž vznikl dnešní 14. obvod: Penzing, Breitensee, Baumgarten, Hütteldorf a Hadersdorf-Weidlingau. V několika desítkách místností jsou rekonstruovány staré obchody a řemeslné dílny, včetně dílny výrobce hudebních nástrojů; samostatné části připomínají osobnosti jako Otto Wagner a Gustav Klimt. Ve stejné budově působí také Wiener Ziegelmuseum, které dokumentuje výrobu cihel a stavební keramiku, tedy řemeslo zásadní pro růst Vídně v 19. století."
+        },
+        {
+          "id": "fact_008",
+          "title": "Penzing: pět historických obcí spojených do jednoho vídeňského obvodu",
+          "text": "Dnešní 14. vídeňský obvod vznikl z několika původně samostatných obcí a předměstí: Penzingu, Breitensee, Baumgartenu, Hütteldorfu a Hadersdorf-Weidlingau. Penzing je písemně doložen už roku 1120, zatímco Hütteldorf se v pramenech objevuje ve 12. století. V roce 1892 byly tehdejší obce Penzing, Breitensee, Baumgarten a Hütteldorf připojeny k Vídni a začleněny do tehdejšího 13. obvodu. V roce 1938 se část Hietzingu severně od Wienflussu stala součástí nově vymezeného 14. obvodu. Dnešní Penzing proto zahrnuje historicky odlišné vesnické celky, průmyslová předměstí i rozsáhlé zelené oblasti na úpatí Vídeňského lesa."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Penzinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kirche am Steinhof: Otto Wagners Manifest der Wiener Secession",
+          "text": "Die Kirche zum heiligen Leopold auf der Baumgartner Höhe entstand 1904–1907 als Teil der großen psychiatrischen Heilanstalt Am Steinhof. Otto Wagner entwarf nicht nur das Gebäude, sondern auch seine Ausstattung; bei der Planung berücksichtigte er die Bedürfnisse der Patientinnen und Patienten, etwa Hygiene, Übersichtlichkeit und gute Sicht auf den Altar. Marmorverkleidung, vergoldete Kuppel und moderne Ornamentik verbinden praktische Lösungen mit einer markanten künstlerischen Form. Im Inneren befinden sich Glasfenster und Mosaike nach Entwürfen von Koloman Moser. Die Kirche zählt zu den bedeutendsten Bauten der Wiener Secession und gilt als erste moderne Kirche Europas."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gedenkstätte Steinhof: Erinnerung an die NS-Morde an Patientinnen, Patienten und Kindern",
+          "text": "Während der NS-Herrschaft wurde die psychiatrische Anstalt Am Steinhof zu einem der wichtigsten Wiener Zentren der sogenannten „Euthanasie“, des systematischen Mordes an Menschen, die das Regime als „unerwünscht“ einstufte. Im Rahmen der Aktion T4 wurden 1940–1941 mehr als 3.200 Patientinnen und Patienten deportiert und in Hartheim ermordet. Von 1940 bis 1945 bestand auf dem Gelände die Kinderfachabteilung Am Spiegelgrund, in der etwa 800 Kinder und Jugendliche ermordet wurden. Die Gedenkstätte Steinhof wurde 2002 in Pavillon V eröffnet. Dokumente, Überlebendenberichte und Forschung erinnern an die Opfer und an die Verantwortung medizinischer Institutionen."
+        },
+        {
+          "id": "fact_003",
+          "title": "Technisches Museum Wien: Technikgeschichte von der Dampfmaschine bis zur modernen Industrie",
+          "text": "Die Wurzeln des Technischen Museums Wien reichen bis zu einer kaiserlichen Sammlung von Industrieprodukten zurück, die bereits 1807 erwähnt wurde. Ein eigenständiges Museum für Technik und Industrie wurde 1908 anlässlich des 60. Regierungsjubiläums Kaiser Franz Josephs I. gegründet. Der Grundstein des Gebäudes an der Mariahilfer Straße wurde 1909 gelegt; seine Stahlbetonkonstruktion gehörte zu den frühen Beispielen dieser Bauweise in Österreich. Das Museum wurde 1918 eröffnet, nach der Verstaatlichung 1945 wieder geöffnet und nach einer umfassenden Sanierung 1999 erneut eröffnet. Seine Sammlungen und interaktiven Ausstellungen zeigen, wie technische Erfindungen Alltag, Verkehr, Produktion und Kommunikation veränderten."
+        },
+        {
+          "id": "fact_004",
+          "title": "Otto-Wagner-Villa: Sommerpalais des Architekten und späteres Atelier von Ernst Fuchs",
+          "text": "Der Architekt Otto Wagner ließ 1888 im damaligen Vorort Hütteldorf seine eigene Sommerresidenz errichten, heute als Otto Wagner Villa I bekannt. Der historistische Bau orientiert sich an der Renaissance und an Palladio; Wagner plante ihn als repräsentatives Familienhaus und für gesellschaftliche Anlässe. Im 20. Jahrhundert wechselte die Villa mehrfach den Besitzer und wurde während der NS-Herrschaft enteignet. Anfang der 1970er-Jahre übernahm sie der Maler Ernst Fuchs, der sie behutsam umgestaltete und mit eigenen künstlerischen Elementen ergänzte. Heute befindet sich hier das Ernst Fuchs Museum, in dem die Architektur der Wagner-Zeit auf die Werke eines Vertreters des Wiener Phantastischen Realismus trifft."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dehnepark: romantischer Landschaftsgarten mit künstlicher Ruine",
+          "text": "Der Dehnepark in Penzing entstand als romantisch gestalteter Landschaftsgarten am Rand des Wienerwaldes. Ursprünglich gehörte er Fürstin Maria Antonia Paar, geborene Liechtenstein; um 1850 ging er in den Besitz des Hofzuckerbäckers August Dehne über, nach dem der Park heute benannt ist. Die städtische Grünanlage umfasst rund zwölf Hektar und bewahrt ihr bewegtes Gelände, einen Teich, alte Bäume und die bemerkenswerte Ruinenvilla – ein künstliches gotisierendes Bauwerk als Teil der romantischen Gartenkomposition. Heute dient der Park als Erholungsgebiet, in dem historische Gartenkunst und Naturraum ineinandergreifen."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fuhrmannhaus: das älteste erhaltene Haus Hütteldorfs aus dem Jahr 1560",
+          "text": "Das Fuhrmannhaus in Hütteldorf gilt laut der historischen Bezirkschronik der Stadt Wien als ältestes Haus des ehemaligen Dorfes; seine Entstehung wird auf 1560 datiert. Es steht an der Linzer Straße am westlichen Rand des historischen Ortskerns und erinnert an die Zeit, als Hütteldorf ein eigenständiger Ort an der Straße von Wien nach Westen war. Der Name verweist auf Fuhrleute und den Warenverkehr, der für die alte Landstraße wichtig war. Heute wird das historische Gebäude für kulturelle und gesellschaftliche Aktivitäten genutzt und bleibt damit Teil der lokalen Identität."
+        },
+        {
+          "id": "fact_007",
+          "title": "Bezirksmuseum Penzing und Wiener Ziegelmuseum: Erinnerung an Vororte und Ziegelhandwerk",
+          "text": "Das Bezirksmuseum Penzing befindet sich im ehemaligen Gemeindeamt aus dem Jahr 1873 in der Penzinger Straße 59. Es wurde 1962 gegründet; seine Ausstellungen dokumentieren die fünf historischen Gemeinden, aus denen der heutige 14. Bezirk hervorging: Penzing, Breitensee, Baumgarten, Hütteldorf und Hadersdorf-Weidlingau. In mehr als zwanzig Ausstellungsräumen werden alte Geschäfte und Handwerksstätten gezeigt, darunter die Werkstatt eines Musikinstrumentenbauers; eigene Bereiche erinnern an Persönlichkeiten wie Otto Wagner und Gustav Klimt. Im selben Gebäude befindet sich auch das Wiener Ziegelmuseum, das die Ziegelherstellung und Baukeramik dokumentiert – ein Handwerk, das für das Wachstum Wiens im 19. Jahrhundert entscheidend war."
+        },
+        {
+          "id": "fact_008",
+          "title": "Penzing: fünf historische Gemeinden werden zu einem Wiener Bezirk",
+          "text": "Der heutige 14. Wiener Gemeindebezirk entstand aus mehreren ursprünglich selbstständigen Gemeinden und Vororten: Penzing, Breitensee, Baumgarten, Hütteldorf und Hadersdorf-Weidlingau. Penzing ist bereits 1120 schriftlich belegt, Hütteldorf erscheint im 12. Jahrhundert in den Quellen. 1892 wurden die damaligen Gemeinden Penzing, Breitensee, Baumgarten und Hütteldorf nach Wien eingemeindet und zunächst dem damaligen 13. Bezirk zugeordnet. 1938 wurde der nördlich des Wienflusses gelegene Teil Hietzings dem neu abgegrenzten 14. Bezirk zugeschlagen. Penzing vereint daher historische Dorfkerne, industrielle Vororte und große Grünräume am Rand des Wienerwaldes."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Penzinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Steinhof Church: Otto Wagner’s manifesto of Viennese Secession",
+          "text": "The Church of St Leopold on Baumgartner Höhe was built between 1904 and 1907 as part of the large Am Steinhof psychiatric hospital complex. Otto Wagner designed both the building and much of its interior; his plans took account of patients’ needs, including hygiene, clear sightlines and visibility of the altar. Marble cladding, a gilded dome and modern ornament combine practical solutions with a striking artistic design. The interior includes stained glass and mosaics based on designs by Koloman Moser. The church is one of the most important works of Viennese Secession architecture and is often described as Europe’s first modern church."
+        },
+        {
+          "id": "fact_002",
+          "title": "Steinhof Memorial: remembrance of Nazi murders of patients and children",
+          "text": "Under Nazi rule, the Am Steinhof psychiatric institution became one of Vienna’s main centres of so-called “euthanasia”, the systematic murder of people the regime deemed “unworthy”. During the T4 programme, more than 3,200 patients were deported from the institution in 1940–41 and murdered at Hartheim. From 1940 to 1945, the Am Spiegelgrund children’s ward operated on the grounds; around 800 children and young people were murdered there. The Steinhof Memorial opened in Pavilion V in 2002. Documents, survivor testimony and historical research commemorate the victims and examine the responsibility of medical institutions."
+        },
+        {
+          "id": "fact_003",
+          "title": "Vienna Technical Museum: technology from steam engines to modern industry",
+          "text": "The roots of Vienna’s Technical Museum go back to an imperial collection of industrial products documented as early as 1807. A dedicated museum for technology and industry was founded in 1908 to mark the 60th anniversary of Emperor Franz Joseph I’s reign. The foundation stone of the building on Mariahilfer Straße was laid in 1909; its reinforced-concrete structure was among Austria’s early examples of this construction method. The museum opened in 1918, reopened in 1945 after nationalisation and opened again in 1999 following major renovation. Its collections and interactive displays show how inventions transformed everyday life, transport, manufacturing and communication."
+        },
+        {
+          "id": "fact_004",
+          "title": "Otto Wagner Villa: the architect’s summer palace, later the studio of Ernst Fuchs",
+          "text": "In 1888 architect Otto Wagner had a summer residence built for his family in the then suburb of Hütteldorf, now known as Otto Wagner Villa I. The historicist building drew on Renaissance architecture and Palladio; Wagner conceived it as a representative family home and a setting for social gatherings. During the 20th century the villa changed hands several times and was confiscated under the Nazi regime. In the early 1970s it was acquired by painter Ernst Fuchs, who renovated it and added elements of his own artistic vision. Today it houses the Ernst Fuchs Museum, bringing together architecture from Wagner’s era and the work of a leading figure in Viennese Fantastic Realism."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dehnepark: a romantic landscape garden with an artificial ruin",
+          "text": "Dehnepark in Penzing began as a romantically designed landscape garden on the edge of the Vienna Woods. It originally belonged to Princess Maria Antonia Paar, née Liechtenstein; around 1850 it passed to court confectioner August Dehne, whose name the park still bears. The municipal park covers about 12 hectares and retains its varied terrain, pond, mature trees and striking Ruinenvilla, an artificial Gothic-style structure created as part of the romantic garden design. Today it is a public green space where historic garden design blends into a natural setting."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fuhrmannhaus: Hütteldorf’s oldest surviving house, dating to 1560",
+          "text": "According to the City of Vienna’s historical district chronology, the Fuhrmannhaus in Hütteldorf is the oldest house of the former village; its origins are dated to 1560. It stands on Linzer Straße at the western edge of the historic settlement and recalls the time when Hütteldorf was an independent village on the road westward from Vienna. Its name evokes carters and the movement of goods along the old highway. The historic building is now used for cultural and community activities, keeping it part of local life."
+        },
+        {
+          "id": "fact_007",
+          "title": "Penzing District Museum and Vienna Brick Museum: the memory of suburbs and brickmaking",
+          "text": "The Penzing District Museum is housed in the former municipal office, built in 1873, at Penzinger Straße 59. Founded in 1962, its exhibitions document the five historic communities that formed today’s 14th district: Penzing, Breitensee, Baumgarten, Hütteldorf and Hadersdorf-Weidlingau. More than twenty exhibition rooms recreate old shops and craft workshops, including a musical-instrument maker’s workshop; dedicated displays remember figures such as Otto Wagner and Gustav Klimt. The same building also houses the Vienna Brick Museum, which documents brickmaking and architectural ceramics, a craft that was essential to Vienna’s growth in the 19th century."
+        },
+        {
+          "id": "fact_008",
+          "title": "Penzing: five historic communities brought together as a Viennese district",
+          "text": "Today’s 14th district of Vienna grew out of several formerly independent communities and suburbs: Penzing, Breitensee, Baumgarten, Hütteldorf and Hadersdorf-Weidlingau. Penzing is documented in writing as early as 1120, while Hütteldorf appears in records in the 12th century. In 1892, the then communities of Penzing, Breitensee, Baumgarten and Hütteldorf were incorporated into Vienna and initially assigned to the former 13th district. In 1938, the part of Hietzing north of the Wien River became part of the newly defined 14th district. Penzing therefore brings together historic village centres, industrial suburbs and extensive green areas on the edge of the Vienna Woods."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Plaza de Penzing",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Iglesia de Steinhof: el manifiesto de Otto Wagner de la Secesión vienesa",
+          "text": "La iglesia de San Leopoldo, en Baumgartner Höhe, se construyó entre 1904 y 1907 como parte del gran complejo psiquiátrico de Am Steinhof. Otto Wagner diseñó tanto el edificio como buena parte de su interior; tuvo en cuenta las necesidades de los pacientes, como la higiene, la claridad del espacio y la visibilidad del altar. El revestimiento de mármol, la cúpula dorada y la ornamentación moderna combinan soluciones prácticas con una forma artística singular. El interior incluye vidrieras y mosaicos basados en diseños de Koloman Moser. Es una de las obras más importantes de la Secesión vienesa y suele considerarse la primera iglesia moderna de Europa."
+        },
+        {
+          "id": "fact_002",
+          "title": "Memorial de Steinhof: recuerdo de los asesinatos nazis de pacientes y niños",
+          "text": "Durante el régimen nazi, el centro psiquiátrico Am Steinhof se convirtió en uno de los principales centros vieneses de la llamada «eutanasia», el asesinato sistemático de personas consideradas «indeseables» por el régimen. En el marco de la Aktion T4, más de 3.200 pacientes fueron deportados del centro entre 1940 y 1941 y asesinados en Hartheim. Entre 1940 y 1945 funcionó en el recinto el pabellón infantil Am Spiegelgrund, donde los nazis asesinaron a unos 800 niños y adolescentes. El Memorial de Steinhof se inauguró en el pabellón V en 2002. Documentos, testimonios de supervivientes e investigaciones recuerdan a las víctimas y examinan la responsabilidad de las instituciones médicas."
+        },
+        {
+          "id": "fact_003",
+          "title": "Museo Técnico de Viena: historia de la tecnología desde la máquina de vapor hasta la industria moderna",
+          "text": "Los orígenes del Museo Técnico de Viena se remontan a una colección imperial de productos industriales documentada ya en 1807. El museo dedicado a la tecnología y la industria se fundó en 1908 con motivo del 60.º aniversario del reinado del emperador Francisco José I. La primera piedra del edificio de Mariahilfer Straße se colocó en 1909; su estructura de hormigón armado fue uno de los primeros ejemplos de esta técnica en Austria. El museo abrió en 1918, volvió a abrir en 1945 tras su nacionalización y reabrió en 1999 después de una amplia renovación. Sus colecciones y exposiciones interactivas muestran cómo los inventos transformaron la vida cotidiana, el transporte, la producción y las comunicaciones."
+        },
+        {
+          "id": "fact_004",
+          "title": "Villa Otto Wagner: palacio de verano del arquitecto y posterior estudio de Ernst Fuchs",
+          "text": "En 1888, el arquitecto Otto Wagner mandó construir una residencia de verano para su familia en el entonces suburbio de Hütteldorf, hoy conocida como Otto Wagner Villa I. El edificio historicista se inspira en el Renacimiento y en Palladio; Wagner lo concibió como una casa familiar representativa y un espacio para reuniones sociales. Durante el siglo XX la villa cambió varias veces de propietario y fue confiscada durante el régimen nazi. A comienzos de los años setenta la adquirió el pintor Ernst Fuchs, que la renovó y añadió elementos de su propia visión artística. Hoy alberga el Museo Ernst Fuchs, donde la arquitectura de la época de Wagner se encuentra con la obra de una figura destacada del realismo fantástico vienés."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dehnepark: jardín paisajista romántico con una ruina artificial",
+          "text": "El Dehnepark de Penzing nació como jardín paisajista de inspiración romántica en el borde del Bosque de Viena. Perteneció originalmente a la princesa Maria Antonia Paar, de soltera Liechtenstein; hacia 1850 pasó a manos del pastelero de la corte August Dehne, cuyo nombre conserva el parque. El espacio verde municipal ocupa unas doce hectáreas y mantiene su terreno ondulado, un estanque, árboles antiguos y la singular Ruinenvilla, una construcción artificial de estilo gótico que formaba parte del diseño romántico del jardín. Hoy es un espacio público de recreo donde el diseño histórico del jardín se integra en el entorno natural."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fuhrmannhaus: la casa más antigua que se conserva en Hütteldorf, de 1560",
+          "text": "Según la cronología histórica del distrito publicada por la ciudad de Viena, el Fuhrmannhaus de Hütteldorf es la casa más antigua del antiguo pueblo y data de 1560. Se encuentra en Linzer Straße, en el extremo occidental del núcleo histórico, y recuerda la época en que Hütteldorf era una localidad independiente en la ruta que salía de Viena hacia el oeste. Su nombre evoca a los carreteros y al transporte de mercancías por la antigua carretera. Hoy el edificio histórico se utiliza para actividades culturales y sociales y sigue formando parte de la identidad local."
+        },
+        {
+          "id": "fact_007",
+          "title": "Museo del Distrito de Penzing y Museo Vienés del Ladrillo: memoria de los suburbios y de la alfarería constructiva",
+          "text": "El Museo del Distrito de Penzing ocupa el antiguo ayuntamiento, construido en 1873, en Penzinger Straße 59. Fundado en 1962, sus exposiciones documentan las cinco comunidades históricas que formaron el actual distrito 14: Penzing, Breitensee, Baumgarten, Hütteldorf y Hadersdorf-Weidlingau. Más de veinte salas recrean antiguos comercios y talleres artesanales, incluido el de un fabricante de instrumentos musicales; varias secciones recuerdan a personalidades como Otto Wagner y Gustav Klimt. En el mismo edificio se encuentra también el Museo Vienés del Ladrillo, dedicado a la fabricación de ladrillos y a la cerámica arquitectónica, un oficio fundamental para el crecimiento de Viena en el siglo XIX."
+        },
+        {
+          "id": "fact_008",
+          "title": "Penzing: cinco comunidades históricas reunidas en un distrito vienés",
+          "text": "El actual distrito 14 de Viena surgió de varias comunidades y suburbios que antes eran independientes: Penzing, Breitensee, Baumgarten, Hütteldorf y Hadersdorf-Weidlingau. Penzing aparece documentado por escrito ya en 1120, mientras que Hütteldorf figura en fuentes del siglo XII. En 1892, las entonces comunidades de Penzing, Breitensee, Baumgarten y Hütteldorf se incorporaron a Viena y quedaron inicialmente adscritas al antiguo distrito 13. En 1938, la parte de Hietzing situada al norte del río Wien pasó a formar parte del nuevo distrito 14. Por ello, Penzing reúne antiguos núcleos rurales, suburbios industriales y amplias zonas verdes en el límite del Bosque de Viena."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Place de Penzing",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Église du Steinhof : le manifeste d’Otto Wagner pour la Sécession viennoise",
+          "text": "L’église Saint-Léopold, sur la Baumgartner Höhe, fut construite entre 1904 et 1907 dans le cadre du vaste établissement psychiatrique Am Steinhof. Otto Wagner conçut le bâtiment ainsi qu’une grande partie de son aménagement intérieur ; il tint compte des besoins des patients, notamment de l’hygiène, de la lisibilité de l’espace et de la visibilité de l’autel. Le revêtement de marbre, la coupole dorée et l’ornementation moderne associent fonctionnalité et expression artistique. L’intérieur comprend des vitraux et des mosaïques d’après les dessins de Koloman Moser. L’église compte parmi les œuvres majeures de la Sécession viennoise et est souvent présentée comme la première église moderne d’Europe."
+        },
+        {
+          "id": "fact_002",
+          "title": "Mémorial de Steinhof : souvenir des meurtres nazis de patients et d’enfants",
+          "text": "Sous le régime nazi, l’établissement psychiatrique Am Steinhof devint l’un des principaux centres viennois de la prétendue « euthanasie », c’est-à-dire du meurtre systématique des personnes jugées « indésirables » par le régime. Dans le cadre de l’opération T4, plus de 3 200 patients furent déportés de l’établissement en 1940–1941 et assassinés à Hartheim. De 1940 à 1945, le service pour enfants Am Spiegelgrund fonctionna sur le site ; environ 800 enfants et adolescents y furent assassinés. Le mémorial de Steinhof fut inauguré dans le pavillon V en 2002. Documents, témoignages de survivants et recherches rappellent les victimes et la responsabilité des institutions médicales."
+        },
+        {
+          "id": "fact_003",
+          "title": "Musée technique de Vienne : l’histoire des techniques, de la machine à vapeur à l’industrie moderne",
+          "text": "Les origines du Musée technique de Vienne remontent à une collection impériale de produits industriels attestée dès 1807. Un musée consacré aux techniques et à l’industrie fut fondé en 1908 pour le soixantième anniversaire du règne de l’empereur François-Joseph Ier. La première pierre du bâtiment de la Mariahilfer Straße fut posée en 1909 ; sa structure en béton armé comptait parmi les premiers exemples de cette technique en Autriche. Le musée ouvrit en 1918, rouvrit en 1945 après sa nationalisation, puis de nouveau en 1999 après une rénovation majeure. Ses collections et expositions interactives montrent comment les inventions ont transformé la vie quotidienne, les transports, la production et les communications."
+        },
+        {
+          "id": "fact_004",
+          "title": "Villa Otto Wagner : résidence d’été de l’architecte, puis atelier d’Ernst Fuchs",
+          "text": "En 1888, l’architecte Otto Wagner fit construire une résidence d’été pour sa famille dans le faubourg de Hütteldorf, aujourd’hui appelée Otto Wagner Villa I. Cet édifice historiciste s’inspire de la Renaissance et de Palladio ; Wagner le conçut comme une maison familiale représentative et un lieu de réception. Au XXe siècle, la villa changea plusieurs fois de propriétaire et fut confisquée sous le régime nazi. Au début des années 1970, le peintre Ernst Fuchs l’acquit, la rénova et y ajouta des éléments de son propre univers artistique. Elle abrite aujourd’hui le musée Ernst Fuchs, où l’architecture de l’époque de Wagner rencontre l’œuvre d’un représentant du réalisme fantastique viennois."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dehnepark : jardin paysager romantique et sa ruine artificielle",
+          "text": "Le Dehnepark de Penzing fut créé comme jardin paysager romantique à la lisière du Wienerwald. Il appartenait à l’origine à la princesse Maria Antonia Paar, née Liechtenstein ; vers 1850, il passa au confiseur de la cour August Dehne, qui lui donna son nom actuel. Ce parc municipal d’environ douze hectares conserve son relief vallonné, un étang, de vieux arbres et la remarquable Ruinenvilla, construction artificielle d’inspiration gothique intégrée au décor romantique du jardin. Aujourd’hui, il constitue un espace de détente public où l’art historique des jardins se mêle au milieu naturel."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fuhrmannhaus : la plus ancienne maison conservée de Hütteldorf, datant de 1560",
+          "text": "Selon la chronologie historique de la ville de Vienne, le Fuhrmannhaus de Hütteldorf est la plus ancienne maison de l’ancien village ; sa construction remonte à 1560. Elle se trouve sur la Linzer Straße, à l’extrémité ouest du noyau historique, et rappelle l’époque où Hütteldorf était une localité indépendante sur la route reliant Vienne à l’ouest. Son nom évoque les voituriers et le transport des marchandises sur cette ancienne route. Le bâtiment historique accueille aujourd’hui des activités culturelles et sociales et reste un élément de l’identité locale."
+        },
+        {
+          "id": "fact_007",
+          "title": "Musée de l’arrondissement de Penzing et Musée viennois de la brique : mémoire des faubourgs et de l’art de bâtir",
+          "text": "Le musée de l’arrondissement de Penzing occupe l’ancien hôtel de ville, construit en 1873, au 59 Penzinger Straße. Fondé en 1962, il présente l’histoire des cinq anciennes communes qui ont formé le 14e arrondissement : Penzing, Breitensee, Baumgarten, Hütteldorf et Hadersdorf-Weidlingau. Plus de vingt salles reconstituent d’anciens commerces et ateliers, notamment celui d’un facteur d’instruments de musique ; des espaces spécifiques évoquent Otto Wagner et Gustav Klimt. Le même bâtiment abrite aussi le Musée viennois de la brique, consacré à la fabrication des briques et à la céramique architecturale, un artisanat essentiel à l’expansion de Vienne au XIXe siècle."
+        },
+        {
+          "id": "fact_008",
+          "title": "Penzing : cinq anciennes communes réunies en un arrondissement viennois",
+          "text": "Le 14e arrondissement actuel de Vienne est issu de plusieurs communes et faubourgs autrefois indépendants : Penzing, Breitensee, Baumgarten, Hütteldorf et Hadersdorf-Weidlingau. Penzing est attesté par écrit dès 1120, tandis que Hütteldorf apparaît dans les sources au XIIe siècle. En 1892, les communes de Penzing, Breitensee, Baumgarten et Hütteldorf furent incorporées à Vienne et rattachées d’abord à l’ancien 13e arrondissement. En 1938, la partie de Hietzing située au nord de la Wien fut intégrée au nouveau 14e arrondissement. Penzing rassemble ainsi d’anciens noyaux villageois, des faubourgs industriels et de vastes espaces verts à la lisière du Wienerwald."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Piazza di Penzing",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Chiesa dello Steinhof: il manifesto di Otto Wagner della Secessione viennese",
+          "text": "La chiesa di San Leopoldo sulla Baumgartner Höhe fu costruita tra il 1904 e il 1907 come parte del grande complesso psichiatrico Am Steinhof. Otto Wagner progettò non soltanto l’edificio, ma anche gran parte degli arredi interni; nel progetto considerò le esigenze dei pazienti, tra cui igiene, chiarezza dello spazio e visibilità dell’altare. Il rivestimento in marmo, la cupola dorata e l’ornamento moderno uniscono funzionalità e forza artistica. L’interno comprende vetrate e mosaici basati sui disegni di Koloman Moser. La chiesa è una delle opere più importanti della Secessione viennese ed è spesso definita la prima chiesa moderna d’Europa."
+        },
+        {
+          "id": "fact_002",
+          "title": "Memoriale di Steinhof: ricordo degli omicidi nazisti di pazienti e bambini",
+          "text": "Durante il regime nazista, l’istituto psichiatrico Am Steinhof divenne uno dei principali centri viennesi della cosiddetta «eutanasia», l’uccisione sistematica delle persone considerate «indesiderabili» dal regime. Nell’ambito dell’operazione T4, nel 1940–1941 più di 3.200 pazienti furono deportati dall’istituto e assassinati a Hartheim. Dal 1940 al 1945 nell’area funzionò il reparto infantile Am Spiegelgrund, dove i nazisti uccisero circa 800 bambini e adolescenti. Il Memoriale di Steinhof fu inaugurato nel padiglione V nel 2002. Documenti, testimonianze dei sopravvissuti e ricerche ricordano le vittime e la responsabilità delle istituzioni mediche."
+        },
+        {
+          "id": "fact_003",
+          "title": "Museo della Tecnica di Vienna: storia della tecnologia dalla macchina a vapore all’industria moderna",
+          "text": "Le origini del Museo della Tecnica di Vienna risalgono a una collezione imperiale di prodotti industriali documentata già nel 1807. Un museo dedicato alla tecnica e all’industria fu fondato nel 1908 per il sessantesimo anniversario del regno dell’imperatore Francesco Giuseppe I. La prima pietra dell’edificio sulla Mariahilfer Straße fu posata nel 1909; la struttura in cemento armato fu uno dei primi esempi di questa tecnica in Austria. Il museo aprì nel 1918, riaprì nel 1945 dopo la nazionalizzazione e tornò ad aprire nel 1999 dopo un’importante ristrutturazione. Le collezioni e le mostre interattive mostrano come le invenzioni abbiano trasformato la vita quotidiana, i trasporti, la produzione e la comunicazione."
+        },
+        {
+          "id": "fact_004",
+          "title": "Villa Otto Wagner: residenza estiva dell’architetto, poi atelier di Ernst Fuchs",
+          "text": "Nel 1888 l’architetto Otto Wagner fece costruire una residenza estiva per la propria famiglia nell’allora sobborgo di Hütteldorf, oggi nota come Otto Wagner Villa I. L’edificio storicista si ispira al Rinascimento e a Palladio; Wagner lo concepì come una casa familiare rappresentativa e luogo di incontri mondani. Nel XX secolo la villa cambiò più volte proprietario e fu confiscata durante il regime nazista. All’inizio degli anni Settanta fu acquistata dal pittore Ernst Fuchs, che la restaurò e vi aggiunse elementi della propria visione artistica. Oggi ospita l’Ernst Fuchs Museum, dove l’architettura dell’epoca di Wagner incontra l’opera di un protagonista del realismo fantastico viennese."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dehnepark: giardino paesaggistico romantico con una rovina artificiale",
+          "text": "Il Dehnepark di Penzing nacque come giardino paesaggistico romantico ai margini del Bosco Viennese. In origine apparteneva alla principessa Maria Antonia Paar, nata Liechtenstein; intorno al 1850 passò al pasticcere di corte August Dehne, da cui deriva il nome attuale. Il parco municipale si estende per circa dodici ettari e conserva il terreno ondulato, uno stagno, alberi secolari e la notevole Ruinenvilla, una costruzione artificiale in stile neogotico inserita nel disegno romantico del giardino. Oggi è un’area pubblica di svago in cui il paesaggio storico si fonde con l’ambiente naturale."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fuhrmannhaus: la più antica casa conservata di Hütteldorf, risalente al 1560",
+          "text": "Secondo la cronologia storica del Comune di Vienna, il Fuhrmannhaus di Hütteldorf è la casa più antica dell’antico villaggio e risale al 1560. Sorge sulla Linzer Straße, all’estremità occidentale del nucleo storico, e ricorda il periodo in cui Hütteldorf era un centro autonomo sulla strada che da Vienna proseguiva verso ovest. Il nome richiama i carrettieri e il trasporto delle merci lungo la vecchia strada. Oggi l’edificio storico ospita attività culturali e sociali e continua a far parte dell’identità locale."
+        },
+        {
+          "id": "fact_007",
+          "title": "Museo distrettuale di Penzing e Museo viennese del mattone: memoria dei sobborghi e dell’artigianato edilizio",
+          "text": "Il Museo distrettuale di Penzing ha sede nell’ex municipio del 1873, in Penzinger Straße 59. Fondato nel 1962, documenta le cinque comunità storiche da cui nacque l’attuale 14º distretto: Penzing, Breitensee, Baumgarten, Hütteldorf e Hadersdorf-Weidlingau. Oltre venti sale ricostruiscono vecchi negozi e botteghe artigiane, tra cui il laboratorio di un costruttore di strumenti musicali; sezioni specifiche ricordano personalità come Otto Wagner e Gustav Klimt. Nello stesso edificio si trova anche il Museo viennese del mattone, dedicato alla produzione dei mattoni e alla ceramica architettonica, un’attività essenziale per la crescita di Vienna nel XIX secolo."
+        },
+        {
+          "id": "fact_008",
+          "title": "Penzing: cinque antiche comunità riunite in un distretto viennese",
+          "text": "L’attuale 14º distretto di Vienna nacque da diverse comunità e sobborghi un tempo indipendenti: Penzing, Breitensee, Baumgarten, Hütteldorf e Hadersdorf-Weidlingau. Penzing è documentata per iscritto già nel 1120, mentre Hütteldorf compare nelle fonti nel XII secolo. Nel 1892 le comunità di Penzing, Breitensee, Baumgarten e Hütteldorf furono incorporate a Vienna e inizialmente assegnate all’allora 13º distretto. Nel 1938 la parte di Hietzing a nord del fiume Wien entrò a far parte del nuovo 14º distretto. Penzing riunisce quindi antichi nuclei rurali, sobborghi industriali e ampie aree verdi ai margini del Bosco Viennese."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Penzinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Steinhofkerk: Otto Wagners manifest van de Weense secessie",
+          "text": "De kerk van Sint-Leopold op de Baumgartner Höhe werd tussen 1904 en 1907 gebouwd als onderdeel van het grote psychiatrische complex Am Steinhof. Otto Wagner ontwierp niet alleen het gebouw, maar ook een groot deel van het interieur; hij hield rekening met de behoeften van patiënten, zoals hygiëne, overzichtelijkheid en goed zicht op het altaar. Marmeren bekleding, een vergulde koepel en moderne ornamenten verbinden praktische oplossingen met een krachtige artistieke vorm. Binnen bevinden zich glasramen en mozaïeken naar ontwerpen van Koloman Moser. De kerk behoort tot de belangrijkste gebouwen van de Weense secessie en wordt vaak de eerste moderne kerk van Europa genoemd."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gedenkstätte Steinhof: herinnering aan de nazimoorden op patiënten en kinderen",
+          "text": "Tijdens het naziregime werd de psychiatrische instelling Am Steinhof een van de belangrijkste Weense centra van de zogenaamde ‘euthanasie’: de systematische moord op mensen die het regime als ‘ongewenst’ bestempelde. In het kader van Aktion T4 werden in 1940–1941 meer dan 3.200 patiënten uit de instelling weggevoerd en in Hartheim vermoord. Van 1940 tot 1945 was op het terrein de kinderafdeling Am Spiegelgrund gevestigd, waar de nazi’s ongeveer 800 kinderen en jongeren vermoordden. Het Steinhofmonument werd in 2002 geopend in paviljoen V. Documenten, getuigenissen van overlevenden en historisch onderzoek herdenken de slachtoffers en onderzoeken de verantwoordelijkheid van medische instellingen."
+        },
+        {
+          "id": "fact_003",
+          "title": "Technisches Museum Wien: techniekgeschiedenis van stoommachine tot moderne industrie",
+          "text": "De wortels van het Technisches Museum Wien gaan terug tot een keizerlijke verzameling industriële producten die al in 1807 werd vermeld. Een zelfstandig museum voor techniek en industrie werd in 1908 opgericht ter gelegenheid van het zestigjarig regeringsjubileum van keizer Frans Jozef I. De eerste steen van het gebouw aan de Mariahilfer Straße werd in 1909 gelegd; de constructie van gewapend beton behoorde tot de vroege voorbeelden van deze bouwtechniek in Oostenrijk. Het museum opende in 1918, heropende na nationalisatie in 1945 en ging na een grote renovatie in 1999 opnieuw open. De collecties en interactieve tentoonstellingen tonen hoe uitvindingen het dagelijks leven, vervoer, productie en communicatie veranderden."
+        },
+        {
+          "id": "fact_004",
+          "title": "Otto Wagner Villa: zomerpaleis van de architect, later atelier van Ernst Fuchs",
+          "text": "Architect Otto Wagner liet in 1888 een zomerresidentie voor zijn familie bouwen in de toenmalige voorstad Hütteldorf, tegenwoordig bekend als Otto Wagner Villa I. Het historistische gebouw is geïnspireerd op de renaissance en Palladio; Wagner ontwierp het als representatief familiehuis en locatie voor ontvangsten. In de twintigste eeuw wisselde de villa verschillende keren van eigenaar en werd zij tijdens het naziregime onteigend. Begin jaren zeventig verwierf schilder Ernst Fuchs het huis, renoveerde het en voegde elementen van zijn eigen artistieke visie toe. Tegenwoordig is hier het Ernst Fuchs Museum gevestigd, waar architectuur uit Wagners tijd samenkomt met het werk van een belangrijke vertegenwoordiger van het Weense fantastische realisme."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dehnepark: romantische landschapstuin met kunstmatige ruïne",
+          "text": "Het Dehnepark in Penzing ontstond als romantisch aangelegde landschapstuin aan de rand van het Wienerwald. Oorspronkelijk behoorde het toe aan prinses Maria Antonia Paar, geboren Liechtenstein; rond 1850 kwam het in handen van hofbanketbakker August Dehne, naar wie het park nu is genoemd. Het gemeentelijke park beslaat ongeveer twaalf hectare en heeft zijn glooiende terrein, vijver, oude bomen en opvallende Ruinenvilla behouden: een kunstmatig gotisch bouwwerk dat deel uitmaakte van de romantische tuinaanleg. Tegenwoordig is het een openbaar recreatiegebied waar historische tuinkunst en natuur samenkomen."
+        },
+        {
+          "id": "fact_006",
+          "title": "Fuhrmannhaus: het oudste bewaard gebleven huis van Hütteldorf uit 1560",
+          "text": "Volgens de historische wijkchronologie van de stad Wenen is het Fuhrmannhaus in Hütteldorf het oudste huis van het voormalige dorp; de oorsprong wordt gedateerd op 1560. Het staat aan de Linzer Straße aan de westelijke rand van de historische dorpskern en herinnert aan de tijd waarin Hütteldorf een zelfstandige plaats was aan de weg van Wenen naar het westen. De naam verwijst naar voerlieden en het goederenvervoer over de oude landweg. Het historische gebouw wordt tegenwoordig gebruikt voor culturele en sociale activiteiten en blijft zo deel van de lokale identiteit."
+        },
+        {
+          "id": "fact_007",
+          "title": "Bezirksmuseum Penzing en Wiener Ziegelmuseum: herinnering aan voorsteden en baksteenambacht",
+          "text": "Het Bezirksmuseum Penzing is gevestigd in het voormalige gemeentehuis uit 1873 aan de Penzinger Straße 59. Het museum werd in 1962 opgericht en documenteert de vijf historische gemeenten waaruit het huidige 14e district is ontstaan: Penzing, Breitensee, Baumgarten, Hütteldorf en Hadersdorf-Weidlingau. Meer dan twintig tentoonstellingsruimten tonen oude winkels en ambachtelijke werkplaatsen, waaronder die van een muziekinstrumentenmaker; aparte afdelingen herinneren aan persoonlijkheden als Otto Wagner en Gustav Klimt. In hetzelfde gebouw bevindt zich ook het Wiener Ziegelmuseum, dat de productie van bakstenen en bouwkeramiek documenteert, een ambacht dat essentieel was voor de groei van Wenen in de 19e eeuw."
+        },
+        {
+          "id": "fact_008",
+          "title": "Penzing: vijf historische gemeenten samengebracht in één Weens district",
+          "text": "Het huidige 14e district van Wenen is ontstaan uit verschillende gemeenten en voorsteden die vroeger zelfstandig waren: Penzing, Breitensee, Baumgarten, Hütteldorf en Hadersdorf-Weidlingau. Penzing wordt al in 1120 schriftelijk vermeld, terwijl Hütteldorf in bronnen uit de twaalfde eeuw voorkomt. In 1892 werden de toenmalige gemeenten Penzing, Breitensee, Baumgarten en Hütteldorf bij Wenen gevoegd en aanvankelijk ondergebracht in het toenmalige 13e district. In 1938 werd het deel van Hietzing ten noorden van de Wien onderdeel van het nieuw afgebakende 14e district. Penzing verenigt daardoor historische dorpskernen, industriële voorsteden en uitgestrekte groene gebieden aan de rand van het Wienerwald."
+        }
+      ]
+    }
+  }
 }
