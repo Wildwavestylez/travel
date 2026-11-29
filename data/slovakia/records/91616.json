@@ -21,9 +21,9 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.krajne.sk/modules/file_storage/download.php?file=f3dc0191%7C3632",
+        "https://vvvw.apsida.sk/c/2068/krajne",
+        "https://www.krajne.sk/obec-1/zakladne-informacie/historia/600-rocnica/"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -43,9 +43,9 @@
       "category": "people",
       "priority": "C",
       "sources": [
-        "s3",
-        "s4",
-        "s5"
+        "https://www.krajne.sk/obec-1/zakladne-informacie/historia/600-rocnica/",
+        "https://www.krajne.sk/kontakty/",
+        "https://pam.epocha.sk/pamatniky-zahorie/okres-myjava/evanjelickym-knazom-literatom-krajne"
       ],
       "map_category": "personality",
       "location": {
@@ -65,9 +65,9 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s1",
-        "s6",
-        "s7"
+        "https://www.krajne.sk/modules/file_storage/download.php?file=f3dc0191%7C3632",
+        "https://www.culture.gov.sk/sk/aktualita/nove-zapisy-v-reprezentativnom-zozname-nehmotneho-kulturneho-dedicstva-slovenska",
+        "https://uluv.sk/encyklopedia/cipkarstvo/"
       ],
       "map_category": "local_culture",
       "location": {
@@ -87,9 +87,9 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s8",
-        "s9",
-        "s10"
+        "https://www.hrachoviste.sk/sucasnost",
+        "https://www.hrachoviste.sk/cirkev",
+        "https://www.pamiatkynaslovensku.sk/hrachoviste-kostol-navstevy-panny-marie"
       ],
       "map_category": "religious_site",
       "location": {
@@ -109,8 +109,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s8",
-        "s11"
+        "https://www.hrachoviste.sk/sucasnost",
+        "https://www.hrachoviste.sk/kronika/33-spolocensky-zivot-v-hrachovisti"
       ],
       "map_category": "local_culture",
       "location": {
@@ -130,8 +130,8 @@
       "category": "architecture_and_urbanism",
       "priority": "D",
       "sources": [
-        "s12",
-        "s13"
+        "https://podkylava.sk/wp-content/uploads/dokumenty/vyrocne-spravy/vyrocna-sprava-2024-19838k.pdf",
+        "https://podkylava.sk/kontakt/"
       ],
       "map_category": "architecture",
       "location": {
@@ -151,8 +151,8 @@
       "category": "people",
       "priority": "C",
       "sources": [
-        "s12",
-        "s14"
+        "https://podkylava.sk/wp-content/uploads/dokumenty/vyrocne-spravy/vyrocna-sprava-2024-19838k.pdf",
+        "https://www.muzeumjurkovic.sk/odborne-cinnosti"
       ],
       "map_category": "personality",
       "location": {
@@ -172,8 +172,8 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s15",
-        "s16"
+        "https://obecvisnove.sk/historia/",
+        "https://www.pamiatkynaslovensku.sk/visnove-zvonica"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -204,121 +204,101 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Program hospodárskeho rozvoja a sociálneho rozvoja obce Krajné 2024–2030 s výhľadom do roku 2040",
       "url": "https://www.krajne.sk/modules/file_storage/download.php?file=f3dc0191%7C3632",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Apsida – Krajné: Kostol sv. Michala",
       "url": "https://vvvw.apsida.sk/c/2068/krajne",
       "type": "specialist"
     },
     {
-      "id": "s3",
       "title": "Obec Krajné – 600. ročnica",
       "url": "https://www.krajne.sk/obec-1/zakladne-informacie/historia/600-rocnica/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Krajné – Kontakty a oficiální adresa",
       "url": "https://www.krajne.sk/kontakty/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Pamätníky a pamätné tabule – Evanjelickým kňazom-literátom, Krajné",
       "url": "https://pam.epocha.sk/pamatniky-zahorie/okres-myjava/evanjelickym-knazom-literatom-krajne",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Ministerstvo kultúry SR – Tylová paličkovaná čipka Myjavskej pahorkatiny",
       "url": "https://www.culture.gov.sk/sk/aktualita/nove-zapisy-v-reprezentativnom-zozname-nehmotneho-kulturneho-dedicstva-slovenska",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "ÚĽUV – Čipkárstvo a pôvod krajnianskej čipky",
       "url": "https://uluv.sk/encyklopedia/cipkarstvo/",
       "type": "museum"
     },
     {
-      "id": "s8",
       "title": "Obec Hrachovište – Súčasnosť a história obce",
       "url": "https://www.hrachoviste.sk/sucasnost",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Obec Hrachovište – Cirkev",
       "url": "https://www.hrachoviste.sk/cirkev",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Pamiatky na Slovensku – Hrachovište: Kostol Navštívenia Panny Márie",
       "url": "https://www.pamiatkynaslovensku.sk/hrachoviste-kostol-navstevy-panny-marie",
       "type": "specialist"
     },
     {
-      "id": "s11",
       "title": "Obec Hrachovište – Spoločenský život a povodne",
       "url": "https://www.hrachoviste.sk/kronika/33-spolocensky-zivot-v-hrachovisti",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Obec Podkylava – Výročná správa za rok 2024",
       "url": "https://podkylava.sk/wp-content/uploads/dokumenty/vyrocne-spravy/vyrocna-sprava-2024-19838k.pdf",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Obec Podkylava – Kontakt a adresa",
       "url": "https://podkylava.sk/kontakt/",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Múzeum Dušana Samuela Jurkoviča – Tomáš Hroš",
       "url": "https://www.muzeumjurkovic.sk/odborne-cinnosti",
       "type": "museum"
     },
     {
-      "id": "s15",
       "title": "Obec Višňové – História a zvonica",
       "url": "https://obecvisnove.sk/historia/",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Pamiatky na Slovensku – Višňové: zvonica",
       "url": "https://www.pamiatkynaslovensku.sk/visnove-zvonica",
       "type": "specialist"
     },
     {
-      "id": "s17",
       "title": "Slovenská pošta – Zoznam pôšt, predaj eKolkov k 15. 04. 2023",
       "url": "https://www.posta.sk/subory/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "Obec Hrachovište – Kontakt a oficiální adresa",
       "url": "https://www.hrachoviste.sk/obecny-urad/",
       "type": "official"
     },
     {
-      "id": "s19",
       "title": "Obec Višňové – Kontakt a oficiální adresa",
       "url": "https://obecvisnove.sk/kontakt/",
       "type": "official"
     },
     {
-      "id": "s20",
       "title": "PSČ 91616 – seznam obcí a míst",
       "url": "https://najdipsc.zones.sk/PS%C4%8C_91616/",
       "type": "regional"
