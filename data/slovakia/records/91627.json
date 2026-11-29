@@ -1,4 +1,456 @@
 {
   "postcode": "91627",
-  "status": "placeholder"
+  "city": "Častkovce",
+  "district": null,
+  "county": "Nové Mesto nad Váhom",
+  "state": "Trenčiansky kraj",
+  "representative_place": "Častkovce – historické centrum s Révayovským kaštieľom",
+  "representative_point": {
+    "lat": 48.687956,
+    "lon": 17.782056
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Révayovský kaštieľ: šľachtické sídlo, ktoré formovalo podobu obce",
+      "text": "Na južnom okraji Častkoviec stojí kaštieľ, ktorý si rod Révayovcov dal postaviť v roku 1640. Pôvodne neskororenesančné sídlo získalo v druhej polovici 18. storočia barokovú podobu: dvojpodlažná trojkrídlová stavba má fasádu členenú pilastrami a rímsami, na prízemí segmentové klenby s lunetami a na poschodí slávnostnú sieň so zrkadlovou klenbou a štukovou výzdobou. Ku kaštieľu patril hospodársky dvor, záhrada a rozsiahly krajinársky park s ďalekými priehľadmi. Kaštieľ aj park sú zapísané v Ústrednom zozname pamiatkového fondu SR. Ich príbeh ukazuje, ako šľachtické sídlo menilo architektúru aj verejný priestor dediny.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Révayovský kaštieľ v Častkovciach",
+        "address": "Častkovce 178, 916 27 Častkovce, Slovensko",
+        "lat": 48.687956,
+        "lon": 17.782056,
+        "type": "historic_estate",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/castkovce"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Zlatý a jantárový šperk z doby bronzovej: hrob z lokality Medzi cestami",
+      "text": "Častkovce majú príbeh starší než písomné dejiny obce. Pri záchrannom archeologickom výskume v lete 2022 objavili v polohe Medzi cestami bohato vybavený hrob mladého človeka zo začiatku strednej doby bronzovej, z kosziderského obdobia. V hrobe ležala kostra v natiahnutej polohe a súbor výnimočných predmetov: bronzové ihlice a náramky, viacradový náhrdelník s 21 bronzovými záveskami, ďalší náhrdelník s približne päťdesiatimi jantárovými korálikmi, zlaté špirálky a keramické nádoby. Takáto výbava poskytuje vedcom dôkaz o spoločenských rozdieloch, remeselnej zručnosti a diaľkových kontaktoch pravekých komunít v povodí Váhu.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "s4"
+      ],
+      "map_category": "archaeological_site",
+      "location": null
+    },
+    {
+      "id": "fact_003",
+      "title": "Ján Anton Révay: chlapec z Častkoviec, ktorý sa stal spišským biskupom",
+      "text": "V častkovskom kaštieli sa 8. augusta 1748 narodil Ján Anton Révay, príslušník významného turčianskeho šľachtického rodu. Jeho životná dráha viedla ďaleko za hranice rodnej obce: filozofiu študoval v Trnave, právo vo Viedni a teológiu v Miláne, Ríme a Neapole. Po kňazskej vysviacke zastával viaceré cirkevné a kapitulné úrady a napokon sa stal spišským sídelným biskupom. Révay nebol iba cirkevným hodnostárom – zastával aj významné stoličné funkcie a podporoval cirkevné školy a výstavbu kostolov. Jeho rodisko pripomína, že aj malá obec mohla byť východiskom osobnosti pôsobiacej v širšom uhorskom priestore.",
+      "category": "people",
+      "priority": "B",
+      "sources": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "map_category": "personality",
+      "location": {
+        "name": "Révayovský kaštieľ – rodisko Jána Antona Révaya",
+        "address": "Častkovce 178, 916 27 Častkovce, Slovensko",
+        "lat": 48.687956,
+        "lon": 17.782056,
+        "type": "historic_estate",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/castkovce"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Zvonica z roku 1777 a svätý Vendelín pri starej ceste",
+      "text": "Najstaršou architektonickou pamiatkou Častkoviec je samostatne stojaca okrúhla zvonica z roku 1777. Jej neskorobaroková silueta je nezvyčajná kruhovým pôdorysom a dvojicou zvonov. Väčší zvon odlial v Trnave Matej Orfandl v roku 1777; menší pochádza z dielne Petra Hilzerra vo Viedenskom Novom Meste. V roku 1999 opravili vonkajšiu fasádu. Neďaleko stojí aj prícestná socha svätého Vendelína z 19. storočia, ľudové dielo na kamennom stĺpe s klasicistickou ornamentikou. Spolu pripomínajú dobu, keď náboženský život dediny formovali drobné sakrálne stavby rozmiestnené v každodennom verejnom priestore.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "s2",
+        "s7"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Neskorobaroková zvonica v Častkovciach",
+        "address": "Častkovce, pri dome č. 136, Slovensko",
+        "lat": 48.690347,
+        "lon": 17.78502,
+        "type": "building",
+        "accuracy": "approximate",
+        "source": "https://www.krizom-krazom.online/zvonica-v-castkovciach/"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Kostel Sedmibolestné Panny Marie: nový chrám vybudovaný společným úsilím obce",
+      "text": "Častkovce dlouho neměly vlastní římskokatolický kostel a místní věřící docházeli na bohoslužby do sousedních Čachtic a Podolia. Změna přišla na počátku 90. let: základní kámen kostela Sedmibolestné Panny Marie položili 14. září 1991 a chrám byl vysvěcen 13. prosince 1992. Rychlá výstavba se uskutečnila díky faráři Štefanu Opálkovi, vedení obce a výrazné pomoci místních obyvatel, mezi nimiž se aktivně zapojili také senioři. Nový kostel stojí na pozemku odděleném od někdejšího zámeckého areálu. Jeho vznik je příběhem komunitní spolupráce při obnově místního života po roce 1989.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "s8",
+        "s9"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kostol Sedembolestnej Panny Márie v Častkovciach",
+        "address": "Častkovce 401, 916 27 Častkovce, Slovensko",
+        "lat": 48.688249,
+        "lon": 17.781478,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://poi.oma.sk/w61273624"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Od středověkého panství k frontě roku 1945: proměny jedné vesnice",
+      "text": "První písemná zmínka o Častkovcích pochází z roku 1392; středověké dějiny obce byly úzce spojené s čachtickým panstvím a šlechtickými rody, které se v držbě majetku střídaly. V 15. století se obec dostala do rukou Stibora ze Stibořic a později rodu Országhů. V dalších staletích zde působili Nádašdyové, Erdődyové a Révayové. Obecní kronika zaznamenává mobilizaci a rekvizice za první světové války, příchod německých jednotek na podzim 1944 i ostřelování při přibližování fronty 4. dubna 1945. Častkovce tak nesou stopy širších dějin Pováží, které zasahovaly i každodenní život malé zemědělské obce.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "s1"
+      ],
+      "map_category": "historical_monument",
+      "location": null
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "PSČ 916 27 je uváděno pro obec Častkovce v sekundárním poštovním přehledu; obecní adresa Častkovce 399 s PSČ 916 27 je doložena profilem ÚVO. Dynamický vyhledávač Slovenské pošty neposkytl v této rešerši statický záznam pro přesné ověření doručovacího území. Geografický rozsah proto není polygonálně ověřen.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": null,
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": null,
+    "postcode_override_reason": null,
+    "geographic_authority": "Ústredný portál verejnej správy Slovensko.sk – profil obce Častkovce; ÚVO – oficiální obecní adresa s PSČ 91627; souřadnice objektů jsou podloženy uvedenými odbornými a mapovými zdroji."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Obec Častkovce – História obce",
+      "url": "https://www.castkovce.sk/obec-2/historia-obce/?lang=sk&zmena-vzhladu=1",
+      "type": "official"
+    },
+    {
+      "id": "s2",
+      "title": "Obec Častkovce – Významné pamiatky v obci",
+      "url": "https://www.castkovce.sk/obec-2/vyznamne-pamiatky-v-obci/",
+      "type": "official"
+    },
+    {
+      "id": "s3",
+      "title": "Pamiatky na Slovensku – Častkovce",
+      "url": "https://www.pamiatkynaslovensku.sk/castkovce",
+      "type": "specialist"
+    },
+    {
+      "id": "s4",
+      "title": "Godiš – Javorek: Odetá slnkom – pozoruhodný hrob z kosziderského obdobia v Častkovciach, Zborník SNM, Archeológia 34 (2024)",
+      "url": "https://www.archeologickemuzeum.sk/swift_data/source/archeologicke_muzeum/zborniky/z34/6-Godis-Javorek.pdf",
+      "type": "museum"
+    },
+    {
+      "id": "s5",
+      "title": "Kapitula – Ján Anton de Réva (Révay), 1748–1806",
+      "url": "https://kapitula.sk/wp-content/uploads/2021/12/kapitula-3-2014.pdf",
+      "type": "official"
+    },
+    {
+      "id": "s6",
+      "title": "Slovensko.sk – Lokality: Častkovce",
+      "url": "https://www.slovensko.sk/sk/lokality/_99535d1f-c605-49de-b566-0c6c095c5bbd",
+      "type": "official"
+    },
+    {
+      "id": "s7",
+      "title": "Krížom-krážom Slovenskom – Zvonica v Častkovciach",
+      "url": "https://www.krizom-krazom.online/zvonica-v-castkovciach/",
+      "type": "specialist"
+    },
+    {
+      "id": "s8",
+      "title": "Obec Častkovce – História obce, výstavba kostela 1991–1992",
+      "url": "https://www.castkovce.sk/obec-2/historia-obce/?lang=sk&zmena-vzhladu=1",
+      "type": "official"
+    },
+    {
+      "id": "s9",
+      "title": "OMA – Kostol Sedembolestnej Panny Márie, Častkovce",
+      "url": "https://poi.oma.sk/w61273624",
+      "type": "other"
+    },
+    {
+      "id": "s10",
+      "title": "Úrad pre verejné obstarávanie – Profil obstarávateľa Obec Častkovce",
+      "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-profilov/detail/4646?cHash=669a8ee435740f8ac684de7d19cb85eb&tx_web2pdf_pi1%5Baction%5D=generatePdfLink&tx_web2pdf_pi1%5Bargument%5D=printPage&tx_web2pdf_pi1%5Bcontroller%5D=Pdf",
+      "type": "official"
+    },
+    {
+      "id": "s11",
+      "title": "PSČ Častkovce 916 27 – pscpsc.eu",
+      "url": "https://www.pscpsc.eu/sk/postove-smerovacie-cislo/castkovce%2C916-27",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Častkovce – historické centrum s Révayovským kaštieľom",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Révayovský kaštieľ: šľachtické sídlo, ktoré formovalo podobu obce",
+          "text": "Na južnom okraji Častkoviec stojí kaštieľ, ktorý si rod Révayovcov dal postaviť v roku 1640. Pôvodne neskororenesančné sídlo získalo v druhej polovici 18. storočia barokovú podobu: dvojpodlažná trojkrídlová stavba má fasádu členenú pilastrami a rímsami, na prízemí segmentové klenby s lunetami a na poschodí slávnostnú sieň so zrkadlovou klenbou a štukovou výzdobou. Ku kaštieľu patril hospodársky dvor, záhrada a rozsiahly krajinársky park s ďalekými priehľadmi. Kaštieľ aj park sú zapísané v Ústrednom zozname pamiatkového fondu SR. Ich príbeh ukazuje, ako šľachtické sídlo menilo architektúru aj verejný priestor dediny."
+        },
+        {
+          "id": "fact_002",
+          "title": "Zlatý a jantárový šperk z doby bronzovej: hrob z lokality Medzi cestami",
+          "text": "Častkovce majú príbeh starší než písomné dejiny obce. Pri záchrannom archeologickom výskume v lete 2022 objavili v polohe Medzi cestami bohato vybavený hrob mladého človeka zo začiatku strednej doby bronzovej, z kosziderského obdobia. V hrobe ležala kostra v natiahnutej polohe a súbor výnimočných predmetov: bronzové ihlice a náramky, viacradový náhrdelník s 21 bronzovými záveskami, ďalší náhrdelník s približne päťdesiatimi jantárovými korálikmi, zlaté špirálky a keramické nádoby. Takáto výbava poskytuje vedcom dôkaz o spoločenských rozdieloch, remeselnej zručnosti a diaľkových kontaktoch pravekých komunít v povodí Váhu."
+        },
+        {
+          "id": "fact_003",
+          "title": "Ján Anton Révay: chlapec z Častkoviec, ktorý sa stal spišským biskupom",
+          "text": "V častkovskom kaštieli sa 8. augusta 1748 narodil Ján Anton Révay, príslušník významného turčianskeho šľachtického rodu. Jeho životná dráha viedla ďaleko za hranice rodnej obce: filozofiu študoval v Trnave, právo vo Viedni a teológiu v Miláne, Ríme a Neapole. Po kňazskej vysviacke zastával viaceré cirkevné a kapitulné úrady a napokon sa stal spišským sídelným biskupom. Révay nebol iba cirkevným hodnostárom – zastával aj významné stoličné funkcie a podporoval cirkevné školy a výstavbu kostolov. Jeho rodisko pripomína, že aj malá obec mohla byť východiskom osobnosti pôsobiacej v širšom uhorskom priestore."
+        },
+        {
+          "id": "fact_004",
+          "title": "Zvonica z roku 1777 a svätý Vendelín pri starej ceste",
+          "text": "Najstaršou architektonickou pamiatkou Častkoviec je samostatne stojaca okrúhla zvonica z roku 1777. Jej neskorobaroková silueta je nezvyčajná kruhovým pôdorysom a dvojicou zvonov. Väčší zvon odlial v Trnave Matej Orfandl v roku 1777; menší pochádza z dielne Petra Hilzerra vo Viedenskom Novom Meste. V roku 1999 opravili vonkajšiu fasádu. Neďaleko stojí aj prícestná socha svätého Vendelína z 19. storočia, ľudové dielo na kamennom stĺpe s klasicistickou ornamentikou. Spolu pripomínajú dobu, keď náboženský život dediny formovali drobné sakrálne stavby rozmiestnené v každodennom verejnom priestore."
+        },
+        {
+          "id": "fact_005",
+          "title": "Kostel Sedmibolestné Panny Marie: nový chrám vybudovaný společným úsilím obce",
+          "text": "Častkovce dlouho neměly vlastní římskokatolický kostel a místní věřící docházeli na bohoslužby do sousedních Čachtic a Podolia. Změna přišla na počátku 90. let: základní kámen kostela Sedmibolestné Panny Marie položili 14. září 1991 a chrám byl vysvěcen 13. prosince 1992. Rychlá výstavba se uskutečnila díky faráři Štefanu Opálkovi, vedení obce a výrazné pomoci místních obyvatel, mezi nimiž se aktivně zapojili také senioři. Nový kostel stojí na pozemku odděleném od někdejšího zámeckého areálu. Jeho vznik je příběhem komunitní spolupráce při obnově místního života po roce 1989."
+        },
+        {
+          "id": "fact_006",
+          "title": "Od středověkého panství k frontě roku 1945: proměny jedné vesnice",
+          "text": "První písemná zmínka o Častkovcích pochází z roku 1392; středověké dějiny obce byly úzce spojené s čachtickým panstvím a šlechtickými rody, které se v držbě majetku střídaly. V 15. století se obec dostala do rukou Stibora ze Stibořic a později rodu Országhů. V dalších staletích zde působili Nádašdyové, Erdődyové a Révayové. Obecní kronika zaznamenává mobilizaci a rekvizice za první světové války, příchod německých jednotek na podzim 1944 i ostřelování při přibližování fronty 4. dubna 1945. Častkovce tak nesou stopy širších dějin Pováží, které zasahovaly i každodenní život malé zemědělské obce."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Častkovce – historischer Ortskern mit dem Révay-Schloss",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Das Révay-Schloss: ein Adelssitz, der das Dorf prägte",
+          "text": "Am südlichen Rand von Častkovce steht das Schloss, das die Familie Révay 1640 errichten ließ. Der ursprünglich spät­renaissancezeitliche Sitz erhielt in der zweiten Hälfte des 18. Jahrhunderts sein barockes Gepräge. Der zweigeschossige Dreiflügelbau besitzt eine durch Pilaster und Gesimse gegliederte Fassade, Segmentgewölbe mit Lünetten im Erdgeschoss und einen Festsaal mit Spiegelgewölbe und Stuckdekor im Obergeschoss. Zum Anwesen gehörten ein Wirtschaftshof, ein Garten und ein Landschaftspark mit langen Sichtachsen. Schloss und Park sind in der slowakischen Denkmalliste eingetragen. Ihre Geschichte zeigt, wie ein Adelssitz Architektur und öffentlichen Raum des Dorfes veränderte."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gold und Bernstein aus der Bronzezeit: ein Grab bei Medzi cestami",
+          "text": "Die Geschichte von Častkovce reicht weit vor die schriftliche Überlieferung zurück. Bei einer Rettungsgrabung im Sommer 2022 entdeckten Archäologen in Medzi cestami ein reich ausgestattetes Grab eines jungen Menschen aus dem Beginn der mittleren Bronzezeit, aus der Koszider-Zeit. Das Skelett lag ausgestreckt; zu den Beigaben gehörten bronzene Nadeln und Armreifen, eine mehrreihige Halskette mit 21 bronzenen Anhängern, eine weitere Kette mit etwa fünfzig Bernsteinperlen, kleine Goldspiralen und Keramikgefäße. Der Fund ist mehr als ein Schatz: Er liefert Hinweise auf soziale Unterschiede, handwerkliches Können und Fernkontakte prähistorischer Gemeinschaften im Waagtal."
+        },
+        {
+          "id": "fact_003",
+          "title": "Ján Anton Révay: vom Jungen aus Častkovce zum Bischof von Spiš",
+          "text": "Im Schloss von Častkovce wurde am 8. August 1748 Ján Anton Révay geboren, ein Angehöriger einer bedeutenden Adelsfamilie aus Turiec. Er studierte Philosophie in Trnava, Recht in Wien und Theologie in Mailand, Rom und Neapel. Nach seiner Priesterweihe bekleidete er verschiedene kirchliche und kapitularische Ämter und wurde schließlich residierender Bischof von Spiš. Révay war nicht nur Geistlicher: Er übernahm auch wichtige Komitatsämter und unterstützte kirchliche Schulen sowie den Bau von Kirchen. Sein Geburtsort erinnert daran, dass auch ein kleines Dorf Ausgangspunkt einer Persönlichkeit sein konnte, die im weiteren Königreich Ungarn wirkte."
+        },
+        {
+          "id": "fact_004",
+          "title": "Der Glockenturm von 1777 und der heilige Wendelin an der alten Straße",
+          "text": "Das älteste architektonische Denkmal von Častkovce ist ein freistehender runder Glockenturm aus dem Jahr 1777. Seine spätbarocke Silhouette wird durch den kreisförmigen Grundriss und zwei Glocken geprägt. Die größere Glocke goss Matej Orfandl 1777 in Trnava; die kleinere stammt aus der Werkstatt von Peter Hilzer in Wiener Neustadt. 1999 wurde die Außenfassade erneuert. In der Nähe steht eine Wegstatue des heiligen Wendelin aus dem 19. Jahrhundert, ein volkstümliches Werk auf einem steinernen Sockel mit klassizistischem Ornament. Beide Denkmale erinnern an die religiöse Alltagswelt des Dorfes."
+        },
+        {
+          "id": "fact_005",
+          "title": "Die Kirche der Sieben Schmerzen Mariens: ein neuer Sakralbau aus gemeinsamer Anstrengung",
+          "text": "Častkovce hatte lange keine eigene römisch-katholische Kirche; die Gläubigen besuchten Gottesdienste in Čachtice und Podolie. Anfang der 1990er-Jahre änderte sich dies: Der Grundstein der Kirche der Sieben Schmerzen Mariens wurde am 14. September 1991 gelegt, geweiht wurde sie am 13. Dezember 1992. Der Bau gelang dank Pfarrer Štefan Opálka, der Gemeindeverwaltung und vieler Einwohner, darunter besonders engagierter älterer Menschen. Die Kirche steht auf einem Grundstück, das vom früheren Schlossareal abgetrennt wurde. Ihre Entstehung erzählt auch von gemeinschaftlichem Engagement während der Erneuerung des lokalen Lebens nach 1989."
+        },
+        {
+          "id": "fact_006",
+          "title": "Vom mittelalterlichen Herrschaftsgut bis zur Front von 1945",
+          "text": "Die erste schriftliche Erwähnung von Častkovce stammt aus dem Jahr 1392. Die mittelalterliche Geschichte war eng mit der Herrschaft Čachtice und den Adelsfamilien verbunden, die den Besitz wechselnd innehatten. Im 15. Jahrhundert kam das Dorf zu Stibor von Stiborice und später zur Familie Országh; in folgenden Jahrhunderten waren hier unter anderem Nádašdy, Erdődy und Révay begütert. Die Gemeindeschronik berichtet von Mobilmachung und Requisitionen im Ersten Weltkrieg, vom Eintreffen deutscher Truppen im Herbst 1944 und vom Beschuss beim Heranrücken der Front am 4. April 1945. So spiegeln Častkovce die großen Umbrüche des Waagtals im Alltag einer Agrargemeinde."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Častkovce – historic centre and the Révay Manor",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "The Révay Manor: an aristocratic residence that shaped the village",
+          "text": "At the southern edge of Častkovce stands the manor built by the Révay family in 1640. Originally a late Renaissance residence, it was remodelled in the second half of the eighteenth century and given a Baroque character. The two-storey, three-wing building has a façade articulated by pilasters and cornices, segmental vaults with lunettes downstairs, and an upstairs ceremonial hall with a mirror vault and Baroque stucco. The estate included a farmyard, a garden and an extensive landscaped park with long views. Both manor and park are listed in Slovakia’s Central Register of Monuments. Their story shows how an aristocratic estate shaped the village’s architecture and shared landscape."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gold and amber from the Bronze Age: a grave at Medzi cestami",
+          "text": "The story of Častkovce reaches far beyond its written history. During a rescue excavation in summer 2022, archaeologists discovered at Medzi cestami a richly furnished grave of a young person dating to the beginning of the Middle Bronze Age, in the Koszider period. The body had been laid out in an extended position. The grave goods included bronze pins and bracelets, a multi-row necklace with 21 bronze pendants, another necklace with around fifty amber beads, tiny gold spirals and ceramic vessels. This is more than a striking treasure: it offers evidence of social distinctions, skilled craftsmanship and long-distance contacts among prehistoric communities in the Váh basin."
+        },
+        {
+          "id": "fact_003",
+          "title": "Ján Anton Révay: from Častkovce to the Bishopric of Spiš",
+          "text": "Ján Anton Révay, a member of an influential noble family from Turiec, was born in the manor at Častkovce on 8 August 1748. He studied philosophy in Trnava, law in Vienna, and theology in Milan, Rome and Naples. After ordination he held several ecclesiastical and cathedral-chapter offices before becoming the resident Bishop of Spiš. Révay was more than a church dignitary: he also held important county offices and supported church schools and church construction. His birthplace reminds us that a small village could be the starting point for a figure whose influence reached across the wider Kingdom of Hungary."
+        },
+        {
+          "id": "fact_004",
+          "title": "The 1777 bell tower and Saint Wendelin beside the old road",
+          "text": "The oldest architectural monument in Častkovce is a free-standing round bell tower dating from 1777. Its late Baroque silhouette is defined by its circular plan and pair of bells. The larger bell was cast in Trnava by Matej Orfandl in 1777; the smaller came from the workshop of Peter Hilzer in Wiener Neustadt. The exterior was repaired in 1999. Nearby stands a nineteenth-century wayside statue of Saint Wendelin, a folk-art work on a stone column decorated with Classical ornament. Together, the monuments recall the religious life that once accompanied everyday village routes."
+        },
+        {
+          "id": "fact_005",
+          "title": "The Church of Our Lady of Sorrows: built through community effort",
+          "text": "For a long time Častkovce had no Roman Catholic church of its own, so worshippers attended services in neighbouring Čachtice and Podolie. This changed in the early 1990s: the foundation stone of the Church of Our Lady of Sorrows was laid on 14 September 1991, and it was consecrated on 13 December 1992. The construction was made possible by parish priest Štefan Opálka, the municipality and many residents, including notably active older villagers. The church stands on land separated from the former manor estate. Its creation is also a story of community cooperation during the renewal of local life after 1989."
+        },
+        {
+          "id": "fact_006",
+          "title": "From medieval lordship to the front line in 1945",
+          "text": "The first written record of Častkovce dates to 1392. Its medieval history was closely tied to the Čachtice estate and noble families who successively held the land. In the fifteenth century it passed to Stibor of Stiborice and later to the Országh family; later landowners included the Nádašdy, Erdődy and Révay families. The municipal chronicle also records mobilisation and requisitions during the First World War, the arrival of German troops in autumn 1944, and shelling as the front approached on 4 April 1945. Častkovce thus reflects the wider upheavals of the Váh region through the experience of a small farming community."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Častkovce: centro histórico y palacio de los Révay",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "El palacio de los Révay: una residencia noble que dio forma al pueblo",
+          "text": "En el extremo sur de Častkovce se alza el palacio que la familia Révay mandó construir en 1640. La residencia tardorrenacentista fue remodelada en la segunda mitad del siglo XVIII y adquirió un aspecto barroco. El edificio de dos plantas y tres alas presenta una fachada con pilastras y cornisas, bóvedas con lunetos en la planta baja y una sala ceremonial con bóveda de espejo y estuco barroco en el piso superior. La propiedad incluía patio agrícola, jardín y un parque paisajístico con largas perspectivas. El palacio y el parque figuran en el registro central de monumentos de Eslovaquia. Su historia muestra cómo una residencia noble transformó la arquitectura y el paisaje común del pueblo."
+        },
+        {
+          "id": "fact_002",
+          "title": "Oro y ámbar de la Edad del Bronce: una tumba en Medzi cestami",
+          "text": "La historia de Častkovce es mucho más antigua que sus documentos escritos. Durante una excavación de salvamento en el verano de 2022, los arqueólogos descubrieron en Medzi cestami una tumba ricamente equipada de una persona joven, fechada al comienzo de la Edad del Bronce Medio, en el periodo de Koszider. El cuerpo estaba colocado en posición extendida. Entre los objetos había agujas y brazaletes de bronce, un collar con 21 colgantes de bronce, otro con unos cincuenta abalorios de ámbar, pequeñas espirales de oro y recipientes cerámicos. El hallazgo aporta pruebas sobre las diferencias sociales, la artesanía y los contactos a larga distancia de las comunidades prehistóricas de la cuenca del Váh."
+        },
+        {
+          "id": "fact_003",
+          "title": "Ján Anton Révay: de Častkovce al obispado de Spiš",
+          "text": "Ján Anton Révay, miembro de una influyente familia noble de Turiec, nació en el palacio de Častkovce el 8 de agosto de 1748. Estudió filosofía en Trnava, derecho en Viena y teología en Milán, Roma y Nápoles. Tras su ordenación ocupó varios cargos eclesiásticos y capitulares, hasta convertirse en obispo residencial de Spiš. Révay no fue únicamente una autoridad religiosa: también desempeñó funciones importantes en la administración comarcal y apoyó las escuelas eclesiásticas y la construcción de iglesias. Su lugar de nacimiento recuerda que un pequeño pueblo podía ser el origen de una figura influyente en el Reino de Hungría."
+        },
+        {
+          "id": "fact_004",
+          "title": "El campanario de 1777 y san Vendelino junto al antiguo camino",
+          "text": "El monumento arquitectónico más antiguo de Častkovce es un campanario exento y circular construido en 1777. Su silueta tardobarroca destaca por la planta redonda y sus dos campanas. La mayor fue fundida en Trnava por Matej Orfandl en 1777; la menor procede del taller de Peter Hilzer, en Wiener Neustadt. La fachada exterior fue reparada en 1999. Cerca se encuentra una imagen de camino de san Vendelino del siglo XIX, obra popular sobre una columna de piedra con ornamentación clasicista. Ambos monumentos evocan la vida religiosa que acompañaba los caminos cotidianos del pueblo."
+        },
+        {
+          "id": "fact_005",
+          "title": "La iglesia de Nuestra Señora de los Dolores: construida con el esfuerzo de la comunidad",
+          "text": "Durante mucho tiempo Častkovce no tuvo iglesia católica propia y sus fieles acudían a los oficios en Čachtice y Podolie. La situación cambió a comienzos de los años noventa: la primera piedra de la iglesia de Nuestra Señora de los Dolores se colocó el 14 de septiembre de 1991 y fue consagrada el 13 de diciembre de 1992. La construcción fue posible gracias al párroco Štefan Opálka, al municipio y a numerosos vecinos, entre ellos personas mayores muy activas. La iglesia ocupa un terreno separado de la antigua finca señorial. Su origen cuenta también una historia de cooperación comunitaria tras 1989."
+        },
+        {
+          "id": "fact_006",
+          "title": "Del señorío medieval al frente de 1945",
+          "text": "La primera mención escrita de Častkovce data de 1392. Su historia medieval estuvo ligada al señorío de Čachtice y a las familias nobles que se sucedieron en la propiedad. En el siglo XV pasó a manos de Stibor de Stiborice y después de los Országh; más tarde tuvieron posesiones los Nádašdy, Erdődy y Révay. La crónica municipal registra también la movilización y las requisas durante la Primera Guerra Mundial, la llegada de tropas alemanas en otoño de 1944 y los bombardeos cuando el frente se acercó el 4 de abril de 1945. Častkovce refleja así los grandes cambios del valle del Váh en la vida de una pequeña comunidad agrícola."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Častkovce – centre historique et manoir des Révay",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Le manoir des Révay : une résidence noble qui a façonné le village",
+          "text": "À l’extrémité sud de Častkovce se trouve le manoir construit par la famille Révay en 1640. D’abord de style Renaissance tardive, il fut remanié dans la seconde moitié du XVIIIe siècle et prit un caractère baroque. Le bâtiment à deux étages et trois ailes présente une façade rythmée par des pilastres et des corniches, des voûtes à lunettes au rez-de-chaussée et, à l’étage, une salle d’apparat dotée d’une voûte en miroir et de stucs baroques. Le domaine comprenait une cour agricole, un jardin et un vaste parc paysager. Le manoir et le parc figurent au registre central du patrimoine monumental slovaque. Leur histoire montre comment une résidence aristocratique a transformé le paysage du village."
+        },
+        {
+          "id": "fact_002",
+          "title": "Or et ambre de l’âge du bronze : une tombe à Medzi cestami",
+          "text": "L’histoire de Častkovce est bien plus ancienne que ses premières mentions écrites. Lors d’une fouille de sauvetage à l’été 2022, les archéologues ont découvert à Medzi cestami une tombe richement dotée, appartenant à une jeune personne et datant du début de l’âge du bronze moyen, à l’époque de Koszider. Le corps reposait en position allongée. Le mobilier comprenait des épingles et bracelets en bronze, un collier avec 21 pendentifs de bronze, un autre comptant environ cinquante perles d’ambre, de petites spirales d’or et des récipients en céramique. La découverte renseigne sur les différences sociales, le savoir-faire artisanal et les contacts lointains des communautés préhistoriques du bassin du Váh."
+        },
+        {
+          "id": "fact_003",
+          "title": "Ján Anton Révay : de Častkovce à l’épiscopat de Spiš",
+          "text": "Ján Anton Révay, membre d’une importante famille noble de Turiec, est né dans le manoir de Častkovce le 8 août 1748. Il étudia la philosophie à Trnava, le droit à Vienne et la théologie à Milan, Rome et Naples. Après son ordination, il occupa plusieurs fonctions ecclésiastiques et capitulaires avant de devenir évêque résident de Spiš. Révay exerça aussi d’importantes fonctions au sein des comitats et soutint les écoles confessionnelles ainsi que la construction d’églises. Son lieu de naissance rappelle qu’un petit village pouvait donner naissance à une personnalité influente dans l’ensemble du royaume de Hongrie."
+        },
+        {
+          "id": "fact_004",
+          "title": "Le clocher de 1777 et saint Vendelin au bord de l’ancienne route",
+          "text": "Le plus ancien monument architectural de Častkovce est un clocher circulaire indépendant datant de 1777. Sa silhouette baroque tardive se distingue par son plan rond et ses deux cloches. La plus grande fut fondue à Trnava par Matej Orfandl en 1777 ; la plus petite provient de l’atelier de Peter Hilzer, à Wiener Neustadt. La façade fut restaurée en 1999. À proximité se trouve une statue de saint Vendelin du XIXe siècle, œuvre populaire posée sur une colonne de pierre ornée de motifs classiques. Ensemble, ces monuments rappellent la place des petits édifices religieux dans la vie quotidienne du village."
+        },
+        {
+          "id": "fact_005",
+          "title": "L’église Notre-Dame-des-Sept-Douleurs : un édifice né de l’effort collectif",
+          "text": "Pendant longtemps, Častkovce ne possédait pas d’église catholique romaine et les fidèles se rendaient aux offices à Čachtice et Podolie. La situation changea au début des années 1990 : la première pierre de l’église Notre-Dame-des-Sept-Douleurs fut posée le 14 septembre 1991 et l’édifice consacré le 13 décembre 1992. Sa construction fut rendue possible par le curé Štefan Opálka, la municipalité et de nombreux habitants, notamment des personnes âgées très actives. L’église occupe une parcelle détachée de l’ancien domaine du manoir. Son histoire témoigne aussi de la coopération locale après 1989."
+        },
+        {
+          "id": "fact_006",
+          "title": "Du domaine médiéval au front de 1945",
+          "text": "La première mention écrite de Častkovce remonte à 1392. Au Moyen Âge, le village était lié au domaine de Čachtice et aux familles nobles qui se succédèrent à sa tête. Au XVe siècle, il passa sous l’autorité de Stibor de Stiborice, puis de la famille Országh ; les Nádašdy, Erdődy et Révay y possédèrent ensuite des terres. La chronique communale évoque la mobilisation et les réquisitions de la Première Guerre mondiale, l’arrivée des troupes allemandes à l’automne 1944 et les bombardements à l’approche du front, le 4 avril 1945. Častkovce reflète ainsi les bouleversements de la vallée du Váh vécus par une petite communauté agricole."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Častkovce – centro storico e maniero dei Révay",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Il maniero dei Révay: una residenza nobiliare che ha plasmato il paese",
+          "text": "All’estremità meridionale di Častkovce sorge il maniero fatto costruire dalla famiglia Révay nel 1640. Nato come residenza tardo-rinascimentale, fu ristrutturato nella seconda metà del XVIII secolo assumendo forme barocche. L’edificio a due piani e tre ali presenta una facciata scandita da lesene e cornici, volte con lunette al piano terra e una sala di rappresentanza con volta a specchio e stucchi barocchi al piano superiore. La proprietà comprendeva una corte agricola, un giardino e un ampio parco paesaggistico. Il maniero e il parco sono iscritti nel Registro centrale dei monumenti della Slovacchia. La loro storia mostra come una residenza aristocratica abbia trasformato il paese."
+        },
+        {
+          "id": "fact_002",
+          "title": "Oro e ambra dall’età del Bronzo: una sepoltura a Medzi cestami",
+          "text": "La storia di Častkovce è molto più antica delle prime testimonianze scritte. Durante uno scavo archeologico di emergenza nell’estate del 2022, gli studiosi hanno scoperto a Medzi cestami una tomba riccamente corredata appartenente a una persona giovane, databile all’inizio dell’età del Bronzo medio, nel periodo di Koszider. Il corpo era deposto in posizione distesa. Il corredo comprendeva spilloni e bracciali di bronzo, una collana con 21 pendenti bronzei, un’altra con circa cinquanta perle d’ambra, piccole spirali d’oro e recipienti ceramici. Il ritrovamento offre indizi sulle differenze sociali, sulle abilità artigianali e sui contatti a lunga distanza delle comunità preistoriche del bacino del Váh."
+        },
+        {
+          "id": "fact_003",
+          "title": "Ján Anton Révay: da Častkovce alla diocesi di Spiš",
+          "text": "Ján Anton Révay, membro di un’importante famiglia nobile della regione di Turiec, nacque nel maniero di Častkovce l’8 agosto 1748. Studiò filosofia a Trnava, diritto a Vienna e teologia a Milano, Roma e Napoli. Dopo l’ordinazione ricoprì diversi incarichi ecclesiastici e capitolari, fino a diventare vescovo residente di Spiš. Révay svolse anche importanti funzioni amministrative nelle contee e sostenne le scuole ecclesiastiche e la costruzione di chiese. Il suo luogo di nascita ricorda che anche un piccolo paese poteva essere il punto di partenza di una figura influente nell’intero Regno d’Ungheria."
+        },
+        {
+          "id": "fact_004",
+          "title": "Il campanile del 1777 e san Vendelino lungo la vecchia strada",
+          "text": "Il più antico monumento architettonico di Častkovce è un campanile circolare isolato, costruito nel 1777. La sua sagoma tardo-barocca si distingue per la pianta rotonda e per le due campane. La maggiore fu fusa a Trnava da Matej Orfandl nel 1777; la minore proviene dalla bottega di Peter Hilzer a Wiener Neustadt. La facciata fu restaurata nel 1999. Nelle vicinanze si trova una statua votiva di san Vendelino del XIX secolo, opera popolare su una colonna di pietra con ornamenti classicisti. I due monumenti ricordano il ruolo degli edifici sacri nella vita quotidiana del villaggio."
+        },
+        {
+          "id": "fact_005",
+          "title": "La chiesa della Madonna Addolorata: costruita con l’impegno della comunità",
+          "text": "Per molto tempo Častkovce non ebbe una propria chiesa cattolica romana e i fedeli partecipavano alle funzioni nei vicini villaggi di Čachtice e Podolie. La situazione cambiò all’inizio degli anni Novanta: la prima pietra della chiesa della Madonna Addolorata fu posata il 14 settembre 1991 e l’edificio venne consacrato il 13 dicembre 1992. La costruzione fu resa possibile dal parroco Štefan Opálka, dal comune e da numerosi abitanti, tra cui anziani particolarmente attivi. La chiesa sorge su un terreno separato dall’antica proprietà del maniero. La sua nascita racconta anche la collaborazione della comunità dopo il 1989."
+        },
+        {
+          "id": "fact_006",
+          "title": "Dalla signoria medievale al fronte del 1945",
+          "text": "La prima menzione scritta di Častkovce risale al 1392. Nel Medioevo il villaggio era legato alla signoria di Čachtice e alle famiglie nobili che si alternarono nella proprietà. Nel XV secolo passò a Stibor di Stiborice e in seguito agli Országh; nei secoli successivi vi ebbero possedimenti anche i Nádašdy, gli Erdődy e i Révay. La cronaca comunale ricorda la mobilitazione e le requisizioni durante la Prima guerra mondiale, l’arrivo delle truppe tedesche nell’autunno del 1944 e i bombardamenti all’avvicinarsi del fronte il 4 aprile 1945. Častkovce riflette così le grandi vicende della valle del Váh nella vita di una comunità agricola."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Častkovce – historische dorpskern met het landhuis van de Révay’s",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Het landhuis van de Révay’s: een adellijke residentie die het dorp vormde",
+          "text": "Aan de zuidrand van Častkovce staat het landhuis dat de familie Révay in 1640 liet bouwen. De oorspronkelijk laat-renaissancistische residentie werd in de tweede helft van de achttiende eeuw verbouwd en kreeg een barok karakter. Het gebouw met twee verdiepingen en drie vleugels heeft een gevel met pilasters en kroonlijsten, gewelven met lunetten beneden en boven een feestzaal met spiegelgewelf en barok stucwerk. Bij het landgoed hoorden een boerderijhof, een tuin en een uitgestrekt landschapspark. Zowel landhuis als park staan in het Centrale Monumentenregister van Slowakije. Hun geschiedenis laat zien hoe een adellijk verblijf het dorp en zijn openbare ruimte vormgaf."
+        },
+        {
+          "id": "fact_002",
+          "title": "Goud en barnsteen uit de bronstijd: een graf bij Medzi cestami",
+          "text": "De geschiedenis van Častkovce gaat veel verder terug dan de eerste schriftelijke vermeldingen. Tijdens een archeologische noodopgraving in de zomer van 2022 ontdekten onderzoekers bij Medzi cestami een rijk uitgerust graf van een jong persoon uit het begin van de midden-bronstijd, de Koszider-periode. Het lichaam lag uitgestrekt begraven. De grafgiften omvatten bronzen spelden en armbanden, een ketting met 21 bronzen hangers, een tweede ketting met ongeveer vijftig barnstenen kralen, kleine gouden spiralen en aardewerken vaten. De vondst levert aanwijzingen over sociale verschillen, vakmanschap en verre contacten van prehistorische gemeenschappen in het stroomgebied van de Váh."
+        },
+        {
+          "id": "fact_003",
+          "title": "Ján Anton Révay: van Častkovce tot bisschop van Spiš",
+          "text": "Ján Anton Révay, lid van een invloedrijke adellijke familie uit Turiec, werd op 8 augustus 1748 geboren in het landhuis van Častkovce. Hij studeerde filosofie in Trnava, rechten in Wenen en theologie in Milaan, Rome en Napels. Na zijn priesterwijding bekleedde hij verschillende kerkelijke en kapittelambten en werd uiteindelijk residerend bisschop van Spiš. Révay vervulde ook belangrijke functies binnen de comitaten en steunde kerkelijke scholen en de bouw van kerken. Zijn geboorteplaats herinnert eraan dat ook een klein dorp het vertrekpunt kon zijn van iemand met invloed in het bredere Koninkrijk Hongarije."
+        },
+        {
+          "id": "fact_004",
+          "title": "De klokkentoren uit 1777 en Sint-Wendelinus langs de oude weg",
+          "text": "Het oudste architectonische monument van Častkovce is een vrijstaande, ronde klokkentoren uit 1777. Het laatbarokke silhouet valt op door de ronde plattegrond en de twee klokken. De grootste werd in 1777 in Trnava gegoten door Matej Orfandl; de kleinere komt uit de werkplaats van Peter Hilzer in Wiener Neustadt. De buitengevel werd in 1999 hersteld. In de buurt staat een wegbeeld van Sint-Wendelinus uit de negentiende eeuw, volkskunst op een stenen zuil met classicistische versiering. Samen herinneren de monumenten aan de religieuze gebruiken in het dagelijkse dorpsleven."
+        },
+        {
+          "id": "fact_005",
+          "title": "De kerk van Onze-Lieve-Vrouw van Smarten: gebouwd door gezamenlijke dorpsinspanning",
+          "text": "Častkovce had lange tijd geen eigen rooms-katholieke kerk; gelovigen bezochten diensten in de naburige dorpen Čachtice en Podolie. Begin jaren negentig kwam daar verandering in: de eerste steen van de kerk van Onze-Lieve-Vrouw van Smarten werd gelegd op 14 september 1991 en de kerk werd ingewijd op 13 december 1992. De bouw was mogelijk dankzij pastoor Štefan Opálka, het gemeentebestuur en veel inwoners, onder wie bijzonder actieve ouderen. De kerk staat op grond die van het vroegere landgoed werd afgescheiden. Haar ontstaan vertelt ook over gemeenschapszin na 1989."
+        },
+        {
+          "id": "fact_006",
+          "title": "Van middeleeuws domein tot frontlinie in 1945",
+          "text": "De eerste schriftelijke vermelding van Častkovce dateert uit 1392. De middeleeuwse geschiedenis was nauw verbonden met het domein van Čachtice en de adellijke families die elkaar als bezitters opvolgden. In de vijftiende eeuw kwam het dorp in handen van Stibor van Stiborice en later van de familie Országh; later bezaten onder anderen de Nádašdy’s, Erdődy’s en Révay’s hier land. De gemeentekroniek vermeldt mobilisatie en vorderingen tijdens de Eerste Wereldoorlog, de komst van Duitse troepen in de herfst van 1944 en beschietingen toen het front op 4 april 1945 naderde. Zo weerspiegelt Častkovce de grote omwentelingen in het Váh-dal."
+        }
+      ]
+    }
+  },
+  "status": "validated"
 }
