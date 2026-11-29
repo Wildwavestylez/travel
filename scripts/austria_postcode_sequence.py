@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Build the Austrian geographic postcode sequence from the official EDM list."""
+"""Read-only comparison of the canonical Austrian PLZ sequence with the EDM export.
+
+The production sequence is already populated. This script intentionally does not
+create, replace, reorder or change metadata in sequence.json. A difference between
+the current source export and the committed inventory requires investigation and
+an explicit, reviewed sequence update.
+"""
 from __future__ import annotations
 
 import csv
@@ -23,43 +29,48 @@ request = urllib.request.Request(
 with urllib.request.urlopen(request, timeout=60) as response:
     raw = response.read()
 
-text = raw.decode("utf-8-sig")
-sample = text[:8192]
+source_text = raw.decode("utf-8-sig")
 try:
-    dialect = csv.Sniffer().sniff(sample, delimiters=";,\t")
+    dialect = csv.Sniffer().sniff(source_text[:8192], delimiters=";,\\t")
 except csv.Error:
     dialect = csv.excel
 
 codes: set[str] = set()
-for row in csv.reader(io.StringIO(text), dialect):
+for row in csv.reader(io.StringIO(source_text), dialect):
     if not row:
         continue
     candidate = re.sub(r"[^0-9]", "", row[0].strip())
-    if re.fullmatch(r"\d{4}", candidate):
+    if re.fullmatch(r"\\d{4}", candidate):
         codes.add(candidate)
 
-sequence = sorted(codes, key=int)
-if len(sequence) != 2234:
+source_sequence = sorted(codes, key=int)
+if len(source_sequence) != 2234:
     raise SystemExit(
-        f"Expected 2234 official EDM postcode rows, extracted {len(sequence)}; refusing to publish."
+        f"Expected 2234 official EDM postcode rows, extracted {len(source_sequence)}; "
+        "canonical inventory was not changed."
     )
-if sequence[0] != "1010" or len(sequence) != len(set(sequence)):
-    raise SystemExit("Unexpected first postcode or duplicate values; refusing to publish.")
-if any(len(code) != 4 for code in sequence):
-    raise SystemExit("Invalid postcode format; refusing to publish.")
+if source_sequence[0] != "1010" or len(source_sequence) != len(set(source_sequence)):
+    raise SystemExit(
+        "Unexpected first postcode or duplicate values; canonical inventory was not changed."
+    )
 
-data = json.loads(TARGET.read_text(encoding="utf-8"))
-data["mode"] = "preparation"
-data["status"] = "inventory_prepared_pending_review"
-data["count"] = len(sequence)
-data["sequence"] = sequence
-data["notes"] = [
-    "Sequence transcribed automatically from the official EDM current list of Austrian postcodes.",
-    "The EDM list is based on Statistik Austria regional classification and corresponds to addressing postcodes in the Austrian Post postcode directory; Postfach-only postcode types are excluded by the source.",
-    "All entries are four-character strings, unique, and sorted strictly ascending by numeric value.",
-    "This is a prepared source inventory for the next project step, not a completed content rework or audit.",
-    "Source: https://www.edm.gv.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&trigger=true&ubastyle_lang=de",
-    "Export retrieved on the workflow run date; source reported 2234 entries."
-]
-TARGET.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-print(f"Prepared {len(sequence)} unique Austrian postcodes: {sequence[0]}–{sequence[-1]}")
+current = json.loads(TARGET.read_text(encoding="utf-8"))
+current_sequence = current.get("sequence")
+
+if current.get("country") != "Austria":
+    raise SystemExit("Canonical file country is not Austria; no files were changed.")
+if current.get("mode") != "production":
+    raise SystemExit("Canonical sequence is not marked production; no files were changed.")
+if current.get("count") != len(current_sequence or []):
+    raise SystemExit("Canonical count does not match its sequence; no files were changed.")
+if current_sequence != source_sequence:
+    raise SystemExit(
+        "EDM export differs from the committed production sequence. "
+        "Review the differences and approve any update explicitly; no files were changed."
+    )
+
+print(
+    f"Verified: {len(current_sequence)} Austrian PLZ match the current EDM export "
+    f"({current_sequence[0]}–{current_sequence[-1]}). "
+    "The production sequence was left unchanged."
+)
