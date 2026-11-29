@@ -159,15 +159,15 @@
   ],
   "photo": null,
   "verification": {
-    "plz_source": "Slovenská pošta poskytuje oficiální vyhledávání PSČ podle obce a ulice. Fyzické adresy obecních úřadů Budmerice (900 86), Jablonec (900 86 na aktuální kontaktní stránce) a Štefanová (900 86) potvrzují geografickou vazbu kódu. Obec Budmerice uvádí adresu své pošty i obecního úřadu s PSČ 900 86.",
+    "plz_source": "Oficiální kontaktní stránka obce Jablonec uvádí sídlo Jablonec 206, 900 86 Jablonec; oficiální web obce opakovaně používá 900 86 také v dokumentech z let 2023–2026. Samostatné katalogy poštovních poboček současně uvádějí pobočku Pošta Partner Jablonec na adrese Jablonec 206 pod kódem 900 87. Rozdíl proto může odrážet odlišné použití kódu pro obecní adresu a pro pobočku pošty; bez přímého potvrzení adresního rozsahu Slovenskou poštou není vhodné tyto kódy sloučit ani vyvozovat hranici doručovací oblasti.",
     "geographic_test_data": false,
     "access_point_verified": false,
     "postcode_authority": "Slovenská pošta",
-    "postcode_source_dataset": "Oficiální vyhledávání PSČ Slovenské pošty",
+    "postcode_source_dataset": "Oficiální kontaktní stránka a úřední dokumenty Obce Jablonec (adresa Jablonec 206, 900 86); oficiální stránka Obce Budmerice (dodávací pošta 900 86); katalog pobočky Pošta Partner Jablonec (adresa Jablonec 206, 900 87; neoficiální katalog); Slovenská pošta – veřejný vyhledávač PSČ",
     "postcode_source_release": null,
-    "postcode_source_checked_at": "2026-11-25",
+    "postcode_source_checked_at": "2026-11-29",
     "postcode_conflict": true,
-    "postcode_conflict_note": "U Jablonce existuje rozpor v obecních zdrojích: aktuální kontaktní stránka obce uvádí adresu Jablonec 206, 900 86, zatímco profil veřejného obstarávatele a starší patička webu uvádějí 900 87. Záznam 90086 proto potvrzuje doložené adresy 90086 v Budmericích, Jablonci a Štefanové, ale nepředstírá úplné vymezení doručovací hranice ani neřeší samostatně rozsah 90087. Kód nebyl přiřazen jen podle názvu pošty.",
+    "postcode_conflict_note": "Doloženo je dvojí použití kódu u stejné adresy Jablonec 206: oficiální obecní kontakty a úřední dokumenty uvádějí 900 86; neoficiální katalog Pošta Partner Jablonec uvádí pobočku na stejné adrese pod 900 87. Budmerice 900 86 jsou potvrzeny oficiálním webem Budmeric; Jablonec je zároveň v přehledech přiřazován k dodávací poště Budmerice 900 86. Není doloženo, zda 900 87 je pouze kód pobočky, nebo zda má samostatný adresní/doručovací rozsah. Záznam 90086 proto ponechává konflikt výslovně otevřený a nepředstírá úplné vymezení PSČ.",
     "delivery_office_note": null,
     "postcode_override_reason": null,
     "geographic_authority": "Oficiální stránky obcí Budmerice, Jablonec a Štefanová potvrzují jejich administrativní příslušnost k okresu Pezinok a Bratislavskému kraji; oficiální obecní kontaktní adresy dokládají fyzické adresy s PSČ 90086."
@@ -256,6 +256,16 @@
     {
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
+      "type": "official"
+    },
+    {
+      "title": "Pošta Partner Jablonec – evidovaná pobočka na adrese Jablonec 206, PSČ 900 87",
+      "url": "https://posty.sk/jablonec/",
+      "type": "other"
+    },
+    {
+      "title": "Obec Jablonec – oficiální dokument s adresou Jablonec 206, PSČ 900 86",
+      "url": "https://www.jablonec.sk/modules/file_storage/download.php?file=152c8ecb%7C353&inline=1",
       "type": "official"
     }
   ],
