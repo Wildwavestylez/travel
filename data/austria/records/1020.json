@@ -1,4 +1,599 @@
 {
   "postcode": "1020",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Leopoldstadt",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Unterer Augartenspitz – geografischer Mittelpunkt Wiens",
+  "representative_point": {
+    "lat": 48.220282,
+    "lon": 16.3800575
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Prater: někdejší císařský revír otevřený veřejnosti roku 1766",
+      "text": "Prater byl původně císařským loveckým územím. Dne 7. dubna 1766 jej císař Josef II. zpřístupnil všem obyvatelům Vídně jako místo odpočinku a zábavy. První písemná zmínka o oblasti je ještě starší: pochází z roku 1162 a používá latinské slovo pratum, tedy louka. Dnešní Zelený Prater je rozsáhlou zelenou oázou o rozloze přibližně 327 hektarů; od roku 1978 je chráněn jako krajinná oblast.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/prater",
+        "https://www.wienmuseum.at/in_den_prater"
+      ],
+      "map_category": "park_garden",
+      "location": {
+        "name": "Zelený Prater – orientační bod uvnitř parku",
+        "address": "Prater, 1020 Wien, Austria",
+        "lat": 48.20609,
+        "lon": 16.41169,
+        "type": "park",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/18991128"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Obří vídeňské kolo: technický symbol od roku 1897",
+      "text": "Vídeňské Obří kolo vzniklo roku 1897 u příležitosti 50. výročí nástupu císaře Františka Josefa I. na trůn. Navrhli je britští inženýři Walter Basset a Harry Hitchins; při otevření 21. června 1897 měřilo 64,75 metru a mělo 30 kabin. Požár a bombardování v roce 1944 zničily téměř celé zařízení kromě ocelové konstrukce. Kolo bylo obnoveno a v roce 1947 znovu uvedeno do provozu s 15 kabinami. Dodnes patří k nejvýraznějším symbolům Vídně.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.wienerriesenrad.com/en/history/",
+        "https://www.wien.info/en/see-do/prater/giant-ferris-wheel-fun-facts-347044"
+      ],
+      "map_category": "visitor_attraction",
+      "location": {
+        "name": "Wiener Riesenrad",
+        "address": "Riesenradplatz 1, 1020 Wien, Austria",
+        "lat": 48.21665,
+        "lon": 16.39589,
+        "type": "landmark",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W97979331"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Rotunda: monumentální srdce světové výstavy z roku 1873",
+      "text": "Vídeňská světová výstava roku 1873 se konala v Prateru a byla první světovou výstavou v německy mluvícím prostoru. Zúčastnilo se jí 35 zemí a více než 50 000 vystavovatelů. Dominantou areálu byla obrovská Rotunda, kupolovitá stavba využívaná později také pro veletrhy, sportovní akce a slavnosti. Po 64 letech existence ji 17. září 1937 zničil rozsáhlý požár. Z někdejšího symbolu výstavy dnes zůstala především historická paměť místa.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://guide.wienmuseum.at/ls/objekt/502",
+        "https://presse.wien.gv.at/presse/2013/06/07/leopoldstadt-lehrreiche-rotunde-fuehrung-am-sonntag",
+        "https://www.wienmuseum.at/in_den_prater"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Bývalá Rotunda – orientační bod u dnešní zastávky Rotunde",
+        "address": "Prater, 1020 Wien, Austria",
+        "lat": 48.20948,
+        "lon": 16.40769,
+        "type": "historic_monument",
+        "accuracy": "historical_approximate",
+        "source": "https://mapcarta.com/N3538366198"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Karmelitermarkt: tržní tradice doložená už od roku 1671",
+      "text": "Kořeny Karmelitermarktu sahají do roku 1671, kdy císař Leopold I. povolil na prostranství před karmelitánským kostelem týdenní trh s potravinami a dobytkem. Dnešní tržní plocha vznikla až později: v roce 1910 se trh přestěhoval na místo, kde funguje dodnes. Patří k nejstarším dosud existujícím vídeňským trhům a zachovává sousedský charakter čtvrti. Vedle běžných potravin zde najdeme také farmářské stánky, regionální speciality a mezinárodní kuchyni.",
+      "category": "local_story",
+      "priority": "B",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/karmelitermarkt-1020"
+      ],
+      "map_category": "local_culture",
+      "location": {
+        "name": "Karmelitermarkt",
+        "address": "Karmelitermarkt, 1020 Wien, Austria",
+        "lat": 48.21754,
+        "lon": 16.37688,
+        "type": "market",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/N1812363040"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Augarten Porzellan: evropská manufakturní tradice od roku 1718",
+      "text": "Vídeňská porcelánová manufaktura vznikla roku 1718 na základě císařského privilegia pro Claudiuse Innocentia du Paquiera a patří k nejstarším v Evropě. Původní provoz však nebyl v Augartenu: do dnešního areálu v Leopoldstadtu se tradice přesunula až roku 1923, kdy zde byla obnovena jako Porzellanmanufaktur Augarten. V historických dílnách se porcelán dodnes odlévá, vypaluje a ručně maluje. Součástí areálu v barokním parku je také Porzellanmuseum, které představuje vývoj vídeňského porcelánu.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "https://augarten.com/en/pages/manufaktur-geschichte",
+        "https://www.wien.info/en/see-do/sights-from-a-to-z/augarten-porcelain-339896",
+        "https://www.wien.info/en/art-culture/museums-exhibitions/porcelain-museum-augarten-355514"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Porzellanmanufaktur Augarten",
+        "address": "Obere Augartenstraße 1, 1020 Wien, Austria",
+        "lat": 48.2237,
+        "lon": 16.3785,
+        "type": "factory",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/N1334741420"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Flaktürme v Augartenu: válečné věže ukryté v barokním parku",
+      "text": "Dvě mohutné železobetonové věže v Augartenu jsou pozůstatkem vídeňské protivzdušné obrany z druhé světové války. Vznikly v letech 1943–1944 jako dvojice: větší bojová věž nesla protiletadlová děla, zatímco menší velitelská věž zajišťovala pozorování a řízení palby. Válečné věže zároveň nabízely úkryt až pro 30 000 lidí. Po válce zůstaly stát jako výrazná připomínka bombardování a militarizace města; dnes jsou nepřístupné a jejich betonové objemy ostře kontrastují s klidným barokním parkem.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.wien.info/en/livable-vienna/parks-green-spaces/augarten-994266",
+        "https://austria-forum.org/af/AEIOU/Flakt%C3%BCrme/Flakt%C3%BCrme_english"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Flakturm Augarten – Gefechtsturm",
+        "address": "Augarten, 1020 Wien, Austria",
+        "lat": 48.22582,
+        "lon": 16.37329,
+        "type": "bunker",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W263795490"
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Karmeliterviertel: vídeňské centrum židovského života",
+      "text": "Leopoldstadt, zejména okolí Karmelitermarktu, patří k historickým centrům židovského života ve Vídni. Před holokaustem zde žila velká část vídeňské židovské populace a čtvrť získala přezdívku Mazzesinsel – „ostrov macesů“, podle nekvašeného chleba spojovaného s židovskou tradicí. Po vyhnání Židů z Vídně roku 1670 a jejich postupném návratu od roku 1683 se oblast znovu stala významným místem židovské komunity. Dnes její identitu připomínají košer obchody, restaurace, pekárny, školy i náboženské instituce.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.wien.gv.at/en/living-together/jewish-vienna-history-equal-rights",
+        "https://www.wien.info/en/dine-drink/markets/karmeliter-district-349606"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Karmeliterviertel – orientační bod u Karmeliterplatz",
+        "address": "Karmeliterplatz, 1020 Wien, Austria",
+        "lat": 48.21735,
+        "lon": 16.37684,
+        "type": "historic_district",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/N1812363040"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon a EDM-Liste 3899; aktuální EDM záznam výslovně přiřazuje 1020 k Ortschaft Wien, Leopoldstadt. RTR zveřejňuje měsíční PLZ Open Data; samostatný export RTR nebyl v tomto běhu technicky dostupný.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post AG",
+    "postcode_source_dataset": "Österreichische Post Postlexikon – PLZ-Verzeichnis; EDM Portal Liste 3899; RTR Postleitzahlen Open Data (publikační stránka)",
+    "postcode_source_release": "Aktuální online seznamy ověřené 29. 11. 2026",
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Österreichische Post Filiale 1020, Weintraubengasse 22, 1020 Wien; potvrzeno oficiálním seznamem Post Loop.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria (regionální členění a obec Wien); EDM-Liste 3899 (adresovací PSČ a přiřazená Ortschaft Wien, Leopoldstadt). BEV Adressregister je autoritativní adresní zdroj, ale jeho online vyhledávání při kontrole hlásilo dočasnou nedostupnost."
+  },
+  "sources": [
+    {
+      "title": "EDM Portal – Aktuelle Liste 3899: Österreichische Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?lsCode=jmbc7s5j57jrqc&seqCode=598c5vaxpkprtj&ubastyle_nav=false",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Post Loop: Filiale 1020, Weintraubengasse 22",
+      "url": "https://www.post.at/p/c/postloop",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Regionale Gliederungen und Gemeindeverzeichnis",
+      "url": "https://www.statistik.at/services/tools/regionale-internationale-daten/regionale-daten-und-gliederungen/regionale-gliederungen",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "RTR – Postleitzahlen / Open Data",
+      "url": "https://www.rtr.at/TKP/aktuelles/veroeffentlichungen/veroeffentlichungen/Postleitzahlen.de.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Prater: Geschichte und Schutzstatus",
+      "url": "https://www.wien.gv.at/freizeit/prater",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Wiener Prater",
+      "url": "https://mapcarta.com/18991128",
+      "type": "other"
+    },
+    {
+      "title": "Vienna Giant Ferris Wheel – History",
+      "url": "https://www.wienerriesenrad.com/en/history/",
+      "type": "official"
+    },
+    {
+      "title": "Wien.info – Giant Ferris Wheel: historical facts",
+      "url": "https://www.wien.info/en/see-do/prater/giant-ferris-wheel-fun-facts-347044",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Giant Ferris Wheel",
+      "url": "https://mapcarta.com/W97979331",
+      "type": "other"
+    },
+    {
+      "title": "Wien Museum – In den Prater",
+      "url": "https://www.wienmuseum.at/in_den_prater",
+      "type": "museum"
+    },
+    {
+      "title": "Wien Museum – Die Rotunde der Wiener Weltausstellung 1873",
+      "url": "https://guide.wienmuseum.at/ls/objekt/502",
+      "type": "museum"
+    },
+    {
+      "title": "Stadt Wien – Geschichte der Rotunde",
+      "url": "https://presse.wien.gv.at/presse/2013/06/07/leopoldstadt-lehrreiche-rotunde-fuehrung-am-sonntag",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – heutiger Orientierungspunkt Rotunde",
+      "url": "https://mapcarta.com/N3538366198",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Karmelitermarkt",
+      "url": "https://www.wien.gv.at/freizeit/karmelitermarkt-1020",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Karmelitermarkt",
+      "url": "https://mapcarta.com/N1812363040",
+      "type": "other"
+    },
+    {
+      "title": "Augarten – Geschichte der Porzellanmanufaktur",
+      "url": "https://augarten.com/en/pages/manufaktur-geschichte",
+      "type": "official"
+    },
+    {
+      "title": "Wien.info – Augarten Porcelain Manufactory",
+      "url": "https://www.wien.info/en/see-do/sights-from-a-to-z/augarten-porcelain-339896",
+      "type": "official"
+    },
+    {
+      "title": "Wien.info – Porcelain Museum in the Augarten",
+      "url": "https://www.wien.info/en/art-culture/museums-exhibitions/porcelain-museum-augarten-355514",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Porcelain Museum in Augarten",
+      "url": "https://mapcarta.com/N1334741420",
+      "type": "other"
+    },
+    {
+      "title": "Wien.info – Augarten: park and Flaktürme",
+      "url": "https://www.wien.info/en/livable-vienna/parks-green-spaces/augarten-994266",
+      "type": "official"
+    },
+    {
+      "title": "AEIOU Österreich-Lexikon – Flaktürme",
+      "url": "https://austria-forum.org/af/AEIOU/Flakt%C3%BCrme/Flakt%C3%BCrme_english",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Flakturm Augarten (Gefechtsturm)",
+      "url": "https://mapcarta.com/W263795490",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Jewish history and equal rights",
+      "url": "https://www.wien.gv.at/en/living-together/jewish-vienna-history-equal-rights",
+      "type": "official"
+    },
+    {
+      "title": "Wien.info – Karmeliterviertel: Jewish culture and history",
+      "url": "https://www.wien.info/en/dine-drink/markets/karmeliter-district-349606",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Karmeliterviertel",
+      "url": "https://mapcarta.com/N1812363040",
+      "type": "other"
+    },
+    {
+      "title": "Wien.info – geographical centre of Vienna at Augartenspitz",
+      "url": "https://www.wien.info/en/livable-vienna/parks-green-spaces/augarten-994266",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Dolní Augartenspitz – geografický střed Vídně",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Prater: někdejší císařský revír otevřený veřejnosti roku 1766",
+          "text": "Prater byl původně císařským loveckým územím. Dne 7. dubna 1766 jej císař Josef II. zpřístupnil všem obyvatelům Vídně jako místo odpočinku a zábavy. První písemná zmínka o oblasti je ještě starší: pochází z roku 1162 a používá latinské slovo pratum, tedy louka. Dnešní Zelený Prater je rozsáhlou zelenou oázou o rozloze přibližně 327 hektarů; od roku 1978 je chráněn jako krajinná oblast."
+        },
+        {
+          "id": "fact_002",
+          "title": "Obří vídeňské kolo: technický symbol od roku 1897",
+          "text": "Vídeňské Obří kolo vzniklo roku 1897 u příležitosti 50. výročí nástupu císaře Františka Josefa I. na trůn. Navrhli je britští inženýři Walter Basset a Harry Hitchins; při otevření 21. června 1897 měřilo 64,75 metru a mělo 30 kabin. Požár a bombardování v roce 1944 zničily téměř celé zařízení kromě ocelové konstrukce. Kolo bylo obnoveno a v roce 1947 znovu uvedeno do provozu s 15 kabinami. Dodnes patří k nejvýraznějším symbolům Vídně."
+        },
+        {
+          "id": "fact_003",
+          "title": "Rotunda: monumentální srdce světové výstavy z roku 1873",
+          "text": "Vídeňská světová výstava roku 1873 se konala v Prateru a byla první světovou výstavou v německy mluvícím prostoru. Zúčastnilo se jí 35 zemí a více než 50 000 vystavovatelů. Dominantou areálu byla obrovská Rotunda, kupolovitá stavba využívaná později také pro veletrhy, sportovní akce a slavnosti. Po 64 letech existence ji 17. září 1937 zničil rozsáhlý požár. Z někdejšího symbolu výstavy dnes zůstala především historická paměť místa."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karmelitermarkt: tržní tradice doložená už od roku 1671",
+          "text": "Kořeny Karmelitermarktu sahají do roku 1671, kdy císař Leopold I. povolil na prostranství před karmelitánským kostelem týdenní trh s potravinami a dobytkem. Dnešní tržní plocha vznikla až později: v roce 1910 se trh přestěhoval na místo, kde funguje dodnes. Patří k nejstarším dosud existujícím vídeňským trhům a zachovává sousedský charakter čtvrti. Vedle běžných potravin zde najdeme také farmářské stánky, regionální speciality a mezinárodní kuchyni."
+        },
+        {
+          "id": "fact_005",
+          "title": "Augarten Porzellan: evropská manufakturní tradice od roku 1718",
+          "text": "Vídeňská porcelánová manufaktura vznikla roku 1718 na základě císařského privilegia pro Claudiuse Innocentia du Paquiera a patří k nejstarším v Evropě. Původní provoz však nebyl v Augartenu: do dnešního areálu v Leopoldstadtu se tradice přesunula až roku 1923, kdy zde byla obnovena jako Porzellanmanufaktur Augarten. V historických dílnách se porcelán dodnes odlévá, vypaluje a ručně maluje. Součástí areálu v barokním parku je také Porzellanmuseum, které představuje vývoj vídeňského porcelánu."
+        },
+        {
+          "id": "fact_006",
+          "title": "Flaktürme v Augartenu: válečné věže ukryté v barokním parku",
+          "text": "Dvě mohutné železobetonové věže v Augartenu jsou pozůstatkem vídeňské protivzdušné obrany z druhé světové války. Vznikly v letech 1943–1944 jako dvojice: větší bojová věž nesla protiletadlová děla, zatímco menší velitelská věž zajišťovala pozorování a řízení palby. Válečné věže zároveň nabízely úkryt až pro 30 000 lidí. Po válce zůstaly stát jako výrazná připomínka bombardování a militarizace města; dnes jsou nepřístupné a jejich betonové objemy ostře kontrastují s klidným barokním parkem."
+        },
+        {
+          "id": "fact_007",
+          "title": "Karmeliterviertel: vídeňské centrum židovského života",
+          "text": "Leopoldstadt, zejména okolí Karmelitermarktu, patří k historickým centrům židovského života ve Vídni. Před holokaustem zde žila velká část vídeňské židovské populace a čtvrť získala přezdívku Mazzesinsel – „ostrov macesů“, podle nekvašeného chleba spojovaného s židovskou tradicí. Po vyhnání Židů z Vídně roku 1670 a jejich postupném návratu od roku 1683 se oblast znovu stala významným místem židovské komunity. Dnes její identitu připomínají košer obchody, restaurace, pekárny, školy i náboženské instituce."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Unterer Augartenspitz – geografischer Mittelpunkt Wiens",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Prater: Das ehemalige kaiserliche Jagdgebiet wird 1766 öffentlich",
+          "text": "Der Prater war ursprünglich ein kaiserliches Jagdgebiet. Am 7. April 1766 öffnete Kaiser Joseph II. das Areal für alle Wienerinnen und Wiener als Ort der Erholung und Unterhaltung. Die erste schriftliche Erwähnung des Gebiets ist noch älter: Sie stammt aus dem Jahr 1162 und verwendet das lateinische Wort pratum, also Wiese. Der heutige Grüne Prater ist eine rund 327 Hektar große Grünanlage und steht seit 1978 unter Landschaftsschutz."
+        },
+        {
+          "id": "fact_002",
+          "title": "Das Wiener Riesenrad: technisches Wahrzeichen seit 1897",
+          "text": "Das Wiener Riesenrad wurde 1897 anlässlich des 50. Thronjubiläums von Kaiser Franz Joseph I. errichtet. Entworfen wurde es von den britischen Ingenieuren Walter Basset und Harry Hitchins; bei seiner Eröffnung am 21. Juni 1897 war es 64,75 Meter hoch und hatte 30 Waggons. Feuer und Bomben zerstörten 1944 fast die gesamte Anlage, nur die Stahlkonstruktion blieb erhalten. 1947 wurde das Riesenrad mit 15 Waggons wieder in Betrieb genommen. Bis heute zählt es zu den bekanntesten Wahrzeichen Wiens."
+        },
+        {
+          "id": "fact_003",
+          "title": "Die Rotunde: monumentales Herzstück der Weltausstellung 1873",
+          "text": "Die Wiener Weltausstellung von 1873 fand im Prater statt und war die erste Weltausstellung im deutschsprachigen Raum. 35 Länder und mehr als 50.000 Aussteller nahmen teil. Das Wahrzeichen des Ausstellungsgeländes war die gewaltige Rotunde, ein Kuppelbau, der später auch für Messen, Sportveranstaltungen und Feste genutzt wurde. Nach 64 Jahren wurde das Gebäude am 17. September 1937 durch einen Großbrand zerstört. Vom einstigen Ausstellungssymbol ist heute vor allem die Erinnerung an den Ort geblieben."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karmelitermarkt: eine Markttradition seit 1671",
+          "text": "Die Geschichte des Karmelitermarkts reicht bis 1671 zurück. Damals erlaubte Kaiser Leopold I. einen wöchentlichen Markt für Lebensmittel und Vieh auf dem Platz vor der Karmeliterkirche. Der heutige Marktplatz entstand erst später: 1910 wurde der Markt an seinen jetzigen Standort verlegt. Er zählt zu den ältesten noch bestehenden Märkten Wiens und bewahrt den nachbarschaftlichen Charakter des Viertels. Neben Lebensmitteln gibt es Bauernstände, regionale Spezialitäten und internationale Küche."
+        },
+        {
+          "id": "fact_005",
+          "title": "Augarten-Porzellan: eine europäische Manufakturtradition seit 1718",
+          "text": "Die Wiener Porzellanmanufaktur entstand 1718 aufgrund eines kaiserlichen Privilegs für Claudius Innocentius du Paquier und zählt zu den ältesten Europas. Der ursprüngliche Betrieb befand sich jedoch nicht im Augarten: Erst 1923 wurde die Tradition an den heutigen Standort in der Leopoldstadt verlegt und als Porzellanmanufaktur Augarten neu begründet. In den historischen Werkstätten wird Porzellan bis heute gegossen, gebrannt und von Hand bemalt. Zum Gelände im Barockpark gehört auch ein Porzellanmuseum."
+        },
+        {
+          "id": "fact_006",
+          "title": "Die Flaktürme im Augarten: Kriegsrelikte im Barockpark",
+          "text": "Die beiden mächtigen Stahlbetontürme im Augarten sind Überreste der Wiener Luftverteidigung im Zweiten Weltkrieg. Sie wurden 1943–1944 als Paar errichtet: Der größere Gefechtsturm trug die Flakgeschütze, während der kleinere Leitturm der Beobachtung und Feuerleitung diente. Die Türme boten zugleich bis zu 30.000 Menschen Schutz. Nach dem Krieg blieben sie als markante Erinnerungszeichen an Bombenkrieg und Militarisierung der Stadt stehen. Heute sind sie nicht zugänglich und bilden einen starken Kontrast zum ruhigen Barockpark."
+        },
+        {
+          "id": "fact_007",
+          "title": "Das Karmeliterviertel: ein Zentrum jüdischen Lebens in Wien",
+          "text": "Die Leopoldstadt, insbesondere das Gebiet rund um den Karmelitermarkt, gehört zu den historischen Zentren jüdischen Lebens in Wien. Vor dem Holocaust lebte hier ein großer Teil der jüdischen Bevölkerung der Stadt; das Viertel erhielt den Beinamen Mazzesinsel, nach dem ungesäuerten Brot der jüdischen Tradition. Nach der Vertreibung der Juden aus Wien 1670 und ihrer schrittweisen Rückkehr ab 1683 wurde das Gebiet erneut zu einem wichtigen Zentrum der Gemeinde. Heute erinnern koschere Geschäfte, Restaurants, Bäckereien, Schulen und religiöse Einrichtungen daran."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Lower Augartenspitz – geographical centre of Vienna",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "The Prater: a former imperial hunting ground opened in 1766",
+          "text": "The Prater was originally an imperial hunting ground. On 7 April 1766, Emperor Joseph II opened the area to all residents of Vienna as a place for recreation and leisure. The first written reference to the area is much older: it dates from 1162 and uses the Latin word pratum, meaning meadow. Today, the Green Prater is a vast urban green space of around 327 hectares and has been protected as a landscape area since 1978."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Giant Ferris Wheel: a technical landmark since 1897",
+          "text": "Vienna’s Giant Ferris Wheel was built in 1897 to mark the 50th anniversary of Emperor Franz Joseph I’s accession to the throne. It was designed by British engineers Walter Basset and Harry Hitchins; when it opened on 21 June 1897, it stood 64.75 metres high and had 30 cars. Fire and bombing in 1944 destroyed almost the entire structure, leaving only its steel framework. The wheel was restored and reopened in 1947 with 15 cars. It remains one of Vienna’s best-known symbols."
+        },
+        {
+          "id": "fact_003",
+          "title": "The Rotunda: the monumental centrepiece of the 1873 World’s Fair",
+          "text": "The 1873 Vienna World’s Fair took place in the Prater and was the first world exposition in the German-speaking world. It brought together 35 countries and more than 50,000 exhibitors. Its dominant landmark was the enormous Rotunda, a domed building later used for trade fairs, sporting events and celebrations. After 64 years, the building was destroyed by a major fire on 17 September 1937. Today, the former exhibition icon survives chiefly in the historical memory of the site."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karmelitermarkt: a market tradition dating back to 1671",
+          "text": "The history of Karmelitermarkt goes back to 1671, when Emperor Leopold I granted permission for a weekly food and livestock market on the square in front of the Carmelite church. The present market site came later: in 1910 the market moved to the location where it still operates today. It is one of Vienna’s oldest markets still in existence and retains a strong neighbourhood character. Alongside everyday produce, visitors find farmers’ stalls, regional specialities and international food."
+        },
+        {
+          "id": "fact_005",
+          "title": "Augarten porcelain: a European manufacturing tradition since 1718",
+          "text": "The Vienna porcelain manufactory began in 1718 after an imperial privilege was granted to Claudius Innocentius du Paquier, making it one of Europe’s oldest. The original factory was not in the Augarten, however: the tradition moved to its present Leopoldstadt site in 1923, when the Augarten Porcelain Manufactory was re-established there. Porcelain is still cast, fired and hand-painted in the historic workshops. The Baroque park complex also houses a porcelain museum."
+        },
+        {
+          "id": "fact_006",
+          "title": "The Augarten flak towers: wartime relics in a Baroque park",
+          "text": "The two massive reinforced-concrete towers in the Augarten are remnants of Vienna’s air defence during the Second World War. Built as a pair in 1943–1944, the larger combat tower carried anti-aircraft guns, while the smaller command tower handled observation and fire direction. The towers also provided shelter for up to 30,000 people. They remained after the war as stark reminders of bombing and the militarisation of the city. Today they are not open to the public and contrast sharply with the calm Baroque park."
+        },
+        {
+          "id": "fact_007",
+          "title": "The Karmeliterviertel: a centre of Jewish life in Vienna",
+          "text": "Leopoldstadt, especially the area around Karmelitermarkt, is one of Vienna’s historic centres of Jewish life. Before the Holocaust, a large share of the city’s Jewish population lived here, giving the neighbourhood the nickname Mazzesinsel, referring to matzo, the unleavened bread associated with Jewish tradition. After Jews were expelled from Vienna in 1670 and gradually returned from 1683 onward, the area again became an important community centre. Kosher shops, restaurants, bakeries, schools and religious institutions keep this identity visible today."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Augartenspitz inferior – centro geográfico de Viena",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "El Prater: antiguo coto imperial abierto al público en 1766",
+          "text": "El Prater fue originalmente un coto de caza imperial. El 7 de abril de 1766, el emperador José II abrió el recinto a todos los habitantes de Viena como lugar de descanso y ocio. La primera referencia escrita a la zona es mucho más antigua: data de 1162 y utiliza la palabra latina pratum, que significa prado. Hoy, el Prater Verde es un amplio espacio verde urbano de unos 327 hectáreas y está protegido como paisaje desde 1978."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Noria Gigante: símbolo técnico desde 1897",
+          "text": "La Noria Gigante de Viena se construyó en 1897 para conmemorar el 50.º aniversario de la llegada al trono del emperador Francisco José I. Fue diseñada por los ingenieros británicos Walter Basset y Harry Hitchins; al inaugurarse, el 21 de junio de 1897, medía 64,75 metros y tenía 30 cabinas. Un incendio y los bombardeos de 1944 destruyeron casi toda la estructura, salvo el armazón de acero. La noria se restauró y volvió a funcionar en 1947 con 15 cabinas. Sigue siendo uno de los símbolos más conocidos de Viena."
+        },
+        {
+          "id": "fact_003",
+          "title": "La Rotonda: corazón monumental de la Exposición Universal de 1873",
+          "text": "La Exposición Universal de Viena de 1873 se celebró en el Prater y fue la primera exposición universal del mundo germanohablante. Participaron 35 países y más de 50.000 expositores. El edificio dominante del recinto era la enorme Rotonda, una construcción con cúpula que más tarde se utilizó para ferias, competiciones deportivas y celebraciones. Tras 64 años de existencia, fue destruida por un gran incendio el 17 de septiembre de 1937. Hoy, aquel símbolo de la exposición pervive sobre todo en la memoria histórica del lugar."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karmelitermarkt: una tradición de mercado desde 1671",
+          "text": "La historia de Karmelitermarkt se remonta a 1671, cuando el emperador Leopoldo I autorizó un mercado semanal de alimentos y ganado en la plaza situada ante la iglesia de los Carmelitas. El emplazamiento actual llegó más tarde: en 1910 el mercado se trasladó al lugar donde sigue funcionando hoy. Es uno de los mercados más antiguos de Viena que continúan abiertos y conserva el carácter de barrio. Junto a los productos cotidianos hay puestos de agricultores, especialidades regionales y cocina internacional."
+        },
+        {
+          "id": "fact_005",
+          "title": "Porcelana Augarten: una tradición manufacturera europea desde 1718",
+          "text": "La manufactura vienesa de porcelana nació en 1718 gracias a un privilegio imperial concedido a Claudius Innocentius du Paquier y es una de las más antiguas de Europa. Sin embargo, la fábrica original no estaba en Augarten: la tradición se trasladó a su actual sede de Leopoldstadt en 1923, cuando se restableció allí la Manufactura de Porcelana Augarten. En los talleres históricos todavía se moldea, cuece y pinta la porcelana a mano. El recinto del parque barroco también alberga un museo de porcelana."
+        },
+        {
+          "id": "fact_006",
+          "title": "Las torres antiaéreas de Augarten: vestigios bélicos en un parque barroco",
+          "text": "Las dos enormes torres de hormigón armado de Augarten son restos de la defensa antiaérea de Viena durante la Segunda Guerra Mundial. Se construyeron en pareja entre 1943 y 1944: la torre de combate, de mayor tamaño, llevaba los cañones antiaéreos, mientras que la torre de mando se ocupaba de la observación y la dirección del fuego. También ofrecían refugio a hasta 30.000 personas. Tras la guerra permanecieron como recordatorio de los bombardeos y la militarización de la ciudad. Hoy no están abiertas al público y contrastan con la tranquilidad del parque barroco."
+        },
+        {
+          "id": "fact_007",
+          "title": "Karmeliterviertel: un centro de la vida judía en Viena",
+          "text": "Leopoldstadt, especialmente el entorno de Karmelitermarkt, es uno de los centros históricos de la vida judía en Viena. Antes del Holocausto, una gran parte de la población judía de la ciudad vivía aquí, por lo que el barrio recibió el apodo de Mazzesinsel, en referencia al matzá, el pan ácimo de la tradición judía. Tras la expulsión de los judíos de Viena en 1670 y su regreso gradual desde 1683, la zona volvió a ser un importante centro comunitario. Hoy lo recuerdan las tiendas kosher, restaurantes, panaderías, escuelas e instituciones religiosas."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Augartenspitz inférieur – centre géographique de Vienne",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Le Prater : ancien domaine de chasse impérial ouvert en 1766",
+          "text": "Le Prater était à l’origine un domaine de chasse impérial. Le 7 avril 1766, l’empereur Joseph II ouvrit le site à tous les habitants de Vienne comme espace de détente et de loisirs. La première mention écrite du lieu est bien plus ancienne : elle date de 1162 et emploie le mot latin pratum, qui signifie prairie. Aujourd’hui, le Prater vert est un vaste espace vert urbain d’environ 327 hectares, protégé au titre du paysage depuis 1978."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Grande Roue de Vienne : un symbole technique depuis 1897",
+          "text": "La Grande Roue de Vienne fut construite en 1897 pour célébrer le cinquantième anniversaire de l’accession au trône de l’empereur François-Joseph Ier. Elle fut conçue par les ingénieurs britanniques Walter Basset et Harry Hitchins ; à son ouverture, le 21 juin 1897, elle mesurait 64,75 mètres et comptait 30 nacelles. Un incendie et les bombardements de 1944 détruisirent presque toute la structure, à l’exception de l’ossature métallique. Restaurée, la roue rouvrit en 1947 avec 15 nacelles. Elle demeure l’un des symboles les plus connus de Vienne."
+        },
+        {
+          "id": "fact_003",
+          "title": "La Rotonde : pièce maîtresse monumentale de l’Exposition universelle de 1873",
+          "text": "L’Exposition universelle de Vienne de 1873 se tint dans le Prater et fut la première exposition universelle organisée dans l’espace germanophone. Elle réunit 35 pays et plus de 50 000 exposants. Le bâtiment dominant du site était l’immense Rotonde, une construction à coupole ensuite utilisée pour des foires, des événements sportifs et des festivités. Après 64 ans d’existence, elle fut détruite par un grand incendie le 17 septembre 1937. Aujourd’hui, ce symbole de l’exposition subsiste surtout dans la mémoire historique du lieu."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karmelitermarkt : une tradition de marché depuis 1671",
+          "text": "L’histoire du Karmelitermarkt remonte à 1671, lorsque l’empereur Léopold Ier autorisa un marché hebdomadaire de denrées alimentaires et de bétail sur la place devant l’église des Carmes. L’emplacement actuel est plus récent : en 1910, le marché fut transféré sur le site où il fonctionne toujours. Il compte parmi les plus anciens marchés de Vienne encore en activité et conserve une forte identité de quartier. On y trouve des produits courants, des étals de producteurs, des spécialités régionales et une cuisine internationale."
+        },
+        {
+          "id": "fact_005",
+          "title": "La porcelaine Augarten : une tradition manufacturière européenne depuis 1718",
+          "text": "La manufacture viennoise de porcelaine fut fondée en 1718 grâce à un privilège impérial accordé à Claudius Innocentius du Paquier ; elle compte parmi les plus anciennes d’Europe. La manufacture d’origine ne se trouvait toutefois pas dans l’Augarten : la tradition fut transférée à son emplacement actuel de Leopoldstadt en 1923, lors de la relance de la Porzellanmanufaktur Augarten. Dans les ateliers historiques, la porcelaine est encore moulée, cuite et peinte à la main. Le domaine du parc baroque abrite également un musée de la porcelaine."
+        },
+        {
+          "id": "fact_006",
+          "title": "Les tours antiaériennes de l’Augarten : vestiges de guerre dans un parc baroque",
+          "text": "Les deux imposantes tours en béton armé de l’Augarten sont des vestiges de la défense antiaérienne de Vienne pendant la Seconde Guerre mondiale. Construites par paire en 1943–1944, la plus grande tour de combat portait les canons antiaériens, tandis que la tour de commandement assurait l’observation et la conduite du tir. Les tours offraient aussi un abri à jusqu’à 30 000 personnes. Elles sont restées après la guerre comme témoins des bombardements et de la militarisation de la ville. Aujourd’hui, elles ne sont pas accessibles au public et contrastent avec le calme du parc baroque."
+        },
+        {
+          "id": "fact_007",
+          "title": "Le Karmeliterviertel : un centre de la vie juive à Vienne",
+          "text": "Le quartier de Leopoldstadt, en particulier autour du Karmelitermarkt, compte parmi les centres historiques de la vie juive à Vienne. Avant la Shoah, une grande partie de la population juive de la ville vivait ici, ce qui valut au quartier le surnom de Mazzesinsel, en référence à la matsa, le pain sans levain de la tradition juive. Après l’expulsion des Juifs de Vienne en 1670 et leur retour progressif à partir de 1683, le secteur redevint un centre communautaire important. Les commerces casher, restaurants, boulangeries, écoles et institutions religieuses en témoignent encore aujourd’hui."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Augartenspitz inferiore – centro geografico di Vienna",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Il Prater: antica riserva di caccia imperiale aperta nel 1766",
+          "text": "Il Prater era originariamente una riserva di caccia imperiale. Il 7 aprile 1766 l’imperatore Giuseppe II aprì l’area a tutti gli abitanti di Vienna come luogo di svago e ricreazione. La prima menzione scritta della zona è molto più antica: risale al 1162 e usa la parola latina pratum, cioè prato. Oggi il Prater Verde è un vasto spazio verde urbano di circa 327 ettari, protetto come paesaggio dal 1978."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Grande Ruota di Vienna: simbolo tecnico dal 1897",
+          "text": "La Grande Ruota di Vienna fu costruita nel 1897 per celebrare il cinquantesimo anniversario dell’ascesa al trono dell’imperatore Francesco Giuseppe I. Fu progettata dagli ingegneri britannici Walter Basset e Harry Hitchins; all’inaugurazione del 21 giugno 1897 era alta 64,75 metri e aveva 30 cabine. Un incendio e i bombardamenti del 1944 distrussero quasi tutta la struttura, lasciando intatta soltanto l’ossatura d’acciaio. Restaurata, la ruota tornò in funzione nel 1947 con 15 cabine. Rimane uno dei simboli più noti di Vienna."
+        },
+        {
+          "id": "fact_003",
+          "title": "La Rotonda: il monumentale fulcro dell’Esposizione universale del 1873",
+          "text": "L’Esposizione universale di Vienna del 1873 si svolse nel Prater e fu la prima esposizione universale nell’area germanofona. Vi parteciparono 35 paesi e oltre 50.000 espositori. L’edificio dominante del complesso era l’enorme Rotonda, una struttura con cupola utilizzata in seguito anche per fiere, eventi sportivi e celebrazioni. Dopo 64 anni di esistenza, fu distrutta da un grande incendio il 17 settembre 1937. Oggi di quel simbolo dell’esposizione resta soprattutto la memoria storica del luogo."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karmelitermarkt: una tradizione di mercato che risale al 1671",
+          "text": "La storia del Karmelitermarkt risale al 1671, quando l’imperatore Leopoldo I autorizzò un mercato settimanale di generi alimentari e bestiame nella piazza davanti alla chiesa dei Carmelitani. L’attuale area del mercato è più recente: nel 1910 il mercato fu trasferito nel luogo in cui opera ancora oggi. È uno dei mercati più antichi di Vienna tuttora esistenti e conserva il carattere del quartiere. Accanto ai prodotti quotidiani si trovano bancarelle di produttori, specialità regionali e cucina internazionale."
+        },
+        {
+          "id": "fact_005",
+          "title": "La porcellana Augarten: una tradizione manifatturiera europea dal 1718",
+          "text": "La manifattura viennese di porcellana nacque nel 1718 grazie a un privilegio imperiale concesso a Claudius Innocentius du Paquier ed è tra le più antiche d’Europa. La fabbrica originaria, tuttavia, non si trovava nell’Augarten: la tradizione fu trasferita nell’attuale sede di Leopoldstadt nel 1923, quando venne rilanciata la Porzellanmanufaktur Augarten. Nei laboratori storici la porcellana viene ancora colata, cotta e dipinta a mano. Nel complesso del parco barocco si trova anche un museo della porcellana."
+        },
+        {
+          "id": "fact_006",
+          "title": "Le torri contraeree dell’Augarten: vestigia belliche in un parco barocco",
+          "text": "Le due imponenti torri in cemento armato dell’Augarten sono resti della difesa contraerea di Vienna durante la Seconda guerra mondiale. Furono costruite in coppia nel 1943–1944: la torre da combattimento, più grande, ospitava i cannoni contraerei, mentre la torre di comando serviva per l’osservazione e la direzione del tiro. Le torri offrivano anche rifugio a un massimo di 30.000 persone. Dopo la guerra rimasero come testimonianza dei bombardamenti e della militarizzazione della città. Oggi non sono accessibili al pubblico e contrastano con la quiete del parco barocco."
+        },
+        {
+          "id": "fact_007",
+          "title": "Il Karmeliterviertel: un centro della vita ebraica a Vienna",
+          "text": "Leopoldstadt, soprattutto l’area intorno al Karmelitermarkt, è uno dei centri storici della vita ebraica a Vienna. Prima dell’Olocausto qui viveva una parte consistente della popolazione ebraica della città e il quartiere era soprannominato Mazzesinsel, in riferimento alla matzah, il pane azzimo della tradizione ebraica. Dopo l’espulsione degli ebrei da Vienna nel 1670 e il loro graduale ritorno dal 1683, la zona tornò a essere un importante centro comunitario. Negozi kosher, ristoranti, panetterie, scuole e istituzioni religiose ne mantengono viva l’identità."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Lagere Augartenspitz – geografisch middelpunt van Wenen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "De Prater: voormalig keizerlijk jachtgebied opengesteld in 1766",
+          "text": "De Prater was oorspronkelijk een keizerlijk jachtgebied. Op 7 april 1766 stelde keizer Jozef II het terrein open voor alle inwoners van Wenen als plek voor ontspanning en vrije tijd. De eerste schriftelijke vermelding van het gebied is veel ouder: ze dateert uit 1162 en gebruikt het Latijnse woord pratum, dat weide betekent. Tegenwoordig is de Groene Prater een uitgestrekt stedelijk groengebied van ongeveer 327 hectare, dat sinds 1978 als landschap beschermd is."
+        },
+        {
+          "id": "fact_002",
+          "title": "Het reuzenrad van Wenen: technisch symbool sinds 1897",
+          "text": "Het reuzenrad van Wenen werd in 1897 gebouwd ter gelegenheid van het vijftigjarig jubileum van keizer Frans Jozef I. Het ontwerp was van de Britse ingenieurs Walter Basset en Harry Hitchins; bij de opening op 21 juni 1897 was het 64,75 meter hoog en telde het 30 gondels. Door brand en bombardementen in 1944 werd vrijwel de hele constructie verwoest, behalve het stalen geraamte. Na restauratie ging het rad in 1947 met 15 gondels weer open. Het is nog altijd een van de bekendste symbolen van Wenen."
+        },
+        {
+          "id": "fact_003",
+          "title": "De Rotunde: monumentaal middelpunt van de Wereldtentoonstelling van 1873",
+          "text": "De Weense Wereldtentoonstelling van 1873 vond plaats in de Prater en was de eerste wereldtentoonstelling in het Duitstalige gebied. Er namen 35 landen en meer dan 50.000 exposanten aan deel. Het opvallendste gebouw van het terrein was de enorme Rotunde, een koepelgebouw dat later ook werd gebruikt voor beurzen, sportevenementen en feesten. Na 64 jaar werd het gebouw op 17 september 1937 door een grote brand verwoest. Van dit symbool van de tentoonstelling resteert tegenwoordig vooral de historische herinnering aan de plek."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karmelitermarkt: een marktraditie die teruggaat tot 1671",
+          "text": "De geschiedenis van de Karmelitermarkt gaat terug tot 1671, toen keizer Leopold I toestemming gaf voor een wekelijkse markt voor levensmiddelen en vee op het plein voor de karmelietenkerk. De huidige marktplaats kwam later: in 1910 verhuisde de markt naar de plek waar hij nog steeds gevestigd is. Het is een van de oudste nog bestaande markten van Wenen en heeft zijn buurtkarakter behouden. Naast dagelijkse levensmiddelen zijn er boerenkramen, regionale specialiteiten en internationale gerechten."
+        },
+        {
+          "id": "fact_005",
+          "title": "Augarten-porselein: een Europese manufactuurtraditie sinds 1718",
+          "text": "De Weense porseleinmanufactuur ontstond in 1718 dankzij een keizerlijk privilege voor Claudius Innocentius du Paquier en behoort tot de oudste van Europa. De oorspronkelijke fabriek stond echter niet in de Augarten: de traditie verhuisde pas in 1923 naar de huidige locatie in Leopoldstadt, toen de Porzellanmanufaktur Augarten daar opnieuw werd gevestigd. In de historische werkplaatsen wordt het porselein nog altijd gegoten, gebakken en met de hand beschilderd. Op het terrein van het barokke park bevindt zich ook een porseleinmuseum."
+        },
+        {
+          "id": "fact_006",
+          "title": "De Flaktürme in de Augarten: oorlogssporen in een barok park",
+          "text": "De twee enorme torens van gewapend beton in de Augarten zijn overblijfselen van de Weense luchtverdediging tijdens de Tweede Wereldoorlog. Ze werden in 1943–1944 als paar gebouwd: de grotere gevechtstoren droeg luchtafweergeschut, terwijl de kleinere commandotoren diende voor observatie en vuurleiding. De torens boden bovendien onderdak aan maximaal 30.000 mensen. Na de oorlog bleven ze staan als duidelijke herinnering aan bombardementen en de militarisering van de stad. Tegenwoordig zijn ze niet toegankelijk en vormen ze een scherp contrast met het rustige barokke park."
+        },
+        {
+          "id": "fact_007",
+          "title": "Het Karmeliterviertel: een centrum van het Joodse leven in Wenen",
+          "text": "Leopoldstadt, en vooral de omgeving van de Karmelitermarkt, is een historisch centrum van het Joodse leven in Wenen. Vóór de Holocaust woonde hier een groot deel van de Joodse bevolking van de stad. De wijk kreeg de bijnaam Mazzesinsel, verwijzend naar matses, het ongerezen brood uit de Joodse traditie. Nadat Joden in 1670 uit Wenen waren verdreven en vanaf 1683 geleidelijk terugkeerden, werd het gebied opnieuw een belangrijk gemeenschapscentrum. Koosjere winkels, restaurants, bakkerijen, scholen en religieuze instellingen houden die identiteit vandaag zichtbaar."
+        }
+      ]
+    }
+  }
 }
