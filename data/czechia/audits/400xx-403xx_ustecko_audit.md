@@ -403,3 +403,19 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40321 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40322.
+
+
+## 26. Detailní kontrola překladů — 40322
+
+**Stav:** dokončeno pro celé PSČ 40322; všech 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala kostel sv. Jakuba Většího a nález náhrobku z roku 1378, pravěké a raně středověké vrstvy Hradiště, zemědělskou tradici ředkviček a jahod i historický přívoz a loděnici ve Svádově. Zvláštní pozornost byla věnována číslům, datům, historickým rodům a rozdílu mezi současným produktem „Svádovské jahody“ a dlouhodobou pěstitelskou tradicí. Všechny překlady zachovávají význam českého masteru; v tomto průchodu nebyla nalezena další prokazatelná chyba a nebyl proveden žádný zápis do Supabase.
+
+### Read-back a validace
+
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- Dřívější oprava španělské gramatické shody u fact_003 zůstává správná a byla při kontrole potvrzena.
+- PSČ 40322 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40323.
