@@ -763,3 +763,26 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 **Výsledek PSČ 40004:** zdrojová kontrola uzavřena PASS WITH NOTE; dvě rozdílná datovací vymezení jsou evidována, zatímco chybný rok výkonu teplárny byl opraven v masteru i překladech. Záznam zůstává validated / data_version=1.
 
 **Další PSČ pro věcnou kontrolu zdrojů:** 40007.
+
+
+## 42. Věcná kontrola zdrojů — 40007
+
+**Stav:** 40007 — PASS WITH NOTE. Všech pět faktových řad má přímou oporu v oficiálních nebo odborných zdrojích; dvě drobné rozdílné datace/rozsahy jsou evidovány níže.
+
+### Výsledek po jednotlivých faktových řadách
+
+1. **fact_001 — renesanční zámek Krásné Březno:** oficiální město a NPÚ potvrzují první zmínku Březnice v roce 1057, renesanční zámek před rokem 1600, Rudolfa z Býnova, stavitele Hanse Boga z Pirny, sluneční hodiny z roku 1603, barokní přestavbu Ludvíkem Richardem Cavrianim v roce 1730 a sídlo pracoviště NPÚ od listopadu 2011. Obsahově podloženo.
+2. **fact_002 — kostel sv. Floriána:** vlastní oficiální web kostela potvrzuje vznik v letech 1597–1606, původní luterské určení, zasvěcení Panně Marii, Rudolfa z Býnova, Hanse Boga, saskou renesanci, oltář z roku 1604 se Stromem Jesseho a farní zasvěcení sv. Floriánovi od 1897. NPÚ potvrzuje národní kulturní památku od 2008 a obnovu. Městský obvod Neštěmice uvádí užší stavební etapu 1601–1603; aktuální fakt používá širší období z vlastního webu kostela, rozdíl je evidován jako datovací nuance.
+3. **fact_003 — Zoo Ústí nad Labem a Lumpepark:** oficiální zoo potvrzuje založení soukromé ptačí rezervace Heinrichem Lumpem v roce 1908, původní rozlohu 6 ha, otevření veřejnosti v roce 1914 a poválečný přechod do státní správy. Město uvádí současný areál přibližně 26 ha; historická stránka zoo hovoří o téměř 30 ha, což může odrážet odlišný časový rozsah nebo vymezení areálu. Text ponechává přibližných 26 ha podle městského zdroje. Zřizovací listina a materiály zoo dokládají chov ohrožených druhů a zapojení do mezinárodních záchranných programů. Obsahově podloženo.
+4. **fact_004 — průmyslové Krásné Březno:** oficiální městská historie a městský obvod Neštěmice potvrzují původní název Březnice, zmínky 1186/1188, české jméno od 1876, pivovar Viktora Ruße z roku 1867, cukerní rafinerii z roku 1883 s více než 700 dělníky, zimní přístav s železniční vlečkou, tramvaj od 1899 a sloučení s Ústím v roce 1900. Ústecký deník dokládá značku Zlatopramen a ukončení výroby v areálu v roce 2011. Obsahově podloženo.
+5. **fact_005 — výbuch muničního skladu a masakr 31. 7. 1945:** město potvrzuje výbuch v bývalém cukrovaru, 27 obětí exploze, nejméně 40 obětí následných násilností a neobjasněnou příčinu. Regionální učebnice Muzea města Ústí doplňuje kontext násilí na Benešově mostě a uvádí širší odhad 40–100 obětí; památkový záznam potvrzuje pamětní desku v ulici U Cukrovaru. Obsahově podloženo.
+
+### Správní údaje a zdrojová integrita
+
+- Česká pošta potvrzuje pobočku 40007 na adrese Krčínova 841/9, Ústí nad Labem–Krásné Březno. Metadata city/county/state/district (Ústí nad Labem / Ústí nad Labem / Ústecký kraj / Krásné Březno) jsou správná.
+- Agregovaný read-back: 5/5 faktů v každém jazyce cs/de/en/es/fr/it/nl; 0 českých master textů pod 350 znaků; 0 prázdných překladových polí; 0 chybějících root_sources; 0 duplicitních root URL.
+- Přímé otevření učebnice Muzea města Ústí vracelo 403, ale její indexovaný obsah je dostupný a tvrzení o počtu obětí se shoduje s oficiálním městským zdrojem.
+
+**Výsledek PSČ 40007:** zdrojová kontrola uzavřena PASS WITH NOTE; bez nutnosti obsahové opravy. Záznam zůstává validated / data_version=1.
+
+**Další PSČ pro věcnou kontrolu zdrojů:** 40010.
