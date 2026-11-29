@@ -113,7 +113,15 @@
         "https://presse.wien.gv.at/historische-rk/1976/-/asset_publisher/wlyuW1CMwd9x/content/november-1976"
       ],
       "map_category": "historic_city",
-      "location": null
+      "location": {
+        "name": "Altsimmeringer Pfarrkirche St. Laurenz – historické jádro Simmeringu",
+        "address": "Kobelgasse, 1110 Wien, Austria",
+        "lat": 48.16952,
+        "lon": 16.42251,
+        "type": "historic_settlement",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/W203757607"
+      }
     },
     {
       "id": "fact_006",
@@ -204,6 +212,28 @@
         "type": "historic_monument",
         "accuracy": "historical_approximate",
         "source": "https://www.wien.gv.at/pdf/ma21/kaiserebersdorf-historisch.pdf"
+      }
+    },
+    {
+      "id": "fact_010",
+      "title": "Altsimmeringer Pfarrkirche St. Laurenz: tisícileté duchovní jádro staré vesnice",
+      "text": "Na návrší v historickém jádru Simmeringu stojí kostel sv. Vavřince, jehož počátky podle archeologických výzkumů sahají více než tisíc let do minulosti. Písemně je kostel doložen roku 1267 jako filiální kostel svatoštěpánské farnosti; tehdejší farní obvod zahrnoval vedle Simmeringu také Erdberg, Sankt Marx, Landstraße a Rennweg. Stavba byla těžce poškozena během osmanských obléhání Vídně a její dnešní pozdně barokní podoba vznikla při obnově zahájené 11. července 1746 podle návrhu Matthiase Franze Gerla. Kostel a přilehlý starý hřbitov dodnes označují místo, kolem něhož se rozvíjela někdejší samostatná vesnice Simmering.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "https://www.altsimmering.at/content/geschichte/",
+        "https://www.altsimmering.at/content/geschichte/stlaurenz/0/articles/2012/08/29/a1/",
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-11-2024.pdf"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Altsimmeringer Pfarrkirche St. Laurenz",
+        "address": "Kobelgasse, 1110 Wien, Austria",
+        "lat": 48.16952,
+        "lon": 16.42251,
+        "type": "historic_church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W203757607"
       }
     }
   ],
@@ -427,6 +457,26 @@
       "title": "Wikimedia Commons – Friedhof der Namenlosen, object location",
       "url": "https://commons.wikimedia.org/wiki/File:Friedhof_der_Namenlosen.jpg",
       "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Altsimmeringer Pfarrkirche coordinates",
+      "url": "https://mapcarta.com/W203757607",
+      "type": "other"
+    },
+    {
+      "title": "Pfarre Altsimmering – Geschichte der Pfarre",
+      "url": "https://www.altsimmering.at/content/geschichte/",
+      "type": "primary"
+    },
+    {
+      "title": "Pfarre Altsimmering – Pfarrkirche St. Laurenz",
+      "url": "https://www.altsimmering.at/content/geschichte/stlaurenz/0/articles/2012/08/29/a1/",
+      "type": "primary"
+    },
+    {
+      "title": "Stadt Wien – Bezirke in Zahlen 11, 2024",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-11-2024.pdf",
+      "type": "official"
     }
   ],
   "translations": {
@@ -477,6 +527,11 @@
           "id": "fact_009",
           "title": "Simmeringer Haide: místo prvního motorového letu v Rakousku",
           "text": "Simmeringer Haide byla na počátku 20. století jedním z nejdůležitějších míst rodícího se rakouského letectví. Dne 23. října 1909 zde francouzský průkopník Louis Blériot, který o několik měsíců dříve jako první přeletěl letadlem kanál La Manche, předvedl motorový let před mimořádně početným publikem. Podle dobových a pozdějších vídeňských pramenů přihlíželo přibližně 300 000 lidí; přítomen byl také císař František Josef I. Šlo o první úspěšný motorový let v Rakousku. Simmeringer Haide sloužila jako rané vídeňské letištní a letecké pole jen krátce: kolem roku 1911 získalo přednost vhodnější místo v Aspernu. Událost dodnes připomínají názvy ulic Blériotgasse a Etrichstraße."
+        },
+        {
+          "id": "fact_010",
+          "title": "Altsimmeringer Pfarrkirche St. Laurenz: tisícileté duchovní jádro staré vesnice",
+          "text": "Na návrší v historickém jádru Simmeringu stojí kostel sv. Vavřince, jehož počátky podle archeologických výzkumů sahají více než tisíc let do minulosti. Písemně je kostel doložen roku 1267 jako filiální kostel svatoštěpánské farnosti; tehdejší farní obvod zahrnoval vedle Simmeringu také Erdberg, Sankt Marx, Landstraße a Rennweg. Stavba byla těžce poškozena během osmanských obléhání Vídně a její dnešní pozdně barokní podoba vznikla při obnově zahájené 11. července 1746 podle návrhu Matthiase Franze Gerla. Kostel a přilehlý starý hřbitov dodnes označují místo, kolem něhož se rozvíjela někdejší samostatná vesnice Simmering."
         }
       ]
     },
@@ -527,6 +582,11 @@
           "id": "fact_009",
           "title": "Simmeringer Haide: Schauplatz des ersten Motorflugs in Österreich",
           "text": "Die Simmeringer Haide war zu Beginn des 20. Jahrhunderts einer der wichtigsten Schauplätze der entstehenden österreichischen Luftfahrt. Am 23. Oktober 1909 führte der französische Flugpionier Louis Blériot hier einen Motorflug vor einem außergewöhnlich großen Publikum vor; wenige Monate zuvor hatte er als erster Mensch den Ärmelkanal mit einem Flugzeug überquert. Wiener Quellen nennen rund 300.000 Zuschauerinnen und Zuschauer, darunter Kaiser Franz Joseph I. Es handelte sich um den ersten erfolgreichen Motorflug in Österreich. Als frühes Wiener Flugfeld wurde die Simmeringer Haide nur kurze Zeit genutzt: Um 1911 erhielt der günstigere Standort Aspern den Vorzug. Bis heute erinnern die Straßennamen Blériotgasse und Etrichstraße an dieses Ereignis."
+        },
+        {
+          "id": "fact_010",
+          "title": "Altsimmeringer Pfarrkirche St. Laurenz: tausendjähriger geistlicher Mittelpunkt des alten Dorfes",
+          "text": "Auf einer Anhöhe im historischen Ortskern von Simmering steht die Kirche St. Laurenz, deren Ursprünge archäologischen Untersuchungen zufolge mehr als tausend Jahre zurückreichen. Urkundlich ist sie 1267 als Filialkirche der Pfarre St. Stephan belegt; der damalige Pfarrsprengel umfasste neben Simmering auch Erdberg, Sankt Marx, Landstraße und Rennweg. Während der osmanischen Belagerungen Wiens wurde die Kirche schwer beschädigt. Ihr heutiges spätbarockes Erscheinungsbild entstand beim Wiederaufbau, der am 11. Juli 1746 nach Plänen von Matthias Franz Gerl begann. Die Kirche und der angrenzende alte Friedhof markieren bis heute den Ort, um den sich das einst eigenständige Dorf Simmering entwickelte."
         }
       ]
     },
@@ -577,6 +637,11 @@
           "id": "fact_009",
           "title": "Simmeringer Haide: the site of Austria’s first powered flight",
           "text": "At the beginning of the 20th century, Simmeringer Haide was one of the key sites in the emergence of Austrian aviation. On 23 October 1909, French aviation pioneer Louis Blériot demonstrated a powered flight here before an exceptionally large crowd; only a few months earlier, he had become the first person to fly across the English Channel. Viennese sources report around 300,000 spectators, including Emperor Franz Joseph I. It was the first successful powered flight in Austria. Simmeringer Haide served as an early Viennese airfield only briefly: around 1911, the more suitable site at Aspern was preferred. The street names Blériotgasse and Etrichstraße still commemorate the event."
+        },
+        {
+          "id": "fact_010",
+          "title": "Altsimmering Parish Church of St Lawrence: the thousand-year-old spiritual heart of the village",
+          "text": "On a rise in Simmering’s historic centre stands St Lawrence’s Church, whose origins archaeological research suggests go back more than a thousand years. It is documented in writing in 1267 as a subsidiary church of St Stephen’s parish; at the time, the parish district also included Erdberg, Sankt Marx, Landstraße and Rennweg. The church was badly damaged during the Ottoman sieges of Vienna. Its present late-Baroque appearance dates from the rebuilding begun on 11 July 1746 to designs by Matthias Franz Gerl. Together with the adjoining old cemetery, the church still marks the centre around which the once-independent village of Simmering developed."
         }
       ]
     },
@@ -627,6 +692,11 @@
           "id": "fact_009",
           "title": "Simmeringer Haide: escenario del primer vuelo a motor de Austria",
           "text": "A comienzos del siglo XX, Simmeringer Haide fue uno de los lugares clave en el nacimiento de la aviación austríaca. El 23 de octubre de 1909, el pionero francés Louis Blériot realizó aquí una demostración de vuelo a motor ante una multitud excepcional; pocos meses antes se había convertido en la primera persona en cruzar el canal de la Mancha en avión. Las fuentes vienesas hablan de unos 300.000 espectadores, entre ellos el emperador Francisco José I. Fue el primer vuelo a motor realizado con éxito en Austria. Simmeringer Haide se utilizó como campo de aviación de Viena durante poco tiempo: hacia 1911 se prefirió el emplazamiento más adecuado de Aspern. Los nombres de las calles Blériotgasse y Etrichstraße siguen recordando aquel acontecimiento."
+        },
+        {
+          "id": "fact_010",
+          "title": "Iglesia parroquial de San Lorenzo de Altsimmering: núcleo espiritual milenario del antiguo pueblo",
+          "text": "En una elevación del centro histórico de Simmering se encuentra la iglesia de San Lorenzo, cuyos orígenes, según las investigaciones arqueológicas, se remontan a más de mil años. Está documentada por escrito en 1267 como iglesia filial de la parroquia de San Esteban; entonces el distrito parroquial incluía también Erdberg, Sankt Marx, Landstraße y Rennweg. El templo sufrió graves daños durante los asedios otomanos de Viena. Su aspecto barroco tardío actual procede de la reconstrucción iniciada el 11 de julio de 1746 según los planos de Matthias Franz Gerl. La iglesia y el antiguo cementerio contiguo siguen señalando el núcleo en torno al cual se desarrolló el antiguo pueblo independiente de Simmering."
         }
       ]
     },
@@ -677,6 +747,11 @@
           "id": "fact_009",
           "title": "Simmeringer Haide : le lieu du premier vol motorisé en Autriche",
           "text": "Au début du XXe siècle, Simmeringer Haide fut l’un des principaux lieux de naissance de l’aviation autrichienne. Le 23 octobre 1909, le pionnier français Louis Blériot y effectua une démonstration de vol motorisé devant une foule exceptionnelle ; quelques mois auparavant, il était devenu le premier homme à traverser la Manche en avion. Les sources viennoises évoquent environ 300 000 spectateurs, parmi lesquels l’empereur François-Joseph Ier. Il s’agissait du premier vol motorisé réussi en Autriche. Simmeringer Haide ne servit que brièvement de terrain d’aviation viennois : vers 1911, le site plus adapté d’Aspern fut préféré. Les rues Blériotgasse et Etrichstraße rappellent encore cet événement."
+        },
+        {
+          "id": "fact_010",
+          "title": "Église paroissiale Saint-Laurent d’Altsimmering : le cœur spirituel millénaire de l’ancien village",
+          "text": "Sur une hauteur du centre historique de Simmering se trouve l’église Saint-Laurent, dont les origines remontent à plus de mille ans selon les recherches archéologiques. Elle est attestée par écrit en 1267 comme église filiale de la paroisse Saint-Étienne ; le territoire paroissial comprenait alors aussi Erdberg, Sankt Marx, Landstraße et Rennweg. L’édifice fut gravement endommagé lors des sièges ottomans de Vienne. Son aspect baroque tardif actuel date de la reconstruction commencée le 11 juillet 1746 d’après les plans de Matthias Franz Gerl. L’église et l’ancien cimetière voisin marquent encore le centre autour duquel s’est développé l’ancien village indépendant de Simmering."
         }
       ]
     },
@@ -727,6 +802,11 @@
           "id": "fact_009",
           "title": "Simmeringer Haide: il luogo del primo volo a motore in Austria",
           "text": "All’inizio del XX secolo, Simmeringer Haide fu uno dei luoghi più importanti per la nascita dell’aviazione austriaca. Il 23 ottobre 1909 il pioniere francese Louis Blériot vi effettuò una dimostrazione di volo a motore davanti a un pubblico eccezionalmente numeroso; pochi mesi prima era diventato il primo uomo ad attraversare la Manica in aeroplano. Le fonti viennesi parlano di circa 300.000 spettatori, tra cui l’imperatore Francesco Giuseppe I. Fu il primo volo a motore riuscito in Austria. Simmeringer Haide fu utilizzata come campo d’aviazione viennese solo per breve tempo: intorno al 1911 si preferì la sede più adatta di Aspern. I nomi delle vie Blériotgasse ed Etrichstraße ricordano ancora l’evento."
+        },
+        {
+          "id": "fact_010",
+          "title": "Chiesa parrocchiale di San Lorenzo ad Altsimmering: il cuore spirituale millenario dell’antico villaggio",
+          "text": "Su un’altura nel centro storico di Simmering sorge la chiesa di San Lorenzo, le cui origini, secondo le ricerche archeologiche, risalgono a più di mille anni fa. È documentata per iscritto nel 1267 come chiesa filiale della parrocchia di Santo Stefano; all’epoca il territorio parrocchiale comprendeva anche Erdberg, Sankt Marx, Landstraße e Rennweg. L’edificio subì gravi danni durante gli assedi ottomani di Vienna. L’attuale aspetto tardobarocco deriva dalla ricostruzione iniziata l’11 luglio 1746 su progetto di Matthias Franz Gerl. La chiesa e l’antico cimitero adiacente segnano ancora il nucleo attorno al quale si sviluppò l’antico villaggio autonomo di Simmering."
         }
       ]
     },
@@ -777,6 +857,11 @@
           "id": "fact_009",
           "title": "Simmeringer Haide: de plek van de eerste gemotoriseerde vlucht in Oostenrijk",
           "text": "Aan het begin van de 20e eeuw was Simmeringer Haide een van de belangrijkste plaatsen in de opkomst van de Oostenrijkse luchtvaart. Op 23 oktober 1909 gaf de Franse luchtvaartpionier Louis Blériot hier een demonstratievlucht voor een uitzonderlijk groot publiek; enkele maanden eerder was hij als eerste mens met een vliegtuig het Kanaal overgestoken. Weense bronnen spreken van ongeveer 300.000 toeschouwers, onder wie keizer Frans Jozef I. Het was de eerste geslaagde gemotoriseerde vlucht in Oostenrijk. Simmeringer Haide werd slechts korte tijd als vroeg Weens vliegveld gebruikt: rond 1911 kreeg de geschiktere locatie Aspern de voorkeur. De straatnamen Blériotgasse en Etrichstraße herinneren nog altijd aan deze gebeurtenis."
+        },
+        {
+          "id": "fact_010",
+          "title": "Altsimmeringer parochiekerk St. Laurenz: het duizendjarige geestelijke hart van het oude dorp",
+          "text": "Op een verhoging in het historische centrum van Simmering staat de Sint-Laurentiuskerk, waarvan de oorsprong volgens archeologisch onderzoek meer dan duizend jaar teruggaat. De kerk wordt in 1267 schriftelijk vermeld als filiaalkerk van de parochie van de Stephansdom; het toenmalige parochiegebied omvatte naast Simmering ook Erdberg, Sankt Marx, Landstraße en Rennweg. Tijdens de Ottomaanse belegeringen van Wenen raakte het gebouw zwaar beschadigd. Het huidige laatbarokke uiterlijk dateert van de herbouw die op 11 juli 1746 volgens plannen van Matthias Franz Gerl begon. De kerk en de aangrenzende oude begraafplaats markeren nog altijd de kern waaromheen het voormalige zelfstandige dorp Simmering zich ontwikkelde."
         }
       ]
     }
