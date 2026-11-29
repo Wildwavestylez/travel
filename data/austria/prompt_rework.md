@@ -8,6 +8,14 @@ This is the complete, approved Austrian research and rework instruction. It defi
 
 **Data lifecycle and file layout:** `sequence.json` is the canonical inventory and work order. Every sequence item has exactly one file at `data/austria/records/{postcode}.json`, using the same flat directory structure as Slovakia. Initially each file is a valid minimal placeholder containing only `postcode` and `status: "placeholder"` (optional `data_version` may be omitted or null). Rework replaces the placeholder with the complete schema-valid record and sets `status` to `validated` only after the full record is finished and validated. A separate final audit follows; passed records are prepared as V5, approved and then marked `published` on GitHub. Only published GitHub records are copied to Neon. Placeholder records are not content-audit or publication candidates. GitHub is the authoritative working and publication source; Neon is the published copy. These lifecycle gates govern record status; they do not make the specification, schema or standard provisional.
 
+## Production sequence is already populated
+
+The canonical `data/austria/sequence.json` is an existing, populated production inventory, not a preparation task or empty scaffold. Its current approved structure contains **2,234 unique four-digit geographic PLZ strings**, from `1010` through `9992`, with `mode: "production"` and `count: 2234`.
+
+Use this committed sequence directly to confirm PLZ membership and processing order. Do not create, regenerate, repopulate or reset it during ordinary rework. Sequence changes are a separate inventory-maintenance operation requiring source verification and explicit approval.
+
+A record-level `status: "placeholder"` refers only to that individual record file. It does not mean the sequence is unprepared, incomplete or awaiting population. Never infer sequence readiness from the lifecycle status of an individual record.
+
 ## Required inputs
 
 Before processing any Austrian PLZ:
