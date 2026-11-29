@@ -367,3 +367,18 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40313 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40317.
+
+
+## 24. Detailní kontrola překladů — 40317
+
+**Stav:** dokončeno pro celé PSČ 40317; všech 5 faktů zkontrolováno proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala kostel Narození Panny Marie a jeho stavební chronologii, záchranu Chabařovic před plánovanou těžbou, parametry rekultivace jezera Milada, správné rozlišení památníků a bojiště bitev 29.–30. 8. 1813 a archeologické nálezy v Roudníkách včetně bronzových esovitých záušnic. Všech šest překladů zachovává rozlišení srpnových bojů u Chlumce a Přestanova; nezaměňuje je se samostatným zářijovým střetnutím u Varvažova (40338). V tomto průchodu nebyla nalezena prokazatelná překladová chyba a nebyl proveden žádný zápis do Supabase.
+
+### Read-back a validace
+
+- 5/5 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40317 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40321.
