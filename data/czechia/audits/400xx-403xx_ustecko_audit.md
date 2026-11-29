@@ -828,3 +828,24 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 **Výsledek PSČ 40011:** zdrojová kontrola uzavřena PASS bez obsahových oprav. Záznam zůstává validated / data_version=1.
 
 **Další PSČ pro věcnou kontrolu zdrojů:** 40301.
+
+
+## 45. Věcná kontrola zdrojů — 40301
+
+**Stav:** 40301 — PASS. Všechny čtyři faktové řady mají oporu v oficiálních nebo odborných zdrojích; nebyla nutná věcná oprava.
+
+### Výsledek po jednotlivých faktových řadách
+
+1. **fact_001 — nádražní budova Dolní Zálezly:** NPÚ – Památkový katalog potvrzuje nádražní budovu z roku 1850, památkovou ochranu od 1958 a nejisté autorství. Památkový katalog připouští Antona Jünglinga nebo jeho asistenta Antonína Brandnera a výslovně nepodporuje časté připisování Aloisi Negrellimu či Bedřichu Schnirchovi. Atlas drah a obec potvrzují původní názvy Zalesl/Salesel/Zálezly, současný název od 1949 a vazbu na hlavní trať Praha–Drážďany. Obsahově podloženo.
+2. **fact_002 — Mlynářův kámen:** obecní Program rozvoje Dolních Zálezel potvrzuje vyhlídku nad obcí a její využití jako lezecké stěny; Obcí.cz, Drobné památky a Turistika doplňují čedičový skalní výchoz, kovový kříž s deskou padlým 1914–1918, výhled na labský meandr a zelenou turistickou trasu. Označení „Hláska“ a pravěké signalizační využití je v textu správně uvedeno jako místní tradice, nikoli doložená archeologická skutečnost. Do fact_002 a root_sources byl doplněn přímý obecní PDF zdroj.
+3. **fact_003 — kaple sv. Anny a zvonička „vidlák“:** obec potvrzuje tradiční dataci kaple rokem 1780 a místní označení zvoničky; obecní text výslovně upozorňuje, že přímý doklad letopočtu se nepodařilo dohledat. Městský přehled církevních památek a obecní stránka dokládají sochu sv. Anny Samotřetí kolem roku 1500, její restaurování a převoz do muzejních sbírek v roce 1967 i opravy kaple v letech 1992 a 1996. Formulace v masteru správně rozlišuje tradiční dataci od doloženého letopočtu.
+4. **fact_004 — dějiny Dolních Zálezel:** obecní program a oficiální stránky potvrzují polohu nad levým břehem Labe, archeologické osídlení, zmínku v zakládací listině litoměřické kapituly z roku 1057, pěší poštu Praha–Drážďany z roku 1633, označení „České Merano“, německý název letoviska „Sommerfrische Salesel an der Elbe“ a změny sídla při stavbě železnice 1847–1850. Z fact_004 byl odstraněn obecný městský odkaz na církevní památky, který nepodporoval dějiny obce.
+
+### Správní údaje a zdrojová integrita
+
+- Česká pošta potvrzuje provozovnu Balíkovny 40301 na adrese Rudé armády 128, Dolní Zálezly; okres Ústí nad Labem a Ústecký kraj. Řídící poštou je Ústí nad Labem 1 (40001). Metadata city/county/state/district (Dolní Zálezly / Ústí nad Labem / Ústecký kraj / null) jsou správná.
+- Root sources byly deduplikovány a doplněny o obecní Program rozvoje Dolních Zálezel. Read-back potvrdil 4/4 faktů v každém jazyce cs/de/en/es/fr/it/nl; 0 českých master textů pod 350 znaků; 0 prázdných překladových polí; 0 chybějících root_sources; 0 duplicitních root URL.
+
+**Výsledek PSČ 40301:** zdrojová kontrola uzavřena PASS bez věcných oprav. Záznam zůstává validated / data_version=1.
+
+**Další PSČ pro věcnou kontrolu zdrojů:** 40302.
