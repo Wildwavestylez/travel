@@ -133,3 +133,23 @@ Ověřena aktuální `sequence.json` z main:
 ## 11. Auditní stav k checkpointu
 
 **IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář, sequence/groups, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Nové/opravené významné fakty a 12 poloh byly uloženy a cíleně ověřeny. Zbývá sémantická a stylistická kontrola všech stávajících cizojazyčných textů a úplná kontrola věcné opory existujících zdrojů; 6 null poloh je ponecháno pouze tam, kde není doložitelný jednoznačný bod nebo jde o liniový/plošný příběh. Záznamy zůstávají ve stavu `validated`, `data_version=1`; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
+
+## 12. Dokončení všech původních null poloh podle geografické hierarchie
+
+Po opětovném přečtení závazného doplnění v `prompt_rework.md` (sekce „Závazné doplnění: geografické umístění faktů na mapě“) a auditního pravidla G byly vyřešeny všech zbývajících 6 položek. Použity jsou konkrétní objekty nebo veřejné orientační body; orientační bod není vydáván za skutečné místo historické události.
+
+- **40335 / fact_003 — Solná stezka a celnice:** Obecní úřad Libouchec, Libouchec 211, 50.7577144, 14.0398544; `building`, `exact`. Pin označuje doložený veřejný orientační bod v obci, nikoli přesnou historickou polohu celnice. Zdroje: oficiální obecní adresa a adresní souřadnice.
+- **40335 / fact_005 — Kozí dráha:** železniční stanice Libouchec, 50.757, 14.048; `railway_station`, `approximate`. Souřadnice jsou zaokrouhlené, proto je přesnost výslovně přibližná. Poloha podpořena záznamem stanice a oficiální fotogalerií obce; trasu dokládá provozovatel KŽC.
+- **40336 / fact_005 — Schönstein:** turistické informační centrum Tisá naproti kostelu sv. Anny, 50.7856511, 14.0286372; `building`, `area_representative`. Jde o veřejný orientační bod pro historickou lokalitu, nikoli tvrzení o přesném místě tvrze. Ověřena poloha infocentra a historická souvislost Schönsteinu s Tisou; zdroje se liší v přesné lokalizaci původní tvrze, proto je zachována reprezentativní přesnost.
+- **40338 / fact_002 — elektroporcelánka:** komín bývalé porcelánky Leonhard Pohl ve Varvažově, 50.722548, 13.962295; `factory`, `exact`. KODA identifikuje bývalý tovární areál a uvádí GPS komína uvnitř něj.
+- **40339 / fact_001 — bitva u Chlumce 1126:** vrch Horka, 50.7013889, 13.9419444; `hill`, `historical_approximate`. Muzeum výslovně uvádí, že přesné místo střetu není známo a Horka je tradičně považována za místo shromáždění českého vojska. Pin je pouze historicky přibližný orientační bod.
+- **40340 / fact_001 — pobyt Fridricha Velikého v Božtěšicích:** historické centrum Božtěšic, 50.691637, 14.022555; `historic_settlement`, `area_representative`. Městský zdroj potvrzuje historickou událost; souřadnice představují polohu sídla, nikoli identifikovaný dům či dvůr, v němž král přespal.
+
+Po zápisu proběhl cílený read-back všech 6 faktů:
+- všech 6 položek má neprázdné `location`;
+- všechny použité `location.type` a `accuracy` jsou povolené podle `schema.json`;
+- každá poloha má vlastní zdroj uvedený také v root `sources`;
+- všechny odkazy v `facts[].sources` jsou vyřešené;
+- původních 6 null poloh: **0 zbývá**.
+
+Tím je geografická výjimka G uzavřena. Neprováděla se žádná změna již neprázdných poloh.
