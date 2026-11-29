@@ -21,8 +21,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2"
+        "https://unin.sk/obec/historia-obce/",
+        "https://maps.vandro.cz/misto/hradisko-zamcisko-nad-obcou-unin/"
       ],
       "location": {
         "name": "Hradisko Zámčisko, Unín",
@@ -41,8 +41,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s3"
+        "https://unin.sk/obec/historia-obce/",
+        "https://zmo-zahorie.sk/unin/"
       ],
       "location": null,
       "map_category": "historic_city"
@@ -54,8 +54,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s4",
-        "s5"
+        "https://unin.sk/obec/farnost/",
+        "https://www.pamiatkynaslovensku.sk/unin-kostol-sv-martina-biskupa"
       ],
       "location": {
         "name": "Kostel sv. Martina, Unín",
@@ -74,8 +74,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s4",
-        "s6"
+        "https://unin.sk/obec/farnost/",
+        "https://poi.oma.sk/w152454099"
       ],
       "location": {
         "name": "Kostel sv. Barbory, Unín",
@@ -94,9 +94,9 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s1",
-        "s7",
-        "s8"
+        "https://unin.sk/obec/historia-obce/",
+        "https://unin.sk/wp-content/uploads/2023/03/Pamatna-kniha-obce-Unina-vedena-od-roku-1934-1.pdf",
+        "https://www.krasneslovensko.eu/trnavsky-kraj/rozhladna-lipky-kamenna-veza-na-zahori"
       ],
       "location": {
         "name": "Rozhľadňa Lipky, Zámčisko",
@@ -115,8 +115,8 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s1",
-        "s3"
+        "https://unin.sk/obec/historia-obce/",
+        "https://zmo-zahorie.sk/unin/"
       ],
       "location": null,
       "map_category": "local_culture"
@@ -139,55 +139,46 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Unín – História obce",
       "url": "https://unin.sk/obec/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Vandro – Hradisko Zámčisko nad obcou Unín",
       "url": "https://maps.vandro.cz/misto/hradisko-zamcisko-nad-obcou-unin/",
       "type": "specialist"
     },
     {
-      "id": "s3",
       "title": "ZMO Záhorie – Unín",
       "url": "https://zmo-zahorie.sk/unin/",
       "type": "regional"
     },
     {
-      "id": "s4",
       "title": "Farnosť Unín – Dejiny farnosti",
       "url": "https://unin.sk/obec/farnost/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Pamiatky na Slovensku – Kostol sv. Martina, Unín",
       "url": "https://www.pamiatkynaslovensku.sk/unin-kostol-sv-martina-biskupa",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Oma – Kaplnka sv. Barbory, Unín",
       "url": "https://poi.oma.sk/w152454099",
       "type": "other"
     },
     {
-      "id": "s7",
       "title": "Pamätná kniha obce Unína – výňatok",
       "url": "https://unin.sk/wp-content/uploads/2023/03/Pamatna-kniha-obce-Unina-vedena-od-roku-1934-1.pdf",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Krásne Slovensko – Rozhľadňa Lipky",
       "url": "https://www.krasneslovensko.eu/trnavsky-kraj/rozhladna-lipky-kamenna-veza-na-zahori",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Ministerstvo vnútra SR – Register adries",
       "url": "https://pes.minv.sk/wps/wcm/connect/sk/site/main/zivotne-situacie/Register%2Badries/",
       "type": "official"
