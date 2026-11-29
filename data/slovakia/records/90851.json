@@ -22,8 +22,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2"
+        "https://www.holic.sk/mesto/historia-mesta/",
+        "https://www.zahorskemuzeum.sk/en/tabaciaren-v-holici/"
       ],
       "location": null,
       "map_category": "historic_city"
@@ -35,8 +35,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s3",
-        "s4"
+        "https://www.holic.sk/turisticke-centrum/holicsky-zamok/",
+        "https://www.gob.sk/Static/Blog_att/2092/860344de225fc208dcddde06e4db84e1.pdf"
       ],
       "location": {
         "name": "Holíčsky zámok",
@@ -55,8 +55,8 @@
       "category": "culture_and_industry",
       "priority": "A",
       "sources": [
-        "s5",
-        "s6"
+        "https://www.pamiatkynaslovensku.sk/holic-budova-manufaktury-na-majoliku",
+        "https://www.pamiatky.sk/fileadmin/documents/news/rocenkaPamVyskum/2010/Rocenka_pam_vyskum_2010_53-92.pdf"
       ],
       "location": {
         "name": "Budova manufaktúry na majoliku, Holíč",
@@ -75,8 +75,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s7",
-        "s8"
+        "https://www.holic.sk/turisticke-centrum/turisticke-miesta-v-meste/kostol-sv-martina-s-klastorom/",
+        "https://www.kulturnecesty.sk/sacravelo-posvatne-miesta/farsky-kostol-sv-martina/"
       ],
       "location": {
         "name": "Kostel sv. Martina s kláštorom, Holíč",
@@ -95,9 +95,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s9",
-        "s10",
-        "s11"
+        "https://www.holic.sk/turisticke-centrum/turisticke-miesta-v-meste/loretanska-kaplnka/",
+        "https://vvvw.apsida.sk/c/11562/holic-loretanska-kaplnka",
+        "https://www.holic.sk/turisticke-centrum/turisticke-miesta-v-meste/kostol-bozskeho-srdca-jezisovho/"
       ],
       "location": {
         "name": "Loretánska kaplnka, Holíč",
@@ -116,8 +116,8 @@
       "category": "culture_and_industry",
       "priority": "A",
       "sources": [
-        "s12",
-        "s13"
+        "https://www.holic.sk/turisticke-centrum/turisticke-miesta-v-meste/veterny-mlyn/",
+        "https://www.pamiatkynaslovensku.sk/holic-veterny-mlyn"
       ],
       "location": {
         "name": "Veterný mlyn, Holíč",
@@ -136,10 +136,10 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s14",
-        "s15",
-        "s16",
-        "s17"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_034bfa7b-c48a-4284-95c0-c1116654b93a",
+        "https://trnovec.eu/obec/historia-obce/",
+        "https://trnovec.eu/obec/obec-v-kocke/",
+        "https://zmo-zahorie.sk/trnovec/"
       ],
       "location": {
         "name": "Kostol Ružencovej Panny Márie, Trnovec",
@@ -169,109 +169,91 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Mesto Holíč – História mesta",
       "url": "https://www.holic.sk/mesto/historia-mesta/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Záhorské múzeum – Tabačiareň a cisárske panstvo v Holíči",
       "url": "https://www.zahorskemuzeum.sk/en/tabaciaren-v-holici/",
       "type": "museum"
     },
     {
-      "id": "s3",
       "title": "Mesto Holíč – Holíčsky zámok",
       "url": "https://www.holic.sk/turisticke-centrum/holicsky-zamok/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "GOB – Holíčsky zámok, GPS a pamiatková ochrana",
       "url": "https://www.gob.sk/Static/Blog_att/2092/860344de225fc208dcddde06e4db84e1.pdf",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Pamiatky na Slovensku – Budova manufaktúry na majoliku",
       "url": "https://www.pamiatkynaslovensku.sk/holic-budova-manufaktury-na-majoliku",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Pamiatkový úrad SR – Výskum manufaktúry na majoliku",
       "url": "https://www.pamiatky.sk/fileadmin/documents/news/rocenkaPamVyskum/2010/Rocenka_pam_vyskum_2010_53-92.pdf",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Mesto Holíč – Kostol sv. Martina s kláštorom",
       "url": "https://www.holic.sk/turisticke-centrum/turisticke-miesta-v-meste/kostol-sv-martina-s-klastorom/",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Kultúrne cesty – Farský kostol sv. Martina",
       "url": "https://www.kulturnecesty.sk/sacravelo-posvatne-miesta/farsky-kostol-sv-martina/",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Mesto Holíč – Loretánska kaplnka",
       "url": "https://www.holic.sk/turisticke-centrum/turisticke-miesta-v-meste/loretanska-kaplnka/",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Apsida – Holíč, Loretánska kaplnka",
       "url": "https://vvvw.apsida.sk/c/11562/holic-loretanska-kaplnka",
       "type": "specialist"
     },
     {
-      "id": "s11",
       "title": "Mesto Holíč – Kostol Božského srdca Ježišovho",
       "url": "https://www.holic.sk/turisticke-centrum/turisticke-miesta-v-meste/kostol-bozskeho-srdca-jezisovho/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Mesto Holíč – Veterný mlyn",
       "url": "https://www.holic.sk/turisticke-centrum/turisticke-miesta-v-meste/veterny-mlyn/",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Pamiatky na Slovensku – Veterný mlyn Holíč",
       "url": "https://www.pamiatkynaslovensku.sk/holic-veterny-mlyn",
       "type": "specialist"
     },
     {
-      "id": "s14",
       "title": "Ústredný portál verejnej správy – Trnovec",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_034bfa7b-c48a-4284-95c0-c1116654b93a",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "Obec Trnovec – História obce",
       "url": "https://trnovec.eu/obec/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Obec Trnovec – Obec v kocke",
       "url": "https://trnovec.eu/obec/obec-v-kocke/",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "ZMO Záhorie – Trnovec",
       "url": "https://zmo-zahorie.sk/trnovec/",
       "type": "regional"
     },
     {
-      "id": "s18",
       "title": "DoKostola.sk – Kostol Ružencovej Panny Márie, Trnovec",
       "url": "https://www.dokostola.sk/kostol/410189-ruzencovej-panny-marie",
       "type": "other"
