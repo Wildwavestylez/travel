@@ -18,8 +18,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s2",
-        "s3"
+        "https://www.nove-mesto.sk/historia1/",
+        "https://www.muzeumtn.sk/hlavna-stranka/aktuality/oslavy-prvej-pisomnej-zmienky-o-novom-meste-nad-vahom-zahajili-vystavu-vyznamnych-archivalii-mesta.html?page_id=8389"
       ],
       "location": null,
       "map_category": "historic_city"
@@ -31,8 +31,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s2",
-        "s4"
+        "https://www.nove-mesto.sk/historia1/",
+        "https://www.nove-mesto.sk/resources/File/phsr_2016_2023_nove_mesto_nad_vahom.pdf"
       ],
       "location": {
         "name": "Mnešice – orientační poloha bývalé cihelny",
@@ -52,9 +52,9 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s5",
-        "s6",
-        "s7"
+        "https://www.pamiatkynaslovensku.sk/nove-mesto-nad-vahom-kostol-narodenia-panny-marie",
+        "https://region.nmnv.sk/kostoly.html",
+        "https://www.nove-mesto.sk/resources/File/koncepcia-rozvoja-cestovneho-ruchu-mesta-nmnv-a-jeho-blizkeho-okolia-do-roku-2030.pdf"
       ],
       "location": {
         "name": "Kostol Narodenia Panny Márie",
@@ -74,7 +74,7 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s8"
+        "https://www.muzeumtn.sk/hlavna-stranka/expozicie/podjavorinske-muzeum.html?page_id=305"
       ],
       "location": {
         "name": "Podjavorinské múzeum – Gilániho dom",
@@ -94,9 +94,9 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s9",
-        "s10",
-        "s14"
+        "https://www.gymnm.sk/skola/historia-skoly/zidovska-realka-predchodkyna-gymnazia",
+        "https://admin-storage.munipolis.com/nove-mesto/bulletin/cee315f3-e847-40e8-b8c8-f1c0951820e7.pdf",
+        "https://nove-mesto-nad-vahom.oma.sk/u/j-weisseho"
       ],
       "location": {
         "name": "Historická ulice J. Weisseho – orientační bod",
@@ -116,8 +116,8 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s11",
-        "s12"
+        "https://ecavnm.sk/o-nas/historia-2/",
+        "https://www.pamiatkynaslovensku.sk/nove-mesto-nad-vahom-evanjelicky-kostol"
       ],
       "location": {
         "name": "Evanjelický kostol",
@@ -137,8 +137,8 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s2",
-        "s13"
+        "https://www.nove-mesto.sk/historia1/",
+        "https://www.nmnv.sk/omeste_cestruch-zelenavoda.html"
       ],
       "location": {
         "name": "Zelená voda – rekreační vodní plocha",
@@ -154,85 +154,71 @@
   ],
   "sources": [
     {
-      "id": "s1",
       "title": "Slovenská pošta – Zoznam pôšt s rozšíreným predajom",
       "url": "https://www.posta.sk/subory/37746/zoznam-post-s-rozsirenym-predajom.pdf",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Mesto Nové Mesto nad Váhom – História mesta",
       "url": "https://www.nove-mesto.sk/historia1/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Trenčianske múzeum – Oslavy prvej písomnej zmienky o Novom Meste nad Váhom",
       "url": "https://www.muzeumtn.sk/hlavna-stranka/aktuality/oslavy-prvej-pisomnej-zmienky-o-novom-meste-nad-vahom-zahajili-vystavu-vyznamnych-archivalii-mesta.html?page_id=8389",
       "type": "museum"
     },
     {
-      "id": "s4",
       "title": "Mesto Nové Mesto nad Váhom – Program hospodárskeho a sociálneho rozvoja",
       "url": "https://www.nove-mesto.sk/resources/File/phsr_2016_2023_nove_mesto_nad_vahom.pdf",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Pamiatky na Slovensku – Kostol Narodenia Panny Márie",
       "url": "https://www.pamiatkynaslovensku.sk/nove-mesto-nad-vahom-kostol-narodenia-panny-marie",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Región Nové Mesto nad Váhom – Kostoly",
       "url": "https://region.nmnv.sk/kostoly.html",
       "type": "regional"
     },
     {
-      "id": "s7",
       "title": "Mesto Nové Mesto nad Váhom – Koncepcia rozvoja cestovného ruchu",
       "url": "https://www.nove-mesto.sk/resources/File/koncepcia-rozvoja-cestovneho-ruchu-mesta-nmnv-a-jeho-blizkeho-okolia-do-roku-2030.pdf",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Trenčianske múzeum – Podjavorinské múzeum",
       "url": "https://www.muzeumtn.sk/hlavna-stranka/expozicie/podjavorinske-muzeum.html?page_id=305",
       "type": "museum"
     },
     {
-      "id": "s9",
       "title": "Gymnázium M. R. Štefánika – Židovská reálka",
       "url": "https://www.gymnm.sk/skola/historia-skoly/zidovska-realka-predchodkyna-gymnazia",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Mesto Nové Mesto nad Váhom – mestský spravodaj, história školstva",
       "url": "https://admin-storage.munipolis.com/nove-mesto/bulletin/cee315f3-e847-40e8-b8c8-f1c0951820e7.pdf",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Cirkevný zbor ECAV Nové Mesto nad Váhom – História",
       "url": "https://ecavnm.sk/o-nas/historia-2/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Pamiatky na Slovensku – Evanjelický kostol",
       "url": "https://www.pamiatkynaslovensku.sk/nove-mesto-nad-vahom-evanjelicky-kostol",
       "type": "specialist"
     },
     {
-      "id": "s13",
       "title": "Mesto Nové Mesto nad Váhom – Zelená voda",
       "url": "https://www.nmnv.sk/omeste_cestruch-zelenavoda.html",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "OMA – J. Weisseho, Nové Mesto nad Váhom (orientační poloha historické ulice)",
       "url": "https://nove-mesto-nad-vahom.oma.sk/u/j-weisseho",
       "type": "other"
