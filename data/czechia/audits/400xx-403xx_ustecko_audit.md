@@ -580,3 +580,29 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40337 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40338.
+
+
+## 35. Detailní kontrola překladů — 40338
+
+**Stav:** dokončeno pro celé PSČ 40338; všech 7 faktů zkontrolováno proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala důlní historii Telnice, elektroporcelánku a její výrobní parametry, novogotický kostel sv. Josefa, empírovou poštovní stanici a kompletní trasu poštovního spojení, rozměry a optické parametry zaniklé hvězdárny v Liboňově, demografii a dopravní vývoj Varvažova a samostatné zářijové střetnutí roku 1813.
+
+### Provedené opravy
+
+- **fact_001 / EN, ES, FR, IT, NL:** doplněna poloha loveckého zámečku Ledebour u cesty směrem k Nakléřovu; německá verze údaj již obsahovala.
+- **fact_003 / DE, EN, ES, FR, IT, NL:** petice byla nepřesně připsána 52 vlastníkům/majitelům domů. Český master uvádí pouze 52 podpisů; všechny verze byly opraveny na „petici s 52 podpisy“ bez domýšlení sociálního statusu signatářů.
+- **fact_004 / DE, EN, ES, FR, IT, NL:** doplněno, že poštovní stanice byla postavena v empírovém stylu.
+- **fact_004 / EN, ES, FR, IT, NL:** doplněna celá trasa Praha–Lovosice–Ústí–Varvažov–Petrovice–Drážďany–Lipsko; německá verze ji již uváděla.
+- **fact_005 / DE, EN, ES, FR, IT, NL:** doplněny rozměry hvězdárny 9 × 5 m a zpřesněno, že 16 cm byl průměr objektivu dalekohledu, nikoli průměr celého přístroje. Všechny verze zachovávají také 300násobné zvětšení.
+- Dřívější doplnění demografických údajů a těžby ve Varvažově (fact_006) i samostatného střetu u Varvažova 16.–17. 9. 1813 (fact_007) zůstávají zachována a byla potvrzena.
+
+### Read-back a validace
+
+- Opraveno 28 překladových polí: 5 + 6 + 6 + 5 + 6 v uvedených faktových řadách.
+- Cílený read-back potvrdil všech 28 doplnění a upřesnění.
+- 7/7 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40338 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40339.
