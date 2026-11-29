@@ -1,4 +1,587 @@
 {
   "postcode": "91901",
-  "status": "placeholder"
+  "city": "Suchá nad Parnou",
+  "district": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "district_type": null,
+  "representative_place": "Centrum Suché nad Parnou – okolí farního kostela sv. Martina",
+  "representative_point": {
+    "lat": 48.411860894,
+    "lon": 17.485454679
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Středověká obec, vinohrady a dávné osídlení",
+      "text": "Suchá nad Parnou leží v Trnavské pahorkatině v údolí potoků Parná a Podháj. Archeologické nálezy dokládají osídlení už v neolitu, včetně nálezů volutové kultury, a také římsko-barbarské sídliště. Nejstarší zachovaná písemná zmínka pochází z roku 1251: listina zachycuje prodej pozemků vdovy Alžběty, které předtím získala věnem. Ve 13. století patřila obec převážně k panství Červený Kameň. Od 14. století jsou doloženy vinohrady trnavských měšťanů a listina z roku 1413 výslovně potvrzuje jejich vinice v lokalitě Ružová hora. V urbáři z roku 1543 se objevuje německé jméno Dürenbach. Místní dějiny tak spojují pravěké osídlení, středověké majetkové vztahy i dlouhou vinařskou tradici Malých Karpat.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.suchanadparnou.sk/obec/historia/",
+        "https://suchanadparnou.fara.sk/farnost/historia/"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Historické centrum Suché nad Parnou – okolí farního kostela",
+        "address": null,
+        "lat": 48.41186,
+        "lon": 17.48545,
+        "type": "historic_village",
+        "accuracy": "area_representative",
+        "source": "https://vvvw.apsida.sk/c/1819/sucha-nad-parnou"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Kostel sv. Martina: gotická věž v barokním chrámu",
+      "text": "Farní kostel sv. Martina z Tours stojí v centru Suché nad Parnou a jeho podoba uchovává stopu staršího středověkého chrámu. Původní kostel je doložen už v urbáři z roku 1543; kolem něj býval hřbitov a v 16. století se opravoval. Na přelomu 17. a 18. století vznikla nová stavba: presbytář v letech 1699–1701 a loď dokončená roku 1708. Z původního kostela byla zachována západní věž, kterou roku 1735 zvýšili osmibokou nástavbou a završili barokní střechou. Interiér doplňuje barokní hlavní oltář z roku 1713 a klasicistní kazatelna z roku 1841. Kostel je chráněnou národní kulturní památkou a dodnes slouží farnosti; jeho dějiny zároveň odrážejí dlouhou kontinuitu místního církevního života.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://suchanadparnou.fara.sk/farnost/historia/",
+        "https://vvvw.apsida.sk/c/1819/sucha-nad-parnou",
+        "https://suchanadparnou.fara.sk/farnost/o-farnosti/"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kostel sv. Martina z Tours",
+        "address": null,
+        "lat": 48.411860894,
+        "lon": 17.485454679,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://vvvw.apsida.sk/c/1819/sucha-nad-parnou"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "František Hečko a literární krajina Červeného vína",
+      "text": "V Suché nad Parnou se 10. června 1905 narodil spisovatel František Hečko, jedna z výrazných osobností slovenské prózy 20. století. Vyrůstal v rodině drobného rolníka a vinohradníka; rodinné prostředí a krajina západoslovenských vinohradů později zásadně ovlivnily jeho literární tvorbu. Jeho román Červené víno vyšel roku 1948 a prostřednictvím osudů několika generací rodiny Habdžovců zachycuje proměny venkovského života, práce, vztahů i společenských poměrů od počátku 20. století do třicátých let. Dílo čerpá z rodinné kroniky Hečkova otce i z autorových vlastních vzpomínek a zápisků; děj je zasazen do autorova rodného malokarpatského kraje. Suchá nad Parnou tak není jen údajem v životopise, ale jedním z klíčů k pochopení regionálního zázemí románu.",
+      "category": "people",
+      "priority": "A",
+      "sources": [
+        "https://www.litcentrum.sk/author/92994/section/wrote-about-author",
+        "https://studovnaliteratury.sav.sk/cervene-vino/",
+        "https://www.kniznicatrnava.sk/sk/regionalne-osobnosti"
+      ],
+      "map_category": "personality",
+      "location": {
+        "name": "Suchá nad Parnou – rodiště Františka Hečka, orientační bod v obci",
+        "address": null,
+        "lat": 48.41122,
+        "lon": 17.48625,
+        "type": "historic_village",
+        "accuracy": "area_representative",
+        "source": "https://www.kniznicatrnava.sk/sk/regionalne-osobnosti"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Vodní nádrž Suchá a dubovo-habrový Suchovský háj",
+      "text": "Na západním okraji Suché nad Parnou vznikla na Podhájském potoce umělá vodní nádrž Suchá, původně určená především pro zemědělství a zachycování povodňových průtoků. Při zatopené ploše přibližně 40 hektarů zadržuje asi 1,406 milionu m³ vody; využívá se také k extenzivnímu chovu ryb, sportovnímu rybolovu a rekreaci. V místních rozvojových dokumentech je popisována jako významné regionální biocentrum a rekreační zázemí s výhledem na Malé Karpaty. Nedaleko leží Suchovský háj, jeden z výraznějších lesních komplexů Trnavské pahorkatiny: má přibližně 105,5 hektaru a převažuje v něm dubovo-habrový porost s dubem letním, dubem cerovým, hrabem a dalšími listnáči. K nádrži a háji vede nenáročná naučná trasa otevřená v roce 2005.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "https://www.suchanadparnou.sk/modules/file_storage/download.php?file=22a43386%7C781",
+        "https://poi.oma.sk/n9551693203"
+      ],
+      "map_category": "nature",
+      "location": {
+        "name": "Vodní nádrž Suchá nad Parnou – orientační bod na hrázi",
+        "address": null,
+        "lat": 48.410867,
+        "lon": 17.4739856,
+        "type": "dam",
+        "accuracy": "exact",
+        "source": "https://poi.oma.sk/n9551693203"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Dlhá: opevněně působící kostel sv. Markéty",
+      "text": "V obci Dlhá, která patří do poštovního území 919 01, stojí na návrší nad obcí kostel sv. Markéty Antiochijské. Jeho počátky sahají ke starší stavbě doložené roku 1390; dnešní kostel vznikl koncem 15. století a nese charakteristické rysy pozdně gotické až renesanční sakrální architektury obranného charakteru. V 17. století prošel přestavbou: interiér získal křížovou a valenou klenbu s lunetami a ke kostelu přibyla mohutná hranolová věž s jehlancovou střechou. Areál obklopoval hřbitov, z něhož se zachovala část kamenné ohradní zdi, branka a několik starých náhrobků. Kostel je zapsán v Ústředním seznamu památkového fondu SR. Dnes se využívá jen příležitostně, mimo jiné při svátku sv. Markéty a pohřebních mších.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.dlha.sk/obec-2/pamiatky/",
+        "https://login.apsida.sk/c/1831/dlha"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kostel sv. Markéty Antiochijské",
+        "address": null,
+        "lat": 48.409468,
+        "lon": 17.428778,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://login.apsida.sk/c/1831/dlha"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Zvončín: klasicistní kostel sv. Anny z roku 1794",
+      "text": "Dominantou Zvončína je kostel sv. Anny, jehož vznik souvisí s místní zvonicí doloženou od roku 1716. Samostatný kostel s věží byl postaven v klasicistním stylu roku 1794 především zásluhou hraběnky Marie Gabriely Pálfiové, rozené Colloredo, která poskytla část materiálu i finanční zajištění. Kostel byl slavnostně požehnán 8. července 1794. V roce 1875 prošel přestavbou a hlavní oltář získal dnešní podobu se sochami Panny Marie a sv. Anny s Ježíškem; z původního oltáře se zachovaly barokní sochy sv. Barbory a sv. Jana Nepomuckého. Ve věži jsou dva historické zvony: menší z roku 1802 a větší z roku 1928, ulitý bratry Fischerovými z darů obyvatel obce. Kostel je dokladem pozdně osvícenské sakrální výstavby na venkově a místní identity Zvončína.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "https://suchanadparnou.fara.sk/farnost/historia/",
+        "https://suchanadparnou.fara.sk/farnost/o-farnosti/",
+        "https://poi.oma.sk/w60989129"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kostel sv. Anny ve Zvončíně",
+        "address": "Zvončínska 119, 919 01 Zvončín, Slovensko",
+        "lat": 48.40097833609312,
+        "lon": 17.5015559677757,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://poi.oma.sk/w60989129"
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Košolná: barokní kostel a novodobý chrám",
+      "text": "Košolná patřila po staletí k farnosti v Suché nad Parnou, vlastní kostel však získala až roku 1732. Barokní kostel Povýšení svatého Kříže vznikl z darů věřících; největším dobrodincem byl rolník Andrej Štrbík, který věnoval také pole. Jeho jméno, rok výstavby 1732 a obnova z roku 1803 připomíná latinský nápis nad oltářem. Kostel byl v letech 1878–1883 přestavěn a v letech 1993–1994 obnoven. Protože starší stavba nabízela jen asi padesát míst k sezení, vznikl v obci také nový chrám: jeho základní kámen požehnal Jan Pavel II. při návštěvě Slovenska 22. dubna 1990, stavba začala roku 2004 a kostel požehnali v listopadu 2007. Navrhl jej architekt Gabriel Zajíček; půdorys připomínající poloelipsu má evokovat Noemovu archu.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "https://suchanadparnou.fara.sk/farnost/historia/",
+        "https://www.kosolna.eu.sk/download/PHRSR_kosolna_final.pdf",
+        "https://poi.oma.sk/n14214582115"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kostel Povýšení svatého Kříže v Košolné – starý kostel",
+        "address": "Košolná 140, 919 01 Košolná, Slovensko",
+        "lat": 48.4241698,
+        "lon": 17.465603,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://poi.oma.sk/n14214582115"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Slovenská pošta – oficiální vyhledávání PSČ; existenci a geografický charakter kódu dále podpírají adresy obecních úřadů v Suché nad Parnou, Dlhé a Košolné a adresní údaje Zvončína. Rozsah čtyř obcí a lokality Ružová dolina byl porovnán s nezávislými seznamy PSČ.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Oficiální vyhledávání PSČ Slovenské pošty",
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": null,
+    "postcode_override_reason": null,
+    "geographic_authority": "ŠÚ SR a oficiální územní registry pro okres a kraj; obecní a farní zdroje pro územní kontext; OSM/OMA a odborné mapové zdroje pro polohu konkrétních míst."
+  },
+  "sources": [
+    {
+      "title": "Slovenská pošta – vyhledávání PSČ",
+      "url": "https://www.posta.sk/psc",
+      "type": "official"
+    },
+    {
+      "title": "Obec Suchá nad Parnou – Historie",
+      "url": "https://www.suchanadparnou.sk/obec/historia/",
+      "type": "official"
+    },
+    {
+      "title": "Farnost Suchá nad Parnou – Historie farnosti a kostelů",
+      "url": "https://suchanadparnou.fara.sk/farnost/historia/",
+      "type": "official"
+    },
+    {
+      "title": "Farnost Suchá nad Parnou – O farnosti a kostely",
+      "url": "https://suchanadparnou.fara.sk/farnost/o-farnosti/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Suchá nad Parnou – Program hospodářského a sociálního rozvoje 2016–2023",
+      "url": "https://www.suchanadparnou.sk/modules/file_storage/download.php?file=22a43386%7C781",
+      "type": "official"
+    },
+    {
+      "title": "Obec Dlhá – Památky",
+      "url": "https://www.dlha.sk/obec-2/pamiatky/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Dlhá – Kontakt",
+      "url": "https://www.dlha.sk/kontakt/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Košolná – Program hospodářského a sociálního rozvoje",
+      "url": "https://www.kosolna.eu.sk/download/PHRSR_kosolna_final.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Obec Košolná – Webové sídlo a adresa obecního úřadu",
+      "url": "https://www.kosolna.sk/webove_sidlo/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Smolenice – Obec v číslech (kontrola administrativního zařazení regionu)",
+      "url": "https://www.smolenice.com/21254/obec-v-cislach",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Renesanční zámek v Suché nad Parnou",
+      "url": "https://www.pamiatkynaslovensku.sk/sucha-nad-parnou-kastiel",
+      "type": "specialist"
+    },
+    {
+      "title": "Apsida – Kostel sv. Martina v Suché nad Parnou",
+      "url": "https://vvvw.apsida.sk/c/1819/sucha-nad-parnou",
+      "type": "specialist"
+    },
+    {
+      "title": "Apsida – Kostel sv. Markéty Antiochijské v Dlhé",
+      "url": "https://login.apsida.sk/c/1831/dlha",
+      "type": "specialist"
+    },
+    {
+      "title": "Slovenské literární centrum – František Hečko",
+      "url": "https://www.litcentrum.sk/author/92994/section/wrote-about-author",
+      "type": "official"
+    },
+    {
+      "title": "Digitální studovna slovenské literatury SAV – Červené víno",
+      "url": "https://studovnaliteratury.sav.sk/cervene-vino/",
+      "type": "university"
+    },
+    {
+      "title": "Knihovna Juraje Fándlyho v Trnavě – Regionální osobnosti: František Hečko",
+      "url": "https://www.kniznicatrnava.sk/sk/regionalne-osobnosti",
+      "type": "official"
+    },
+    {
+      "title": "OMA / OpenStreetMap – vodní nádrž Suchá nad Parnou",
+      "url": "https://poi.oma.sk/n9551693203",
+      "type": "specialist"
+    },
+    {
+      "title": "OMA / OpenStreetMap – Kostel Povýšení svatého Kříže v Košolné",
+      "url": "https://poi.oma.sk/n14214582115",
+      "type": "specialist"
+    },
+    {
+      "title": "OMA / OpenStreetMap – Kostel sv. Anny ve Zvončíně",
+      "url": "https://poi.oma.sk/w60989129",
+      "type": "specialist"
+    },
+    {
+      "title": "OMA / OpenStreetMap – Ružová dolina",
+      "url": "https://sucha-nad-parnou.oma.sk/u/ruzova-dolina",
+      "type": "specialist"
+    },
+    {
+      "title": "OMA / OpenStreetMap – kaple sv. Antonína Paduánského v Dlhé",
+      "url": "https://poi.oma.sk/w166696713",
+      "type": "specialist"
+    },
+    {
+      "title": "Apsida – poloha kostela sv. Markéty v Dlhé",
+      "url": "https://login.apsida.sk/c/1831/dlha",
+      "type": "specialist"
+    },
+    {
+      "title": "Parcelforce – seznam PSČ Slovenska (kontrola přiřazených obcí)",
+      "url": "https://www.parcelforce.com/sites/default/files/SK%20Postcodes%20Jul19%20v1%20260719.pdf",
+      "type": "other"
+    },
+    {
+      "title": "OMA – přehled PSČ 919 01",
+      "url": "https://91901.oma.sk/",
+      "type": "specialist"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Centrum Suché nad Parnou a okolní obce poštovního území",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Středověká obec, vinohrady a dávné osídlení",
+          "text": "Suchá nad Parnou leží v Trnavské pahorkatině v údolí potoků Parná a Podháj. Archeologické nálezy dokládají osídlení už v neolitu, včetně nálezů volutové kultury, a také římsko-barbarské sídliště. Nejstarší zachovaná písemná zmínka pochází z roku 1251: listina zachycuje prodej pozemků vdovy Alžběty, které předtím získala věnem. Ve 13. století patřila obec převážně k panství Červený Kameň. Od 14. století jsou doloženy vinohrady trnavských měšťanů a listina z roku 1413 výslovně potvrzuje jejich vinice v lokalitě Ružová hora. V urbáři z roku 1543 se objevuje německé jméno Dürenbach. Místní dějiny tak spojují pravěké osídlení, středověké majetkové vztahy i dlouhou vinařskou tradici Malých Karpat."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kostel sv. Martina: gotická věž v barokním chrámu",
+          "text": "Farní kostel sv. Martina z Tours stojí v centru Suché nad Parnou a jeho podoba uchovává stopu staršího středověkého chrámu. Původní kostel je doložen už v urbáři z roku 1543; kolem něj býval hřbitov a v 16. století se opravoval. Na přelomu 17. a 18. století vznikla nová stavba: presbytář v letech 1699–1701 a loď dokončená roku 1708. Z původního kostela byla zachována západní věž, kterou roku 1735 zvýšili osmibokou nástavbou a završili barokní střechou. Interiér doplňuje barokní hlavní oltář z roku 1713 a klasicistní kazatelna z roku 1841. Kostel je chráněnou národní kulturní památkou a dodnes slouží farnosti; jeho dějiny zároveň odrážejí dlouhou kontinuitu místního církevního života."
+        },
+        {
+          "id": "fact_003",
+          "title": "František Hečko a literární krajina Červeného vína",
+          "text": "V Suché nad Parnou se 10. června 1905 narodil spisovatel František Hečko, jedna z výrazných osobností slovenské prózy 20. století. Vyrůstal v rodině drobného rolníka a vinohradníka; rodinné prostředí a krajina západoslovenských vinohradů později zásadně ovlivnily jeho literární tvorbu. Jeho román Červené víno vyšel roku 1948 a prostřednictvím osudů několika generací rodiny Habdžovců zachycuje proměny venkovského života, práce, vztahů i společenských poměrů od počátku 20. století do třicátých let. Dílo čerpá z rodinné kroniky Hečkova otce i z autorových vlastních vzpomínek a zápisků; děj je zasazen do autorova rodného malokarpatského kraje. Suchá nad Parnou tak není jen údajem v životopise, ale jedním z klíčů k pochopení regionálního zázemí románu."
+        },
+        {
+          "id": "fact_004",
+          "title": "Vodní nádrž Suchá a dubovo-habrový Suchovský háj",
+          "text": "Na západním okraji Suché nad Parnou vznikla na Podhájském potoce umělá vodní nádrž Suchá, původně určená především pro zemědělství a zachycování povodňových průtoků. Při zatopené ploše přibližně 40 hektarů zadržuje asi 1,406 milionu m³ vody; využívá se také k extenzivnímu chovu ryb, sportovnímu rybolovu a rekreaci. V místních rozvojových dokumentech je popisována jako významné regionální biocentrum a rekreační zázemí s výhledem na Malé Karpaty. Nedaleko leží Suchovský háj, jeden z výraznějších lesních komplexů Trnavské pahorkatiny: má přibližně 105,5 hektaru a převažuje v něm dubovo-habrový porost s dubem letním, dubem cerovým, hrabem a dalšími listnáči. K nádrži a háji vede nenáročná naučná trasa otevřená v roce 2005."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dlhá: opevněně působící kostel sv. Markéty",
+          "text": "V obci Dlhá, která patří do poštovního území 919 01, stojí na návrší nad obcí kostel sv. Markéty Antiochijské. Jeho počátky sahají ke starší stavbě doložené roku 1390; dnešní kostel vznikl koncem 15. století a nese charakteristické rysy pozdně gotické až renesanční sakrální architektury obranného charakteru. V 17. století prošel přestavbou: interiér získal křížovou a valenou klenbu s lunetami a ke kostelu přibyla mohutná hranolová věž s jehlancovou střechou. Areál obklopoval hřbitov, z něhož se zachovala část kamenné ohradní zdi, branka a několik starých náhrobků. Kostel je zapsán v Ústředním seznamu památkového fondu SR. Dnes se využívá jen příležitostně, mimo jiné při svátku sv. Markéty a pohřebních mších."
+        },
+        {
+          "id": "fact_006",
+          "title": "Zvončín: klasicistní kostel sv. Anny z roku 1794",
+          "text": "Dominantou Zvončína je kostel sv. Anny, jehož vznik souvisí s místní zvonicí doloženou od roku 1716. Samostatný kostel s věží byl postaven v klasicistním stylu roku 1794 především zásluhou hraběnky Marie Gabriely Pálfiové, rozené Colloredo, která poskytla část materiálu i finanční zajištění. Kostel byl slavnostně požehnán 8. července 1794. V roce 1875 prošel přestavbou a hlavní oltář získal dnešní podobu se sochami Panny Marie a sv. Anny s Ježíškem; z původního oltáře se zachovaly barokní sochy sv. Barbory a sv. Jana Nepomuckého. Ve věži jsou dva historické zvony: menší z roku 1802 a větší z roku 1928, ulitý bratry Fischerovými z darů obyvatel obce. Kostel je dokladem pozdně osvícenské sakrální výstavby na venkově a místní identity Zvončína."
+        },
+        {
+          "id": "fact_007",
+          "title": "Košolná: barokní kostel a novodobý chrám",
+          "text": "Košolná patřila po staletí k farnosti v Suché nad Parnou, vlastní kostel však získala až roku 1732. Barokní kostel Povýšení svatého Kříže vznikl z darů věřících; největším dobrodincem byl rolník Andrej Štrbík, který věnoval také pole. Jeho jméno, rok výstavby 1732 a obnova z roku 1803 připomíná latinský nápis nad oltářem. Kostel byl v letech 1878–1883 přestavěn a v letech 1993–1994 obnoven. Protože starší stavba nabízela jen asi padesát míst k sezení, vznikl v obci také nový chrám: jeho základní kámen požehnal Jan Pavel II. při návštěvě Slovenska 22. dubna 1990, stavba začala roku 2004 a kostel požehnali v listopadu 2007. Navrhl jej architekt Gabriel Zajíček; půdorys připomínající poloelipsu má evokovat Noemovu archu."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Ortszentrum von Suchá nad Parnou und die umliegenden Orte des Postgebiets",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Mittelalterlicher Ort, Weinberge und frühe Besiedlung",
+          "text": "Suchá nad Parnou liegt im Hügelland von Trnava im Tal der Bäche Parná und Podháj. Archäologische Funde belegen eine Besiedlung bereits in der Jungsteinzeit, darunter Funde der Linearbandkeramikkultur sowie eine römerzeitlich-barbarische Siedlung. Die älteste erhaltene schriftliche Erwähnung stammt aus dem Jahr 1251: Eine Urkunde dokumentiert den Verkauf von Grundstücken durch die Witwe Alžbeta, die sie zuvor als Mitgift erhalten hatte. Im 13. Jahrhundert gehörte der Ort überwiegend zur Herrschaft Červený Kameň. Seit dem 14. Jahrhundert sind Weinberge der Bürger von Trnava belegt; eine Urkunde von 1413 bestätigt ausdrücklich ihre Reben in der Flur Ružová hora. Im Urbar von 1543 erscheint der deutsche Ortsname Dürenbach. Die Ortsgeschichte verbindet somit vorgeschichtliche Besiedlung, mittelalterliche Besitzverhältnisse und eine lange Weinbautradition der Kleinen Karpaten."
+        },
+        {
+          "id": "fact_002",
+          "title": "St.-Martins-Kirche: ein gotischer Turm in einem Barockbau",
+          "text": "Die Pfarrkirche St. Martin von Tours steht im Zentrum von Suchá nad Parnou und bewahrt Spuren eines älteren mittelalterlichen Gotteshauses. Die ursprüngliche Kirche ist bereits im Urbar von 1543 belegt; sie war von einem Friedhof umgeben und wurde im 16. Jahrhundert renoviert. Um die Wende vom 17. zum 18. Jahrhundert entstand ein Neubau: Der Chor wurde 1699–1701 errichtet, das Langhaus 1708 vollendet. Vom älteren Bau blieb der westliche Turm erhalten, der 1735 um ein achteckiges Obergeschoss erhöht und mit einem barocken Dach versehen wurde. Im Inneren befinden sich ein barocker Hochaltar von 1713 und eine klassizistische Kanzel von 1841. Die Kirche ist ein geschütztes nationales Kulturdenkmal und dient weiterhin der Pfarrgemeinde; ihre Baugeschichte spiegelt zugleich die lange Kontinuität des örtlichen religiösen Lebens wider."
+        },
+        {
+          "id": "fact_003",
+          "title": "František Hečko und die literarische Landschaft von „Červené víno“",
+          "text": "In Suchá nad Parnou wurde am 10. Juni 1905 der Schriftsteller František Hečko geboren, eine bedeutende Persönlichkeit der slowakischen Prosa des 20. Jahrhunderts. Er wuchs in der Familie eines Kleinbauern und Weinbauern auf; das familiäre Umfeld und die Landschaft der westslowakischen Weinberge prägten später sein literarisches Werk entscheidend. Sein Roman Červené víno erschien 1948. Anhand des Schicksals mehrerer Generationen der Familie Habdža schildert er den Wandel des Landlebens, der Arbeit, der Beziehungen und der gesellschaftlichen Verhältnisse vom Beginn des 20. Jahrhunderts bis in die 1930er Jahre. Das Werk stützt sich auf die Familienchronik von Hečkos Vater sowie auf die eigenen Erinnerungen und Aufzeichnungen des Autors; die Handlung ist in seiner heimatlichen Kleinkarpatenregion angesiedelt. Suchá nad Parnou ist daher nicht nur eine biografische Ortsangabe, sondern ein Schlüssel zum Verständnis des regionalen Hintergrunds des Romans."
+        },
+        {
+          "id": "fact_004",
+          "title": "Der Stausee Suchá und der Eichen-Hainbuchenwald Suchovský háj",
+          "text": "Am Westrand von Suchá nad Parnou entstand am Bach Podháj ein künstlicher Stausee, der ursprünglich vor allem der Landwirtschaft und dem Hochwasserschutz dienen sollte. Bei einer überfluteten Fläche von rund 40 Hektar speichert er etwa 1,406 Millionen m³ Wasser; genutzt wird er auch für extensive Fischzucht, Sportangeln und Erholung. In kommunalen Entwicklungsdokumenten wird er als bedeutendes regionales Biotopzentrum und Erholungsgebiet mit Blick auf die Kleinen Karpaten beschrieben. In der Nähe liegt der Suchovský háj, einer der markanteren Waldkomplexe des Hügellands von Trnava: Er umfasst etwa 105,5 Hektar und besteht überwiegend aus Eichen-Hainbuchenwald mit Stieleiche, Zerreiche, Hainbuche und weiteren Laubbäumen. Ein leichter Lehrpfad, der 2005 eröffnet wurde, führt zum Stausee und zum Wald."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dlhá: die wehrhaft wirkende Margaretenkirche",
+          "text": "Im Dorf Dlhá, das zum Postgebiet 919 01 gehört, steht auf einer Anhöhe über dem Ort die Kirche der heiligen Margareta von Antiochia. Ihre Vorgängerin ist bereits 1390 belegt; die heutige Kirche entstand gegen Ende des 15. Jahrhunderts und weist typische spätgotische bis renaissancezeitliche Merkmale eines wehrhaft wirkenden Sakralbaus auf. Im 17. Jahrhundert wurde sie umgebaut: Im Inneren entstanden Kreuz- und Tonnengewölbe mit Lunetten, außerdem erhielt die Kirche einen mächtigen rechteckigen Turm mit pyramidenförmigem Dach. Das Gelände war von einem Friedhof umgeben, von dem Teile der steinernen Umfassungsmauer, ein Tor und einige alte Grabsteine erhalten blieben. Die Kirche ist im Zentralverzeichnis des slowakischen Denkmalfonds eingetragen. Heute wird sie nur gelegentlich genutzt, unter anderem zum Fest der heiligen Margareta und für Begräbnismessen."
+        },
+        {
+          "id": "fact_006",
+          "title": "Zvončín: klassizistische Annenkirche von 1794",
+          "text": "Das Wahrzeichen von Zvončín ist die Annenkirche, deren Entstehung mit einem seit 1716 belegten kleinen Glockenturm verbunden ist. Die eigenständige Kirche mit Turm wurde 1794 im klassizistischen Stil errichtet, vor allem dank der Gräfin Maria Gabriela Pálfiová, geborene Colloredo, die Baumaterial und finanzielle Mittel bereitstellte. Die Kirche wurde am 8. Juli 1794 feierlich geweiht. 1875 wurde sie umgebaut; der Hauptaltar erhielt seine heutige Gestalt mit Statuen der Jungfrau Maria und der heiligen Anna mit dem Jesuskind. Vom ursprünglichen Altar blieben barocke Statuen der heiligen Barbara und des heiligen Johannes Nepomuk erhalten. Im Turm hängen zwei historische Glocken: eine kleinere aus dem Jahr 1802 und eine größere von 1928, gegossen von den Brüdern Fischer aus Spenden der Einwohner. Die Kirche ist ein Beispiel spätaufklärerischer Sakralarchitektur auf dem Land und ein Ausdruck der lokalen Identität Zvončíns."
+        },
+        {
+          "id": "fact_007",
+          "title": "Košolná: eine Barockkirche und ein moderner Kirchenbau",
+          "text": "Košolná gehörte jahrhundertelang zur Pfarrei in Suchá nad Parnou, erhielt aber erst 1732 eine eigene Kirche. Die barocke Kirche der Kreuzerhöhung entstand aus Spenden der Gläubigen; der größte Förderer war der Bauer Andrej Štrbík, der auch ein Feld stiftete. Sein Name, das Baujahr 1732 und die Renovierung von 1803 werden durch eine lateinische Inschrift über dem Altar erinnert. Die Kirche wurde 1878–1883 umgebaut und 1993–1994 restauriert. Da das ältere Gebäude nur etwa fünfzig Sitzplätze bot, entstand im Ort auch eine neue Kirche: Der Grundstein wurde am 22. April 1990 während seines ersten Slowakei-Besuchs von Papst Johannes Paul II. gesegnet; der Bau begann 2004 und die Kirche wurde im November 2007 geweiht. Der Architekt Gabriel Zajíček entwarf sie; ihr halb-elliptischer Grundriss soll an die Arche Noah erinnern."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "The centre of Suchá nad Parnou and the surrounding settlements in the postal area",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "A medieval village, vineyards and early settlement",
+          "text": "Suchá nad Parnou lies in the Trnava Hills, in the valley of the Parná and Podháj streams. Archaeological finds point to settlement as early as the Neolithic, including Linear Pottery culture finds and a Roman-barbarian settlement. The oldest surviving written reference dates to 1251: a charter records the sale of land by the widow Alžbeta, who had previously received it as a dowry. In the 13th century the village largely belonged to the Červený Kameň estate. Vineyards owned by burghers from Trnava are documented from the 14th century, and a 1413 charter specifically confirms their vineyards at Ružová hora. The 1543 urbarium records the German name Dürenbach. The area's story therefore brings together prehistoric settlement, medieval landholding and a long wine-growing tradition in the Little Carpathians."
+        },
+        {
+          "id": "fact_002",
+          "title": "St Martin’s Church: a Gothic tower within a Baroque church",
+          "text": "The parish Church of St Martin of Tours stands in the centre of Suchá nad Parnou and preserves traces of an earlier medieval church. The original building is recorded in the 1543 urbarium; it stood within a cemetery and was repaired during the 16th century. A new church was built around the turn of the 18th century: the sanctuary dates to 1699–1701 and the Baroque nave was completed in 1708. The western tower of the earlier church was retained, raised with an octagonal upper section in 1735 and finished with a Baroque roof. The interior includes a Baroque high altar from 1713 and a Neoclassical pulpit from 1841. The church is a protected national cultural monument and remains in use by the parish; its architecture reflects the long continuity of local religious life."
+        },
+        {
+          "id": "fact_003",
+          "title": "František Hečko and the literary landscape of Červené víno",
+          "text": "The writer František Hečko, one of the notable figures of 20th-century Slovak prose, was born in Suchá nad Parnou on 10 June 1905. He grew up in a family of small farmers and winegrowers; his family background and the landscape of western Slovak vineyards later shaped his writing. His novel Červené víno (Red Wine) was published in 1948. Through the fortunes of several generations of the Habdža family, it depicts changes in rural life, work, relationships and society from the early 20th century to the 1930s. The novel draws on the family chronicle kept by Hečko’s father as well as the author’s own memories and notes; its setting is the author’s native Little Carpathian region. Suchá nad Parnou is therefore more than a biographical birthplace: it helps explain the regional background of the novel."
+        },
+        {
+          "id": "fact_004",
+          "title": "The Suchá reservoir and the oak-hornbeam woodland of Suchovský háj",
+          "text": "On the western edge of Suchá nad Parnou, an artificial reservoir was built on the Podháj stream, originally mainly for agriculture and flood-flow regulation. With a flooded area of about 40 hectares, it holds approximately 1.406 million m³ of water; it is also used for extensive fish farming, sport fishing and recreation. Municipal development documents describe it as an important regional biocentre and recreational area with views of the Little Carpathians. Nearby lies Suchovský háj, one of the more notable woodland complexes in the Trnava Hills. It covers about 105.5 hectares and is dominated by oak-hornbeam woodland, including pedunculate oak, Turkey oak, hornbeam and other broadleaved trees. An easy educational trail, opened in 2005, leads to the reservoir and the woodland."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dlhá: the fortress-like Church of St Margaret",
+          "text": "In the village of Dlhá, which belongs to postal area 919 01, the Church of St Margaret of Antioch stands on a rise above the settlement. An earlier building is documented in 1390; the present church was built towards the end of the 15th century and has characteristic late-Gothic to Renaissance features of a defensive-looking church. It was remodelled in the 17th century: the interior received ribbed cross and barrel vaults with lunettes, and a massive rectangular tower with a pyramidal roof was added. The churchyard was enclosed; parts of its stone wall, a gate and several old tombstones have survived. The church is listed in Slovakia’s Central Register of the Monuments Fund. Today it is used only occasionally, including for the feast of St Margaret and funeral services."
+        },
+        {
+          "id": "fact_006",
+          "title": "Zvončín: the Neoclassical Church of St Anne, built in 1794",
+          "text": "The landmark of Zvončín is the Church of St Anne, whose origins are connected with a small bell tower documented from 1716. The present church with its tower was built in the Neoclassical style in 1794, largely thanks to Countess Maria Gabriela Pálfiová, née Colloredo, who provided building materials and financial support. It was solemnly blessed on 8 July 1794. The building was remodelled in 1875, when the main altar acquired its present form, with statues of the Virgin Mary and St Anne with the infant Jesus. Baroque statues of St Barbara and St John of Nepomuk survive from the original altar. The tower houses two historic bells: a smaller one from 1802 and a larger one cast in 1928 by the Fischer brothers using donations from local residents. The church is an example of late-Enlightenment rural religious architecture and an expression of Zvončín’s local identity."
+        },
+        {
+          "id": "fact_007",
+          "title": "Košolná: a Baroque church and a modern church building",
+          "text": "Košolná belonged to the parish of Suchá nad Parnou for centuries, but did not receive its own church until 1732. The Baroque Church of the Exaltation of the Holy Cross was built with donations from the faithful; its principal benefactor was the farmer Andrej Štrbík, who also donated a field. A Latin inscription above the altar commemorates his name, the year 1732 and a restoration in 1803. The church was remodelled in 1878–1883 and restored in 1993–1994. As the older building had only about fifty seats, a new church was also built in the village: Pope John Paul II blessed its foundation stone during his first visit to Slovakia on 22 April 1990; construction began in 2004 and the church was blessed in November 2007. It was designed by architect Gabriel Zajíček, and its semi-elliptical floor plan is intended to evoke Noah’s Ark."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "El centro de Suchá nad Parnou y las localidades vecinas del área postal",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Un pueblo medieval, viñedos y asentamientos antiguos",
+          "text": "Suchá nad Parnou se encuentra en las colinas de Trnava, en el valle de los arroyos Parná y Podháj. Los hallazgos arqueológicos apuntan a una ocupación ya en el Neolítico, con materiales de la cultura de la cerámica de bandas y un asentamiento romano-bárbaro. La referencia escrita conservada más antigua data de 1251: un documento registra la venta de tierras por parte de la viuda Alžbeta, que las había recibido como dote. En el siglo XIII, el pueblo pertenecía principalmente al señorío de Červený Kameň. Desde el siglo XIV están documentados los viñedos de los ciudadanos de Trnava, y un documento de 1413 confirma expresamente sus viñas en Ružová hora. El registro señorial de 1543 recoge el nombre alemán Dürenbach. La historia local une así el poblamiento prehistórico, las relaciones de propiedad medievales y una larga tradición vitivinícola de los Pequeños Cárpatos."
+        },
+        {
+          "id": "fact_002",
+          "title": "Iglesia de San Martín: una torre gótica en un templo barroco",
+          "text": "La iglesia parroquial de San Martín de Tours se encuentra en el centro de Suchá nad Parnou y conserva huellas de un templo medieval anterior. La iglesia original aparece ya en el registro de 1543; estaba rodeada por un cementerio y fue reparada durante el siglo XVI. A finales del siglo XVII y comienzos del XVIII se levantó un nuevo edificio: el presbiterio data de 1699–1701 y la nave barroca se terminó en 1708. Se conservó la torre occidental de la iglesia anterior, elevada en 1735 con un cuerpo octogonal y rematada con una cubierta barroca. En el interior destacan el altar mayor barroco de 1713 y el púlpito clasicista de 1841. La iglesia está protegida como monumento cultural nacional y sigue en uso parroquial; su arquitectura refleja la continuidad de la vida religiosa local."
+        },
+        {
+          "id": "fact_003",
+          "title": "František Hečko y el paisaje literario de Červené víno",
+          "text": "El escritor František Hečko, una figura destacada de la prosa eslovaca del siglo XX, nació en Suchá nad Parnou el 10 de junio de 1905. Creció en una familia de pequeños agricultores y viticultores; el entorno familiar y el paisaje de los viñedos del oeste de Eslovaquia influyeron profundamente en su obra. Su novela Červené víno (Vino tinto) se publicó en 1948. A través del destino de varias generaciones de la familia Habdža, describe las transformaciones de la vida rural, el trabajo, las relaciones y la sociedad desde comienzos del siglo XX hasta la década de 1930. La obra se basa en la crónica familiar del padre de Hečko y en los recuerdos y apuntes del propio autor; la acción se sitúa en su región natal de los Pequeños Cárpatos. Por ello, Suchá nad Parnou no es solo su lugar de nacimiento, sino una clave para comprender el trasfondo regional de la novela."
+        },
+        {
+          "id": "fact_004",
+          "title": "El embalse de Suchá y el robledal-hayedo de Suchovský háj",
+          "text": "En el extremo occidental de Suchá nad Parnou se construyó un embalse artificial en el arroyo Podháj, destinado originalmente sobre todo a la agricultura y a regular las crecidas. Con una superficie inundada de unos 40 hectáreas, almacena aproximadamente 1,406 millones de m³ de agua; también se utiliza para la cría extensiva de peces, la pesca deportiva y el ocio. Los documentos municipales de desarrollo lo describen como un importante biocentro regional y un espacio recreativo con vistas a los Pequeños Cárpatos. Cerca se encuentra Suchovský háj, uno de los conjuntos forestales más destacados de las colinas de Trnava: ocupa unas 105,5 hectáreas y predominan los bosques de robles y carpes, con roble común, quejigo, carpe y otros árboles de hoja caduca. Un sencillo sendero educativo, inaugurado en 2005, conduce al embalse y al bosque."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dlhá: la iglesia fortificada de Santa Margarita",
+          "text": "En el pueblo de Dlhá, perteneciente al área postal 919 01, la iglesia de Santa Margarita de Antioquía se alza sobre una elevación por encima del caserío. Un edificio anterior está documentado en 1390; la iglesia actual se construyó a finales del siglo XV y presenta rasgos típicos de la arquitectura religiosa tardogótica y renacentista de carácter defensivo. En el siglo XVII fue reformada: el interior recibió bóvedas de crucería y de cañón con lunetos, y se añadió una imponente torre cuadrangular con tejado piramidal. El recinto estaba rodeado por un cementerio, del que se conservan partes del muro de piedra, una puerta y varias lápidas antiguas. La iglesia figura en el Registro Central del Patrimonio Monumental de Eslovaquia. Hoy se utiliza solo ocasionalmente, entre otras ocasiones para la festividad de Santa Margarita y las misas funerarias."
+        },
+        {
+          "id": "fact_006",
+          "title": "Zvončín: iglesia neoclásica de Santa Ana de 1794",
+          "text": "El principal monumento de Zvončín es la iglesia de Santa Ana, cuyo origen está relacionado con un pequeño campanario documentado desde 1716. La iglesia actual con torre se construyó en estilo neoclásico en 1794, principalmente gracias a la condesa Maria Gabriela Pálfiová, de soltera Colloredo, que aportó materiales y financiación. Fue bendecida solemnemente el 8 de julio de 1794. En 1875 se remodeló y el altar mayor adquirió su forma actual, con estatuas de la Virgen María y santa Ana con el Niño Jesús. Del altar original se conservan esculturas barrocas de santa Bárbara y san Juan Nepomuceno. En la torre cuelgan dos campanas históricas: una menor de 1802 y otra mayor fundida en 1928 por los hermanos Fischer gracias a donaciones de los habitantes. La iglesia es un ejemplo de arquitectura religiosa rural de finales de la Ilustración y un símbolo de la identidad local de Zvončín."
+        },
+        {
+          "id": "fact_007",
+          "title": "Košolná: una iglesia barroca y un templo moderno",
+          "text": "Košolná perteneció durante siglos a la parroquia de Suchá nad Parnou, pero no tuvo iglesia propia hasta 1732. La iglesia barroca de la Exaltación de la Santa Cruz se construyó gracias a las donaciones de los fieles; el principal benefactor fue el campesino Andrej Štrbík, que también donó un campo. Una inscripción latina sobre el altar recuerda su nombre, el año 1732 y la restauración de 1803. La iglesia fue reformada entre 1878 y 1883 y restaurada en 1993–1994. Como el edificio antiguo solo tenía unas cincuenta plazas, también se levantó un nuevo templo en el pueblo: el papa Juan Pablo II bendijo su primera piedra durante su primera visita a Eslovaquia, el 22 de abril de 1990; las obras comenzaron en 2004 y el templo fue bendecido en noviembre de 2007. Lo diseñó el arquitecto Gabriel Zajíček y su planta semi-elíptica pretende evocar el Arca de Noé."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Le centre de Suchá nad Parnou et les localités voisines de la zone postale",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Village médiéval, vignobles et peuplement ancien",
+          "text": "Suchá nad Parnou se trouve dans les collines de Trnava, dans la vallée des ruisseaux Parná et Podháj. Les découvertes archéologiques indiquent une occupation dès le Néolithique, avec notamment des vestiges de la culture de la céramique linéaire et un habitat romano-barbare. La plus ancienne mention écrite conservée date de 1251 : un acte relate la vente de terres par la veuve Alžbeta, qui les avait auparavant reçues en dot. Au XIIIe siècle, le village dépendait principalement du domaine de Červený Kameň. Les vignobles des bourgeois de Trnava sont attestés dès le XIVe siècle, et un acte de 1413 confirme expressément leurs vignes dans le secteur de Ružová hora. Le terrier de 1543 conserve le nom allemand Dürenbach. L’histoire locale associe ainsi peuplement préhistorique, propriété médiévale et longue tradition viticole des Petites Carpates."
+        },
+        {
+          "id": "fact_002",
+          "title": "Église Saint-Martin : une tour gothique dans un édifice baroque",
+          "text": "L’église paroissiale Saint-Martin de Tours se trouve au centre de Suchá nad Parnou et conserve des traces d’un sanctuaire médiéval antérieur. L’église d’origine figure déjà dans le terrier de 1543 ; elle était entourée d’un cimetière et fut réparée au XVIe siècle. Un nouvel édifice fut construit au tournant des XVIIe et XVIIIe siècles : le chœur date de 1699–1701 et la nef baroque fut achevée en 1708. La tour occidentale de l’ancienne église fut conservée, surélevée en 1735 par un étage octogonal et coiffée d’un toit baroque. L’intérieur comprend un maître-autel baroque de 1713 et une chaire classiciste de 1841. L’église est protégée comme monument culturel national et reste en service ; son architecture témoigne de la continuité de la vie religieuse locale."
+        },
+        {
+          "id": "fact_003",
+          "title": "František Hečko et le paysage littéraire de Červené víno",
+          "text": "L’écrivain František Hečko, figure importante de la prose slovaque du XXe siècle, est né à Suchá nad Parnou le 10 juin 1905. Il a grandi dans une famille de petits paysans et de viticulteurs ; son milieu familial et les paysages de vignobles de l’ouest de la Slovaquie ont profondément marqué son œuvre. Son roman Červené víno (Le Vin rouge) a paru en 1948. À travers le destin de plusieurs générations de la famille Habdža, il décrit les transformations de la vie rurale, du travail, des relations et de la société du début du XXe siècle aux années 1930. Le roman s’appuie sur la chronique familiale du père de Hečko ainsi que sur les souvenirs et notes de l’auteur ; l’action se déroule dans sa région natale des Petites Carpates. Suchá nad Parnou est donc bien plus qu’un lieu de naissance : c’est une clé pour comprendre le cadre régional du roman."
+        },
+        {
+          "id": "fact_004",
+          "title": "Le réservoir de Suchá et le bois de chênes et de charmes de Suchovský háj",
+          "text": "À l’ouest de Suchá nad Parnou, un réservoir artificiel a été aménagé sur le ruisseau Podháj, à l’origine surtout pour l’agriculture et la régulation des crues. Avec une surface inondée d’environ 40 hectares, il retient quelque 1,406 million de m³ d’eau ; il sert aussi à la pisciculture extensive, à la pêche sportive et aux loisirs. Les documents municipaux de développement le décrivent comme un biocentre régional important et un espace de détente offrant une vue sur les Petites Carpates. À proximité se trouve Suchovský háj, l’un des ensembles forestiers remarquables des collines de Trnava. Il couvre environ 105,5 hectares et est dominé par des chênaies-charmaies, avec chêne pédonculé, chêne chevelu, charme et autres feuillus. Un sentier pédagogique facile, ouvert en 2005, mène au réservoir et au bois."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dlhá : l’église fortifiée Sainte-Marguerite",
+          "text": "Dans le village de Dlhá, qui appartient à la zone postale 919 01, l’église Sainte-Marguerite d’Antioche se dresse sur une hauteur au-dessus du village. Un édifice antérieur est attesté en 1390 ; l’église actuelle fut construite vers la fin du XVe siècle et présente des caractéristiques typiques d’une architecture religieuse de transition entre le gothique tardif et la Renaissance, à l’allure défensive. Elle fut remaniée au XVIIe siècle : l’intérieur reçut des voûtes d’ogives et des voûtes en berceau à lunettes, et une puissante tour quadrangulaire à toit pyramidal fut ajoutée. L’enclos était entouré d’un cimetière dont subsistent des parties du mur de pierre, un portail et plusieurs anciennes pierres tombales. L’église figure au registre central du patrimoine monumental slovaque. Aujourd’hui, elle n’est utilisée qu’occasionnellement, notamment pour la fête de sainte Marguerite et les messes funéraires."
+        },
+        {
+          "id": "fact_006",
+          "title": "Zvončín : l’église néoclassique Sainte-Anne de 1794",
+          "text": "Le monument emblématique de Zvončín est l’église Sainte-Anne, dont l’origine est liée à un petit clocher attesté depuis 1716. L’église actuelle avec sa tour fut construite dans le style néoclassique en 1794, principalement grâce à la comtesse Maria Gabriela Pálfiová, née Colloredo, qui fournit des matériaux et un soutien financier. Elle fut solennellement bénie le 8 juillet 1794. Remaniée en 1875, elle reçut son maître-autel actuel, avec les statues de la Vierge Marie et de sainte Anne tenant l’Enfant Jésus. Des statues baroques de sainte Barbe et de saint Jean Népomucène subsistent de l’autel d’origine. La tour abrite deux cloches historiques : une petite de 1802 et une plus grande fondue en 1928 par les frères Fischer grâce aux dons des habitants. L’église illustre l’architecture religieuse rurale de la fin des Lumières et l’identité locale de Zvončín."
+        },
+        {
+          "id": "fact_007",
+          "title": "Košolná : une église baroque et un édifice religieux moderne",
+          "text": "Košolná a appartenu pendant des siècles à la paroisse de Suchá nad Parnou, mais n’a obtenu sa propre église qu’en 1732. L’église baroque de l’Exaltation de la Sainte-Croix fut construite grâce aux dons des fidèles ; son principal bienfaiteur était le paysan Andrej Štrbík, qui offrit également un champ. Une inscription latine au-dessus de l’autel rappelle son nom, l’année 1732 et la restauration de 1803. L’église fut remaniée entre 1878 et 1883 puis restaurée en 1993–1994. Comme l’ancien édifice ne comptait qu’une cinquantaine de places assises, une nouvelle église fut également construite dans le village : le pape Jean-Paul II en bénit la première pierre lors de sa première visite en Slovaquie, le 22 avril 1990 ; les travaux commencèrent en 2004 et l’église fut bénie en novembre 2007. Conçue par l’architecte Gabriel Zajíček, son plan semi-elliptique évoque l’arche de Noé."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Il centro di Suchá nad Parnou e i villaggi circostanti dell’area postale",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Villaggio medievale, vigneti e antichi insediamenti",
+          "text": "Suchá nad Parnou si trova nelle colline di Trnava, nella valle dei torrenti Parná e Podháj. I ritrovamenti archeologici indicano una presenza umana già nel Neolitico, con reperti della cultura della ceramica lineare e un insediamento romano-barbarico. La più antica menzione scritta conservata risale al 1251: un documento registra la vendita di terreni da parte della vedova Alžbeta, che li aveva ricevuti in precedenza come dote. Nel XIII secolo il villaggio apparteneva in gran parte alla signoria di Červený Kameň. I vigneti dei cittadini di Trnava sono documentati dal XIV secolo e un atto del 1413 conferma espressamente le loro vigne nella località di Ružová hora. Il registro fondiario del 1543 riporta il nome tedesco Dürenbach. La storia locale unisce così insediamenti preistorici, proprietà medievali e una lunga tradizione vitivinicola dei Piccoli Carpazi."
+        },
+        {
+          "id": "fact_002",
+          "title": "Chiesa di San Martino: una torre gotica in un edificio barocco",
+          "text": "La chiesa parrocchiale di San Martino di Tours si trova nel centro di Suchá nad Parnou e conserva tracce di un precedente edificio medievale. La chiesa originaria è già menzionata nel registro del 1543; era circondata da un cimitero e fu restaurata nel XVI secolo. Tra la fine del XVII e l’inizio del XVIII secolo fu costruito un nuovo edificio: il presbiterio risale al 1699–1701 e la navata barocca fu completata nel 1708. Fu conservata la torre occidentale della chiesa precedente, sopraelevata nel 1735 con un corpo ottagonale e coronata da un tetto barocco. All’interno si trovano l’altare maggiore barocco del 1713 e il pulpito neoclassico del 1841. La chiesa è tutelata come monumento culturale nazionale ed è ancora in uso; la sua architettura testimonia la continuità della vita religiosa locale."
+        },
+        {
+          "id": "fact_003",
+          "title": "František Hečko e il paesaggio letterario di Červené víno",
+          "text": "Lo scrittore František Hečko, una delle figure importanti della prosa slovacca del XX secolo, nacque a Suchá nad Parnou il 10 giugno 1905. Crebbe in una famiglia di piccoli agricoltori e viticoltori; l’ambiente familiare e il paesaggio dei vigneti della Slovacchia occidentale influenzarono profondamente la sua opera. Il suo romanzo Červené víno (Vino rosso) fu pubblicato nel 1948. Attraverso le vicende di diverse generazioni della famiglia Habdža, descrive i cambiamenti della vita rurale, del lavoro, delle relazioni e della società dall’inizio del Novecento agli anni Trenta. Il romanzo si basa sulla cronaca familiare del padre di Hečko e sui ricordi e appunti dello stesso autore; la vicenda è ambientata nella sua regione natale dei Piccoli Carpazi. Suchá nad Parnou è quindi più di un semplice luogo di nascita: aiuta a comprendere il contesto regionale del romanzo."
+        },
+        {
+          "id": "fact_004",
+          "title": "Il bacino di Suchá e il bosco di querce e carpini di Suchovský háj",
+          "text": "Sul margine occidentale di Suchá nad Parnou è stato realizzato sul torrente Podháj un bacino artificiale, originariamente destinato soprattutto all’agricoltura e alla regolazione delle piene. Con una superficie allagata di circa 40 ettari, contiene circa 1,406 milioni di m³ d’acqua; viene utilizzato anche per l’allevamento estensivo di pesci, la pesca sportiva e il tempo libero. I documenti comunali di sviluppo lo descrivono come un importante biocentro regionale e un’area ricreativa con vista sui Piccoli Carpazi. Nelle vicinanze si trova Suchovský háj, uno dei complessi forestali più notevoli delle colline di Trnava: si estende per circa 105,5 ettari ed è dominato da boschi di querce e carpini, con farnia, cerro, carpino e altre latifoglie. Un facile sentiero didattico, inaugurato nel 2005, conduce al bacino e al bosco."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dlhá: la chiesa fortificata di Santa Margherita",
+          "text": "Nel villaggio di Dlhá, che appartiene all’area postale 919 01, la chiesa di Santa Margherita di Antiochia sorge su un’altura sopra l’abitato. Un edificio precedente è documentato nel 1390; la chiesa attuale fu costruita alla fine del XV secolo e presenta caratteristiche tipiche dell’architettura religiosa tardogotica e rinascimentale dall’aspetto difensivo. Nel XVII secolo fu rimaneggiata: l’interno ricevette volte a crociera e a botte con lunette e venne aggiunta una massiccia torre quadrangolare con tetto piramidale. Il complesso era circondato da un cimitero, del quale restano parti del muro di pietra, un portale e alcune antiche lapidi. La chiesa è iscritta nel Registro centrale del patrimonio monumentale slovacco. Oggi viene utilizzata solo occasionalmente, tra l’altro per la festa di Santa Margherita e per le messe funebri."
+        },
+        {
+          "id": "fact_006",
+          "title": "Zvončín: la chiesa neoclassica di Sant’Anna del 1794",
+          "text": "Il principale monumento di Zvončín è la chiesa di Sant’Anna, le cui origini sono legate a un piccolo campanile documentato dal 1716. La chiesa attuale con torre fu costruita in stile neoclassico nel 1794, soprattutto grazie alla contessa Maria Gabriela Pálfiová, nata Colloredo, che fornì materiali da costruzione e sostegno economico. Fu solennemente benedetta l’8 luglio 1794. Nel 1875 venne rimaneggiata e l’altare maggiore assunse la forma attuale, con statue della Vergine Maria e di sant’Anna con Gesù Bambino. Dell’altare originario restano statue barocche di santa Barbara e san Giovanni Nepomuceno. Nella torre sono appese due campane storiche: una più piccola del 1802 e una più grande, fusa nel 1928 dai fratelli Fischer grazie alle offerte degli abitanti. La chiesa è un esempio di architettura religiosa rurale del tardo Illuminismo e un simbolo dell’identità locale di Zvončín."
+        },
+        {
+          "id": "fact_007",
+          "title": "Košolná: una chiesa barocca e un tempio moderno",
+          "text": "Per secoli Košolná appartenne alla parrocchia di Suchá nad Parnou, ma ottenne una propria chiesa solo nel 1732. La chiesa barocca dell’Esaltazione della Santa Croce fu costruita grazie alle offerte dei fedeli; il principale benefattore fu il contadino Andrej Štrbík, che donò anche un campo. Un’iscrizione latina sopra l’altare ricorda il suo nome, l’anno 1732 e il restauro del 1803. La chiesa fu ristrutturata tra il 1878 e il 1883 e restaurata nel 1993–1994. Poiché il vecchio edificio offriva solo una cinquantina di posti a sedere, nel villaggio fu costruita anche una nuova chiesa: papa Giovanni Paolo II ne benedisse la prima pietra durante la sua prima visita in Slovacchia, il 22 aprile 1990; i lavori iniziarono nel 2004 e la chiesa fu benedetta nel novembre 2007. Progettata dall’architetto Gabriel Zajíček, ha una pianta semiellittica che vuole richiamare l’arca di Noè."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Het centrum van Suchá nad Parnou en de omliggende plaatsen in het postcodegebied",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Middeleeuws dorp, wijngaarden en vroege bewoning",
+          "text": "Suchá nad Parnou ligt in de heuvels van Trnava, in het dal van de beken Parná en Podháj. Archeologische vondsten wijzen op bewoning vanaf het neolithicum, waaronder vondsten van de lineaire-bandkeramiekcultuur en een Romeins-barbaarse nederzetting. De oudste bewaard gebleven schriftelijke vermelding dateert uit 1251: een oorkonde beschrijft de verkoop van grond door weduwe Alžbeta, die deze eerder als bruidsschat had ontvangen. In de 13e eeuw behoorde het dorp grotendeels tot het landgoed Červený Kameň. Wijngaarden van burgers uit Trnava zijn vanaf de 14e eeuw gedocumenteerd; een oorkonde uit 1413 bevestigt hun wijnstokken bij Ružová hora. In het urbarium van 1543 staat de Duitse naam Dürenbach. De lokale geschiedenis verbindt zo prehistorische bewoning, middeleeuwse grondbezitsverhoudingen en een lange wijnbouwtraditie in de Kleine Karpaten."
+        },
+        {
+          "id": "fact_002",
+          "title": "Sint-Martinuskerk: een gotische toren in een barokke kerk",
+          "text": "De parochiekerk van Sint-Martinus van Tours staat in het centrum van Suchá nad Parnou en bewaart sporen van een oudere middeleeuwse kerk. Het oorspronkelijke gebouw wordt al vermeld in het urbarium van 1543; het stond op een ommuurd kerkhof en werd in de 16e eeuw hersteld. Rond de overgang van de 17e naar de 18e eeuw werd een nieuwe kerk gebouwd: het koor dateert uit 1699–1701 en het barokke schip werd in 1708 voltooid. De westelijke toren van de oudere kerk bleef behouden; in 1735 werd hij verhoogd met een achthoekige geleding en voorzien van een barok dak. Binnen bevinden zich een barok hoofdaltaar uit 1713 en een classicistische preekstoel uit 1841. De kerk is beschermd als nationaal cultuurmonument en is nog steeds in gebruik; haar bouwgeschiedenis weerspiegelt de lange continuïteit van het plaatselijke religieuze leven."
+        },
+        {
+          "id": "fact_003",
+          "title": "František Hečko en het literaire landschap van Červené víno",
+          "text": "De schrijver František Hečko, een belangrijke figuur in het Slowaakse proza van de 20e eeuw, werd op 10 juni 1905 geboren in Suchá nad Parnou. Hij groeide op in een gezin van kleine boeren en wijnbouwers; zijn familieachtergrond en het landschap van de West-Slowaakse wijngaarden hebben zijn werk sterk beïnvloed. Zijn roman Červené víno (Rode wijn) verscheen in 1948. Aan de hand van het lot van meerdere generaties van de familie Habdža beschrijft hij veranderingen in het plattelandsleven, werk, relaties en de samenleving vanaf het begin van de 20e eeuw tot in de jaren dertig. De roman is gebaseerd op de familiekroniek van Hečko’s vader en op de eigen herinneringen en aantekeningen van de auteur; het verhaal speelt zich af in zijn geboortestreek in de Kleine Karpaten. Suchá nad Parnou is daarom meer dan alleen zijn geboorteplaats: het helpt de regionale achtergrond van de roman te begrijpen."
+        },
+        {
+          "id": "fact_004",
+          "title": "Het stuwmeer Suchá en het eiken-haagbeukenbos Suchovský háj",
+          "text": "Aan de westkant van Suchá nad Parnou werd in de beek Podháj een kunstmatig stuwmeer aangelegd, oorspronkelijk vooral voor de landbouw en het reguleren van hoogwater. Bij een overstroomd oppervlak van ongeveer 40 hectare bevat het circa 1,406 miljoen m³ water; het wordt ook gebruikt voor extensieve viskweek, sportvissen en recreatie. Gemeentelijke ontwikkelingsdocumenten beschrijven het als een belangrijk regionaal biocentrum en recreatiegebied met uitzicht op de Kleine Karpaten. Vlakbij ligt Suchovský háj, een van de opvallendere boscomplexen in de heuvels van Trnava. Het bos beslaat ongeveer 105,5 hectare en bestaat hoofdzakelijk uit eiken-haagbeukenbos, met zomereik, moseik, haagbeuk en andere loofbomen. Een eenvoudige educatieve wandelroute, geopend in 2005, voert naar het stuwmeer en het bos."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dlhá: de verdedigingsachtig ogende Sint-Margaretakerk",
+          "text": "In het dorp Dlhá, dat tot postcodegebied 919 01 behoort, staat de kerk van de heilige Margaretha van Antiochië op een heuvel boven de bebouwing. Een voorganger is al in 1390 gedocumenteerd; de huidige kerk werd aan het einde van de 15e eeuw gebouwd en heeft kenmerkende laatgotische en renaissancistische trekken van een verdedigingsachtig kerkgebouw. In de 17e eeuw werd zij verbouwd: het interieur kreeg kruisrib- en tongewelven met lunetten en er kwam een zware rechthoekige toren met piramidedak bij. Het terrein was omgeven door een kerkhof; delen van de stenen muur, een poort en enkele oude grafstenen zijn bewaard gebleven. De kerk staat in het Centrale Register van het Slowaakse Monumentenfonds. Tegenwoordig wordt zij slechts af en toe gebruikt, onder meer rond de feestdag van Sint-Margaretha en voor uitvaartmissen."
+        },
+        {
+          "id": "fact_006",
+          "title": "Zvončín: de neoclassicistische Sint-Annakerk uit 1794",
+          "text": "Het herkenningspunt van Zvončín is de Sint-Annakerk, waarvan de geschiedenis verbonden is met een kleine klokkentoren die vanaf 1716 wordt vermeld. De huidige kerk met toren werd in 1794 in neoclassicistische stijl gebouwd, vooral dankzij gravin Maria Gabriela Pálfiová, geboren Colloredo, die bouwmateriaal en financiële steun leverde. De kerk werd op 8 juli 1794 plechtig ingezegend. In 1875 werd zij verbouwd en kreeg het hoofdaltaar zijn huidige vorm, met beelden van Maria en de heilige Anna met het kindje Jezus. Van het oorspronkelijke altaar zijn barokke beelden van de heilige Barbara en de heilige Johannes Nepomuk bewaard gebleven. In de toren hangen twee historische klokken: een kleinere uit 1802 en een grotere uit 1928, gegoten door de gebroeders Fischer met giften van dorpsbewoners. De kerk is een voorbeeld van landelijke religieuze architectuur uit de late Verlichting en verbeeldt de lokale identiteit van Zvončín."
+        },
+        {
+          "id": "fact_007",
+          "title": "Košolná: een barokke kerk en een modern kerkgebouw",
+          "text": "Košolná behoorde eeuwenlang tot de parochie van Suchá nad Parnou, maar kreeg pas in 1732 een eigen kerk. De barokke kerk van de Verheffing van het Heilig Kruis werd gebouwd met giften van gelovigen; de belangrijkste weldoener was boer Andrej Štrbík, die ook een akker schonk. Een Latijnse inscriptie boven het altaar herinnert aan zijn naam, het bouwjaar 1732 en de restauratie van 1803. De kerk werd in 1878–1883 verbouwd en in 1993–1994 gerestaureerd. Omdat het oude gebouw slechts ongeveer vijftig zitplaatsen had, kwam er in het dorp ook een nieuwe kerk: paus Johannes Paulus II zegende de eerste steen tijdens zijn eerste bezoek aan Slowakije op 22 april 1990; de bouw begon in 2004 en de kerk werd in november 2007 ingezegend. Architect Gabriel Zajíček ontwierp het gebouw; de halfelliptische plattegrond verwijst naar de ark van Noach."
+        }
+      ]
+    }
+  },
+  "status": "validated"
 }
