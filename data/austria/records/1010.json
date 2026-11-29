@@ -1,4 +1,622 @@
 {
   "postcode": "1010",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Innere Stadt",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Stephansdom",
+  "representative_point": {
+    "lat": 48.20849,
+    "lon": 16.37317
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Historické centrum Vídně: světové dědictví tří epoch",
+      "text": "Historické centrum Vídně bylo zapsáno na Seznam světového dědictví UNESCO v roce 2001. Jeho hodnota nespočívá v jediné památce, ale v souvislém městském celku, který zachycuje tři klíčové vrstvy evropských dějin: středověké jádro vyrůstající z římského osídlení, barokní přestavby a reprezentativní architekturu Gründerzeit 19. století. Vídeň navíc od 16. století patřila k hlavním evropským hudebním centrům. Historické jádro tak spojuje politické, architektonické i hudební dědictví.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://whc.unesco.org/en/list/1033/"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Historické centrum Vídně – orientační bod UNESCO",
+        "address": null,
+        "lat": 48.2094,
+        "lon": 16.3699,
+        "type": "historic_district",
+        "accuracy": "area_representative",
+        "source": "https://whc.unesco.org/en/list/1033/maps/"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Stephansdom: gotická dominanta s věží vysokou 136 metrů",
+      "text": "První písemná zmínka o kostele sv. Štěpána pochází z roku 1137; první románská stavba byla vysvěcena roku 1147. Dnešní katedrála se formovala především ve 14. a 15. století. Jižní věž, dokončená roku 1433, dosahuje výšky 136,4 metru a po staletí tvoří jednu z nejvýraznějších dominant Vídně. Katedrála je sídlem vídeňského arcibiskupa a její stavební vývoj odráží proměnu města ze středověkého sídla v metropoli.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://stephanskirche.at/history.php",
+        "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_9.pdf"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Katedrála sv. Štěpána (Stephansdom)",
+        "address": "Stephansplatz 3, 1010 Wien, Austria",
+        "lat": 48.20849,
+        "lon": 16.37317,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/24995192"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Hofburg: šest století habsburské rezidence",
+      "text": "Hofburg byl více než 600 let rezidencí rakouských panovníků a po staletí také centrem habsburské moci. Původně středověká pevnost z 13. století se postupně rozrostla v rozsáhlý komplex křídel a nádvoří. Sídlil zde dvůr, probíhala politická jednání i císařské ceremonie. Po zániku monarchie komplex neztratil politickou roli a dnes v něm působí mimo jiné rakouský spolkový prezident. Pro oblast 1010 je významným orientačním bodem vstupní prostor Michaelerkuppel.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.sisimuseum-hofburg.at/en/about-the-location/a-brief-history/",
+        "https://www.sisimuseum-hofburg.at/en/about-the-location/imperial-apartments"
+      ],
+      "map_category": "castle",
+      "location": {
+        "name": "Hofburg – Michaelerkuppel",
+        "address": "Hofburg, Michaelerkuppel, 1010 Wien, Austria",
+        "lat": 48.20608,
+        "lon": 16.36517,
+        "type": "architectural_ensemble",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/Hofburg_Palace_R3898175"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Vídeňská státní opera: otevření s Mozartovým Donem Giovannim",
+      "text": "Wiener Staatsoper otevřela 25. května 1869 Mozartova opera Don Giovanni. Nová budova na Ringstraße patřila k prvním velkým stavbám vznikající reprezentativní třídy a stala se jedním ze symbolů hudební identity Vídně. Projekt navrhli August Sicard von Sicardsburg a Eduard van der Nüll; ani jeden z architektů se slavnostního otevření nedožil. Dům byl těžce poškozen při bombardování v roce 1945 a po obnově znovu otevřen v roce 1955 Beethovenovým Fidelio.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.wiener-staatsoper.at/en/history/"
+      ],
+      "map_category": "cultural_site",
+      "location": {
+        "name": "Wiener Staatsoper",
+        "address": "Opernring 2, 1010 Wien, Austria",
+        "lat": 48.20327,
+        "lon": 16.36921,
+        "type": "theatre",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/25583656"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Albertina: grafická sbírka založená roku 1776",
+      "text": "Grafická sbírka Albertiny vznikla roku 1776 z iniciativy vévody Alberta Sasko-Těšínského. Dnes uchovává více než milion kreseb a tisků od pozdní gotiky po současnost, včetně děl Dürera, Michelangela, Rembrandta, Klimta a Schieleho. Instituce sídlí v bývalém paláci a její identita spojuje historické reprezentační interiéry s významnou sbírkou a proměnlivými výstavami. Albertina tak připomíná, že vídeňské kulturní dědictví netvoří jen architektura, ale také mimořádné umělecké kolekce.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://albertina.at/forschung/zeichnung-druckgrafik/geschichte/",
+        "https://www.albertina.at/organisation/profil/"
+      ],
+      "map_category": "museum",
+      "location": {
+        "name": "Albertina",
+        "address": "Albertinaplatz 1, 1010 Wien, Austria",
+        "lat": 48.20464,
+        "lon": 16.36826,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/31165508"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Prunksaal: barokní srdce někdejší císařské knihovny",
+      "text": "Prunksaal někdejší císařské dvorní knihovny vznikl v letech 1723–1726 za vlády Karla VI. podle návrhů Johanna Bernharda Fischera von Erlach a jeho syna Josepha Emanuela. Téměř osmdesát metrů dlouhý barokní sál zdobí fresky Daniela Grana a uchovává přibližně 200 000 historických knih. Součástí fondu je i někdejší soukromá knihovna prince Evžena Savojského. Dnes je sál jedním z nejvýraznějších historických interiérů Rakouské národní knihovny.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "https://www.onb.ac.at/en/museums/state-hall",
+        "https://webarchiv.onb.ac.at/web/20260219015613/https%3A/www.onb.ac.at/mehr/raumvermietungen/prunksaal-josefsplatz"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Prunksaal Rakouské národní knihovny",
+        "address": "Josefsplatz 1, 1010 Wien, Austria",
+        "lat": 48.20617,
+        "lon": 16.36669,
+        "type": "library",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/N1334741420"
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Pestsäule: památka na morovou epidemii roku 1679",
+      "text": "Morová epidemie roku 1679 patřila k nejhorším katastrofám v dějinách Vídně. Císař Leopold I. slíbil vztyčit sloup, pokud město nákazu přežije; po dřevěné provizorní verzi vznikla kamenná Dreifaltigkeitssäule, slavnostně odhalená roku 1693. Barokní monument na ulici Graben je vysoký přibližně 21 metrů a jeho složitá sochařská kompozice vyjadřuje dobovou náboženskou interpretaci překonání epidemie. Známý název Pestsäule je lidový, oficiální název zní Dreifaltigkeitssäule.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://presse.wien.gv.at/2005/03/31/mailath-pokorny-faymann-pestsaeule-bis-ende-2005-generalsaniert",
+        "https://magazin.wienmuseum.at/pest-und-krisenmanagement-im-vormodernen-wien",
+        "https://www.bda.gv.at/dam/jcr%3A8169a67a-9ffd-493d-a7b3-1cd25797e285/_Wien_DML_2025.pdf"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Dreifaltigkeitssäule (Pestsäule)",
+        "address": "Graben 27, 1010 Wien, Austria",
+        "lat": 48.20871,
+        "lon": 16.36979,
+        "type": "monument",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/37347728"
+      }
+    },
+    {
+      "id": "fact_008",
+      "title": "Burgtheater: od dvorní scény k národnímu divadlu",
+      "text": "Kořeny Burgtheateru sahají k dvornímu divadlu založenému roku 1776, které se postupně stalo jednou z nejvýznamnějších německy hrajících scén. Současná budova na vídeňské Ringstraße byla postavena podle projektu Gottfrieda Sempera a Carla von Hasenauera. Po čtrnáctileté výstavbě byla slavnostně otevřena 14. října 1888. Burgtheater tak propojuje dlouhé dějiny rakouského činoherního umění s reprezentativní architekturou vídeňské Ringstraße.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "https://www.burgtheater.at/250-jahre-burg-wie-alles-begann"
+      ],
+      "map_category": "cultural_site",
+      "location": {
+        "name": "Burgtheater",
+        "address": "Universitätsring 2, 1010 Wien, Austria",
+        "lat": 48.21031,
+        "lon": 16.36148,
+        "type": "theatre",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/25055662"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon (aktuelles PLZ-Verzeichnis) und EDM-Liste 3899 „Österreichische Postleitzahlen“; Eintrag 1010 ist adresovací/geografické PSČ pro Wien, Innere Stadt.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post AG",
+    "postcode_source_dataset": "Österreichische Post Postlexikon – PLZ-Verzeichnis; EDM Portal Liste 3899",
+    "postcode_source_release": "Aktuální online seznamy ověřené 29. 11. 2026",
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Österreichische Post Filiale 1010, Fleischmarkt 19, 1010 Wien; adresa je uvedena v oficiálním seznamu Post Loop.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria (regionální členění a obec Wien); EDM-Liste 3899 (adresovací PSČ a přiřazená Ortschaft Wien, Innere Stadt)."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Postlexikon",
+      "url": "https://www.post.at/g/c/postlexikon",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Post Loop: Filiale 1010, Fleischmarkt 19",
+      "url": "https://www.post.at/p/c/postloop",
+      "type": "official"
+    },
+    {
+      "title": "EDM Portal – Aktuelle Liste 3899: Österreichische Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&trigger=true&ubastyle_lang=de",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Ein Blick auf die Gemeinde Wien",
+      "url": "https://www.statistik.at/atlas/blick/?gemnr=30401",
+      "type": "official"
+    },
+    {
+      "title": "UNESCO World Heritage Centre – Historic Centre of Vienna",
+      "url": "https://whc.unesco.org/en/list/1033",
+      "type": "official"
+    },
+    {
+      "title": "UNESCO – Maps of the Historic Centre of Vienna",
+      "url": "https://whc.unesco.org/en/list/1033/maps/",
+      "type": "official"
+    },
+    {
+      "title": "Domkirche St. Stephan – Geschichte",
+      "url": "https://stephanskirche.at/history.php",
+      "type": "official"
+    },
+    {
+      "title": "Sisi Museum – A brief history of the Hofburg",
+      "url": "https://www.sisimuseum-hofburg.at/en/about-the-location/a-brief-history/",
+      "type": "museum"
+    },
+    {
+      "title": "Vienna State Opera – History",
+      "url": "https://www.wiener-staatsoper.at/en/history/",
+      "type": "official"
+    },
+    {
+      "title": "ALBERTINA – Geschichte der grafischen Sammlung",
+      "url": "https://albertina.at/forschung/zeichnung-druckgrafik/geschichte/",
+      "type": "museum"
+    },
+    {
+      "title": "Österreichische Nationalbibliothek – State Hall",
+      "url": "https://www.onb.ac.at/en/museums/state-hall",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Stadtverwaltung – Geschichte der Pestsäule",
+      "url": "https://presse.wien.gv.at/2005/03/31/mailath-pokorny-faymann-pestsaeule-bis-ende-2005-generalsaniert",
+      "type": "official"
+    },
+    {
+      "title": "Wien Museum – Pest und Krisenmanagement im vormodernen Wien",
+      "url": "https://magazin.wienmuseum.at/pest-und-krisenmanagement-im-vormodernen-wien",
+      "type": "museum"
+    },
+    {
+      "title": "Burgtheater – 250 Jahre Burg: Wie alles begann",
+      "url": "https://www.burgtheater.at/250-jahre-burg-wie-alles-begann",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Stephansdom",
+      "url": "https://mapcarta.com/24995192",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Hofburg",
+      "url": "https://mapcarta.com/Hofburg_Palace_R3898175",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Wiener Staatsoper",
+      "url": "https://mapcarta.com/25583656",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Albertina",
+      "url": "https://mapcarta.com/31165508",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Prunksaal",
+      "url": "https://mapcarta.com/N1334741420",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Pestsäule",
+      "url": "https://mapcarta.com/37347728",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Burgtheater",
+      "url": "https://mapcarta.com/25055662",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Katedrála sv. Štěpána (Stephansdom)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Historické centrum Vídně: světové dědictví tří epoch",
+          "text": "Historické centrum Vídně bylo zapsáno na Seznam světového dědictví UNESCO v roce 2001. Jeho hodnota nespočívá v jediné památce, ale v souvislém městském celku, který zachycuje tři klíčové vrstvy evropských dějin: středověké jádro vyrůstající z římského osídlení, barokní přestavby a reprezentativní architekturu Gründerzeit 19. století. Vídeň navíc od 16. století patřila k hlavním evropským hudebním centrům. Historické jádro tak spojuje politické, architektonické i hudební dědictví."
+        },
+        {
+          "id": "fact_002",
+          "title": "Stephansdom: gotická dominanta s věží vysokou 136 metrů",
+          "text": "První písemná zmínka o kostele sv. Štěpána pochází z roku 1137; první románská stavba byla vysvěcena roku 1147. Dnešní katedrála se formovala především ve 14. a 15. století. Jižní věž, dokončená roku 1433, dosahuje výšky 136,4 metru a po staletí tvoří jednu z nejvýraznějších dominant Vídně. Katedrála je sídlem vídeňského arcibiskupa a její stavební vývoj odráží proměnu města ze středověkého sídla v metropoli."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hofburg: šest století habsburské rezidence",
+          "text": "Hofburg byl více než 600 let rezidencí rakouských panovníků a po staletí také centrem habsburské moci. Původně středověká pevnost z 13. století se postupně rozrostla v rozsáhlý komplex křídel a nádvoří. Sídlil zde dvůr, probíhala politická jednání i císařské ceremonie. Po zániku monarchie komplex neztratil politickou roli a dnes v něm působí mimo jiné rakouský spolkový prezident. Pro oblast 1010 je významným orientačním bodem vstupní prostor Michaelerkuppel."
+        },
+        {
+          "id": "fact_004",
+          "title": "Vídeňská státní opera: otevření s Mozartovým Donem Giovannim",
+          "text": "Wiener Staatsoper otevřela 25. května 1869 Mozartova opera Don Giovanni. Nová budova na Ringstraße patřila k prvním velkým stavbám vznikající reprezentativní třídy a stala se jedním ze symbolů hudební identity Vídně. Projekt navrhli August Sicard von Sicardsburg a Eduard van der Nüll; ani jeden z architektů se slavnostního otevření nedožil. Dům byl těžce poškozen při bombardování v roce 1945 a po obnově znovu otevřen v roce 1955 Beethovenovým Fidelio."
+        },
+        {
+          "id": "fact_005",
+          "title": "Albertina: grafická sbírka založená roku 1776",
+          "text": "Grafická sbírka Albertiny vznikla roku 1776 z iniciativy vévody Alberta Sasko-Těšínského. Dnes uchovává více než milion kreseb a tisků od pozdní gotiky po současnost, včetně děl Dürera, Michelangela, Rembrandta, Klimta a Schieleho. Instituce sídlí v bývalém paláci a její identita spojuje historické reprezentační interiéry s významnou sbírkou a proměnlivými výstavami. Albertina tak připomíná, že vídeňské kulturní dědictví netvoří jen architektura, ale také mimořádné umělecké kolekce."
+        },
+        {
+          "id": "fact_006",
+          "title": "Prunksaal: barokní srdce někdejší císařské knihovny",
+          "text": "Prunksaal někdejší císařské dvorní knihovny vznikl v letech 1723–1726 za vlády Karla VI. podle návrhů Johanna Bernharda Fischera von Erlach a jeho syna Josepha Emanuela. Téměř osmdesát metrů dlouhý barokní sál zdobí fresky Daniela Grana a uchovává přibližně 200 000 historických knih. Součástí fondu je i někdejší soukromá knihovna prince Evžena Savojského. Dnes je sál jedním z nejvýraznějších historických interiérů Rakouské národní knihovny."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pestsäule: památka na morovou epidemii roku 1679",
+          "text": "Morová epidemie roku 1679 patřila k nejhorším katastrofám v dějinách Vídně. Císař Leopold I. slíbil vztyčit sloup, pokud město nákazu přežije; po dřevěné provizorní verzi vznikla kamenná Dreifaltigkeitssäule, slavnostně odhalená roku 1693. Barokní monument na ulici Graben je vysoký přibližně 21 metrů a jeho složitá sochařská kompozice vyjadřuje dobovou náboženskou interpretaci překonání epidemie. Známý název Pestsäule je lidový, oficiální název zní Dreifaltigkeitssäule."
+        },
+        {
+          "id": "fact_008",
+          "title": "Burgtheater: od dvorní scény k národnímu divadlu",
+          "text": "Kořeny Burgtheateru sahají k dvornímu divadlu založenému roku 1776, které se postupně stalo jednou z nejvýznamnějších německy hrajících scén. Současná budova na vídeňské Ringstraße byla postavena podle projektu Gottfrieda Sempera a Carla von Hasenauera. Po čtrnáctileté výstavbě byla slavnostně otevřena 14. října 1888. Burgtheater tak propojuje dlouhé dějiny rakouského činoherního umění s reprezentativní architekturou vídeňské Ringstraße."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Stephansdom",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Historisches Zentrum Wiens: Welterbe aus drei Epochen",
+          "text": "Das historische Zentrum Wiens wurde 2001 in die UNESCO-Welterbeliste aufgenommen. Sein Wert liegt nicht in einem einzelnen Denkmal, sondern im zusammenhängenden Stadtgefüge, das drei prägende Schichten der europäischen Geschichte sichtbar macht: den aus der römischen Siedlung hervorgegangenen mittelalterlichen Kern, barocke Umgestaltungen und die repräsentative Architektur der Gründerzeit des 19. Jahrhunderts. Seit dem 16. Jahrhundert gehörte Wien zudem zu den bedeutenden europäischen Musikzentren. Die Altstadt vereint damit politisches, architektonisches und musikalisches Erbe."
+        },
+        {
+          "id": "fact_002",
+          "title": "Stephansdom: gotisches Wahrzeichen mit einem 136 Meter hohen Turm",
+          "text": "Die erste urkundliche Erwähnung der Stephanskirche stammt aus dem Jahr 1137; die erste romanische Kirche wurde 1147 geweiht. Die heutige Kathedrale erhielt ihre prägende Gestalt vor allem im 14. und 15. Jahrhundert. Der 1433 vollendete Südturm ist 136,4 Meter hoch und zählt seit Jahrhunderten zu den markantesten Wahrzeichen Wiens. Der Dom ist Sitz des Wiener Erzbischofs; seine Baugeschichte spiegelt den Wandel der Stadt von einer mittelalterlichen Siedlung zur Metropole wider."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hofburg: sechs Jahrhunderte habsburgische Residenz",
+          "text": "Die Hofburg war mehr als 600 Jahre lang Residenz der österreichischen Herrscher und über Jahrhunderte ein Zentrum habsburgischer Macht. Aus einer mittelalterlichen Burganlage des 13. Jahrhunderts entwickelte sich nach und nach ein weitläufiger Komplex aus Trakten und Höfen. Hier residierte der Hof, hier fanden politische Beratungen und kaiserliche Zeremonien statt. Nach dem Ende der Monarchie behielt die Anlage ihre politische Bedeutung; heute arbeiten dort unter anderem der österreichische Bundespräsident und seine Kanzlei. Für das Gebiet 1010 ist der Eingangsbereich an der Michaelerkuppel ein wichtiger Orientierungspunkt."
+        },
+        {
+          "id": "fact_004",
+          "title": "Wiener Staatsoper: Eröffnung mit Mozarts Don Giovanni",
+          "text": "Am 25. Mai 1869 wurde die Wiener Staatsoper mit Mozarts Don Giovanni eröffnet. Das neue Gebäude an der Ringstraße gehörte zu den ersten großen Bauwerken der repräsentativen Prachtstraße und wurde zu einem Symbol der musikalischen Identität Wiens. Entworfen wurde es von August Sicard von Sicardsburg und Eduard van der Nüll; keiner der beiden Architekten erlebte die Eröffnung. Bei der Bombardierung 1945 wurde das Haus schwer beschädigt und nach dem Wiederaufbau 1955 mit Beethovens Fidelio wiedereröffnet."
+        },
+        {
+          "id": "fact_005",
+          "title": "Albertina: eine 1776 gegründete Grafiksammlung",
+          "text": "Die Grafiksammlung der Albertina entstand 1776 auf Initiative von Herzog Albert von Sachsen-Teschen. Heute bewahrt sie mehr als eine Million Zeichnungen und Druckgrafiken vom Spätmittelalter bis zur Gegenwart, darunter Werke von Dürer, Michelangelo, Rembrandt, Klimt und Schiele. Das Museum befindet sich in einem ehemaligen Palais und verbindet historische Prunkräume mit einer bedeutenden Sammlung und wechselnden Ausstellungen. Die Albertina zeigt, dass Wiens Kulturerbe nicht nur aus Architektur, sondern auch aus außergewöhnlichen Kunstsammlungen besteht."
+        },
+        {
+          "id": "fact_006",
+          "title": "Prunksaal: das barocke Herz der ehemaligen Hofbibliothek",
+          "text": "Der Prunksaal der ehemaligen kaiserlichen Hofbibliothek entstand 1723 bis 1726 unter Karl VI. nach Entwürfen von Johann Bernhard Fischer von Erlach und seinem Sohn Joseph Emanuel. Der fast 80 Meter lange Barocksaal ist mit Fresken von Daniel Gran geschmückt und beherbergt rund 200.000 historische Bücher. Dazu gehört auch die einstige Privatbibliothek des Prinzen Eugen von Savoyen. Heute ist der Saal einer der eindrucksvollsten historischen Innenräume der Österreichischen Nationalbibliothek."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pestsäule: Erinnerung an die Pestepidemie von 1679",
+          "text": "Die Pestepidemie von 1679 gehörte zu den schwersten Katastrophen in der Geschichte Wiens. Kaiser Leopold I. gelobte, eine Säule errichten zu lassen, falls die Stadt die Seuche überstehen würde. Auf ein hölzernes Provisorium folgte die steinerne Dreifaltigkeitssäule, die 1693 feierlich eingeweiht wurde. Das barocke Monument am Graben ist rund 21 Meter hoch; seine aufwendige Skulpturenkomposition zeigt die religiöse Deutung der überstandenen Epidemie. Der geläufige Name Pestsäule ist volkstümlich, offiziell heißt das Denkmal Dreifaltigkeitssäule."
+        },
+        {
+          "id": "fact_008",
+          "title": "Burgtheater: vom Hoftheater zur bedeutenden deutschsprachigen Bühne",
+          "text": "Die Geschichte des Burgtheaters reicht bis zu einem 1776 gegründeten Hoftheater zurück, das sich zu einer der bedeutendsten deutschsprachigen Bühnen entwickelte. Das heutige Gebäude an der Wiener Ringstraße wurde nach einem Entwurf von Gottfried Semper und Carl von Hasenauer errichtet. Nach vierzehnjähriger Bauzeit wurde es am 14. Oktober 1888 feierlich eröffnet. Das Burgtheater verbindet damit die lange Geschichte des österreichischen Sprechtheaters mit der repräsentativen Architektur der Wiener Ringstraße."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "St. Stephen’s Cathedral (Stephansdom)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Vienna’s Historic Centre: World Heritage spanning three eras",
+          "text": "Vienna’s Historic Centre was inscribed on the UNESCO World Heritage List in 2001. Its value lies not in a single monument but in a coherent urban ensemble that reveals three major layers of European history: the medieval core built over the Roman settlement, Baroque transformations, and the grand architecture of the nineteenth-century Gründerzeit. From the sixteenth century onward, Vienna was also one of Europe’s leading musical centres. The historic centre therefore brings together the city’s political, architectural and musical heritage."
+        },
+        {
+          "id": "fact_002",
+          "title": "St. Stephen’s Cathedral: a Gothic landmark with a 136-metre tower",
+          "text": "The first documented reference to St. Stephen’s Church dates from 1137; the first Romanesque church was consecrated in 1147. The present cathedral took shape mainly in the fourteenth and fifteenth centuries. Its south tower, completed in 1433, rises 136.4 metres and has been one of Vienna’s most recognisable landmarks for centuries. The cathedral is the seat of the Archbishop of Vienna, and its building history reflects the city’s transformation from a medieval settlement into a metropolis."
+        },
+        {
+          "id": "fact_003",
+          "title": "The Hofburg: six centuries as a Habsburg residence",
+          "text": "For more than 600 years, the Hofburg served as the residence of Austria’s rulers and, for centuries, as a centre of Habsburg power. Originally a medieval fortress dating from the thirteenth century, it gradually grew into an extensive complex of wings and courtyards. The court lived here, and political meetings and imperial ceremonies took place within its walls. After the monarchy ended, the complex retained a political role; today it houses, among other institutions, the Austrian Federal President. For postcode area 1010, the entrance area at Michaelerkuppel is an important orientation point."
+        },
+        {
+          "id": "fact_004",
+          "title": "Vienna State Opera: opened with Mozart’s Don Giovanni",
+          "text": "The Vienna State Opera opened on 25 May 1869 with a performance of Mozart’s Don Giovanni. The new building on the Ringstrasse was among the first major structures on the emerging grand boulevard and became a symbol of Vienna’s musical identity. It was designed by August Sicard von Sicardsburg and Eduard van der Nüll; neither architect lived to see its opening. The building was badly damaged during the 1945 bombing and reopened after reconstruction in 1955 with Beethoven’s Fidelio."
+        },
+        {
+          "id": "fact_005",
+          "title": "The Albertina: a print and drawing collection founded in 1776",
+          "text": "The Albertina’s graphic arts collection was founded in 1776 by Duke Albert of Saxe-Teschen. Today it holds more than one million drawings and prints, from the Late Gothic period to the present, including works by Dürer, Michelangelo, Rembrandt, Klimt and Schiele. The institution is housed in a former palace and combines historic state rooms with a major collection and changing exhibitions. The Albertina shows that Vienna’s cultural heritage consists not only of architecture but also of exceptional art collections."
+        },
+        {
+          "id": "fact_006",
+          "title": "The State Hall: the Baroque heart of the former Imperial Court Library",
+          "text": "The State Hall of the former Imperial Court Library was built between 1723 and 1726 under Emperor Charles VI, to designs by Johann Bernhard Fischer von Erlach and his son Joseph Emanuel. The almost 80-metre-long Baroque hall is decorated with frescoes by Daniel Gran and holds around 200,000 historic books. The collection includes the former private library of Prince Eugene of Savoy. Today the hall is one of the most striking historic interiors of the Austrian National Library."
+        },
+        {
+          "id": "fact_007",
+          "title": "The Plague Column: a memorial to the epidemic of 1679",
+          "text": "The plague epidemic of 1679 was one of the worst disasters in Vienna’s history. Emperor Leopold I vowed to erect a column if the city survived the outbreak. A temporary wooden monument was followed by the stone Trinity Column, solemnly unveiled in 1693. The Baroque monument on the Graben is about 21 metres high, and its elaborate sculptural programme expresses the religious interpretation of the city’s deliverance from the epidemic. Pestsäule is its familiar popular name; its official name is Dreifaltigkeitssäule, or Trinity Column."
+        },
+        {
+          "id": "fact_008",
+          "title": "The Burgtheater: from court theatre to a leading German-language stage",
+          "text": "The Burgtheater’s roots go back to a court theatre founded in 1776, which gradually became one of the most important German-language stages. The present building on Vienna’s Ringstrasse was designed by Gottfried Semper and Carl von Hasenauer. After fourteen years of construction, it was ceremonially opened on 14 October 1888. The Burgtheater thus links the long history of Austrian spoken theatre with the grand architecture of the Vienna Ringstrasse."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Catedral de San Esteban (Stephansdom)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Centro histórico de Viena: Patrimonio Mundial de tres épocas",
+          "text": "El centro histórico de Viena fue inscrito en la Lista del Patrimonio Mundial de la UNESCO en 2001. Su valor no reside en un monumento aislado, sino en un conjunto urbano coherente que muestra tres grandes etapas de la historia europea: el núcleo medieval surgido sobre el asentamiento romano, las transformaciones barrocas y la arquitectura representativa del Gründerzeit del siglo XIX. Desde el siglo XVI, Viena fue también uno de los principales centros musicales de Europa. El casco histórico reúne así el patrimonio político, arquitectónico y musical de la ciudad."
+        },
+        {
+          "id": "fact_002",
+          "title": "Stephansdom: emblema gótico con una torre de 136 metros",
+          "text": "La primera mención documental de la iglesia de San Esteban data de 1137; la primera iglesia románica fue consagrada en 1147. La catedral actual tomó forma principalmente durante los siglos XIV y XV. Su torre sur, terminada en 1433, alcanza los 136,4 metros y lleva siglos siendo uno de los símbolos más reconocibles de Viena. La catedral es la sede del arzobispo de Viena y su evolución arquitectónica refleja la transformación de la ciudad medieval en una metrópoli."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hofburg: seis siglos como residencia de los Habsburgo",
+          "text": "Durante más de 600 años, el Hofburg fue la residencia de los soberanos austríacos y, durante siglos, un centro del poder de los Habsburgo. La antigua fortaleza medieval del siglo XIII creció gradualmente hasta convertirse en un amplio complejo de alas y patios. Allí residía la corte y se celebraban reuniones políticas y ceremonias imperiales. Tras el fin de la monarquía, el conjunto conservó su función política; hoy alberga, entre otras instituciones, la Presidencia Federal de Austria. En el área postal 1010, la entrada de Michaelerkuppel es un punto de referencia importante."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ópera Estatal de Viena: inaugurada con Don Giovanni de Mozart",
+          "text": "La Ópera Estatal de Viena abrió sus puertas el 25 de mayo de 1869 con Don Giovanni, de Mozart. El nuevo edificio de la Ringstraße fue una de las primeras grandes construcciones del bulevar representativo y se convirtió en símbolo de la identidad musical de Viena. Fue diseñado por August Sicard von Sicardsburg y Eduard van der Nüll; ninguno de los dos arquitectos llegó a ver la inauguración. El edificio sufrió graves daños durante el bombardeo de 1945 y reabrió en 1955, tras su reconstrucción, con Fidelio de Beethoven."
+        },
+        {
+          "id": "fact_005",
+          "title": "Albertina: una colección gráfica fundada en 1776",
+          "text": "La colección de obra gráfica de la Albertina fue fundada en 1776 por iniciativa del duque Alberto de Sajonia-Teschen. Hoy conserva más de un millón de dibujos y estampas, desde el gótico tardío hasta la actualidad, incluidas obras de Durero, Miguel Ángel, Rembrandt, Klimt y Schiele. La institución ocupa un antiguo palacio y combina salones históricos con una colección destacada y exposiciones temporales. La Albertina demuestra que el patrimonio cultural de Viena no se limita a su arquitectura, sino que también incluye colecciones artísticas excepcionales."
+        },
+        {
+          "id": "fact_006",
+          "title": "Prunksaal: el corazón barroco de la antigua biblioteca imperial",
+          "text": "El Prunksaal de la antigua Biblioteca Imperial de la Corte se construyó entre 1723 y 1726 durante el reinado de Carlos VI, según los diseños de Johann Bernhard Fischer von Erlach y su hijo Joseph Emanuel. La sala barroca, de casi 80 metros de longitud, está decorada con frescos de Daniel Gran y conserva unos 200.000 libros históricos. Entre ellos se encuentra la antigua biblioteca privada del príncipe Eugenio de Saboya. Hoy es uno de los interiores históricos más impresionantes de la Biblioteca Nacional de Austria."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pestsäule: monumento a la epidemia de peste de 1679",
+          "text": "La epidemia de peste de 1679 fue una de las mayores catástrofes de la historia de Viena. El emperador Leopoldo I prometió levantar una columna si la ciudad superaba la enfermedad. Tras una versión provisional de madera, se construyó la columna pétrea de la Trinidad, inaugurada solemnemente en 1693. El monumento barroco del Graben mide unos 21 metros y su compleja composición escultórica expresa la interpretación religiosa de la superación de la epidemia. Pestsäule es su nombre popular; su denominación oficial es Dreifaltigkeitssäule, o Columna de la Trinidad."
+        },
+        {
+          "id": "fact_008",
+          "title": "Burgtheater: del teatro cortesano a una gran escena en lengua alemana",
+          "text": "Los orígenes del Burgtheater se remontan a un teatro cortesano fundado en 1776, que llegó a convertirse en uno de los escenarios más importantes en lengua alemana. El edificio actual de la Ringstraße fue diseñado por Gottfried Semper y Carl von Hasenauer. Tras catorce años de obras, se inauguró solemnemente el 14 de octubre de 1888. El Burgtheater une así la larga historia del teatro hablado austríaco con la arquitectura representativa de la Ringstraße vienesa."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Cathédrale Saint-Étienne (Stephansdom)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Centre historique de Vienne : un patrimoine mondial de trois époques",
+          "text": "Le centre historique de Vienne a été inscrit sur la Liste du patrimoine mondial de l’UNESCO en 2001. Sa valeur ne tient pas à un monument isolé, mais à un ensemble urbain cohérent qui révèle trois grandes strates de l’histoire européenne : le noyau médiéval développé sur l’ancienne implantation romaine, les transformations baroques et l’architecture représentative du Gründerzeit au XIXe siècle. Depuis le XVIe siècle, Vienne a également compté parmi les grands centres musicaux européens. Le centre ancien réunit ainsi un héritage politique, architectural et musical."
+        },
+        {
+          "id": "fact_002",
+          "title": "Stephansdom : un emblème gothique doté d’une tour de 136 mètres",
+          "text": "La première mention écrite de l’église Saint-Étienne date de 1137 ; la première église romane fut consacrée en 1147. La cathédrale actuelle a pris sa forme principalement aux XIVe et XVe siècles. Sa tour sud, achevée en 1433, atteint 136,4 mètres et constitue depuis des siècles l’un des repères les plus reconnaissables de Vienne. La cathédrale est le siège de l’archevêque de Vienne et son évolution architecturale reflète la transformation de la ville médiévale en métropole."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hofburg : six siècles de résidence des Habsbourg",
+          "text": "Pendant plus de 600 ans, le Hofburg fut la résidence des souverains autrichiens et, durant des siècles, un centre du pouvoir des Habsbourg. À l’origine forteresse médiévale du XIIIe siècle, il s’est progressivement étendu en un vaste ensemble d’ailes et de cours. La cour y résidait et les réunions politiques ainsi que les cérémonies impériales s’y déroulaient. Après la fin de la monarchie, le complexe a conservé un rôle politique ; il abrite aujourd’hui notamment la présidence fédérale autrichienne. Dans la zone postale 1010, l’entrée de la Michaelerkuppel constitue un repère important."
+        },
+        {
+          "id": "fact_004",
+          "title": "Opéra national de Vienne : inauguré avec Don Giovanni de Mozart",
+          "text": "Le Wiener Staatsoper a ouvert le 25 mai 1869 avec Don Giovanni de Mozart. Le nouvel édifice de la Ringstraße fut l’un des premiers grands bâtiments de ce boulevard monumental et devint un symbole de l’identité musicale de Vienne. Il fut conçu par August Sicard von Sicardsburg et Eduard van der Nüll ; aucun des deux architectes n’assista à son inauguration. Le bâtiment fut gravement endommagé lors du bombardement de 1945, puis rouvrit en 1955 après sa reconstruction, avec Fidelio de Beethoven."
+        },
+        {
+          "id": "fact_005",
+          "title": "Albertina : une collection d’arts graphiques fondée en 1776",
+          "text": "La collection d’arts graphiques de l’Albertina fut fondée en 1776 à l’initiative du duc Albert de Saxe-Teschen. Elle conserve aujourd’hui plus d’un million de dessins et d’estampes, du gothique tardif à l’époque contemporaine, notamment des œuvres de Dürer, Michel-Ange, Rembrandt, Klimt et Schiele. L’institution occupe un ancien palais et associe des salles historiques à une collection majeure et à des expositions temporaires. L’Albertina rappelle que le patrimoine culturel viennois comprend aussi des collections artistiques exceptionnelles, au-delà de son architecture."
+        },
+        {
+          "id": "fact_006",
+          "title": "Prunksaal : le cœur baroque de l’ancienne bibliothèque impériale",
+          "text": "Le Prunksaal de l’ancienne bibliothèque impériale de la Cour fut construit de 1723 à 1726 sous Charles VI, d’après les projets de Johann Bernhard Fischer von Erlach et de son fils Joseph Emanuel. Cette salle baroque de près de 80 mètres de long est ornée de fresques de Daniel Gran et conserve environ 200 000 livres historiques. Le fonds comprend également l’ancienne bibliothèque privée du prince Eugène de Savoie. La salle est aujourd’hui l’un des intérieurs historiques les plus remarquables de la Bibliothèque nationale autrichienne."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pestsäule : un monument à l’épidémie de peste de 1679",
+          "text": "L’épidémie de peste de 1679 fut l’une des plus grandes catastrophes de l’histoire de Vienne. L’empereur Léopold Ier promit d’ériger une colonne si la ville survivait à l’épidémie. Après une version provisoire en bois, la colonne de la Trinité en pierre fut inaugurée en 1693. Ce monument baroque du Graben mesure environ 21 mètres et son programme sculpté complexe exprime l’interprétation religieuse de la fin de l’épidémie. Pestsäule est son nom populaire ; son nom officiel est Dreifaltigkeitssäule, ou colonne de la Trinité."
+        },
+        {
+          "id": "fact_008",
+          "title": "Burgtheater : du théâtre de cour à une grande scène germanophone",
+          "text": "Les origines du Burgtheater remontent à un théâtre de cour fondé en 1776, devenu progressivement l’une des scènes germanophones les plus importantes. Le bâtiment actuel de la Ringstraße fut conçu par Gottfried Semper et Carl von Hasenauer. Après quatorze années de travaux, il fut inauguré le 14 octobre 1888. Le Burgtheater relie ainsi la longue histoire du théâtre parlé autrichien à l’architecture monumentale de la Ringstraße viennoise."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Cattedrale di Santo Stefano (Stephansdom)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Centro storico di Vienna: patrimonio mondiale di tre epoche",
+          "text": "Il centro storico di Vienna è stato iscritto nella Lista del Patrimonio Mondiale dell’UNESCO nel 2001. Il suo valore non risiede in un singolo monumento, ma in un insieme urbano coerente che mostra tre importanti stratificazioni della storia europea: il nucleo medievale sviluppatosi sull’insediamento romano, le trasformazioni barocche e l’architettura rappresentativa del Gründerzeit ottocentesco. Dal XVI secolo Vienna è stata inoltre uno dei principali centri musicali d’Europa. Il centro storico riunisce così il patrimonio politico, architettonico e musicale della città."
+        },
+        {
+          "id": "fact_002",
+          "title": "Stephansdom: simbolo gotico con una torre alta 136 metri",
+          "text": "La prima menzione documentaria della chiesa di Santo Stefano risale al 1137; la prima chiesa romanica fu consacrata nel 1147. La cattedrale attuale prese forma soprattutto nei secoli XIV e XV. La torre meridionale, completata nel 1433, raggiunge i 136,4 metri ed è da secoli uno dei simboli più riconoscibili di Vienna. La cattedrale è la sede dell’arcivescovo di Vienna e la sua storia edilizia riflette la trasformazione della città medievale in metropoli."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hofburg: sei secoli di residenza degli Asburgo",
+          "text": "Per oltre 600 anni l’Hofburg fu la residenza dei sovrani austriaci e, per secoli, un centro del potere asburgico. In origine fortezza medievale del XIII secolo, si ampliò gradualmente fino a diventare un vasto complesso di ali e cortili. Qui risiedeva la corte e si svolgevano incontri politici e cerimonie imperiali. Dopo la fine della monarchia il complesso mantenne un ruolo politico; oggi ospita, tra l’altro, la Presidenza federale austriaca. Nell’area postale 1010, l’ingresso della Michaelerkuppel è un importante punto di riferimento."
+        },
+        {
+          "id": "fact_004",
+          "title": "Opera di Stato di Vienna: inaugurata con il Don Giovanni di Mozart",
+          "text": "La Wiener Staatsoper inaugurò il 25 maggio 1869 con il Don Giovanni di Mozart. Il nuovo edificio sulla Ringstraße fu una delle prime grandi costruzioni del boulevard monumentale e divenne un simbolo dell’identità musicale viennese. Fu progettato da August Sicard von Sicardsburg ed Eduard van der Nüll; nessuno dei due architetti visse abbastanza da assistere all’inaugurazione. L’edificio fu gravemente danneggiato dai bombardamenti del 1945 e riaprì nel 1955, dopo la ricostruzione, con il Fidelio di Beethoven."
+        },
+        {
+          "id": "fact_005",
+          "title": "Albertina: una collezione grafica fondata nel 1776",
+          "text": "La collezione di grafica dell’Albertina fu fondata nel 1776 per iniziativa del duca Alberto di Sassonia-Teschen. Oggi conserva oltre un milione di disegni e stampe, dal tardo gotico all’età contemporanea, comprese opere di Dürer, Michelangelo, Rembrandt, Klimt e Schiele. L’istituzione ha sede in un antico palazzo e unisce sale storiche di rappresentanza, una collezione importante e mostre temporanee. L’Albertina ricorda che il patrimonio culturale di Vienna comprende non solo architettura, ma anche raccolte artistiche eccezionali."
+        },
+        {
+          "id": "fact_006",
+          "title": "Prunksaal: il cuore barocco dell’antica biblioteca imperiale",
+          "text": "Il Prunksaal dell’antica Biblioteca imperiale di corte fu costruito tra il 1723 e il 1726 sotto Carlo VI, su progetto di Johann Bernhard Fischer von Erlach e di suo figlio Joseph Emanuel. La sala barocca, lunga quasi 80 metri, è decorata con affreschi di Daniel Gran e conserva circa 200.000 libri storici. La raccolta comprende anche l’antica biblioteca privata del principe Eugenio di Savoia. Oggi la sala è uno degli ambienti storici più notevoli della Biblioteca nazionale austriaca."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pestsäule: monumento all’epidemia di peste del 1679",
+          "text": "L’epidemia di peste del 1679 fu una delle peggiori catastrofi nella storia di Vienna. L’imperatore Leopoldo I promise di erigere una colonna se la città fosse sopravvissuta al contagio. Dopo una prima versione provvisoria in legno, la colonna in pietra della Trinità fu inaugurata solennemente nel 1693. Il monumento barocco sul Graben è alto circa 21 metri e la sua complessa composizione scultorea esprime l’interpretazione religiosa della fine dell’epidemia. Pestsäule è il nome popolare; quello ufficiale è Dreifaltigkeitssäule, colonna della Trinità."
+        },
+        {
+          "id": "fact_008",
+          "title": "Burgtheater: dal teatro di corte a un grande palcoscenico in lingua tedesca",
+          "text": "Le origini del Burgtheater risalgono a un teatro di corte fondato nel 1776, divenuto gradualmente uno dei palcoscenici più importanti in lingua tedesca. L’attuale edificio sulla Ringstraße fu progettato da Gottfried Semper e Carl von Hasenauer. Dopo quattordici anni di lavori, venne inaugurato solennemente il 14 ottobre 1888. Il Burgtheater unisce così la lunga storia del teatro di prosa austriaco all’architettura rappresentativa della Ringstraße viennese."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Stephansdom (Sint-Stefanuskathedraal)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Historisch centrum van Wenen: werelderfgoed uit drie tijdperken",
+          "text": "Het historische centrum van Wenen werd in 2001 opgenomen op de Werelderfgoedlijst van UNESCO. De waarde ligt niet in één afzonderlijk monument, maar in een samenhangend stadslandschap dat drie belangrijke lagen van de Europese geschiedenis toont: de middeleeuwse kern die op de Romeinse nederzetting voortbouwde, de barokke verbouwingen en de monumentale architectuur uit de Gründerzeit van de negentiende eeuw. Vanaf de zestiende eeuw was Wenen bovendien een van Europa’s belangrijkste muziekcentra. De oude binnenstad verenigt zo politiek, architectonisch en muzikaal erfgoed."
+        },
+        {
+          "id": "fact_002",
+          "title": "Stephansdom: gotisch herkenningspunt met een toren van 136 meter",
+          "text": "De eerste schriftelijke vermelding van de Sint-Stefanuskerk dateert uit 1137; de eerste romaanse kerk werd in 1147 ingewijd. De huidige kathedraal kreeg vooral in de veertiende en vijftiende eeuw haar vorm. De zuidelijke toren, voltooid in 1433, is 136,4 meter hoog en behoort al eeuwen tot de bekendste herkenningspunten van Wenen. De kathedraal is de zetel van de aartsbisschop van Wenen. Haar bouwgeschiedenis weerspiegelt hoe de middeleeuwse stad uitgroeide tot een metropool."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hofburg: zes eeuwen lang residentie van de Habsburgers",
+          "text": "De Hofburg was meer dan 600 jaar de residentie van de Oostenrijkse vorsten en eeuwenlang een centrum van de Habsburgse macht. De oorspronkelijke middeleeuwse burcht uit de dertiende eeuw groeide geleidelijk uit tot een uitgestrekt complex van vleugels en binnenplaatsen. Het hof verbleef er en politieke besprekingen en keizerlijke plechtigheden vonden er plaats. Na het einde van de monarchie behield het complex een politieke functie; tegenwoordig is onder meer de Oostenrijkse bondspresident er gevestigd. Voor postcodegebied 1010 is de ingang bij de Michaelerkuppel een belangrijk oriëntatiepunt."
+        },
+        {
+          "id": "fact_004",
+          "title": "Weense Staatsopera: geopend met Mozarts Don Giovanni",
+          "text": "De Wiener Staatsoper opende op 25 mei 1869 met Mozarts Don Giovanni. Het nieuwe gebouw aan de Ringstraße was een van de eerste grote bouwwerken aan deze monumentale boulevard en werd een symbool van de muzikale identiteit van Wenen. Het ontwerp was van August Sicard von Sicardsburg en Eduard van der Nüll; geen van beide architecten maakte de opening mee. Het gebouw raakte zwaar beschadigd bij het bombardement van 1945 en heropende na de wederopbouw in 1955 met Beethovens Fidelio."
+        },
+        {
+          "id": "fact_005",
+          "title": "Albertina: grafische collectie opgericht in 1776",
+          "text": "De grafische collectie van de Albertina werd in 1776 opgericht op initiatief van hertog Albert van Saksen-Teschen. Tegenwoordig omvat zij meer dan een miljoen tekeningen en prenten, van de laatgotiek tot nu, waaronder werken van Dürer, Michelangelo, Rembrandt, Klimt en Schiele. De instelling is gevestigd in een voormalig paleis en combineert historische pronkvertrekken met een belangrijke collectie en wisselende tentoonstellingen. De Albertina laat zien dat het culturele erfgoed van Wenen niet alleen uit architectuur bestaat, maar ook uit uitzonderlijke kunstcollecties."
+        },
+        {
+          "id": "fact_006",
+          "title": "Prunksaal: het barokke hart van de voormalige keizerlijke bibliotheek",
+          "text": "De Prunksaal van de voormalige Keizerlijke Hofbibliotheek werd tussen 1723 en 1726 onder keizer Karel VI gebouwd, naar ontwerpen van Johann Bernhard Fischer von Erlach en zijn zoon Joseph Emanuel. De bijna 80 meter lange barokke zaal is versierd met fresco’s van Daniel Gran en bevat ongeveer 200.000 historische boeken. Tot de collectie behoort ook de voormalige privébibliotheek van prins Eugenius van Savoye. Tegenwoordig is de zaal een van de meest indrukwekkende historische interieurs van de Oostenrijkse Nationale Bibliotheek."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pestsäule: monument ter herinnering aan de pestepidemie van 1679",
+          "text": "De pestepidemie van 1679 was een van de grootste rampen uit de geschiedenis van Wenen. Keizer Leopold I beloofde een zuil te laten oprichten als de stad de ziekte zou overleven. Na een tijdelijke houten versie werd de stenen Drievuldigheidszuil in 1693 plechtig ingewijd. Het barokke monument aan de Graben is ongeveer 21 meter hoog; de complexe beeldengroep verbeeldt de religieuze interpretatie van het overwinnen van de epidemie. Pestsäule is de gebruikelijke volksnaam; de officiële naam is Dreifaltigkeitssäule, Drievuldigheidszuil."
+        },
+        {
+          "id": "fact_008",
+          "title": "Burgtheater: van hoftheater tot een toonaangevend Duitstalig toneel",
+          "text": "De geschiedenis van het Burgtheater gaat terug tot een hoftheater dat in 1776 werd opgericht en uitgroeide tot een van de belangrijkste Duitstalige toneelgezelschappen. Het huidige gebouw aan de Weense Ringstraße werd ontworpen door Gottfried Semper en Carl von Hasenauer. Na veertien jaar bouwen werd het op 14 oktober 1888 feestelijk geopend. Het Burgtheater verbindt zo de lange geschiedenis van het Oostenrijkse toneel met de monumentale architectuur van de Weense Ringstraße."
+        }
+      ]
+    }
+  }
 }
