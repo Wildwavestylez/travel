@@ -1,4 +1,416 @@
 {
   "postcode": "91909",
-  "status": "placeholder"
+  "city": "Bohdanovce nad Trnavou",
+  "district": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "representative_place": "Historické centrum Bohdanoviec nad Trnavou pri farskom kostole sv. Petra a Pavla",
+  "representative_point": {
+    "lat": 48.435381,
+    "lon": 17.540936
+  },
+  "access_point": {
+    "lat": 48.435381,
+    "lon": 17.540936
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Pravěké osídlení a velkomoravské pohřebiště u Trnávky",
+      "text": "Úrodné terasy na levém břehu Trnávky přitahovaly obyvatele už v neolitu. Archeologické výzkumy na Vŕšku a u bývalé pánské i obecní cihelny doložily kulturu s lineární keramikou, želiezovskou a lengyelskou kulturu i moravsko-slovenskou malovanou keramiku. Ze starší doby bronzové pocházejí nálezy maďarovské kultury. Významné je také slovanské pohřebiště odkryté při stavbě domů na Vŕšku a datované přibližně do roku 850; další sídliště a pec v polohách Horný mlyn a Horné pole spadají do 9.–12. století. Odborná studie navíc publikovala soubor římských provinciálních artefaktů a vyslovila hypotézu o možné vojenské základně z doby markomanských válek, ta však zatím nebyla prokázána.",
+      "category": "heritage_and_monuments",
+      "priority": "C",
+      "sources": [
+        "https://www.bohdanovce.sk/obec/o-obci/historia/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_91bb0a16-ab70-4a0d-8ff0-b10e99319f84",
+        "https://cevnad.sav.sk/aktivita_1_1/SZ_51.pdf"
+      ],
+      "location": {
+        "name": "Archeologické polohy v katastri Bohdanoviec – orientačný bod v obci",
+        "lat": 48.42996,
+        "lon": 17.5447,
+        "type": "archaeological_site",
+        "accuracy": "area_representative",
+        "source": "https://www.geonames.org/3061022/bohdanovce-nad-trnavou.html",
+        "address": null
+      },
+      "map_category": "archaeological_site"
+    },
+    {
+      "id": "fact_002",
+      "title": "Gotický kostel sv. Petra a Pavla a jeho opevnění",
+      "text": "Farní kostel sv. Petra a Pavla patří k nejvýznamnějším historickým stavbám Bohdanoviec. Nejstarší dochovanou částí je polygonálně uzavřené presbyterium s gotickou křížovou žebrovou klenbou; kostelní loď k němu byla přistavěna roku 1397. Osmiboká věž vznikla v první polovině 16. století. Po roce 1621 byl chrám opraven a opevněn, ale roku 1623 jej poškodila dělostřelecká palba vojsk Gabriela Bethlena. Při rozsáhlé přestavbě a rozšíření v roce 1940 byla zachována nejhodnotnější gotická svatyně a západní věž; původní presbyterium dnes slouží jako boční kaple. Kostel je národní kulturní památkou.",
+      "category": "architecture_and_urbanism",
+      "priority": "C",
+      "sources": [
+        "https://www.bohdanovce.sk/obec/farnost-bohdanovce-nad-trnavou/",
+        "https://www.pamiatkynaslovensku.sk/bohdanovce-nad-trnavou-kostol-sv-petra-a-pavla"
+      ],
+      "location": {
+        "name": "Farský kostol svätých Petra a Pavla, Bohdanovce nad Trnavou",
+        "lat": 48.435381,
+        "lon": 17.540936,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/bohdanovce-nad-trnavou-kostol-sv-petra-a-pavla",
+        "address": null
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_003",
+      "title": "Kaple sv. Jana Nepomuckého a zvon z roku 1803",
+      "text": "Kapli sv. Jana Nepomuckého nechal roku 1835 postavit farář Ján Salava. Na její základinu věnoval místní rolník Pavol Horváth 20 zlatých a při stavbě byl použit kámen ze zdi odstraňované při rozšiřování hřbitova. Kanonická vizitace z roku 1847 zaznamenala, že kaple měla kapitál 50 zlatých. V její věžičce se nachází zvon s nápisem „Mors fugit aeternum anno 1803“, tedy zvon starší než samotná kaple. Objekt chátral, ale místní obyvatelé jej roku 1969 opravili; na obnově se nejvíce podíleli Karol Slezák a František Počuch. Jde o drobnou, ale dobře doloženou součást místní sakrální krajiny.",
+      "category": "heritage_and_monuments",
+      "priority": "D",
+      "sources": [
+        "https://www.bohdanovce.sk/obec/farnost-bohdanovce-nad-trnavou/",
+        "https://www.pamiatkynaslovensku.sk/bohdanovce-nad-trnavou-kaplnka-sv-jana-nepomuckeho"
+      ],
+      "location": {
+        "name": "Kaplnka svätého Jána Nepomuckého, Bohdanovce nad Trnavou",
+        "lat": 48.430362,
+        "lon": 17.544271,
+        "type": "chapel",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/bohdanovce-nad-trnavou-kaplnka-sv-jana-nepomuckeho",
+        "address": null
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_004",
+      "title": "Ján Kováčik a počátky slovenského ochotnického divadla v obci",
+      "text": "Bohdanovce mají doloženou divadelní tradici už od 19. století. Místní učitel Ján Kováčik připravil s dětmi první slovenské divadelní představení v obci během fašangů roku 1876; v roce 1877 na něj navázal. Pro první vystoupení vybral úryvek z hry Jakuba Grajchmanna Romanca. Nešlo tedy o první slovenské představení v celostátním měřítku, ale o raný a přesně doložený začátek místního slovenského ochotnického divadla. Obec si uchovala také specifickou variantu západoslovenského kroje a místní výšivky; folklorní soubor Žofia, založený roku 2000, udržuje regionální písňovou tradici.",
+      "category": "culture_and_industry",
+      "priority": "C",
+      "sources": [
+        "https://www.bohdanovce.sk/e_download.php?file=data%2Feditor%2Fmini20sk_3.pdf&original=bohdanovce.pdf",
+        "https://www.bohdanovce.sk/obec/kultura-a-umenie/o-kulture-v-obci/"
+      ],
+      "location": {
+        "name": "Historické centrum Bohdanoviec – orientačný bod pre miestnu divadelnú tradíciu",
+        "lat": 48.42996,
+        "lon": 17.5447,
+        "type": "cultural_center",
+        "accuracy": "area_representative",
+        "source": "https://www.geonames.org/3061022/bohdanovce-nad-trnavou.html",
+        "address": null
+      },
+      "map_category": "local_culture"
+    },
+    {
+      "id": "fact_005",
+      "title": "Bohdanovce: středověká Bogdanova Ves, mlýny a pivovar",
+      "text": "Bohdanovce nad Trnavou vznikly pravděpodobně koncem 12. století; první písemná zmínka pochází z let 1332–1337, kdy byly v soupisu papežských desátků uvedeny jako Podvas či Podans a měly vlastní faru. Záznam z roku 1373 používá podobu Bogdanch, vykládanou jako Bogdanova Ves. Ve středověku patřila obec ke královským majetkům Svätého Jura a Pezinka, od 16. století byla rozdělena mezi panství Červený Kameň a Ostrý Kameň. Roku 1543 zde panství Červený Kameň evidovalo 33 rodin. V roce 1720 měla obec mlýn a 25 daňovníků; v 18. století zde pracoval také pivovar a později jsou doloženy tři mlýny. V roce 1828 stálo v obci 74 domů a žilo 527 obyvatel, převážně zemědělců a vinařů.",
+      "category": "history",
+      "priority": "C",
+      "sources": [
+        "https://www.bohdanovce.sk/obec/o-obci/historia/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_91bb0a16-ab70-4a0d-8ff0-b10e99319f84",
+        "https://www.bohdanovce.sk/obec/o-obci/fakty-a-cisla/"
+      ],
+      "location": {
+        "name": "Historické jadro Bohdanoviec nad Trnavou – orientačný bod",
+        "lat": 48.42996,
+        "lon": 17.5447,
+        "type": "historic_settlement",
+        "accuracy": "area_representative",
+        "source": "https://www.geonames.org/3061022/bohdanovce-nad-trnavou.html",
+        "address": null
+      },
+      "map_category": "historic_city"
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "https://www.posta.sk/psc",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Oficiálne vyhľadávanie PSČ Slovenskej pošty a oficiálna adresa obce",
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": null,
+    "postcode_override_reason": null,
+    "geographic_authority": "Ústredný portál verejnej správy a oficiálne údaje obce Bohdanovce nad Trnavou; polohy objektov doložené zdrojmi pri jednotlivých faktoch."
+  },
+  "sources": [
+    {
+      "title": "Slovenská pošta – Vyhľadávanie PSČ",
+      "url": "https://www.posta.sk/psc",
+      "type": "official"
+    },
+    {
+      "title": "Obec Bohdanovce nad Trnavou – Kontakt",
+      "url": "https://www.bohdanovce.sk/kontakt/",
+      "type": "official"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – Informácie o obci Bohdanovce nad Trnavou",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_91bb0a16-ab70-4a0d-8ff0-b10e99319f84",
+      "type": "official"
+    },
+    {
+      "title": "Obec Bohdanovce nad Trnavou – História",
+      "url": "https://www.bohdanovce.sk/obec/o-obci/historia/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Bohdanovce nad Trnavou – Farnosť a farský kostol",
+      "url": "https://www.bohdanovce.sk/obec/farnost-bohdanovce-nad-trnavou/",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Bohdanovce nad Trnavou, Kostol sv. Petra a Pavla",
+      "url": "https://www.pamiatkynaslovensku.sk/bohdanovce-nad-trnavou-kostol-sv-petra-a-pavla",
+      "type": "specialist"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Bohdanovce nad Trnavou, Kaplnka sv. Jána Nepomuckého",
+      "url": "https://www.pamiatkynaslovensku.sk/bohdanovce-nad-trnavou-kaplnka-sv-jana-nepomuckeho",
+      "type": "specialist"
+    },
+    {
+      "title": "Obec Bohdanovce nad Trnavou – O kultúre v obci",
+      "url": "https://www.bohdanovce.sk/obec/kultura-a-umenie/o-kulture-v-obci/",
+      "type": "official"
+    },
+    {
+      "title": "Marián Babirát – Bohdanovce nad Trnavou v dátach",
+      "url": "https://www.bohdanovce.sk/e_download.php?file=data%2Feditor%2Fmini20sk_3.pdf&original=bohdanovce.pdf",
+      "type": "archive"
+    },
+    {
+      "title": "Archeologický ústav SAV – Archeologické nálezy k osídleniu Bohdanoviec nad Trnavou",
+      "url": "https://cevnad.sav.sk/aktivita_1_1/SZ_51.pdf",
+      "type": "university"
+    },
+    {
+      "title": "Obec Bohdanovce nad Trnavou – Fakty a čísla",
+      "url": "https://www.bohdanovce.sk/obec/o-obci/fakty-a-cisla/",
+      "type": "official"
+    },
+    {
+      "title": "GeoNames – Bohdanovce nad Trnavou",
+      "url": "https://www.geonames.org/3061022/bohdanovce-nad-trnavou.html",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Historické centrum Bohdanoviec nad Trnavou u farního kostela sv. Petra a Pavla",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Pravěké osídlení a velkomoravské pohřebiště u Trnávky",
+          "text": "Úrodné terasy na levém břehu Trnávky přitahovaly obyvatele už v neolitu. Archeologické výzkumy na Vŕšku a u bývalé pánské i obecní cihelny doložily kulturu s lineární keramikou, želiezovskou a lengyelskou kulturu i moravsko-slovenskou malovanou keramiku. Ze starší doby bronzové pocházejí nálezy maďarovské kultury. Významné je také slovanské pohřebiště odkryté při stavbě domů na Vŕšku a datované přibližně do roku 850; další sídliště a pec v polohách Horný mlyn a Horné pole spadají do 9.–12. století. Odborná studie navíc publikovala soubor římských provinciálních artefaktů a vyslovila hypotézu o možné vojenské základně z doby markomanských válek, ta však zatím nebyla prokázána."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gotický kostel sv. Petra a Pavla a jeho opevnění",
+          "text": "Farní kostel sv. Petra a Pavla patří k nejvýznamnějším historickým stavbám Bohdanoviec. Nejstarší dochovanou částí je polygonálně uzavřené presbyterium s gotickou křížovou žebrovou klenbou; kostelní loď k němu byla přistavěna roku 1397. Osmiboká věž vznikla v první polovině 16. století. Po roce 1621 byl chrám opraven a opevněn, ale roku 1623 jej poškodila dělostřelecká palba vojsk Gabriela Bethlena. Při rozsáhlé přestavbě a rozšíření v roce 1940 byla zachována nejhodnotnější gotická svatyně a západní věž; původní presbyterium dnes slouží jako boční kaple. Kostel je národní kulturní památkou."
+        },
+        {
+          "id": "fact_003",
+          "title": "Kaple sv. Jana Nepomuckého a zvon z roku 1803",
+          "text": "Kapli sv. Jana Nepomuckého nechal roku 1835 postavit farář Ján Salava. Na její základinu věnoval místní rolník Pavol Horváth 20 zlatých a při stavbě byl použit kámen ze zdi odstraňované při rozšiřování hřbitova. Kanonická vizitace z roku 1847 zaznamenala, že kaple měla kapitál 50 zlatých. V její věžičce se nachází zvon s nápisem „Mors fugit aeternum anno 1803“, tedy zvon starší než samotná kaple. Objekt chátral, ale místní obyvatelé jej roku 1969 opravili; na obnově se nejvíce podíleli Karol Slezák a František Počuch. Jde o drobnou, ale dobře doloženou součást místní sakrální krajiny."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ján Kováčik a počátky slovenského ochotnického divadla v obci",
+          "text": "Bohdanovce mají doloženou divadelní tradici už od 19. století. Místní učitel Ján Kováčik připravil s dětmi první slovenské divadelní představení v obci během fašangů roku 1876; v roce 1877 na něj navázal. Pro první vystoupení vybral úryvek z hry Jakuba Grajchmanna Romanca. Nešlo tedy o první slovenské představení v celostátním měřítku, ale o raný a přesně doložený začátek místního slovenského ochotnického divadla. Obec si uchovala také specifickou variantu západoslovenského kroje a místní výšivky; folklorní soubor Žofia, založený roku 2000, udržuje regionální písňovou tradici."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bohdanovce: středověká Bogdanova Ves, mlýny a pivovar",
+          "text": "Bohdanovce nad Trnavou vznikly pravděpodobně koncem 12. století; první písemná zmínka pochází z let 1332–1337, kdy byly v soupisu papežských desátků uvedeny jako Podvas či Podans a měly vlastní faru. Záznam z roku 1373 používá podobu Bogdanch, vykládanou jako Bogdanova Ves. Ve středověku patřila obec ke královským majetkům Svätého Jura a Pezinka, od 16. století byla rozdělena mezi panství Červený Kameň a Ostrý Kameň. Roku 1543 zde panství Červený Kameň evidovalo 33 rodin. V roce 1720 měla obec mlýn a 25 daňovníků; v 18. století zde pracoval také pivovar a později jsou doloženy tři mlýny. V roce 1828 stálo v obci 74 domů a žilo 527 obyvatel, převážně zemědělců a vinařů."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Historischer Ortskern von Bohdanovce nad Trnavou an der Pfarrkirche St. Peter und Paul",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Prähistorische Besiedlung und großmährisches Gräberfeld am Fluss Trnávka",
+          "text": "Die fruchtbaren Terrassen am linken Ufer der Trnávka zogen bereits in der Jungsteinzeit Siedler an. Ausgrabungen am Vŕšok und bei ehemaligen Ziegeleien belegen die Linienbandkeramik, die Želiezovce- und Lengyel-Kultur sowie mährisch-slowakische bemalte Keramik. Funde der Maďarovce-Kultur stammen aus der älteren Bronzezeit. Bedeutend ist auch ein slawisches Gräberfeld am Vŕšok, das auf etwa 850 datiert wird; weitere Siedlungen und ein Ofen bei Horný mlyn und Horné pole gehören ins 9.–12. Jahrhundert. Eine Fachstudie veröffentlichte außerdem römische Provinzialartefakte und erwog einen möglichen Militärstützpunkt aus der Zeit der Markomannenkriege; diese Hypothese ist bislang nicht bewiesen."
+        },
+        {
+          "id": "fact_002",
+          "title": "Die gotische Kirche St. Peter und Paul und ihre Befestigung",
+          "text": "Die Pfarrkirche St. Peter und Paul gehört zu den wichtigsten historischen Bauwerken von Bohdanovce. Der älteste erhaltene Teil ist der polygonal geschlossene Chor mit gotischem Kreuzrippengewölbe; das Kirchenschiff wurde 1397 angebaut. Der achteckige Turm entstand in der ersten Hälfte des 16. Jahrhunderts. Nach 1621 wurde die Kirche repariert und befestigt, 1623 jedoch durch Artilleriebeschuss der Truppen Gabriels Bethlen beschädigt. Beim umfassenden Umbau und der Erweiterung 1940 blieben der wertvollste gotische Chor und der Westturm erhalten; der alte Chor dient heute als Seitenkapelle. Die Kirche ist ein nationales Kulturdenkmal."
+        },
+        {
+          "id": "fact_003",
+          "title": "Die Kapelle des heiligen Johannes Nepomuk und ihre Glocke von 1803",
+          "text": "Die Kapelle des heiligen Johannes Nepomuk ließ Pfarrer Ján Salava 1835 errichten. Der örtliche Bauer Pavol Horváth stiftete 20 Gulden für die Gründung; beim Bau wurde Stein aus einer Mauer wiederverwendet, die bei der Erweiterung des Friedhofs abgetragen worden war. Eine kanonische Visitation von 1847 verzeichnete ein Stiftungskapital von 50 Gulden. Im kleinen Turm hängt eine Glocke mit der Inschrift „Mors fugit aeternum anno 1803“ – sie ist also älter als die Kapelle selbst. Das Gebäude verfiel zeitweise, wurde aber 1969 von Einwohnern restauriert; besonders engagierten sich Karol Slezák und František Počuch. Die Kapelle ist ein kleines, gut dokumentiertes Element der örtlichen Sakrallandschaft."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ján Kováčik und die Anfänge des slowakischen Laienspiels im Ort",
+          "text": "Bohdanovce besitzt eine dokumentierte Theatertradition seit dem 19. Jahrhundert. Der Lehrer Ján Kováčik bereitete mit Kindern während der Faschingszeit 1876 das erste slowakischsprachige Theaterstück im Ort vor; 1877 folgte eine weitere Aufführung. Für das erste Spiel wählte er einen Auszug aus Jakub Grajchmanns Stück Romanca. Es war also nicht die erste slowakische Aufführung im ganzen Land, sondern der frühe und genau belegte Beginn des örtlichen slowakischen Laienspiels. Die Gemeinde bewahrt außerdem eine besondere Variante der westslowakischen Tracht und lokale Stickereien. Der 2000 gegründete Folklorechor Žofia pflegt die regionalen Volkslieder."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bohdanovce: das mittelalterliche Bogdanova Ves, Mühlen und Brauerei",
+          "text": "Bohdanovce nad Trnavou entstand vermutlich gegen Ende des 12. Jahrhunderts; die erste schriftliche Erwähnung stammt aus den Jahren 1332–1337, als der Ort in einem Verzeichnis der päpstlichen Zehnten als Podvas oder Podans mit eigener Pfarrei erscheint. Ein Eintrag von 1373 verwendet die Form Bogdanch, die als Bogdanova Ves gedeutet wird. Im Mittelalter gehörte das Dorf zu den königlichen Besitzungen von Svätý Jur und Pezinok; ab dem 16. Jahrhundert war es zwischen den Herrschaften Červený Kameň und Ostrý Kameň aufgeteilt. 1543 zählte die Herrschaft Červený Kameň hier 33 Familien. 1720 gab es eine Mühle und 25 Steuerpflichtige; im 18. Jahrhundert arbeitete auch eine Brauerei, später sind drei Mühlen belegt. 1828 hatte der Ort 74 Häuser und 527 Einwohner, überwiegend Bauern und Winzer."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Historic centre of Bohdanovce nad Trnavou by the Parish Church of St Peter and St Paul",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Prehistoric settlement and a Great Moravian cemetery by the Trnávka",
+          "text": "The fertile terraces on the left bank of the Trnávka attracted settlers as early as the Neolithic period. Archaeological work at Vŕšok and former manor and municipal brickyards documented Linear Pottery, Želiezovce and Lengyel cultures, as well as Moravian-Slovak painted pottery. Finds of the Maďarovce culture date to the Early Bronze Age. A major discovery was a Slavic cemetery at Vŕšok, dated to around 850; further settlements and a furnace at Horný mlyn and Horné pole belong to the 9th–12th centuries. A scholarly study also published Roman provincial artefacts and raised the possibility of a nearby military base during the Marcomannic Wars, but that hypothesis has not been proven."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Gothic Church of St Peter and St Paul and its fortifications",
+          "text": "The Parish Church of St Peter and St Paul is one of Bohdanovce’s most important historic buildings. Its oldest surviving part is the polygonal chancel with a Gothic rib vault; the nave was added in 1397. The octagonal tower dates to the first half of the 16th century. After 1621 the church was repaired and fortified, but in 1623 it was damaged by artillery fire from the forces of Gabriel Bethlen. During a major rebuilding and enlargement in 1940, the most valuable Gothic sanctuary and the western tower were preserved; the old chancel now serves as a side chapel. The church is a national cultural monument."
+        },
+        {
+          "id": "fact_003",
+          "title": "The Chapel of St John of Nepomuk and its 1803 bell",
+          "text": "The Chapel of St John of Nepomuk was built in 1835 by parish priest Ján Salava. Local farmer Pavol Horváth donated 20 florins to its foundation, and stone from a wall removed during the cemetery’s enlargement was reused in the construction. A canonical visitation in 1847 recorded an endowment of 50 florins. The small tower contains a bell inscribed “Mors fugit aeternum anno 1803”, making it older than the chapel itself. The building later deteriorated but was restored by local residents in 1969, with Karol Slezák and František Počuch making major contributions. It is a modest but well-documented part of the village’s religious landscape."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ján Kováčik and the beginnings of Slovak amateur theatre in the village",
+          "text": "Bohdanovce has a documented theatre tradition dating to the 19th century. In 1876, during the carnival season, teacher Ján Kováčik prepared the village’s first Slovak-language theatrical performance with children; another followed in 1877. For the first performance he chose an excerpt from Jakub Grajchmann’s play Romanca. This was not the first Slovak-language performance in the country, but it was an early and precisely documented beginning of local Slovak amateur theatre. The village also preserves a distinctive variant of western Slovak folk costume and local embroidery. The Žofia folk ensemble, founded in 2000, keeps regional folk songs alive."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bohdanovce: medieval Bogdanova Ves, mills and a brewery",
+          "text": "Bohdanovce nad Trnavou probably originated in the late 12th century; its first written record dates from 1332–1337, when it appears in a papal tithe register as Podvas or Podans with its own parish. A record from 1373 uses the form Bogdanch, interpreted as Bogdanova Ves. In the Middle Ages the village belonged to the royal estates of Svätý Jur and Pezinok; from the 16th century it was divided between the Červený Kameň and Ostrý Kameň estates. In 1543 the Červený Kameň estate recorded 33 families here. In 1720 the village had a mill and 25 taxpayers; a brewery operated in the 18th century and three mills are documented later. In 1828 there were 74 houses and 527 inhabitants, mostly farmers and winegrowers."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Centro histórico de Bohdanovce nad Trnavou junto a la iglesia parroquial de San Pedro y San Pablo",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Poblamiento prehistórico y cementerio de la Gran Moravia junto al Trnávka",
+          "text": "Las fértiles terrazas de la orilla izquierda del Trnávka atrajeron pobladores desde el Neolítico. Las investigaciones arqueológicas en Vŕšok y en antiguas tejerías señoriales y municipales documentaron las culturas de la cerámica lineal, Želiezovce y Lengyel, además de cerámica pintada moravo-eslovaca. Los hallazgos de la cultura Maďarovce corresponden a la Edad del Bronce antigua. Destaca un cementerio eslavo descubierto en Vŕšok y fechado hacia el año 850; otros asentamientos y un horno en Horný mlyn y Horné pole pertenecen a los siglos IX–XII. Un estudio académico publicó también artefactos romanos provinciales y planteó la posibilidad de una base militar cercana durante las guerras marcomanas, pero esa hipótesis no está demostrada."
+        },
+        {
+          "id": "fact_002",
+          "title": "La iglesia gótica de San Pedro y San Pablo y sus fortificaciones",
+          "text": "La iglesia parroquial de San Pedro y San Pablo es uno de los edificios históricos más importantes de Bohdanovce. Su parte conservada más antigua es el presbiterio poligonal con bóveda gótica de nervios; la nave se añadió en 1397. La torre octogonal data de la primera mitad del siglo XVI. Después de 1621 la iglesia fue reparada y fortificada, pero en 1623 sufrió daños por la artillería de las tropas de Gabriel Bethlen. Durante la gran reconstrucción y ampliación de 1940 se conservaron el santuario gótico más valioso y la torre occidental; el antiguo presbiterio sirve hoy como capilla lateral. La iglesia es monumento cultural nacional."
+        },
+        {
+          "id": "fact_003",
+          "title": "La capilla de San Juan Nepomuceno y su campana de 1803",
+          "text": "La capilla de San Juan Nepomuceno fue construida en 1835 por el párroco Ján Salava. El agricultor local Pavol Horváth donó 20 florines para su fundación y se reutilizó piedra de un muro retirado al ampliar el cementerio. Una visita canónica de 1847 registró un capital de 50 florines. En la pequeña torre hay una campana con la inscripción “Mors fugit aeternum anno 1803”, por lo que es anterior a la propia capilla. El edificio se deterioró con el tiempo, pero los vecinos lo restauraron en 1969; Karol Slezák y František Počuch participaron especialmente en las obras. Es un elemento modesto, pero bien documentado, del paisaje religioso local."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ján Kováčik y los comienzos del teatro aficionado eslovaco en el pueblo",
+          "text": "Bohdanovce conserva una tradición teatral documentada desde el siglo XIX. En 1876, durante el carnaval, el maestro Ján Kováčik preparó con niños la primera representación teatral en eslovaco del pueblo; hubo otra en 1877. Para la primera función eligió un fragmento de la obra Romanca, de Jakub Grajchmann. No fue la primera representación en eslovaco de todo el país, sino un comienzo temprano y bien documentado del teatro aficionado local. El pueblo conserva también una variante propia del traje popular del oeste de Eslovaquia y bordados locales. El conjunto folclórico Žofia, fundado en 2000, mantiene las canciones tradicionales de la región."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bohdanovce: la medieval Bogdanova Ves, molinos y una cervecería",
+          "text": "Bohdanovce nad Trnavou probablemente surgió a finales del siglo XII; su primera mención escrita data de 1332–1337, cuando aparece en un registro de diezmos papales como Podvas o Podans y ya tenía parroquia propia. Un documento de 1373 utiliza la forma Bogdanch, interpretada como Bogdanova Ves. En la Edad Media el pueblo pertenecía a los dominios reales de Svätý Jur y Pezinok; desde el siglo XVI quedó dividido entre los señoríos de Červený Kameň y Ostrý Kameň. En 1543 el señorío de Červený Kameň registraba aquí 33 familias. En 1720 había un molino y 25 contribuyentes; en el siglo XVIII funcionó también una cervecería y más tarde se documentan tres molinos. En 1828 había 74 casas y 527 habitantes, principalmente agricultores y viticultores."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Centre historique de Bohdanovce nad Trnavou près de l’église paroissiale Saint-Pierre-et-Saint-Paul",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Peuplement préhistorique et cimetière de Grande-Moravie près de la Trnávka",
+          "text": "Les terrasses fertiles de la rive gauche de la Trnávka attirèrent des habitants dès le Néolithique. Les recherches archéologiques à Vŕšok et dans d’anciennes briqueteries seigneuriale et communale ont documenté les cultures de la céramique linéaire, de Želiezovce et de Lengyel, ainsi que la céramique peinte moravo-slovaque. Les découvertes de la culture Maďarovce datent de l’âge du bronze ancien. Un cimetière slave découvert à Vŕšok, daté vers 850, est particulièrement important ; d’autres habitats et un four à Horný mlyn et Horné pole remontent aux IXe–XIIe siècles. Une étude scientifique a également publié des artefacts provinciaux romains et évoqué l’hypothèse d’un poste militaire voisin pendant les guerres marcomaniques, sans toutefois la démontrer."
+        },
+        {
+          "id": "fact_002",
+          "title": "L’église gothique Saint-Pierre-et-Saint-Paul et ses fortifications",
+          "text": "L’église paroissiale Saint-Pierre-et-Saint-Paul est l’un des monuments historiques les plus importants de Bohdanovce. Sa partie conservée la plus ancienne est le chœur polygonal avec une voûte gothique à nervures ; la nef fut ajoutée en 1397. La tour octogonale date de la première moitié du XVIe siècle. Après 1621, l’église fut réparée et fortifiée, mais elle fut endommagée en 1623 par l’artillerie des troupes de Gabriel Bethlen. Lors de la grande reconstruction et de l’agrandissement de 1940, le sanctuaire gothique le plus précieux et la tour occidentale furent conservés ; l’ancien chœur sert aujourd’hui de chapelle latérale. L’église est un monument culturel national."
+        },
+        {
+          "id": "fact_003",
+          "title": "La chapelle Saint-Jean-Népomucène et sa cloche de 1803",
+          "text": "La chapelle Saint-Jean-Népomucène fut construite en 1835 par le curé Ján Salava. Le paysan local Pavol Horváth donna 20 florins pour sa fondation et des pierres provenant d’un mur supprimé lors de l’agrandissement du cimetière furent réutilisées. Une visite canonique de 1847 mentionne un capital de 50 florins. La petite tour abrite une cloche portant l’inscription « Mors fugit aeternum anno 1803 », donc plus ancienne que la chapelle elle-même. Le bâtiment se dégrada avec le temps, mais les habitants le restaurèrent en 1969 ; Karol Slezák et František Počuch y contribuèrent particulièrement. C’est un élément modeste mais bien documenté du paysage religieux local."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ján Kováčik et les débuts du théâtre amateur slovaque dans le village",
+          "text": "Bohdanovce possède une tradition théâtrale attestée depuis le XIXe siècle. En 1876, pendant le carnaval, l’instituteur Ján Kováčik prépara avec des enfants la première représentation théâtrale en slovaque du village ; une autre suivit en 1877. Pour la première représentation, il choisit un extrait de la pièce Romanca de Jakub Grajchmann. Il ne s’agissait pas de la première représentation slovaque du pays, mais du début précoce et précisément documenté du théâtre amateur local. Le village conserve également une variante particulière du costume populaire de l’ouest slovaque et des broderies locales. L’ensemble folklorique Žofia, fondé en 2000, entretient les chants traditionnels de la région."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bohdanovce : la Bogdanova Ves médiévale, ses moulins et sa brasserie",
+          "text": "Bohdanovce nad Trnavou serait apparu à la fin du XIIe siècle ; sa première mention écrite date de 1332–1337, lorsqu’il figure dans un registre des dîmes pontificales sous les noms Podvas ou Podans avec une paroisse propre. Un document de 1373 emploie la forme Bogdanch, interprétée comme Bogdanova Ves. Au Moyen Âge, le village appartenait aux domaines royaux de Svätý Jur et Pezinok ; à partir du XVIe siècle, il fut partagé entre les seigneuries de Červený Kameň et d’Ostrý Kameň. En 1543, la seigneurie de Červený Kameň y recensait 33 familles. En 1720, il y avait un moulin et 25 contribuables ; une brasserie fonctionnait aussi au XVIIIe siècle et trois moulins sont attestés plus tard. En 1828, le village comptait 74 maisons et 527 habitants, principalement agriculteurs et viticulteurs."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Centro storico di Bohdanovce nad Trnavou presso la chiesa parrocchiale dei Santi Pietro e Paolo",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Insediamento preistorico e necropoli della Grande Moravia presso la Trnávka",
+          "text": "Le fertili terrazze sulla riva sinistra della Trnávka attirarono abitanti già nel Neolitico. Le ricerche archeologiche a Vŕšok e presso le ex fornaci signorile e comunale hanno documentato le culture della ceramica lineare, di Želiezovce e Lengyel, oltre alla ceramica dipinta moravo-slovacca. I reperti della cultura Maďarovce risalgono alla prima età del Bronzo. È importante anche una necropoli slava scoperta a Vŕšok e datata intorno all’850; altri insediamenti e una fornace a Horný mlyn e Horné pole appartengono ai secoli IX–XII. Uno studio scientifico ha inoltre pubblicato manufatti provinciali romani e ipotizzato una possibile base militare vicina durante le guerre marcomanniche, ma l’ipotesi non è stata dimostrata."
+        },
+        {
+          "id": "fact_002",
+          "title": "La chiesa gotica dei Santi Pietro e Paolo e le sue fortificazioni",
+          "text": "La chiesa parrocchiale dei Santi Pietro e Paolo è uno degli edifici storici più importanti di Bohdanovce. La parte conservata più antica è il presbiterio poligonale con volta gotica a costoloni; la navata fu aggiunta nel 1397. La torre ottagonale risale alla prima metà del XVI secolo. Dopo il 1621 la chiesa fu riparata e fortificata, ma nel 1623 venne danneggiata dall’artiglieria delle truppe di Gabriel Bethlen. Durante la grande ricostruzione e l’ampliamento del 1940 furono conservati il santuario gotico più prezioso e la torre occidentale; il vecchio presbiterio oggi funge da cappella laterale. La chiesa è un monumento culturale nazionale."
+        },
+        {
+          "id": "fact_003",
+          "title": "La cappella di San Giovanni Nepomuceno e la campana del 1803",
+          "text": "La cappella di San Giovanni Nepomuceno fu costruita nel 1835 dal parroco Ján Salava. Il contadino locale Pavol Horváth donò 20 fiorini per la fondazione e nella costruzione furono riutilizzate pietre provenienti da un muro rimosso durante l’ampliamento del cimitero. Una visita canonica del 1847 registrò un capitale di 50 fiorini. Nella piccola torre si trova una campana con l’iscrizione “Mors fugit aeternum anno 1803”, quindi più antica della cappella stessa. L’edificio si deteriorò, ma gli abitanti lo restaurarono nel 1969; Karol Slezák e František Počuch contribuirono in modo particolare. È un elemento modesto ma ben documentato del paesaggio religioso locale."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ján Kováčik e gli inizi del teatro amatoriale slovacco nel paese",
+          "text": "Bohdanovce conserva una tradizione teatrale documentata dal XIX secolo. Nel 1876, durante il carnevale, l’insegnante Ján Kováčik preparò con i bambini la prima rappresentazione teatrale in lingua slovacca del paese; una seconda seguì nel 1877. Per la prima recita scelse un brano dell’opera Romanca di Jakub Grajchmann. Non fu la prima rappresentazione slovacca del paese intero, ma l’inizio precoce e documentato del teatro amatoriale locale. Il comune conserva inoltre una variante particolare del costume popolare della Slovacchia occidentale e ricami locali. Il gruppo folkloristico Žofia, fondato nel 2000, mantiene vive le canzoni tradizionali della regione."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bohdanovce: la medievale Bogdanova Ves, mulini e birrificio",
+          "text": "Bohdanovce nad Trnavou nacque probabilmente alla fine del XII secolo; la prima menzione scritta risale al 1332–1337, quando compare in un registro delle decime pontificie come Podvas o Podans e aveva già una propria parrocchia. Un documento del 1373 usa la forma Bogdanch, interpretata come Bogdanova Ves. Nel Medioevo il villaggio apparteneva ai possedimenti reali di Svätý Jur e Pezinok; dal XVI secolo fu diviso tra i domini di Červený Kameň e Ostrý Kameň. Nel 1543 il dominio di Červený Kameň registrava qui 33 famiglie. Nel 1720 il paese aveva un mulino e 25 contribuenti; nel XVIII secolo funzionava anche un birrificio e in seguito sono documentati tre mulini. Nel 1828 c’erano 74 case e 527 abitanti, soprattutto agricoltori e viticoltori."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Historisch centrum van Bohdanovce nad Trnavou bij de parochiekerk van Sint-Petrus en Sint-Paulus",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Prehistorische bewoning en een Groot-Moravische begraafplaats bij de Trnávka",
+          "text": "De vruchtbare terrassen op de linkeroever van de Trnávka trokken al in het neolithicum bewoners aan. Archeologisch onderzoek bij Vŕšok en voormalige adellijke en gemeentelijke steenbakkerijen documenteerde de Lineaire Bandkeramiek, de Želiezovce- en Lengyel-cultuur en Moravisch-Slowaaks beschilderd aardewerk. Vondsten van de Maďarovce-cultuur dateren uit de vroege bronstijd. Een belangrijke ontdekking was een Slavische begraafplaats bij Vŕšok, gedateerd rond 850; andere nederzettingen en een oven bij Horný mlyn en Horné pole dateren uit de 9e–12e eeuw. Een wetenschappelijke studie publiceerde ook Romeinse provinciale artefacten en opperde een mogelijke militaire basis in de buurt tijdens de Marcomannenoorlogen, maar die hypothese is niet bewezen."
+        },
+        {
+          "id": "fact_002",
+          "title": "De gotische kerk van Sint-Petrus en Sint-Paulus en haar verdedigingswerken",
+          "text": "De parochiekerk van Sint-Petrus en Sint-Paulus is een van de belangrijkste historische gebouwen van Bohdanovce. Het oudste bewaarde deel is het veelhoekige koor met een gotisch kruisribgewelf; het schip werd in 1397 toegevoegd. De achthoekige toren dateert uit de eerste helft van de 16e eeuw. Na 1621 werd de kerk hersteld en versterkt, maar in 1623 raakte zij beschadigd door artillerievuur van de troepen van Gabriel Bethlen. Bij een grote verbouwing en uitbreiding in 1940 bleven het waardevolste gotische heiligdom en de westtoren behouden; het oude koor dient nu als zijkapel. De kerk is een nationaal cultuurmonument."
+        },
+        {
+          "id": "fact_003",
+          "title": "De kapel van Sint-Jan Nepomucenus en haar klok uit 1803",
+          "text": "De kapel van Sint-Jan Nepomucenus werd in 1835 gebouwd door pastoor Ján Salava. De plaatselijke boer Pavol Horváth schonk 20 florijnen voor de stichting en bij de bouw werd steen hergebruikt uit een muur die bij de uitbreiding van de begraafplaats was verwijderd. Een canonieke visitatie uit 1847 vermeldde een kapitaal van 50 florijnen. In het torentje hangt een klok met het opschrift “Mors fugit aeternum anno 1803”, dus ouder dan de kapel zelf. Het gebouw raakte later in verval, maar werd in 1969 door dorpsbewoners gerestaureerd; Karol Slezák en František Počuch leverden een grote bijdrage. Het is een bescheiden maar goed gedocumenteerd onderdeel van het plaatselijke religieuze landschap."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ján Kováčik en het begin van het Slowaakse amateurtoneel in het dorp",
+          "text": "Bohdanovce heeft een gedocumenteerde toneeltraditie die teruggaat tot de 19e eeuw. In 1876 bereidde onderwijzer Ján Kováčik tijdens carnaval met kinderen de eerste Slowaakstalige toneelvoorstelling van het dorp voor; in 1877 volgde een tweede. Voor de eerste uitvoering koos hij een fragment uit Jakub Grajchmanns stuk Romanca. Het was niet de eerste Slowaakse voorstelling in het hele land, maar wel een vroeg en precies gedocumenteerd begin van het plaatselijke Slowaakse amateurtoneel. Het dorp bewaart ook een eigen variant van de West-Slowaakse klederdracht en plaatselijk borduurwerk. De folkloristische zanggroep Žofia, opgericht in 2000, houdt regionale volksliederen levend."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bohdanovce: het middeleeuwse Bogdanova Ves, molens en een brouwerij",
+          "text": "Bohdanovce nad Trnavou ontstond vermoedelijk aan het einde van de 12e eeuw; de eerste schriftelijke vermelding dateert uit 1332–1337, toen de plaats in een register van pauselijke tienden als Podvas of Podans werd genoemd en al een eigen parochie had. Een document uit 1373 gebruikt de vorm Bogdanch, geïnterpreteerd als Bogdanova Ves. In de middeleeuwen behoorde het dorp tot de koninklijke bezittingen van Svätý Jur en Pezinok; vanaf de 16e eeuw was het verdeeld tussen de domeinen Červený Kameň en Ostrý Kameň. In 1543 telde het domein Červený Kameň hier 33 gezinnen. In 1720 had het dorp een molen en 25 belastingplichtigen; in de 18e eeuw werkte er ook een brouwerij en later zijn drie molens gedocumenteerd. In 1828 waren er 74 huizen en 527 inwoners, voornamelijk boeren en wijnbouwers."
+        }
+      ]
+    }
+  },
+  "district_type": null,
+  "status": "validated"
 }
