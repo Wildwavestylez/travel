@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen po doplnění tří významných obsahových mezer v 40001; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena; věcná kontrola zdrojů uzavřena pro 8 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301), pokračovat 40302; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001 a 40302 doplněny čtyři nové fakty a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, nové fakty mají všech 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 9 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302), u 40302 zůstává poznámka k neověřenému výdejnímu místu; pokračovat 40313; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -326,12 +326,12 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
 - PSČ 40301 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
-**Další PSČ:** 40302.
+**Další PSČ:** 40313.
 
 
 ## 22. Detailní kontrola překladů — 40302
 
-**Stav:** dokončeno pro celé PSČ 40302; všech 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala sakrální terminologii a sanktusník, historické zahájení a obnovení přívozu včetně sezóny 2026, životopisné údaje o sv. Vincenci Ferrerském a přírodovědný/archeologický obsah Krkavčí skály včetně endemického druhu Sorbus bohemica.
+**Stav:** dokončeno pro celé PSČ 40302; původní 4 fakta byla zkontrolována a po tematickém doplnění má záznam 6 faktů. Nové fact_005 (Ludwig Richter) a fact_006 (Rytina soutěska) mají úplné a významově sladěné verze ve všech 7 jazycích. Současně byla opravena datace kostela v Církvicích (1352 pro kostel, 1357 pro ves), doplněna jedinečná hrázděná zvonice, zpřesněn architektonický popis kaple sv. Vincence podle NPÚ a nahrazen nepodložený paleolitický údaj u Krkavčí skály ověřeným botanickým příběhem o endemickém jeřábu českém.
 
 ### Provedená oprava
 
@@ -848,7 +848,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 
 **Výsledek PSČ 40301:** zdrojová kontrola uzavřena PASS bez věcných oprav. Záznam zůstává validated / data_version=1.
 
-**Další PSČ pro věcnou kontrolu zdrojů:** 40302.
+**Další PSČ pro věcnou kontrolu zdrojů:** 40313.
 
 
 ## 46. Dodatečný tematický průzkum a doplnění — 40001 (2026-11-29)
@@ -870,4 +870,26 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - Read-back potvrdil oba nové fakty v českém masteru, všech sedm jazykových verzí u obou nových faktů a přítomnost všech doplněných zdrojů.
 - Read-back rozšíření fact_001 potvrdil shodu českého masteru a cs/de/en/es/fr/it/nl (7/7).
 - Všechna tři doplnění jsou uložena pouze v existujícím českém řádku 40001; status zůstává validated a data_version=1. Žádná publikace, záloha ani Neon import neprovedeny.
-- **Nový součet rozsahu:** 24 PSČ / 114 faktů. Další krok věcné kontroly zdrojů zůstává 40302; po jejím dokončení pokračovat dalšími dosud otevřenými kontrolami podle prompt_audit.md.
+- **Nový součet rozsahu:** 24 PSČ / 116 faktů. Další krok věcné kontroly zdrojů: 40313; po jejím dokončení pokračovat dalšími dosud otevřenými kontrolami podle prompt_audit.md.
+
+
+## 47. Věcná kontrola zdrojů a tematické doplnění — 40302 (2026-11-29)
+
+**Stav:** faktový audit 40302 — PASS WITH NOTE. Původní čtyři faktové řady byly ověřeny; po doplnění dvou nových faktů obsahuje záznam šest faktů.
+
+### Ověření a opravy existujících faktů
+1. **fact_001 — kostel Nanebevzetí Panny Marie v Církvicích:** opraveno rozlišení datací: kostel je v městské Umělecké stezce doložen od roku 1352, zatímco první zmínka o samotné vsi Církvice je 1357 (historický přehled MO Střekov). Doplněna kamenná křtitelnice ze 16. století, hlavní oltář z roku 1701, titulní obraz z roku 1853 a samostatná hrázděná zvonice, kterou městská brožura označuje za jedinou svého druhu v Čechách. Zachován zvon z roku 1712 podle Noc kostelů. Aktualizován český master a všech šest překladů; přímé zdroje: https://www.usti.cz/files/turistum/umelecka-stezka-cz-tisk.pdf ; https://www.strekov.cz/files/cz/kresby-historicke-architektury-strekov_2019.pdf ; https://nockostelu.cz/kostel/7370/
+2. **fact_002 — přívoz Církvice–Dolní Zálezly:** historické obnovení v roce 2014 opřeno o městské noviny; aktuální provoz a sezonní režim o oficiální stránku MO Střekov. Ponechána přibližná poloha přístaviště, protože dostupný souřadnicový zdroj je sekundární; zdroje: https://www.strekov.cz/cz/urad/provoz-privozu/ ; https://www.usti.cz/files/mestske_noviny/mn8990.pdf
+3. **fact_003 — kaple sv. Vincence Ferrerského:** odstraněny nedostatečně doložené rozměry 6 × 4,7 m a 11 m. Popis nahrazen přesným architektonickým popisem podle NPÚ: obdélný půdorys, půlkruhový závěr, sedlová střecha se sanktusníkem a cibulovou bání, profilované pilastry, volutový štít a socha Bolestného Krista. Faktové zdroje nově tvoří NPÚ a oficiální podklady MO Střekov; všech sedm jazykových verzí aktualizováno.
+4. **fact_004 — Krkavčí skála:** odstraněna nedostatečně doložená paleolitická tvrzení převzatá ze sekundárního turistického zdroje. Příběh zpřesněn na vyhlídkovou lokalitu a doložený výskyt jeřábu českého (*Sorbus bohemica*), endemitu Českého středohoří. AOPK potvrzuje endemický areál; odborná studie dokládá nálezy přímo na Krkavčí skále. Souřadnice opraveny podle oficiální městské brožury na 50.5866139, 14.0848175 a přesnost změněna na exact. Zdroje: https://www.usti.cz/cz/volny-cas/turistum/turisticke-zajimavosti-cile/rozhledny-vyhlidkova-mista/vyhlidkova-mista.html ; https://www.usti.cz/images/turistum/tiskoviny/2018_rozhledny_cz.pdf ; https://portal.nature.cz/w/druh-39856 ; https://www.preslia.cz/mapy/Sorbus_bohemica_report.pdf
+
+### Nové faktové řady
+5. **fact_005 — Ludwig Richter a sebuzínský památník:** nový fakt priority B, kategorie people, map_category personality. Richter (1803–1884) opakovaně navštěvoval Sebuzín a okolní Labské údolí; oficiální městská Umělecká stezka potvrzuje jeho vazbu na Sebuzín a obraz *Přívoz pod Střekovem* z roku 1837, jehož originál je v drážďanském Albertinu. Městský obvod Střekov dokládá památník vztyčený roku 1929 z kamene vyloveného z Labe a pozdější opravu. Poloha u domu čp. 127 je vedena jako approximate, nikoli exact. Všech 7 jazykových verzí ověřeno read-backem.
+6. **fact_006 — Rytina soutěska:** nový fakt priority B, kategorie nature_and_landscape, map_category nature. Oficiální městská turistická brožura popisuje soutěsku jako divoké skalní údolí s kaskádami; odborný příspěvek Muzea města Ústí nad Labem dokládá ve spodní části čtyři druhy orchidejí na ploše přibližně 500 × 100 m. Poloha je záměrně null, protože dostupné zdroje neumožňují určit dostatečně přesný bod pro celé údolí. Všech 7 jazykových verzí ověřeno read-backem. Zdroje: https://www.usti.cz/images/turistum/tiskoviny/2016_Rozhledny_CZ.pdf ; https://www.muzeumusti.cz/wp-content/uploads/2021/08/Prispevky-k-ustecke-vlastivede_18_2018.pdf
+
+### Osobnostní kontrola a správní poznámka
+- **Frank Planer nebyl přidán.** Městská brožura spojuje jeho svatbu roku 1923 s Církvicemi, ale filmový zdroj výslovně uvádí Církvice u Kutné Hory; bez primárního matričního dokladu by přiřazení k místnímu PSČ 40302 mohlo být chybné.
+- Správní údaje zůstaly: city Ústí nad Labem, district Sebuzín, county Ústí nad Labem, state Ústecký kraj. Pole `access_point_verified` zůstává false: dohledaný záznam uvádí VM Sebuzín 279 (výdejní místo), nikoli jednoznačně ověřenou klasickou poštu. Bez oficiálního potvrzení nebyla provedena změna těchto polí.
+- Read-back: 40302 má nyní 6 faktů a 6 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků. Nové ID fact_005 a fact_006 jsou přítomna ve všech sedmi jazycích.
+- Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
+- **Nový součet rozsahu:** 24 PSČ / 116 faktů. Pokračovat věcnou kontrolou zdrojů u 40313.
