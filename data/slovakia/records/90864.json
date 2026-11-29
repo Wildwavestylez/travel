@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://chropov.sk/obec/historia-obce/",
+        "https://chropov.sk/wp-content/uploads/2025/02/Program-rozvoja-obce-2014-2020.pdf",
+        "https://chropov.sk/obec/obec-v-kocke/"
       ],
       "location": null,
       "map_category": "historic_city"
@@ -35,9 +35,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s4",
-        "s5",
-        "s6"
+        "https://www.pamiatkynaslovensku.sk/chropov-kostol-sv-jana-nepomuckeho",
+        "https://www.farnostchropov.sk/stranka/kostol-sv-jana-nepomuckeho",
+        "https://zmo-zahorie.sk/chropov/"
       ],
       "location": {
         "name": "Kostel sv. Jána Nepomuckého, Chropov",
@@ -56,8 +56,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s3",
-        "s7"
+        "https://chropov.sk/obec/obec-v-kocke/",
+        "https://starepribehy.eu/wp-content/uploads/2026/01/KnihaPamatkySPribehemRatiskovice.pdf"
       ],
       "location": {
         "name": "Židovský cintorín, Chropov",
@@ -76,7 +76,7 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s8"
+        "https://starepribehy.eu/wp-content/uploads/2026/01/KnihaPamatkySPribehemRatiskovice.pdf"
       ],
       "location": {
         "name": "Pamätník Svatíkovi a Kapitáňovi, Chropov",
@@ -95,8 +95,8 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s1",
-        "s3"
+        "https://chropov.sk/obec/historia-obce/",
+        "https://chropov.sk/obec/obec-v-kocke/"
       ],
       "location": null,
       "map_category": "local_culture"
@@ -108,9 +108,9 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s9",
-        "s10",
-        "s11"
+        "http://data.sopsr.sk/chranene-objekty/chranene-uzemia/detail/882",
+        "https://www.biomonitoring.sk/InternalGeoportal/ProtectedSites/ListNationalSites?CATEGORY=4&page=3",
+        "https://poi.oma.sk/r-14373631"
       ],
       "location": {
         "name": "Chropovská strž",
@@ -140,67 +140,56 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Chropov – História obce",
       "url": "https://chropov.sk/obec/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Chropov – Program rozvoja obce 2014–2020",
       "url": "https://chropov.sk/wp-content/uploads/2025/02/Program-rozvoja-obce-2014-2020.pdf",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Chropov – Obec v kocke",
       "url": "https://chropov.sk/obec/obec-v-kocke/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Pamiatky na Slovensku – Kostol sv. Jána Nepomuckého",
       "url": "https://www.pamiatkynaslovensku.sk/chropov-kostol-sv-jana-nepomuckeho",
       "type": "specialist"
     },
     {
-      "id": "s5",
       "title": "Farnosť Chropov – Kostol sv. Jána Nepomuckého",
       "url": "https://www.farnostchropov.sk/stranka/kostol-sv-jana-nepomuckeho",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "ZMO Záhorie – Chropov",
       "url": "https://zmo-zahorie.sk/chropov/",
       "type": "regional"
     },
     {
-      "id": "s7",
       "title": "Malé památky s velkým příběhem – Židovský cintorín Chropov",
       "url": "https://starepribehy.eu/wp-content/uploads/2026/01/KnihaPamatkySPribehemRatiskovice.pdf",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Malé památky s velkým příběhem – Pamätník Svatík a Kapitáň",
       "url": "https://starepribehy.eu/wp-content/uploads/2026/01/KnihaPamatkySPribehemRatiskovice.pdf",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "ŠOP SR – Chropovská strž, chránené územie",
       "url": "http://data.sopsr.sk/chranene-objekty/chranene-uzemia/detail/882",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Biomonitoring SR – Prírodné pamiatky",
       "url": "https://www.biomonitoring.sk/InternalGeoportal/ProtectedSites/ListNationalSites?CATEGORY=4&page=3",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "OMA – Chropovská strž, súradnice a rozsah",
       "url": "https://poi.oma.sk/r-14373631",
       "type": "other"
