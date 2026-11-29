@@ -219,3 +219,19 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40002 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40003.
+
+
+## 16. Detailní kontrola překladů — 40003
+
+**Stav:** dokončeno pro celé PSČ 40003; všech 5 faktů zkontrolováno proti českému master textu v DE/EN/ES/FR/IT/NL. Zvláštní pozornost byla věnována rozšířenému fact_001: hrad Střekov, Jan Lucemburský, Pešík z Veitmile, Richard Wagner a Tannhäuser, rod Lobkowiczů, Karel Hynek Mácha a Goethe. Všech šest jazykových verzí zachovává doplněné osobnosti i správné omezení, že Goethe hrad označil za jeden z nejkrásnějších ve střední Evropě; není mu přisuzována návštěva hradu. Zkontrolována také technická terminologie zdymadla, parní vodárny, mostní konstrukce a Schichtových závodů. Překlady jsou významově úplné; v tomto průchodu nebyla nalezena další prokazatelná chyba a nebyl proveden žádný zápis do Supabase.
+
+### Read-back a validace
+
+- 5/5 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- Rozšíření fact_001 a jeho šest jazykových verzí zůstávají konzistentní.
+- PSČ 40003 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40004.
