@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.obeczamarovce.sk/obec/historia/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_ecd75712-c7f5-4d49-b1e3-cd66683558c8",
+        "https://www.obeczamarovce.sk/obec/obec/"
       ],
       "map_category": "historic_city",
       "location": null
@@ -35,9 +35,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s3",
-        "s4",
-        "s5"
+        "https://www.obeczamarovce.sk/obec/obec/",
+        "https://turista.masvrsatec.sk/index.php/poi_detail/show_poi_detail/41/false",
+        "https://www.obeczamarovce.sk/obec/pamiatky/"
       ],
       "map_category": "architecture",
       "location": {
@@ -57,8 +57,8 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s6",
-        "s7"
+        "https://visit.trencin.sk/trasa-04-trencin-zamarovske-jamy-skalka-klastor-na-skalke/",
+        "https://zamarovske-jamy.oma.sk/"
       ],
       "map_category": "nature",
       "location": {
@@ -78,8 +78,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s8",
-        "s9"
+        "https://www.pamiatkynaslovensku.sk/vyhladavanie-orechove-trencin-kostol-sv-stefana-krala",
+        "https://farnost-orechove.sk/z-archivu/"
       ],
       "map_category": "religious_site",
       "location": {
@@ -99,9 +99,9 @@
       "category": "nature_and_landscape",
       "priority": "B",
       "sources": [
-        "s10",
-        "s11",
-        "s12"
+        "https://trencin.sk/aktuality/prirodny-park-pri-vahu-je-dokonceny-otvori-sa-po-kolaudacii/",
+        "https://www.oma.sk/w1378656180?s=poi",
+        "https://www.trencinsity.sk/data/media/presskit/trencianske-nabrezie-pravy-breh.pdf"
       ],
       "map_category": "park_garden",
       "location": {
@@ -121,8 +121,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s13",
-        "s14"
+        "https://trencin.sk/wp-content/uploads/2018/01/Kronika-mesta-Tren%C4%8Ci%CC%81n-%E2%80%93-rok-2009.pdf",
+        "https://trencin.sk/wp-content/uploads/2025/04/Verejne%CC%81-priestory-TN.pdf"
       ],
       "map_category": "local_culture",
       "location": null
@@ -145,103 +145,86 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Zamarovce – História obce",
       "url": "https://www.obeczamarovce.sk/obec/historia/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Ústredný portál verejnej správy – Informácie o obci Zamarovce",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_ecd75712-c7f5-4d49-b1e3-cd66683558c8",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Zamarovce – Obec a jej história",
       "url": "https://www.obeczamarovce.sk/obec/obec/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "MAS Vršatec – Kaštieľ a kúria rodiny Zamarovských, GPS",
       "url": "https://turista.masvrsatec.sk/index.php/poi_detail/show_poi_detail/41/false",
       "type": "specialist"
     },
     {
-      "id": "s5",
       "title": "Obec Zamarovce – Pamiatky",
       "url": "https://www.obeczamarovce.sk/obec/pamiatky/",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Visit Trenčín – Trasa Trenčín – Zamarovské jamy – Skalka",
       "url": "https://visit.trencin.sk/trasa-04-trencin-zamarovske-jamy-skalka-klastor-na-skalke/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "OpenStreetMap / OMA – Zamarovské jamy, map location",
       "url": "https://zamarovske-jamy.oma.sk/",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Pamiatky na Slovensku – Kostol sv. Štefana kráľa v Orechovom",
       "url": "https://www.pamiatkynaslovensku.sk/vyhladavanie-orechove-trencin-kostol-sv-stefana-krala",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Farnosť Orechové – Z archívu, história Orechového a farnosti",
       "url": "https://farnost-orechove.sk/z-archivu/",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Mesto Trenčín – Prírodný park pri Váhu je dokončený, otvorí sa po kolaudácii",
       "url": "https://trencin.sk/aktuality/prirodny-park-pri-vahu-je-dokonceny-otvori-sa-po-kolaudacii/",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "OpenStreetMap / OMA – Prírodný park pri Váhu, Orechové",
       "url": "https://www.oma.sk/w1378656180?s=poi",
       "type": "specialist"
     },
     {
-      "id": "s12",
       "title": "Mesto Trenčín – Projekt Zelený raj, prírodný park pri Váhu",
       "url": "https://www.trencinsity.sk/data/media/presskit/trencianske-nabrezie-pravy-breh.pdf",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Mesto Trenčín – Kronika mesta 2009/2010, cintoríny v Zlatovciach a Hanzlíkovej",
       "url": "https://trencin.sk/wp-content/uploads/2018/01/Kronika-mesta-Tren%C4%8Ci%CC%81n-%E2%80%93-rok-2009.pdf",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Mesto Trenčín – Manuál verejných priestorov 2024",
       "url": "https://trencin.sk/wp-content/uploads/2025/04/Verejne%CC%81-priestory-TN.pdf",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "Slovenská pošta – Zoznam vybraných pôšt, Trenčín 5, PSČ 91105",
       "url": "https://www.posta.sk/en/files/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Obec Zamarovce – oficiální adresa obecního úřadu, PSČ 911 05",
       "url": "https://www.obeczamarovce.sk/e_download.php?file=data%2Furedni_deska%2Fobsah363_1.pdf&original=DOC150517_15052017115711.pdf",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
