@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.obec-povazany.sk/historia-obce.html",
+        "https://www.obec-povazany.sk/download_file_f.php?id=1923266",
+        "https://www.e-obce.sk/obec/povazany/2-historia.html"
       ],
       "location": null,
       "map_category": "historical_monument"
@@ -35,9 +35,9 @@
       "category": "people",
       "priority": "A",
       "sources": [
-        "s4",
-        "s5",
-        "s6"
+        "https://www.obec-povazany.sk/farnost.html",
+        "https://www.obec-povazany.sk/osobnosti-obce.html",
+        "https://www.slovensko.sk/sk/lokality/_44eda5e7-1a11-42b3-9cbb-6edb514c8ef0"
       ],
       "location": null,
       "map_category": "personality"
@@ -49,9 +49,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s4",
-        "s5",
-        "s7"
+        "https://www.obec-povazany.sk/farnost.html",
+        "https://www.obec-povazany.sk/osobnosti-obce.html",
+        "https://www.pamiatkynaslovensku.sk/povazany-kostol-povysenia-sv-kriza"
       ],
       "location": {
         "name": "Kostel Povýšení svatého Kříže, Považany",
@@ -71,9 +71,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s4",
-        "s8",
-        "s9"
+        "https://www.obec-povazany.sk/farnost.html",
+        "https://www.obec-povazany.sk/download_file_f.php?id=1923266",
+        "https://www.youtube.com/watch?v=8ZYRoi8QcKM"
       ],
       "location": null,
       "map_category": "historical_monument"
@@ -85,9 +85,9 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.obec-povazany.sk/historia-obce.html",
+        "https://www.obec-povazany.sk/download_file_f.php?id=1923266",
+        "https://www.e-obce.sk/obec/povazany/2-historia.html"
       ],
       "location": null,
       "map_category": "technical_heritage"
@@ -99,9 +99,9 @@
       "category": "people",
       "priority": "A",
       "sources": [
-        "s5",
-        "s10",
-        "s11"
+        "https://www.obec-povazany.sk/osobnosti-obce.html",
+        "https://vedanadosah.cvtisr.sk/ludia/priekopnici-vedy-jozefina-kissova-a-augustina-khollova-boli-prvymi-uznavanymi-slovenskymi-vcelarkami/",
+        "https://www.obec-povazany.sk/osobnosti-obce/itk/28361/.html"
       ],
       "location": null,
       "map_category": "personality"
@@ -113,8 +113,8 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s12",
-        "s13"
+        "https://www.obec-povazany.sk/vseobecne.html",
+        "https://www.obec-povazany.sk/download_file_f.php?id=1923266"
       ],
       "location": null,
       "map_category": "nature"
@@ -137,91 +137,76 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Považany – História obce",
       "url": "https://www.obec-povazany.sk/historia-obce.html",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Považany – Program hospodárskeho rozvoja a sociálneho rozvoja 2024–2030",
       "url": "https://www.obec-povazany.sk/download_file_f.php?id=1923266",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "E-OBCE – Považany: História",
       "url": "https://www.e-obce.sk/obec/povazany/2-historia.html",
       "type": "specialist"
     },
     {
-      "id": "s4",
       "title": "Obec Považany – Farnosť Povýšenia sv. Kríža",
       "url": "https://www.obec-povazany.sk/farnost.html",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Obec Považany – Osobnosti obce",
       "url": "https://www.obec-povazany.sk/osobnosti-obce.html",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Ústredný portál verejnej správy – Považany",
       "url": "https://www.slovensko.sk/sk/lokality/_44eda5e7-1a11-42b3-9cbb-6edb514c8ef0",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Považany: Kostol Povýšenia sv. Kríža",
       "url": "https://www.pamiatkynaslovensku.sk/povazany-kostol-povysenia-sv-kriza",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Obec Považany – rozvojový program, register národných kultúrnych pamiatok",
       "url": "https://www.obec-povazany.sk/download_file_f.php?id=1923266",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Martin Ziman – Považany: zvony farského kostola",
       "url": "https://www.youtube.com/watch?v=8ZYRoi8QcKM",
       "type": "specialist"
     },
     {
-      "id": "s10",
       "title": "VEDA NA DOSAH – Priekopníci vedy: Augustína Khollová",
       "url": "https://vedanadosah.cvtisr.sk/ludia/priekopnici-vedy-jozefina-kissova-a-augustina-khollova-boli-prvymi-uznavanymi-slovenskymi-vcelarkami/",
       "type": "specialist"
     },
     {
-      "id": "s11",
       "title": "Obec Považany – Osobnosti obce: Augustína Kholová",
       "url": "https://www.obec-povazany.sk/osobnosti-obce/itk/28361/.html",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Obec Považany – Všeobecne: príroda, štrkovisko a rybolov",
       "url": "https://www.obec-povazany.sk/vseobecne.html",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Obec Považany – Program rozvoja 2024–2030: hydrologické pomery",
       "url": "https://www.obec-povazany.sk/download_file_f.php?id=1923266",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "AllSlovakia – PSČ 91626 Považany",
       "url": "https://allslovakia.info/psc/91626",
       "type": "other"
