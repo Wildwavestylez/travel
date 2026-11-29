@@ -175,6 +175,7 @@ Tím je geografická výjimka G uzavřena. Neprováděla se žádná změna již
 - Změněné překladové položky: 23 překladových polí v 9 faktových řadách.
 - Cílený read-back po opravách potvrzen pro 40002, 40322, 40332, 40336, 40337, 40338, 40339, 40340 a 40323.
 - Všech 24 PSČ bylo zahrnuto do prvního průchodu; úplná věta-po-větě kontrola každého faktu a všech šesti překladů ještě není uzavřena.
+- Samostatně byly věta po větě prověřeny i nově přidané faktové řady 40007/fact_005 (události 31. 7. 1945) a 40338/fact_007 (bitva u Varvažova); všech šest překladů u obou řad zachovává hlavní fakta, chronologii a rozlišení událostí. Opravy nebyly potřeba.
 - Následný technický read-back po překladových opravách potvrdil: 24/24 řádků, 112 faktů, 0 chybných statusů/verzí, 0 chybějících jazykových klíčů, 0 rozdílů v počtech jazykových faktů, 0 prázdných cizojazyčných title/text položek a 0 null poloh.
 - Screening poměru délky českého textu a překladů nenašel chybějící ani extrémně krátké překladové položky; pod hranicí 62 % českého počtu slov nebyl žádný text. Pod hranicí 78 % se objevily pouze faktové řady 40338/fact_002 a 40338/fact_006; první zachovává hlavní fakta, druhá byla opravena výše.
 
