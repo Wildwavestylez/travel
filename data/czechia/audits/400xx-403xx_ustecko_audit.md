@@ -517,3 +517,23 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40334 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40335.
+
+
+## 32. Detailní kontrola překladů — 40335
+
+**Stav:** dokončeno pro celé PSČ 40335; všech 5 faktů zkontrolováno proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala saskou renesanci a správný význam tvrze jako opevněného panského sídla, církevní a varhanářskou historii, Solnou stezku a finanční stráž, řemeslné a průmyslové výrobní termíny i železniční názvosloví Duchcovsko-podmokelské dráhy.
+
+### Provedená oprava
+
+- **fact_001 / DE:** „Festung“ bylo příliš vojenské označení pro českou „tvrz“. Opraveno na „befestigter Herrensitz“; upraven také titul faktu. Ostatní jazyky již používaly obecnější „fortified residence / residencia fortificada“ apod.
+
+### Read-back a validace
+
+- Opraveno 2 překladová pole (DE title + text fact_001); cílený read-back potvrdil nové znění.
+- 5/5 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40335 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40336.
