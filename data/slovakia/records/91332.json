@@ -21,9 +21,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s5",
-        "s10",
-        "s11"
+        "https://www.dolnasuca.sk/obec-2/historia/?rss=200",
+        "https://whitetown.sk/sk/suca/",
+        "https://archeol.sav.sk/files/SlA_2020_1.pdf"
       ],
       "map_category": "castle",
       "location": {
@@ -43,8 +43,8 @@
       "category": "nature_and_landscape",
       "priority": "B",
       "sources": [
-        "s2",
-        "s8"
+        "https://www.dolnasuca.sk/obec-2/",
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/"
       ],
       "map_category": "nature",
       "location": {
@@ -64,8 +64,8 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s8",
-        "s6"
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
+        "https://www.dolnasuca.sk/modules/file_storage/download.php?file=3497667e%7C218&inline=1"
       ],
       "map_category": "nature",
       "location": null
@@ -77,9 +77,9 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s12",
-        "s5",
-        "s6"
+        "https://www.pamiatkynaslovensku.sk/dolna-suca-kostol-sv-alzbety-uhorskej",
+        "https://www.dolnasuca.sk/obec-2/historia/?rss=200",
+        "https://www.dolnasuca.sk/modules/file_storage/download.php?file=3497667e%7C218&inline=1"
       ],
       "map_category": "religious_site",
       "location": {
@@ -99,7 +99,7 @@
       "category": "heritage_and_monuments",
       "priority": "D",
       "sources": [
-        "s2"
+        "https://www.dolnasuca.sk/obec-2/"
       ],
       "map_category": "religious_site",
       "location": null
@@ -111,8 +111,8 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s13",
-        "s6"
+        "https://www.dolnasuca.sk/obec-2/kultura/dychova-hudba/",
+        "https://www.dolnasuca.sk/modules/file_storage/download.php?file=3497667e%7C218&inline=1"
       ],
       "map_category": "local_culture",
       "location": null
@@ -124,8 +124,8 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s6",
-        "s14"
+        "https://www.dolnasuca.sk/modules/file_storage/download.php?file=3497667e%7C218&inline=1",
+        "https://www.dolnasuca.sk/obec-2/kultura/sucansky-kroj/"
       ],
       "map_category": "local_culture",
       "location": null
@@ -137,7 +137,7 @@
       "category": "people",
       "priority": "C",
       "sources": [
-        "s6"
+        "https://www.dolnasuca.sk/modules/file_storage/download.php?file=3497667e%7C218&inline=1"
       ],
       "map_category": "personality",
       "location": null
@@ -149,8 +149,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s3",
-        "s4"
+        "https://www.obec-hrabovka.sk/",
+        "https://www.obec-hrabovka.sk/obec-2/historia/"
       ],
       "map_category": "local_culture",
       "location": null
@@ -162,7 +162,7 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s21"
+        "https://www.biskupstvo-nitra.sk/?p=2163"
       ],
       "map_category": "religious_site",
       "location": null
@@ -174,9 +174,9 @@
       "category": "heritage_and_monuments",
       "priority": "D",
       "sources": [
-        "s18",
-        "s22",
-        "s23"
+        "https://www.dolnasuca.sk/modules/file_storage/download.php?file=a5a76e78%7C77&inline=1",
+        "https://visit.trencin.sk/z-hrabovky-do-suce/",
+        "https://www.turistika.cz/mista/obec-dolna-suca/detail"
       ],
       "map_category": "religious_site",
       "location": null
@@ -199,121 +199,101 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Slovenská pošta – zoznam vybraných pôšt na predaj eKolkov",
       "url": "https://www.posta.sk/subory/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
       "type": "primary"
     },
     {
-      "id": "s2",
       "title": "Obec Dolná Súča – oficiální kontaktní a obecní údaje",
       "url": "https://www.dolnasuca.sk/obec-2/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Hrabovka – oficiální kontaktní údaje",
       "url": "https://www.obec-hrabovka.sk/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Hrabovka – historie obce",
       "url": "https://www.obec-hrabovka.sk/obec-2/historia/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Obec Dolná Súča – historie a místní pamětihodnosti",
       "url": "https://www.dolnasuca.sk/obec-2/historia/?rss=200",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Program hospodárskeho rozvoja a sociálneho rozvoja obce Dolná Súča 2023–2027",
       "url": "https://www.dolnasuca.sk/modules/file_storage/download.php?file=3497667e%7C218&inline=1",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "ŠOP SR / CHKO Biele Karpaty – maloplošná chráněná území",
       "url": "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "OpenStreetMap – orientační bod v rezervaci Krasín",
       "url": "https://www.openstreetmap.org/?mlat=48.960508&mlon=18.0154966#map=17/48.960508/18.0154966",
       "type": "other"
     },
     {
-      "id": "s10",
       "title": "WhiteTown – hrad Súča na Krásine",
       "url": "https://whitetown.sk/sk/suca/",
       "type": "other"
     },
     {
-      "id": "s11",
       "title": "Slovenská archeológia – výšinné sídliště v Dolné Súči",
       "url": "https://archeol.sav.sk/files/SlA_2020_1.pdf",
       "type": "university"
     },
     {
-      "id": "s12",
       "title": "Pamiatky na Slovensku – Kostol sv. Alžbety Uhorskej",
       "url": "https://www.pamiatkynaslovensku.sk/dolna-suca-kostol-sv-alzbety-uhorskej",
       "type": "specialist"
     },
     {
-      "id": "s13",
       "title": "Obec Dolná Súča – tradice dechové hudby",
       "url": "https://www.dolnasuca.sk/obec-2/kultura/dychova-hudba/",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Obec Dolná Súča – Súčanský kroj",
       "url": "https://www.dolnasuca.sk/obec-2/kultura/sucansky-kroj/",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Obec Dolná Súča – místní historický zpravodaj 2014",
       "url": "https://www.dolnasuca.sk/modules/file_storage/download.php?file=0f354405%7C10&inline=1",
       "type": "archive"
     },
     {
-      "id": "s18",
       "title": "Obec Dolná Súča – územní plán a soupis památkových objektů",
       "url": "https://www.dolnasuca.sk/modules/file_storage/download.php?file=a5a76e78%7C77&inline=1",
       "type": "official"
     },
     {
-      "id": "s19",
       "title": "OpenStreetMap – poloha obecního úřadu Dolná Súča",
       "url": "https://www.openstreetmap.org/?mlat=48.9567036&mlon=18.0319101#map=18/48.9567036/18.0319101",
       "type": "other"
     },
     {
-      "id": "s20",
       "title": "Obec Dolná Súča – oznámení Západoslovenské distribučné s adresou 91333",
       "url": "https://www.dolnasuca.sk/evt_file.php?file=2785&original=26-01905_DOLN%C3%81+S%C3%9A%C4%8CA.pdf",
       "type": "official"
     },
     {
-      "id": "s21",
       "title": "Biskupstvo Nitra – Požehnanie kaplnky v Hrabovke",
       "url": "https://www.biskupstvo-nitra.sk/?p=2163",
       "type": "official"
     },
     {
-      "id": "s22",
       "title": "Visit Trenčín – Krátky výlet: Z Hrabovky do Súče",
       "url": "https://visit.trencin.sk/z-hrabovky-do-suce/",
       "type": "regional"
     },
     {
-      "id": "s23",
       "title": "Turistika.cz – Obec Dolná Súča: popis miestnych kaplniek",
       "url": "https://www.turistika.cz/mista/obec-dolna-suca/detail",
       "type": "regional"
