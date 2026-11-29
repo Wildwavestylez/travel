@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s5",
-        "s6",
-        "s18"
+        "https://www.hornasuca.sk/obec/o-obci/historia/prva-pisomna-zmienka/?lang=sk&mapa-webu=1",
+        "https://www.hornasuca.sk/obec/o-obci/",
+        "https://www.hornasuca.sk/modules/file_storage/download.php?file=b77f19ec%7C241"
       ],
       "map_category": "historic_city",
       "location": null
@@ -35,8 +35,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s7",
-        "s18"
+        "https://www.pamiatkynaslovensku.sk/horna-suca-kostol-sv-jana-nepomuckeho",
+        "https://www.hornasuca.sk/modules/file_storage/download.php?file=b77f19ec%7C241"
       ],
       "map_category": "religious_site",
       "location": {
@@ -56,9 +56,9 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s9",
-        "s10",
-        "s26"
+        "https://www.hornasuca.sk/obec/osobnosti-obce/",
+        "https://www.zssmshornasuca.sk/o-skole/cestny-nazov/",
+        "https://poi.oma.sk/w336950441"
       ],
       "map_category": "personality",
       "location": {
@@ -78,9 +78,9 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s11",
-        "s12",
-        "s13"
+        "https://www.vets.cz/vpm/mista/obec/5814-horna-suca/",
+        "https://www.vhu.sk/vzbura-slovenskych-vojakov-v-kragujevci-100-vyrocie/",
+        "https://www.oma.sk/n13307661824?s=poi"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -100,8 +100,8 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s14",
-        "s15"
+        "https://www.hornasuca.sk/obec/kopanice/krasny-dub/",
+        "https://www.hornasuca.sk/modules/file_storage/download.php?file=284c3ecf%7C64"
       ],
       "map_category": "historical_monument",
       "location": null
@@ -113,9 +113,9 @@
       "category": "nature_and_landscape",
       "priority": "B",
       "sources": [
-        "s16",
-        "s17",
-        "s18"
+        "https://www.hornasuca.sk/obec/o-obci/priroda/chranene-uzemia/",
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
+        "https://www.hornasuca.sk/modules/file_storage/download.php?file=b77f19ec%7C241"
       ],
       "map_category": "nature",
       "location": null
@@ -127,11 +127,11 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s6",
-        "s19",
-        "s20",
-        "s21",
-        "s22"
+        "https://www.hornasuca.sk/obec/o-obci/",
+        "https://www.hornasuca.sk/obec/kopanice/trnavka/",
+        "https://www.hornasuca.sk/obec/kopanice/dubrava/",
+        "https://www.hornasuca.sk/obec/kopanice/zavrska/",
+        "https://www.hornasuca.sk/obec/kopanice/vlci-vrch/?rss=200"
       ],
       "map_category": "architecture",
       "location": null
@@ -143,11 +143,11 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s23",
-        "s24",
-        "s25",
-        "s27",
-        "s28"
+        "https://www.hornasuca.sk/modules/file_storage/download.php?file=65eafe09%7C79",
+        "https://www.hornasuca.sk/modules/file_storage/download.php?file=833ee2d4%7C67",
+        "https://www.hornasuca.sk/obec/organizacie/dfs-cajka/",
+        "https://www.hornasuca.sk/modules/file_storage/download.php?file=0387ec19%7C108",
+        "https://www.hornasuca.sk/modules/file_storage/download.php?file=3d5555a0%7C90"
       ],
       "map_category": "local_culture",
       "location": null
@@ -159,7 +159,7 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s29"
+        "https://www.klubvtn.info/pdf_soubory/nezabudnime12.pdf"
       ],
       "map_category": "historical_monument",
       "location": null
@@ -171,8 +171,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s18",
-        "s29"
+        "https://www.hornasuca.sk/modules/file_storage/download.php?file=b77f19ec%7C241",
+        "https://www.klubvtn.info/pdf_soubory/nezabudnime12.pdf"
       ],
       "map_category": "historical_monument",
       "location": null
@@ -195,169 +195,141 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Slovenská pošta – Zoznam pôšt s rozšíreným predajom",
       "url": "https://www.posta.sk/subory/37746/zoznam-post-s-rozsirenym-predajom.pdf",
       "type": "primary"
     },
     {
-      "id": "s2",
       "title": "Obec Horná Súča – oficiální kontaktní adresa 913 33",
       "url": "https://www.hornasuca.sk/kontakt/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "OpenStreetMap / OMA – PSČ 913 33",
       "url": "https://91333.oma.sk/",
       "type": "other"
     },
     {
-      "id": "s4",
       "title": "Slovensko.sk – oficiální profil obce Horná Súča",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_e03fa7ff-dae8-448d-8a8c-6dda9067a637",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Obec Horná Súča – první písemná zmínka a historie Súče",
       "url": "https://www.hornasuca.sk/obec/o-obci/historia/prva-pisomna-zmienka/?lang=sk&mapa-webu=1",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Obec Horná Súča – geografické údaje a osídlení",
       "url": "https://www.hornasuca.sk/obec/o-obci/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Kostol sv. Jána Nepomuckého",
       "url": "https://www.pamiatkynaslovensku.sk/horna-suca-kostol-sv-jana-nepomuckeho",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Obec Horná Súča – Michal Rešetka",
       "url": "https://www.hornasuca.sk/obec/osobnosti-obce/",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "ZŠ Michala Rešetku – životopis a čestný název školy",
       "url": "https://www.zssmshornasuca.sk/o-skole/cestny-nazov/",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Vojenská pietní místa – pamětní tabule Jozefa Hotka v Dúbravě",
       "url": "https://www.vets.cz/vpm/mista/obec/5814-horna-suca/",
       "type": "specialist"
     },
     {
-      "id": "s12",
       "title": "Vojenský historický ústav – vzpoura slovenských vojáků v Kragujevci",
       "url": "https://www.vhu.sk/vzbura-slovenskych-vojakov-v-kragujevci-100-vyrocie/",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "OpenStreetMap / OMA – adresa kulturního domu Dúbrava 481",
       "url": "https://www.oma.sk/n13307661824?s=poi",
       "type": "other"
     },
     {
-      "id": "s14",
       "title": "Obec Horná Súča – Krásny Dub, historie osady",
       "url": "https://www.hornasuca.sk/obec/kopanice/krasny-dub/",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "Súčanský hlásnik – připomínka vypálení Krásného Dubu v roce 1944",
       "url": "https://www.hornasuca.sk/modules/file_storage/download.php?file=284c3ecf%7C64",
       "type": "archive"
     },
     {
-      "id": "s16",
       "title": "Obec Horná Súča – chráněná území",
       "url": "https://www.hornasuca.sk/obec/o-obci/priroda/chranene-uzemia/",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Správa CHKO Biele Karpaty – maloplošná chráněná území",
       "url": "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "Územní plán obce Horná Súča – historie, ochrana přírody a osídlení",
       "url": "https://www.hornasuca.sk/modules/file_storage/download.php?file=b77f19ec%7C241",
       "type": "official"
     },
     {
-      "id": "s19",
       "title": "Obec Horná Súča – kopanica Trnávka",
       "url": "https://www.hornasuca.sk/obec/kopanice/trnavka/",
       "type": "official"
     },
     {
-      "id": "s20",
       "title": "Obec Horná Súča – kopanica Dúbrava",
       "url": "https://www.hornasuca.sk/obec/kopanice/dubrava/",
       "type": "official"
     },
     {
-      "id": "s21",
       "title": "Obec Horná Súča – kopanica Závrská",
       "url": "https://www.hornasuca.sk/obec/kopanice/zavrska/",
       "type": "official"
     },
     {
-      "id": "s22",
       "title": "Obec Horná Súča – kopanica Vlčí Vrch",
       "url": "https://www.hornasuca.sk/obec/kopanice/vlci-vrch/?rss=200",
       "type": "official"
     },
     {
-      "id": "s23",
       "title": "Súčanský hlásnik – 20. ročník festivalu Okolo Súče",
       "url": "https://www.hornasuca.sk/modules/file_storage/download.php?file=65eafe09%7C79",
       "type": "archive"
     },
     {
-      "id": "s24",
       "title": "Súčanský hlásnik – 24. ročník festivalu Okolo Súče (2014)",
       "url": "https://www.hornasuca.sk/modules/file_storage/download.php?file=833ee2d4%7C67",
       "type": "archive"
     },
     {
-      "id": "s25",
       "title": "Obec Horná Súča – dětský folklorní soubor Čajka",
       "url": "https://www.hornasuca.sk/obec/organizacie/dfs-cajka/",
       "type": "official"
     },
     {
-      "id": "s26",
       "title": "OpenStreetMap / OMA – hřbitov Horná Súča",
       "url": "https://poi.oma.sk/w336950441",
       "type": "other"
     },
     {
-      "id": "s27",
       "title": "Súčanský hlásnik – 12. ročník festivalu Okolo Súče (2002)",
       "url": "https://www.hornasuca.sk/modules/file_storage/download.php?file=0387ec19%7C108",
       "type": "archive"
     },
     {
-      "id": "s28",
       "title": "Súčanský hlásnik – 17. ročník festivalu Okolo Súče (2007)",
       "url": "https://www.hornasuca.sk/modules/file_storage/download.php?file=3d5555a0%7C90",
       "type": "archive"
     },
     {
-      "id": "s29",
       "title": "Oblastný výbor Slovenského zväzu protifašistických bojovníkov Trenčín – Nezabudnime! Pamätníky a pamätné tabule obetiam II. svetovej vojny, SNP a oslobodenia obcí",
       "url": "https://www.klubvtn.info/pdf_soubory/nezabudnime12.pdf",
       "type": "archive"
