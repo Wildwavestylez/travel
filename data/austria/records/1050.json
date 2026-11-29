@@ -1,4 +1,567 @@
 {
   "postcode": "1050",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Margareten",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Margaretenbrunnen",
+  "representative_point": {
+    "lat": 48.1915,
+    "lon": 16.35812
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Margareten: městský obvod vzniklý v roce 1861",
+      "text": "Pátý vídeňský městský obvod Margareten byl vytvořen rozhodnutím městské rady z 8. října 1861. Vznikl oddělením od tehdejšího 4. obvodu a jeho hranice se v dalších desetiletích měnily; dnešní hranice směrem k Meidlingu se ustálila až roku 1907. Jméno pochází od někdejší předměstské osady, pojmenované podle kaple svaté Markéty Antiochijské na bývalém statku a zámku. Dnešní obvod zahrnuje historická předměstí Margareten, Hundsturm, Laurenzergrund, Matzleinsdorf, Nikolsdorf a Reinprechtsdorf.",
+      "category": "history",
+      "priority": "A",
+      "map_category": "historic_city",
+      "location": null,
+      "sources": [
+        "https://presse.wien.gv.at/presse/2011/10/07/150-jahre-margareten-5-bezirk-feiert-jubilaeum",
+        "https://presse.wien.gv.at/kategoriennavigation/-/asset_publisher/zraFORwNk9Zp/content/oktober-1976"
+      ]
+    },
+    {
+      "id": "fact_002",
+      "title": "Margaretenbrunnen: kašna, která dala tvář jménu čtvrti",
+      "text": "Margaretenplatz zdobí od roku 1836 kašna Margaretenbrunnen, dílo sochaře Johanna Nepomuka Schallera. Nad vodní nádrží stojí svatá Markéta Antiochijská, která podle křesťanské ikonografie přemáhá draka. Kašna připomíná také někdejší vodovodní privilegium: císař František I. umožnil obci Margareten využívat vodovodní vedení císařského dvora. Socha tak spojuje dějiny zásobování vodou s legendou světice, od níž získala jméno někdejší osada i dnešní obvod.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Margaretenbrunnen",
+        "address": "Margaretenplatz, 1050 Wien, Austria",
+        "lat": 48.1915,
+        "lon": 16.35812,
+        "type": "fountain",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/N290921740"
+      },
+      "sources": [
+        "https://presse.wien.gv.at/2001/07/18/margareten-greterln-feiern-am-margaretenplatz",
+        "https://presse.wien.gv.at/presse/2011/10/07/150-jahre-margareten-5-bezirk-feiert-jubilaeum"
+      ]
+    },
+    {
+      "id": "fact_003",
+      "title": "Filmcasino: kino s historií od roku 1911 a tragédií rodiny Kolbových",
+      "text": "Na adrese Margaretenstraße 78 fungovalo kino už od roku 1911 jako Kinematographentheater; později neslo název Margaretner Bürgerkino. Po nacistickém anšlusu Rakouska v roce 1938 bylo kino i budova arizováno. Původní majitelé Alice a Arnold Kolbovi byli 2. června 1942 deportováni do oblasti Minsku a zavražděni. Sál prošel zásadní přestavbou roku 1954, na začátku 70. let byl provoz přerušen a po obnově se kino v roce 1989 vrátilo jako Filmcasino. Zachované prostředí padesátých let je dnes součástí jeho identity.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "map_category": "cultural_site",
+      "location": {
+        "name": "Filmcasino",
+        "address": "Margaretenstraße 78, 1050 Wien, Austria",
+        "lat": 48.19231,
+        "lon": 16.35981,
+        "type": "cinema",
+        "accuracy": "exact",
+        "source": "https://filmcasino.at/infos/"
+      },
+      "sources": [
+        "https://filmcasino.at/geschichte/",
+        "https://filmcasino.at/infos/",
+        "https://presse.wien.gv.at/presse/2011/10/07/150-jahre-margareten-5-bezirk-feiert-jubilaeum"
+      ]
+    },
+    {
+      "id": "fact_004",
+      "title": "Bruno Kreisky: rakouský spolkový kancléř narozený v Margareten",
+      "text": "Bruno Kreisky se narodil 22. ledna 1911 v domě na Schönbrunner Straße 122 v tehdejším předměstí Margareten. V poválečném Rakousku působil jako státní tajemník pro zahraniční záležitosti a ministr zahraničí; v letech 1970–1983 byl spolkovým kancléřem. Jeho vlády jsou spojovány s rozsáhlými sociálními, vzdělávacími a právními reformami i s aktivní zahraniční politikou. Rodný dům připomíná jeho osobní spojení s obvodem a nedaleký Bruno-Kreisky-Park nese jeho jméno.",
+      "category": "people",
+      "priority": "A",
+      "map_category": "personality",
+      "location": {
+        "name": "Rodný dům Bruna Kreiského – historická adresa",
+        "address": "Schönbrunner Straße 122, 1050 Wien, Austria",
+        "lat": 48.18797,
+        "lon": 16.34542,
+        "type": "historic_address",
+        "accuracy": "exact",
+        "source": "https://www.kreisky.org/ressourcen/ueber-bruno-kreisky/biographie.html"
+      },
+      "sources": [
+        "https://www.kreisky.org/ressourcen/ueber-bruno-kreisky/biographie.html",
+        "https://presse.wien.gv.at/presse/2015/02/18/das-kleine-1x23-der-wiener-bezirke-margareten"
+      ]
+    },
+    {
+      "id": "fact_005",
+      "title": "Metzleinstaler Hof: průkopnický obecní dům Rudé Vídně",
+      "text": "Metzleinstaler Hof na Margaretengürtelu se stal prvním skutečným vídeňským Gemeindebau, tedy městským nájemním domem budovaným v rámci sociální bytové politiky. Výstavba začala roku 1916 a komplex vznikal po etapách až do roku 1925; první byty byly předávány už od roku 1919. Architekti Hubert Gessner a Robert Kalesa navrhli soubor s 251 byty, vnitřním dvorem a společnými zařízeními. Oproti přeplněným nájemním kasárnám nabízely byty více světla, vlastní vodovod a toaletu. Projekt se stal jedním z určujících příkladů sociálního bydlení období takzvané Rudé Vídně.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "architecture",
+      "location": {
+        "name": "Metzleinstaler Hof",
+        "address": "Margaretengürtel 90–98, 1050 Wien, Austria",
+        "lat": 48.18132,
+        "lon": 16.34881,
+        "type": "residential_ensemble",
+        "accuracy": "exact",
+        "source": "https://www.wienerwohnen.at/info/hof-informationen/92/Metzleinstalerhof.html"
+      },
+      "sources": [
+        "https://www.wienerwohnen.at/info/hof-informationen/92/Metzleinstalerhof.html",
+        "https://www.wienerwohnen.at/info/der-gemeindebau/die-geschichte-des-gemeindebaus.html",
+        "https://www.wien.gv.at/margareten/"
+      ]
+    },
+    {
+      "id": "fact_006",
+      "title": "Synagoga Beth Aharon: paměť židovské komunity a zničení v roce 1938",
+      "text": "Synagoga spolku Israelitischer Tempelverein Beth Aharon v Siebenbrunnengasse 1a vznikla v letech 1908–1910 podle návrhu architekta Jakoba Gartnera. Byla náboženským a společenským centrem židovských obyvatel obvodů Margareten a Wieden; její interiér měl 283 míst pro muže a 173 pro ženy. Během listopadových pogromů byla v časných ranních hodinách 10. listopadu 1938 zapálena a zničena. Na místě dnes stojí pamětní stéla a deska a svítí světelný symbol „OT“, které připomínají synagogu i pronásledování vídeňských Židů.",
+      "category": "history",
+      "priority": "A",
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Památník bývalé synagogy Beth Aharon",
+        "address": "Siebenbrunnengasse 1a, 1050 Wien, Austria",
+        "lat": 48.18721,
+        "lon": 16.35793,
+        "type": "memorial_site",
+        "accuracy": "exact",
+        "source": "https://presse.wien.gv.at/presse/2026/11/03/margareten-gedenkveranstaltung-zu-den-novemberpogromen-am-10-november"
+      },
+      "sources": [
+        "https://presse.wien.gv.at/presse/2025/10/28/margareten-gedenkveranstaltung-in-der-siebenbrunnengasse-am-9-november",
+        "https://presse.wien.gv.at/presse/2026/11/03/margareten-gedenkveranstaltung-zu-den-novemberpogromen-am-10-november"
+      ]
+    },
+    {
+      "id": "fact_007",
+      "title": "Margaretenhof: historizující obytný palác architektů Fellnera a Helmera",
+      "text": "Obytný komplex Margaretenhof vznikl v letech 1884–1885 na místě někdejšího pivovaru podle návrhu architektonické kanceláře Fellner & Helmer. Reprezentativní soubor na Margaretenplatz působí spíše jako menší palác než běžný činžovní dům. Jeho význam spočívá v neobvyklém uspořádání celého obytného bloku i v bohatě členěných fasádách v historizujícím stylu. Městský archiv připomíná také rozsáhlou obnovu dokončenou v roce 1984, na níž se podílel vídeňský Altstadterhaltungsfonds, fond na ochranu historického městského prostředí.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "map_category": "architecture",
+      "location": {
+        "name": "Margaretenhof",
+        "address": "Margaretenplatz 4, 1050 Wien, Austria",
+        "lat": 48.19176,
+        "lon": 16.35851,
+        "type": "residential_ensemble",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W125660598"
+      },
+      "sources": [
+        "https://presse.wien.gv.at/historische-rk/1984/-/asset_publisher/wlyuW1CMwd9x/content/september-1984",
+        "https://www.wien.gv.at/spezial/daten/bezirke/05/protbv5-20230926.pdf"
+      ]
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon führt 1050 als PLZ von Wien; die offizielle Postfilialen-Liste nennt die Filiale 1050 an der Jahngasse 35–37. Die verwendeten Objektadressen sind in institutionellen Quellen als 1050 Wien ausgewiesen. Das BEV-Adressregister war am 29.11.2026 wegen einer Service-Störung nicht erreichbar; deshalb wird keine amtliche PLZ-Polygonabgrenzung behauptet.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post AG",
+    "postcode_source_dataset": "Österreichische Post Postlexikon – PLZ-Verzeichnis; offizielle Postfilialen-Liste mit PLZ-Filiale 1050",
+    "postcode_source_release": "Postfilialen mit Post-Webdruck, Stand 2022; Postlexikon online geprüft 29.11.2026",
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Offizielle Österreichische-Post-Liste nennt die Filiale 1050, Jahngasse 35–37, 1050 Wien. Das BEV-Adressregister war während der Prüfung nicht verfügbar; die Zuordnung der Inhaltsorte stützt sich zusätzlich auf deren offizielle Adressen und institutionelle Quellen.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV Adressregister als zuständige Adressevidenz (Service am 29.11.2026 nicht verfügbar); Statistik Austria, Politische Bezirke 2026 und STATatlas für Wien sowie Stadt Wien für den Gemeindebezirk Margareten."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Postlexikon",
+      "url": "https://www.post.at/g/c/postlexikon",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Politische Bezirke, Gebietsstand 2026",
+      "url": "https://www.statistik.at/verzeichnis/reglisten/polbezirke.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – STATatlas Wien",
+      "url": "https://www.statistik.at/atlas/blick/?gemnr=30401",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 150 Jahre Margareten",
+      "url": "https://presse.wien.gv.at/presse/2011/10/07/150-jahre-margareten-5-bezirk-feiert-jubilaeum",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Geschichte des 5. Bezirks, 1976",
+      "url": "https://presse.wien.gv.at/kategoriennavigation/-/asset_publisher/zraFORwNk9Zp/content/oktober-1976",
+      "type": "archive"
+    },
+    {
+      "title": "Stadt Wien – Margaretenbrunnen",
+      "url": "https://presse.wien.gv.at/2001/07/18/margareten-greterln-feiern-am-margaretenplatz",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Margaretenbrunnen",
+      "url": "https://mapcarta.com/N290921740",
+      "type": "other"
+    },
+    {
+      "title": "Filmcasino – Geschichte",
+      "url": "https://filmcasino.at/geschichte/",
+      "type": "primary"
+    },
+    {
+      "title": "Filmcasino – Informationen und Adresse",
+      "url": "https://filmcasino.at/infos/",
+      "type": "primary"
+    },
+    {
+      "title": "Bruno Kreisky Archiv – Biographie",
+      "url": "https://www.kreisky.org/ressourcen/ueber-bruno-kreisky/biographie.html",
+      "type": "archive"
+    },
+    {
+      "title": "Stadt Wien – Margareten: Bezirksgeschichte und Persönlichkeiten",
+      "url": "https://presse.wien.gv.at/presse/2015/02/18/das-kleine-1x23-der-wiener-bezirke-margareten",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Wohnen – Metzleinstalerhof",
+      "url": "https://www.wienerwohnen.at/info/hof-informationen/92/Metzleinstalerhof.html",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Wohnen – Geschichte des Gemeindebaus",
+      "url": "https://www.wienerwohnen.at/info/der-gemeindebau/die-geschichte-des-gemeindebaus.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 5. Bezirk Margareten",
+      "url": "https://www.wien.gv.at/margareten/",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Gedenkstätte der ehemaligen Synagoge Beth Aharon (2026)",
+      "url": "https://presse.wien.gv.at/presse/2026/11/03/margareten-gedenkveranstaltung-zu-den-novemberpogromen-am-10-november",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Gedenkstätte der ehemaligen Synagoge Beth Aharon (2025)",
+      "url": "https://presse.wien.gv.at/presse/2025/10/28/margareten-gedenkveranstaltung-in-der-siebenbrunnengasse-am-9-november",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Margaretenhof, Revitalisierung 1984",
+      "url": "https://presse.wien.gv.at/historische-rk/1984/-/asset_publisher/wlyuW1CMwd9x/content/september-1984",
+      "type": "archive"
+    },
+    {
+      "title": "Stadt Wien – Bezirksvertretung Margareten, Protokoll 2022",
+      "url": "https://www.wien.gv.at/spezial/daten/bezirke/05/protbv5-20230926.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Filmcasino",
+      "url": "https://mapcarta.com/N417751941",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Margaretenhof",
+      "url": "https://mapcarta.com/W125660598",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Margaretenbrunnen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Margareten: městský obvod vzniklý v roce 1861",
+          "text": "Pátý vídeňský městský obvod Margareten byl vytvořen rozhodnutím městské rady z 8. října 1861. Vznikl oddělením od tehdejšího 4. obvodu a jeho hranice se v dalších desetiletích měnily; dnešní hranice směrem k Meidlingu se ustálila až roku 1907. Jméno pochází od někdejší předměstské osady, pojmenované podle kaple svaté Markéty Antiochijské na bývalém statku a zámku. Dnešní obvod zahrnuje historická předměstí Margareten, Hundsturm, Laurenzergrund, Matzleinsdorf, Nikolsdorf a Reinprechtsdorf."
+        },
+        {
+          "id": "fact_002",
+          "title": "Margaretenbrunnen: kašna, která dala tvář jménu čtvrti",
+          "text": "Margaretenplatz zdobí od roku 1836 kašna Margaretenbrunnen, dílo sochaře Johanna Nepomuka Schallera. Nad vodní nádrží stojí svatá Markéta Antiochijská, která podle křesťanské ikonografie přemáhá draka. Kašna připomíná také někdejší vodovodní privilegium: císař František I. umožnil obci Margareten využívat vodovodní vedení císařského dvora. Socha tak spojuje dějiny zásobování vodou s legendou světice, od níž získala jméno někdejší osada i dnešní obvod."
+        },
+        {
+          "id": "fact_003",
+          "title": "Filmcasino: kino s historií od roku 1911 a tragédií rodiny Kolbových",
+          "text": "Na adrese Margaretenstraße 78 fungovalo kino už od roku 1911 jako Kinematographentheater; později neslo název Margaretner Bürgerkino. Po nacistickém anšlusu Rakouska v roce 1938 bylo kino i budova arizováno. Původní majitelé Alice a Arnold Kolbovi byli 2. června 1942 deportováni do oblasti Minsku a zavražděni. Sál prošel zásadní přestavbou roku 1954, na začátku 70. let byl provoz přerušen a po obnově se kino v roce 1989 vrátilo jako Filmcasino. Zachované prostředí padesátých let je dnes součástí jeho identity."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bruno Kreisky: rakouský spolkový kancléř narozený v Margareten",
+          "text": "Bruno Kreisky se narodil 22. ledna 1911 v domě na Schönbrunner Straße 122 v tehdejším předměstí Margareten. V poválečném Rakousku působil jako státní tajemník pro zahraniční záležitosti a ministr zahraničí; v letech 1970–1983 byl spolkovým kancléřem. Jeho vlády jsou spojovány s rozsáhlými sociálními, vzdělávacími a právními reformami i s aktivní zahraniční politikou. Rodný dům připomíná jeho osobní spojení s obvodem a nedaleký Bruno-Kreisky-Park nese jeho jméno."
+        },
+        {
+          "id": "fact_005",
+          "title": "Metzleinstaler Hof: průkopnický obecní dům Rudé Vídně",
+          "text": "Metzleinstaler Hof na Margaretengürtelu se stal prvním skutečným vídeňským Gemeindebau, tedy městským nájemním domem budovaným v rámci sociální bytové politiky. Výstavba začala roku 1916 a komplex vznikal po etapách až do roku 1925; první byty byly předávány už od roku 1919. Architekti Hubert Gessner a Robert Kalesa navrhli soubor s 251 byty, vnitřním dvorem a společnými zařízeními. Oproti přeplněným nájemním kasárnám nabízely byty více světla, vlastní vodovod a toaletu. Projekt se stal jedním z určujících příkladů sociálního bydlení období takzvané Rudé Vídně."
+        },
+        {
+          "id": "fact_006",
+          "title": "Synagoga Beth Aharon: paměť židovské komunity a zničení v roce 1938",
+          "text": "Synagoga spolku Israelitischer Tempelverein Beth Aharon v Siebenbrunnengasse 1a vznikla v letech 1908–1910 podle návrhu architekta Jakoba Gartnera. Byla náboženským a společenským centrem židovských obyvatel obvodů Margareten a Wieden; její interiér měl 283 míst pro muže a 173 pro ženy. Během listopadových pogromů byla v časných ranních hodinách 10. listopadu 1938 zapálena a zničena. Na místě dnes stojí pamětní stéla a deska a svítí světelný symbol „OT“, které připomínají synagogu i pronásledování vídeňských Židů."
+        },
+        {
+          "id": "fact_007",
+          "title": "Margaretenhof: historizující obytný palác architektů Fellnera a Helmera",
+          "text": "Obytný komplex Margaretenhof vznikl v letech 1884–1885 na místě někdejšího pivovaru podle návrhu architektonické kanceláře Fellner & Helmer. Reprezentativní soubor na Margaretenplatz působí spíše jako menší palác než běžný činžovní dům. Jeho význam spočívá v neobvyklém uspořádání celého obytného bloku i v bohatě členěných fasádách v historizujícím stylu. Městský archiv připomíná také rozsáhlou obnovu dokončenou v roce 1984, na níž se podílel vídeňský Altstadterhaltungsfonds, fond na ochranu historického městského prostředí."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Margaretenbrunnen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Margareten: ein Wiener Gemeindebezirk, gegründet 1861",
+          "text": "Der fünfte Wiener Gemeindebezirk Margareten wurde durch einen Beschluss des Gemeinderats vom 8. Oktober 1861 geschaffen. Er entstand durch die Abtrennung vom damaligen vierten Bezirk; seine Grenzen veränderten sich in den folgenden Jahrzehnten. Die heutige Grenze in Richtung Meidling wurde erst 1907 festgelegt. Der Name geht auf die frühere Vorstadt Margareten zurück, die nach einer Kapelle der heiligen Margareta von Antiochia auf dem ehemaligen Gutshof und Schloss benannt war. Zum heutigen Bezirk gehören auch die historischen Vorstädte Hundsturm, Laurenzergrund, Matzleinsdorf, Nikolsdorf und Reinprechtsdorf."
+        },
+        {
+          "id": "fact_002",
+          "title": "Margaretenbrunnen: der Brunnen als Namenszeichen des Bezirks",
+          "text": "Seit 1836 schmückt der Margaretenbrunnen den Margaretenplatz. Er wurde vom Bildhauer Johann Nepomuk Schaller geschaffen. Über dem Wasserbecken steht die heilige Margareta von Antiochia, die in der christlichen Bildtradition den Drachen bezwingt. Der Brunnen erinnert auch an ein früheres Wasserrecht: Kaiser Franz I. erlaubte der Gemeinde Margareten, die Wasserleitung des Hofes mitzubenützen. So verbindet das Denkmal die Geschichte der Wasserversorgung mit der Heiligenlegende, von der die frühere Vorstadt und der heutige Bezirk ihren Namen ableiten."
+        },
+        {
+          "id": "fact_003",
+          "title": "Filmcasino: ein Kino seit 1911 und die Tragödie der Familie Kolb",
+          "text": "In der Margaretenstraße 78 gab es bereits 1911 ein Kino, das als Kinematographentheater eröffnete und später Margaretner Bürgerkino hieß. Nach dem „Anschluss“ Österreichs an NS-Deutschland 1938 wurde das Kino samt Gebäude arisiert. Die früheren Eigentümer Alice und Arnold Kolb wurden am 2. Juni 1942 in die Region Minsk deportiert und ermordet. 1954 wurde der Saal grundlegend umgebaut; Anfang der 1970er-Jahre wurde der Betrieb eingestellt. Nach einer Restaurierung kehrte das Kino 1989 als Filmcasino zurück. Das erhaltene Ambiente der 1950er-Jahre gehört heute zu seiner Identität."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bruno Kreisky: der österreichische Bundeskanzler aus Margareten",
+          "text": "Bruno Kreisky wurde am 22. Jänner 1911 im Haus Schönbrunner Straße 122 in der damaligen Vorstadt Margareten geboren. Im Nachkriegsösterreich war er Staatssekretär für auswärtige Angelegenheiten und Außenminister; von 1970 bis 1983 amtierte er als Bundeskanzler. Seine Regierungen stehen für weitreichende Sozial-, Bildungs- und Rechtsreformen sowie eine aktive Außenpolitik. Das Geburtshaus erinnert an seine Verbindung mit dem Bezirk; der nahe Bruno-Kreisky-Park trägt seinen Namen."
+        },
+        {
+          "id": "fact_005",
+          "title": "Metzleinstaler Hof: ein Pionier des sozialen Wohnbaus im Roten Wien",
+          "text": "Der Metzleinstaler Hof am Margaretengürtel gilt als Wiens erster „richtiger“ Gemeindebau, also als städtische Wohnanlage im Rahmen der sozialen Wohnungspolitik. Der Bau begann 1916 und wurde abschnittsweise bis 1925 fertiggestellt; erste Wohnungen wurden bereits ab 1919 übergeben. Die Architekten Hubert Gessner und Robert Kalesa entwarfen eine Anlage mit 251 Wohnungen, Innenhof und Gemeinschaftseinrichtungen. Im Vergleich zu überfüllten Mietskasernen boten die Wohnungen mehr Licht, einen eigenen Wasseranschluss und eine Toilette. Das Projekt wurde zu einem prägenden Beispiel des sozialen Wohnbaus im sogenannten Roten Wien."
+        },
+        {
+          "id": "fact_006",
+          "title": "Synagoge Beth Aharon: Erinnerung an die jüdische Gemeinde und ihre Zerstörung 1938",
+          "text": "Die Synagoge des Israelitischen Tempelvereins Beth Aharon in der Siebenbrunnengasse 1a wurde 1908–1910 nach Plänen des Architekten Jakob Gartner errichtet. Sie war ein religiöses und gesellschaftliches Zentrum für jüdische Bewohner der Bezirke Margareten und Wieden; im Inneren gab es 283 Plätze für Männer und 173 für Frauen. Während der Novemberpogrome wurde sie in den frühen Morgenstunden des 10. November 1938 in Brand gesteckt und zerstört. Heute erinnern eine Stele, eine Gedenktafel und das Lichtzeichen „OT“ an die Synagoge und die Verfolgung der Wiener Juden."
+        },
+        {
+          "id": "fact_007",
+          "title": "Margaretenhof: ein historistischer Wohnpalast von Fellner und Helmer",
+          "text": "Der Wohnkomplex Margaretenhof entstand 1884–1885 anstelle einer ehemaligen Brauerei nach Plänen des Architekturbüros Fellner & Helmer. Die repräsentative Anlage am Margaretenplatz wirkt eher wie ein kleiner Palast als wie ein gewöhnliches Zinshaus. Ihre Bedeutung liegt in der ungewöhnlichen Gesamtanlage des Wohnblocks und den reich gegliederten historistischen Fassaden. Das Wiener Stadtarchiv erinnert auch an die umfassende Restaurierung, die 1984 abgeschlossen wurde und an der sich der Wiener Altstadterhaltungsfonds beteiligte."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Margareten Fountain",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Margareten: a Vienna municipal district established in 1861",
+          "text": "Vienna’s fifth municipal district, Margareten, was created by a City Council resolution on 8 October 1861. It was separated from the former fourth district, and its boundaries changed further over the following decades. The present boundary towards Meidling was not fixed until 1907. The name comes from the former suburb of Margareten, named after a chapel dedicated to St Margaret of Antioch on the former estate and castle. Today’s district also includes the historic suburbs of Hundsturm, Laurenzergrund, Matzleinsdorf, Nikolsdorf and Reinprechtsdorf."
+        },
+        {
+          "id": "fact_002",
+          "title": "Margareten Fountain: the monument behind the district’s name",
+          "text": "The Margareten Fountain has adorned Margaretenplatz since 1836. It was created by sculptor Johann Nepomuk Schaller. Above the basin stands St Margaret of Antioch, shown in Christian iconography overcoming a dragon. The fountain also recalls an earlier water privilege: Emperor Francis I allowed the municipality of Margareten to use the imperial court’s water supply. The monument links the history of water provision with the saint’s legend, from which the former suburb and today’s district take their name."
+        },
+        {
+          "id": "fact_003",
+          "title": "Filmcasino: a cinema since 1911 and the tragedy of the Kolb family",
+          "text": "A cinema operated at Margaretenstraße 78 as early as 1911, when the Kinematographentheater opened; it later became the Margaretner Bürgerkino. After Austria’s annexation by Nazi Germany in 1938, the cinema and building were Aryanised. The former owners, Alice and Arnold Kolb, were deported to the Minsk region on 2 June 1942 and murdered. The auditorium was substantially remodelled in 1954; operations ceased in the early 1970s. After restoration, the cinema reopened as Filmcasino in 1989. Its preserved 1950s atmosphere is now part of its identity."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bruno Kreisky: the Austrian chancellor born in Margareten",
+          "text": "Bruno Kreisky was born on 22 January 1911 at Schönbrunner Straße 122, in the then-suburb of Margareten. In post-war Austria he served as State Secretary for Foreign Affairs and Foreign Minister; from 1970 to 1983 he was Federal Chancellor. His governments are associated with far-reaching social, educational and legal reforms as well as an active foreign policy. His birthplace recalls his connection with the district, and the nearby Bruno Kreisky Park bears his name."
+        },
+        {
+          "id": "fact_005",
+          "title": "Metzleinstaler Hof: a pioneer of social housing in Red Vienna",
+          "text": "The Metzleinstaler Hof on Margaretengürtel is regarded as Vienna’s first “proper” Gemeindebau, a municipal housing complex built as part of the city’s social housing policy. Construction began in 1916 and proceeded in stages until 1925; the first apartments were handed over from 1919. Architects Hubert Gessner and Robert Kalesa designed a complex with 251 apartments, an inner courtyard and shared facilities. Compared with overcrowded tenement blocks, the apartments offered more light, their own water supply and a toilet. The project became a defining example of social housing in the period known as Red Vienna."
+        },
+        {
+          "id": "fact_006",
+          "title": "Beth Aharon Synagogue: a memorial to the Jewish community and its destruction in 1938",
+          "text": "The synagogue of the Israelitischer Tempelverein Beth Aharon at Siebenbrunnengasse 1a was built between 1908 and 1910 to designs by architect Jakob Gartner. It was a religious and social centre for Jewish residents of Margareten and Wieden; the interior had 283 seats for men and 173 for women. During the November pogroms, it was set on fire and destroyed in the early hours of 10 November 1938. A memorial stele, plaque and illuminated sign “OT” now recall the synagogue and the persecution of Vienna’s Jews."
+        },
+        {
+          "id": "fact_007",
+          "title": "Margaretenhof: a Historicist residential palace by Fellner and Helmer",
+          "text": "The Margaretenhof residential complex was built in 1884–1885 on the site of a former brewery, to designs by the architectural practice Fellner & Helmer. The imposing ensemble on Margaretenplatz looks more like a small palace than an ordinary apartment block. Its importance lies in the unusual layout of the residential block and its richly articulated Historicist façades. The Vienna City Archives also records the extensive restoration completed in 1984, supported by the city’s historic-preservation fund."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Fuente de Margareten",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Margareten: distrito municipal de Viena creado en 1861",
+          "text": "El quinto distrito municipal de Viena, Margareten, fue creado por decisión del Ayuntamiento el 8 de octubre de 1861. Se separó del antiguo cuarto distrito y sus límites siguieron cambiando durante las décadas siguientes. La frontera actual hacia Meidling no se fijó hasta 1907. El nombre procede del antiguo suburbio de Margareten, llamado así por una capilla dedicada a Santa Margarita de Antioquía situada en la antigua finca y castillo. El distrito actual también comprende los antiguos suburbios de Hundsturm, Laurenzergrund, Matzleinsdorf, Nikolsdorf y Reinprechtsdorf."
+        },
+        {
+          "id": "fact_002",
+          "title": "Fuente de Margareten: el monumento que explica el nombre del distrito",
+          "text": "La fuente Margaretenbrunnen adorna Margaretenplatz desde 1836 y fue creada por el escultor Johann Nepomuk Schaller. Sobre la pila se alza Santa Margarita de Antioquía, representada en la iconografía cristiana venciendo a un dragón. La fuente recuerda también un antiguo privilegio de agua: el emperador Francisco I permitió al municipio de Margareten utilizar la conducción de agua de la corte imperial. El monumento une la historia del abastecimiento de agua con la leyenda de la santa, cuyo nombre heredaron el antiguo suburbio y el distrito actual."
+        },
+        {
+          "id": "fact_003",
+          "title": "Filmcasino: un cine desde 1911 y la tragedia de la familia Kolb",
+          "text": "En Margaretenstraße 78 ya funcionaba un cine en 1911, cuando abrió el Kinematographentheater, más tarde llamado Margaretner Bürgerkino. Tras la anexión de Austria por la Alemania nazi en 1938, el cine y el edificio fueron arianizados. Sus antiguos propietarios, Alice y Arnold Kolb, fueron deportados a la región de Minsk el 2 de junio de 1942 y asesinados. La sala fue reformada profundamente en 1954; la actividad cesó a comienzos de los años setenta. Tras su restauración, el cine reabrió como Filmcasino en 1989. Su ambiente conservado de los años cincuenta forma hoy parte de su identidad."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bruno Kreisky: el canciller austríaco nacido en Margareten",
+          "text": "Bruno Kreisky nació el 22 de enero de 1911 en Schönbrunner Straße 122, en el entonces suburbio de Margareten. En la Austria de posguerra fue secretario de Estado para Asuntos Exteriores y ministro de Asuntos Exteriores; entre 1970 y 1983 fue canciller federal. Sus gobiernos se asocian con amplias reformas sociales, educativas y jurídicas y con una política exterior activa. Su casa natal recuerda su vínculo con el distrito y el cercano parque Bruno-Kreisky lleva su nombre."
+        },
+        {
+          "id": "fact_005",
+          "title": "Metzleinstaler Hof: pionero de la vivienda social de la Viena Roja",
+          "text": "Metzleinstaler Hof, en Margaretengürtel, está considerado el primer verdadero Gemeindebau de Viena, un conjunto municipal construido como parte de la política social de vivienda. Las obras comenzaron en 1916 y avanzaron por etapas hasta 1925; los primeros pisos se entregaron desde 1919. Los arquitectos Hubert Gessner y Robert Kalesa diseñaron un conjunto con 251 viviendas, patio interior y servicios comunes. Frente a los edificios de alquiler hacinados, los pisos ofrecían más luz, suministro propio de agua y aseo. El proyecto se convirtió en un ejemplo emblemático de la vivienda social del periodo conocido como Viena Roja."
+        },
+        {
+          "id": "fact_006",
+          "title": "Sinagoga Beth Aharon: memoria de la comunidad judía y de su destrucción en 1938",
+          "text": "La sinagoga de la asociación Israelitischer Tempelverein Beth Aharon, en Siebenbrunnengasse 1a, se construyó entre 1908 y 1910 según los planos del arquitecto Jakob Gartner. Fue un centro religioso y social para los habitantes judíos de Margareten y Wieden; tenía 283 plazas para hombres y 173 para mujeres. Durante los pogromos de noviembre fue incendiada y destruida en la madrugada del 10 de noviembre de 1938. Hoy una estela, una placa y el símbolo luminoso «OT» recuerdan la sinagoga y la persecución de los judíos de Viena."
+        },
+        {
+          "id": "fact_007",
+          "title": "Margaretenhof: un palacio residencial historicista de Fellner y Helmer",
+          "text": "El conjunto residencial Margaretenhof se construyó entre 1884 y 1885 en el lugar de una antigua cervecería, según el proyecto del estudio Fellner & Helmer. El imponente conjunto de Margaretenplatz recuerda más a un pequeño palacio que a un bloque de viviendas corriente. Su importancia reside en la disposición poco habitual del bloque y en sus fachadas historicistas ricamente articuladas. El Archivo Municipal de Viena también documenta la amplia restauración terminada en 1984, con apoyo del fondo municipal de conservación del casco histórico."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Fontaine de Margareten",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Margareten : un arrondissement municipal de Vienne créé en 1861",
+          "text": "Le cinquième arrondissement municipal de Vienne, Margareten, fut créé par une décision du conseil municipal du 8 octobre 1861. Il fut détaché de l’ancien quatrième arrondissement et ses limites évoluèrent encore au cours des décennies suivantes. La frontière actuelle en direction de Meidling ne fut fixée qu’en 1907. Le nom vient de l’ancienne banlieue de Margareten, nommée d’après une chapelle dédiée à sainte Marguerite d’Antioche sur l’ancien domaine et château. L’arrondissement actuel comprend aussi les anciennes banlieues de Hundsturm, Laurenzergrund, Matzleinsdorf, Nikolsdorf et Reinprechtsdorf."
+        },
+        {
+          "id": "fact_002",
+          "title": "Fontaine de Margareten : le monument à l’origine du nom du quartier",
+          "text": "La fontaine Margaretenbrunnen orne la Margaretenplatz depuis 1836. Elle fut réalisée par le sculpteur Johann Nepomuk Schaller. Au-dessus du bassin se dresse sainte Marguerite d’Antioche, représentée dans l’iconographie chrétienne terrassant un dragon. La fontaine rappelle aussi un ancien privilège d’eau : l’empereur François Ier autorisa la commune de Margareten à utiliser la conduite d’eau de la cour impériale. Le monument associe l’histoire de l’approvisionnement en eau à la légende de la sainte, dont l’ancienne banlieue et l’arrondissement actuel tirent leur nom."
+        },
+        {
+          "id": "fact_003",
+          "title": "Filmcasino : un cinéma depuis 1911 et la tragédie de la famille Kolb",
+          "text": "Un cinéma fonctionnait déjà au 78 Margaretenstraße en 1911, avec l’ouverture du Kinematographentheater, devenu plus tard le Margaretner Bürgerkino. Après l’annexion de l’Autriche par l’Allemagne nazie en 1938, le cinéma et l’immeuble furent aryanisés. Les anciens propriétaires, Alice et Arnold Kolb, furent déportés dans la région de Minsk le 2 juin 1942 et assassinés. La salle fut profondément réaménagée en 1954 ; l’activité cessa au début des années 1970. Après restauration, le cinéma rouvrit sous le nom de Filmcasino en 1989. Son ambiance préservée des années 1950 fait aujourd’hui partie de son identité."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bruno Kreisky : le chancelier autrichien né à Margareten",
+          "text": "Bruno Kreisky naquit le 22 janvier 1911 au 122 Schönbrunner Straße, dans l’ancienne banlieue de Margareten. Dans l’Autriche d’après-guerre, il fut secrétaire d’État aux Affaires étrangères puis ministre des Affaires étrangères ; de 1970 à 1983, il exerça la fonction de chancelier fédéral. Ses gouvernements sont associés à de vastes réformes sociales, éducatives et juridiques ainsi qu’à une politique étrangère active. Sa maison natale rappelle son lien avec l’arrondissement et le parc voisin Bruno-Kreisky porte son nom."
+        },
+        {
+          "id": "fact_005",
+          "title": "Metzleinstaler Hof : un pionnier du logement social de la Vienne rouge",
+          "text": "Le Metzleinstaler Hof, sur le Margaretengürtel, est considéré comme le premier véritable Gemeindebau de Vienne, un ensemble de logements municipaux construit dans le cadre de la politique sociale du logement. Les travaux commencèrent en 1916 et se poursuivirent par étapes jusqu’en 1925 ; les premiers appartements furent remis à partir de 1919. Les architectes Hubert Gessner et Robert Kalesa conçurent un ensemble de 251 logements, avec cour intérieure et équipements communs. Par rapport aux immeubles surpeuplés, les appartements offraient davantage de lumière, leur propre arrivée d’eau et des toilettes. Le projet devint un exemple marquant du logement social de la période dite de la Vienne rouge."
+        },
+        {
+          "id": "fact_006",
+          "title": "Synagogue Beth Aharon : mémoire de la communauté juive et de sa destruction en 1938",
+          "text": "La synagogue de l’association Israelitischer Tempelverein Beth Aharon, au 1a Siebenbrunnengasse, fut construite entre 1908 et 1910 d’après les plans de l’architecte Jakob Gartner. Elle était un centre religieux et social pour les habitants juifs de Margareten et de Wieden ; elle comptait 283 places pour les hommes et 173 pour les femmes. Pendant les pogroms de novembre, elle fut incendiée et détruite aux premières heures du 10 novembre 1938. Une stèle, une plaque et le symbole lumineux « OT » rappellent aujourd’hui la synagogue et la persécution des Juifs de Vienne."
+        },
+        {
+          "id": "fact_007",
+          "title": "Margaretenhof : un palais résidentiel historiciste de Fellner et Helmer",
+          "text": "L’ensemble résidentiel Margaretenhof fut construit en 1884–1885 à l’emplacement d’une ancienne brasserie, d’après les plans du cabinet d’architecture Fellner & Helmer. L’ensemble de la Margaretenplatz ressemble davantage à un petit palais qu’à un immeuble ordinaire. Son importance tient à la disposition inhabituelle de l’îlot résidentiel et à ses façades historicistes richement articulées. Les archives municipales de Vienne signalent aussi la vaste restauration achevée en 1984, soutenue par le fonds municipal de conservation du centre historique."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Fontana di Margareten",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Margareten: un distretto municipale di Vienna istituito nel 1861",
+          "text": "Il quinto distretto municipale di Vienna, Margareten, fu istituito con una decisione del consiglio comunale dell’8 ottobre 1861. Nacque dalla separazione dall’allora quarto distretto e i suoi confini cambiarono ancora nei decenni successivi. Il confine attuale verso Meidling fu fissato soltanto nel 1907. Il nome deriva dall’antico sobborgo di Margareten, chiamato così per una cappella dedicata a Santa Margherita di Antiochia presso l’antica tenuta e il castello. Il distretto attuale comprende anche gli antichi sobborghi di Hundsturm, Laurenzergrund, Matzleinsdorf, Nikolsdorf e Reinprechtsdorf."
+        },
+        {
+          "id": "fact_002",
+          "title": "Fontana di Margareten: il monumento all’origine del nome del quartiere",
+          "text": "La fontana Margaretenbrunnen abbellisce Margaretenplatz dal 1836 ed è opera dello scultore Johann Nepomuk Schaller. Sopra la vasca si erge Santa Margherita di Antiochia, raffigurata nell’iconografia cristiana mentre sconfigge un drago. La fontana ricorda anche un antico privilegio idrico: l’imperatore Francesco I permise al comune di Margareten di utilizzare la conduttura dell’acqua della corte imperiale. Il monumento unisce la storia dell’approvvigionamento idrico alla leggenda della santa, dal cui nome derivano l’antico sobborgo e l’attuale distretto."
+        },
+        {
+          "id": "fact_003",
+          "title": "Filmcasino: un cinema dal 1911 e la tragedia della famiglia Kolb",
+          "text": "In Margaretenstraße 78 esisteva già un cinema nel 1911, quando aprì il Kinematographentheater, poi ribattezzato Margaretner Bürgerkino. Dopo l’annessione dell’Austria alla Germania nazista nel 1938, il cinema e l’edificio furono arianizzati. Gli ex proprietari, Alice e Arnold Kolb, furono deportati nella regione di Minsk il 2 giugno 1942 e assassinati. La sala fu rinnovata nel 1954; l’attività cessò all’inizio degli anni Settanta. Dopo il restauro, il cinema riaprì nel 1989 come Filmcasino. L’atmosfera conservata degli anni Cinquanta fa oggi parte della sua identità."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bruno Kreisky: il cancelliere austriaco nato a Margareten",
+          "text": "Bruno Kreisky nacque il 22 gennaio 1911 al numero 122 di Schönbrunner Straße, nell’allora sobborgo di Margareten. Nell’Austria del dopoguerra fu sottosegretario agli Affari esteri e ministro degli Esteri; dal 1970 al 1983 ricoprì la carica di cancelliere federale. I suoi governi sono associati a importanti riforme sociali, educative e giuridiche e a una politica estera attiva. La sua casa natale ricorda il legame con il distretto e il vicino Bruno-Kreisky-Park porta il suo nome."
+        },
+        {
+          "id": "fact_005",
+          "title": "Metzleinstaler Hof: un pioniere dell’edilizia sociale della Vienna Rossa",
+          "text": "Il Metzleinstaler Hof, sul Margaretengürtel, è considerato il primo vero Gemeindebau di Vienna, un complesso di edilizia comunale realizzato nell’ambito della politica abitativa sociale. I lavori iniziarono nel 1916 e proseguirono per fasi fino al 1925; i primi appartamenti furono consegnati dal 1919. Gli architetti Hubert Gessner e Robert Kalesa progettarono un complesso con 251 alloggi, cortile interno e servizi comuni. Rispetto ai caseggiati sovraffollati, gli appartamenti offrivano più luce, acqua corrente e servizi igienici propri. Il progetto divenne un esempio fondamentale dell’edilizia sociale del periodo noto come Vienna Rossa."
+        },
+        {
+          "id": "fact_006",
+          "title": "Sinagoga Beth Aharon: memoria della comunità ebraica e della sua distruzione nel 1938",
+          "text": "La sinagoga dell’associazione Israelitischer Tempelverein Beth Aharon, in Siebenbrunnengasse 1a, fu costruita tra il 1908 e il 1910 su progetto dell’architetto Jakob Gartner. Era un centro religioso e sociale per gli abitanti ebrei dei distretti di Margareten e Wieden; disponeva di 283 posti per gli uomini e 173 per le donne. Durante i pogrom di novembre fu incendiata e distrutta nelle prime ore del 10 novembre 1938. Oggi una stele, una targa e il simbolo luminoso «OT» ricordano la sinagoga e la persecuzione degli ebrei viennesi."
+        },
+        {
+          "id": "fact_007",
+          "title": "Margaretenhof: un palazzo residenziale storicista di Fellner e Helmer",
+          "text": "Il complesso residenziale Margaretenhof fu costruito nel 1884–1885 sul sito di un’antica birreria, su progetto dello studio Fellner & Helmer. L’imponente complesso di Margaretenplatz ricorda più un piccolo palazzo che un normale edificio d’appartamenti. La sua importanza risiede nella disposizione insolita dell’intero isolato residenziale e nelle facciate storiciste riccamente articolate. L’Archivio municipale di Vienna ricorda anche l’ampio restauro completato nel 1984, sostenuto dal fondo cittadino per la conservazione del centro storico."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Margaretenbrunnen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Margareten: een Weens stadsdistrict dat in 1861 werd opgericht",
+          "text": "Het vijfde Weense stadsdistrict, Margareten, werd ingesteld bij een besluit van de gemeenteraad van 8 oktober 1861. Het werd afgesplitst van het toenmalige vierde district; de grenzen veranderden in de daaropvolgende decennia nog. De huidige grens in de richting van Meidling werd pas in 1907 vastgelegd. De naam komt van de vroegere voorstad Margareten, genoemd naar een kapel gewijd aan de heilige Margaretha van Antiochië op het voormalige landgoed en kasteel. Het huidige district omvat ook de historische voorsteden Hundsturm, Laurenzergrund, Matzleinsdorf, Nikolsdorf en Reinprechtsdorf."
+        },
+        {
+          "id": "fact_002",
+          "title": "Margaretenbrunnen: de fontein achter de naam van het district",
+          "text": "De Margaretenbrunnen siert het Margaretenplatz sinds 1836 en werd gemaakt door beeldhouwer Johann Nepomuk Schaller. Boven het bekken staat de heilige Margaretha van Antiochië, die in de christelijke beeldtraditie een draak overwint. De fontein herinnert ook aan een vroegere watervoorzieningsregeling: keizer Frans I stond de gemeente Margareten toe gebruik te maken van de waterleiding van het keizerlijk hof. Het monument verbindt de geschiedenis van de watervoorziening met de legende van de heilige, naar wie de vroegere voorstad en het huidige district zijn genoemd."
+        },
+        {
+          "id": "fact_003",
+          "title": "Filmcasino: een bioscoop sinds 1911 en de tragedie van de familie Kolb",
+          "text": "Aan de Margaretenstraße 78 was al in 1911 een bioscoop gevestigd, toen het Kinematographentheater opende; later kreeg het de naam Margaretner Bürgerkino. Na de Anschluss van Oostenrijk bij nazi-Duitsland in 1938 werden de bioscoop en het gebouw geariseerd. De voormalige eigenaars, Alice en Arnold Kolb, werden op 2 juni 1942 naar de regio Minsk gedeporteerd en vermoord. De zaal werd in 1954 grondig verbouwd; begin jaren zeventig stopte de exploitatie. Na restauratie heropende de bioscoop in 1989 als Filmcasino. De bewaard gebleven sfeer uit de jaren vijftig maakt tegenwoordig deel uit van de identiteit."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bruno Kreisky: de Oostenrijkse bondskanselier die in Margareten werd geboren",
+          "text": "Bruno Kreisky werd op 22 januari 1911 geboren in Schönbrunner Straße 122, in de toenmalige voorstad Margareten. In het naoorlogse Oostenrijk was hij staatssecretaris voor Buitenlandse Zaken en minister van Buitenlandse Zaken; van 1970 tot 1983 was hij bondskanselier. Zijn regeringen worden geassocieerd met ingrijpende sociale, onderwijs- en juridische hervormingen en een actief buitenlands beleid. Zijn geboortehuis herinnert aan zijn band met het district en het nabijgelegen Bruno-Kreisky-Park draagt zijn naam."
+        },
+        {
+          "id": "fact_005",
+          "title": "Metzleinstaler Hof: een pionier van de sociale woningbouw in het Rode Wenen",
+          "text": "De Metzleinstaler Hof aan de Margaretengürtel geldt als de eerste echte Gemeindebau van Wenen: een gemeentelijk wooncomplex dat deel uitmaakte van het sociale woningbouwbeleid. De bouw begon in 1916 en werd in fasen voltooid tot 1925; de eerste woningen werden vanaf 1919 opgeleverd. Architecten Hubert Gessner en Robert Kalesa ontwierpen een complex met 251 woningen, een binnenplaats en gemeenschappelijke voorzieningen. Vergeleken met overvolle huurkazernes boden de woningen meer licht, een eigen watervoorziening en een toilet. Het project werd een toonaangevend voorbeeld van sociale woningbouw in de periode die bekendstaat als het Rode Wenen."
+        },
+        {
+          "id": "fact_006",
+          "title": "Beth Aharon-synagoge: herinnering aan de Joodse gemeenschap en de verwoesting in 1938",
+          "text": "De synagoge van de vereniging Israelitischer Tempelverein Beth Aharon aan de Siebenbrunnengasse 1a werd tussen 1908 en 1910 gebouwd naar ontwerp van architect Jakob Gartner. Ze was een religieus en sociaal centrum voor Joodse inwoners van Margareten en Wieden; binnen waren 283 plaatsen voor mannen en 173 voor vrouwen. Tijdens de Novemberpogroms werd de synagoge in de vroege ochtend van 10 november 1938 in brand gestoken en verwoest. Een gedenksteen, plaquette en het lichtsymbool ‘OT’ herinneren nu aan de synagoge en de vervolging van de Weense Joden."
+        },
+        {
+          "id": "fact_007",
+          "title": "Margaretenhof: een historistisch woonpaleis van Fellner en Helmer",
+          "text": "Het wooncomplex Margaretenhof werd in 1884–1885 gebouwd op de plek van een voormalige brouwerij, naar een ontwerp van architectenbureau Fellner & Helmer. Het imposante geheel aan de Margaretenplatz lijkt meer op een klein paleis dan op een gewoon huurgebouw. De betekenis ligt in de bijzondere opzet van het woonblok en de rijk gelede gevels in historistische stijl. Het Weense stadsarchief vermeldt ook de omvangrijke restauratie die in 1984 werd voltooid en mede werd ondersteund door het gemeentelijke fonds voor het behoud van het historische stadsbeeld."
+        }
+      ]
+    }
+  }
 }
