@@ -1,4 +1,468 @@
 {
   "postcode": "1110",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Simmering",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Gasometer Wien",
+  "representative_point": {
+    "lat": 48.18489,
+    "lon": 16.41997
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Wiener Zentralfriedhof: nekropole otevřená roku 1874 pro rychle rostoucí metropoli",
+      "text": "Wiener Zentralfriedhof byl slavnostně otevřen 1. listopadu 1874 nedaleko tehdejší obce Simmering. Vídeň potřebovala nový velký hřbitov, protože starší pohřebiště uvnitř města i v předměstích přestávala kapacitně stačit. Podle plánů zahradních architektů Karla Jonase Myliuse a Alfreda Friedricha Bluntschliho byl areál dimenzován pro metropoli až se čtyřmi miliony obyvatel. Dnes má přibližně 2,4–2,5 km², kolem 330 000 hrobových míst a více než tři miliony pohřbených. Roku 1881 městská rada rozhodla o zřizování čestných hrobů významných osobností, díky čemuž se hřbitov stal také rozsáhlou kulturní a návštěvnickou krajinou.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.bestattungwien.at/web/friedhofe-wien/wiener-zentralfriedhof",
+        "https://presse.wien.gv.at/presse/2004/09/29/einladung-eroeffnungsfeier-130-jahre-wiener-zentralfriedhof",
+        "https://presse.wien.gv.at/2024/09/27/wiener-friedhoefe-vom-gottesacker-zum-zentralfriedhof"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Wiener Zentralfriedhof – Haupteingang Tor 2",
+        "address": "Simmeringer Hauptstraße 234, 1110 Wien, Austria",
+        "lat": 48.15465,
+        "lon": 16.4421,
+        "type": "cemetery",
+        "accuracy": "exact",
+        "source": "https://commons.wikimedia.org/wiki/Category:Zentralfriedhof,_Vienna_-_2._Tor"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Gasometer: čtyři obří plynojemy přestavěné na městskou čtvrť",
+      "text": "Čtyři plynojemy v Simmeringu vznikly v letech 1896–1899 jako první velká městská plynárna na evropském kontinentu. Sloužily k ukládání svítiplynu pro vídeňskou síť a v provozu zůstaly do let 1985–1986, kdy město dokončilo přechod na zemní plyn. Všechny čtyři válcové stavby byly ještě před odstavením prohlášeny za památkově chráněné. Po architektonické soutěži a rozsáhlé rekonstrukci se v roce 2001 znovu otevřely jako polyfunkční celek s byty, kancelářemi, obchody, studentským bydlením, kulturní halou a městským archivem. Na přestavbě se podíleli Jean Nouvel, Coop Himmelb(l)au, Manfred Wehdorn a Wilhelm Holzbauer.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "https://presse.wien.gv.at/2000/01/17/die-gasometer-projekte",
+        "https://presse.wien.gv.at/2001/07/05/faymann-besiedlung-ist-wichtigster-pruefstand-der-gasometer-city",
+        "https://presse.wien.gv.at/2004/10/15/stadtrat-faymann-bei-der-ausstellung-drei-jahre-gasometer-city",
+        "https://gasometer.at/kontakt/"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Gasometer Wien",
+        "address": "Guglgasse 6, 1110 Wien, Austria",
+        "lat": 48.18489,
+        "lon": 16.41997,
+        "type": "industrial_heritage_site",
+        "accuracy": "exact",
+        "source": "https://musicbrainz.org/place/a17ec0a3-f2a0-4afe-9300-f8a3c12e4e2d/map"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Schloss Neugebäude: nedokončený renesanční sen císaře Maxmiliána II.",
+      "text": "Císař Maxmilián II. zahájil roku 1568 na východním okraji Vídně stavbu rozsáhlého renesančního zámeckého areálu Schloss Neugebäude. Měl sloužit jako reprezentativní letohrádek s rozsáhlými zahradami, vodními prvky a hospodářským zázemím, ale původní velkorysý plán nebyl nikdy dokončen. V letech 1573–1579 zde působil významný botanik Carolus Clusius jako zahradní ředitel císaře; do Vídně přivezl mimo jiné tulipány, jírovce a šeřík. První šeřík zde podle městských pramenů vykvetl roku 1576 jako první v Evropě. Dnes je část areálu chráněnou památkou a bývalá zahrada byla upravena jako veřejný park.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/schloss-neugebaeude-park",
+        "https://presse.wien.gv.at/2010/09/17/simmering-schloss-besichtigung-am-samstag-und-sonntag",
+        "https://www.bda.gv.at/dam/jcr%3A8169a67a-9ffd-493d-a7b3-1cd25797e285/NEU_Wien_DML_2025.pdf"
+      ],
+      "map_category": "castle",
+      "location": {
+        "name": "Schloss Neugebäude",
+        "address": "Otmar-Brix-Gasse 1, 1110 Wien, Austria",
+        "lat": 48.16073,
+        "lon": 16.44233,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.alleburgen.de/bd.php?id=23925"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Feuerhalle Simmering: první krematorium v Rakousku otevřené roku 1922",
+      "text": "Po desetiletích sporů o kremaci povolila vídeňská městská rada v květnu 1921 výstavbu prvního rakouského krematoria. Projekt dostal architekt Clemens Holzmeister a nová Feuerhalle Simmering byla slavnostně otevřena 17. prosince 1922 starostou Jakobem Reumannem. Budova stojí v někdejší horní zahradě zámku Neugebäude, naproti hlavnímu vstupu na Zentralfriedhof. Krematorium bylo v dalších desetiletích rozšiřováno a modernizováno; v roce 2013 vznikl v jeho vnitřním dvoře přírodní urnový háj. Feuerhalle tak propojuje dějiny moderní pohřební praxe s architekturou meziválečné Vídně.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://presse.wien.gv.at/presse/1997/10/28/ausstellung-75-jahre-krematorium-wien",
+        "https://www.bestattungwien.at/de/web/friedhofe-wien/feuerhalle-simmering",
+        "https://www.friedhoefewien.at/documents/3959668/4771585/Feuerhalle%2BSimmering%2BAbt%2B9%2B-%2BAbt%2B14%2B%2BGr.E4%2B-%2BGr.E5.pdf/11aab431-6cc0-13f1-f249-e16d8ca6a421"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Feuerhalle Simmering",
+        "address": "Simmeringer Hauptstraße 337, 1110 Wien, Austria",
+        "lat": 48.15866,
+        "lon": 16.44143,
+        "type": "historic_monument",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/de/W363647163"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Simmering: od středověké vesnice k jedenáctému vídeňskému obvodu",
+      "text": "Jméno Simmering se v písemných pramenech objevuje už roku 1130 v podobě Simmanningen. Východní část dnešního obvodu měla dlouho venkovský charakter; Kaiserebersdorf se vyvíjel jako samostatná obec s vlastním zámkem a hospodářským zázemím. Dne 21. prosince 1891 bylo začlenění Simmeringu a Kaiserebersdorfu do Vídně právně dokončeno a 5. ledna 1892 se sešel první okresní výbor nového 11. obvodu. Současné hranice byly stanoveny roku 1955. Průmysl, plynárna, hřbitovy a pozdější obytné čtvrti vytvořily z někdejšího předměstí jednu z nejrozmanitějších částí Vídně.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-11.pdf",
+        "https://presse.wien.gv.at/historische-rk/1976/-/asset_publisher/wlyuW1CMwd9x/content/november-1976"
+      ],
+      "map_category": "historic_city",
+      "location": null
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon führt 1110 als Wiener PLZ; die offizielle Postfilialen-Liste nennt die Filiale 1110 an der Unter der Kirche 22. Das Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis der Statistik Austria ordnet die geprüften Adressen im Bezirk Simmering der PLZ 1110 zu. Das BEV-Adressregister war am 29.11.2026 wegen einer Service-Störung nicht erreichbar; eine PLZ-Polygonabgrenzung wird daher nicht behauptet.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post AG",
+    "postcode_source_dataset": "Österreichische Post Postlexikon – PLZ-Verzeichnis; offizielle Postfilialen-Liste; Statistik Austria Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis",
+    "postcode_source_release": "Postfilialen mit Post-Webdruck, Stand 2022; Statistik Austria Verzeichnis 2026; Postlexikon online geprüft 29.11.2026",
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Offizielle Österreichische-Post-Liste führt die Filiale 1110 an der Unter der Kirche 22, 1110 Wien. Weitere Filialstandorte in Simmering tragen die internen Nummern 1114 und 1115; sie sind nicht mit dem Postcode zu verwechseln.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria, Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis 2026 sowie Politische Bezirke 2026; BEV Adressregister als zuständige Adressevidenz (Service am 29.11.2026 nicht verfügbar); Stadt Wien für den Gemeindebezirk Simmering."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Postlexikon",
+      "url": "https://www.post.at/g/c/postlexikon",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis (2026)",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_9.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Geschichte des 11. Bezirks",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-11.pdf",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "Friedhöfe Wien – Wiener Zentralfriedhof",
+      "url": "https://www.bestattungwien.at/web/friedhofe-wien/wiener-zentralfriedhof",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 130 Jahre Wiener Zentralfriedhof",
+      "url": "https://presse.wien.gv.at/presse/2004/09/29/einladung-eroeffnungsfeier-130-jahre-wiener-zentralfriedhof",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Wiener Friedhöfe: vom Gottesacker zum Zentralfriedhof (2024)",
+      "url": "https://presse.wien.gv.at/2024/09/27/wiener-friedhoefe-vom-gottesacker-zum-zentralfriedhof",
+      "type": "official"
+    },
+    {
+      "title": "Wikimedia Commons – Zentralfriedhof, Tor 2",
+      "url": "https://commons.wikimedia.org/wiki/Category:Zentralfriedhof,_Vienna_-_2._Tor",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Gasometer projects",
+      "url": "https://presse.wien.gv.at/2000/01/17/die-gasometer-projekte",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Gasometer City history and opening",
+      "url": "https://presse.wien.gv.at/2001/07/05/faymann-besiedlung-ist-wichtigster-pruefstand-der-gasometer-city",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Three years of Gasometer City",
+      "url": "https://presse.wien.gv.at/2004/10/15/stadtrat-faymann-bei-der-ausstellung-drei-jahre-gasometer-city",
+      "type": "official"
+    },
+    {
+      "title": "Gasometer Wien – Contact and address",
+      "url": "https://gasometer.at/kontakt/",
+      "type": "official"
+    },
+    {
+      "title": "MusicBrainz – Gasometer Wien coordinates",
+      "url": "https://musicbrainz.org/place/a17ec0a3-f2a0-4afe-9300-f8a3c12e4e2d/map",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Schloss Neugebäude and lower garden",
+      "url": "https://www.wien.gv.at/freizeit/schloss-neugebaeude-park",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Schloss Neugebäude visit and history",
+      "url": "https://presse.wien.gv.at/2010/09/17/simmering-schloss-besichtigung-am-samstag-und-sonntag",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalverzeichnis Wien 2025",
+      "url": "https://www.bda.gv.at/dam/jcr%3A8169a67a-9ffd-493d-a7b3-1cd25797e285/NEU_Wien_DML_2025.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Alle Burgen – Schloss Neugebäude location and coordinates",
+      "url": "https://www.alleburgen.de/bd.php?id=23925",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – 75 years of Krematorium Wien",
+      "url": "https://presse.wien.gv.at/presse/1997/10/28/ausstellung-75-jahre-krematorium-wien",
+      "type": "official"
+    },
+    {
+      "title": "Friedhöfe Wien – Feuerhalle Simmering",
+      "url": "https://www.bestattungwien.at/de/web/friedhofe-wien/feuerhalle-simmering",
+      "type": "official"
+    },
+    {
+      "title": "Friedhöfe Wien – Feuerhalle site plan",
+      "url": "https://www.friedhoefewien.at/documents/3959668/4771585/Feuerhalle%2BSimmering%2BAbt%2B9%2B-%2BAbt%2B14%2B%2BGr.E4%2B-%2BGr.E5.pdf/11aab431-6cc0-13f1-f249-e16d8ca6a421",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Feuerhalle Simmering",
+      "url": "https://mapcarta.com/de/W363647163",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Simmering district history timeline",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-11.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Simmering district committee history",
+      "url": "https://presse.wien.gv.at/historische-rk/1976/-/asset_publisher/wlyuW1CMwd9x/content/november-1976",
+      "type": "archive"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Gasometer Wien",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Wiener Zentralfriedhof: nekropole otevřená roku 1874 pro rychle rostoucí metropoli",
+          "text": "Wiener Zentralfriedhof byl slavnostně otevřen 1. listopadu 1874 nedaleko tehdejší obce Simmering. Vídeň potřebovala nový velký hřbitov, protože starší pohřebiště uvnitř města i v předměstích přestávala kapacitně stačit. Podle plánů zahradních architektů Karla Jonase Myliuse a Alfreda Friedricha Bluntschliho byl areál dimenzován pro metropoli až se čtyřmi miliony obyvatel. Dnes má přibližně 2,4–2,5 km², kolem 330 000 hrobových míst a více než tři miliony pohřbených. Roku 1881 městská rada rozhodla o zřizování čestných hrobů významných osobností, díky čemuž se hřbitov stal také rozsáhlou kulturní a návštěvnickou krajinou."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gasometer: čtyři obří plynojemy přestavěné na městskou čtvrť",
+          "text": "Čtyři plynojemy v Simmeringu vznikly v letech 1896–1899 jako první velká městská plynárna na evropském kontinentu. Sloužily k ukládání svítiplynu pro vídeňskou síť a v provozu zůstaly do let 1985–1986, kdy město dokončilo přechod na zemní plyn. Všechny čtyři válcové stavby byly ještě před odstavením prohlášeny za památkově chráněné. Po architektonické soutěži a rozsáhlé rekonstrukci se v roce 2001 znovu otevřely jako polyfunkční celek s byty, kancelářemi, obchody, studentským bydlením, kulturní halou a městským archivem. Na přestavbě se podíleli Jean Nouvel, Coop Himmelb(l)au, Manfred Wehdorn a Wilhelm Holzbauer."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Neugebäude: nedokončený renesanční sen císaře Maxmiliána II.",
+          "text": "Císař Maxmilián II. zahájil roku 1568 na východním okraji Vídně stavbu rozsáhlého renesančního zámeckého areálu Schloss Neugebäude. Měl sloužit jako reprezentativní letohrádek s rozsáhlými zahradami, vodními prvky a hospodářským zázemím, ale původní velkorysý plán nebyl nikdy dokončen. V letech 1573–1579 zde působil významný botanik Carolus Clusius jako zahradní ředitel císaře; do Vídně přivezl mimo jiné tulipány, jírovce a šeřík. První šeřík zde podle městských pramenů vykvetl roku 1576 jako první v Evropě. Dnes je část areálu chráněnou památkou a bývalá zahrada byla upravena jako veřejný park."
+        },
+        {
+          "id": "fact_004",
+          "title": "Feuerhalle Simmering: první krematorium v Rakousku otevřené roku 1922",
+          "text": "Po desetiletích sporů o kremaci povolila vídeňská městská rada v květnu 1921 výstavbu prvního rakouského krematoria. Projekt dostal architekt Clemens Holzmeister a nová Feuerhalle Simmering byla slavnostně otevřena 17. prosince 1922 starostou Jakobem Reumannem. Budova stojí v někdejší horní zahradě zámku Neugebäude, naproti hlavnímu vstupu na Zentralfriedhof. Krematorium bylo v dalších desetiletích rozšiřováno a modernizováno; v roce 2013 vznikl v jeho vnitřním dvoře přírodní urnový háj. Feuerhalle tak propojuje dějiny moderní pohřební praxe s architekturou meziválečné Vídně."
+        },
+        {
+          "id": "fact_005",
+          "title": "Simmering: od středověké vesnice k jedenáctému vídeňskému obvodu",
+          "text": "Jméno Simmering se v písemných pramenech objevuje už roku 1130 v podobě Simmanningen. Východní část dnešního obvodu měla dlouho venkovský charakter; Kaiserebersdorf se vyvíjel jako samostatná obec s vlastním zámkem a hospodářským zázemím. Dne 21. prosince 1891 bylo začlenění Simmeringu a Kaiserebersdorfu do Vídně právně dokončeno a 5. ledna 1892 se sešel první okresní výbor nového 11. obvodu. Současné hranice byly stanoveny roku 1955. Průmysl, plynárna, hřbitovy a pozdější obytné čtvrti vytvořily z někdejšího předměstí jednu z nejrozmanitějších částí Vídně."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Gasometer Wien",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Wiener Zentralfriedhof: eine 1874 eröffnete Nekropole für die wachsende Metropole",
+          "text": "Der Wiener Zentralfriedhof wurde am 1. November 1874 nahe der damaligen Gemeinde Simmering eröffnet. Wien benötigte einen großen neuen Friedhof, weil ältere Begräbnisstätten nicht mehr ausreichten. Nach Plänen von Karl Jonas Mylius und Alfred Friedrich Bluntschli wurde die Anlage für eine Metropole mit bis zu vier Millionen Einwohnern dimensioniert. Heute umfasst sie etwa 2,4–2,5 km², rund 330.000 Grabstellen und mehr als drei Millionen Bestattete. Seit dem Beschluss für Ehrengräber 1881 ist der Friedhof auch ein bedeutendes kulturelles Ziel."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gasometer: vier riesige Gasbehälter, die zu einem Stadtquartier umgebaut wurden",
+          "text": "Die vier Gasometer in Simmering wurden 1896–1899 als erstes kommunales Großgaswerk auf dem europäischen Kontinent errichtet. Sie speicherten Stadtgas für Wien und blieben bis 1985/86 in Betrieb. Alle vier Zylinder wurden vor der Stilllegung unter Denkmalschutz gestellt. Nach einem Architekturwettbewerb und einer umfassenden Sanierung wurden sie 2001 als gemischt genutztes Quartier mit Wohnungen, Büros, Geschäften, Studentenheim, Veranstaltungshalle und Stadtarchiv wiedereröffnet. An der Umgestaltung wirkten Jean Nouvel, Coop Himmelb(l)au, Manfred Wehdorn und Wilhelm Holzbauer mit."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Neugebäude: der unvollendete Renaissance-Traum Kaiser Maximilians II.",
+          "text": "Kaiser Maximilian II. ließ ab 1568 am östlichen Stadtrand Wiens eine große Renaissance-Schlossanlage errichten. Sie sollte ein repräsentatives Lustschloss mit Gärten, Wasserspielen und Wirtschaftsgebäuden werden, doch der ursprüngliche Plan wurde nie vollendet. Von 1573 bis 1579 wirkte der Botaniker Carolus Clusius hier als Gartendirektor; er brachte unter anderem Tulpen, Rosskastanien und Flieder nach Wien. Der erste Flieder Europas soll hier 1576 geblüht haben. Heute sind Teile der Anlage geschützt und der ehemalige Garten ist ein öffentlicher Park."
+        },
+        {
+          "id": "fact_004",
+          "title": "Feuerhalle Simmering: Österreichs erstes Krematorium, eröffnet 1922",
+          "text": "Nach jahrzehntelangen Debatten genehmigte der Wiener Gemeinderat im Mai 1921 den Bau des ersten österreichischen Krematoriums. Architekt Clemens Holzmeister erhielt den Auftrag; Bürgermeister Jakob Reumann eröffnete die Feuerhalle Simmering am 17. Dezember 1922. Das Gebäude steht im ehemaligen oberen Garten von Schloss Neugebäude, gegenüber dem Haupteingang des Zentralfriedhofs. Das Krematorium wurde später erweitert und modernisiert; 2013 entstand im Innenhof ein naturnaher Urnengarten."
+        },
+        {
+          "id": "fact_005",
+          "title": "Simmering: vom mittelalterlichen Dorf zum elften Wiener Gemeindebezirk",
+          "text": "Der Name Simmering ist 1130 erstmals schriftlich als Simmanningen belegt. Der östliche Teil des heutigen Bezirks blieb lange ländlich; Kaiserebersdorf entwickelte sich als eigene Gemeinde mit Schloss und landwirtschaftlichem Umfeld. Die Eingemeindung von Simmering und Kaiserebersdorf wurde am 21. Dezember 1891 rechtswirksam; am 5. Jänner 1892 trat der erste Bezirksausschuss des neuen elften Bezirks zusammen. Die heutigen Bezirksgrenzen wurden 1955 festgelegt. Industrie, Gaswerk, Friedhöfe und spätere Wohnviertel prägten den heutigen Bezirk."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Gasometer Wien",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Vienna Central Cemetery: a 1874 necropolis for a growing metropolis",
+          "text": "Vienna Central Cemetery officially opened on 1 November 1874 near the former village of Simmering. The city needed a large new burial ground because older cemeteries no longer had enough capacity. Designed by Karl Jonas Mylius and Alfred Friedrich Bluntschli, it was planned for a metropolis of up to four million inhabitants. Today it covers about 2.4–2.5 km², contains around 330,000 grave plots and is the resting place of more than three million people. Since the 1881 decision to create honorary graves, it has also been an important cultural destination."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gasometers: four giant gas holders transformed into an urban neighbourhood",
+          "text": "The four Simmering gasometers were built in 1896–1899 as the first large municipal gasworks on the European continent. They stored town gas for Vienna and remained in service until 1985–1986. All four cylindrical structures were listed as monuments before decommissioning. After an architectural competition and extensive renovation, they reopened in 2001 as a mixed-use district with homes, offices, shops, student accommodation, an event hall and the municipal archive. The conversion involved Jean Nouvel, Coop Himmelb(l)au, Manfred Wehdorn and Wilhelm Holzbauer."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Neugebäude: Emperor Maximilian II’s unfinished Renaissance vision",
+          "text": "Emperor Maximilian II began building a large Renaissance palace complex on Vienna’s eastern edge in 1568. It was intended as a pleasure palace with extensive gardens and water features, but the original plan was never completed. From 1573 to 1579 botanist Carolus Clusius served here as the emperor’s garden director; he introduced tulips, horse chestnuts and lilacs to Vienna. The first lilac in Europe is said to have flowered here in 1576. Parts of the complex are now protected monuments and the former garden is a public park."
+        },
+        {
+          "id": "fact_004",
+          "title": "Feuerhalle Simmering: Austria’s first crematorium, opened in 1922",
+          "text": "After decades of debate, the Vienna City Council approved construction of Austria’s first crematorium in May 1921. Architect Clemens Holzmeister received the commission, and Mayor Jakob Reumann opened Feuerhalle Simmering on 17 December 1922. The building stands in the former upper garden of Schloss Neugebäude, opposite the main entrance to Central Cemetery. The crematorium was later expanded and modernised; a natural urn garden was created in its courtyard in 2013."
+        },
+        {
+          "id": "fact_005",
+          "title": "Simmering: from a medieval village to Vienna’s eleventh municipal district",
+          "text": "The name Simmering appears in records as early as 1130 in the form Simmanningen. The eastern part of today’s district remained rural for a long time; Kaiserebersdorf developed as a separate village with its own palace and agricultural surroundings. The incorporation of Simmering and Kaiserebersdorf into Vienna became effective on 21 December 1891, and the first district committee met on 5 January 1892. The present district boundaries were set in 1955. Industry, the gasworks, cemeteries and later housing developments shaped the district."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Gasometer Wien",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Cementerio Central de Viena: necrópolis inaugurada en 1874 para una metrópoli en expansión",
+          "text": "El Cementerio Central de Viena se inauguró el 1 de noviembre de 1874 cerca de la antigua localidad de Simmering. La ciudad necesitaba un gran cementerio nuevo porque los anteriores ya no tenían capacidad suficiente. Diseñado por Karl Jonas Mylius y Alfred Friedrich Bluntschli, se concibió para una metrópoli de hasta cuatro millones de habitantes. Hoy ocupa unos 2,4–2,5 km², contiene alrededor de 330.000 sepulturas y alberga a más de tres millones de difuntos. Desde la decisión de crear tumbas de honor en 1881, también es un importante destino cultural."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gasómetros: cuatro enormes depósitos de gas convertidos en un barrio urbano",
+          "text": "Los cuatro gasómetros de Simmering se construyeron entre 1896 y 1899 como la primera gran fábrica municipal de gas del continente europeo. Almacenaban gas ciudad para Viena y funcionaron hasta 1985–1986. Los cuatro cilindros quedaron protegidos como monumentos antes de su cierre. Tras un concurso arquitectónico y una amplia renovación, reabrieron en 2001 como complejo mixto con viviendas, oficinas, tiendas, residencias de estudiantes, sala de eventos y archivo municipal. En la transformación participaron Jean Nouvel, Coop Himmelb(l)au, Manfred Wehdorn y Wilhelm Holzbauer."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Neugebäude: el proyecto renacentista inacabado del emperador Maximiliano II",
+          "text": "El emperador Maximiliano II inició en 1568 la construcción de un gran palacio renacentista en el extremo oriental de Viena. Debía ser una residencia de recreo con amplios jardines y juegos de agua, pero el proyecto original nunca se completó. Entre 1573 y 1579 el botánico Carolus Clusius trabajó allí como director de los jardines imperiales e introdujo tulipanes, castaños de Indias y lilas en Viena. Se dice que la primera lila de Europa floreció aquí en 1576. Hoy partes del recinto están protegidas y el antiguo jardín es un parque público."
+        },
+        {
+          "id": "fact_004",
+          "title": "Feuerhalle Simmering: primer crematorio de Austria, inaugurado en 1922",
+          "text": "Tras décadas de debate, el Ayuntamiento de Viena aprobó en mayo de 1921 la construcción del primer crematorio austríaco. El arquitecto Clemens Holzmeister recibió el encargo y el alcalde Jakob Reumann inauguró la Feuerhalle Simmering el 17 de diciembre de 1922. El edificio se encuentra en el antiguo jardín superior de Schloss Neugebäude, frente a la entrada principal del Cementerio Central. El crematorio fue ampliado y modernizado posteriormente; en 2013 se creó un jardín natural de urnas en su patio."
+        },
+        {
+          "id": "fact_005",
+          "title": "Simmering: de pueblo medieval al undécimo distrito municipal de Viena",
+          "text": "El nombre Simmering aparece en documentos de 1130 como Simmanningen. La parte oriental del distrito actual mantuvo durante mucho tiempo un carácter rural; Kaiserebersdorf se desarrolló como localidad independiente con palacio y entorno agrícola. La incorporación de Simmering y Kaiserebersdorf a Viena entró en vigor el 21 de diciembre de 1891 y el primer comité del nuevo distrito se reunió el 5 de enero de 1892. Los límites actuales se fijaron en 1955. La industria, la fábrica de gas, los cementerios y los barrios residenciales posteriores dieron forma al distrito."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Gasometer Wien",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Cimetière central de Vienne : une nécropole inaugurée en 1874 pour une métropole en expansion",
+          "text": "Le cimetière central de Vienne fut inauguré le 1er novembre 1874 près de l’ancien village de Simmering. La ville avait besoin d’un grand nouveau cimetière, car les anciens lieux d’inhumation ne suffisaient plus. Conçu par Karl Jonas Mylius et Alfred Friedrich Bluntschli, il fut dimensionné pour une métropole pouvant compter quatre millions d’habitants. Aujourd’hui, il couvre environ 2,4–2,5 km², compte près de 330 000 concessions et accueille plus de trois millions de défunts. Depuis la décision de créer des tombes d’honneur en 1881, il constitue aussi un lieu culturel important."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gasomètres : quatre immenses réservoirs de gaz transformés en quartier urbain",
+          "text": "Les quatre gasomètres de Simmering furent construits entre 1896 et 1899 comme première grande usine municipale à gaz du continent européen. Ils stockaient le gaz de ville destiné au réseau viennois et restèrent en service jusqu’en 1985–1986. Les quatre cylindres furent classés monuments avant leur mise hors service. Après un concours d’architecture et une vaste rénovation, ils rouvrirent en 2001 comme ensemble mixte avec logements, bureaux, commerces, résidence étudiante, salle événementielle et archives municipales. La transformation impliqua Jean Nouvel, Coop Himmelb(l)au, Manfred Wehdorn et Wilhelm Holzbauer."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Neugebäude : le projet Renaissance inachevé de l’empereur Maximilien II",
+          "text": "L’empereur Maximilien II lança en 1568 la construction d’un vaste palais Renaissance à l’est de Vienne. Il devait devenir un palais de plaisance avec de grands jardins et des jeux d’eau, mais le projet initial ne fut jamais achevé. De 1573 à 1579, le botaniste Carolus Clusius y travailla comme directeur des jardins impériaux ; il introduisit notamment à Vienne les tulipes, les marronniers et le lilas. Le premier lilas d’Europe aurait fleuri ici en 1576. Aujourd’hui, une partie du site est protégée et l’ancien jardin est devenu un parc public."
+        },
+        {
+          "id": "fact_004",
+          "title": "Feuerhalle Simmering : le premier crématorium d’Autriche, ouvert en 1922",
+          "text": "Après des décennies de débats, le conseil municipal de Vienne approuva en mai 1921 la construction du premier crématorium autrichien. Le projet fut confié à Clemens Holzmeister et le maire Jakob Reumann inaugura la Feuerhalle Simmering le 17 décembre 1922. Le bâtiment se trouve dans l’ancien jardin supérieur du Schloss Neugebäude, en face de l’entrée principale du cimetière central. Le crématorium fut ensuite agrandi et modernisé ; un jardin cinéraire naturel fut créé dans sa cour en 2013."
+        },
+        {
+          "id": "fact_005",
+          "title": "Simmering : d’un village médiéval au onzième arrondissement de Vienne",
+          "text": "Le nom Simmering apparaît dans les documents dès 1130 sous la forme Simmanningen. La partie orientale de l’arrondissement actuel conserva longtemps un caractère rural ; Kaiserebersdorf se développa comme commune indépendante avec son château et son environnement agricole. Le rattachement de Simmering et de Kaiserebersdorf à Vienne prit effet le 21 décembre 1891 et le premier comité du nouvel arrondissement se réunit le 5 janvier 1892. Les limites actuelles furent fixées en 1955. L’industrie, l’usine à gaz, les cimetières et les quartiers résidentiels ultérieurs ont façonné cet arrondissement."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Gasometer Wien",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Cimitero Centrale di Vienna: necropoli inaugurata nel 1874 per una metropoli in crescita",
+          "text": "Il Cimitero Centrale di Vienna fu inaugurato il 1º novembre 1874 vicino all’antico villaggio di Simmering. La città aveva bisogno di un grande nuovo cimitero perché quelli precedenti non avevano più spazio sufficiente. Progettato da Karl Jonas Mylius e Alfred Friedrich Bluntschli, fu dimensionato per una metropoli di quattro milioni di abitanti. Oggi copre circa 2,4–2,5 km², contiene circa 330.000 tombe e accoglie più di tre milioni di defunti. Dal 1881, con l’istituzione delle tombe d’onore, è anche un importante luogo culturale."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gasometri: quattro enormi serbatoi di gas trasformati in un quartiere urbano",
+          "text": "I quattro gasometri di Simmering furono costruiti tra il 1896 e il 1899 come primo grande impianto municipale del gas sul continente europeo. Immagazzinavano gas di città per Vienna e rimasero in funzione fino al 1985–1986. Tutti e quattro i cilindri furono tutelati come monumenti prima della dismissione. Dopo un concorso architettonico e un’ampia ristrutturazione, riaprirono nel 2001 come complesso misto con abitazioni, uffici, negozi, residenza studentesca, sala eventi e archivio cittadino. Alla trasformazione parteciparono Jean Nouvel, Coop Himmelb(l)au, Manfred Wehdorn e Wilhelm Holzbauer."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Neugebäude: il progetto rinascimentale incompiuto dell’imperatore Massimiliano II",
+          "text": "L’imperatore Massimiliano II avviò nel 1568 la costruzione di un grande complesso rinascimentale all’estremità orientale di Vienna. Doveva essere un palazzo di svago con ampi giardini e giochi d’acqua, ma il progetto originario non fu mai completato. Dal 1573 al 1579 il botanico Carolus Clusius lavorò qui come direttore dei giardini imperiali e introdusse a Vienna tulipani, ippocastani e lillà. Si dice che il primo lillà d’Europa sia fiorito qui nel 1576. Oggi parti del complesso sono tutelate e l’antico giardino è un parco pubblico."
+        },
+        {
+          "id": "fact_004",
+          "title": "Feuerhalle Simmering: primo crematorio austriaco, inaugurato nel 1922",
+          "text": "Dopo decenni di dibattiti, nel maggio 1921 il consiglio comunale di Vienna approvò la costruzione del primo crematorio austriaco. Il progetto fu affidato a Clemens Holzmeister e il sindaco Jakob Reumann inaugurò la Feuerhalle Simmering il 17 dicembre 1922. L’edificio si trova nell’antico giardino superiore dello Schloss Neugebäude, di fronte all’ingresso principale del Cimitero Centrale. Negli anni successivi fu ampliato e modernizzato; nel 2013 fu creato un giardino naturale per urne nel cortile."
+        },
+        {
+          "id": "fact_005",
+          "title": "Simmering: da villaggio medievale all’undicesimo distretto di Vienna",
+          "text": "Il nome Simmering compare nei documenti già nel 1130 nella forma Simmanningen. La parte orientale dell’attuale distretto mantenne a lungo un carattere rurale; Kaiserebersdorf si sviluppò come comune indipendente con castello e ambiente agricolo. L’incorporazione di Simmering e Kaiserebersdorf a Vienna divenne effettiva il 21 dicembre 1891 e il primo comitato del nuovo distretto si riunì il 5 gennaio 1892. I confini attuali furono fissati nel 1955. Industria, gasometro, cimiteri e quartieri residenziali successivi hanno plasmato il distretto odierno."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Gasometer Wien",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Wiener Zentralfriedhof: necropolis geopend in 1874 voor een groeiende metropool",
+          "text": "De Wiener Zentralfriedhof werd op 1 november 1874 officieel geopend nabij het voormalige dorp Simmering. Wenen had een grote nieuwe begraafplaats nodig omdat oudere begraafplaatsen niet genoeg capaciteit meer hadden. De aanleg werd ontworpen door Karl Jonas Mylius en Alfred Friedrich Bluntschli en was berekend op een metropool van maximaal vier miljoen inwoners. Tegenwoordig beslaat de begraafplaats ongeveer 2,4–2,5 km², telt ze circa 330.000 grafplaatsen en liggen er meer dan drie miljoen mensen begraven. Sinds het besluit om eregraven aan te leggen in 1881 is het ook een belangrijke culturele bestemming."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gasometers: vier enorme gashouders omgebouwd tot een stadswijk",
+          "text": "De vier gasometers in Simmering werden tussen 1896 en 1899 gebouwd als de eerste grote gemeentelijke gasfabriek op het Europese continent. Ze sloegen stadsgas op voor Wenen en bleven in gebruik tot 1985–1986. Alle vier cilindervormige bouwwerken werden vóór de buitengebruikstelling als monument beschermd. Na een architectuurwedstrijd en een omvangrijke renovatie openden ze in 2001 opnieuw als gemengd stadscomplex met woningen, kantoren, winkels, studentenhuisvesting, evenementenhal en stadsarchief. Aan de verbouwing werkten Jean Nouvel, Coop Himmelb(l)au, Manfred Wehdorn en Wilhelm Holzbauer mee."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Neugebäude: de onvoltooide renaissancevisie van keizer Maximiliaan II",
+          "text": "Keizer Maximiliaan II begon in 1568 aan de bouw van een groot renaissancepaleis aan de oostelijke rand van Wenen. Het moest een lustslot worden met uitgestrekte tuinen en waterpartijen, maar het oorspronkelijke plan werd nooit voltooid. Van 1573 tot 1579 werkte botanicus Carolus Clusius er als directeur van de keizerlijke tuinen; hij bracht onder meer tulpen, paardenkastanjes en seringen naar Wenen. De eerste sering van Europa zou hier in 1576 hebben gebloeid. Delen van het complex zijn tegenwoordig beschermd en de voormalige tuin is een openbaar park."
+        },
+        {
+          "id": "fact_004",
+          "title": "Feuerhalle Simmering: het eerste crematorium van Oostenrijk, geopend in 1922",
+          "text": "Na tientallen jaren discussie keurde de Weense gemeenteraad in mei 1921 de bouw van het eerste Oostenrijkse crematorium goed. Architect Clemens Holzmeister kreeg de opdracht en burgemeester Jakob Reumann opende de Feuerhalle Simmering op 17 december 1922. Het gebouw staat in de voormalige boventuin van Schloss Neugebäude, tegenover de hoofdingang van de Zentralfriedhof. In de daaropvolgende decennia werd het crematorium uitgebreid en gemoderniseerd; in 2013 werd op de binnenplaats een natuurlijke urnentuin aangelegd."
+        },
+        {
+          "id": "fact_005",
+          "title": "Simmering: van middeleeuws dorp tot het elfde stadsdistrict van Wenen",
+          "text": "De naam Simmering verschijnt al in 1130 in schriftelijke bronnen als Simmanningen. Het oostelijke deel van het huidige district bleef lang landelijk; Kaiserebersdorf ontwikkelde zich als zelfstandige gemeente met een kasteel en agrarische omgeving. De inlijving van Simmering en Kaiserebersdorf bij Wenen werd op 21 december 1891 rechtsgeldig; op 5 januari 1892 kwam het eerste districtscomité van het nieuwe elfde district bijeen. De huidige districtsgrenzen werden in 1955 vastgesteld. Industrie, gasfabriek, begraafplaatsen en latere woonwijken vormden het district."
+        }
+      ]
+    }
+  }
 }
