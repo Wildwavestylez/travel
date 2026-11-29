@@ -327,3 +327,23 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40301 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40302.
+
+
+## 22. Detailní kontrola překladů — 40302
+
+**Stav:** dokončeno pro celé PSČ 40302; všech 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala sakrální terminologii a sanktusník, historické zahájení a obnovení přívozu včetně sezóny 2026, životopisné údaje o sv. Vincenci Ferrerském a přírodovědný/archeologický obsah Krkavčí skály včetně endemického druhu Sorbus bohemica.
+
+### Provedená oprava
+
+- **fact_001 / NL:** chybná formulace „een spiritueel en herkenningspunt“ opravena na gramaticky úplné „een spiritueel en visueel herkenningspunt“.
+
+### Read-back a validace
+
+- Opraveno 1 překladové pole (NL text fact_001); cílený read-back potvrdil nové znění.
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40302 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40313.
