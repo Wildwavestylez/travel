@@ -717,3 +717,27 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 **Výsledek PSČ 40002:** faktová část uzavřena PASS; správní/poštovní část PASS WITH NOTE kvůli nedostupnosti aktuálního detailu České pošty pro 40002. Záznam zůstává validated / data_version=1.
 
 **Další PSČ pro věcnou kontrolu zdrojů:** 40003.
+
+
+## 40. Věcná kontrola zdrojů — 40003
+
+**Stav:** 40003 — PASS WITH NOTE. Všechny faktové řady mají přímou oporu v dohledaných zdrojích; u mostu Edvarda Beneše zůstávají zdokumentované rozpory mezi některými institucemi.
+
+### Výsledek po jednotlivých faktových řadách
+
+1. **fact_001 — hrad Střekov a osobnosti:** město a NPÚ potvrzují vznik hradu v letech 1316–1319, jeho vazbu na Jana Lucemburského a strážní funkci nad labskou cestou; Lobkowicz potvrzuje vlastnictví od 1563 a návrat po roce 1989. Lobkowicz výslovně připisuje Goethovi hodnocení výhledu z hradu na labské údolí, nikoli samotného hradu jako jednoho z nejkrásnějších hradů. Český master i všech šest překladů byly proto opraveny: Goethe oceňoval výhled z hradu na labské údolí jako jeden z nejkrásnějších v Evropě.
+2. **fact_002 — Masarykovo zdymadlo:** Povodí Labe a městský turistický zdroj potvrzují stavbu v letech 1923–1936, projektové řešení, vodní elektrárnu se třemi Kaplanovými turbínami a pěší propojení Střekova s Vaňovem. Obsahově podloženo.
+3. **fact_003 — parní vodárna:** město, NPÚ a odborný zdroj potvrzují vodárnu z roku 1874, její napojení na železniční provoz, zachované technologické vybavení, cisternu a kulturní ochranu. Obsahově podloženo.
+4. **fact_004 — most Edvarda Beneše:** NPÚ, městský architektonický přehled a ÚSTÍ///AUSSIG potvrzují Melanovu konstrukci, výstavbu 1934–1936, rozpětí 123,6 m, nýtovanou konstrukci a poválečné události. Původní zdroj Muzea města Ústí, který uváděl přejmenování po Adolfu Hitlerovi, byl z faktových zdrojů odstraněn: městský architektonický přehled, NPÚ a odborná karta uvádějí Hermann-Göring-Brücke. Rozpor však existuje i v dalším městském článku z roku 2024, který opakuje Hitlera; aktuální fakt ponechává Hermanna Göringa podle shody NPÚ, městského architektonického přehledu a odborné karty.
+   - **Datování jména Nikos Belojannis:** městský zdroj a muzeum uvádějí období 1952–1989 a návrat původního jména v prosinci 1989; NPÚ a odborná karta používají širší kalendářní rozsah 1952–1990. Aktuální text 1952–1989 je zachován jako přesnější vyjádření data návratu v prosinci 1989; rozdíl je evidován jako datovací nuance.
+5. **fact_005 — Schichtovy závody a průmyslový Střekov:** město, KODA a NPÚ potvrzují počátky výroby od 1882, průmyslový růst, tisíce zaměstnanců, obytné kolonie, architekta Paula Brockardta, povýšení Střekova na město v roce 1936 a násilné připojení k Ústí 1. 5. 1939. NPÚ datuje nejstarší severozápadní část správní budovy v Žukovově ulici do roku 1908; odborná karta širšího komplexu uvádí další stavební etapu 1911–1913. Český master i všech šest překladů byly zpřesněny tak, aby rok 1908 vztahovaly pouze k nejstarší severozápadní části a nepřipisovaly jej celému pozdějšímu komplexu.
+
+### Správní údaje a zdrojová integrita
+
+- Oficiální Česká pošta potvrzuje pobočku 40003 na adrese Žukovova 546/15, Ústí nad Labem–Střekov. Metadata city/county/state/district (Ústí nad Labem / Ústí nad Labem / Ústecký kraj / Střekov) jsou správná.
+- Do zdrojů byly doplněny NPÚ – Památkový katalog mostu Edvarda Beneše, městská historie Kramol a Novosedlic a odborný záznam KODA o Schichtově továrně. Z faktu o mostu byl odstraněn zdroj Muzea města Ústí, který uváděl odlišné jméno mostu.
+- Agregovaný read-back: 5/5 faktů v každém jazyce cs/de/en/es/fr/it/nl; 0 českých master textů pod 350 znaků; 0 prázdných překladových polí; 0 chybějících root_sources; 0 duplicitních root URL.
+
+**Výsledek PSČ 40003:** zdrojová kontrola uzavřena PASS WITH NOTE; dvě veřejně dohledatelné historické datovací/pojmenovací nuance jsou výše zdokumentovány a hlavní texty byly zpřesněny tam, kde zdrojový rozpor odhalil skutečné nepřesné tvrzení. Záznam zůstává validated / data_version=1.
+
+**Další PSČ pro věcnou kontrolu zdrojů:** 40004.
