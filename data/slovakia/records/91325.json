@@ -21,8 +21,8 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s4",
-        "s5"
+        "https://www.bobot.sk/obec/historia-1/",
+        "https://www.pamiatkynaslovensku.sk/bobot-kostol-sv-mikulasa-biskupa"
       ],
       "map_category": "religious_site",
       "location": {
@@ -42,10 +42,10 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s3",
-        "s4",
-        "s6",
-        "s7"
+        "https://www.bobot.sk/obec/charakteristika/",
+        "https://www.bobot.sk/obec/historia-1/",
+        "https://www.bobot.sk/obec/firmy/tovaren-ludoprint/",
+        "https://www.incien.sk/miesta-prec/ludoprint/"
       ],
       "map_category": "technical_heritage",
       "location": {
@@ -65,9 +65,9 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s4",
-        "s12",
-        "s13"
+        "https://www.bobot.sk/obec/historia-1/",
+        "https://www.bobot.sk/?x_gallery=707&x_id_category=1&x_page=gallery",
+        "https://www.vkmr.sk/hlavna-stranka-2/o-kniznici/michal-resetka.html?page_id=193"
       ],
       "map_category": "personality",
       "location": {
@@ -87,10 +87,10 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s3",
-        "s8",
-        "s9",
-        "s10"
+        "https://www.bobot.sk/obec/charakteristika/",
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
+        "https://voda.oma.sk/machnac",
+        "https://poi.oma.sk/n6541781370"
       ],
       "map_category": "nature",
       "location": {
@@ -110,8 +110,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s4",
-        "s11"
+        "https://www.bobot.sk/obec/historia-1/",
+        "https://poi.oma.sk/n6541829408"
       ],
       "map_category": "local_culture",
       "location": {
@@ -127,85 +127,71 @@
   ],
   "sources": [
     {
-      "id": "s1",
       "title": "Slovenská pošta – oficiálne vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Bobot – Pošta Bobot, adresa a PSČ 913 25",
       "url": "https://www.bobot.sk/obec/organizacie-v-obci-1/posta/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Bobot – Charakteristika obce, poloha, PSČ a potok Machnáč",
       "url": "https://www.bobot.sk/obec/charakteristika/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Bobot – História obce, Bobotská Lehota, papiereň a Michal Rešetka",
       "url": "https://www.bobot.sk/obec/historia-1/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Pamiatky na Slovensku – Kostol sv. Mikuláša biskupa, Bobot",
       "url": "https://www.pamiatkynaslovensku.sk/bobot-kostol-sv-mikulasa-biskupa",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Obec Bobot – Továreň LUDOPRINT",
       "url": "https://www.bobot.sk/obec/firmy/tovaren-ludoprint/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "INCIEN – LUDOPRINT, papierenská výroba v Bobote",
       "url": "https://www.incien.sk/miesta-prec/ludoprint/",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Správa CHKO Biele Karpaty – PP Potok Machnáč",
       "url": "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "OpenStreetMap / OMA – vodný tok Machnáč",
       "url": "https://voda.oma.sk/machnac",
       "type": "other"
     },
     {
-      "id": "s10",
       "title": "OpenStreetMap / OMA – zastávka Bobot, Bobotská Lehota, orientačný bod pri toku",
       "url": "https://poi.oma.sk/n6541781370",
       "type": "other"
     },
     {
-      "id": "s11",
       "title": "OpenStreetMap / OMA – kamenný kríž v Bobotskej Lehote",
       "url": "https://poi.oma.sk/n6541829408",
       "type": "other"
     },
     {
-      "id": "s12",
       "title": "Obec Bobot – fotogaléria a odhalenie busty Michala Rešetku, september 2026",
       "url": "https://www.bobot.sk/?x_gallery=707&x_id_category=1&x_page=gallery",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Verejná knižnica Michala Rešetku v Trenčíne – život a odkaz Michala Rešetku",
       "url": "https://www.vkmr.sk/hlavna-stranka-2/o-kniznici/michal-resetka.html?page_id=193",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "OpenStreetMap / OMA – radnica Bobot, súradnice a poloha",
       "url": "https://poi.oma.sk/n2491489609",
       "type": "other"
