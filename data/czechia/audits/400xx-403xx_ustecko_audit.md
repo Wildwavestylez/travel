@@ -6,14 +6,14 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; doplněno deset nových faktů a provedeny věcné opravy; strukturální/geografické opravy dokončeny; sémantická kontrola překladů 24/24 uzavřena; věcná kontrola zdrojů uzavřena pro 17/24 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331, 40332); u 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331 a 40332 zůstává poznámka k samostatně neověřenému vstupnímu bodu pošty/výdejního místa; další PSČ 40332; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen a doplněn podle nově ověřených památek, událostí a změn poštovního přiřazení; celkem 15 nových faktů, jeden existující fakt byl přeřazen z 40334 do správného PSČ 40002; nyní 127 faktů; strukturální/geografické opravy dokončeny; sémantická kontrola překladů 24/24 uzavřena; věcná kontrola zdrojů uzavřena pro 21/24 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331, 40332, 40334, 40335, 40336, 40337); u 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331 a 40332 zůstává poznámka k samostatně neověřenému vstupnímu bodu pošty/výdejního místa; další dávka 40338–40340; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
 
 `40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322, 40323, 40327, 40331, 40332, 40334, 40335, 40336, 40337, 40338, 40339, 40340`
 
-24/24 cílových řádků nalezeno v české tabulce. Aktuální inventář po doplnění významných faktů: 122 faktů celkem; všechny záznamy mají `data_version=1`, `status=validated`; všech 24 má jazykové klíče cs/de/en/es/fr/it/nl. Všech 24 má vyplněné `content.county` a `content.state`. Všech 24 má vyplněné `content.city`; `district=null` je u záznamů, kde nebyla zjištěna relevantní část obce.
+24/24 cílových řádků nalezeno v české tabulce. Aktuální inventář po doplnění významných faktů: 127 faktů celkem; všechny záznamy mají `data_version=1`, `status=validated`; všech 24 má jazykové klíče cs/de/en/es/fr/it/nl. Všech 24 má vyplněné `content.county` a `content.state`. Všech 24 má vyplněné `content.city`; `district=null` je u záznamů, kde nebyla zjištěna relevantní část obce.
 
 ## 2. Závazné podklady a reference
 
@@ -67,14 +67,14 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 
 ## 5. Otevřené kroky
 
-1. Dokončit věcnou kontrolu zdrojů u zbývajících 7 PSČ; pokračovat od 40334.
+1. Dokončit věcnou kontrolu zdrojů u zbývajících 3 PSČ; pokračovat dávkou 40338–40340.
 2. Dokončit ověření oficiálních obsluhujících pošt a správních údajů pro celý rozsah; neověřené vstupní body ponechat jako výslovné poznámky, bez odhadovaných souřadnic.
 3. Dokončit kontrolu duplicit a přiřazení faktů napříč celým blokem.
 4. Provést závěrečný souhrnný průchod technickou konzistencí a map_category pouze nad existujícími daty; již uzavřené opravy neopakovat.
 5. Provést závěrečné cílené read-backy po případných opravách a uzavřít report.
 6. Nepublikovat, nezálohovat, nezamykat ani neimportovat do Neonu bez výslovného pokynu uživatele.
 
-**Přesný další krok:** věcná kontrola zdrojů u 40334.
+**Přesný další krok:** věcná kontrola zdrojů u 40338–40340.
 
 ## 6. Průběžné opravy provedené v Supabase (read-back ověřeno)
 
@@ -1157,3 +1157,25 @@ Tento blok je následná kontrola již dříve auditovaných záznamů; nemění
 - Záznamy zůstávají `status=validated`, `data_version=1`. Bez publikace, zálohy, read-only locku a Neon importu.
 
 **Aktuální postup:** E3 věcná kontrola zdrojů uzavřena pro 21/24 PSČ. Další dávka: **40338–40340** (3 PSČ; konec inventáře). Poté zbývají pouze závěrečné kontroly celého bloku.
+
+
+## 56. Oprava přiřazení Lučního Chvojna a doplnění památek — 40002 a 40334 (2026-11-29)
+
+**Stav:** doplňková kontrola obou záznamů — PASS. Záznamy zůstávají validated, data_version=1. V obou záznamech je nyní šest faktů; všechny jazykové řady mají shodné počty a nové české texty odpovídají translations.cs.
+
+### Oprava poštovního přiřazení: Luční Chvojno patří do 40002
+- Původní 40334/fact_003 popisoval kapli sv. Antonína Paduánského na návsi v Lučním Chvojně. Oficiální historie obce výslovně řadí kapli i pivovar pod samostatnou místní část Luční Chvojno; přehled PSČ pro tuto část obce uvádí PSČ **40002**, nikoli 40334. Zdroj PSČ uvádí také všechny adresy části obce pod 40002. Zdroje: https://www.obecvelkechvojno.cz/o-obci/informace-o-obci/historie/ ; https://regiony.kurzy.cz/psc/velke-chvojno/lucni-chvojno-cast/ulice/
+- Chybný fakt byl odstraněn z 40334 a znovu založen v 40002 jako **fact_005**. Jeho lokalita byla nově určena na skutečné místo zaniklé kaple (historical_approximate); Ministerstvo obrany potvrzuje návrat pamětní desky na původní místo. V 40334 nebyl pro původní fact_003 žádný explorer_map_point, takže nebylo nutné měnit mapové body.
+- 40002/fact_005: kaple sv. Antonína, vystavěná roku 1767 na místě kostela připomínaného roku 1384; pamětní deska padlým v první světové válce byla odhalena 10. 6. 1923, kaple zbořena 1973–1974 a deska později vrácena na původní místo. Priorita D. Zdroje: https://www.obecvelkechvojno.cz/o-obci/informace-o-obci/historie/ ; https://www.obecvelkechvojno.cz/e_download.php?file=data%2Feditor%2F326cs_1.pdf&original=Pl%C3%A1n+rozvoje+obce+2024_2030.pdf ; https://valecnehroby.mo.gov.cz/aktuality/valecne-hroby-pietni-mista-v-obci-velke-chvojno ; https://www.znicenekostely.cz/objekt/detail/14056?limit=100&offset=11&page=49
+- 40002/fact_006: historický pivovar v areálu panského dvora, počátky roku 1387, provoz do roku 1924; doplněny doložené majetkové změny v letech 1860, 1871, 1874 a 1884. Poloha je navázána na statek čp. 29 v Lučním Chvojně, s přesností historical_approximate. Priorita B. Zdroje: https://www.obecvelkechvojno.cz/o-obci/informace-o-obci/historie/ ; https://www.pivovary.info/?p=110259 ; https://www.podnikatel.cz/rejstrik/adresa/velke-chvojno-29-40002-9309136/
+
+### Nové a doplněné skutečnosti v 40334
+- 40334/fact_005: doplněn **kostel Všech svatých v Arnultovicích** a oba smírčí kříže. Kostel je původně pozdně gotický, stojí na místě starší stavby zmiňované roku 1352, dochované kněžiště pochází ze 16. století a v jižní stěně je náhrobník Alžběty Kölblové z roku 1584; roku 1798 byl kostel zbarokizován. Oba smírčí kříže i areál jsou chráněnými kulturními památkami. Poloha kostela exact dle Noci kostelů. Zdroje: https://www.obecvelkechvojno.cz/o-obci/informace-o-obci/historie/ ; https://pamatkovykatalog.cz/kostel-vsech-svatych-1250475 ; https://www.nockostelu.cz/kostel/859/ ; https://www.obecvelkechvojno.cz/modules/file_storage/download.php?file=7880b2c9%7C318&inline=1 ; https://www.maslabskeskaly.cz/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-24-274-cs_21.pdf&original=aktualizovan%C3%BD+PRO+kv%C4%9Bten+2022+na+str%C3%A1nky.pdf
+- 40334/fact_006: doplněna barokní socha sv. Jana Nepomuckého z roku 1748 u hranice Žďáru, restaurovaná roku 1998 akademickým sochařem Michaelem Bílkem. Poloha je výslovně approximate: souřadnice odkazují k blízké bývalé vile Sommer, nikoli k přesně zaměřenému podstavci sochy. Zdroje: https://www.obecvelkechvojno.cz/o-obci/informace-o-obci/historie/ ; https://pamatkovykatalog.cz/socha-sv-jana-nepomuckeho-12187273 ; https://www.archmap.cz/cs/objekt/50906 ; https://zanikleobce.cz/misto/19311-vila-sommer-zamecek/
+- 40334/fact_007: doplněna historie Žďáru, doloženého roku 1227, vypáleného Míšňany roku 1634 a zasaženého morem roku 1599; zahrnuta i informace o rozprodeji panského dvora roku 1794. Poloha je area_representative podle definičního bodu katastrálního území, nikoli přesným bodem historického požáru. Zdroje: https://www.obecvelkechvojno.cz/o-obci/informace-o-obci/historie/ ; https://www.obecvelkechvojno.cz/e_download.php?file=data%2Feditor%2F326cs_1.pdf&original=Pl%C3%A1n+rozvoje+obce+2024_2030.pdf ; https://regiony.kurzy.cz/katastr/ku/795160/
+
+### Read-back a souhrn
+- 40002: 6/6 faktů ve všech sedmi jazycích; 0 duplicitních ID; 0 prázdných title/text v CS/DE/EN/ES/FR/IT/NL; nové české texty fact_005 a fact_006 přesně odpovídají translations.cs; priority fact_005=D a fact_006=B.
+- 40334: 6/6 faktů ve všech sedmi jazycích; 0 duplicitních ID; 0 prázdných title/text v CS/DE/EN/ES/FR/IT/NL; české master texty fact_005, fact_006 a fact_007 přesně odpovídají translations.cs. Původní fact_003 již není v 40334.
+- Nové faktové lokality používají povolené typy a odpovídající přesnosti: kostel exact, socha approximate, Žďár area_representative, kaple historical_approximate, pivovar historical_approximate. Žádné jiné existující souřadnice nebyly měněny.
+- Celkový součet: 24 PSČ / 127 faktů. E3 zůstává uzavřena pro 21/24 PSČ; zbývá dávka **40338–40340**. Bez publikace, zálohy, read-only locku a Neon importu.
