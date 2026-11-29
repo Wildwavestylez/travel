@@ -21,9 +21,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.skalica.sk/samosprava/o-meste/historia/",
+        "https://www.skalica.sk/realizovane/rotunda-sv-juraja-uprava-arealu-nkp-32sk.html",
+        "https://www.pamiatkynaslovensku.sk/skalica-rotunda-sv-juraja"
       ],
       "map_category": "religious_site",
       "location": {
@@ -43,9 +43,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s4",
-        "s5"
+        "https://www.skalica.sk/samosprava/o-meste/historia/",
+        "https://www.skalica.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-13-196-sk_2.pdf&original=PRMS+2021-2027_FINAL_schvaleny+MsZ.pdf",
+        "https://slovakia.travel/en/skalica"
       ],
       "map_category": "historic_city",
       "location": null
@@ -57,9 +57,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s6",
-        "s7",
-        "s8"
+        "https://www.tikskalica.sk/evt_file.php?file=1285",
+        "https://skalica.fara.sk/kostoly-v-skalici/",
+        "https://www.skalica.sk/registracia-podujatia/loretanske-dni-2026-maria-vzor-cnosti-2110_1469sk302.html"
       ],
       "map_category": "religious_site",
       "location": {
@@ -79,8 +79,8 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s4",
-        "s9"
+        "https://www.skalica.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-13-196-sk_2.pdf&original=PRMS+2021-2027_FINAL_schvaleny+MsZ.pdf",
+        "https://www.pamiatkynaslovensku.sk/skalica-secesny-dom-slovensky-kulturny-dom"
       ],
       "map_category": "architecture",
       "location": {
@@ -100,8 +100,8 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s1",
-        "s10"
+        "https://www.skalica.sk/samosprava/o-meste/historia/",
+        "https://trnava-vuc.sk/wp-content/uploads/2022/05/4762-1-sakralne-cykloturisticke-trasy-v-okoli-dunaja-svk.pdf"
       ],
       "map_category": "cultural_site",
       "location": null
@@ -113,9 +113,9 @@
       "category": "local_story",
       "priority": "A",
       "sources": [
-        "s12",
-        "s13",
-        "s14"
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52007XC0421%2802%29",
+        "https://www.smmskalica.sk/o-nas/skalicky-trdelnik/",
+        "https://www.tikskalica.sk/atrakcie/"
       ],
       "map_category": "local_culture",
       "location": null
@@ -127,9 +127,9 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s1",
-        "s15",
-        "s16"
+        "https://www.skalica.sk/samosprava/o-meste/historia/",
+        "https://www.tikskalica.sk/atrakcie/skalicky-rubin/",
+        "https://indprop.gov.sk/en/designations-of-origin-and-geographical-indications-of-products/designations-of-origin-and-geographical-indications-of-products/specifications-of-the-op-zo/wine-and-spirits"
       ],
       "map_category": "local_culture",
       "location": null
@@ -152,109 +152,91 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Mesto Skalica – História mesta",
       "url": "https://www.skalica.sk/samosprava/o-meste/historia/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Mesto Skalica – Rotunda sv. Juraja, história a obnova NKP",
       "url": "https://www.skalica.sk/realizovane/rotunda-sv-juraja-uprava-arealu-nkp-32sk.html",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Pamiatky na Slovensku – Rotunda sv. Juraja v Skalici",
       "url": "https://www.pamiatkynaslovensku.sk/skalica-rotunda-sv-juraja",
       "type": "specialist"
     },
     {
-      "id": "s4",
       "title": "Mesto Skalica – Program rozvoja mesta 2021–2027",
       "url": "https://www.skalica.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-13-196-sk_2.pdf&original=PRMS+2021-2027_FINAL_schvaleny+MsZ.pdf",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Slovakia.travel – Skalica, history and town monuments",
       "url": "https://slovakia.travel/en/skalica",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Turistická informačná kancelária Skalica – Parish Church of St Michael and St Anne Charnel",
       "url": "https://www.tikskalica.sk/evt_file.php?file=1285",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Farnosť Skalica – Kostoly v Skalici",
       "url": "https://skalica.fara.sk/kostoly-v-skalici/",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Mesto Skalica – Loretánske dni 2026, poloha farského kostola",
       "url": "https://www.skalica.sk/registracia-podujatia/loretanske-dni-2026-maria-vzor-cnosti-2110_1469sk302.html",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Pamiatky na Slovensku – Secesný dom / Slovenský kultúrny dom v Skalici",
       "url": "https://www.pamiatkynaslovensku.sk/skalica-secesny-dom-slovensky-kulturny-dom",
       "type": "specialist"
     },
     {
-      "id": "s10",
       "title": "Trnavský samosprávny kraj – Rehoľné rády v dunajskom regióne",
       "url": "https://trnava-vuc.sk/wp-content/uploads/2022/05/4762-1-sakralne-cykloturisticke-trasy-v-okoli-dunaja-svk.pdf",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "EUR-Lex – Publication of the application for the PGI Skalický trdelník (2007)",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52007XC0421%2802%29",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Správa mestského majetku Skalica – Skalický trdelník",
       "url": "https://www.smmskalica.sk/o-nas/skalicky-trdelnik/",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Mesto Skalica / TIK – Skalický trdelník, lokální tradice",
       "url": "https://www.tikskalica.sk/atrakcie/",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "TIK Skalica – Skalický rubín",
       "url": "https://www.tikskalica.sk/atrakcie/skalicky-rubin/",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Úrad priemyselného vlastníctva SR – Wine and spirits, Skalický rubín PDO",
       "url": "https://indprop.gov.sk/en/designations-of-origin-and-geographical-indications-of-products/designations-of-origin-and-geographical-indications-of-products/specifications-of-the-op-zo/wine-and-spirits",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Slovenská pošta – Zoznam vybraných pôšt, Skalica 1, PSČ 90901",
       "url": "https://www.posta.sk/en/files/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s19",
       "title": "Turistická informačná kancelária mesta Skalica – adresa Námestie slobody 10, 909 01",
       "url": "https://www.tikskalica.sk/",
       "type": "official"
