@@ -21,8 +21,8 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s3",
-        "s4"
+        "https://www.solosnica.sk/obec-2/o-obci/",
+        "https://en.pralesy.sk/lokality/pralesove-zvysky.html?id=161&task=view"
       ],
       "location": {
         "name": "Vápenná (Roštún)",
@@ -41,9 +41,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s5",
-        "s6",
-        "s7"
+        "https://www.solosnica.sk/obec-2/o-obci/pamatihodnosti-obce-a-narodne-kulturne-pamiatky/narodne-kulturne-pamiatky/",
+        "https://www.solosnica.sk/e_download.php?file=data%2Feditor%2F165sk_3.pdf&original=popis+pam%C3%A4tihodnsot%C3%AD++-+pr%C3%ADloha+1b.pdf",
+        "https://www.pamiatkynaslovensku.sk/solosnica-kostol-vsetkych-svatych"
       ],
       "location": {
         "name": "Kostel Všech svatých",
@@ -62,8 +62,8 @@
       "category": "local_story",
       "priority": "B",
       "sources": [
-        "s6",
-        "s7"
+        "https://www.solosnica.sk/e_download.php?file=data%2Feditor%2F165sk_3.pdf&original=popis+pam%C3%A4tihodnsot%C3%AD++-+pr%C3%ADloha+1b.pdf",
+        "https://www.pamiatkynaslovensku.sk/solosnica-kostol-vsetkych-svatych"
       ],
       "location": {
         "name": "Kaple Božského Srdce u kostela Všech svatých",
@@ -82,8 +82,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s6",
-        "s8"
+        "https://www.solosnica.sk/e_download.php?file=data%2Feditor%2F165sk_3.pdf&original=popis+pam%C3%A4tihodnsot%C3%AD++-+pr%C3%ADloha+1b.pdf",
+        "https://admin.krasypodhoranu.sk/uploads/krasy-podhoranu/originals/e53f6622-9b28-4a37-a118-1120623b1eca.pdf"
       ],
       "location": {
         "name": "Židovský hřbitov Sološnica",
@@ -102,8 +102,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s2",
-        "s9"
+        "https://www.solosnica.sk/obec-2/o-obci/z-historie-obce/",
+        "https://www.scribd.com/document/1052312090/Krajcovic-Holzhackerland"
       ],
       "location": null,
       "map_category": "historical_monument"
@@ -115,8 +115,8 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s5",
-        "s10"
+        "https://www.solosnica.sk/obec-2/o-obci/pamatihodnosti-obce-a-narodne-kulturne-pamiatky/narodne-kulturne-pamiatky/",
+        "https://ezahorie.sk/index.php?Itemid=92&catid=53%3Ahistorija-zahora&id=2836%3Amlyny-na-zahori&lang=za&option=com_content&view=article"
       ],
       "location": null,
       "map_category": "technical_heritage"
@@ -128,8 +128,8 @@
       "category": "people",
       "priority": "C",
       "sources": [
-        "s11",
-        "s12"
+        "https://www.solosnica.sk/obec-2/o-obci/vyznamne-osobnosti/",
+        "https://zahorak.sk/20382/kam-zmizli-zlate-mince-a-prstene-z-muzea-v-solosnici/"
       ],
       "location": null,
       "map_category": "personality"
@@ -141,7 +141,7 @@
       "category": "people",
       "priority": "C",
       "sources": [
-        "s11"
+        "https://www.solosnica.sk/obec-2/o-obci/vyznamne-osobnosti/"
       ],
       "location": null,
       "map_category": "personality"
@@ -164,73 +164,61 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obecný úrad Sološnica – oficiálna adresa a PSČ",
       "url": "https://www.slovensko.sk/sk/institucie/miestne-urady/institucia/_79e1902f-0433-4b71-b09c-943e6f1b9181",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Sološnica – Z histórie obce",
       "url": "https://www.solosnica.sk/obec-2/o-obci/z-historie-obce/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Sološnica – O obci a prírodné pomery",
       "url": "https://www.solosnica.sk/obec-2/o-obci/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Pralesy.sk – Roštún, pralesový zvyšok",
       "url": "https://en.pralesy.sk/lokality/pralesove-zvysky.html?id=161&task=view",
       "type": "specialist"
     },
     {
-      "id": "s5",
       "title": "Obec Sološnica – Národné kultúrne pamiatky",
       "url": "https://www.solosnica.sk/obec-2/o-obci/pamatihodnosti-obce-a-narodne-kulturne-pamiatky/narodne-kulturne-pamiatky/",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Obec Sološnica – Popis pamätihodností, príloha 1b",
       "url": "https://www.solosnica.sk/e_download.php?file=data%2Feditor%2F165sk_3.pdf&original=popis+pam%C3%A4tihodnsot%C3%AD++-+pr%C3%ADloha+1b.pdf",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Kostol Všetkých svätých v Sološnici",
       "url": "https://www.pamiatkynaslovensku.sk/solosnica-kostol-vsetkych-svatych",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Krásy podhoranu – turistická mapa a body Sološnice (PDF)",
       "url": "https://admin.krasypodhoranu.sk/uploads/krasy-podhoranu/originals/e53f6622-9b28-4a37-a118-1120623b1eca.pdf",
       "type": "regional"
     },
     {
-      "id": "s9",
       "title": "Krajčovič – Holzhackerland, odborná štúdia o lesníckych osadách",
       "url": "https://www.scribd.com/document/1052312090/Krajcovic-Holzhackerland",
       "type": "university"
     },
     {
-      "id": "s10",
       "title": "eZáhorie – Mlyny na Záhorí",
       "url": "https://ezahorie.sk/index.php?Itemid=92&catid=53%3Ahistorija-zahora&id=2836%3Amlyny-na-zahori&lang=za&option=com_content&view=article",
       "type": "specialist"
     },
     {
-      "id": "s11",
       "title": "Obec Sološnica – Významné osobnosti",
       "url": "https://www.solosnica.sk/obec-2/o-obci/vyznamne-osobnosti/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Záhorák – Kam zmizli zlaté mince a prstene z múzea v Sološnici?",
       "url": "https://zahorak.sk/20382/kam-zmizli-zlate-mince-a-prstene-z-muzea-v-solosnici/",
       "type": "news"
