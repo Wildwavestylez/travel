@@ -786,3 +786,25 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 **Výsledek PSČ 40007:** zdrojová kontrola uzavřena PASS WITH NOTE; bez nutnosti obsahové opravy. Záznam zůstává validated / data_version=1.
 
 **Další PSČ pro věcnou kontrolu zdrojů:** 40010.
+
+
+## 43. Věcná kontrola zdrojů — 40010
+
+**Stav:** 40010 — PASS WITH NOTE. Všechny čtyři faktové řady mají oporu v oficiálních nebo odborných zdrojích; dvě formulace byly zpřesněny podle zdrojů.
+
+### Výsledek po jednotlivých faktových řadách
+
+1. **fact_001 — Všebořice, kostel sv. Mikuláše a zaniklý zámek:** NPÚ – Památkový katalog a Státní archeologický seznam potvrzují kostel připomínaný od 1352, raně barokní přestavbu 1694, věž z let 1698–1702 a další přestavbu 1858; archeologický záznam potvrzuje renesanční zámek s pivovarem přestavěný kolem 1590 a zbořený v roce 1983. Přímý odkaz NPÚ na kostel byl doplněn, obecná stránka městského seznamu kostelů byla nahrazena konkrétním záznamem.
+2. **fact_002 — Střížovická obecní studna:** oficiální město Chlumec potvrzuje vznik Střížovic v 11. století, písemnou zmínku 1429, studnu z roku 1695, kamennou osmibokou podezdívku, dřevěný přístřešek s rumpálem a zvoničkou, hloubku 26,5 m a přenesení nadzemní části do Zubrnic v roce 1986. Příběh o hraběti Janu Františku Kolovratovi-Krakovském je na městském webu výslovně označen jako pověst; český master i všech šest překladů byly upraveny tak, aby jej nepodávaly jako doloženou historickou skutečnost. Duplicitní odkaz na městskou stránku byl odstraněn.
+3. **fact_003 — Střížovický vrch:** odborný článek Muzea města Ústí potvrzuje kótu 342 m n. m., tefritový tuf a hauyntefrit i botanické hodnoty území. Knihovna Ústeckého kraje ve svém regionálním kvízu rozlišuje pojmenovanou kótu 342 m od vlastního hlavního vrcholu asi půl kilometru východně, který dosahuje přibližně 348 m. Český master a všech šest překladů byly zpřesněny tak, aby obě výšky a jejich vztah nezaměňovaly. Městský zdroj z roku 2023 potvrzuje tři vycházkové okruhy, výhledy a informační panely o místní fauně, flóře a pověstech.
+4. **fact_004 — zaniklá osada Koleč:** oficiální stránka města Chlumec potvrzuje osadu Koleč (Kolcz) u soutoku Ždírnického a Podhorského potoka, samostatnou farnost v registru papežských desátků, chudobu farnosti v roce 1352, poutní význam kostela sv. Vavřince, opravu 1932, demolici 1966 kvůli rozšíření těžby a osm náhrobníků z 16. a počátku 17. století, převážně rodiny Kelblů, přenesených do Valtířova. Nedostatečně potřebný sekundární odkaz Kurzy Wiki byl odstraněn; oficiální městská stránka pokrývá tvrzení přímo.
+
+### Správní údaje a zdrojová integrita
+
+- Česká pošta potvrzuje pobočku 40010 na adrese Všebořická 389/53, Všebořice, Ústí nad Labem. Metadata city/county/state/district (Ústí nad Labem / Ústí nad Labem / Ústecký kraj / Všebořice) jsou správná.
+- Root sources byly doplněny o přímý záznam NPÚ pro kostel sv. Mikuláše ve Všebořicích a o regionální zdroj Knihovny Ústeckého kraje pro rozlišení kóty 342 m a hlavního vrcholu 348 m. Duplicitní a nerelevantní zdrojové odkazy byly odstraněny.
+- Agregovaný read-back: 4/4 faktů v každém jazyce cs/de/en/es/fr/it/nl; 0 českých master textů pod 350 znaků; 0 prázdných překladových polí; 0 chybějících root_sources; 0 duplicitních root URL.
+
+**Výsledek PSČ 40010:** zdrojová kontrola uzavřena PASS WITH NOTE; opraveno označení pověsti a zpřesněna výška hlavního vrcholu. Záznam zůstává validated / data_version=1.
+
+**Další PSČ pro věcnou kontrolu zdrojů:** 40011.
