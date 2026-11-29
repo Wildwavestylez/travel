@@ -21,8 +21,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2"
+        "https://www.adamovskekochanovce.sk/zivot-v-obci/sucasnost/vyznamne-objekty-a-miesta/kastiel-v-adamovciach/",
+        "https://www.pamiatkynaslovensku.sk/adamovce-adamovske-kochanovce-kastiel"
       ],
       "map_category": "architecture",
       "location": {
@@ -42,8 +42,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s3",
-        "s4"
+        "https://www.adamovskekochanovce.sk/zivot-v-obci/sucasnost/vyznamne-objekty-a-miesta/rimskokatolicky-kostol-s-petra-a-pavla/",
+        "https://www.adamovskekochanovce.sk/zivot-v-obci/sucasnost/vyznamne-objekty-a-miesta/evanjelicky-kostol/"
       ],
       "map_category": "religious_site",
       "location": null
@@ -55,8 +55,8 @@
       "category": "people",
       "priority": "A",
       "sources": [
-        "s5",
-        "s6"
+        "https://www.adamovskekochanovce.sk/obec/historia/vyznamne-osobnosti/vladimir-roy-51sk.html",
+        "https://www.culture.gov.sk/sk/aktualita/140-vyrocie-narodenia-vladimira-roya-priekopnika-modernej-slovenskej-literatury-a-literarnej-vedy"
       ],
       "map_category": "personality",
       "location": null
@@ -68,9 +68,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s7",
-        "s8",
-        "s9"
+        "https://www.ivanovce.sk/obec-2/historia/osidlenie-skaly-v-ivanovciach/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_5c90d604-2744-401c-aa23-e050c746f72b",
+        "https://cevnad.sav.sk/aktivita_1_1/slovenska_archeologia_1987_1.pdf"
       ],
       "map_category": "archaeological_site",
       "location": null
@@ -82,8 +82,8 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s10",
-        "s11"
+        "https://www.ivanovce.sk/obec-2/historia/zeman-juraj-durikovic/",
+        "https://biography.hiu.cas.cz/Personal/index.php/%C4%8EURIKOVI%C4%8C_Juraj_1783%E2%80%931848"
       ],
       "map_category": "personality",
       "location": null
@@ -95,9 +95,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s12",
-        "s13",
-        "s14"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_733a85ff-9a04-4fbc-9749-7517156db67d",
+        "https://www.melcice-lieskove.sk/seniori/obec/historia/",
+        "https://www.melcice-lieskove.sk/obec/prechadzka-obcou/kostol-najsvatejsej-trojice/"
       ],
       "map_category": "historic_city",
       "location": null
@@ -109,9 +109,9 @@
       "category": "people",
       "priority": "A",
       "sources": [
-        "s15",
-        "s16",
-        "s17"
+        "https://www.melcice-lieskove.sk/obec/prechadzka-obcou/pamatna-izba-jana-smreka-rekonstrukcia/jan-smrek-memorial-room-reconstruction/",
+        "https://www.melcice-lieskove.sk/obec/prechadzka-obcou/park-jana-smreka/",
+        "https://www.vets.cz/vpm/42044-pomnik-jan-smrek/"
       ],
       "map_category": "personality",
       "location": {
@@ -131,8 +131,8 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s18",
-        "s19"
+        "https://www.stvrtok.com/obec-2/historia/",
+        "https://www.pamiatkynaslovensku.sk/stvrtok-evanjelicka-zvonica"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -163,151 +163,126 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Adamovské Kochanovce – Kaštieľ v Adamovciach",
       "url": "https://www.adamovskekochanovce.sk/zivot-v-obci/sucasnost/vyznamne-objekty-a-miesta/kastiel-v-adamovciach/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Pamiatky na Slovensku – Kaštieľ v Adamovciach, GPS",
       "url": "https://www.pamiatkynaslovensku.sk/adamovce-adamovske-kochanovce-kastiel",
       "type": "specialist"
     },
     {
-      "id": "s3",
       "title": "Obec Adamovské Kochanovce – Rímskokatolícky kostol sv. Petra a Pavla",
       "url": "https://www.adamovskekochanovce.sk/zivot-v-obci/sucasnost/vyznamne-objekty-a-miesta/rimskokatolicky-kostol-s-petra-a-pavla/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Adamovské Kochanovce – Evanjelický kostol v Kochanovciach",
       "url": "https://www.adamovskekochanovce.sk/zivot-v-obci/sucasnost/vyznamne-objekty-a-miesta/evanjelicky-kostol/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Obec Adamovské Kochanovce – Vladimír Roy, významný rodák",
       "url": "https://www.adamovskekochanovce.sk/obec/historia/vyznamne-osobnosti/vladimir-roy-51sk.html",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Ministerstvo kultúry SR – 140. výročie narodenia Vladimíra Roya",
       "url": "https://www.culture.gov.sk/sk/aktualita/140-vyrocie-narodenia-vladimira-roya-priekopnika-modernej-slovenskej-literatury-a-literarnej-vedy",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Obec Ivanovce – Osídlenie Skaly v Ivanovciach",
       "url": "https://www.ivanovce.sk/obec-2/historia/osidlenie-skaly-v-ivanovciach/",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Ústredný portál verejnej správy – Informácie o obci Ivanovce",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_5c90d604-2744-401c-aa23-e050c746f72b",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Slovenská archeológia – Bronzové depoty z Ivanoviec, výskum 1966–1967",
       "url": "https://cevnad.sav.sk/aktivita_1_1/slovenska_archeologia_1987_1.pdf",
       "type": "university"
     },
     {
-      "id": "s10",
       "title": "Obec Ivanovce – Zeman Juraj Ďurikovič",
       "url": "https://www.ivanovce.sk/obec-2/historia/zeman-juraj-durikovic/",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Slovenský biografický slovník – Juraj Ďurikovič",
       "url": "https://biography.hiu.cas.cz/Personal/index.php/%C4%8EURIKOVI%C4%8C_Juraj_1783%E2%80%931848",
       "type": "specialist"
     },
     {
-      "id": "s12",
       "title": "Ústredný portál verejnej správy – Informácie o obci Melčice-Lieskové",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_733a85ff-9a04-4fbc-9749-7517156db67d",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Obec Melčice-Lieskové – História obce a pamiatky",
       "url": "https://www.melcice-lieskove.sk/seniori/obec/historia/",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Obec Melčice-Lieskové – Kostol Najsvätejšej Trojice",
       "url": "https://www.melcice-lieskove.sk/obec/prechadzka-obcou/kostol-najsvatejsej-trojice/",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "Obec Melčice-Lieskové – Pamätná izba Jána Smreka",
       "url": "https://www.melcice-lieskove.sk/obec/prechadzka-obcou/pamatna-izba-jana-smreka-rekonstrukcia/jan-smrek-memorial-room-reconstruction/",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Obec Melčice-Lieskové – Park Jána Smreka",
       "url": "https://www.melcice-lieskove.sk/obec/prechadzka-obcou/park-jana-smreka/",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Vets.cz – Pomník Jána Smreka, GPS poloha",
       "url": "https://www.vets.cz/vpm/42044-pomnik-jan-smrek/",
       "type": "specialist"
     },
     {
-      "id": "s18",
       "title": "Obec Štvrtok – História obce",
       "url": "https://www.stvrtok.com/obec-2/historia/",
       "type": "official"
     },
     {
-      "id": "s19",
       "title": "Pamiatky na Slovensku – Evanjelická zvonica v Štvrtku, GPS",
       "url": "https://www.pamiatkynaslovensku.sk/stvrtok-evanjelicka-zvonica",
       "type": "specialist"
     },
     {
-      "id": "s20",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s21",
       "title": "Obec Adamovské Kochanovce – Oficiálna adresa a PSČ 913 05",
       "url": "https://www.adamovskekochanovce.sk/kontakt/",
       "type": "official"
     },
     {
-      "id": "s22",
       "title": "Obec Ivanovce – Oficiálna adresa a PSČ 913 05",
       "url": "https://www.ivanovce.sk/kontakt/",
       "type": "official"
     },
     {
-      "id": "s23",
       "title": "Obec Melčice-Lieskové – Oficiálna adresa a PSČ 913 05",
       "url": "https://www.melcice-lieskove.sk/kontakty/kontakt/",
       "type": "official"
     },
     {
-      "id": "s24",
       "title": "Obec Štvrtok – Oficiálna adresa a PSČ 913 05",
       "url": "https://www.stvrtok.com/kontakt/",
       "type": "official"
     },
     {
-      "id": "s25",
       "title": "Mapcarta / OpenStreetMap – Melčice-Lieskové, representative location",
       "url": "https://mapcarta.com/18814120",
       "type": "specialist"
