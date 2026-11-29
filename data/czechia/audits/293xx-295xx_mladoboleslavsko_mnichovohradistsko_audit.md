@@ -352,3 +352,26 @@ Obsah nové zálohy:
 Dropbox operace `delete` skončila stavem `completed`, položka byla přesunuta do oblasti Deleted files a původní cesta následně vrátila `NOT_FOUND`. Nejde o trvalé vymazání; Dropbox umožňuje obnovu smazaných souborů/složek podle svého retenčního režimu.
 
 **Konečný stav:** 40/40 PSČ V5/published · 332 faktů · 332 mapových bodů · administrativní JSON 40/40 · nová záloha VERIFIED · stará záloha odstraněna z aktivní cesty. Bez read-only locku a bez Neon importu.
+
+
+## 8.4 Import do Neon Europe Explorer — 2026-11-29
+
+Na výslovný pokyn uživatele byla nová ověřená Dropbox záloha bezpečně přenesena do Neonu.
+
+- Projekt: **Europe Explorer** (dry-rain-69965329), větev **production**, databáze neondb.
+- Cílová tabulka: public.czechia_cap_records.
+- Zdroj: CZ_AUDIT_MLADABOLESLAVSKO_29301-29501_2026-11-29T01-12-39-277Z/backup.json; SHA-256 8c40b9486ab71cea9278e488e64052e59c1ee2f538374b3636f628f7f2593a99.
+- Před importem ověřeno 0 kolizí pro všech 40 PSČ i všech 40 source_record_id.
+- Předimportní návratová větev: pre-mladaboleslavsko-import-20261129 (br-restless-dream-bgeggjvi). Větev byla vytvořena před zápisem; Neon odmítl její ochranu kvůli dosaženému limitu chráněných větví účtu. Větev proto zůstává nechráněná, ale zachovaná.
+- Import proběhl insert-only v 8 dávkách po 5 řádcích, s ON CONFLICT DO NOTHING; žádné existující řádky nebyly aktualizovány ani mazány.
+- Mapové body se v Neon schématu neukládají do samostatné tabulky: všech 332 geografických poloh je obsaženo přímo v record.facts[].location. Samostatná tabulka explorer_map_points ani tabulka validačních schémat v cílové databázi neexistuje; validační schéma zůstává spravováno ve zdrojovém projektu.
+
+**Výsledek read-backu Production:**
+- 40/40 PSČ vloženo a publikováno; 40/40 content_version=5.
+- 40/40 unikátních PSČ; 0 konfliktů.
+- 332/332 faktů a 332/332 geograficky lokalizovaných faktů.
+- Každý ze 7 jazyků (cs, de, en, es, fr, it, nl) obsahuje 332/332 překladových položek.
+- Správní údaje county a state jsou vyplněny u 40/40 záznamů.
+- Hluboké porovnání JSONB proti zdrojovému backup.json: **40/40 přesná shoda, 0 rozdílů**; shodují se také source_record_id, stav a verze obsahu.
+
+**Konečný stav:** BACKUP VERIFIED · NEON PRODUCTION IMPORT VERIFIED · 40/40 V5/PUBLISHED · 332 FAKTŮ · 332 POLOH · 7 JAZYKŮ · JSONB READ-BACK 40/40 PASS.
