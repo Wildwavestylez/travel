@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://obeczavod.sk/obec/pamatihodnosti-obce/",
+        "https://obeczavod.sk/obec/historia-obce/",
+        "https://www.e-obce.sk/obec/zavod/2-historia.html"
       ],
       "location": null,
       "map_category": "historic_city"
@@ -35,9 +35,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s4",
-        "s5",
-        "s6"
+        "https://www.pamiatky.sk/fileadmin/documents/ARCHIV/Monument-2-2014.pdf",
+        "https://www.zavodfarnost.sk/kostol2/",
+        "https://commons.wikimedia.org/wiki/Category:Church_of_Visitation_of_Virgin_Mary_(Z%C3%A1vod)"
       ],
       "location": {
         "name": "Kostol Navštívenia Panny Márie, Závod",
@@ -56,8 +56,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s7",
-        "s8"
+        "https://www.pamiatkynaslovensku.sk/zavod-kostol-sv-michala-archanjela",
+        "https://www.zavodfarnost.sk/kostol2/"
       ],
       "location": {
         "name": "Kostol sv. Michala archanjela, Závod",
@@ -76,8 +76,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s9",
-        "s10"
+        "https://database.slovak-jewish-heritage.org/items/show/12",
+        "https://cdp.jewishgen.org/eastern-europe/slovakia/zavod-senica"
       ],
       "location": {
         "name": "Židovský cintorín, Závod",
@@ -96,8 +96,8 @@
       "category": "people",
       "priority": "A",
       "sources": [
-        "s11",
-        "s12"
+        "https://obeczavod.sk/obec/historia-obce/",
+        "https://nekrolog.frantiskani.sk/n/p-edmund-juraj-benovic/"
       ],
       "location": null,
       "map_category": "personality"
@@ -109,9 +109,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s1",
-        "s13",
-        "s14"
+        "https://obeczavod.sk/obec/pamatihodnosti-obce/",
+        "https://kriz.epocha.sk/kaplnky/okres-malacky/zavod-kaplnka-sv-vendelina-1926",
+        "https://www.zavodfarnost.sk/svitanie/2012/svitanie_3%20_2012.pdf"
       ],
       "location": {
         "name": "Kaplnka sv. Vendelína, Závod",
@@ -130,9 +130,9 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s2",
-        "s15",
-        "s16"
+        "https://obeczavod.sk/obec/historia-obce/",
+        "https://www.staremapy.sk/mesto/ma/zavod",
+        "https://malacky.sk/docs/ruch/strategia_cr.pdf"
       ],
       "location": null,
       "map_category": "local_culture"
@@ -155,97 +155,81 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Závod – Pamätihodnosti obce",
       "url": "https://obeczavod.sk/obec/pamatihodnosti-obce/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Závod – História obce",
       "url": "https://obeczavod.sk/obec/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "E-OBCE – Závod, história",
       "url": "https://www.e-obce.sk/obec/zavod/2-historia.html",
       "type": "other"
     },
     {
-      "id": "s4",
       "title": "Pamiatkový úrad SR – Kostol Navštívenia Panny Márie v Závode: gotický, či renesančný?",
       "url": "https://www.pamiatky.sk/fileadmin/documents/ARCHIV/Monument-2-2014.pdf",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Farnosť Závod – Kostol Navštívenia Panny Márie",
       "url": "https://www.zavodfarnost.sk/kostol2/",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Wikimedia Commons – Church of Visitation of Virgin Mary, Závod",
       "url": "https://commons.wikimedia.org/wiki/Category:Church_of_Visitation_of_Virgin_Mary_(Z%C3%A1vod)",
       "type": "other"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Kostol sv. Michala archanjela, Závod",
       "url": "https://www.pamiatkynaslovensku.sk/zavod-kostol-sv-michala-archanjela",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Farnosť Závod – Kostol sv. Michala archanjela",
       "url": "https://www.zavodfarnost.sk/kostol2/",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Slovak Jewish Heritage Database – Závod cemetery",
       "url": "https://database.slovak-jewish-heritage.org/items/show/12",
       "type": "specialist"
     },
     {
-      "id": "s10",
       "title": "JewishGen – Závod cemetery survey",
       "url": "https://cdp.jewishgen.org/eastern-europe/slovakia/zavod-senica",
       "type": "specialist"
     },
     {
-      "id": "s11",
       "title": "Obec Závod – Edmund Beňovič, rodák a františkánsky skladateľ",
       "url": "https://obeczavod.sk/obec/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Františkáni – P. Edmund Juraj Beňovič, OFM",
       "url": "https://nekrolog.frantiskani.sk/n/p-edmund-juraj-benovic/",
       "type": "specialist"
     },
     {
-      "id": "s13",
       "title": "Epocha – Kaplnka sv. Vendelína, Závod (1926)",
       "url": "https://kriz.epocha.sk/kaplnky/okres-malacky/zavod-kaplnka-sv-vendelina-1926",
       "type": "specialist"
     },
     {
-      "id": "s14",
       "title": "Farnosť Závod – Svitanie 3/2012, Kaplnka sv. Vendelína",
       "url": "https://www.zavodfarnost.sk/svitanie/2012/svitanie_3%20_2012.pdf",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "Staré mapy – miestne a chotárne názvy Závodu",
       "url": "https://www.staremapy.sk/mesto/ma/zavod",
       "type": "specialist"
     },
     {
-      "id": "s16",
       "title": "Stratégia rozvoja cestovného ruchu Dolného Záhoria – Závod",
       "url": "https://malacky.sk/docs/ruch/strategia_cr.pdf",
       "type": "official"
