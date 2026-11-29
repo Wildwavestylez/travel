@@ -21,9 +21,9 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s2",
-        "s4",
-        "s16"
+        "https://www.omsenie.sk/obec/vseobecne/",
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
+        "https://www.emas.sk/wp-content/uploads/2025/10/Verime-v-Zabavu-s.r.o._EV_2025.pdf"
       ],
       "location": {
         "name": "Vrchol Omšenské Baby",
@@ -42,7 +42,7 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s4"
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/"
       ],
       "map_category": "nature",
       "location": {
@@ -61,8 +61,8 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s5",
-        "s6"
+        "https://omsenie.fara.sk/farsky-kostol-narodenia-panny-marie-v-omseni/",
+        "https://www.pamiatkynaslovensku.sk/omsenie-kostol-narodenia-panny-marie"
       ],
       "location": {
         "name": "Kostel Narození Panny Marie, Omšenie",
@@ -81,8 +81,8 @@
       "category": "people",
       "priority": "C",
       "sources": [
-        "s7",
-        "s8"
+        "https://www.omsenie.sk/obec/vyznamni-rodaci/daniel-krman-22sk.html",
+        "https://www.omsenie.sk/obec/historia-obce/"
       ],
       "location": {
         "name": "Pamětní deska Daniela Krmana na budově ZŠ Omšenie",
@@ -101,10 +101,10 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s8",
-        "s9",
-        "s10",
-        "s11"
+        "https://www.omsenie.sk/obec/historia-obce/",
+        "https://www.dolnaporuba.sk/obec/historia",
+        "https://www.dolnaporuba.sk/obcan/pamiatky-a-pamatihodnosti",
+        "https://www.dolnaporuba.sk/files/pdf/multi/program-hospodarskeho-a-socialneho-rozvoja-obce-dolna-poruba-2025-2034.pdf"
       ],
       "location": {
         "name": "Cintorín v Dolnej Porube – orientačný bod pri hrobe neznámych vojakov",
@@ -123,8 +123,8 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s4",
-        "s17"
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
+        "https://www.enviroportal.sk/eia/dokument/265404"
       ],
       "map_category": "nature",
       "location": null
@@ -136,7 +136,7 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s4"
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/"
       ],
       "map_category": "nature",
       "location": {
@@ -155,8 +155,8 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s3",
-        "s10"
+        "https://www.dolnaporuba.sk/obec/zakladne-informacie",
+        "https://www.dolnaporuba.sk/obcan/pamiatky-a-pamatihodnosti"
       ],
       "location": {
         "name": "Kostel svatého Martina, Dolná Poruba",
@@ -175,8 +175,8 @@
       "category": "heritage_and_monuments",
       "priority": "D",
       "sources": [
-        "s12",
-        "s19"
+        "https://www.klenotkarpat.sk/wp-content/uploads/2024/07/Tipy-na-vylety-A5-final-web-150dpi.pdf",
+        "https://www.dolnaporuba.sk/obcan/krizova-cesta-v-prirode"
       ],
       "location": {
         "name": "Vrchol Bukoviny – horní areál křížové cesty",
@@ -195,8 +195,8 @@
       "category": "history",
       "priority": "D",
       "sources": [
-        "s3",
-        "s9"
+        "https://www.dolnaporuba.sk/obec/zakladne-informacie",
+        "https://www.dolnaporuba.sk/obec/historia"
       ],
       "map_category": "local_culture",
       "location": {
@@ -215,8 +215,8 @@
       "category": "heritage_and_monuments",
       "priority": "D",
       "sources": [
-        "s10",
-        "s11"
+        "https://www.dolnaporuba.sk/obcan/pamiatky-a-pamatihodnosti",
+        "https://www.dolnaporuba.sk/files/pdf/multi/program-hospodarskeho-a-socialneho-rozvoja-obce-dolna-poruba-2025-2034.pdf"
       ],
       "map_category": "religious_site",
       "location": {
@@ -246,97 +246,81 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Slovenská pošta – Zoznam vybraných pôšt na predaj eKolkov",
       "url": "https://www.posta.sk/en/files/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Omšenie – Všeobecne",
       "url": "https://www.omsenie.sk/obec/vseobecne/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Dolná Poruba – Základné informácie",
       "url": "https://www.dolnaporuba.sk/obec/zakladne-informacie",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "CHKO Biele Karpaty – Maloplošné chránené územia",
       "url": "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Farnosť Omšenie – Farský kostol Narodenia Panny Márie",
       "url": "https://omsenie.fara.sk/farsky-kostol-narodenia-panny-marie-v-omseni/",
       "type": "primary"
     },
     {
-      "id": "s6",
       "title": "Pamiatky na Slovensku – Omšenie, Kostol Narodenia Panny Márie",
       "url": "https://www.pamiatkynaslovensku.sk/omsenie-kostol-narodenia-panny-marie",
       "type": "specialist"
     },
     {
-      "id": "s7",
       "title": "Obec Omšenie – Daniel Krman",
       "url": "https://www.omsenie.sk/obec/vyznamni-rodaci/daniel-krman-22sk.html",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Obec Omšenie – História obce",
       "url": "https://www.omsenie.sk/obec/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Obec Dolná Poruba – História Dolnej Poruby",
       "url": "https://www.dolnaporuba.sk/obec/historia",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Obec Dolná Poruba – Pamätihodnosti obce",
       "url": "https://www.dolnaporuba.sk/obcan/pamiatky-a-pamatihodnosti",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Obec Dolná Poruba – Program hospodárskeho a sociálneho rozvoja 2025–2034",
       "url": "https://www.dolnaporuba.sk/files/pdf/multi/program-hospodarskeho-a-socialneho-rozvoja-obce-dolna-poruba-2025-2034.pdf",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Klenot Karpát – Tipy na výlety v okolí",
       "url": "https://www.klenotkarpat.sk/wp-content/uploads/2024/07/Tipy-na-vylety-A5-final-web-150dpi.pdf",
       "type": "regional"
     },
     {
-      "id": "s16",
       "title": "Environmentálne vyhlásenie 2025 – chránené územia Omšenia a Omšenská Baba",
       "url": "https://www.emas.sk/wp-content/uploads/2025/10/Verime-v-Zabavu-s.r.o._EV_2025.pdf",
       "type": "specialist"
     },
     {
-      "id": "s17",
       "title": "Územný plán obce Omšenie – výkres vyhodnotenia a chránené územia",
       "url": "https://www.enviroportal.sk/eia/dokument/265404",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "Obec Omšenie – Program hospodárskeho rozvoja a sociálneho rozvoja 2024–2033",
       "url": "https://www.omsenie.sk/modules/file_storage/download.php?file=6c28ec88%7C258&inline=1",
       "type": "official"
     },
     {
-      "id": "s19",
       "title": "Obec Dolná Poruba – Krížová cesta v prírode",
       "url": "https://www.dolnaporuba.sk/obcan/krizova-cesta-v-prirode",
       "type": "official"
