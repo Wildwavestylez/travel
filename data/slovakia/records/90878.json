@@ -21,10 +21,10 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s2",
-        "s3",
-        "s19",
-        "s20"
+        "https://www.obeckuklov.sk/files/2024-07-01-150500-v__r.spr__va_2023_72474_.pdf",
+        "https://www.obeckuklov.sk/files/2023-10-10-101331-PHSR_KUKLOV_49195_.pdf",
+        "https://spoznajzahorie.sk/kategoria_miesta/kostoly/",
+        "https://www.pamiatkynaslovensku.sk/kuklov-kaplnka-sedembolestnej-panny-marie-v-obci"
       ],
       "map_category": "religious_site",
       "location": {
@@ -44,8 +44,8 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s4",
-        "s5"
+        "https://www.obeckuklov.sk/files/2023-05-17-102032-IMG_0005.pdf",
+        "https://www.zahorskemuzeum.sk/historicky-vyznam-diela-kuklovskeho-rodaka-k-200-vyrociu-umrtia-juraja-papanka/"
       ],
       "map_category": "personality",
       "location": {
@@ -65,8 +65,8 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s6",
-        "s7"
+        "https://www.litcentrum.sk/autor/andrej-zarnov/zivotopis-autora",
+        "https://www.zahorskemuzeum.sk/zarnov-andrej-vlastnym-menom-frantisek-subik-19-11-1903-kuklov-16-3-1982-poughkeepsie-usa/"
       ],
       "map_category": "personality",
       "location": null
@@ -78,7 +78,7 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s8"
+        "https://www.vodnemlyny.sk/mlyny/estates/detail/894"
       ],
       "map_category": "technical_heritage",
       "location": {
@@ -98,9 +98,9 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.obeckuklov.sk/historia",
+        "https://www.obeckuklov.sk/files/2024-07-01-150500-v__r.spr__va_2023_72474_.pdf",
+        "https://www.obeckuklov.sk/files/2023-10-10-101331-PHSR_KUKLOV_49195_.pdf"
       ],
       "map_category": "local_culture",
       "location": {
@@ -120,8 +120,8 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s9",
-        "s10"
+        "https://www.obeckuklov.sk/kontakty",
+        "https://www.obeckuklov.sk/files/2023-10-10-101331-PHSR_KUKLOV_49195_.pdf"
       ],
       "map_category": "nature",
       "location": null
@@ -133,9 +133,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s15",
-        "s16",
-        "s17"
+        "https://database.slovak-jewish-heritage.org/items/show/773",
+        "https://www.pamiatkynaslovensku.sk/kuklov-zidovsky-cintorin",
+        "https://kriz.epocha.sk/zidovske-cintoriny/zidovsky-cintorin-kuklov?sigplus=5310"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -155,8 +155,8 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s18",
-        "s6"
+        "https://monumap.sk/item/pomnik-obetiam-4/",
+        "https://www.litcentrum.sk/autor/andrej-zarnov/zivotopis-autora"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -187,121 +187,101 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Kuklov – História",
       "url": "https://www.obeckuklov.sk/historia",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Kuklov – Individuálna výročná správa 2023",
       "url": "https://www.obeckuklov.sk/files/2024-07-01-150500-v__r.spr__va_2023_72474_.pdf",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Kuklov – Program hospodárskeho a sociálneho rozvoja",
       "url": "https://www.obeckuklov.sk/files/2023-10-10-101331-PHSR_KUKLOV_49195_.pdf",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Kuklov – Významní kuklovskí rodáci: Juraj Papánek",
       "url": "https://www.obeckuklov.sk/files/2023-05-17-102032-IMG_0005.pdf",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Záhorské múzeum – Historický význam diela Juraja Papánka",
       "url": "https://www.zahorskemuzeum.sk/historicky-vyznam-diela-kuklovskeho-rodaka-k-200-vyrociu-umrtia-juraja-papanka/",
       "type": "museum"
     },
     {
-      "id": "s6",
       "title": "Slovenské literárne centrum – Andrej Žarnov, životopis",
       "url": "https://www.litcentrum.sk/autor/andrej-zarnov/zivotopis-autora",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Záhorské múzeum – Andrej Žarnov (František Šubík)",
       "url": "https://www.zahorskemuzeum.sk/zarnov-andrej-vlastnym-menom-frantisek-subik-19-11-1903-kuklov-16-3-1982-poughkeepsie-usa/",
       "type": "museum"
     },
     {
-      "id": "s8",
       "title": "Databáza vodných mlynov na Slovensku – Valcový mlyn Róberta Duffeka",
       "url": "https://www.vodnemlyny.sk/mlyny/estates/detail/894",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Obec Kuklov – Kontakty a územní údaje",
       "url": "https://www.obeckuklov.sk/kontakty",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Obec Kuklov – PHSR, přírodní a krajinné podmínky",
       "url": "https://www.obeckuklov.sk/files/2023-10-10-101331-PHSR_KUKLOV_49195_.pdf",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Velemjáró – Kuklov, geografické souřadnice sídla",
       "url": "https://velemjaro.sk/telepulestar/kuklo",
       "type": "specialist"
     },
     {
-      "id": "s12",
       "title": "Slovensko.sk – Informácie o obci Kuklov",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_467d0d87-6855-41e2-a068-94fd2c355029",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Úrad pre verejné obstarávanie – profil obce Kuklov, PSČ 908 78",
       "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-profilov/detail/4517",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "Slovak Jewish Heritage Database – Kuklov cemetery",
       "url": "https://database.slovak-jewish-heritage.org/items/show/773",
       "type": "specialist"
     },
     {
-      "id": "s16",
       "title": "Pamiatky na Slovensku – Židovský cintorín v Kuklove",
       "url": "https://www.pamiatkynaslovensku.sk/kuklov-zidovsky-cintorin",
       "type": "specialist"
     },
     {
-      "id": "s17",
       "title": "Epocha – Židovský cintorín, Kuklov",
       "url": "https://kriz.epocha.sk/zidovske-cintoriny/zidovsky-cintorin-kuklov?sigplus=5310",
       "type": "specialist"
     },
     {
-      "id": "s18",
       "title": "MONUMAP – Pomník obetiam prvej svetovej vojny v Kuklove",
       "url": "https://monumap.sk/item/pomnik-obetiam-4/",
       "type": "specialist"
     },
     {
-      "id": "s19",
       "title": "Spoznaj Záhorie – Kostol sv. Štefana kráľa a sakrálne pamiatky obce",
       "url": "https://spoznajzahorie.sk/kategoria_miesta/kostoly/",
       "type": "regional"
     },
     {
-      "id": "s20",
       "title": "Pamiatky na Slovensku – Kaplnka Sedembolestnej Panny Márie v Kuklove",
       "url": "https://www.pamiatkynaslovensku.sk/kuklov-kaplnka-sedembolestnej-panny-marie-v-obci",
       "type": "specialist"
