@@ -1,4 +1,639 @@
 {
   "postcode": "91905",
-  "status": "placeholder"
+  "city": "Trstín",
+  "district": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "representative_place": "Historické centrum Trstína u farního kostela sv. Petra a Pavla",
+  "representative_point": {
+    "lat": 48.525195,
+    "lon": 17.465388
+  },
+  "access_point": {
+    "lat": 48.525195,
+    "lon": 17.465388
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Hájiček: románský kostel a starobylé poutní místo",
+      "text": "Na návrší Hájiček za Trstínem stojí cihlový kostel Sedmibolestné Panny Marie, jehož počátky sahají do poloviny 13. století; tradičně se uvádí rok 1245, který připomíná i nápis v kostele. Jednolodní stavba s půlkruhovou apsidou a románským portálem byla ve 14. století goticky upravena a na konci 17. století rozsáhle přestavěna. Poutní tradice je písemně doložena od 18. století. Areál doplňuje dřevěná zvonice, studánka a kamenná křížová cesta slavnostně otevřená v roce 1923. Hájiček patří k nejvýraznějším sakrálním a poutním místům širšího podhůří Malých Karpat.",
+      "category": "heritage_and_monuments",
+      "priority": "C",
+      "sources": [
+        "https://trstin.fara.sk/hajicek.htm",
+        "https://trnava-vuc.sk/wp-content/uploads/2022/11/objekty-hmotneho-dedicstva-2022-aktualizacia.pdf",
+        "https://www.trstin.sk/obec/insignie-obce/"
+      ],
+      "location": {
+        "name": "Kostol Sedembolestnej Panny Márie a pútnický areál Hájiček",
+        "lat": 48.5316828,
+        "lon": 17.4734384,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://trstin.fara.sk/hajicek.htm",
+        "address": null
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_002",
+      "title": "Renesanční kaštel Motešických",
+      "text": "Renesanční kaštel v Trstíně je výrazným šlechtickým sídlem, jehož jádro odborné popisy kladou do první poloviny 17. století. Stavba se připisuje rodu Motešických a představuje typ opevněného renesančního kaštelu s nárožními věžemi a hospodářským zázemím. Později získala barokní úpravy, včetně zvýšení o patro; na fasádě se pod omítkou dochovaly stopy černo-bílého sgrafita a renesanční kamenná ostění. Komínová kartuše nese data 5. srpna 1685 a 15. srpna 1792, spojovaná se stavbou a přestavbou. Roku 1846 přešel objekt do majetku Alfréda Windischgrätze, po roce 1919 jej vlastnil František Černušek. Kaštel je evidován jako národní kulturní památka.",
+      "category": "architecture_and_urbanism",
+      "priority": "C",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/trstin-renesancny-kastiel",
+        "https://www.trstin.sk/obec/pamiatky-v-obci/renesancny-kastiel-21sk.html",
+        "https://www.trstin.sk/modules/file_storage/download.php?file=af64229a%7C758"
+      ],
+      "location": {
+        "name": "Renesančný kaštieľ, Trstín",
+        "lat": 48.526232,
+        "lon": 17.464394,
+        "type": "historic_estate",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/trstin-renesancny-kastiel",
+        "address": null
+      },
+      "map_category": "architecture"
+    },
+    {
+      "id": "fact_003",
+      "title": "Barokový kaštel a zbytky anglického parku",
+      "text": "Druhý trstínský kaštel vznikl v první polovině 18. století na starším gotickém a renesančním základě. Jeho barokní podoba je charakteristická blokovou stavbou se třemi věžovitými rizality, vysokou mansardovou střechou a reprezentačními interiéry. Ve 20. století bylo přistavěno další patro a objekt prošel úpravami rodiny Krischkerových. Kaštel obklopoval anglický park, z něhož se dochovalo několik starých platanů, bříz a javorů; v parku jsou také pozůstatky romantické stavby. Na rozdíl od obnoveného renesančního sídla je stav barokního objektu podle památkového popisu horší. Budova je přesto důležitou součástí historické šlechtické vrstvy Trstína a je chráněnou památkou.",
+      "category": "architecture_and_urbanism",
+      "priority": "C",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/trstin-barokovy-kastiel-vpravo",
+        "https://www.trstin.sk/obec/pamiatky-v-obci/barokovy-kastiel-20sk.html",
+        "https://www.trstin.sk/obec/pamiatky-v-obci/"
+      ],
+      "location": {
+        "name": "Barokový kaštieľ a historický park, Trstín",
+        "lat": 48.529246,
+        "lon": 17.460902,
+        "type": "historic_estate",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/trstin-barokovy-kastiel-vpravo",
+        "address": null
+      },
+      "map_category": "architecture"
+    },
+    {
+      "id": "fact_004",
+      "title": "Farský kostel sv. Petra a Pavla",
+      "text": "Dominantou středu Trstína je barokní farní kostel sv. Petra a Pavla, postavený v letech 1753–1763. Jeho výstavbu významně podpořila Júlia Otliková, manželka Ladislava Labšianského z Korlátky: darovala pozemek, peníze i výnos z práce poddaných. Jednolodní chrám má polygonálně uzavřený presbytář, vestavěnou věž a pruské klenby. Interiér zdobí barokní oltáře, kazatelna a klasicistní dřevěné varhany; pod kostelem se nachází krypta datovaná rokem 1763. Stavba je zapsána v Ústředním seznamu památkového fondu SR. Její vznik zároveň dokládá přesun hlavního farního života z historického Hájička do nového centra obce.",
+      "category": "architecture_and_urbanism",
+      "priority": "C",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/trstin-kostol-sv-petra-a-pavla",
+        "https://www.trstin.sk/obec/insignie-obce/",
+        "https://www.trstin.sk/obec/infrastruktura/farnost-trstin/"
+      ],
+      "location": {
+        "name": "Kostol svätých Petra a Pavla, Trstín",
+        "lat": 48.525195,
+        "lon": 17.465388,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/trstin-kostol-sv-petra-a-pavla",
+        "address": null
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_005",
+      "title": "Vodná priepasť: skrytý krasový systém v lomu",
+      "text": "Vodná priepasť, nazývaná také Trstínska jaskyňa nebo Vodná priepasť v Holom vrchu, byla odkryta při těžbě v trstínském kamenolomu 31. března 1964. Místní jeskyňáři pod vedením Pavla Nemčeka ji prozkoumali a roku 1967 ji hydrogeologicky zaměřil geolog Anton Droppa. Jde o puklinovou propast vzniklou na tektonické poruše v dolomitech a vápencích; její spodní části vyplňují podzemní jezera a stěny pokrývají povlaky vysráženého vápence. Obecní popis uvádí hloubku přibližně 36 metrů. Vchod byl při další těžbě zakryt a zasypán, takže nejde o běžně přístupnou turistickou jeskyni. Lokalita je zajímavým dokladem krasových procesů i historie speleologického průzkumu Malých Karpat.",
+      "category": "nature_and_landscape",
+      "priority": "C",
+      "sources": [
+        "https://www.trstin.sk/obec/pamiatky-v-obci/vodna-priepast-23sk.html",
+        "https://www.ssj.sk/sk/user_files/Aragonit11_komplet.pdf",
+        "https://www.fyzickageografia.sk/geovedy/texty/karpaty2012.pdf"
+      ],
+      "location": {
+        "name": "Kameňolom Trstín – približná oblasť Vodnej priepasti",
+        "lat": 48.521667,
+        "lon": 17.471111,
+        "type": "cave",
+        "accuracy": "area_representative",
+        "source": "https://www.fyzickageografia.sk/geovedy/texty/karpaty2012.pdf",
+        "address": null
+      },
+      "map_category": "nature"
+    },
+    {
+      "id": "fact_006",
+      "title": "Martin Kollár: farář, redaktor a národní pracovník",
+      "text": "Martin Kollár (1853–1919), rodák z obce Čáry, působil v Trstíně od roku 1892 až do smrti jako římskokatolický farář a výrazná osobnost slovenského národního a kulturního života. Vedl Spolek sv. Vojtěcha, redigoval a vydával Katolícke noviny i kalendář Pútnik svätovojtešský, psal knihy, sestavoval modlitební zpěvníky a překládal náboženskou literaturu z několika jazyků. Působil také jako poslanec uherského sněmu. Obecní životopis uvádí 19 knih, které napsal, a řadu dalších titulů, jež sestavil, přeložil či redigoval. Jeho hrob s náhrobníkem, postaveným roku 1923 Spolkem sv. Vojtěcha, je evidován jako národní kulturní památka a připomíná jeho dlouhé působení v obci.",
+      "category": "people",
+      "priority": "C",
+      "sources": [
+        "https://www.trstin.sk/obec/osobnosti-a-rodaci/osobnosti-posobiace-v-obci/martin-kollar-13101853-cary-2611919-trstin-9sk.html",
+        "https://www.trstin.sk/modules/file_storage/download.php?file=d42d59d7%7C681",
+        "https://commons.wikimedia.org/wiki/File:Trst%C3%ADn_obec_03_01.jpg"
+      ],
+      "location": {
+        "name": "Hrob s náhrobníkom Martina Kollára, cintorín za kostolom",
+        "lat": 48.5263,
+        "lon": 17.4671,
+        "type": "memorial",
+        "accuracy": "approximate",
+        "source": "https://commons.wikimedia.org/wiki/File:Trst%C3%ADn_obec_03_01.jpg",
+        "address": null
+      },
+      "map_category": "personality"
+    },
+    {
+      "id": "fact_007",
+      "title": "Jozef Karol Viktorín a revoluční rok 1848 v Trstíně",
+      "text": "Jozef Karol Viktorín (1822–1874), pozdější významný slovenský vydavatel, publicista a mecenáš, působil v Trstíně jako kaplan v letech 1847–1850. Byl součástí národně orientovaného prostředí slovenských katolických vzdělanců a podporoval slovenské národní hnutí. Během revolučního roku 1848 se angažoval ve prospěch slovenských dobrovolníků a Slovenské národní rady; za své aktivity byl zatčen a více než půl roku internován v Bratislavě. Po návratu pokračoval v kněžské službě a později se věnoval vydávání a podpoře slovenské literatury, mimo jiné děl Andreje Sládkoviče, Jána Hollého a Jonáše Záborského. Jeho krátké, ale politicky napjaté působení v tehdejším Nádaši ukazuje, jak se revoluční události roku 1848 promítly i do menších obcí.",
+      "category": "people",
+      "priority": "C",
+      "sources": [
+        "https://www.knihydominikani.sk/hlavna_bibl_b4?autor_id=1043",
+        "https://www.zahorskemuzeum.sk/viktorin-jozef-karol-12-3-1822-zavar-21-7-1874-budapest/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_a54fdf39-c895-40c4-b312-3dfc5efe8034"
+      ],
+      "location": {
+        "name": "Historická fara pri Kostole sv. Petra a Pavla – pôsobisko J. K. Viktorína",
+        "lat": 48.525195,
+        "lon": 17.465388,
+        "type": "historic_address",
+        "accuracy": "area_representative",
+        "source": "https://www.trstin.sk/obec/infrastruktura/farnost-trstin/",
+        "address": null
+      },
+      "map_category": "personality"
+    },
+    {
+      "id": "fact_008",
+      "title": "Trstín na obchodní cestě a jako historické tržní městečko",
+      "text": "Poloha Trstína na východním úpatí Malých Karpat u jednoho z průchodů přes pohoří podporovala jeho význam už ve středověku. Obecní a státní přehledy spojují nejstarší písemnou zmínku z roku 1256 s lokalitou Močolany, ačkoli toto ztotožnění není jisté. Trstín ležel na obchodní cestě z Čech do Uherska a jeho ochranu v pohraničním pásmu zajišťovali také Sikulové. Od 18. století se rozvíjel jako vrchnostenské městečko a do roku 1785 zde fungovala třicátková, tedy celní stanice. Tržní privilegium z 18. února 1817 povolovalo čtyři velké jarmarky ročně. V 19. století pracovaly v obci tři mlýny a místní hospodářství spojovalo zemědělství, vinařství, povoznictví a práci v lesích.",
+      "category": "history",
+      "priority": "C",
+      "sources": [
+        "https://www.trstin.sk/obec/insignie-obce/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_a54fdf39-c895-40c4-b312-3dfc5efe8034"
+      ],
+      "location": {
+        "name": "Historické centrum Trstína pri farskom kostole sv. Petra a Pavla",
+        "lat": 48.525195,
+        "lon": 17.465388,
+        "type": "historic_settlement",
+        "accuracy": "area_representative",
+        "source": "https://www.pamiatkynaslovensku.sk/trstin-kostol-sv-petra-a-pavla",
+        "address": null
+      },
+      "map_category": "historic_city"
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "https://www.posta.sk/subory/37746/zoznam-post-s-rozsirenym-predajom.pdf",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Zoznam pôšt s rozšíreným predajom; doplňkově veřejný seznam PSČ a obecní údaje",
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": null,
+    "postcode_override_reason": null,
+    "geographic_authority": "Oficiální údaje Ústředního portálu veřejné správy a územní plán obce Trstín; polohy objektů doloženy zdroji uvedenými u jednotlivých faktů."
+  },
+  "sources": [
+    {
+      "title": "Slovenská pošta – Zoznam pôšt s rozšíreným predajom",
+      "url": "https://www.posta.sk/subory/37746/zoznam-post-s-rozsirenym-predajom.pdf",
+      "type": "official"
+    },
+    {
+      "title": "PSČ 919 05 – Trstín a Rasochov",
+      "url": "https://www.pscpsc.eu/sk/postove-smerovacie-cislo/trstin%2C919-05",
+      "type": "other"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – Informácie o obci Trstín",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_a54fdf39-c895-40c4-b312-3dfc5efe8034",
+      "type": "official"
+    },
+    {
+      "title": "Obec Trstín – Insígnie obce a história",
+      "url": "https://www.trstin.sk/obec/insignie-obce/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Trstín – Územný plán, zmeny a doplnky 04-2023",
+      "url": "https://www.trstin.sk/modules/file_storage/download.php?file=af64229a%7C758",
+      "type": "official"
+    },
+    {
+      "title": "Obec Trstín – Pamiatky v obci",
+      "url": "https://www.trstin.sk/obec/pamiatky-v-obci/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Trstín – Renesančný kaštieľ",
+      "url": "https://www.trstin.sk/obec/pamiatky-v-obci/renesancny-kastiel-21sk.html",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Trstín, renesančný kaštieľ",
+      "url": "https://www.pamiatkynaslovensku.sk/trstin-renesancny-kastiel",
+      "type": "specialist"
+    },
+    {
+      "title": "Obec Trstín – Barokový kaštieľ",
+      "url": "https://www.trstin.sk/obec/pamiatky-v-obci/barokovy-kastiel-20sk.html",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Trstín, barokový kaštieľ",
+      "url": "https://www.pamiatkynaslovensku.sk/trstin-barokovy-kastiel-vpravo",
+      "type": "specialist"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Trstín, Kostol sv. Petra a Pavla",
+      "url": "https://www.pamiatkynaslovensku.sk/trstin-kostol-sv-petra-a-pavla",
+      "type": "specialist"
+    },
+    {
+      "title": "Farnosť Trstín – Hájiček",
+      "url": "https://trstin.fara.sk/hajicek.htm",
+      "type": "primary"
+    },
+    {
+      "title": "Trnavský samosprávny kraj – Objekty hmotného dedičstva",
+      "url": "https://trnava-vuc.sk/wp-content/uploads/2022/11/objekty-hmotneho-dedicstva-2022-aktualizacia.pdf",
+      "type": "regional"
+    },
+    {
+      "title": "Obec Trstín – Vodná priepasť",
+      "url": "https://www.trstin.sk/obec/pamiatky-v-obci/vodna-priepast-23sk.html",
+      "type": "official"
+    },
+    {
+      "title": "Slovenská speleologická spoločnosť – Trstínska vodná priepasť: mýty a skutočnosť",
+      "url": "https://www.ssj.sk/sk/user_files/Aragonit11_komplet.pdf",
+      "type": "specialist"
+    },
+    {
+      "title": "Fyzická geografia – Kameňolom Trstín a Vodná priepasť",
+      "url": "https://www.fyzickageografia.sk/geovedy/texty/karpaty2012.pdf",
+      "type": "university"
+    },
+    {
+      "title": "Obec Trstín – Martin Kollár",
+      "url": "https://www.trstin.sk/obec/osobnosti-a-rodaci/osobnosti-posobiace-v-obci/martin-kollar-13101853-cary-2611919-trstin-9sk.html",
+      "type": "official"
+    },
+    {
+      "title": "Obec Trstín – Prevádzkový poriadok pohrebísk a zoznam významných hrobov",
+      "url": "https://www.trstin.sk/modules/file_storage/download.php?file=d42d59d7%7C681",
+      "type": "official"
+    },
+    {
+      "title": "Wikimedia Commons – Hrob s náhrobníkom Martina Kollára v Trstíne",
+      "url": "https://commons.wikimedia.org/wiki/File:Trst%C3%ADn_obec_03_01.jpg",
+      "type": "other"
+    },
+    {
+      "title": "Dominikánsky knižný inštitút – Jozef Karol Viktorín",
+      "url": "https://www.knihydominikani.sk/hlavna_bibl_b4?autor_id=1043",
+      "type": "specialist"
+    },
+    {
+      "title": "Záhorské múzeum v Skalici – Jozef Karol Viktorín",
+      "url": "https://www.zahorskemuzeum.sk/viktorin-jozef-karol-12-3-1822-zavar-21-7-1874-budapest/",
+      "type": "museum"
+    },
+    {
+      "title": "Obec Trstín – Kostol sv. Petra a Pavla, farský areál",
+      "url": "https://www.trstin.sk/obec/infrastruktura/farnost-trstin/",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Historické centrum Trstína u farního kostela sv. Petra a Pavla",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hájiček: románský kostel a starobylé poutní místo",
+          "text": "Na návrší Hájiček za Trstínem stojí cihlový kostel Sedmibolestné Panny Marie, jehož počátky sahají do poloviny 13. století; tradičně se uvádí rok 1245, který připomíná i nápis v kostele. Jednolodní stavba s půlkruhovou apsidou a románským portálem byla ve 14. století goticky upravena a na konci 17. století rozsáhle přestavěna. Poutní tradice je písemně doložena od 18. století. Areál doplňuje dřevěná zvonice, studánka a kamenná křížová cesta slavnostně otevřená v roce 1923. Hájiček patří k nejvýraznějším sakrálním a poutním místům širšího podhůří Malých Karpat."
+        },
+        {
+          "id": "fact_002",
+          "title": "Renesanční kaštel Motešických",
+          "text": "Renesanční kaštel v Trstíně je výrazným šlechtickým sídlem, jehož jádro odborné popisy kladou do první poloviny 17. století. Stavba se připisuje rodu Motešických a představuje typ opevněného renesančního kaštelu s nárožními věžemi a hospodářským zázemím. Později získala barokní úpravy, včetně zvýšení o patro; na fasádě se pod omítkou dochovaly stopy černo-bílého sgrafita a renesanční kamenná ostění. Komínová kartuše nese data 5. srpna 1685 a 15. srpna 1792, spojovaná se stavbou a přestavbou. Roku 1846 přešel objekt do majetku Alfréda Windischgrätze, po roce 1919 jej vlastnil František Černušek. Kaštel je evidován jako národní kulturní památka."
+        },
+        {
+          "id": "fact_003",
+          "title": "Barokový kaštel a zbytky anglického parku",
+          "text": "Druhý trstínský kaštel vznikl v první polovině 18. století na starším gotickém a renesančním základě. Jeho barokní podoba je charakteristická blokovou stavbou se třemi věžovitými rizality, vysokou mansardovou střechou a reprezentačními interiéry. Ve 20. století bylo přistavěno další patro a objekt prošel úpravami rodiny Krischkerových. Kaštel obklopoval anglický park, z něhož se dochovalo několik starých platanů, bříz a javorů; v parku jsou také pozůstatky romantické stavby. Na rozdíl od obnoveného renesančního sídla je stav barokního objektu podle památkového popisu horší. Budova je přesto důležitou součástí historické šlechtické vrstvy Trstína a je chráněnou památkou."
+        },
+        {
+          "id": "fact_004",
+          "title": "Farský kostel sv. Petra a Pavla",
+          "text": "Dominantou středu Trstína je barokní farní kostel sv. Petra a Pavla, postavený v letech 1753–1763. Jeho výstavbu významně podpořila Júlia Otliková, manželka Ladislava Labšianského z Korlátky: darovala pozemek, peníze i výnos z práce poddaných. Jednolodní chrám má polygonálně uzavřený presbytář, vestavěnou věž a pruské klenby. Interiér zdobí barokní oltáře, kazatelna a klasicistní dřevěné varhany; pod kostelem se nachází krypta datovaná rokem 1763. Stavba je zapsána v Ústředním seznamu památkového fondu SR. Její vznik zároveň dokládá přesun hlavního farního života z historického Hájička do nového centra obce."
+        },
+        {
+          "id": "fact_005",
+          "title": "Vodná priepasť: skrytý krasový systém v lomu",
+          "text": "Vodná priepasť, nazývaná také Trstínska jaskyňa nebo Vodná priepasť v Holom vrchu, byla odkryta při těžbě v trstínském kamenolomu 31. března 1964. Místní jeskyňáři pod vedením Pavla Nemčeka ji prozkoumali a roku 1967 ji hydrogeologicky zaměřil geolog Anton Droppa. Jde o puklinovou propast vzniklou na tektonické poruše v dolomitech a vápencích; její spodní části vyplňují podzemní jezera a stěny pokrývají povlaky vysráženého vápence. Obecní popis uvádí hloubku přibližně 36 metrů. Vchod byl při další těžbě zakryt a zasypán, takže nejde o běžně přístupnou turistickou jeskyni. Lokalita je zajímavým dokladem krasových procesů i historie speleologického průzkumu Malých Karpat."
+        },
+        {
+          "id": "fact_006",
+          "title": "Martin Kollár: farář, redaktor a národní pracovník",
+          "text": "Martin Kollár (1853–1919), rodák z obce Čáry, působil v Trstíně od roku 1892 až do smrti jako římskokatolický farář a výrazná osobnost slovenského národního a kulturního života. Vedl Spolek sv. Vojtěcha, redigoval a vydával Katolícke noviny i kalendář Pútnik svätovojtešský, psal knihy, sestavoval modlitební zpěvníky a překládal náboženskou literaturu z několika jazyků. Působil také jako poslanec uherského sněmu. Obecní životopis uvádí 19 knih, které napsal, a řadu dalších titulů, jež sestavil, přeložil či redigoval. Jeho hrob s náhrobníkem, postaveným roku 1923 Spolkem sv. Vojtěcha, je evidován jako národní kulturní památka a připomíná jeho dlouhé působení v obci."
+        },
+        {
+          "id": "fact_007",
+          "title": "Jozef Karol Viktorín a revoluční rok 1848 v Trstíně",
+          "text": "Jozef Karol Viktorín (1822–1874), pozdější významný slovenský vydavatel, publicista a mecenáš, působil v Trstíně jako kaplan v letech 1847–1850. Byl součástí národně orientovaného prostředí slovenských katolických vzdělanců a podporoval slovenské národní hnutí. Během revolučního roku 1848 se angažoval ve prospěch slovenských dobrovolníků a Slovenské národní rady; za své aktivity byl zatčen a více než půl roku internován v Bratislavě. Po návratu pokračoval v kněžské službě a později se věnoval vydávání a podpoře slovenské literatury, mimo jiné děl Andreje Sládkoviče, Jána Hollého a Jonáše Záborského. Jeho krátké, ale politicky napjaté působení v tehdejším Nádaši ukazuje, jak se revoluční události roku 1848 promítly i do menších obcí."
+        },
+        {
+          "id": "fact_008",
+          "title": "Trstín na obchodní cestě a jako historické tržní městečko",
+          "text": "Poloha Trstína na východním úpatí Malých Karpat u jednoho z průchodů přes pohoří podporovala jeho význam už ve středověku. Obecní a státní přehledy spojují nejstarší písemnou zmínku z roku 1256 s lokalitou Močolany, ačkoli toto ztotožnění není jisté. Trstín ležel na obchodní cestě z Čech do Uherska a jeho ochranu v pohraničním pásmu zajišťovali také Sikulové. Od 18. století se rozvíjel jako vrchnostenské městečko a do roku 1785 zde fungovala třicátková, tedy celní stanice. Tržní privilegium z 18. února 1817 povolovalo čtyři velké jarmarky ročně. V 19. století pracovaly v obci tři mlýny a místní hospodářství spojovalo zemědělství, vinařství, povoznictví a práci v lesích."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Historischer Ortskern von Trstín an der Pfarrkirche St. Peter und Paul",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hájiček: romanische Kirche und alter Wallfahrtsort",
+          "text": "Auf der Anhöhe Hájiček oberhalb von Trstín steht die Backsteinkirche der Sieben Schmerzen Mariens. Ihre Ursprünge reichen in die Mitte des 13. Jahrhunderts zurück; traditionell wird das Jahr 1245 genannt, das auch eine Inschrift in der Kirche erinnert. Der einschiffige Bau mit halbrunder Apsis und romanischem Portal wurde im 14. Jahrhundert gotisch verändert und Ende des 17. Jahrhunderts umfassend umgebaut. Die Wallfahrtstradition ist seit dem 18. Jahrhundert schriftlich belegt. Zum Ensemble gehören ein hölzerner Glockenturm, eine Quelle und ein steinerner Kreuzweg, der 1923 feierlich eröffnet wurde. Hájiček zählt zu den markantesten sakralen und Wallfahrtsorten am Fuß der Kleinen Karpaten."
+        },
+        {
+          "id": "fact_002",
+          "title": "Das Renaissanceschloss der Familie Motešický",
+          "text": "Das Renaissanceschloss in Trstín ist ein bedeutender Adelssitz, dessen Kern Fachbeschreibungen in die erste Hälfte des 17. Jahrhunderts datieren. Der Bau wird der Familie Motešický zugeschrieben und gilt als Typ eines befestigten Renaissancesitzes mit Ecktürmen und Wirtschaftsgebäuden. Später erhielt er barocke Veränderungen, darunter ein zusätzliches Stockwerk; unter dem Putz sind Spuren schwarz-weißer Sgraffiti und Renaissance-Steinrahmungen erhalten. Eine Kartusche am Schornstein trägt die Daten 5. August 1685 und 15. August 1792, die mit Bau und Umbau verbunden werden. 1846 ging das Gebäude an Alfred Windischgrätz über, nach 1919 gehörte es František Černušek. Das Schloss ist als nationales Kulturdenkmal eingetragen."
+        },
+        {
+          "id": "fact_003",
+          "title": "Das Barockschloss und die Reste des englischen Parks",
+          "text": "Das zweite Schloss von Trstín entstand in der ersten Hälfte des 18. Jahrhunderts auf älteren gotischen und Renaissance-Grundmauern. Seine barocke Gestalt ist durch einen blockartigen Bau mit drei turmartigen Risaliten, ein hohes Mansarddach und repräsentative Innenräume geprägt. Im 20. Jahrhundert wurde ein weiteres Stockwerk ergänzt; später nahm die Familie Krischker bauliche Veränderungen vor. Das Schloss war von einem englischen Park umgeben, von dem einige alte Platanen, Birken und Ahorne erhalten blieben; im Park befinden sich auch Reste eines romantischen Bauwerks. Anders als das restaurierte Renaissanceschloss befindet sich das Barockgebäude laut Denkmalbeschreibung in einem schlechteren Zustand. Es bleibt dennoch ein wichtiger Teil der historischen Adelsschicht von Trstín und steht unter Denkmalschutz."
+        },
+        {
+          "id": "fact_004",
+          "title": "Die Pfarrkirche St. Peter und Paul",
+          "text": "Die barocke Pfarrkirche St. Peter und Paul prägt das Zentrum von Trstín und wurde zwischen 1753 und 1763 errichtet. Wesentlich unterstützt wurde der Bau von Júlia Otlik, der Frau von Ladislav Labšiansky aus Korlátka: Sie stiftete das Grundstück, Geld und den Ertrag der Arbeit ihrer Untertanen. Die einschiffige Kirche besitzt einen polygonal geschlossenen Chor, einen eingebauten Turm und preußische Gewölbe. Im Inneren befinden sich barocke Altäre, eine Kanzel und eine klassizistische Holzorgel; unter der Kirche liegt eine auf 1763 datierte Krypta. Das Gebäude ist im Zentralen Denkmalverzeichnis der Slowakei eingetragen. Seine Errichtung markiert zugleich die Verlagerung des pfarrlichen Lebens aus dem historischen Hájiček in das neue Ortszentrum."
+        },
+        {
+          "id": "fact_005",
+          "title": "Vodná priepasť: ein verborgenes Karstsystem im Steinbruch",
+          "text": "Die Vodná priepasť, auch Trstínska jaskyňa oder Schlund von Holý vrch genannt, wurde am 31. März 1964 beim Abbau im Steinbruch von Trstín freigelegt. Örtliche Höhlenforscher unter der Leitung von Pavol Nemček erkundeten sie; 1967 vermass der Geologe Anton Droppa die Höhle für hydrogeologische Untersuchungen. Es handelt sich um eine Spaltenhöhle entlang einer tektonischen Störung in Dolomit und Kalkstein. In den unteren Teilen liegen unterirdische Seen, und die Wände sind von ausgefälltem Kalk überzogen. Die Gemeinde nennt eine Tiefe von etwa 36 Metern. Der Eingang wurde bei späteren Abbauarbeiten überdeckt und zugeschüttet; die Höhle ist daher kein reguläres Besucherziel. Sie ist ein interessantes Zeugnis der Karstbildung und der Höhlenforschung in den Kleinen Karpaten."
+        },
+        {
+          "id": "fact_006",
+          "title": "Martin Kollár: Pfarrer, Redakteur und nationaler Kulturarbeiter",
+          "text": "Martin Kollár (1853–1919), geboren in Čáry, wirkte ab 1892 bis zu seinem Tod als römisch-katholischer Pfarrer in Trstín und war eine bedeutende Persönlichkeit des slowakischen nationalen und kulturellen Lebens. Er leitete den St.-Adalbert-Verein, redigierte und verlegte die Katolícke noviny sowie den Kalender Pútnik svätovojtešský, schrieb Bücher, stellte Gebetsgesangbücher zusammen und übersetzte religiöse Literatur aus mehreren Sprachen. Außerdem war er Abgeordneter des ungarischen Reichstags. Die Gemeindebiografie nennt 19 von ihm verfasste Bücher und zahlreiche weitere Titel, die er zusammenstellte, übersetzte oder redigierte. Sein Grabmal, das der St.-Adalbert-Verein 1923 errichten ließ, ist als nationales Kulturdenkmal eingetragen und erinnert an sein langes Wirken im Ort."
+        },
+        {
+          "id": "fact_007",
+          "title": "Jozef Karol Viktorín und das Revolutionsjahr 1848 in Trstín",
+          "text": "Jozef Karol Viktorín (1822–1874), später ein bedeutender slowakischer Verleger, Publizist und Mäzen, war von 1847 bis 1850 Kaplan in Trstín. Er gehörte zum national orientierten Umfeld slowakischer katholischer Intellektueller und unterstützte die slowakische Nationalbewegung. Während des Revolutionsjahres 1848 engagierte er sich für die slowakischen Freiwilligen und den Slowakischen Nationalrat; wegen seiner Aktivitäten wurde er verhaftet und mehr als ein halbes Jahr in Bratislava festgehalten. Nach seiner Rückkehr setzte er den priesterlichen Dienst fort und widmete sich später der Förderung slowakischer Literatur, darunter Werke von Andrej Sládkovič, Ján Hollý und Jonáš Záborský. Sein kurzes, politisch angespanntes Wirken im damaligen Nádaš zeigt, wie die Ereignisse von 1848 auch kleinere Gemeinden erreichten."
+        },
+        {
+          "id": "fact_008",
+          "title": "Trstín an der Handelsstraße und als historischer Marktort",
+          "text": "Die Lage von Trstín am östlichen Fuß der Kleinen Karpaten, nahe einem Übergang durch das Gebirge, förderte seine Bedeutung bereits im Mittelalter. Gemeinde- und Staatsübersichten verbinden die älteste schriftliche Erwähnung von 1256 mit dem Ort Močolany, wobei diese Gleichsetzung nicht sicher ist. Trstín lag an einer Handelsstraße von Böhmen nach Ungarn; im Grenzgebiet sorgten auch Szekler für Schutz. Ab dem 18. Jahrhundert entwickelte sich der Ort zu einem grundherrlichen Marktstädtchen, und bis 1785 bestand hier eine Dreißigstation, also eine Zollstelle. Ein Marktprivileg vom 18. Februar 1817 erlaubte vier große Jahrmärkte pro Jahr. Im 19. Jahrhundert gab es im Ort drei Mühlen; die lokale Wirtschaft verband Landwirtschaft, Weinbau, Fuhrwesen und Waldarbeit."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Historic centre of Trstín by the Parish Church of St Peter and St Paul",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hájiček: a Romanesque church and ancient pilgrimage site",
+          "text": "On the Hájiček hill above Trstín stands the brick Church of Our Lady of the Seven Sorrows. Its origins reach back to the mid-13th century; the traditional date is 1245, also recalled by an inscription inside the church. The single-nave building with a semicircular apse and Romanesque portal was altered in the Gothic period in the 14th century and extensively rebuilt in the late 17th century. Its pilgrimage tradition is documented in writing from the 18th century. The ensemble includes a wooden bell tower, a spring and a stone Stations of the Cross formally opened in 1923. Hájiček is one of the most distinctive religious and pilgrimage sites in the foothills of the Little Carpathians."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Renaissance manor house of the Motešický family",
+          "text": "The Renaissance manor house in Trstín is a prominent aristocratic residence whose core is dated by specialist descriptions to the first half of the 17th century. It is attributed to the Motešický family and represents a fortified Renaissance manor with corner towers and farm buildings. Later Baroque alterations included the addition of an upper floor; traces of black-and-white sgraffito and Renaissance stone window surrounds survive beneath the plaster. A chimney cartouche bears the dates 5 August 1685 and 15 August 1792, associated with construction and rebuilding. In 1846 the estate passed to Alfred Windischgrätz and after 1919 belonged to František Černušek. The manor is listed as a national cultural monument."
+        },
+        {
+          "id": "fact_003",
+          "title": "The Baroque manor house and remains of its English garden",
+          "text": "Trstín’s second manor house was built in the first half of the 18th century on older Gothic and Renaissance foundations. Its Baroque appearance is defined by a block-like building with three tower-shaped projections, a high mansard roof and representative interiors. Another floor was added in the 20th century, and the Krischker family later commissioned alterations. The manor was surrounded by an English garden, of which several old plane trees, birches and maples survive; remains of a Romantic-style structure also stand in the park. Unlike the restored Renaissance manor, the Baroque building is described by heritage sources as being in poorer condition. It remains an important part of Trstín’s aristocratic history and is protected as a monument."
+        },
+        {
+          "id": "fact_004",
+          "title": "The Parish Church of St Peter and St Paul",
+          "text": "The Baroque Parish Church of St Peter and St Paul dominates the centre of Trstín and was built between 1753 and 1763. Júlia Otlik, wife of Ladislav Labšiansky of Korlátka, made a major contribution: she donated the land, money and the proceeds of her subjects’ labour. The single-nave church has a polygonal chancel, an incorporated tower and Prussian vaults. Its interior contains Baroque altars, a pulpit and a Neoclassical wooden organ; a crypt dated 1763 lies beneath the church. The building is listed in Slovakia’s Central Register of Monuments. Its construction also marks the transfer of parish life from historic Hájiček to the newer centre of the village."
+        },
+        {
+          "id": "fact_005",
+          "title": "Vodná priepasť: a hidden karst system in the quarry",
+          "text": "Vodná priepasť, also called Trstínska jaskyňa or the Holý vrch Water Abyss, was exposed during quarrying near Trstín on 31 March 1964. Local cavers led by Pavol Nemček explored it, and in 1967 geologist Anton Droppa surveyed it for hydrogeological research. It is a fissure cave formed along a tectonic fault in dolomite and limestone. Underground lakes occupy its lower passages, while the walls are coated with precipitated limestone. The municipal description gives a depth of about 36 metres. Later quarrying covered and filled the entrance, so this is not an ordinary visitor cave. The site is a notable record of karst processes and speleological research in the Little Carpathians."
+        },
+        {
+          "id": "fact_006",
+          "title": "Martin Kollár: priest, editor and national cultural figure",
+          "text": "Martin Kollár (1853–1919), born in Čáry, served as the Roman Catholic parish priest of Trstín from 1892 until his death and became an important figure in Slovak national and cultural life. He led the St Adalbert Association, edited and published Katolícke noviny and the calendar Pútnik svätovojtešský, wrote books, compiled prayer hymnals and translated religious literature from several languages. He also served as a member of the Hungarian Parliament. The municipal biography lists 19 books he wrote, along with many other titles he compiled, translated or edited. His tomb monument, erected by the St Adalbert Association in 1923, is listed as a national cultural monument and commemorates his long service in the village."
+        },
+        {
+          "id": "fact_007",
+          "title": "Jozef Karol Viktorín and the revolutionary year 1848 in Trstín",
+          "text": "Jozef Karol Viktorín (1822–1874), later an important Slovak publisher, publicist and patron, served as a chaplain in Trstín from 1847 to 1850. He belonged to the nationally minded circle of Slovak Catholic intellectuals and supported the Slovak national movement. During the revolutionary year 1848 he supported Slovak volunteers and the Slovak National Council; because of his activities he was arrested and detained in Bratislava for more than half a year. After returning, he continued his priestly service and later promoted Slovak literature, including works by Andrej Sládkovič, Ján Hollý and Jonáš Záborský. His brief but politically tense period in the then Nádaš shows how the events of 1848 reached even smaller communities."
+        },
+        {
+          "id": "fact_008",
+          "title": "Trstín on the trade route and as a historic market town",
+          "text": "Trstín’s position on the eastern foothills of the Little Carpathians, near one of the passes through the range, supported its importance already in the Middle Ages. Municipal and state summaries connect the earliest written reference of 1256 with the settlement of Močolany, although the identification is not certain. Trstín lay on a trade route from Bohemia to the Kingdom of Hungary, and Szekler border guards also helped protect the frontier zone. From the 18th century it developed as a lordly market town, and a customs station collecting the thirtieth duty operated here until 1785. A market privilege dated 18 February 1817 permitted four major fairs each year. In the 19th century the village had three mills, while local livelihoods included farming, viticulture, carting and forestry."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Centro histórico de Trstín junto a la iglesia parroquial de San Pedro y San Pablo",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hájiček: iglesia románica y antiguo lugar de peregrinación",
+          "text": "En la colina de Hájiček, sobre Trstín, se encuentra la iglesia de ladrillo de Nuestra Señora de los Siete Dolores. Sus orígenes se remontan a mediados del siglo XIII; la fecha tradicional es 1245 y también aparece recordada en una inscripción del templo. El edificio de una sola nave, con ábside semicircular y portal románico, fue modificado en estilo gótico en el siglo XIV y reconstruido ampliamente a finales del XVII. La tradición de peregrinación está documentada por escrito desde el siglo XVIII. El conjunto incluye un campanario de madera, una fuente y un viacrucis de piedra inaugurado solemnemente en 1923. Hájiček es uno de los lugares religiosos y de peregrinación más destacados de las estribaciones de los Pequeños Cárpatos."
+        },
+        {
+          "id": "fact_002",
+          "title": "La casa señorial renacentista de la familia Motešický",
+          "text": "La casa señorial renacentista de Trstín es una destacada residencia aristocrática cuyo núcleo se fecha, según estudios especializados, en la primera mitad del siglo XVII. Se atribuye a la familia Motešický y representa el tipo de residencia renacentista fortificada con torres en las esquinas y dependencias agrícolas. Más tarde recibió modificaciones barrocas, entre ellas la elevación de una planta; bajo el enlucido se conservan restos de esgrafiado blanco y negro y marcos pétreos renacentistas. Una cartela en la chimenea lleva las fechas 5 de agosto de 1685 y 15 de agosto de 1792, asociadas a la construcción y reconstrucción. En 1846 pasó a Alfred Windischgrätz y después de 1919 perteneció a František Černušek. Está inscrita como monumento cultural nacional."
+        },
+        {
+          "id": "fact_003",
+          "title": "La casa señorial barroca y los restos de su jardín inglés",
+          "text": "La segunda casa señorial de Trstín se construyó en la primera mitad del siglo XVIII sobre cimientos góticos y renacentistas más antiguos. Su aspecto barroco se caracteriza por un edificio compacto con tres cuerpos salientes en forma de torre, un alto tejado mansardado e interiores representativos. En el siglo XX se añadió otra planta y la familia Krischker encargó reformas posteriores. La residencia estaba rodeada por un jardín inglés, del que sobreviven varios plátanos, abedules y arces antiguos; en el parque también quedan restos de una construcción romántica. A diferencia de la casa renacentista restaurada, las fuentes patrimoniales describen el estado del edificio barroco como peor. Sigue siendo una parte importante de la historia aristocrática de Trstín y está protegido como monumento."
+        },
+        {
+          "id": "fact_004",
+          "title": "La iglesia parroquial de San Pedro y San Pablo",
+          "text": "La iglesia parroquial barroca de San Pedro y San Pablo domina el centro de Trstín y fue construida entre 1753 y 1763. Júlia Otlik, esposa de Ladislav Labšiansky de Korlátka, contribuyó de manera decisiva: donó el terreno, dinero y el rendimiento del trabajo de sus súbditos. El templo de una sola nave tiene presbiterio poligonal, torre integrada y bóvedas prusianas. En el interior hay altares barrocos, púlpito y órgano de madera clasicista; bajo la iglesia se encuentra una cripta fechada en 1763. El edificio figura en el Registro Central de Monumentos de Eslovaquia. Su construcción marca también el traslado de la vida parroquial desde el histórico Hájiček al nuevo centro del pueblo."
+        },
+        {
+          "id": "fact_005",
+          "title": "Vodná priepasť: un sistema kárstico oculto en la cantera",
+          "text": "Vodná priepasť, llamada también Trstínska jaskyňa o abismo de agua de Holý vrch, quedó al descubierto durante los trabajos de extracción en la cantera de Trstín el 31 de marzo de 1964. La exploraron espeleólogos locales dirigidos por Pavol Nemček y en 1967 el geólogo Anton Droppa la cartografió para investigaciones hidrogeológicas. Es una cueva de fisura formada a lo largo de una falla tectónica en dolomías y calizas. En sus galerías inferiores hay lagos subterráneos y las paredes están cubiertas de depósitos de caliza. La descripción municipal indica una profundidad de unos 36 metros. La entrada quedó cubierta y rellenada durante la explotación posterior, por lo que no es una cueva turística abierta al público. El lugar documenta los procesos kársticos y la historia de la espeleología en los Pequeños Cárpatos."
+        },
+        {
+          "id": "fact_006",
+          "title": "Martin Kollár: sacerdote, redactor y figura cultural nacional",
+          "text": "Martin Kollár (1853–1919), nacido en Čáry, fue párroco católico romano de Trstín desde 1892 hasta su muerte y una figura importante de la vida nacional y cultural eslovaca. Dirigió la Asociación de San Adalberto, editó y publicó Katolícke noviny y el calendario Pútnik svätovojtešský, escribió libros, recopiló himnarios de oración y tradujo literatura religiosa de varios idiomas. También fue diputado del Parlamento húngaro. La biografía municipal enumera 19 libros escritos por él y numerosos títulos que recopiló, tradujo o editó. Su tumba monumental, erigida por la Asociación de San Adalberto en 1923, está inscrita como monumento cultural nacional y recuerda su larga labor en el pueblo."
+        },
+        {
+          "id": "fact_007",
+          "title": "Jozef Karol Viktorín y el año revolucionario de 1848 en Trstín",
+          "text": "Jozef Karol Viktorín (1822–1874), más tarde importante editor, publicista y mecenas eslovaco, ejerció como capellán en Trstín entre 1847 y 1850. Pertenecía al círculo de intelectuales católicos eslovacos de orientación nacional y apoyaba el movimiento nacional eslovaco. Durante el año revolucionario de 1848 respaldó a los voluntarios eslovacos y al Consejo Nacional Eslovaco; por sus actividades fue detenido y permaneció internado en Bratislava durante más de medio año. Tras regresar continuó su servicio sacerdotal y posteriormente promovió la literatura eslovaca, incluidas obras de Andrej Sládkovič, Ján Hollý y Jonáš Záborský. Su breve pero políticamente tenso periodo en el entonces Nádaš muestra cómo los acontecimientos de 1848 llegaron también a pequeñas localidades."
+        },
+        {
+          "id": "fact_008",
+          "title": "Trstín en la ruta comercial y como villa de mercado histórica",
+          "text": "La posición de Trstín en las estribaciones orientales de los Pequeños Cárpatos, cerca de uno de los pasos de la cordillera, favoreció su importancia ya en la Edad Media. Los resúmenes municipales y estatales relacionan la primera mención escrita de 1256 con el asentamiento de Močolany, aunque esa identificación no es segura. Trstín se encontraba en una ruta comercial entre Bohemia y el Reino de Hungría, y los sículos también protegían la zona fronteriza. Desde el siglo XVIII se desarrolló como villa señorial de mercado y hasta 1785 funcionó allí una estación aduanera que cobraba el impuesto de la treintena. Un privilegio de mercado del 18 de febrero de 1817 autorizó cuatro grandes ferias al año. En el siglo XIX había tres molinos y la economía local combinaba agricultura, viticultura, transporte con carros y trabajo forestal."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Centre historique de Trstín près de l’église paroissiale Saint-Pierre-et-Saint-Paul",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hájiček : église romane et ancien lieu de pèlerinage",
+          "text": "Sur la colline de Hájiček, au-dessus de Trstín, se trouve l’église en briques de Notre-Dame des Sept Douleurs. Ses origines remontent au milieu du XIIIe siècle ; la date traditionnelle de 1245 est également rappelée par une inscription dans l’église. L’édifice à nef unique, doté d’une abside semi-circulaire et d’un portail roman, fut remanié dans le style gothique au XIVe siècle puis largement reconstruit à la fin du XVIIe siècle. La tradition de pèlerinage est attestée par écrit depuis le XVIIIe siècle. L’ensemble comprend un clocher en bois, une source et un chemin de croix en pierre inauguré en 1923. Hájiček est l’un des sites religieux et de pèlerinage les plus marquants des contreforts des Petites Carpates."
+        },
+        {
+          "id": "fact_002",
+          "title": "Le manoir Renaissance de la famille Motešický",
+          "text": "Le manoir Renaissance de Trstín est une résidence aristocratique importante dont le noyau est daté de la première moitié du XVIIe siècle par les descriptions spécialisées. Il est attribué à la famille Motešický et représente le type du manoir Renaissance fortifié, avec tours d’angle et dépendances agricoles. Il reçut ensuite des transformations baroques, dont l’ajout d’un étage ; des traces de sgraffite noir et blanc et des encadrements de pierre Renaissance subsistent sous l’enduit. Une cartouche sur la cheminée porte les dates du 5 août 1685 et du 15 août 1792, associées à la construction et à la reconstruction. En 1846, le domaine passa à Alfred Windischgrätz puis, après 1919, à František Černušek. Le manoir est inscrit comme monument culturel national."
+        },
+        {
+          "id": "fact_003",
+          "title": "Le manoir baroque et les vestiges de son jardin anglais",
+          "text": "Le second manoir de Trstín fut construit dans la première moitié du XVIIIe siècle sur des fondations gothiques et Renaissance plus anciennes. Son aspect baroque se caractérise par un bâtiment massif à trois avant-corps en forme de tour, un haut toit mansardé et des intérieurs de représentation. Un étage supplémentaire fut ajouté au XXe siècle, puis la famille Krischker fit réaliser d’autres transformations. Le manoir était entouré d’un jardin anglais, dont subsistent plusieurs vieux platanes, bouleaux et érables ; des vestiges d’une construction romantique se trouvent également dans le parc. Contrairement au manoir Renaissance restauré, l’état du bâtiment baroque est décrit comme plus dégradé par les sources patrimoniales. Il reste un élément important de l’histoire aristocratique de Trstín et bénéficie d’une protection patrimoniale."
+        },
+        {
+          "id": "fact_004",
+          "title": "L’église paroissiale Saint-Pierre-et-Saint-Paul",
+          "text": "L’église paroissiale baroque Saint-Pierre-et-Saint-Paul domine le centre de Trstín et fut construite entre 1753 et 1763. Júlia Otlik, épouse de Ladislav Labšiansky de Korlátka, contribua largement à sa construction : elle donna le terrain, de l’argent et le produit du travail de ses sujets. L’église à nef unique possède un chœur polygonal, une tour intégrée et des voûtes prussiennes. L’intérieur conserve des autels baroques, une chaire et un orgue en bois classique ; une crypte datée de 1763 se trouve sous l’église. L’édifice figure au registre central des monuments de Slovaquie. Sa construction marque aussi le transfert de la vie paroissiale de l’ancien Hájiček vers le nouveau centre du village."
+        },
+        {
+          "id": "fact_005",
+          "title": "Vodná priepasť : un système karstique caché dans la carrière",
+          "text": "La Vodná priepasť, également appelée Trstínska jaskyňa ou gouffre de Holý vrch, fut mise au jour lors de l’exploitation de la carrière de Trstín le 31 mars 1964. Des spéléologues locaux dirigés par Pavol Nemček l’explorèrent ; en 1967, le géologue Anton Droppa en réalisa le relevé pour des recherches hydrogéologiques. Il s’agit d’une cavité fissurale formée le long d’une faille tectonique dans les dolomies et les calcaires. Des lacs souterrains occupent les parties inférieures et les parois sont couvertes de dépôts calcaires. La description municipale indique une profondeur d’environ 36 mètres. L’entrée fut ensuite recouverte et remblayée par les travaux de carrière ; il ne s’agit donc pas d’une grotte touristique ouverte au public. Le site témoigne des processus karstiques et de l’histoire de la spéléologie dans les Petites Carpates."
+        },
+        {
+          "id": "fact_006",
+          "title": "Martin Kollár : prêtre, rédacteur et figure culturelle nationale",
+          "text": "Martin Kollár (1853–1919), né à Čáry, fut curé catholique romain de Trstín de 1892 jusqu’à sa mort et une personnalité importante de la vie nationale et culturelle slovaque. Il dirigea l’Association Saint-Adalbert, rédigea et publia Katolícke noviny ainsi que le calendrier Pútnik svätovojtešský, écrivit des livres, compila des recueils de chants religieux et traduisit des textes religieux depuis plusieurs langues. Il fut également député au Parlement hongrois. La biographie municipale lui attribue 19 livres et de nombreux autres titres qu’il compila, traduisit ou dirigea. Son tombeau monumental, érigé en 1923 par l’Association Saint-Adalbert, est inscrit comme monument culturel national et rappelle son long engagement dans le village."
+        },
+        {
+          "id": "fact_007",
+          "title": "Jozef Karol Viktorín et l’année révolutionnaire 1848 à Trstín",
+          "text": "Jozef Karol Viktorín (1822–1874), devenu par la suite un important éditeur, publiciste et mécène slovaque, fut vicaire à Trstín de 1847 à 1850. Il appartenait au milieu des intellectuels catholiques slovaques d’orientation nationale et soutenait le mouvement national slovaque. Pendant l’année révolutionnaire 1848, il appuya les volontaires slovaques et le Conseil national slovaque ; en raison de ses activités, il fut arrêté et détenu à Bratislava pendant plus de six mois. Après son retour, il poursuivit son ministère et se consacra plus tard à la promotion de la littérature slovaque, notamment aux œuvres d’Andrej Sládkovič, Ján Hollý et Jonáš Záborský. Son bref séjour, politiquement tendu, dans l’ancien Nádaš montre que les événements de 1848 touchèrent aussi les petites localités."
+        },
+        {
+          "id": "fact_008",
+          "title": "Trstín sur la route commerciale et comme ancien bourg de marché",
+          "text": "La position de Trstín sur le versant oriental des Petites Carpates, près de l’un des passages de la chaîne, favorisa son importance dès le Moyen Âge. Les notices communales et nationales relient la première mention écrite de 1256 au lieu-dit Močolany, sans que cette identification soit certaine. Trstín se trouvait sur une route commerciale entre la Bohême et le royaume de Hongrie ; les Sicules assuraient également la protection de cette zone frontalière. À partir du XVIIIe siècle, le village se développa comme bourg seigneurial et une station douanière percevant le droit du trentième y fonctionna jusqu’en 1785. Un privilège de marché du 18 février 1817 autorisa quatre grandes foires par an. Au XIXe siècle, trois moulins fonctionnaient dans le village et l’économie locale associait agriculture, viticulture, transport par charroi et travail forestier."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Centro storico di Trstín presso la chiesa parrocchiale dei Santi Pietro e Paolo",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hájiček: chiesa romanica e antico luogo di pellegrinaggio",
+          "text": "Sulla collina di Hájiček, sopra Trstín, sorge la chiesa in mattoni della Madonna dei Sette Dolori. Le sue origini risalgono alla metà del XIII secolo; la data tradizionale è il 1245, ricordata anche da un’iscrizione all’interno della chiesa. L’edificio a navata unica, con abside semicircolare e portale romanico, fu modificato in stile gotico nel XIV secolo e ampiamente ricostruito alla fine del XVII secolo. La tradizione di pellegrinaggio è documentata per iscritto dal XVIII secolo. Il complesso comprende un campanile in legno, una sorgente e una Via Crucis in pietra inaugurata solennemente nel 1923. Hájiček è uno dei luoghi religiosi e di pellegrinaggio più importanti ai piedi dei Piccoli Carpazi."
+        },
+        {
+          "id": "fact_002",
+          "title": "La residenza rinascimentale della famiglia Motešický",
+          "text": "La residenza rinascimentale di Trstín è un’importante dimora aristocratica il cui nucleo è datato dagli studi specialistici alla prima metà del XVII secolo. È attribuita alla famiglia Motešický e rappresenta il tipo di residenza rinascimentale fortificata con torri angolari ed edifici agricoli. In seguito subì modifiche barocche, tra cui l’aggiunta di un piano; sotto l’intonaco si conservano tracce di sgraffito bianco e nero e cornici lapidee rinascimentali. Una cartiglio sul camino reca le date 5 agosto 1685 e 15 agosto 1792, associate alla costruzione e alla ricostruzione. Nel 1846 la proprietà passò ad Alfred Windischgrätz e dopo il 1919 appartenne a František Černušek. La residenza è iscritta come monumento culturale nazionale."
+        },
+        {
+          "id": "fact_003",
+          "title": "La residenza barocca e i resti del giardino all’inglese",
+          "text": "La seconda residenza signorile di Trstín fu costruita nella prima metà del XVIII secolo su fondamenta gotiche e rinascimentali più antiche. Il suo aspetto barocco è caratterizzato da un edificio compatto con tre avancorpi a forma di torre, un alto tetto mansardato e interni rappresentativi. Nel XX secolo fu aggiunto un altro piano e la famiglia Krischker commissionò ulteriori modifiche. La residenza era circondata da un giardino all’inglese, del quale rimangono alcuni vecchi platani, betulle e aceri; nel parco si trovano anche resti di una costruzione romantica. A differenza della residenza rinascimentale restaurata, le fonti patrimoniali descrivono in condizioni peggiori l’edificio barocco. Rimane comunque una parte importante della storia aristocratica di Trstín ed è protetto come monumento."
+        },
+        {
+          "id": "fact_004",
+          "title": "La chiesa parrocchiale dei Santi Pietro e Paolo",
+          "text": "La chiesa parrocchiale barocca dei Santi Pietro e Paolo domina il centro di Trstín e fu costruita tra il 1753 e il 1763. Júlia Otlik, moglie di Ladislav Labšiansky di Korlátka, contribuì in modo decisivo: donò il terreno, denaro e il ricavato del lavoro dei suoi sudditi. La chiesa a navata unica ha un presbiterio poligonale, una torre incorporata e volte prussiane. L’interno conserva altari barocchi, un pulpito e un organo ligneo classicista; sotto la chiesa si trova una cripta datata 1763. L’edificio è iscritto nel registro centrale dei monumenti della Slovacchia. La sua costruzione segnò anche il trasferimento della vita parrocchiale dal vecchio Hájiček al nuovo centro del paese."
+        },
+        {
+          "id": "fact_005",
+          "title": "Vodná priepasť: un sistema carsico nascosto nella cava",
+          "text": "La Vodná priepasť, chiamata anche Trstínska jaskyňa o abisso di Holý vrch, fu scoperta durante i lavori nella cava di Trstín il 31 marzo 1964. Fu esplorata da speleologi locali guidati da Pavol Nemček e nel 1967 il geologo Anton Droppa la rilevò per studi idrogeologici. È una cavità a fessura formatasi lungo una faglia tettonica in dolomie e calcari. Nelle parti inferiori si trovano laghi sotterranei e le pareti sono rivestite da depositi di calcare. La descrizione comunale indica una profondità di circa 36 metri. L’ingresso fu successivamente coperto e riempito durante l’attività estrattiva, quindi non è una grotta turistica aperta al pubblico. Il sito documenta i processi carsici e la storia della speleologia nei Piccoli Carpazi."
+        },
+        {
+          "id": "fact_006",
+          "title": "Martin Kollár: sacerdote, redattore e figura culturale nazionale",
+          "text": "Martin Kollár (1853–1919), nato a Čáry, fu parroco cattolico romano di Trstín dal 1892 fino alla morte e una figura importante della vita nazionale e culturale slovacca. Guidò l’Associazione di Sant’Adalberto, curò e pubblicò Katolícke noviny e il calendario Pútnik svätovojtešský, scrisse libri, compilò raccolte di canti di preghiera e tradusse letteratura religiosa da diverse lingue. Fu anche deputato al Parlamento ungherese. La biografia comunale gli attribuisce 19 libri e numerosi altri titoli che compilò, tradusse o diresse. La sua tomba monumentale, eretta nel 1923 dall’Associazione di Sant’Adalberto, è iscritta come monumento culturale nazionale e ricorda il suo lungo servizio nel paese."
+        },
+        {
+          "id": "fact_007",
+          "title": "Jozef Karol Viktorín e l’anno rivoluzionario 1848 a Trstín",
+          "text": "Jozef Karol Viktorín (1822–1874), in seguito importante editore, pubblicista e mecenate slovacco, fu cappellano a Trstín dal 1847 al 1850. Apparteneva all’ambiente degli intellettuali cattolici slovacchi di orientamento nazionale e sosteneva il movimento nazionale slovacco. Durante l’anno rivoluzionario 1848 appoggiò i volontari slovacchi e il Consiglio nazionale slovacco; a causa delle sue attività fu arrestato e trattenuto a Bratislava per più di sei mesi. Dopo il ritorno continuò il servizio sacerdotale e in seguito promosse la letteratura slovacca, comprese le opere di Andrej Sládkovič, Ján Hollý e Jonáš Záborský. Il suo breve ma politicamente teso periodo nell’allora Nádaš mostra come gli eventi del 1848 raggiunsero anche i piccoli centri."
+        },
+        {
+          "id": "fact_008",
+          "title": "Trstín sulla via commerciale e come borgo storico di mercato",
+          "text": "La posizione di Trstín sul versante orientale dei Piccoli Carpazi, vicino a uno dei valichi della catena, ne favorì l’importanza già nel Medioevo. Le fonti comunali e statali collegano la prima menzione scritta del 1256 alla località di Močolany, ma tale identificazione non è certa. Trstín si trovava su una via commerciale tra la Boemia e il Regno d’Ungheria; nella zona di confine contribuivano alla protezione anche i Siculi. Dal XVIII secolo il paese si sviluppò come borgo signorile di mercato e fino al 1785 vi funzionò una stazione doganale che riscuoteva il dazio della trentesima. Un privilegio di mercato del 18 febbraio 1817 autorizzò quattro grandi fiere all’anno. Nel XIX secolo nel paese funzionavano tre mulini e l’economia locale univa agricoltura, viticoltura, trasporto con carri e lavoro forestale."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Historisch centrum van Trstín bij de parochiekerk van Sint-Petrus en Sint-Paulus",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hájiček: romaanse kerk en eeuwenoude bedevaartplaats",
+          "text": "Op de heuvel Hájiček boven Trstín staat de bakstenen kerk van Onze-Lieve-Vrouw van de Zeven Smarten. De oorsprong gaat terug tot het midden van de 13e eeuw; traditioneel wordt 1245 genoemd, een jaartal dat ook door een inscriptie in de kerk wordt herinnerd. Het eenbeukige gebouw met halfronde apsis en romaans portaal werd in de 14e eeuw gotisch aangepast en aan het einde van de 17e eeuw ingrijpend verbouwd. De bedevaarttraditie is sinds de 18e eeuw schriftelijk gedocumenteerd. Het complex omvat een houten klokkentoren, een bron en een stenen kruisweg die in 1923 plechtig werd geopend. Hájiček is een van de markantste religieuze en bedevaartplaatsen aan de voet van de Kleine Karpaten."
+        },
+        {
+          "id": "fact_002",
+          "title": "Het renaissance-landhuis van de familie Motešický",
+          "text": "Het renaissance-landhuis in Trstín is een belangrijke adellijke residentie waarvan de kern volgens specialistische beschrijvingen uit de eerste helft van de 17e eeuw dateert. Het wordt toegeschreven aan de familie Motešický en is een voorbeeld van een versterkt renaissancelandhuis met hoektorens en bijgebouwen. Later kreeg het barokke aanpassingen, waaronder een extra verdieping; onder het pleisterwerk zijn sporen van zwart-witte sgraffito en renaissance stenen vensteromlijstingen bewaard. Een cartouche op de schoorsteen draagt de data 5 augustus 1685 en 15 augustus 1792, verbonden met bouw en verbouwing. In 1846 ging het over naar Alfred Windischgrätz en na 1919 was het eigendom van František Černušek. Het landhuis is geregistreerd als nationaal cultuurmonument."
+        },
+        {
+          "id": "fact_003",
+          "title": "Het barokke landhuis en de resten van de Engelse tuin",
+          "text": "Het tweede landhuis van Trstín werd in de eerste helft van de 18e eeuw gebouwd op oudere gotische en renaissance fundamenten. Het barokke uiterlijk wordt gekenmerkt door een blokvormig gebouw met drie torenvormige risalieten, een hoog mansardedak en representatieve interieurs. In de 20e eeuw werd een extra verdieping toegevoegd en liet de familie Krischker verdere aanpassingen uitvoeren. Rond het landhuis lag een Engelse tuin, waarvan enkele oude platanen, berken en esdoorns zijn overgebleven; in het park staan ook resten van een romantisch bouwwerk. In tegenstelling tot het gerestaureerde renaissance-landhuis wordt de staat van het barokke gebouw in erfgoedbronnen als slechter beschreven. Het blijft een belangrijk onderdeel van de adellijke geschiedenis van Trstín en is beschermd als monument."
+        },
+        {
+          "id": "fact_004",
+          "title": "De parochiekerk van Sint-Petrus en Sint-Paulus",
+          "text": "De barokke parochiekerk van Sint-Petrus en Sint-Paulus domineert het centrum van Trstín en werd tussen 1753 en 1763 gebouwd. Júlia Otlik, echtgenote van Ladislav Labšiansky van Korlátka, leverde een belangrijke bijdrage: zij schonk de grond, geld en de opbrengst van het werk van haar onderdanen. De eenbeukige kerk heeft een veelhoekig koor, een ingebouwde toren en Pruisische gewelven. Binnen bevinden zich barokke altaren, een preekstoel en een classicistisch houten orgel; onder de kerk ligt een crypte uit 1763. Het gebouw staat in het centrale monumentenregister van Slowakije. De bouw markeert ook de verplaatsing van het parochieleven van het historische Hájiček naar het nieuwe dorpscentrum."
+        },
+        {
+          "id": "fact_005",
+          "title": "Vodná priepasť: een verborgen karstsysteem in de steengroeve",
+          "text": "Vodná priepasť, ook Trstínska jaskyňa of de waterafgrond van Holý vrch genoemd, kwam op 31 maart 1964 aan het licht tijdens werkzaamheden in de steengroeve van Trstín. Lokale speleologen onder leiding van Pavol Nemček onderzochten de grot; in 1967 bracht geoloog Anton Droppa haar in kaart voor hydrogeologisch onderzoek. Het is een spleetgrot die langs een tektonische breuk in dolomiet en kalksteen is ontstaan. In de lagere delen liggen ondergrondse meren en de wanden zijn bedekt met neergeslagen kalk. De gemeentelijke beschrijving vermeldt een diepte van ongeveer 36 meter. De ingang werd bij latere winning afgedekt en opgevuld, zodat dit geen gewone bezoekersgrot is. De plek documenteert karstprocessen en de geschiedenis van de speleologie in de Kleine Karpaten."
+        },
+        {
+          "id": "fact_006",
+          "title": "Martin Kollár: priester, redacteur en nationale cultuurfiguur",
+          "text": "Martin Kollár (1853–1919), geboren in Čáry, was vanaf 1892 tot aan zijn dood rooms-katholiek pastoor in Trstín en een belangrijke figuur in het Slowaakse nationale en culturele leven. Hij leidde de Sint-Adalbertvereniging, redigeerde en publiceerde Katolícke noviny en de kalender Pútnik svätovojtešský, schreef boeken, stelde gebedsliedboeken samen en vertaalde religieuze literatuur uit verschillende talen. Ook was hij lid van het Hongaarse parlement. De gemeentelijke biografie noemt 19 boeken die hij schreef en vele andere titels die hij samenstelde, vertaalde of redigeerde. Zijn grafmonument, in 1923 opgericht door de Sint-Adalbertvereniging, is geregistreerd als nationaal cultuurmonument en herinnert aan zijn lange inzet voor het dorp."
+        },
+        {
+          "id": "fact_007",
+          "title": "Jozef Karol Viktorín en het revolutiejaar 1848 in Trstín",
+          "text": "Jozef Karol Viktorín (1822–1874), later een belangrijke Slowaakse uitgever, publicist en mecenas, was van 1847 tot 1850 kapelaan in Trstín. Hij behoorde tot de nationaal georiënteerde kring van Slowaakse katholieke intellectuelen en steunde de Slowaakse nationale beweging. Tijdens het revolutiejaar 1848 steunde hij Slowaakse vrijwilligers en de Slowaakse Nationale Raad; vanwege zijn activiteiten werd hij gearresteerd en meer dan een half jaar in Bratislava vastgehouden. Na zijn terugkeer zette hij zijn priesterlijke werk voort en bevorderde later de Slowaakse literatuur, waaronder werken van Andrej Sládkovič, Ján Hollý en Jonáš Záborský. Zijn korte maar politiek gespannen periode in het toenmalige Nádaš laat zien hoe de gebeurtenissen van 1848 ook kleinere plaatsen bereikten."
+        },
+        {
+          "id": "fact_008",
+          "title": "Trstín aan de handelsroute en als historische marktplaats",
+          "text": "De ligging van Trstín aan de oostelijke voet van de Kleine Karpaten, bij een van de bergpassen, bevorderde het belang van de plaats al in de middeleeuwen. Gemeentelijke en nationale overzichten verbinden de eerste schriftelijke vermelding uit 1256 met de plaats Močolany, al staat die identificatie niet vast. Trstín lag aan een handelsroute tussen Bohemen en het Koninkrijk Hongarije; ook Szeklers hielpen de grensstreek te beschermen. Vanaf de 18e eeuw ontwikkelde het dorp zich als een adellijk marktstadje en tot 1785 was er een douanepost die het dertigste recht inde. Een marktprivilege van 18 februari 1817 stond vier grote jaarmarkten per jaar toe. In de 19e eeuw waren er drie molens en bestond de lokale economie uit landbouw, wijnbouw, vervoer met karren en bosarbeid."
+        }
+      ]
+    }
+  },
+  "district_type": null,
+  "status": "validated"
 }
