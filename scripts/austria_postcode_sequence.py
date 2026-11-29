@@ -31,7 +31,7 @@ with urllib.request.urlopen(request, timeout=60) as response:
 
 source_text = raw.decode("utf-8-sig")
 try:
-    dialect = csv.Sniffer().sniff(source_text[:8192], delimiters=";,\\t")
+    dialect = csv.Sniffer().sniff(source_text[:8192], delimiters=";,\t")
 except csv.Error:
     dialect = csv.excel
 
@@ -40,7 +40,7 @@ for row in csv.reader(io.StringIO(source_text), dialect):
     if not row:
         continue
     candidate = re.sub(r"[^0-9]", "", row[0].strip())
-    if re.fullmatch(r"\\d{4}", candidate):
+    if re.fullmatch(r"\d{4}", candidate):
         codes.add(candidate)
 
 source_sequence = sorted(codes, key=int)
