@@ -76,3 +76,20 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 8. Dokončit report. Nepublikovat, nezálohovat a nezamykat bez výslovného pokynu uživatele.
 
 **Přesný další krok:** dokončit ověření kandidátních mezer 40007/fakt o událostech 31. 7. 1945, 40338/bitva u Varvažova a 40003/osobnostní doplnění; poté postupovat po jednotlivých PSČ podle QUERY_LIMITS.
+
+## 6. Průběžné opravy provedené v Supabase (read-back ověřeno)
+
+- **40007 / fact_005 — přidán:** „Výbuch muničního skladu a ústecký masakr 31. července 1945“. Text rozlišuje nejméně 27 obětí samotné exploze a nejméně 40 obětí následných násilností podle města; příčinu exploze nepředstírá jako objasněnou. Přidáno všech 7 jazykových verzí, zdroje města, Muzea města Ústí a poloha pamětní desky U Cukrovaru (approximate).
+- **40338 / fact_007 — přidán:** „Bitva u Varvažova 17. září 1813“. Samostatně odlišuje zářijové střetnutí od srpnové bitvy u Chlumce; doloženo městem, obcí Telnice a NPÚ. Přidáno všech 7 jazykových verzí a přesná GPS poloha rakouského pomníku Colloredo-Mansfelda.
+- **40003 / fact_001 — rozšířen:** doplněna osobnostní souvislost s Karlem Hynkem Máchou a Johannem Wolfgangem Goethem; aktualizováno všech 7 jazykových textů a přidán oficiální městský zdroj.
+- Po každém zápisu proběhl cílený read-back změněného PSČ. Potvrzeno 40007 = 5 faktů, 40338 = 7 faktů; 40003 zachováno 5 faktů. Všech sedm jazykových verzí je přítomno.
+- Mapové body byly načteny pouze pro 24 přesných cílových ID. Pro všech 24 PSČ nebyl před publikací nalezen žádný řádek v `explorer_map_points`. To odpovídá dřívějším auditům: všechny cílové záznamy mají stav `validated`; trigger `postal_codes_sync_explorer_map_points` synchronizuje mapové body při publikaci. Bez publikace nebyly mapové body ručně vytvářeny.
+- Dodatečný technický screening všech 24 PSČ: všechny jazykové faktové řady mají správné počty; žádné prázdné master ani cizojazyčné texty, žádné chybějící překladové položky, žádné nevyřešené odkazy faktů do root `sources`, žádné nepovolené hodnoty `category` nebo `map_category`. Český master text každého faktu má nejméně 350 znaků.
+
+## 7. Otevřený stav
+
+- Stále neuzavřen sémantický audit všech překladů de/en/es/fr/it/nl; technická úplnost a ID/počty jsou ověřeny.
+- Stále neuzavřeno geografické doplnění/odůvodnění 18 původně null/missing `facts[].location` (přesný seznam v oddílu 3).
+- Stále neuzavřena individuální kontrola PSČ / sídel obsluhujících pošt a správních údajů z autoritativních zdrojů pro všech 24 záznamů.
+- Stále neuzavřena rychlá kontrola duplicit napříč celým blokem a poslední věcná kontrola významných faktů.
+- **Výsledek bloku zatím: FIX REQUIRED / IN PROGRESS.** Žádná publikace, změna verze/statusu, záloha ani Neon import nebyly provedeny.
