@@ -119,3 +119,17 @@ Při přímém porovnání s enum `$defs.fact_location.properties.type` v `schem
 - 40339/fact_003: `war_memorial` → `memorial`
 
 Po read-backu všech šesti dotčených PSČ je počet neplatných location.type hodnot 0; u všech 24 PSČ je počet neplatných location.accuracy hodnot 0.
+
+## 10. Sequence / groups parity
+
+Ověřena aktuální `sequence.json` z main:
+- `sequence`: 2 677 položek.
+- `groups[].postcodes[].postcode`: 2 677 položek.
+- Pro rozsah 400xx–403xx: přesně 24 položek v sequence a přesně 24 v groups.
+- Rozdíly sequence vs. groups: 0 chybějících, 0 nadbytečných.
+- Duplicitní PSČ v cílovém rozsahu: 0 v sequence, 0 v groups.
+- Rozsah zůstává přesně 24 kódů; sequence.json nebyl měněn.
+
+## 11. Auditní stav k checkpointu
+
+**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář, sequence/groups, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Nové/opravené významné fakty a 12 poloh byly uloženy a cíleně ověřeny. Zbývá sémantická a stylistická kontrola všech stávajících cizojazyčných textů a úplná kontrola věcné opory existujících zdrojů; 6 null poloh je ponecháno pouze tam, kde není doložitelný jednoznačný bod nebo jde o liniový/plošný příběh. Záznamy zůstávají ve stavu `validated`, `data_version=1`; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
