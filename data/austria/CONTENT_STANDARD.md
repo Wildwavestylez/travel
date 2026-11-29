@@ -28,6 +28,14 @@ Každý fakt musí splnit čtyři podmínky:
 
 Kvalita má přednost před počtem faktů. Nevymýšlej obsah, nezveličuj běžné objekty, neopakuj stejný příběh v několika záznamech a nepřidávej výplň.
 
+## 2.1 Schválená produkční sekvence
+
+Rakouská produkční sekvence `data/austria/sequence.json` je již vytvořená, naplněná a schválená jako kanonický inventář geografických PSČ a závazné pořadí práce. Obsahuje **2 234 unikátních čtyřmístných kódů**, od `1010` do `9992`; metadata `mode: "production"`, `count: 2234` a vlastní pole `sequence` musí být čtena jako aktuální produkční vstup.
+
+Sekvence není prázdná kostra, návrh, přípravný seznam ani úkol čekající na vytvoření či naplnění. Při běžném reworku ji znovu nevytvářej, nepřepočítávej a neměň. Použij ji k ověření příslušnosti PSČ a k určení pořadí práce. Změna inventáře je samostatná údržbová operace vyžadující ověření zdrojů a výslovné schválení.
+
+**Nezaměňuj připravenost sekvence s lifecycle jednotlivých JSON záznamů.** To, že některý soubor v `records/{postcode}.json` má `status: "placeholder"`, znamená pouze to, že tento konkrétní obsahový záznam čeká na rework. Neznamená to, že sekvence nebo projektová dokumentace nejsou připravené.
+
 ## 3. PSČ jako základní obsahová a geografická vrstva
 
 **Jednotkou tvorby, ukládání, mapového zobrazení a redakčního třídění obsahu je jedno geograficky použitelné rakouské PSČ.** PSČ je projektová obsahová vrstva, do které přiřazujeme fakta. Není to správní jednotka a nesmí být zaměňováno za obec, okres, spolkovou zemi ani automaticky za přesný polygon.
