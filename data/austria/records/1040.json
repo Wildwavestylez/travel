@@ -1,4 +1,528 @@
 {
   "postcode": "1040",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Wieden",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Karlskirche",
+  "representative_point": {
+    "lat": 48.19828,
+    "lon": 16.3718
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Karlskirche: barokní votivní chrám po morové epidemii",
+      "text": "Císař Karel VI. slíbil postavit chrám sv. Karla Boromejského během morové epidemie roku 1713. Základní kámen byl položen roku 1716 a stavba podle návrhu Johanna Bernharda Fischera von Erlach byla dokončena a vysvěcena roku 1737. Monumentální kupole, dvě volně stojící sloupy inspirované Trajánovým sloupem a široké průčelí vytvářejí jednu z nejvýraznějších barokních dominant Vídně. Karlskirche zároveň připomíná, jak hluboce morová katastrofa ovlivnila náboženskou a městskou reprezentaci habsburské metropole.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.karlskirche.at/geschichte",
+        "https://www.wien.info/en/see-do/sights-from-a-to-z/st-charles-church-342074"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Karlskirche",
+        "address": "Karlsplatz 10, 1040 Wien, Austria",
+        "lat": 48.19828,
+        "lon": 16.3718,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/25055668"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "TU Wien: technická univerzita založená už roku 1815",
+      "text": "Kořeny Technické univerzity ve Vídni sahají k 6. listopadu 1815, kdy bylo slavnostně otevřeno císařsko-královské Polytechnické institut. Začínalo se třemi profesory a 47 studenty; od roku 1818 sídlila instituce v nově postavené hlavní budově na Karlsplatzu. Škola se stala vzorem pro další polytechnické ústavy ve střední Evropě a postupně se proměnila v jednu z nejvýznamnějších technických univerzit německy mluvícího prostoru. Její dnešní hlavní budova je důležitou součástí historického univerzitního areálu na Wiedenu.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.tuwien.at/tu-wien/ueber-die-tuw/geschichte-der-tu-wien/",
+        "https://www.tuwien.at/en/tu-wien/about-tu-wien/history-of-tu-wien",
+        "https://cartography.tuwien.ac.at/eurocarto/venue/index.html"
+      ],
+      "map_category": "science_site",
+      "location": {
+        "name": "Hlavní budova TU Wien",
+        "address": "Karlsplatz 13, 1040 Wien, Austria",
+        "lat": 48.198985,
+        "lon": 16.369768,
+        "type": "university",
+        "accuracy": "exact",
+        "source": "https://cartography.tuwien.ac.at/eurocarto/venue/index.html"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Wien Museum: nová podoba městského muzea otevřená v roce 2023",
+      "text": "Městské muzeum na Karlsplatzu otevřelo svou původní budovu v roce 1959 podle návrhu architekta Oswalda Haerdtla. Po rozsáhlé rekonstrukci a přístavbě se Wien Museum znovu otevřelo koncem roku 2023. Historická stavba si zachovala řadu původních prvků, zatímco nad ní přibyla nová betonová nástavba a veřejná terasa. Stálá expozice vypráví dějiny Vídně od nejstarších dob po současnost a je přístupná zdarma. Muzeum tak propojuje poválečnou architekturu s moderním způsobem prezentace městské historie.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.wien.info/en/art-culture/museums-exhibitions/museum-karlsplatz-352826",
+        "https://www.wienmuseum.at/"
+      ],
+      "map_category": "museum",
+      "location": {
+        "name": "Wien Museum Karlsplatz",
+        "address": "Karlsplatz 8, 1040 Wien, Austria",
+        "lat": 48.19921,
+        "lon": 16.37295,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W8097153"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Theresianum: škola založená Marií Terezií roku 1746",
+      "text": "Theresianum založila Marie Terezie roku 1746 v bývalé císařské letní rezidenci Favorita. První školní rok nového Collegium Nobilium začal 1. listopadu téhož roku. Instituce měla vychovávat syny šlechtických katolických rodin pro budoucí službu v habsburské správě, diplomacii a státních úřadech. Výuka spojovala filozofické a právní předměty s moderními jazyky i praktickou výchovou. Historický areál na Wiedenu dodnes připomíná tereziánské reformy školství a proměnu někdejšího šlechtického sídla ve vzdělávací instituci.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.theresianum.ac.at/en/stiftung/geschichte/"
+      ],
+      "map_category": "cultural_site",
+      "location": {
+        "name": "Theresianum",
+        "address": "Favoritenstraße 15, 1040 Wien, Austria",
+        "lat": 48.19276,
+        "lon": 16.37255,
+        "type": "school",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W197431731"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Freihaustheater: místo světové premiéry Mozartovy Kouzelné flétny",
+      "text": "V rozsáhlém obytném komplexu Freihaus na Wiedenu fungovalo v letech 1787–1801 divadlo, které proslavil Emanuel Schikaneder. Právě zde měla 30. září 1791 premiéru Mozartova Kouzelná flétna (Die Zauberflöte). Dílo se na této scéně dočkalo celkem 223 představení. Freihaus tehdy představoval téměř samostatné město s více než tisícovkou obyvatel, řemeslnými dílnami, obchody i vlastní kaplí. Divadlo po roce 1801 zaniklo a celý rozsáhlý komplex byl v průběhu 20. století postupně odstraněn; jeho hudební odkaz dnes připomíná název Freihausviertel a Schikanedergasse.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://oeml.acdh-dev.oeaw.ac.at/musik_F/Freihaustheater.html",
+        "https://www.wien.info/en/see-do/neighborhoods/freihausviertel-469812",
+        "https://digital.wienbibliothek.at/name/view/2985402"
+      ],
+      "map_category": "cultural_site",
+      "location": {
+        "name": "Freihausviertel – orientační bod bývalého Freihausu",
+        "address": "Freihausviertel, 1040 Wien, Austria",
+        "lat": 48.19845,
+        "lon": 16.3662,
+        "type": "historic_district",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/N2196037701"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Schubertova poslední adresa: byt, kde skladatel roku 1828 zemřel",
+      "text": "Franz Schubert strávil poslední období života v bytě svého bratra Ferdinanda v Kettenbrückengasse 6. Zemřel zde 19. listopadu 1828 ve věku pouhých 31 let. Byt se později proměnil v pamětní místo a dnes v něm Wien Museum vystavuje skladatelovy poslední hudební skici, dokumenty související s jeho smrtí a jeho poslední vlastnoručně napsaný dopis. Jde o mimořádně osobní místo vídeňské hudební historie: nepřipomíná jen slavného autora, ale také jeho poslední dny v domácím prostředí.",
+      "category": "people",
+      "priority": "B",
+      "sources": [
+        "https://www.wienmuseum.at/schubert_sterbewohnung",
+        "https://www.wienmuseum.at/schubert_sterbewohnung_presse"
+      ],
+      "map_category": "museum",
+      "location": {
+        "name": "Schubert Sterbewohnung",
+        "address": "Kettenbrückengasse 6, 1040 Wien, Austria",
+        "lat": 48.19461,
+        "lon": 16.36154,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/N2498873543"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon a EDM-Liste 3899; aktuální EDM záznam přiřazuje 1040 k Ortschaft Wien, Wieden. RTR zveřejňuje měsíční PLZ Open Data; samostatný export RTR nebyl v tomto běhu technicky dostupný.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post AG",
+    "postcode_source_dataset": "Österreichische Post Postlexikon – PLZ-Verzeichnis; EDM Portal Liste 3899; RTR Postleitzahlen Open Data (publikační stránka)",
+    "postcode_source_release": "Aktuální online seznamy ověřené 29. 11. 2026",
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Österreichische Post Filiale 1040, Taubstummengasse 7–9, 1040 Wien; adresa je uvedena v oficiálním seznamu Postfilialen a znovu potvrzena v seznamu Postfilialen mit Sodapop (2025). Další pobočky mají vlastní PLZ-Filiale 1042 a 1043.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria (regionální členění a obec Wien); EDM-Liste 3899 (adresovací PSČ a přiřazená Ortschaft Wien, Wieden). BEV Adressregister je autoritativní adresní zdroj, ale jeho online vyhledávání při kontrole hlásilo dočasnou nedostupnost."
+  },
+  "sources": [
+    {
+      "title": "EDM Portal – Aktuelle Liste 3899: Österreichische Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&trigger=true&ubastyle_lang=de",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Sodapop (2025)",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Privat/Filialen/Sodapop-Filialliste-2025.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Regionale Gliederungen",
+      "url": "https://www.statistik.at/services/tools/regionale-internationale-daten/regionale-daten-und-gliederungen/regionale-gliederungen",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "RTR – Postleitzahlen / Open Data",
+      "url": "https://www.rtr.at/TKP/aktuelles/veroeffentlichungen/veroeffentlichungen/Postleitzahlen.de.html",
+      "type": "official"
+    },
+    {
+      "title": "Karlskirche – Geschichte",
+      "url": "https://www.karlskirche.at/geschichte",
+      "type": "official"
+    },
+    {
+      "title": "Wien.info – St. Charles Church",
+      "url": "https://www.wien.info/en/see-do/sights-from-a-to-z/st-charles-church-342074",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Karlskirche",
+      "url": "https://mapcarta.com/25055668",
+      "type": "other"
+    },
+    {
+      "title": "TU Wien – Geschichte der TU Wien",
+      "url": "https://www.tuwien.at/tu-wien/ueber-die-tuw/geschichte-der-tu-wien/",
+      "type": "official"
+    },
+    {
+      "title": "TU Wien – History of TU Wien",
+      "url": "https://www.tuwien.at/en/tu-wien/about-tu-wien/history-of-tu-wien",
+      "type": "official"
+    },
+    {
+      "title": "TU Wien – Karlsplatz 13 venue and coordinates",
+      "url": "https://cartography.tuwien.ac.at/eurocarto/venue/index.html",
+      "type": "official"
+    },
+    {
+      "title": "Wien.info – Wien Museum",
+      "url": "https://www.wien.info/en/art-culture/museums-exhibitions/museum-karlsplatz-352826",
+      "type": "official"
+    },
+    {
+      "title": "Wien Museum – official website",
+      "url": "https://www.wienmuseum.at/",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Wien Museum Karlsplatz",
+      "url": "https://mapcarta.com/W8097153",
+      "type": "other"
+    },
+    {
+      "title": "Theresianische Akademie – Geschichte",
+      "url": "https://www.theresianum.ac.at/en/stiftung/geschichte/",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Theresianum",
+      "url": "https://mapcarta.com/W197431731",
+      "type": "other"
+    },
+    {
+      "title": "Österreichisches Musiklexikon – Freihaustheater auf der Wieden",
+      "url": "https://oeml.acdh-dev.oeaw.ac.at/musik_F/Freihaustheater.html",
+      "type": "official"
+    },
+    {
+      "title": "Wien.info – Freihausviertel: history and Mozart’s Magic Flute",
+      "url": "https://www.wien.info/en/see-do/neighborhoods/freihausviertel-469812",
+      "type": "official"
+    },
+    {
+      "title": "Wienbibliothek – Freihaustheater auf der Wieden",
+      "url": "https://digital.wienbibliothek.at/name/view/2985402",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Freihausviertel",
+      "url": "https://mapcarta.com/N2196037701",
+      "type": "other"
+    },
+    {
+      "title": "Wien Museum – Schubert Sterbewohnung",
+      "url": "https://www.wienmuseum.at/schubert_sterbewohnung",
+      "type": "museum"
+    },
+    {
+      "title": "Wien Museum – Schubert Sterbewohnung press information",
+      "url": "https://www.wienmuseum.at/schubert_sterbewohnung_presse",
+      "type": "museum"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Schubert Sterbewohnung",
+      "url": "https://mapcarta.com/N2498873543",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Karlskirche",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Karlskirche: barokní votivní chrám po morové epidemii",
+          "text": "Císař Karel VI. slíbil postavit chrám sv. Karla Boromejského během morové epidemie roku 1713. Základní kámen byl položen roku 1716 a stavba podle návrhu Johanna Bernharda Fischera von Erlach byla dokončena a vysvěcena roku 1737. Monumentální kupole, dvě volně stojící sloupy inspirované Trajánovým sloupem a široké průčelí vytvářejí jednu z nejvýraznějších barokních dominant Vídně. Karlskirche zároveň připomíná, jak hluboce morová katastrofa ovlivnila náboženskou a městskou reprezentaci habsburské metropole."
+        },
+        {
+          "id": "fact_002",
+          "title": "TU Wien: technická univerzita založená už roku 1815",
+          "text": "Kořeny Technické univerzity ve Vídni sahají k 6. listopadu 1815, kdy bylo slavnostně otevřeno císařsko-královské Polytechnické institut. Začínalo se třemi profesory a 47 studenty; od roku 1818 sídlila instituce v nově postavené hlavní budově na Karlsplatzu. Škola se stala vzorem pro další polytechnické ústavy ve střední Evropě a postupně se proměnila v jednu z nejvýznamnějších technických univerzit německy mluvícího prostoru. Její dnešní hlavní budova je důležitou součástí historického univerzitního areálu na Wiedenu."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wien Museum: nová podoba městského muzea otevřená v roce 2023",
+          "text": "Městské muzeum na Karlsplatzu otevřelo svou původní budovu v roce 1959 podle návrhu architekta Oswalda Haerdtla. Po rozsáhlé rekonstrukci a přístavbě se Wien Museum znovu otevřelo koncem roku 2023. Historická stavba si zachovala řadu původních prvků, zatímco nad ní přibyla nová betonová nástavba a veřejná terasa. Stálá expozice vypráví dějiny Vídně od nejstarších dob po současnost a je přístupná zdarma. Muzeum tak propojuje poválečnou architekturu s moderním způsobem prezentace městské historie."
+        },
+        {
+          "id": "fact_004",
+          "title": "Theresianum: škola založená Marií Terezií roku 1746",
+          "text": "Theresianum založila Marie Terezie roku 1746 v bývalé císařské letní rezidenci Favorita. První školní rok nového Collegium Nobilium začal 1. listopadu téhož roku. Instituce měla vychovávat syny šlechtických katolických rodin pro budoucí službu v habsburské správě, diplomacii a státních úřadech. Výuka spojovala filozofické a právní předměty s moderními jazyky i praktickou výchovou. Historický areál na Wiedenu dodnes připomíná tereziánské reformy školství a proměnu někdejšího šlechtického sídla ve vzdělávací instituci."
+        },
+        {
+          "id": "fact_005",
+          "title": "Freihaustheater: místo světové premiéry Mozartovy Kouzelné flétny",
+          "text": "V rozsáhlém obytném komplexu Freihaus na Wiedenu fungovalo v letech 1787–1801 divadlo, které proslavil Emanuel Schikaneder. Právě zde měla 30. září 1791 premiéru Mozartova Kouzelná flétna (Die Zauberflöte). Dílo se na této scéně dočkalo celkem 223 představení. Freihaus tehdy představoval téměř samostatné město s více než tisícovkou obyvatel, řemeslnými dílnami, obchody i vlastní kaplí. Divadlo po roce 1801 zaniklo a celý rozsáhlý komplex byl v průběhu 20. století postupně odstraněn; jeho hudební odkaz dnes připomíná název Freihausviertel a Schikanedergasse."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schubertova poslední adresa: byt, kde skladatel roku 1828 zemřel",
+          "text": "Franz Schubert strávil poslední období života v bytě svého bratra Ferdinanda v Kettenbrückengasse 6. Zemřel zde 19. listopadu 1828 ve věku pouhých 31 let. Byt se později proměnil v pamětní místo a dnes v něm Wien Museum vystavuje skladatelovy poslední hudební skici, dokumenty související s jeho smrtí a jeho poslední vlastnoručně napsaný dopis. Jde o mimořádně osobní místo vídeňské hudební historie: nepřipomíná jen slavného autora, ale také jeho poslední dny v domácím prostředí."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Karlskirche",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Karlskirche: barocker Votivbau nach der Pestepidemie",
+          "text": "Kaiser Karl VI. gelobte während der Pestepidemie von 1713 den Bau einer Kirche zu Ehren des heiligen Karl Borromäus. Der Grundstein wurde 1716 gelegt; der Bau nach Plänen von Johann Bernhard Fischer von Erlach wurde 1737 fertiggestellt und geweiht. Die monumentale Kuppel, zwei freistehende, von der Trajanssäule inspirierte Säulen und die breite Fassade bilden eines der markantesten Barockwahrzeichen Wiens. Die Karlskirche erinnert zugleich daran, wie stark die Pest die religiöse und städtische Repräsentation der habsburgischen Hauptstadt prägte."
+        },
+        {
+          "id": "fact_002",
+          "title": "TU Wien: eine technische Universität mit Gründung im Jahr 1815",
+          "text": "Die Wurzeln der Technischen Universität Wien reichen bis zum 6. November 1815 zurück, als das k. k. Polytechnische Institut feierlich eröffnet wurde. Es begann mit drei Professoren und 47 Studierenden; ab 1818 befand sich die Einrichtung im neu errichteten Hauptgebäude am Karlsplatz. Das Institut wurde zum Vorbild weiterer polytechnischer Schulen in Mitteleuropa und entwickelte sich zu einer der bedeutendsten technischen Universitäten im deutschsprachigen Raum. Das heutige Hauptgebäude ist ein wichtiger Teil des historischen Universitätsviertels auf der Wieden."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wien Museum: das erneuerte Stadtmuseum seit der Wiedereröffnung 2023",
+          "text": "Das Stadtmuseum am Karlsplatz eröffnete sein ursprüngliches Gebäude 1959 nach Plänen des Architekten Oswald Haerdtl. Nach einer umfassenden Sanierung und Erweiterung wurde das Wien Museum Ende 2023 wiedereröffnet. Der historische Bau bewahrte viele ursprüngliche Elemente; darüber entstand ein neuer Betonaufbau mit öffentlicher Terrasse. Die Dauerausstellung erzählt die Geschichte Wiens von den frühesten Zeiten bis zur Gegenwart und ist kostenlos zugänglich. Das Museum verbindet damit Nachkriegsarchitektur mit einer zeitgemäßen Präsentation der Stadtgeschichte."
+        },
+        {
+          "id": "fact_004",
+          "title": "Theresianum: eine von Maria Theresia 1746 gegründete Schule",
+          "text": "Maria Theresia gründete das Theresianum 1746 in der ehemaligen kaiserlichen Sommerresidenz Favorita. Das erste Schuljahr des neuen Collegium Nobilium begann am 1. November desselben Jahres. Die Einrichtung sollte Söhne katholischer Adelsfamilien für den Dienst in der habsburgischen Verwaltung, Diplomatie und Staatsbehörden ausbilden. Der Unterricht verband philosophische und juristische Fächer mit modernen Sprachen und praktischer Erziehung. Die historische Anlage auf der Wieden erinnert bis heute an die Bildungsreformen Maria Theresias und die Umwandlung eines Adelssitzes in eine Schule."
+        },
+        {
+          "id": "fact_005",
+          "title": "Freihaustheater: Ort der Uraufführung von Mozarts Zauberflöte",
+          "text": "Im weitläufigen Wohnkomplex Freihaus auf der Wieden bestand von 1787 bis 1801 ein Theater, das durch Emanuel Schikaneder berühmt wurde. Hier fand am 30. September 1791 die Uraufführung von Mozarts Zauberflöte statt. Das Werk wurde auf dieser Bühne insgesamt 223-mal gespielt. Das Freihaus war damals beinahe eine Stadt in der Stadt mit mehr als tausend Bewohnern, Werkstätten, Geschäften und einer eigenen Kapelle. Das Theater schloss 1801; der große Komplex wurde im Laufe des 20. Jahrhunderts schrittweise abgetragen. An seine Musikgeschichte erinnern heute der Name Freihausviertel und die Schikanedergasse."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schuberts letzte Adresse: die Wohnung, in der der Komponist 1828 starb",
+          "text": "Franz Schubert verbrachte die letzte Zeit seines Lebens in der Wohnung seines Bruders Ferdinand in der Kettenbrückengasse 6. Hier starb er am 19. November 1828 im Alter von nur 31 Jahren. Die Wohnung wurde später zu einer Gedenkstätte; heute zeigt das Wien Museum dort letzte musikalische Entwürfe des Komponisten, Dokumente zu seinem Tod und seinen letzten eigenhändig geschriebenen Brief. Es ist ein besonders persönlicher Ort der Wiener Musikgeschichte, der nicht nur an einen berühmten Komponisten, sondern auch an seine letzten Tage im häuslichen Umfeld erinnert."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Karlskirche (St. Charles Church)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Karlskirche: a Baroque votive church after the plague",
+          "text": "Emperor Charles VI vowed to build a church dedicated to St. Charles Borromeo during the plague epidemic of 1713. The foundation stone was laid in 1716, and the building designed by Johann Bernhard Fischer von Erlach was completed and consecrated in 1737. Its monumental dome, two freestanding columns inspired by Trajan’s Column and broad façade form one of Vienna’s most striking Baroque landmarks. Karlskirche also recalls how deeply the plague shaped the religious and civic representation of the Habsburg capital."
+        },
+        {
+          "id": "fact_002",
+          "title": "TU Wien: a technical university founded in 1815",
+          "text": "The roots of TU Wien go back to 6 November 1815, when the Imperial-Royal Polytechnic Institute was ceremonially opened. It began with three professors and 47 students; from 1818 the institution was based in its newly built main building at Karlsplatz. The institute became a model for other polytechnic schools in Central Europe and developed into one of the leading technical universities in the German-speaking world. Its present main building is an important part of Wieden’s historic university quarter."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wien Museum: the city museum’s new chapter after its 2023 reopening",
+          "text": "The city museum on Karlsplatz first opened its original building in 1959, designed by architect Oswald Haerdtl. Following an extensive renovation and expansion, the Wien Museum reopened in late 2023. The historic structure retained many of its original features, while a new exposed-concrete upper floor and public terrace were added. The permanent exhibition traces Vienna’s history from its earliest periods to the present and is free to enter. The museum connects post-war architecture with a contemporary way of presenting the city’s past."
+        },
+        {
+          "id": "fact_004",
+          "title": "Theresianum: a school founded by Maria Theresa in 1746",
+          "text": "Maria Theresa founded the Theresianum in 1746 in the former imperial summer residence of Favorita. The first school year of the new Collegium Nobilium began on 1 November that year. The institution was intended to educate sons of Catholic noble families for future service in Habsburg administration, diplomacy and state offices. Its curriculum combined philosophy and law with modern languages and practical education. The historic complex on Wieden still recalls Maria Theresa’s educational reforms and the transformation of an aristocratic residence into a school."
+        },
+        {
+          "id": "fact_005",
+          "title": "Freihaustheater: where Mozart’s The Magic Flute premiered",
+          "text": "A theatre operated from 1787 to 1801 inside the extensive Freihaus residential complex on Wieden and became famous under Emanuel Schikaneder. Mozart’s The Magic Flute premiered there on 30 September 1791 and was performed on the stage a total of 223 times. At the time, the Freihaus was almost a city within a city, with more than a thousand residents, workshops, shops and its own chapel. The theatre closed in 1801, and the large complex was gradually demolished during the twentieth century. Its musical legacy survives in the names Freihausviertel and Schikanedergasse."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schubert’s final address: the apartment where the composer died in 1828",
+          "text": "Franz Schubert spent the final period of his life in his brother Ferdinand’s apartment at Kettenbrückengasse 6. He died there on 19 November 1828, aged just 31. The apartment later became a memorial site; today the Wien Museum displays the composer’s final musical sketches, documents relating to his death and his last handwritten letter. It is an unusually personal place in Vienna’s musical history, recalling not only a celebrated composer but also his final days in a domestic setting."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Karlskirche (Iglesia de San Carlos)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Karlskirche: iglesia votiva barroca tras la epidemia de peste",
+          "text": "El emperador Carlos VI prometió construir una iglesia dedicada a San Carlos Borromeo durante la epidemia de peste de 1713. La primera piedra se colocó en 1716 y el edificio, diseñado por Johann Bernhard Fischer von Erlach, se terminó y consagró en 1737. Su cúpula monumental, las dos columnas exentas inspiradas en la columna de Trajano y su amplia fachada forman uno de los monumentos barrocos más destacados de Viena. La Karlskirche recuerda también la profunda influencia de la peste en la representación religiosa y urbana de la capital de los Habsburgo."
+        },
+        {
+          "id": "fact_002",
+          "title": "TU Wien: una universidad técnica fundada en 1815",
+          "text": "Los orígenes de la Universidad Técnica de Viena se remontan al 6 de noviembre de 1815, cuando se inauguró solemnemente el Instituto Politécnico Imperial y Real. Comenzó con tres profesores y 47 estudiantes; desde 1818 la institución tuvo su sede en el nuevo edificio principal de Karlsplatz. El instituto sirvió de modelo para otras escuelas politécnicas de Europa central y se convirtió en una de las universidades técnicas más importantes del mundo germanohablante. Su edificio principal actual forma parte del histórico barrio universitario de Wieden."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wien Museum: nueva etapa del museo de la ciudad tras su reapertura en 2023",
+          "text": "El museo municipal de Karlsplatz abrió su edificio original en 1959, diseñado por el arquitecto Oswald Haerdtl. Tras una amplia renovación y ampliación, el Wien Museum reabrió a finales de 2023. El edificio histórico conservó numerosos elementos originales y recibió una nueva planta superior de hormigón visto y una terraza pública. La exposición permanente recorre la historia de Viena desde sus orígenes hasta la actualidad y es de acceso gratuito. El museo combina así la arquitectura de posguerra con una presentación contemporánea de la historia urbana."
+        },
+        {
+          "id": "fact_004",
+          "title": "Theresianum: escuela fundada por María Teresa en 1746",
+          "text": "María Teresa fundó el Theresianum en 1746 en la antigua residencia imperial de verano de Favorita. El primer curso del nuevo Collegium Nobilium comenzó el 1 de noviembre de ese año. La institución debía formar a los hijos de familias nobles católicas para trabajar en la administración de los Habsburgo, la diplomacia y los organismos del Estado. El plan de estudios combinaba filosofía y derecho con idiomas modernos y formación práctica. El histórico recinto de Wieden recuerda las reformas educativas de María Teresa y la transformación de una residencia aristocrática en escuela."
+        },
+        {
+          "id": "fact_005",
+          "title": "Freihaustheater: lugar del estreno de La flauta mágica de Mozart",
+          "text": "Entre 1787 y 1801 funcionó un teatro en el extenso complejo residencial Freihaus de Wieden, que alcanzó fama bajo la dirección de Emanuel Schikaneder. Allí se estrenó La flauta mágica de Mozart el 30 de septiembre de 1791 y la obra se representó un total de 223 veces. En aquella época, el Freihaus era casi una ciudad dentro de la ciudad, con más de mil residentes, talleres, comercios y una capilla propia. El teatro cerró en 1801 y el gran complejo fue demolido gradualmente durante el siglo XX. Su legado musical pervive en los nombres Freihausviertel y Schikanedergasse."
+        },
+        {
+          "id": "fact_006",
+          "title": "La última dirección de Schubert: el apartamento donde murió en 1828",
+          "text": "Franz Schubert pasó la última etapa de su vida en el apartamento de su hermano Ferdinand, en Kettenbrückengasse 6. Murió allí el 19 de noviembre de 1828, con solo 31 años. El apartamento se convirtió después en un lugar conmemorativo; hoy el Wien Museum expone allí los últimos esbozos musicales del compositor, documentos relacionados con su muerte y su última carta escrita de su puño y letra. Es un lugar especialmente personal de la historia musical de Viena, que recuerda tanto al célebre compositor como sus últimos días en un entorno doméstico."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Karlskirche (église Saint-Charles)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Karlskirche : une église votive baroque après l’épidémie de peste",
+          "text": "L’empereur Charles VI promit de faire construire une église dédiée à saint Charles Borromée pendant l’épidémie de peste de 1713. La première pierre fut posée en 1716 et l’édifice, conçu par Johann Bernhard Fischer von Erlach, fut achevé et consacré en 1737. Sa coupole monumentale, ses deux colonnes isolées inspirées de la colonne Trajane et sa large façade en font l’un des monuments baroques les plus marquants de Vienne. La Karlskirche rappelle aussi l’influence profonde de la peste sur la représentation religieuse et urbaine de la capitale des Habsbourg."
+        },
+        {
+          "id": "fact_002",
+          "title": "TU Wien : une université technique fondée en 1815",
+          "text": "Les origines de l’Université technique de Vienne remontent au 6 novembre 1815, date de l’inauguration solennelle de l’Institut polytechnique impérial et royal. Il commença avec trois professeurs et 47 étudiants ; à partir de 1818, l’établissement occupa son nouveau bâtiment principal sur la Karlsplatz. L’institut servit de modèle à d’autres écoles polytechniques d’Europe centrale et devint l’une des principales universités techniques du monde germanophone. Son bâtiment principal actuel fait partie du quartier universitaire historique de Wieden."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wien Museum : un nouveau chapitre après sa réouverture en 2023",
+          "text": "Le musée municipal de la Karlsplatz ouvrit son bâtiment d’origine en 1959, conçu par l’architecte Oswald Haerdtl. Après une rénovation et une extension de grande ampleur, le Wien Museum rouvrit à la fin de 2023. Le bâtiment historique conserva de nombreux éléments d’origine, tandis qu’un nouvel étage en béton apparent et une terrasse publique furent ajoutés. L’exposition permanente retrace l’histoire de Vienne depuis ses origines jusqu’à aujourd’hui et son accès est gratuit. Le musée associe ainsi l’architecture d’après-guerre à une présentation contemporaine de l’histoire urbaine."
+        },
+        {
+          "id": "fact_004",
+          "title": "Theresianum : une école fondée par Marie-Thérèse en 1746",
+          "text": "Marie-Thérèse fonda le Theresianum en 1746 dans l’ancienne résidence d’été impériale de Favorita. La première année scolaire du nouveau Collegium Nobilium commença le 1er novembre de la même année. L’établissement devait former les fils de familles nobles catholiques aux fonctions de l’administration des Habsbourg, de la diplomatie et des services de l’État. Le programme associait philosophie et droit aux langues modernes et à une formation pratique. Le domaine historique de Wieden rappelle encore les réformes éducatives de Marie-Thérèse et la transformation d’une résidence aristocratique en école."
+        },
+        {
+          "id": "fact_005",
+          "title": "Freihaustheater : le lieu de la première de La Flûte enchantée de Mozart",
+          "text": "Un théâtre fonctionna de 1787 à 1801 dans le vaste complexe résidentiel du Freihaus sur la Wieden et devint célèbre sous la direction d’Emanuel Schikaneder. La Flûte enchantée de Mozart y fut créée le 30 septembre 1791 et jouée 223 fois au total. À l’époque, le Freihaus était presque une ville dans la ville, avec plus d’un millier d’habitants, des ateliers, des commerces et sa propre chapelle. Le théâtre ferma en 1801 et le vaste ensemble fut progressivement démoli au cours du XXe siècle. Son héritage musical subsiste dans les noms Freihausviertel et Schikanedergasse."
+        },
+        {
+          "id": "fact_006",
+          "title": "La dernière adresse de Schubert : l’appartement où le compositeur mourut en 1828",
+          "text": "Franz Schubert passa la dernière période de sa vie dans l’appartement de son frère Ferdinand, au 6 Kettenbrückengasse. Il y mourut le 19 novembre 1828, à seulement 31 ans. L’appartement devint ensuite un lieu de mémoire ; le Wien Museum y présente aujourd’hui les dernières esquisses musicales du compositeur, des documents liés à sa mort et sa dernière lettre écrite de sa main. Ce lieu particulièrement intime de l’histoire musicale viennoise rappelle non seulement un compositeur célèbre, mais aussi ses derniers jours dans un cadre domestique."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Karlskirche (Chiesa di San Carlo)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Karlskirche: chiesa votiva barocca dopo l’epidemia di peste",
+          "text": "L’imperatore Carlo VI promise di costruire una chiesa dedicata a San Carlo Borromeo durante l’epidemia di peste del 1713. La prima pietra fu posata nel 1716 e l’edificio, progettato da Johann Bernhard Fischer von Erlach, fu completato e consacrato nel 1737. La cupola monumentale, le due colonne isolate ispirate alla Colonna Traiana e l’ampia facciata formano uno dei monumenti barocchi più riconoscibili di Vienna. La Karlskirche ricorda anche quanto profondamente la peste abbia influenzato la rappresentazione religiosa e urbana della capitale asburgica."
+        },
+        {
+          "id": "fact_002",
+          "title": "TU Wien: università tecnica fondata nel 1815",
+          "text": "Le origini dell’Università Tecnica di Vienna risalgono al 6 novembre 1815, quando fu inaugurato solennemente l’Istituto Politecnico Imperiale e Reale. All’inizio c’erano tre professori e 47 studenti; dal 1818 l’istituto ebbe sede nel nuovo edificio principale di Karlsplatz. L’istituto divenne un modello per altre scuole politecniche dell’Europa centrale e si trasformò in una delle più importanti università tecniche dell’area germanofona. L’attuale edificio principale è una parte importante dello storico quartiere universitario di Wieden."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wien Museum: il nuovo capitolo del museo cittadino dopo la riapertura del 2023",
+          "text": "Il museo civico di Karlsplatz aprì il suo edificio originario nel 1959, su progetto dell’architetto Oswald Haerdtl. Dopo un’ampia ristrutturazione e un ampliamento, il Wien Museum riaprì alla fine del 2023. L’edificio storico conservò molti elementi originali, mentre furono aggiunti un nuovo piano superiore in cemento a vista e una terrazza pubblica. La mostra permanente racconta la storia di Vienna dalle origini a oggi ed è accessibile gratuitamente. Il museo unisce così l’architettura del dopoguerra a un modo contemporaneo di presentare la storia urbana."
+        },
+        {
+          "id": "fact_004",
+          "title": "Theresianum: scuola fondata da Maria Teresa nel 1746",
+          "text": "Maria Teresa fondò il Theresianum nel 1746 nell’antica residenza estiva imperiale di Favorita. Il primo anno scolastico del nuovo Collegium Nobilium iniziò il 1º novembre dello stesso anno. L’istituto doveva preparare i figli delle famiglie nobili cattoliche al servizio nell’amministrazione asburgica, nella diplomazia e negli uffici statali. Il programma univa filosofia e diritto alle lingue moderne e alla formazione pratica. Il complesso storico di Wieden ricorda ancora le riforme educative di Maria Teresa e la trasformazione di una residenza aristocratica in una scuola."
+        },
+        {
+          "id": "fact_005",
+          "title": "Freihaustheater: il luogo della prima del Flauto magico di Mozart",
+          "text": "Tra il 1787 e il 1801 un teatro funzionò nel vasto complesso residenziale Freihaus a Wieden e divenne famoso sotto la direzione di Emanuel Schikaneder. Il Flauto magico di Mozart vi debuttò il 30 settembre 1791 e fu rappresentato complessivamente 223 volte. All’epoca il Freihaus era quasi una città nella città, con oltre mille abitanti, laboratori, negozi e una propria cappella. Il teatro chiuse nel 1801 e il grande complesso fu demolito gradualmente nel corso del XX secolo. La sua eredità musicale sopravvive nei nomi Freihausviertel e Schikanedergasse."
+        },
+        {
+          "id": "fact_006",
+          "title": "L’ultimo indirizzo di Schubert: l’appartamento in cui il compositore morì nel 1828",
+          "text": "Franz Schubert trascorse l’ultimo periodo della sua vita nell’appartamento del fratello Ferdinand in Kettenbrückengasse 6. Vi morì il 19 novembre 1828, a soli 31 anni. L’appartamento divenne in seguito un luogo commemorativo; oggi il Wien Museum vi espone gli ultimi abbozzi musicali del compositore, documenti relativi alla sua morte e la sua ultima lettera scritta di proprio pugno. È un luogo particolarmente personale della storia musicale viennese, che ricorda non solo il celebre compositore, ma anche i suoi ultimi giorni in un ambiente domestico."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Karlskirche (Sint-Karelskerk)",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Karlskirche: barokke votiefkerk na de pestepidemie",
+          "text": "Keizer Karel VI beloofde tijdens de pestepidemie van 1713 een kerk te bouwen ter ere van de heilige Carolus Borromeus. De eerste steen werd gelegd in 1716; het gebouw, ontworpen door Johann Bernhard Fischer von Erlach, werd in 1737 voltooid en ingewijd. De monumentale koepel, twee vrijstaande zuilen geïnspireerd op de Zuil van Trajanus en de brede gevel vormen een van de opvallendste barokke herkenningspunten van Wenen. De Karlskirche herinnert ook aan de diepe invloed van de pest op de religieuze en stedelijke representatie van de Habsburgse hoofdstad."
+        },
+        {
+          "id": "fact_002",
+          "title": "TU Wien: technische universiteit opgericht in 1815",
+          "text": "De wortels van de Technische Universiteit Wenen gaan terug tot 6 november 1815, toen het Keizerlijk-Koninklijk Polytechnisch Instituut plechtig werd geopend. Het begon met drie professoren en 47 studenten; vanaf 1818 was de instelling gevestigd in het nieuwe hoofdgebouw aan de Karlsplatz. Het instituut werd een voorbeeld voor andere polytechnische scholen in Midden-Europa en groeide uit tot een van de belangrijkste technische universiteiten in het Duitstalige gebied. Het huidige hoofdgebouw maakt deel uit van de historische universiteitswijk in Wieden."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wien Museum: een nieuw hoofdstuk na de heropening in 2023",
+          "text": "Het stadsmuseum aan de Karlsplatz opende zijn oorspronkelijke gebouw in 1959, naar ontwerp van architect Oswald Haerdtl. Na een omvangrijke renovatie en uitbreiding heropende het Wien Museum eind 2023. Het historische gebouw behield veel oorspronkelijke elementen; daarboven kwam een nieuwe verdieping van zichtbeton met een openbaar terras. De vaste tentoonstelling vertelt de geschiedenis van Wenen vanaf de vroegste tijden tot nu en is gratis toegankelijk. Het museum verbindt zo naoorlogse architectuur met een eigentijdse presentatie van de stadsgeschiedenis."
+        },
+        {
+          "id": "fact_004",
+          "title": "Theresianum: school opgericht door Maria Theresia in 1746",
+          "text": "Maria Theresia stichtte het Theresianum in 1746 in de voormalige keizerlijke zomerresidentie Favorita. Het eerste schooljaar van het nieuwe Collegium Nobilium begon op 1 november van dat jaar. De instelling moest zonen uit katholieke adellijke families opleiden voor functies in het Habsburgse bestuur, de diplomatie en staatsdiensten. Het leerprogramma combineerde filosofie en rechten met moderne talen en praktische vorming. Het historische complex in Wieden herinnert nog altijd aan de onderwijsvernieuwingen van Maria Theresia en de verandering van een adellijke residentie in een school."
+        },
+        {
+          "id": "fact_005",
+          "title": "Freihaustheater: de plek waar Mozarts Die Zauberflöte in première ging",
+          "text": "Van 1787 tot 1801 was er een theater gevestigd in het grote wooncomplex Freihaus in Wieden, dat beroemd werd onder leiding van Emanuel Schikaneder. Mozarts Die Zauberflöte ging er op 30 september 1791 in première en werd er in totaal 223 keer opgevoerd. Het Freihaus was destijds bijna een stad in de stad, met meer dan duizend bewoners, werkplaatsen, winkels en een eigen kapel. Het theater sloot in 1801 en het grote complex werd in de loop van de twintigste eeuw geleidelijk afgebroken. De muzikale erfenis leeft voort in de namen Freihausviertel en Schikanedergasse."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schuberts laatste adres: het appartement waar de componist in 1828 stierf",
+          "text": "Franz Schubert bracht de laatste periode van zijn leven door in het appartement van zijn broer Ferdinand aan de Kettenbrückengasse 6. Hij stierf daar op 19 november 1828, slechts 31 jaar oud. Het appartement werd later een herdenkingsplek; tegenwoordig toont het Wien Museum er de laatste muzikale schetsen van de componist, documenten over zijn dood en zijn laatste eigenhandig geschreven brief. Het is een bijzonder persoonlijke plek in de Weense muziekgeschiedenis, die niet alleen aan een beroemde componist herinnert, maar ook aan zijn laatste dagen in een huiselijke omgeving."
+        }
+      ]
+    }
+  }
 }
