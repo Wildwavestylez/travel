@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302, 40313, 40317 a 40321 doplněno sedm nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech sedm nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 12 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321), u 40302, 40313, 40317 a 40321 zůstává poznámka k neověřenému vstupnímu bodu pošty/výdejního místa; pokračovat 40322; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302, 40313, 40317, 40321 a 40322 doplněno osm nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech osm nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 13 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321, 40322), u 40302, 40313, 40317, 40321 a 40322 zůstává poznámka k neověřenému vstupnímu bodu pošty/výdejního místa; pokračovat 40323; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -132,7 +132,7 @@ Ověřena aktuální `sequence.json` z main:
 
 ## 11. Auditní stav k checkpointu
 
-**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 119 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
+**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 120 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
 
 ## 12. Dokončení všech původních null poloh podle geografické hierarchie
 
@@ -367,7 +367,7 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
 - PSČ 40313 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
-**Další PSČ:** 40322.
+**Další PSČ:** 40323.
 
 
 ## 24. Detailní kontrola překladů — 40317
@@ -655,7 +655,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - 0 chybějících nebo prázdných cizojazyčných title/text položek.
 - 0 nesouladů ID mezi českými fakty a jejich překlady.
 - 0 českých master textů kratších než 350 znaků podle pravidla E2.
-- 2 záměrné null polohy: Rytina soutěska (40302 fact_006) a pobyt Karla Maye v hostinci Srdíčko (40321 fact_005); u druhé lokality není spolehlivě potvrzen přesný bod budovy.
+- 3 záměrné null polohy: Rytina soutěska (40302 fact_006), hostinec Srdíčko s pobytem Karla Maye (40321 fact_005) a přesné rodiště Antona Tscherneyho (40322 fact_005); přesné body nejsou bezpečně doloženy.
 - 0 chybných statusů/verzí; všechny záznamy zůstávají ve stavu validated, data_version=1.
 
 **Závěr:** detailní sémantická a stylistická kontrola překladů E2 je dokončena pro všech 24 PSČ a 112 původních faktů; šest nově doplněných faktů v 40001, 40302, 40313 a 40317 má všech 7 jazykových verzí a cílený read-back. To není finální PASS celého auditu: nadále zbývá věcná kontrola opory zdrojů u jednotlivých tvrzení, kontrola oficiálních poštovních/správních údajů a závěrečná kontrola duplicit a tematického pokrytí. Publikace, záloha ani změna statusu nebyly provedeny.
@@ -849,7 +849,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 
 **Výsledek PSČ 40301:** zdrojová kontrola uzavřena PASS bez věcných oprav. Záznam zůstává validated / data_version=1.
 
-**Další PSČ pro věcnou kontrolu zdrojů:** 40322.
+**Další PSČ pro věcnou kontrolu zdrojů:** 40323.
 
 
 ## 46. Dodatečný tematický průzkum a doplnění — 40001 (2026-11-29)
@@ -967,3 +967,24 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - Read-back: 40321 má nyní 5 faktů a 5 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků. Nový fact_005 je přítomen ve všech sedmi jazycích.
 - Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
 - **Nový součet rozsahu:** 24 PSČ / 119 faktů. Pokračovat věcnou kontrolou zdrojů u 40322.
+
+
+## 51. Věcná kontrola zdrojů a tematické doplnění — 40322 (2026-11-29)
+
+**Stav:** faktový audit 40322 — PASS WITH NOTE. Původní čtyři faktové řady byly ověřeny; doplněn pátý fakt o místním historikovi a knězi.
+
+### Ověření a rozšíření existujících faktů
+1. **fact_001 — kostel sv. Jakuba Většího ve Svádově:** nález gotického náhrobku pod kazatelnou z roku 1378 a renesanční stavební fáze jsou podloženy odbornou studií Muzea města Ústí nad Labem a NPÚ. Datace první písemné zmínky je v pramenech rozdílná: muzejní studie identifikuje zápis v soupisu kostelů ústeckého děkanátu z roku 1352, zatímco inventář svádovské fary uvádí rok 1384. V master textu zůstává rok 1352 s vysvětlením, že jde o konkrétní soupis papežských desátků.
+2. **fact_002 — Hradiště nad Svádovem:** rozšířen o bronzový depot z roku 1897, raně středověké slovanské pohřebiště a nález kachle se sv. Václavem a kalichem z roku 1896. Možná souvislost kachle s husitskou tradicí a bitvou na Běhání roku 1426 je výslovně označena jako hypotéza. Doplněna první písemná zmínka o Svádovu z roku 1188 a darování Hroznatou řádu johanitů; pozdější hrad a držba Vartenberky a Salhauseny zůstávají v textu. Zdroje: https://www.usti.cz/dejiny/obce/ul-9-14.htm ; https://isad.npu.cz/stredoveke-a-novoveke-jadro-oce-svadov-extravilan-609
+3. **fact_003 — Svádovské jahody:** pěstitelská tradice a její pokračování jsou podloženy oficiálními materiály města a místním pěstitelským zdrojem; bez věcné změny.
+4. **fact_004 — přívoz Svádov–Neštěmice:** ověřeno obnovení v roce 2015 a ukončení provozu v srpnu 2023 kvůli nízké hladině a technickým problémům. Text nepředstírá, že přívoz je v provozu.
+
+### Nový osobnostní fakt
+5. **fact_005 — Anton Tscherney:** nový fakt priority B, category people, map_category personality. Tscherney (1845–1927) se narodil ve Svádově 24. května 1845, od roku 1883 do smrti působil jako kněz ve Sněžné u Krásné Lípy a svému rodišti věnoval dvousvazkové dějiny panství *Geschichte von Schwaden*, vydané v Ústí nad Labem v letech 1894 a 1900. Hlavní zdroje jsou oficiální dějiny města a inventář svádovské fary. Poloha je záměrně null, protože přesné místo narození není doloženo. Všech 7 jazykových verzí ověřeno read-backem.
+
+### Kontrola geografického rozsahu a správních údajů
+- RÚIAN pro 40322 zahrnuje části Svádov a Olešnice. Pro Olešnici nebyla v autoritativních zdrojích zjištěna samostatná významná památka, událost nebo osobnost, která by splnila práh priority; její historická vazba na Svádov a začlenění do města jsou popsány v oficiální historii obce. Nebyly přebírány stejnojmenné památky z Olešnice v jižních Čechách.
+- Správní údaje zůstaly city Ústí nad Labem, district Svádov, county Ústí nad Labem, state Ústecký kraj. Oficiální přehled uvádí poštovní provozovnu Ústí nad Labem 20 na adrese Vítězná 96, Svádov; RÚIAN potvrzuje PSČ 40322. `access_point_verified` zůstává false, protože přesný vstupní bod nebyl nezávisle ověřen.
+- Read-back: 40322 má nyní 5 faktů a 5 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků.
+- Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
+- **Nový součet rozsahu:** 24 PSČ / 120 faktů. Pokračovat věcnou kontrolou zdrojů u 40323.
