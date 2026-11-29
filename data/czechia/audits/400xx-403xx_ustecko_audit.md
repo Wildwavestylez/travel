@@ -177,8 +177,29 @@ Tím je geografická výjimka G uzavřena. Neprováděla se žádná změna již
 - Všech 24 PSČ bylo zahrnuto do prvního průchodu; úplná věta-po-větě kontrola každého faktu a všech šesti překladů ještě není uzavřena.
 - Samostatně byly věta po větě prověřeny i nově přidané faktové řady 40007/fact_005 (události 31. 7. 1945) a 40338/fact_007 (bitva u Varvažova); všech šest překladů u obou řad zachovává hlavní fakta, chronologii a rozlišení událostí. Opravy nebyly potřeba.
 - Následný technický read-back po překladových opravách potvrdil: 24/24 řádků, 112 faktů, 0 chybných statusů/verzí, 0 chybějících jazykových klíčů, 0 rozdílů v počtech jazykových faktů, 0 prázdných cizojazyčných title/text položek a 0 null poloh.
-- Screening poměru délky českého textu a překladů nenašel chybějící ani extrémně krátké překladové položky; pod hranicí 62 % českého počtu slov nebyl žádný text. Pod hranicí 78 % se objevily pouze faktové řady 40338/fact_002 a 40338/fact_006; první zachovává hlavní fakta, druhá byla opravena výše.
+- Dřívější pomocný screening poměru délky českého textu a překladů není kritériem auditu a nesmí být používán k hodnocení překladů. Podle závazné sekce E2 se kontroluje výhradně délka českého master textu v znacích (hranice 350); délka cizojazyčných textů se jako chyba neposuzuje. Tento bod nahrazuje dřívější neplatné porovnávání délek.
 
 ### Omezení a další kroky
 
 Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pokračovat detailní kontrolou všech překladů, zvláštní pozornost věnovat chronologii, číselným údajům, názvům institucí a míst, negacím a vynechaným závěrečným větám. Poté provést věcnou kontrolu URL zdrojů a správních údajů. Status zůstává validated, data_version=1; bez publikace, zálohy a read-only zámku.
+
+
+## 14. Detailní kontrola překladů — 40001
+
+**Stav:** dokončeno pro celé PSČ 40001; všech 9 faktů zkontrolováno proti českému master textu ve všech šesti cílových jazycích (DE/EN/ES/FR/IT/NL). Kontrola zahrnovala názvy, vlastní jména, data, číselné údaje, významové vazby a úplnost informací. Správné texty zůstaly beze změny.
+
+### Provedené opravy
+
+- **fact_005 / IT:** „terme municipali“ mylně označovalo městské lázně za termální lázně. Opraven název na „I bagni municipali e la sorgente termale“ a odpovídající text na „I bagni municipali…“; termální pramen zůstává správně uveden jako výsledek vrtu z roku 1912.
+- **fact_008 / ES:** titul „patíbulo“ označoval konkrétně šibenici, zatímco český master uvádí obecně středověké popraviště. Opraven titul na „El refugio antiaéreo y el antiguo lugar de ejecución bajo Větruše“. Text již používal odpovídající obecné označení.
+
+### Read-back a validace
+
+- Změněna 3 překladová pole (IT title + text u fact_005; ES title u fact_008), cílený read-back potvrdil zapsané znění.
+- 9/9 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- Žádná další oprava nebyla nutná. PSČ 40001 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40002.
