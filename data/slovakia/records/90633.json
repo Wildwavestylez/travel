@@ -18,8 +18,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2"
+        "https://www.obeccerova.sk/nasa-obec",
+        "https://www.obeccerova.sk/vznik-a-historia-obce-a24-439"
       ],
       "map_category": "historic_city",
       "location": null
@@ -31,9 +31,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s3",
-        "s4",
-        "s12"
+        "https://www.obeccerova.sk/korlatko-a24-438",
+        "https://slovakia.travel/en/the-korlatka-castle",
+        "https://78ef84f30f.clvaw-cdnwnd.com/c1d4a765182a68e37dc3793cca53be95/200008148-2e78f2e792/Datab%C3%A1za%20Podhoran.pdf"
       ],
       "map_category": "castle",
       "location": {
@@ -52,8 +52,8 @@
       "category": "architecture_and_urbanism",
       "priority": "A",
       "sources": [
-        "s5",
-        "s12"
+        "https://www.obeccerova.sk/kastiel-v-lieskovom-a24-437",
+        "https://78ef84f30f.clvaw-cdnwnd.com/c1d4a765182a68e37dc3793cca53be95/200008148-2e78f2e792/Datab%C3%A1za%20Podhoran.pdf"
       ],
       "map_category": "architecture",
       "location": {
@@ -72,10 +72,10 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s6",
-        "s7",
-        "s12",
-        "s20"
+        "https://www.obeccerova.sk/sakralne-pamiatky-a24-435",
+        "https://www.pamiatkynaslovensku.sk/cerova-kostol-sv-anjelov-strazcov",
+        "https://78ef84f30f.clvaw-cdnwnd.com/c1d4a765182a68e37dc3793cca53be95/200008148-2e78f2e792/Datab%C3%A1za%20Podhoran.pdf",
+        "https://admin.krasypodhoranu.sk/uploads/krasy-podhoranu/originals/e53f6622-9b28-4a37-a118-1120623b1eca.pdf"
       ],
       "map_category": "religious_site",
       "location": {
@@ -94,7 +94,7 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s8"
+        "https://www.obeccerova.sk/paleontologicke-nalezisko-cierny-potok-a24-432"
       ],
       "map_category": "science_site",
       "location": null
@@ -106,9 +106,9 @@
       "category": "culture_and_industry",
       "priority": "A",
       "sources": [
-        "s9",
-        "s10",
-        "s12"
+        "https://www.obeccerova.sk/veterna-elektraren-a24-429",
+        "https://obce.tasr.sk/clanok/933/v-obci-cerova-postavili-prvy-veterny-park-na-slovensku",
+        "https://78ef84f30f.clvaw-cdnwnd.com/c1d4a765182a68e37dc3793cca53be95/200008148-2e78f2e792/Datab%C3%A1za%20Podhoran.pdf"
       ],
       "map_category": "technical_heritage",
       "location": {
@@ -127,9 +127,9 @@
       "category": "tourism_and_surroundings",
       "priority": "B",
       "sources": [
-        "s11",
-        "s12",
-        "s20"
+        "https://www.obeccerova.sk/rozhladna-v-rozbehoch-a24-434",
+        "https://78ef84f30f.clvaw-cdnwnd.com/c1d4a765182a68e37dc3793cca53be95/200008148-2e78f2e792/Datab%C3%A1za%20Podhoran.pdf",
+        "https://admin.krasypodhoranu.sk/uploads/krasy-podhoranu/originals/e53f6622-9b28-4a37-a118-1120623b1eca.pdf"
       ],
       "map_category": "viewpoint_landscape",
       "location": {
@@ -148,8 +148,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s13",
-        "s14"
+        "https://www.obeccerova.sk/historia-obce-v-rokoch-1939-1945-a24-428",
+        "https://www.obeccerova.sk/osobnosti-obce"
       ],
       "map_category": "personality",
       "location": null
@@ -157,121 +157,101 @@
   ],
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Cerová – Naša obec a miestne časti",
       "url": "https://www.obeccerova.sk/nasa-obec",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Cerová – Vznik a história obce",
       "url": "https://www.obeccerova.sk/vznik-a-historia-obce-a24-439",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Cerová – Korlátko",
       "url": "https://www.obeccerova.sk/korlatko-a24-438",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Slovakia.travel – The Korlátka Castle",
       "url": "https://slovakia.travel/en/the-korlatka-castle",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Obec Cerová – Kaštieľ v Lieskovom",
       "url": "https://www.obeccerova.sk/kastiel-v-lieskovom-a24-437",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Obec Cerová – Sakrálne pamiatky",
       "url": "https://www.obeccerova.sk/sakralne-pamiatky-a24-435",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Kostol sv. Anjelov strážcov",
       "url": "https://www.pamiatkynaslovensku.sk/cerova-kostol-sv-anjelov-strazcov",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Obec Cerová – Paleontologické nálezisko Čierny potok",
       "url": "https://www.obeccerova.sk/paleontologicke-nalezisko-cierny-potok-a24-432",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Obec Cerová – Veterná elektráreň",
       "url": "https://www.obeccerova.sk/veterna-elektraren-a24-429",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "TASR – V obci Cerová postavili prvý veterný park na Slovensku",
       "url": "https://obce.tasr.sk/clanok/933/v-obci-cerova-postavili-prvy-veterny-park-na-slovensku",
       "type": "news"
     },
     {
-      "id": "s11",
       "title": "Obec Cerová – Rozhľadňa v Rozbehoch",
       "url": "https://www.obeccerova.sk/rozhladna-v-rozbehoch-a24-434",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Podhoran – Databáza lokalít a súradníc",
       "url": "https://78ef84f30f.clvaw-cdnwnd.com/c1d4a765182a68e37dc3793cca53be95/200008148-2e78f2e792/Datab%C3%A1za%20Podhoran.pdf",
       "type": "regional"
     },
     {
-      "id": "s13",
       "title": "Obec Cerová – História obce v rokoch 1939–1945",
       "url": "https://www.obeccerova.sk/historia-obce-v-rokoch-1939-1945-a24-428",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Obec Cerová – Osobnosti obce",
       "url": "https://www.obeccerova.sk/osobnosti-obce",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "Obec Cerová – Alúvium Rudavy",
       "url": "https://www.obeccerova.sk/alvium-rudavy-a24-431",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Obec Cerová – Dub v Pustom Mlyne",
       "url": "https://www.obeccerova.sk/dub-v-pustom-mlyne-a24-430",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "Obec Cerová – Kontakty, adresa a administratívne zaradenie",
       "url": "https://www.obeccerova.sk/kontakty",
       "type": "official"
     },
     {
-      "id": "s19",
       "title": "ÚDZS – Zoznam poskytovateľov, PSČ 90633",
       "url": "https://www.udzs-sk.sk/wp-content/uploads/2025/09/Tabulka-KPZS_1.9.2025.pdf",
       "type": "official"
     },
     {
-      "id": "s20",
       "title": "Krásy Podhoranu – databáza lokalít a súradníc",
       "url": "https://admin.krasypodhoranu.sk/uploads/krasy-podhoranu/originals/e53f6622-9b28-4a37-a118-1120623b1eca.pdf",
       "type": "regional"
