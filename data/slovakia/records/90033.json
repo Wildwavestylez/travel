@@ -59,20 +59,21 @@
     {
       "id": "fact_003",
       "title": "Mariánské údolí, kaple Svaté studny a poutní krajina",
-      "text": "Východně od centra Marianky se rozkládá Mariánské údolí, soustředěný celek sakrálních památek spojených s poutní tradicí. K jeho výrazným místům patří Kaplnka Zázračnej studne, postavená roku 1696 nad pramenem, který je podle místní náboženské tradice spojován s uzdraveními. Tato tradice patří k dějinám poutního místa, nelze ji však zaměňovat za vědecky potvrzené léčivé účinky vody. Údolí doplňuje soustava mariánských kaplí ze 17. a 18. století, pozdější Lurdská jeskyně a křížová cesta. Poutní areál je zároveň součástí památkově chráněného historického prostředí Marianky; jeho význam nespočívá v jediné stavbě, ale v propojení pramene, kaplí, cest a lesnatého údolí Malých Karpat.",
+      "text": "Východně od centra Marianky se rozkládá Mariánské údolí, soustředěný celek sakrálních památek spojených s poutní tradicí. K jeho výrazným místům patří Kaplnka Zázračnej studne, postavená roku 1696 nad pramenem, který je podle místní náboženské tradice spojován s uzdraveními. Tato tradice patří k dějinám poutního místa, nelze ji však zaměňovat za vědecky potvrzené léčivé účinky vody. Údolí doplňuje šest mariánských kaplí ze 17. a 18. století, Lurdská jeskyně a jedinečně komponovaná křížová cesta na zalesněném svahu. Tvoří ji čtrnáct zastavení, z nichž třináct má podobu kapliček; v celém souboru je rozmístěno padesát soch v životní velikosti, které vytvořil sochař Bohumil Bek z Kutné Hory. Poutní areál je zároveň součástí památkově chráněného historického prostředí Marianky; jeho význam spočívá v propojení pramene, kaplí, sochařské výzdoby, cest a lesnatého údolí Malých Karpat.",
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
         "https://www.marianka.sk/zivot-v-obci/turista/pamiatky-v-obci/o-obci/",
         "https://slovakia.travel/en/church-of-nativity-of-the-virgin-mary-marianka",
-        "https://www.pamiatky.sk/fileadmin/documents/news/PZ_ZASADY/Marianka/0101-Mar-text.pdf"
+        "https://www.pamiatky.sk/fileadmin/documents/news/PZ_ZASADY/Marianka/0101-Mar-text.pdf",
+        "https://www.marianka.sk/files/phsr_marianka.pdf"
       ],
       "location": {
-        "name": "Kaplnka Zázračnej studne",
+        "name": "Mariánské údolí – Kaplnka Zázračnej studne a poutní krajina",
         "lat": 48.2475953,
         "lon": 17.068874,
         "type": "chapel",
-        "accuracy": "exact",
+        "accuracy": "area_representative",
         "source": "https://poi.oma.sk/n6516104133"
       },
       "map_category": "religious_site"
@@ -118,6 +119,27 @@
         "source": "https://www.geologickaspolocnost.sk/files/KUG-SGS-stretnutie17092025.pdf"
       },
       "map_category": "technical_heritage"
+    },
+    {
+      "id": "fact_006",
+      "title": "Kaple svaté Anny: raně barokní památka z roku 1691",
+      "text": "Jižně od baziliky stojí samostatná raně barokní kaple svaté Anny, postavená roku 1691. Centrální polygonální stavba má kupoli, barokní štukovou výzdobu a nástěnné malby ze začátku 18. století. Oltář vznikl roku 1718 a nad vstupem se dochoval chronostychon – latinský verš, jehož zvýrazněné římské číslice dávají součet 1691 a potvrzují rok výstavby. Nad nápisem je malba svaté Anny Samotřetí. Kaple je zapsána v Ústředním seznamu památkového fondu Slovenské republiky a dodnes se u ní koná každoroční pouť ke svaté Anně.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "religious_site",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/marianka-kaplnka-sv-anny",
+        "https://bazilikamarianka.sk/kaplnka-sv-anny/"
+      ],
+      "location": {
+        "name": "Kaplnka sv. Anny, Marianka",
+        "address": null,
+        "lat": 48.247898,
+        "lon": 17.065245,
+        "type": "chapel",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/marianka-kaplnka-sv-anny"
+      }
     }
   ],
   "photo": null,
@@ -215,6 +237,21 @@
       "title": "Bratislavský kraj – turistický sprievodca, Pútnický areál Marianka",
       "url": "https://www.gob.sk/Static/Blog_att/2092/860344de225fc208dcddde06e4db84e1.pdf",
       "type": "regional"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Marianka: Kaplnka sv. Anny",
+      "url": "https://www.pamiatkynaslovensku.sk/marianka-kaplnka-sv-anny",
+      "type": "specialist"
+    },
+    {
+      "title": "Farnosť Marianka – Kaplnka sv. Anny",
+      "url": "https://bazilikamarianka.sk/kaplnka-sv-anny/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Marianka – Program hospodárskeho a sociálneho rozvoja, pamiatky",
+      "url": "https://www.marianka.sk/files/phsr_marianka.pdf",
+      "type": "official"
     }
   ],
   "translations": {
@@ -234,7 +271,7 @@
         {
           "id": "fact_003",
           "title": "Mariánské údolí, kaple Svaté studny a poutní krajina",
-          "text": "Východně od centra Marianky se rozkládá Mariánské údolí, soustředěný celek sakrálních památek spojených s poutní tradicí. K jeho výrazným místům patří Kaplnka Zázračnej studne, postavená roku 1696 nad pramenem, který je podle místní náboženské tradice spojován s uzdraveními. Tato tradice patří k dějinám poutního místa, nelze ji však zaměňovat za vědecky potvrzené léčivé účinky vody. Údolí doplňuje soustava mariánských kaplí ze 17. a 18. století, pozdější Lurdská jeskyně a křížová cesta. Poutní areál je zároveň součástí památkově chráněného historického prostředí Marianky; jeho význam nespočívá v jediné stavbě, ale v propojení pramene, kaplí, cest a lesnatého údolí Malých Karpat."
+          "text": "Východně od centra Marianky se rozkládá Mariánské údolí, soustředěný celek sakrálních památek spojených s poutní tradicí. K jeho výrazným místům patří Kaplnka Zázračnej studne, postavená roku 1696 nad pramenem, který je podle místní náboženské tradice spojován s uzdraveními. Tato tradice patří k dějinám poutního místa, nelze ji však zaměňovat za vědecky potvrzené léčivé účinky vody. Údolí doplňuje šest mariánských kaplí ze 17. a 18. století, Lurdská jeskyně a jedinečně komponovaná křížová cesta na zalesněném svahu. Tvoří ji čtrnáct zastavení, z nichž třináct má podobu kapliček; v celém souboru je rozmístěno padesát soch v životní velikosti, které vytvořil sochař Bohumil Bek z Kutné Hory. Poutní areál je zároveň součástí památkově chráněného historického prostředí Marianky; jeho význam spočívá v propojení pramene, kaplí, sochařské výzdoby, cest a lesnatého údolí Malých Karpat."
         },
         {
           "id": "fact_004",
@@ -245,6 +282,11 @@
           "id": "fact_005",
           "title": "Bridlicová štola – svědectví místního hornictví",
           "text": "Marianka není významná pouze poutní tradicí: v jejím Mariánském údolí se po staletí těžila také břidlice. Bridlicová štola byla znovuobjevena v roce 2005 při čištění staré sklepní prostory za třetí barokní kaplí. Následné odčerpání vody a průzkum odhalily hlavní chodbu dlouhou přibližně 21 metrů a tři komory. Odborná geologická studie uvádí, že stáří díla není přesně určeno; podle stavebních souvislostí se jeho vznik klade před výstavbu kaplí ve 20. letech 18. století. Břidlice z Marianky se používala mimo jiné na střešní krytiny a školní psací tabulky. Vstupní část dnes připomíná hornickou minulost malou expozicí, zatímco podzemní prostory zůstávají zatopené vodou."
+        },
+        {
+          "id": "fact_006",
+          "title": "Kaple svaté Anny: raně barokní památka z roku 1691",
+          "text": "Jižně od baziliky stojí samostatná raně barokní kaple svaté Anny, postavená roku 1691. Centrální polygonální stavba má kupoli, barokní štukovou výzdobu a nástěnné malby ze začátku 18. století. Oltář vznikl roku 1718 a nad vstupem se dochoval chronostychon – latinský verš, jehož zvýrazněné římské číslice dávají součet 1691 a potvrzují rok výstavby. Nad nápisem je malba svaté Anny Samotřetí. Kaple je zapsána v Ústředním seznamu památkového fondu Slovenské republiky a dodnes se u ní koná každoroční pouť ke svaté Anně."
         }
       ]
     },
@@ -264,7 +306,7 @@
         {
           "id": "fact_003",
           "title": "Mariental, Kapelle des Heiligen Brunnens und Wallfahrtslandschaft",
-          "text": "Östlich des Ortszentrums von Marianka liegt das Mariental, ein dichtes Ensemble sakraler Denkmäler, die mit der Wallfahrtstradition verbunden sind. Zu den markanten Orten gehört die Kapelle des Wunderbrunnens, die 1696 über einer Quelle errichtet wurde, der die örtliche religiöse Überlieferung Heilungen zuschreibt. Diese Überlieferung gehört zur Geschichte des Wallfahrtsortes, ist jedoch nicht mit wissenschaftlich nachgewiesenen Heilwirkungen des Wassers gleichzusetzen. Das Tal wird durch eine Reihe Marienkapellen aus dem 17. und 18. Jahrhundert, die spätere Lourdesgrotte und einen Kreuzweg ergänzt. Die Wallfahrtsanlage gehört zugleich zum denkmalgeschützten historischen Umfeld von Marianka. Ihre Bedeutung liegt im Zusammenspiel von Quelle, Kapellen, Wegen und dem bewaldeten Tal der Kleinen Karpaten."
+          "text": "Östlich des Zentrums von Marianka erstreckt sich das Mariental, ein zusammenhängendes Ensemble sakraler Denkmäler, die mit der Wallfahrtstradition verbunden sind. Zu seinen markanten Orten gehört die Kapelle des Wunderbrunnens, die 1696 über einer Quelle errichtet wurde, die der örtlichen religiösen Überlieferung zufolge mit Heilungen verbunden ist. Diese Überlieferung gehört zur Geschichte des Wallfahrtsortes, darf jedoch nicht mit wissenschaftlich bestätigten Heilwirkungen des Wassers verwechselt werden. Das Tal wird durch sechs Marienkapellen aus dem 17. und 18. Jahrhundert, die Lourdesgrotte und einen einzigartig gestalteten Kreuzweg am bewaldeten Hang ergänzt. Er besteht aus vierzehn Stationen, von denen dreizehn als kleine Kapellen ausgeführt sind; im gesamten Ensemble befinden sich fünfzig lebensgroße Statuen des Bildhauers Bohumil Bek aus Kutná Hora. Die Wallfahrtsanlage gehört zum denkmalgeschützten historischen Umfeld von Marianka; ihre Bedeutung liegt im Zusammenspiel von Quelle, Kapellen, Skulpturen, Wegen und dem bewaldeten Tal der Kleinen Karpaten."
         },
         {
           "id": "fact_004",
@@ -275,6 +317,11 @@
           "id": "fact_005",
           "title": "Der Schieferstollen – Zeugnis des örtlichen Bergbaus",
           "text": "Marianka ist nicht nur für seine Wallfahrtstradition bekannt: Im Mariental wurde über Jahrhunderte auch Schiefer abgebaut. Der Schieferstollen wurde 2005 bei der Reinigung eines alten Kellerraums hinter der dritten Barockkapelle wiederentdeckt. Nach dem Abpumpen des Wassers legten Untersuchungen einen etwa 21 Meter langen Hauptgang und drei Kammern frei. Eine geologische Fachstudie hält fest, dass das Alter des Bergwerks nicht genau bestimmt ist; aufgrund baulicher Zusammenhänge wird seine Entstehung vor den Kapellenbauten in den 1720er-Jahren vermutet. Der Marianka-Schiefer wurde unter anderem für Dachdeckungen und Schultafeln verwendet. Der Eingangsbereich erinnert heute mit einer kleinen Ausstellung an die Bergbaugeschichte, während die unterirdischen Räume weiterhin unter Wasser stehen."
+        },
+        {
+          "id": "fact_006",
+          "title": "Annakapelle: frühbarockes Denkmal von 1691",
+          "text": "Südlich der Basilika steht die eigenständige frühbarocke Annakapelle, die 1691 errichtet wurde. Der zentrale polygonale Bau besitzt eine Kuppel, barocke Stuckverzierungen und Wandmalereien aus dem frühen 18. Jahrhundert. Der Altar stammt aus dem Jahr 1718; über dem Eingang ist ein Chronostichon erhalten – ein lateinischer Vers, dessen hervorgehobene römische Ziffern die Summe 1691 ergeben und damit das Baujahr bestätigen. Über der Inschrift befindet sich ein Gemälde der heiligen Anna Selbdritt. Die Kapelle ist im Zentralen Denkmalregister der Slowakischen Republik eingetragen; bis heute findet dort jährlich eine Wallfahrt zu Ehren der heiligen Anna statt."
         }
       ]
     },
@@ -294,7 +341,7 @@
         {
           "id": "fact_003",
           "title": "The Marian Valley, the Chapel of the Holy Well and its pilgrimage landscape",
-          "text": "East of Marianka’s centre lies the Marian Valley, a compact ensemble of religious monuments associated with the pilgrimage tradition. One of its notable sites is the Chapel of the Miraculous Well, built in 1696 above a spring that local religious tradition associates with healings. This belief is part of the site’s history, but should not be confused with scientifically established medicinal effects of the water. The valley also contains a series of Marian chapels from the 17th and 18th centuries, a later Lourdes Grotto and a Stations of the Cross route. The pilgrimage complex forms part of Marianka’s protected historic setting. Its significance comes from the relationship between the spring, chapels, paths and the wooded valley of the Little Carpathians."
+          "text": "East of the centre of Marianka lies the Marian Valley, an ensemble of religious monuments connected with the pilgrimage tradition. One of its notable sites is the Chapel of the Holy Well, built in 1696 above a spring associated with healings in local religious tradition. This tradition is part of the history of the pilgrimage site, but should not be confused with scientifically confirmed medicinal effects of the water. The valley also contains six Marian chapels from the 17th and 18th centuries, the Lourdes Grotto and a uniquely composed Stations of the Cross on the wooded hillside. It consists of fourteen stations, thirteen of them in the form of small chapels; the entire ensemble contains fifty life-size statues created by sculptor Bohumil Bek of Kutná Hora. The pilgrimage complex forms part of Marianka's protected historic environment; its significance lies in the combination of the spring, chapels, sculpture, paths and the wooded valley of the Little Carpathians."
         },
         {
           "id": "fact_004",
@@ -305,6 +352,11 @@
           "id": "fact_005",
           "title": "The slate adit – a trace of Marianka’s mining past",
           "text": "Marianka is known not only for pilgrimage but also for centuries of slate extraction in the Marian Valley. The slate adit was rediscovered in 2005 while an old cellar behind the third Baroque chapel was being cleared. After water was pumped out, surveys revealed a main passage about 21 metres long and three chambers. A specialist geological study notes that the mine’s exact age has not been established; its construction is thought to predate the chapels built in the 1720s, based on the surrounding masonry. Slate from Marianka was used, among other things, for roofing and school writing tablets. A small exhibition in the entrance area now recalls the local mining history, while the underground spaces remain flooded."
+        },
+        {
+          "id": "fact_006",
+          "title": "Chapel of St Anne: an Early Baroque monument from 1691",
+          "text": "South of the basilica stands the separate Early Baroque Chapel of St Anne, built in 1691. The central polygonal building has a dome, Baroque stucco decoration and early 18th-century wall paintings. Its altar dates from 1718. Above the entrance is a surviving chronostichon, a Latin verse whose highlighted Roman numerals add up to 1691 and confirm the year of construction. Above the inscription is a painting of St Anne with the Virgin Mary and Christ Child. The chapel is listed in Slovakia's Central Register of Monuments and continues to host an annual pilgrimage in honour of St Anne."
         }
       ]
     },
@@ -324,7 +376,7 @@
         {
           "id": "fact_003",
           "title": "El Valle Mariano, la capilla del Pozo Santo y el paisaje de peregrinación",
-          "text": "Al este del centro de Marianka se encuentra el Valle Mariano, un conjunto compacto de monumentos religiosos vinculados a la tradición de peregrinación. Entre sus lugares destacados está la Capilla del Pozo Milagroso, construida en 1696 sobre un manantial al que la tradición religiosa local atribuye curaciones. Esta creencia forma parte de la historia del santuario, pero no debe confundirse con efectos medicinales del agua demostrados científicamente. El valle también reúne varias capillas marianas de los siglos XVII y XVIII, una gruta de Lourdes posterior y un vía crucis. El conjunto forma parte del entorno histórico protegido de Marianka. Su valor reside en la relación entre el manantial, las capillas, los caminos y el valle boscoso de los Pequeños Cárpatos."
+          "text": "Al este del centro de Marianka se extiende el Valle Mariano, un conjunto de monumentos religiosos vinculados a la tradición de peregrinación. Entre sus lugares destacados se encuentra la Capilla del Pozo Milagroso, construida en 1696 sobre un manantial asociado a curaciones según la tradición religiosa local. Esta tradición forma parte de la historia del lugar de peregrinación, pero no debe confundirse con efectos medicinales del agua científicamente demostrados. El valle también incluye seis capillas marianas de los siglos XVII y XVIII, la gruta de Lourdes y un vía crucis de composición singular en la ladera boscosa. Consta de catorce estaciones, trece de ellas en forma de pequeñas capillas; el conjunto reúne cincuenta esculturas de tamaño natural realizadas por el escultor Bohumil Bek, de Kutná Hora. El recinto de peregrinación forma parte del entorno histórico protegido de Marianka; su importancia reside en la combinación del manantial, las capillas, la escultura, los caminos y el valle boscoso de los Pequeños Cárpatos."
         },
         {
           "id": "fact_004",
@@ -335,6 +387,11 @@
           "id": "fact_005",
           "title": "La galería de pizarra, testimonio del pasado minero local",
           "text": "Marianka no solo destaca por sus peregrinaciones: en el Valle Mariano también se extrajo pizarra durante siglos. La galería minera fue redescubierta en 2005 durante la limpieza de una antigua bodega situada detrás de la tercera capilla barroca. Tras bombear el agua, los estudios revelaron una galería principal de unos 21 metros y tres cámaras. Un estudio geológico especializado señala que la antigüedad exacta de la mina no está determinada; por las relaciones constructivas se considera que es anterior a las capillas levantadas en la década de 1720. La pizarra de Marianka se utilizó, entre otros fines, para cubiertas y pizarras escolares. Una pequeña exposición en la entrada recuerda hoy la historia minera, mientras que los espacios subterráneos siguen inundados."
+        },
+        {
+          "id": "fact_006",
+          "title": "Capilla de Santa Ana: monumento barroco temprano de 1691",
+          "text": "Al sur de la basílica se encuentra la capilla independiente de Santa Ana, construida en 1691 en estilo barroco temprano. El edificio central poligonal tiene una cúpula, decoración de estuco barroca y pinturas murales de comienzos del siglo XVIII. El altar data de 1718. Sobre la entrada se conserva un cronostiquio, un verso latino cuyas cifras romanas destacadas suman 1691 y confirman el año de construcción. Encima de la inscripción hay una pintura de Santa Ana Triple. La capilla figura en el Registro Central de Monumentos de Eslovaquia y todavía acoge una peregrinación anual en honor de Santa Ana."
         }
       ]
     },
@@ -354,7 +411,7 @@
         {
           "id": "fact_003",
           "title": "La vallée mariale, la chapelle du Puits sacré et le paysage de pèlerinage",
-          "text": "À l’est du centre de Marianka s’étend la vallée mariale, un ensemble resserré de monuments religieux liés à la tradition du pèlerinage. Parmi ses lieux remarquables figure la chapelle du Puits miraculeux, construite en 1696 au-dessus d’une source à laquelle la tradition religieuse locale attribue des guérisons. Cette croyance fait partie de l’histoire du sanctuaire, mais ne doit pas être confondue avec des effets médicinaux de l’eau scientifiquement établis. La vallée comprend également plusieurs chapelles mariales des XVIIe et XVIIIe siècles, une grotte de Lourdes plus récente et un chemin de croix. L’ensemble appartient au cadre historique protégé de Marianka. Son intérêt tient à l’association de la source, des chapelles, des chemins et de la vallée boisée des Petites Carpates."
+          "text": "À l'est du centre de Marianka s'étend la vallée mariale, un ensemble de monuments religieux liés à la tradition de pèlerinage. Parmi ses lieux remarquables figure la chapelle du Puits miraculeux, construite en 1696 au-dessus d'une source associée à des guérisons selon la tradition religieuse locale. Cette tradition appartient à l'histoire du lieu de pèlerinage, mais ne doit pas être confondue avec des effets médicinaux de l'eau scientifiquement démontrés. La vallée comprend également six chapelles mariales des XVIIe et XVIIIe siècles, la grotte de Lourdes et un chemin de croix à la composition unique sur le versant boisé. Il compte quatorze stations, dont treize prennent la forme de petites chapelles ; l'ensemble réunit cinquante statues grandeur nature réalisées par le sculpteur Bohumil Bek, de Kutná Hora. Le site de pèlerinage fait partie du cadre historique protégé de Marianka ; son importance réside dans l'association de la source, des chapelles, des sculptures, des chemins et de la vallée boisée des Petites Carpates."
         },
         {
           "id": "fact_004",
@@ -365,6 +422,11 @@
           "id": "fact_005",
           "title": "La galerie de schiste, témoin du passé minier local",
           "text": "Marianka est connue non seulement pour ses pèlerinages : le schiste a également été extrait pendant des siècles dans la vallée mariale. La galerie minière fut redécouverte en 2005 lors du nettoyage d’une ancienne cave située derrière la troisième chapelle baroque. Après le pompage de l’eau, les recherches révélèrent une galerie principale d’environ 21 mètres et trois chambres. Une étude géologique spécialisée précise que l’âge exact de l’ouvrage n’est pas établi ; les relations avec les constructions voisines suggèrent qu’il est antérieur aux chapelles édifiées dans les années 1720. Le schiste de Marianka servait notamment à fabriquer des couvertures de toiture et des ardoises d’écolier. Une petite exposition dans la zone d’entrée rappelle aujourd’hui cette histoire minière, tandis que les espaces souterrains restent inondés."
+        },
+        {
+          "id": "fact_006",
+          "title": "Chapelle Sainte-Anne : monument du premier baroque datant de 1691",
+          "text": "Au sud de la basilique se trouve la chapelle Sainte-Anne, édifice indépendant de style premier baroque construit en 1691. Le bâtiment central polygonal est doté d'une coupole, d'un décor en stuc baroque et de peintures murales du début du XVIIIe siècle. Son autel date de 1718. Au-dessus de l'entrée est conservé un chronostique, vers latin dont les chiffres romains mis en évidence totalisent 1691 et confirment l'année de construction. Au-dessus de l'inscription se trouve une peinture de sainte Anne trinitaire. La chapelle figure au Registre central des monuments de Slovaquie et accueille toujours un pèlerinage annuel en l'honneur de sainte Anne."
         }
       ]
     },
@@ -384,7 +446,7 @@
         {
           "id": "fact_003",
           "title": "La Valle Mariana, la cappella del Pozzo Santo e il paesaggio di pellegrinaggio",
-          "text": "A est del centro di Marianka si trova la Valle Mariana, un insieme concentrato di monumenti religiosi legati alla tradizione del pellegrinaggio. Tra i luoghi più significativi vi è la Cappella del Pozzo Miracoloso, costruita nel 1696 sopra una sorgente alla quale la tradizione religiosa locale attribuisce guarigioni. Questa credenza fa parte della storia del santuario, ma non va confusa con effetti terapeutici dell’acqua scientificamente dimostrati. La valle comprende anche una serie di cappelle mariane del XVII e XVIII secolo, una successiva grotta di Lourdes e una Via Crucis. Il complesso fa parte dell’ambiente storico tutelato di Marianka. Il suo valore nasce dal rapporto tra la sorgente, le cappelle, i sentieri e la valle boscosa dei Piccoli Carpazi."
+          "text": "A est del centro di Marianka si estende la Valle Mariana, un complesso di monumenti religiosi legati alla tradizione del pellegrinaggio. Tra i luoghi più significativi vi è la Cappella del Pozzo Miracoloso, costruita nel 1696 sopra una sorgente associata a guarigioni secondo la tradizione religiosa locale. Questa tradizione appartiene alla storia del luogo di pellegrinaggio, ma non va confusa con effetti medicinali dell'acqua scientificamente dimostrati. La valle comprende inoltre sei cappelle mariane del XVII e XVIII secolo, la grotta di Lourdes e una Via Crucis dalla composizione unica sul pendio boscoso. È composta da quattordici stazioni, tredici delle quali hanno la forma di piccole cappelle; l'intero complesso comprende cinquanta statue a grandezza naturale realizzate dallo scultore Bohumil Bek di Kutná Hora. Il complesso di pellegrinaggio fa parte dell'ambiente storico protetto di Marianka; il suo valore risiede nell'unione di sorgente, cappelle, sculture, sentieri e valle boscosa dei Piccoli Carpazi."
         },
         {
           "id": "fact_004",
@@ -395,6 +457,11 @@
           "id": "fact_005",
           "title": "La galleria di ardesia, testimonianza del passato minerario locale",
           "text": "Marianka è nota non soltanto per i pellegrinaggi: nella Valle Mariana si estraeva ardesia da secoli. La galleria mineraria fu riscoperta nel 2005 durante la pulizia di una vecchia cantina situata dietro la terza cappella barocca. Dopo il pompaggio dell’acqua, le indagini individuarono un corridoio principale lungo circa 21 metri e tre camere. Uno studio geologico specialistico precisa che l’età esatta dell’opera non è stata determinata; in base ai rapporti costruttivi si ritiene che preceda le cappelle realizzate negli anni Venti del Settecento. L’ardesia di Marianka veniva usata, tra l’altro, per coperture e lavagnette scolastiche. Una piccola esposizione all’ingresso ricorda oggi la storia mineraria locale, mentre gli spazi sotterranei restano allagati."
+        },
+        {
+          "id": "fact_006",
+          "title": "Cappella di Sant'Anna: monumento del primo barocco del 1691",
+          "text": "A sud della basilica si trova la cappella autonoma di Sant'Anna, costruita nel 1691 in stile primo barocco. L'edificio centrale poligonale presenta una cupola, decorazioni in stucco barocche e dipinti murali dell'inizio del XVIII secolo. L'altare risale al 1718. Sopra l'ingresso si conserva un cronostico, un verso latino le cui cifre romane evidenziate sommano 1691 e confermano l'anno di costruzione. Sopra l'iscrizione si trova un dipinto di Sant'Anna Metterza. La cappella è iscritta nel Registro centrale dei monumenti della Slovacchia e ospita ancora ogni anno un pellegrinaggio in onore di Sant'Anna."
         }
       ]
     },
@@ -414,7 +481,7 @@
         {
           "id": "fact_003",
           "title": "Het Mariadal, de kapel van de Heilige Bron en het bedevaartlandschap",
-          "text": "Ten oosten van het centrum van Marianka ligt het Mariadal, een compact geheel van religieuze monumenten die met de bedevaarttraditie verbonden zijn. Een markante plek is de Kapel van de Wonderbron, die in 1696 boven een bron werd gebouwd waaraan de plaatselijke religieuze traditie genezingen toeschrijft. Dit geloofsverhaal hoort bij de geschiedenis van het bedevaartsoord, maar mag niet worden verward met wetenschappelijk aangetoonde geneeskrachtige effecten van het water. In het dal staan ook verschillende Mariakapellen uit de 17e en 18e eeuw, een latere Lourdesgrot en een kruisweg. Het bedevaartcomplex maakt deel uit van de beschermde historische omgeving van Marianka. De betekenis ligt in de samenhang tussen de bron, kapellen, paden en het beboste dal van de Kleine Karpaten."
+          "text": "Ten oosten van het centrum van Marianka ligt het Mariale Dal, een samenhangend geheel van religieuze monumenten die met de bedevaartstraditie verbonden zijn. Een van de opvallende plekken is de Kapel van de Heilige Bron, gebouwd in 1696 boven een bron die volgens de plaatselijke religieuze traditie met genezingen wordt geassocieerd. Deze overlevering behoort tot de geschiedenis van de bedevaartplaats, maar mag niet worden verward met wetenschappelijk aangetoonde geneeskrachtige effecten van het water. Het dal omvat ook zes Mariakapellen uit de 17e en 18e eeuw, de Lourdesgrot en een bijzonder vormgegeven kruisweg op de beboste helling. Deze bestaat uit veertien staties, waarvan er dertien de vorm hebben van kleine kapellen; het geheel bevat vijftig levensgrote beelden van beeldhouwer Bohumil Bek uit Kutná Hora. Het bedevaartcomplex maakt deel uit van de beschermde historische omgeving van Marianka; de betekenis ligt in de combinatie van bron, kapellen, beeldhouwwerk, paden en het beboste dal van de Kleine Karpaten."
         },
         {
           "id": "fact_004",
@@ -425,6 +492,11 @@
           "id": "fact_005",
           "title": "De leisteengalerij, een overblijfsel van de plaatselijke mijnbouw",
           "text": "Marianka is niet alleen bekend om zijn bedevaartstraditie: in het Mariadal werd eeuwenlang ook leisteen gewonnen. De leisteengalerij werd in 2005 herontdekt tijdens het schoonmaken van een oude kelder achter de derde barokke kapel. Nadat het water was weggepompt, brachten onderzoeken een hoofdgang van ongeveer 21 meter en drie kamers aan het licht. Een geologische vakstudie vermeldt dat de exacte ouderdom van de mijn niet is vastgesteld; op grond van de bouwkundige samenhang wordt aangenomen dat zij ouder is dan de kapellen die in de jaren 1720 werden gebouwd. Leisteen uit Marianka werd onder meer gebruikt voor dakbedekking en schoolschrijfplankjes. Een kleine tentoonstelling bij de ingang herinnert nu aan het mijnverleden, terwijl de ondergrondse ruimten onder water blijven staan."
+        },
+        {
+          "id": "fact_006",
+          "title": "Sint-Ann kapel: vroegbarok monument uit 1691",
+          "text": "Ten zuiden van de basiliek staat de zelfstandige vroegbarokke Sint-Ann kapel, gebouwd in 1691. Het centrale veelhoekige gebouw heeft een koepel, barok stucwerk en muurschilderingen uit het begin van de 18e eeuw. Het altaar dateert uit 1718. Boven de ingang is een chronostichon bewaard gebleven: een Latijns vers waarvan de benadrukte Romeinse cijfers samen 1691 vormen en zo het bouwjaar bevestigen. Boven de inscriptie staat een schildering van Sint-Anna-te-Drieën. De kapel is opgenomen in het centrale monumentenregister van Slowakije en er vindt nog jaarlijks een bedevaart ter ere van Sint-Anna plaats."
         }
       ]
     }
