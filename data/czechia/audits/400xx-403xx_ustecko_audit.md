@@ -459,3 +459,25 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40327 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40331.
+
+
+## 29. Detailní kontrola překladů — 40331
+
+**Stav:** dokončeno pro celé PSČ 40331; všech 5 faktů zkontrolováno proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala církevní terminologii a varhanní rekvizice, přesné typy lidové architektury, archeologické vrstvy Neštěmic, průmyslovou historii cukrovaru a Solvayovy továrny i zdravotnické využití ryjického sanatoria.
+
+### Provedené opravy
+
+- **fact_001 / DE:** „barocke Pfarrei“ označovalo farnost, nikoli budovu; opraveno na „barockes Pfarrhaus“.
+- **fact_003 / EN:** „local district clerk“ nepřesně označovalo Franze Böhma jako úředníka okresu; opraveno na „estate clerk“, tedy správce/písaře panství.
+- **fact_003 / FR:** „urnes“ zbytečně zužovalo české „keramické nádoby“ na pohřební urny; opraveno na obecnější „récipients en céramique“.
+
+### Read-back a validace
+
+- Opraveno 3 překladová pole (DE text fact_001, EN a FR text fact_003); cílený read-back potvrdil nové znění.
+- 5/5 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40331 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40332.
