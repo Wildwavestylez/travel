@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302, 40313 a 40317 doplněno šest nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech šest nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 11 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317), u 40302, 40313 a 40317 zůstává poznámka k neověřenému vstupnímu bodu výdejního místa; pokračovat 40321; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302, 40313, 40317 a 40321 doplněno sedm nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech sedm nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 12 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317, 40321), u 40302, 40313, 40317 a 40321 zůstává poznámka k neověřenému vstupnímu bodu pošty/výdejního místa; pokračovat 40322; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -132,7 +132,7 @@ Ověřena aktuální `sequence.json` z main:
 
 ## 11. Auditní stav k checkpointu
 
-**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 118 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
+**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 119 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
 
 ## 12. Dokončení všech původních null poloh podle geografické hierarchie
 
@@ -367,7 +367,7 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
 - PSČ 40313 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
-**Další PSČ:** 40321.
+**Další PSČ:** 40322.
 
 
 ## 24. Detailní kontrola překladů — 40317
@@ -655,7 +655,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - 0 chybějících nebo prázdných cizojazyčných title/text položek.
 - 0 nesouladů ID mezi českými fakty a jejich překlady.
 - 0 českých master textů kratších než 350 znaků podle pravidla E2.
-- 1 záměrná null poloha (Rytina soutěska, fact_006).
+- 2 záměrné null polohy: Rytina soutěska (40302 fact_006) a pobyt Karla Maye v hostinci Srdíčko (40321 fact_005); u druhé lokality není spolehlivě potvrzen přesný bod budovy.
 - 0 chybných statusů/verzí; všechny záznamy zůstávají ve stavu validated, data_version=1.
 
 **Závěr:** detailní sémantická a stylistická kontrola překladů E2 je dokončena pro všech 24 PSČ a 112 původních faktů; šest nově doplněných faktů v 40001, 40302, 40313 a 40317 má všech 7 jazykových verzí a cílený read-back. To není finální PASS celého auditu: nadále zbývá věcná kontrola opory zdrojů u jednotlivých tvrzení, kontrola oficiálních poštovních/správních údajů a závěrečná kontrola duplicit a tematického pokrytí. Publikace, záloha ani změna statusu nebyly provedeny.
@@ -849,7 +849,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 
 **Výsledek PSČ 40301:** zdrojová kontrola uzavřena PASS bez věcných oprav. Záznam zůstává validated / data_version=1.
 
-**Další PSČ pro věcnou kontrolu zdrojů:** 40321.
+**Další PSČ pro věcnou kontrolu zdrojů:** 40322.
 
 
 ## 46. Dodatečný tematický průzkum a doplnění — 40001 (2026-11-29)
@@ -941,3 +941,29 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - Read-back: 40317 má nyní 6 faktů a 6 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků.
 - Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
 - **Nový součet rozsahu:** 24 PSČ / 118 faktů. Pokračovat věcnou kontrolou zdrojů u 40321.
+
+
+## 50. Věcná kontrola zdrojů a tematické doplnění — 40321 (2026-11-29)
+
+**Stav:** faktový audit 40321 — PASS WITH NOTE. Původní čtyři faktové řady byly ověřeny; po oddělení příběhu Karla Maye od přírodního popisu Průčelské rokle a doplnění osobnostního faktu obsahuje záznam pět faktů.
+
+### Ověření a opravy existujících faktů
+1. **fact_001 — kaple sv. Anny a Brná:** ponechána místní sakrální památka a její historický kontext; bez zásadní věcné změny.
+2. **fact_002 — Průčelská rokle:** oddělen přírodní popis rokle od příběhu Karla Maye, který je nyní samostatným fact_005. Zachován rozdíl mezi výškami vodopádu uváděnými různými zdroji (městský popis přibližně 15 m, popis naučné stezky přibližně 6 m); Výří vodopád je uváděn s celkovou výškou přibližně 48 m. Tím se předešlo falešné jistotě u rozdílných měření a duplicitě osobnostního příběhu.
+3. **fact_003 — přírodní rezervace Sluneční stráň:** ochranný status a botanické údaje zůstávají opřeny o AOPK a odborné botanické zdroje.
+4. **fact_004 — Vysoký Ostrý:** výškový a geografický popis ponechán; bez zjištěné zásadní věcné chyby.
+
+### Nový osobnostní fakt
+5. **fact_005 — Karel May v Brné a hostinec Srdíčko:** nový fakt priority B, category people, map_category personality. Městský obvod Střekov v publikaci o historické architektuře potvrzuje hostinec Herzig čp. 28, jeho založení roku 1728, přestavbu Ernstem Herzigem po roce 1883 a pobyt Karla Maye roku 1897. Goethe-Institut a Český rozhlas potvrzují přibližně pětitýdenní pobyt a práci na románu *Vánoce* (*Weihnacht*). Spojení krajiny Průčelské rokle s inspirací pro Vinnetoua je výslovně označeno pouze za hypotézu, nikoli doložený přímý fakt. Všech 7 jazykových verzí ověřeno read-backem.
+   - Městský obvod Střekov: https://www.strekov.cz/files/cz/kresby-historicke-architektury-strekov_2019.pdf
+   - Goethe-Institut: https://www.goethe.de/ins/cz/cs/m/kul/the/thr/mkm/21380842.html
+   - Český rozhlas Sever: https://sever.rozhlas.cz/nej-usteckeho-kraje-nejromantictejsi-restaurace-karel-may-a-inspirace-pro-7713060
+   - Město Ústí nad Labem – Umělecká stezka: https://www.usti.cz/images/turistum/tiskoviny/2014_TNK_Umelecka.pdf
+
+### Kontrola polohy a správních údajů
+- Adresa historického hostince je doložena jako Srdíčko čp. 28, ulice K Srdíčku, Brná. Poloha nového fact_005 je záměrně null: dostupné zdroje potvrzují adresu a budovu, ale neumožnily bezpečně ověřit přesný reprezentativní souřadnicový bod. Nebyla použita souřadnice sousedního domu.
+- Průčelská rokle zůstává v 40321; spojení s Karlem Mayem je odděleno a formulováno opatrně.
+- Správní údaje zůstaly: city Ústí nad Labem, district Brná, county Ústí nad Labem, state Ústecký kraj. `access_point_verified` zůstává false; pošta v Brné byla uzavřena a nebyla nahrazena neověřeným místem.
+- Read-back: 40321 má nyní 5 faktů a 5 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků. Nový fact_005 je přítomen ve všech sedmi jazycích.
+- Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
+- **Nový součet rozsahu:** 24 PSČ / 119 faktů. Pokračovat věcnou kontrolou zdrojů u 40322.
