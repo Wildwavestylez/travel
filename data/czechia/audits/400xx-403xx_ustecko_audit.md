@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001 a 40302 doplněny čtyři nové fakty a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, nové fakty mají všech 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 9 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302), u 40302 zůstává poznámka k neověřenému výdejnímu místu; pokračovat 40313; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302 a 40313 doplněno pět nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech pět nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 10 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313), u 40302 a 40313 zůstává poznámka k neověřenému výdejnímu místu; pokračovat 40317; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -132,7 +132,7 @@ Ověřena aktuální `sequence.json` z main:
 
 ## 11. Auditní stav k checkpointu
 
-**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 116 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
+**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 117 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
 
 ## 12. Dokončení všech původních null poloh podle geografické hierarchie
 
@@ -352,7 +352,7 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 
 ## 23. Detailní kontrola překladů — 40313
 
-**Stav:** dokončeno pro celé PSČ 40313; všech 3 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Ověřeny historické vrstvy kostela Nejsvětější Trojice a starší věže, majetková posloupnost řehlovického statku a tvrze, Bedřich z Bílé a poprava roku 1621, dále přenosná zvonička vidlák a její původ v Hliňanech.
+**Stav:** dokončeno pro celé PSČ 40313; původní 3 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL a po tematickém doplnění je v záznamu 4. Nový fact_004 o historikovi a teologovi Janu Tomáši Vojtěchu Berghauerovi má úplné a významově sladěné verze ve všech 7 jazycích. Věcná kontrola zpřesnila rozpor v dataci barokní přestavby kostela (1717 v architektonických přehledech, 1741 v záznamu NPÚ) a opravila posloupnost majitelů statku: Dětřich z Bílé roku 1527, Fridrich/Bedřich z Bílé po dělení roku 1587.
 
 ### Provedená oprava
 
@@ -849,7 +849,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 
 **Výsledek PSČ 40301:** zdrojová kontrola uzavřena PASS bez věcných oprav. Záznam zůstává validated / data_version=1.
 
-**Další PSČ pro věcnou kontrolu zdrojů:** 40313.
+**Další PSČ pro věcnou kontrolu zdrojů:** 40317.
 
 
 ## 46. Dodatečný tematický průzkum a doplnění — 40001 (2026-11-29)
@@ -893,4 +893,24 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - Správní údaje zůstaly: city Ústí nad Labem, district Sebuzín, county Ústí nad Labem, state Ústecký kraj. Pole `access_point_verified` zůstává false: dohledaný záznam uvádí VM Sebuzín 279 (výdejní místo), nikoli jednoznačně ověřenou klasickou poštu. Bez oficiálního potvrzení nebyla provedena změna těchto polí.
 - Read-back: 40302 má nyní 6 faktů a 6 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků. Nové ID fact_005 a fact_006 jsou přítomna ve všech sedmi jazycích.
 - Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
-- **Nový součet rozsahu:** 24 PSČ / 116 faktů. Pokračovat věcnou kontrolou zdrojů u 40313.
+- **Nový součet rozsahu:** 24 PSČ / 117 faktů. Pokračovat věcnou kontrolou zdrojů u 40317.
+
+
+## 48. Věcná kontrola zdrojů a tematické doplnění — 40313 (2026-11-29)
+
+**Stav:** faktový audit 40313 — PASS WITH NOTE. Původní tři faktové řady byly ověřeny; doplněn jeden významný osobnostní fakt.
+
+### Ověření a opravy existujících faktů
+1. **fact_001 — kostel Nejsvětější Trojice:** ponechána starší věž z roku 1383 a předchozí kostel doložený 1352. Zpřesněn zvon z roku 1535: autorem je Tomáš z Litoměřic a dokumentace Ústavu dějin umění AV ČR potvrzuje, že zvon byl odvezen k válečné rekvizici a v restituci roku 1946 vrácen. V textu transparentně zaznamenán rozdíl v dataci barokní stavby: architektonické přehledy uvádějí dokončení lodi a presbytáře roku 1717, zatímco záznam NPÚ uvádí novou stavbu roku 1741. Nevybrán jeden údaj bez vysvětlení. Zdroje: https://www.pamatkovykatalog.cz/kostel-nejsvetejsi-trojice-12117660 ; https://isad.npu.cz/stredoveke-a-novoveke-jadro-obce-rehlovice-321 ; https://www.archmap.cz/cs/kraj/27212?page=12 ; https://www.udu.cas.cz/archiv/content_cz/1613477120-umlcene_hlasy_1.pdf
+2. **fact_002 — řehlovický statek a tvrz:** opraveno sloučení dvou osob téhož rodu. Roku 1527 přešel statek na Dětřicha z Bílé; po dědictví a dělení roku 1587 připadly Řehlovice Fridrichovi (Bedřichovi) z Bílé, účastníkovi stavovského povstání popravenému 21. 6. 1621. Doplněn převod konfiskovaného statku do dědičného držení Oty z Nostic roku 1628. Zdroje: https://isad.npu.cz/stredoveke-a-novoveke-jadro-obce-rehlovice-321 ; https://www.rehlovice.cz/assets/File.ashx?id_dokumenty=1349&id_org=14503
+3. **fact_003 — zvonička vidlák a kamenný most přes Bílinu:** zdroje vyčištěny od obecného agregátoru Kultura.cz; ponechán Atlas české architektury, oficiální stránka obce a přímý záznam NPÚ pro silniční most. Původ zvoničky v Hliňanech a její přenesení do Řehlovic zůstává zachováno; obecní zdroj potvrzuje její místní památkovou prezentaci.
+
+### Nový osobnostní fakt
+4. **fact_004 — Jan Tomáš Vojtěch Berghauer:** nový fakt priority B, category people, map_category personality. Historik a teolog (1684–1760) působil od roku 1716 jako farář v Řehlovicích; roku 1728 se stal kanovníkem vyšehradské kapituly, roku 1749 jejím děkanem. Jeho nejznámějším dílem je *Protomartyr poenitentiae* (1736–1761) o sv. Janu Nepomuckém; patřil k olomoucké Societas incognitorum. Umístění je na kostel Nejsvětější Trojice, kde působil. Všech 7 jazykových verzí ověřeno read-backem. Hlavní zdroj: https://biography.hiu.cas.cz/wiki/BERGHAUER_Jan_Tom%C3%A1%C5%A1_Vojt%C4%9Bch_1684%E2%80%931760 ; doplněk: https://katalog.recek.nkp.cz/titles/1838a95d-311b-40e6-97c6-a5839dd788e2
+
+### Kontrola rozsahu a správních údajů
+- Radejčínská rozhledna nebyla přidána k 40313: ověřený zdroj ji umisťuje do katastrálního území Prackovice nad Labem, nikoli do řehlovického PSČ 40313.
+- Česká pošta uvádí adresu Řehlovice 56 jako Pošta Balíkovna. Správní údaje zůstávají city Řehlovice, district null, county Ústí nad Labem, state Ústecký kraj. `access_point_verified` zůstává false, protože přesný vstupní bod nebyl nezávisle ověřen.
+- Read-back: 40313 má 4 fakty a 4 položky v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků. Nové fact_004 je přítomno ve všech sedmi jazycích.
+- Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
+- **Nový součet rozsahu:** 24 PSČ / 117 faktů. Pokračovat věcnou kontrolou zdrojů u 40317.
