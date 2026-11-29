@@ -606,3 +606,23 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40338 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40339.
+
+
+## 36. Detailní kontrola překladů — 40339
+
+**Stav:** dokončeno pro celé PSČ 40339; všech 5 faktů zkontrolováno proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala titul a postavení Lothara III., správné oddělení bitvy roku 1126 od bojů roku 1426 a napoleonské bitvy roku 1813, rozdíl mezi replikou památníku Na Běhání a skutečným bojištěm v někdejší krajině Hrbovic, historické demolice obce a renesanční náhrobky Kölblů v novogotickém kostele.
+
+### Provedená oprava
+
+- **fact_001 / DE, EN, ES, FR, IT, NL:** doplněno přesnější označení Lothara III. jako římsko-německého krále (Roman-German king / roi germano-romain apod.); původní překlady uváděly pouze obecný titul „král“.
+
+### Read-back a validace
+
+- Opraveno 6 překladových polí (text fact_001 ve všech šesti cílových jazycích); cílený read-back potvrdil nové znění.
+- 5/5 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40339 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40340.
