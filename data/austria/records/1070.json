@@ -114,7 +114,7 @@
         "lon": 16.3544,
         "type": "cultural_center",
         "accuracy": "exact",
-        "source": "https://baugeschichte.at/Stiftgasse_8_%28Wien%29"
+        "source": "https://www.wien.gv.at/bildung/stiftgasse-8-amerlinghaus"
       },
       "sources": [
         "https://baugeschichte.at/Stiftgasse_8_%28Wien%29",
@@ -142,6 +142,50 @@
         "https://www.westlicht.com/westlicht/de/daswestlicht",
         "https://www.westlicht.com/westlicht/de/daswestlicht/kameramuseum",
         "https://www.westlicht.com/westlicht/de/daswestlicht/datenschutz"
+      ]
+    },
+    {
+      "id": "fact_007",
+      "title": "Flakturm ve Stiftskaserne: betonová stopa vídeňské protivzdušné obrany",
+      "text": "V areálu Stiftskaserne ve Stiftgasse stojí jeden z vídeňských flakturmů, mohutných železobetonových věží budovaných za nacistického režimu k protivzdušné obraně města. Vídeňská soustava měla šest věží ve dvojicích: bojové věže nesly protiletadlová děla, zatímco řídicí věže pomáhaly vyhledávat a zaměřovat spojenecká letadla. Věž ve Stiftskaserne pochází z roku 1944 a je součástí historického vojenského areálu, který dnes slouží rakouskému Bundesheeru.",
+      "category": "history",
+      "priority": "B",
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Gefechtsturm Stiftskaserne",
+        "address": "Stiftgasse 2–2A, 1070 Wien, Austria",
+        "lat": 48.20175,
+        "lon": 16.35612,
+        "type": "bunker",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/de/W9245393"
+      },
+      "sources": [
+        "https://www.denkmal-heer.at/wissenswertes/stift-kaserne",
+        "https://magazin.wienmuseum.at/der-flakturm-in-der-stiftskaserne",
+        "https://www.bda.gv.at/dam/jcr%3A1dc5b412-e91f-4b03-9070-c73eb243cd03/BDA-F%C3%9651.pdf"
+      ]
+    },
+    {
+      "id": "fact_008",
+      "title": "Möbelmuseum Wien: od císařské správy nábytku k veřejné sbírce",
+      "text": "Kořeny dnešního Möbelmuseum Wien sahají do roku 1747, kdy Marie Terezie jmenovala prvního dvorského inspektora nábytku odpovědného za evidenci, údržbu a přepravu zařízení císařských rezidencí. Protože dvůr během roku střídal Hofburg, Schönbrunn, Laxenburg a další sídla, musel se nábytek často stěhovat spolu s ním. Roku 1901 nechal císař František Josef I. zřídit centrální sklad v Mariahilfer Straße 88; část sbírky byla zpřístupněna veřejnosti v roce 1924. Po rekonstrukci se instituce v roce 1998 znovu otevřela jako moderní muzeum v Andreasgasse 7.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "map_category": "museum",
+      "location": {
+        "name": "Möbelmuseum Wien",
+        "address": "Andreasgasse 7, 1070 Wien, Austria",
+        "lat": 48.1987064,
+        "lon": 16.34705,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://mapy.com/en/?id=11994596&source=osm"
+      },
+      "sources": [
+        "https://www.moebelmuseumwien.at/en/about-the-museum/history",
+        "https://www.moebelmuseumwien.at/besucherinfos/anreise",
+        "https://www.wien.info/de/kunst-kultur/imperiales/moebel-352160"
       ]
     }
   ],
@@ -300,6 +344,41 @@
       "title": "WestLicht – Adresse und Standort",
       "url": "https://www.westlicht.com/westlicht/de/daswestlicht/datenschutz",
       "type": "official"
+    },
+    {
+      "title": "Denkmal Heer – Stift-Kaserne: Geschichte und Standort",
+      "url": "https://www.denkmal-heer.at/wissenswertes/stift-kaserne",
+      "type": "official"
+    },
+    {
+      "title": "Wien Museum Magazin – Der Flakturm in der Stiftskaserne",
+      "url": "https://magazin.wienmuseum.at/der-flakturm-in-der-stiftskaserne",
+      "type": "museum"
+    },
+    {
+      "title": "Bundesdenkmalamt – Entstehungsgeschichte und Erinnerungsaufgaben der Wiener Flaktürme",
+      "url": "https://www.bda.gv.at/dam/jcr%3A1dc5b412-e91f-4b03-9070-c73eb243cd03/BDA-F%C3%9651.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Möbelmuseum Wien – History",
+      "url": "https://www.moebelmuseumwien.at/en/about-the-museum/history",
+      "type": "primary"
+    },
+    {
+      "title": "Möbelmuseum Wien – Anreise und Adresse",
+      "url": "https://www.moebelmuseumwien.at/besucherinfos/anreise",
+      "type": "primary"
+    },
+    {
+      "title": "Mapy.com / OpenStreetMap – Möbelmuseum Wien",
+      "url": "https://mapy.com/en/?id=11994596&source=osm",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Gefechtsturm Stiftskaserne",
+      "url": "https://mapcarta.com/de/W9245393",
+      "type": "other"
     }
   ],
   "translations": {
@@ -335,6 +414,16 @@
           "id": "fact_006",
           "title": "WestLicht: fotografické muzeum v bývalé sklárně",
           "text": "WestLicht vzniklo roku 2001 jako výstavní prostor věnovaný fotografii a její historii. Sídlí v bývalé sklárně na Westbahnstraße 40, která před přestavbou sloužila také jako fotografické studio; architektonickou adaptaci provedli Eichinger oder Knechtl. Vedle proměnlivých výstav provozuje stálé muzeum fotoaparátů s přibližně 360 exponáty z různých období vývoje fotografické techniky. Mezi nejvzácnější předměty patří daguerrotypický přístroj Susse Frères z roku 1839, označovaný institucí za jediný kompletně dochovaný exemplář svého druhu."
+        },
+        {
+          "id": "fact_007",
+          "title": "Flakturm ve Stiftskaserne: betonová stopa vídeňské protivzdušné obrany",
+          "text": "V areálu Stiftskaserne ve Stiftgasse stojí jeden z vídeňských flakturmů, mohutných železobetonových věží budovaných za nacistického režimu k protivzdušné obraně města. Vídeňská soustava měla šest věží ve dvojicích: bojové věže nesly protiletadlová děla, zatímco řídicí věže pomáhaly vyhledávat a zaměřovat spojenecká letadla. Věž ve Stiftskaserne pochází z roku 1944 a je součástí historického vojenského areálu, který dnes slouží rakouskému Bundesheeru."
+        },
+        {
+          "id": "fact_008",
+          "title": "Möbelmuseum Wien: od císařské správy nábytku k veřejné sbírce",
+          "text": "Kořeny dnešního Möbelmuseum Wien sahají do roku 1747, kdy Marie Terezie jmenovala prvního dvorského inspektora nábytku odpovědného za evidenci, údržbu a přepravu zařízení císařských rezidencí. Protože dvůr během roku střídal Hofburg, Schönbrunn, Laxenburg a další sídla, musel se nábytek často stěhovat spolu s ním. Roku 1901 nechal císař František Josef I. zřídit centrální sklad v Mariahilfer Straße 88; část sbírky byla zpřístupněna veřejnosti v roce 1924. Po rekonstrukci se instituce v roce 1998 znovu otevřela jako moderní muzeum v Andreasgasse 7."
         }
       ]
     },
@@ -370,6 +459,16 @@
           "id": "fact_006",
           "title": "WestLicht: ein Fotomuseum in einer ehemaligen Glasfabrik",
           "text": "WestLicht wurde 2001 als Ausstellungsort für Fotografie und ihre Geschichte gegründet. Es befindet sich in einer ehemaligen Glasfabrik in der Westbahnstraße 40, die vor dem Umbau auch als Fotostudio genutzt wurde; die architektonische Adaptierung übernahmen Eichinger oder Knechtl. Neben wechselnden Ausstellungen betreibt das Haus ein Kameramuseum mit rund 360 Exponaten aus verschiedenen Epochen der Fototechnik. Zu den seltensten Objekten zählt ein Daguerreotypie-Apparat von Susse Frères aus dem Jahr 1839, den die Institution als einziges vollständig erhaltenes Exemplar seiner Art bezeichnet."
+        },
+        {
+          "id": "fact_007",
+          "title": "Flakturm in der Stiftskaserne: ein Betonzeugnis der Wiener Luftverteidigung",
+          "text": "Auf dem Gelände der Stiftskaserne in der Stiftgasse steht einer der Wiener Flaktürme, massive Stahlbetonbauten, die das NS-Regime zur Luftverteidigung der Stadt errichten ließ. Das Wiener System bestand aus sechs Türmen in Paaren: Die Gefechtstürme trugen Flugabwehrgeschütze, während die Leittürme alliierte Flugzeuge orteten und bei der Zielerfassung halfen. Der Turm in der Stiftskaserne stammt aus dem Jahr 1944 und gehört zu einem historischen Militärgelände, das heute vom österreichischen Bundesheer genutzt wird."
+        },
+        {
+          "id": "fact_008",
+          "title": "Möbelmuseum Wien: vom kaiserlichen Möbeldepot zur öffentlichen Sammlung",
+          "text": "Die Geschichte des heutigen Möbelmuseum Wien reicht bis 1747 zurück, als Maria Theresia den ersten Hofmobilieninspektor ernannte, der für Inventarisierung, Pflege und Transport der Einrichtungsgegenstände in den kaiserlichen Residenzen zuständig war. Da der Hof im Jahreslauf zwischen Hofburg, Schönbrunn, Laxenburg und weiteren Residenzen wechselte, musste auch das Mobiliar häufig mitreisen. 1901 ließ Kaiser Franz Joseph I. ein zentrales Depot in der Mariahilfer Straße 88 einrichten; 1924 wurden Teile der Sammlung öffentlich zugänglich. Nach einer Neugestaltung öffnete die Institution 1998 als modernes Museum in der Andreasgasse 7 wieder."
         }
       ]
     },
@@ -405,6 +504,16 @@
           "id": "fact_006",
           "title": "WestLicht: a photography museum in a former glass factory",
           "text": "WestLicht was founded in 2001 as a venue dedicated to photography and its history. It occupies a former glass factory at Westbahnstraße 40, previously also used as a photography studio; the conversion was designed by Eichinger oder Knechtl. Alongside changing exhibitions, it runs a camera museum with around 360 objects from different periods of photographic technology. Among its rarest items is an 1839 Susse Frères daguerreotype camera, described by the institution as the only fully preserved example of its kind."
+        },
+        {
+          "id": "fact_007",
+          "title": "Flak tower at Stiftskaserne: a concrete trace of Vienna’s air defences",
+          "text": "One of Vienna’s flak towers stands inside the Stiftskaserne complex on Stiftgasse. These massive reinforced-concrete structures were built under the Nazi regime as part of the city’s air-defence system. Vienna’s six towers formed pairs: combat towers carried anti-aircraft guns, while direction towers helped detect and track Allied aircraft. The tower at Stiftskaserne dates from 1944 and forms part of a historic military site still used by the Austrian Armed Forces."
+        },
+        {
+          "id": "fact_008",
+          "title": "Vienna Furniture Museum: from imperial furniture administration to a public collection",
+          "text": "The history of today’s Vienna Furniture Museum dates back to 1747, when Maria Theresa appointed the first Court Furnishing Inspector, responsible for cataloguing, maintaining and transporting furnishings for the imperial residences. As the court moved between the Hofburg, Schönbrunn, Laxenburg and other palaces during the year, its furniture had to travel with it. In 1901 Emperor Franz Joseph I commissioned a central storage facility at Mariahilfer Straße 88; some display rooms opened to the public in 1924. After refurbishment, the institution reopened as a modern museum in 1998 at Andreasgasse 7."
         }
       ]
     },
@@ -440,6 +549,16 @@
           "id": "fact_006",
           "title": "WestLicht: museo de fotografía en una antigua fábrica de vidrio",
           "text": "WestLicht se fundó en 2001 como espacio dedicado a la fotografía y su historia. Ocupa una antigua fábrica de vidrio en Westbahnstraße 40, utilizada también como estudio fotográfico antes de su transformación por Eichinger oder Knechtl. Además de exposiciones temporales, alberga un museo de cámaras con unos 360 objetos de distintas épocas de la tecnología fotográfica. Entre sus piezas más raras figura una cámara daguerrotipo Susse Frères de 1839, descrita por la institución como el único ejemplar de su tipo conservado íntegramente."
+        },
+        {
+          "id": "fact_007",
+          "title": "Torre antiaérea de Stiftskaserne: una huella de hormigón de la defensa aérea de Viena",
+          "text": "En el recinto de Stiftskaserne, en Stiftgasse, se conserva una de las torres antiaéreas de Viena, enormes construcciones de hormigón armado levantadas bajo el régimen nazi para defender la ciudad de los ataques aéreos. El sistema vienés constaba de seis torres agrupadas por parejas: las torres de combate albergaban cañones antiaéreos y las torres de dirección ayudaban a localizar y seguir los aviones aliados. La torre de Stiftskaserne data de 1944 y forma parte de un recinto militar histórico que hoy utiliza el ejército federal austríaco."
+        },
+        {
+          "id": "fact_008",
+          "title": "Möbelmuseum Wien: de la gestión del mobiliario imperial a una colección pública",
+          "text": "La historia del actual Möbelmuseum Wien se remonta a 1747, cuando María Teresa nombró al primer inspector del mobiliario de la corte, responsable de inventariar, conservar y transportar los muebles de las residencias imperiales. Como la corte se trasladaba durante el año entre el Hofburg, Schönbrunn, Laxenburg y otros palacios, el mobiliario debía viajar con ella. En 1901 el emperador Francisco José I encargó un depósito central en Mariahilfer Straße 88; algunas salas de exposición se abrieron al público en 1924. Tras una renovación, la institución volvió a abrir en 1998 como museo moderno en Andreasgasse 7."
         }
       ]
     },
@@ -475,6 +594,16 @@
           "id": "fact_006",
           "title": "WestLicht : un musée de la photographie dans une ancienne verrerie",
           "text": "WestLicht fut fondé en 2001 comme lieu d’exposition consacré à la photographie et à son histoire. Il occupe une ancienne verrerie au 40 Westbahnstraße, également utilisée comme studio photo avant sa transformation par Eichinger oder Knechtl. Outre ses expositions temporaires, le musée présente environ 360 appareils retraçant différentes époques de la technique photographique. Parmi ses pièces les plus rares figure un appareil daguerréotype Susse Frères de 1839, décrit par l’institution comme le seul exemplaire de ce type conservé intégralement."
+        },
+        {
+          "id": "fact_007",
+          "title": "Tour antiaérienne de la Stiftskaserne : une trace de béton de la défense aérienne de Vienne",
+          "text": "Dans l’enceinte de la Stiftskaserne, rue Stiftgasse, se trouve l’une des tours antiaériennes de Vienne, de massives constructions en béton armé édifiées sous le régime nazi pour défendre la ville contre les raids aériens. Le système viennois comptait six tours regroupées par paires : les tours de combat accueillaient les canons antiaériens, tandis que les tours de direction aidaient à repérer et suivre les avions alliés. La tour de la Stiftskaserne date de 1944 et fait partie d’un site militaire historique encore utilisé par l’armée fédérale autrichienne."
+        },
+        {
+          "id": "fact_008",
+          "title": "Möbelmuseum Wien : de la gestion du mobilier impérial à une collection publique",
+          "text": "L’histoire de l’actuel Möbelmuseum Wien remonte à 1747, lorsque Marie-Thérèse nomma le premier inspecteur du mobilier de la Cour, chargé d’inventorier, d’entretenir et de transporter les meubles des résidences impériales. Comme la Cour se déplaçait au fil de l’année entre la Hofburg, Schönbrunn, Laxenbourg et d’autres résidences, le mobilier devait voyager avec elle. En 1901, l’empereur François-Joseph Ier fit aménager un dépôt central au 88 Mariahilfer Straße ; certaines salles furent ouvertes au public en 1924. Après rénovation, l’institution rouvrit en 1998 sous la forme d’un musée moderne au 7 Andreasgasse."
         }
       ]
     },
@@ -510,6 +639,16 @@
           "id": "fact_006",
           "title": "WestLicht: museo della fotografia in un’ex vetreria",
           "text": "WestLicht fu fondato nel 2001 come spazio espositivo dedicato alla fotografia e alla sua storia. Si trova in un’ex vetreria in Westbahnstraße 40, utilizzata anche come studio fotografico prima della trasformazione progettata da Eichinger oder Knechtl. Oltre alle mostre temporanee, ospita un museo delle fotocamere con circa 360 oggetti di varie epoche della tecnica fotografica. Tra i pezzi più rari figura una dagherrotipia Susse Frères del 1839, descritta dall’istituzione come l’unico esemplare del suo tipo conservato integralmente."
+        },
+        {
+          "id": "fact_007",
+          "title": "Torre contraerea della Stiftskaserne: una traccia di cemento della difesa aerea di Vienna",
+          "text": "Nel complesso della Stiftskaserne, in Stiftgasse, si trova una delle torri contraeree di Vienna, imponenti strutture in cemento armato costruite dal regime nazista per la difesa aerea della città. Il sistema viennese comprendeva sei torri organizzate a coppie: le torri da combattimento ospitavano i cannoni antiaerei, mentre quelle di direzione aiutavano a individuare e seguire gli aerei alleati. La torre della Stiftskaserne risale al 1944 e fa parte di uno storico complesso militare ancora utilizzato dall’esercito federale austriaco."
+        },
+        {
+          "id": "fact_008",
+          "title": "Möbelmuseum Wien: dalla gestione degli arredi imperiali a una collezione pubblica",
+          "text": "La storia dell’attuale Möbelmuseum Wien risale al 1747, quando Maria Teresa nominò il primo ispettore degli arredi di corte, incaricato di catalogare, conservare e trasportare i mobili delle residenze imperiali. Poiché durante l’anno la corte si spostava tra Hofburg, Schönbrunn, Laxenburg e altre residenze, anche gli arredi dovevano seguirla. Nel 1901 l’imperatore Francesco Giuseppe I fece realizzare un deposito centrale al numero 88 di Mariahilfer Straße; alcune sale espositive furono aperte al pubblico nel 1924. Dopo una ristrutturazione, nel 1998 l’istituzione riaprì come museo moderno in Andreasgasse 7."
         }
       ]
     },
@@ -545,6 +684,16 @@
           "id": "fact_006",
           "title": "WestLicht: fotografiemuseum in een voormalige glasfabriek",
           "text": "WestLicht werd in 2001 opgericht als tentoonstellingsplek voor fotografie en haar geschiedenis. Het is gevestigd in een voormalige glasfabriek aan de Westbahnstraße 40, die eerder ook als fotostudio werd gebruikt; de verbouwing werd ontworpen door Eichinger oder Knechtl. Naast wisselende tentoonstellingen heeft het een cameramuseum met ongeveer 360 voorwerpen uit verschillende tijdperken van de fotografietechniek. Een van de zeldzaamste stukken is een Susse Frères-daguerreotypiecamera uit 1839, die de instelling omschrijft als het enige volledig bewaard gebleven exemplaar van zijn soort."
+        },
+        {
+          "id": "fact_007",
+          "title": "Flaktoren bij de Stiftskaserne: een betonnen overblijfsel van de Weense luchtverdediging",
+          "text": "Op het terrein van de Stiftskaserne aan de Stiftgasse staat een van de Weense flaktorens: massieve bouwwerken van gewapend beton die het naziregime liet bouwen voor de luchtverdediging van de stad. Het Weense systeem bestond uit zes torens in paren: gevechtstorens droegen luchtafweergeschut, terwijl richttorens geallieerde vliegtuigen hielpen opsporen en volgen. De toren bij de Stiftskaserne dateert uit 1944 en maakt deel uit van een historisch militair terrein dat nog steeds door het Oostenrijkse leger wordt gebruikt."
+        },
+        {
+          "id": "fact_008",
+          "title": "Möbelmuseum Wien: van keizerlijk meubelbeheer tot openbare collectie",
+          "text": "De geschiedenis van het huidige Möbelmuseum Wien gaat terug tot 1747, toen Maria Theresia de eerste hofmeubelinspecteur benoemde. Deze functionaris was verantwoordelijk voor het inventariseren, onderhouden en vervoeren van de inrichting van de keizerlijke residenties. Omdat het hof in de loop van het jaar tussen de Hofburg, Schönbrunn, Laxenburg en andere paleizen verhuisde, moest het meubilair telkens mee. In 1901 liet keizer Frans Jozef I een centraal depot in Mariahilfer Straße 88 inrichten; in 1924 werden enkele zalen voor het publiek geopend. Na een verbouwing heropende de instelling in 1998 als modern museum aan de Andreasgasse 7."
         }
       ]
     }
