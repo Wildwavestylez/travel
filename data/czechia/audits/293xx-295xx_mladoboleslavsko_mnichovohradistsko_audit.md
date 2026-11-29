@@ -188,26 +188,30 @@ Po původním uzavření auditu byly při nové rešerši nalezeny čtyři zása
 **Záloha:** existující záloha z 2026-11-28 zůstává ověřena pro tehdejších 328 faktů/mapových bodů. Čtyři nově doplněné položky v ní nejsou. Nová záloha nebyla spuštěna — podle závazného promptu se spouští pouze na výslovný pokyn uživatele.
 
 
-### 4.9 Znovuotevření auditu — administrativní metadata a exportní schéma (2026-11-29)
+### 4.9 Ověření okresu a kraje podle skutečného sídla obsluhující pošty (2026-11-29)
 
-Při následné kontrole Dropbox souboru `backup.json` byla zjištěna závažná chyba, která nebyla zachycena v předchozím závěrečném auditu.
+Při opravné kontrole bylo zjištěno, že předchozí závěr o chybějících polích `county` a `state` byl nesprávný. Zaměnil databázové metadata sloupce tabulky `public.postal_codes` za kanonický JSON uložený v `content`.
 
-**Read-back zálohy a porovnání se Supabase:**
-- 40/40 řádků obsahuje `municipality`.
-- `region` (kraj) je vyplněn pouze u 14/40 řádků; u 26/40 je NULL.
-- `district` je vyplněn pouze u 2/40 řádků. Pozor: podle kanonického `schema.json` znamená `district` městskou/obecní část nebo čtvrť, nikoli okres; NULL je přípustný, pokud taková přesnější část není relevantní.
-- Databázová tabulka `public.postal_codes` obsahuje sloupce `city`, `municipality`, `district`, `region`, ale nemá sloupec `county` ani `state`.
-- Kanonické `data/czechia/schema.json` naopak vyžaduje `district`, `county` a `state`; `county` a `state` mohou být nullable, ale jejich klíče musí být součástí výsledného JSON.
-- Exportní `backup.json` používá databázovou strukturu `district`/`region`, nikoli kanonickou strukturu `district`/`county`/`state`. Jde o nesoulad databázového modelu a exportního kontraktu, nikoli jen o chybějící textové hodnoty.
+**Kanonický produkční JSON — cílený read-back všech 40 PSČ:**
+- Všech 40 záznamů má v `content` vyplněné `city`, `county` i `state`.
+- Všech 40 záznamů má `state = Středočeský kraj`.
+- 39 záznamů má `county = Mladá Boleslav`.
+- 1 záznam má `county = Praha-východ`: `29476`, jehož fyzickým sídlem obsluhující pošty je Kostelní Hlavno.
+- `29475` Sojovice správně patří do okresu Mladá Boleslav; `29476` Kostelní Hlavno správně patří do okresu Praha-východ.
+- Ověření bylo provedeno 40 samostatnými cílenými SELECT dotazy, vždy s filtrem `country_code='CZ'` a přesným PSČ. Všech 40 očekávaných řádků vrátilo neprázdné hodnoty `content.city`, `content.county` a `content.state`.
 
-**Důsledek:** administrativní kontrola rozsahu 293xx–295xx se znovu otevírá. Předchozí formulace o čisté administrativní kontrole byla předčasná a nesprávná. Obsahové fakty, překlady a mapové body zůstávají ověřené, ale audit nelze označit za plně uzavřený, dokud nebude:
-1. pro všech 40 PSČ doložen okres a kraj podle sídla příslušné pošty;
-2. rozhodnuto, zda databáze dostane kanonická pole `county` a `state`, nebo zda export provede explicitní mapování z odpovídajících ověřených zdrojů;
-3. opraven exportní JSON tak, aby odpovídal `schema.json`;
-4. provedena validace AJV a read-back výsledného JSONu;
-5. vytvořena nová záloha po opravě administrativních metadat a po zahrnutí čtyř obsahových doplnění z 2026-11-29.
+**Rozlišení databázových sloupců a kanonického JSON:**
+- Tabulkové sloupce `district` a `region` jsou samostatná databázová metadata; jejich NULL hodnoty nelze zaměňovat s chybějícími klíči v kanonickém JSON.
+- `district` v kanonickém schématu označuje část obce/městskou část/čtvrť, nikoli okres.
+- `region` v tabulce je oddělené metadata pole; pro validaci kanonického českého JSON je rozhodující `content.state`, které je vyplněno 40/40.
+- Záloha `backup.json` obsahuje databázové řádky a v každém z nich vnořený objekt `content`; právě tento objekt je kanonický JSON podle `schema.json`. Předchozí interpretace celé obálky zálohy jako kanonického JSON byla chybná.
 
-**Bezpečnostní stav:** při tomto zjištění nebyla změněna žádná hodnota v Supabase, nebyla spuštěna nová záloha, nebyl změněn V5/status publikovaných záznamů a nebyl aktivován read-only lock. Existující záloha z 2026-11-28 je historicky ověřená, ale nevyhovuje nově zjištěnému administrativnímu/exportnímu požadavku a neobsahuje čtyři pozdější fakta.
+**Ověření administrativního zařazení zvláštních případů:**
+- Sojovice: ČÚZK uvádí okres 3207 — Mladá Boleslav: https://cuzk.gov.cz/Dokument.aspx?AKCE=META%3ASESTAVA%3AMDR002_XSLT%3AWEBCUZK_ID%3A752169
+- Kostelní Hlavno: ČÚZK uvádí okres 3209 — Praha-východ: https://cuzk.gov.cz/Dokument.aspx?AKCE=META%3ASESTAVA%3AMDR002_XSLT%3AWEBCUZK_ID%3A670511
+- ČSÚ eviduje poštovní adresy s PSČ 29476 a adresní poštou Kostelní Hlavno v okrese Praha-východ: https://apl2.czso.cz/irso4/buddet.jsp?b=21&budid=453850&hkodcis=52&idob=1003389520&kod=758892&kodcis=52&kodpol=nnnnnn
+
+**Závěr:** administrativní pole kanonického JSON pro všech 40 PSČ jsou vyplněna a kontrola okresu/kraje PASS. Nebyla provedena žádná změna v Supabase, protože hodnoty už byly správně uložené. Není potřeba měnit databázové schéma ani exportní strukturu. Záloha z 2026-11-28 však stále neobsahuje čtyři nově doplněné fakty a jejich mapové body z 2026-11-29; nová záloha zůstává samostatným krokem vyžadujícím výslovný pokyn uživatele.
 
 ## 5. Geolokační doplnění všech původních location:null
 
@@ -318,4 +322,4 @@ Hash rozsahu:
 
 Při spuštění zálohovací funkce došlo k timeoutu volajícího SQL požadavku, proto nebylo spuštění opakováno naslepo. Následná kontrola Dropboxu potvrdila vytvořenou složku a všechny tři soubory; manifest byl samostatně načten a ověřen. Záloha je tedy potvrzena podle výsledného stavu Dropboxu, nikoli podle samotného HTTP/SQL požadavku.
 
-**Konečný stav bloku:** OBSAHOVÉ KONTROLY PASS · 40/40 PSČ V5/PUBLISHED · 332 FAKTŮ. ADMINISTRATIVNÍ METADATA A EXPORTNÍ SCHÉMA REOPENED — 40 okresních hodnot chybí jako samostatné pole, 26 krajských hodnot NULL; původní záloha 2026-11-28 neobsahuje čtyři nová fakta a neodpovídá kanonickému administrativnímu kontraktu.
+**Konečný stav bloku:** OBSAHOVÉ KONTROLY PASS · ADMINISTRATIVNÍ JSON PASS (40/40 county + state; 39× Mladá Boleslav, 1× Praha-východ) · 40/40 PSČ V5/PUBLISHED · 332 FAKTŮ. Původní záloha 2026-11-28 je administrativně správná, ale neobsahuje čtyři nová fakta a jejich mapové body z 2026-11-29; nová záloha čeká na výslovný pokyn.
