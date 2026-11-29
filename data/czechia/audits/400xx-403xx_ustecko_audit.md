@@ -29,7 +29,7 @@
 Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná lokální kontrola souhrnných polí.
 
 - 24/24 záznamů nalezeno.
-- 110 faktů.
+- 112 faktů.
 - 24/24 má 7 jazykových klíčů.
 - 24/24 má vyplněné county a state v JSON content.
 - 24/24 bez zjištěného rozdílu mezi facts a translations.cs.
