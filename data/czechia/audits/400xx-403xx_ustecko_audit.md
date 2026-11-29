@@ -557,3 +557,26 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40336 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40337.
+
+
+## 34. Detailní kontrola překladů — 40337
+
+**Stav:** dokončeno pro celé PSČ 40337; všech 5 faktů zkontrolováno proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala citlivou terminologii holokaustu a rozdíl mezi sběrným střediskem a koncentračním táborem, číselné údaje o obětech povodně 1927, historické fáze kostelů v Krásném Lese a Petrovicích, technický popis prosklené střechy a demolici staré zástavby v rámci Akce D.
+
+### Provedené opravy
+
+- **fact_003 / DE, EN, ES, FR, IT, NL:** názvy v překladech označovaly kostel sv. Mikuláše jako „starou farnost“, nikoli jako historický farní kostel. Tituly byly zpřesněny na „alte Pfarrkirche / old parish church / antigua iglesia parroquial / ancienne église paroissiale / antica chiesa parrocchiale / oude parochiekerk“.
+- **fact_003 / EN:** nepřirozené „inappropriate construction intervention“ nahrazeno přesným „unprofessional repair work“.
+- **fact_005 / EN:** „customs house was also destroyed“ nepodloženě tvrdilo konkrétní způsob zániku; opraveno na neutrální „also disappeared“, odpovídající českému masteru.
+- Dřívější španělská oprava „centro de internamiento“ místo „centro de concentración“ zůstává správná a byla při detailní kontrole potvrzena.
+
+### Read-back a validace
+
+- Opraveno 8 překladových polí (6 titulů fact_003 a 2 anglické texty fact_003/fact_005); cílený read-back potvrdil nové znění.
+- 5/5 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40337 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40338.
