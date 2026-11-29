@@ -382,3 +382,24 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40317 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40321.
+
+
+## 25. Detailní kontrola překladů — 40321
+
+**Stav:** dokončeno pro celé PSČ 40321; všech 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala odborný termín „sv. Anna Samotřetí“, konstrukční popis kaple, geologii a výškové parametry Průčelské rokle a vodopádů, status přírodní rezervace Sluneční stráň, přesný význam „statutárního města“ u Vysokého Ostrého a návaznost naučné stezky.
+
+### Provedené opravy
+
+- **fact_001 / NL:** titul nesprávně označoval kapli jako kostel („Sint-Annakerk“); opraven na „Sint-Annakapel“.
+- **fact_002 / EN, ES, IT, NL:** „naučná stezka“ byla překládána jako obecná přírodní stezka. Formulace zpřesněny na „educational trail“, „sendero didáctico“, „sentiero didattico“ a „educatieve pad“. Německé „Lehrpfad“ a francouzské „sentier pédagogique“ již byly správné.
+
+### Read-back a validace
+
+- Opraveno 5 překladových polí (NL title fact_001 a texty EN/ES/IT/NL fact_002); cílený read-back potvrdil nové znění.
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40321 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40322.
