@@ -4,7 +4,7 @@ This directory contains the approved country-specific specification and the prod
 
 ## Current project status
 
-<badge>PRODUCTION INPUT COMPLETE</badge>
+**STATUS: PRODUCTION INPUT COMPLETE**
 
 - **Country methodology and technical foundation:** complete and approved.
 - **Geographic PLZ sequence:** populated and in production.
@@ -40,7 +40,7 @@ Use authoritative public online sources as the default research method. Do not c
 
 ## Approved data workflow
 
-`Populated sequence → existing placeholder → full rework → schema validation (validated) → separate final audit → V5 preparation → explicit approval → published on GitHub → copy published record to Neon`
+`Populated sequence → record file (placeholder, where applicable) → full rework → schema validation (validated) → separate final audit → V5 preparation → explicit approval → published on GitHub → copy published record to Neon`
 
 GitHub is the authoritative working and publication source. Rework and audit are performed against GitHub working records. Failed records return to rework. Only records that pass the final audit and V5 preparation may be marked `published`. Neon receives the published GitHub copy and is not used as an alternative editing source.
 
@@ -56,7 +56,7 @@ A record's status describes that individual record only. It does not describe th
 
 ## Current execution
 
-The sequence is complete and is not a pending task. Continue production by taking the next assigned PLZ from `sequence.json` and reworking its existing placeholder according to `prompt_rework.md`. Run the separate audit only after the record is complete and technically validated. Do not regenerate or replace the sequence as part of ordinary record rework.
+The sequence is complete and is not a pending task. Continue production by taking the next assigned PLZ from `sequence.json` and creating or reworking its corresponding record file according to `schema.json` and `prompt_rework.md`. Run the separate audit only after the record is complete and technically validated. Do not regenerate or replace the sequence as part of ordinary record rework.
 
 If a current repository check discovers a real discrepancy in the sequence, document the exact codes and evidence first. Change the canonical inventory only after the discrepancy has been investigated and the sequence update is explicitly approved.
 
