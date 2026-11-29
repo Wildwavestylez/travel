@@ -67,14 +67,12 @@ Pro všech 24 PSČ byl proveden jeden cílený výběr na záznam a následná l
 
 ## 5. Otevřené kroky
 
-1. Dokončit věcnou kontrolu zdrojů u zbývajících 3 PSČ; pokračovat dávkou 40338–40340.
-2. Dokončit ověření oficiálních obsluhujících pošt a správních údajů pro celý rozsah; neověřené vstupní body ponechat jako výslovné poznámky, bez odhadovaných souřadnic.
-3. Dokončit kontrolu duplicit a přiřazení faktů napříč celým blokem.
-4. Provést závěrečný souhrnný průchod technickou konzistencí a map_category pouze nad existujícími daty; již uzavřené opravy neopakovat.
-5. Provést závěrečné cílené read-backy po případných opravách a uzavřít report.
-6. Nepublikovat, nezálohovat, nezamykat ani neimportovat do Neonu bez výslovného pokynu uživatele.
+1. Věcná kontrola zdrojů E3 je dokončena pro 24/24 PSČ; další zdrojový audit není otevřen.
+2. Devět záznamů má access_point=null a access_point_verified=false, protože přesný vstupní bod nebyl samostatně ověřen. Hodnoty ponechat null; souřadnice nevymýšlet ani neodhadovat.
+3. Finální agregovaný read-back 24/24 je PASS; nové opravy 40338 byly následně znovu ověřeny cíleným i agregovaným read-backem.
+4. Publikaci, zálohu, read-only lock ani Neon import neprovádět bez výslovného pokynu uživatele.
 
-**Přesný další krok:** věcná kontrola zdrojů u 40338–40340.
+**Aktuální stav:** audit uzavřen jako PASS WITH NOTE; zbývá pouze výslovné rozhodnutí uživatele o případné publikaci/záloze.
 
 ## 6. Průběžné opravy provedené v Supabase (read-back ověřeno)
 
@@ -1238,3 +1236,17 @@ Rozsah obsahuje 24/24 PSČ a 127 faktů. Následující kontroly v agregaci cel�
 Všech 24 záznamů zůstává `status=validated`, `data_version=1`. Sekvence a skupiny zůstávají 24/24 bez rozdílu. Nebyla provedena publikace, záloha, read-only lock ani Neon import.
 
 **Konečný stav:** E2 překlady 24/24 PASS; E3 věcná kontrola zdrojů 24/24 PASS (u 40337 a 40340 evidovány výše popsané nuance); souhrnný technický read-back 24/24 PASS. Auditní status je **PASS WITH NOTE**. Devět záznamů ponechává `access_point=null` a `access_point_verified=false`, protože přesné vstupní dveře/výdejní místo nebyly samostatně ověřeny; podle schema.json je `access_point` volitelný a null je korektní. Faktové polohy jsou kompletní (0 null). Publikaci ani zálohu nespouštět bez výslovného pokynu.
+
+
+## 59. Dodatečné zdrojové opravy po finálním auditu — 40338 (2026-11-29)
+
+**Stav:** PASS. Po dokončení E3 24/24 byla při doplňkovém ověření nových primárních a archivních zdrojů zpřesněna tři existující fakta v 40338. Počet faktů se nemění (7); žádné nové ID ani poloha nebyly vytvořeny.
+
+- **fact_001 — Rudný vrch a zámek Ledebour:** doplněn výnos stříbra v Liboňově roku 1692. Hrabě Jan František Kolowrat, hejtman litoměřického kraje, zde vytěžil 5 000 lotů stříbra, přibližně 80 kg. Upřesněno také, že z loveckého areálu Ledebourů zůstaly kaple a stáje, které dnes využívají lesníci. Zdroj: https://www.obec-telnice.cz/obec/historie-obce/
+- **fact_005 — Liboňovská hvězdárna:** opraveny zásadní nepřesnosti podle historické kroniky hvězdárny. Text nyní rozlišuje provizorní stanici z roku 1924 u Telnice a kamenný meridiánový areál v Liboňově z roku 1929; 16cm Steinheilův refraktor byl v samostatném dřevěném domku, nikoli v meridiánové budově. Doplněni pozorovatelé Josef Mrázek a Rudolf Tschilschke, projektant František Eis a stavitel Richard Wagner. Univerzitní vědecký provoz skončil roku 1941; přístroje byly převezeny do Ondřejova na podzim 1945. Odstraněna nepodložená místní pověst o přístrojích ukrytých pod senem. Doplněna obnova areálu zahájená novými vlastníky roku 2022 a stratosférický projekt PRIM z roku 2024. Zdroje: https://usteckahvezdarna.cz/historicka-kronika ; https://usteckahvezdarna.cz/ ; https://www.obec-telnice.cz/obec/historie-obce/ ; https://zanikleobce.cz/misto/10131-libonovska-hvezdarna/
+- **fact_006 — Varvažov a tramvajová trať:** konec provozu na úseku Telnice–Varvažov–Užín–Všebořice opraven na **31. 12. 1954** podle přesného přehledu městského archivu. Oficiální historie obce Telnice uvádí obecně rok 1956 a některé sekundární zdroje rok 1955; konkrétní archivní tabulka pro daný úsek a nezávislý regionální přehled shodně uvádějí 1954, proto byla zvolena tato přesnější datace. Z faktových zdrojů odstraněny dva konfliktní sekundární odkazy a přidán městský archivní přehled. Zdroje: https://www.usti.cz/dejiny/1945-95/ul-8-69.htm ; https://www.vyletnik.cz/clanek/zmizele-ustecke-tramvaje/ ; https://www.obec-telnice.cz/obec/historie-obce/ ; https://www.zanikleobce.cz/misto/1010-varvazov/
+
+### Read-back po opravách
+- 40338: 7/7 faktů v každé z jazykových řad CS/DE/EN/ES/FR/IT/NL; 0 rozdílů českého masteru vůči translations.cs; 0 prázdných titulů/textů; 0 duplicitních ID; status=validated, data_version=1.
+- Finální agregovaný read-back celého rozsahu po těchto opravách: 24 řádků, 127 faktů; 0 chyb statusu/verze, 0 rozdílů počtu překladů, 0 prázdných masterů či překladů, 0 duplicitních fact ID, 0 duplicitních root URL, 0 faktových URL chybějících v root sources, 0 null faktových poloh a 0 chybějících vazeb location.source do root sources.
+- E2 24/24 PASS; E3 24/24 PASS; technický read-back 24/24 PASS. Konečný stav zůstává **PASS WITH NOTE** kvůli devíti záměrně nevyplněným vstupním bodům pošt/výdejních míst. Bez publikace, zálohy, read-only locku a Neon importu.
