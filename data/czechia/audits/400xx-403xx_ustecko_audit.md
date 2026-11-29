@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
-**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302 a 40313 doplněno pět nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech pět nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 10 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313), u 40302 a 40313 zůstává poznámka k neověřenému výdejnímu místu; pokračovat 40317; závěrečné kontroly otevřené.  
+**Stav:** IN_PROGRESS / REVIEW REQUIRED — tematický průzkum všech 24 PSČ uzavřen; v 40001, 40302, 40313 a 40317 doplněno šest nových faktů a několik věcných oprav; strukturální/geografické opravy dokončeny; sémantická kontrola původních překladů 24/24 uzavřena, všech šest nových faktů má 7 jazykových verzí ověřených read-backem; věcná kontrola zdrojů uzavřena pro 11 PSČ (40001, 40002, 40003, 40004, 40007, 40010, 40011, 40301, 40302, 40313, 40317), u 40302, 40313 a 40317 zůstává poznámka k neověřenému vstupnímu bodu výdejního místa; pokračovat 40321; závěrečné kontroly otevřené.  
 **Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
 
 ## 1. Přesný inventář
@@ -132,7 +132,7 @@ Ověřena aktuální `sequence.json` z main:
 
 ## 11. Auditní stav k checkpointu
 
-**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 117 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
+**IN PROGRESS / REVIEW REQUIRED — neoznačovat PASS.** Inventář 24 PSČ / 118 faktů, sequence/groups parity, strukturální screening, technická překladová úplnost, source-reference integrita, povolené kategorie a geografické enumy jsou ověřeny. Všech 18 původně chybějících/null poloh je doplněno a read-backem ověřeno; jediná nová null poloha u fact_006 (Rytina soutěska) je záměrná a zdůvodněná. Probíhá sémantická a stylistická kontrola všech cizojazyčných textů; první prokazatelné opravy jsou evidovány v oddílu 13. Věcná opora všech zdrojů, kontrola obsluhujících pošt a závěrečná kontrola duplicit zůstávají otevřené. Záznamy zůstávají ve stavu validated, data_version=1; žádná publikace, záloha ani read-only zamčení nebyly provedeny.
 
 ## 12. Dokončení všech původních null poloh podle geografické hierarchie
 
@@ -367,12 +367,12 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
 - PSČ 40313 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
-**Další PSČ:** 40317.
+**Další PSČ:** 40321.
 
 
 ## 24. Detailní kontrola překladů — 40317
 
-**Stav:** dokončeno pro celé PSČ 40317; všech 5 faktů zkontrolováno proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala kostel Narození Panny Marie a jeho stavební chronologii, záchranu Chabařovic před plánovanou těžbou, parametry rekultivace jezera Milada, správné rozlišení památníků a bojiště bitev 29.–30. 8. 1813 a archeologické nálezy v Roudníkách včetně bronzových esovitých záušnic. Všech šest překladů zachovává rozlišení srpnových bojů u Chlumce a Přestanova; nezaměňuje je se samostatným zářijovým střetnutím u Varvažova (40338). V tomto průchodu nebyla nalezena prokazatelná překladová chyba a nebyl proveden žádný zápis do Supabase.
+**Stav:** dokončeno pro celé PSČ 40317; původních 5 faktů bylo zkontrolováno proti českému master textu v DE/EN/ES/FR/IT/NL. Po doplnění fact_006 (hrad Kyšperk nad Unčínem) obsahuje záznam 6 faktů; nový fakt má úplné a významově sladěné verze ve všech 7 jazycích. Kontrola zahrnovala kostel Narození Panny Marie a jeho stavební chronologii, záchranu Chabařovic před plánovanou těžbou, parametry rekultivace jezera Milada, památníky bitvy 1813, archeologické nálezy v Roudníkách a nově hradní lokalitu v Unčíně.
 
 ### Read-back a validace
 
@@ -658,7 +658,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - 1 záměrná null poloha (Rytina soutěska, fact_006).
 - 0 chybných statusů/verzí; všechny záznamy zůstávají ve stavu validated, data_version=1.
 
-**Závěr:** detailní sémantická a stylistická kontrola překladů E2 je dokončena pro všech 24 PSČ a 112 původních faktů; čtyři nově doplněné fakty v 40001 a 40302 mají všech 7 jazykových verzí a cílený read-back. To není finální PASS celého auditu: nadále zbývá věcná kontrola opory zdrojů u jednotlivých tvrzení, kontrola oficiálních poštovních/správních údajů a závěrečná kontrola duplicit a tematického pokrytí. Publikace, záloha ani změna statusu nebyly provedeny.
+**Závěr:** detailní sémantická a stylistická kontrola překladů E2 je dokončena pro všech 24 PSČ a 112 původních faktů; šest nově doplněných faktů v 40001, 40302, 40313 a 40317 má všech 7 jazykových verzí a cílený read-back. To není finální PASS celého auditu: nadále zbývá věcná kontrola opory zdrojů u jednotlivých tvrzení, kontrola oficiálních poštovních/správních údajů a závěrečná kontrola duplicit a tematického pokrytí. Publikace, záloha ani změna statusu nebyly provedeny.
 
 **Další krok:** zahájit věcnou kontrolu zdrojů od PSČ 40001, poté pokračovat v pořadí inventáře. Nepublikovat ani neměnit status/data_version bez uzavření všech auditních bran a výslovného pokynu uživatele.
 
@@ -849,7 +849,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 
 **Výsledek PSČ 40301:** zdrojová kontrola uzavřena PASS bez věcných oprav. Záznam zůstává validated / data_version=1.
 
-**Další PSČ pro věcnou kontrolu zdrojů:** 40317.
+**Další PSČ pro věcnou kontrolu zdrojů:** 40321.
 
 
 ## 46. Dodatečný tematický průzkum a doplnění — 40001 (2026-11-29)
@@ -893,7 +893,7 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - Správní údaje zůstaly: city Ústí nad Labem, district Sebuzín, county Ústí nad Labem, state Ústecký kraj. Pole `access_point_verified` zůstává false: dohledaný záznam uvádí VM Sebuzín 279 (výdejní místo), nikoli jednoznačně ověřenou klasickou poštu. Bez oficiálního potvrzení nebyla provedena změna těchto polí.
 - Read-back: 40302 má nyní 6 faktů a 6 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků. Nové ID fact_005 a fact_006 jsou přítomna ve všech sedmi jazycích.
 - Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
-- **Nový součet rozsahu:** 24 PSČ / 117 faktů. Pokračovat věcnou kontrolou zdrojů u 40317.
+- **Nový součet rozsahu:** 24 PSČ / 118 faktů. Pokračovat věcnou kontrolou zdrojů u 40321.
 
 
 ## 48. Věcná kontrola zdrojů a tematické doplnění — 40313 (2026-11-29)
@@ -914,3 +914,30 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 - Read-back: 40313 má 4 fakty a 4 položky v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků. Nové fact_004 je přítomno ve všech sedmi jazycích.
 - Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
 - **Nový součet rozsahu:** 24 PSČ / 117 faktů. Pokračovat věcnou kontrolou zdrojů u 40317.
+
+
+## 49. Věcná kontrola zdrojů a tematické doplnění — 40317 (2026-11-29)
+
+**Stav:** faktový audit 40317 — PASS WITH NOTE. Původních pět faktů bylo ověřeno; doplněn šestý fakt pro část Unčín, která patří do geografického rozsahu tohoto PSČ.
+
+### Ověření a opravy existujících faktů
+1. **fact_001 — historické jádro Chabařovic:** zdroje města, NPÚ a církevní evidence podporují kostel, starou radnici a Mariánský sloup. Do faktového textu nebyl přidán další nesouvisející příběh; při následné revizi lze zvážit doplnění městského privilegia z roku 1549.
+2. **fact_002 — těžba a hornická stávka:** opraveno příliš kategorické tvrzení, že šlo o první masovou stávku přímo v Chabařovicích. Text nyní popisuje Chabařovice jako součást hlavního dění velké stávky v severočeském hnědouhelném revíru roku 1882 a uvádí přibližně 11 000 horníků podle historických studií. Zpřesněno, že vládní rozhodnutí z roku 1991 zrušilo plán demolice města; těžba v okolí pokračovala a v letech 1977–1997 pohltila šest sousedních obcí a stovky domů. Zdroje doplněny o akademickou studii a odbornou historickou publikaci.
+3. **fact_003 — jezero Milada:** chronologie napouštění a zpřístupnění zůstává podložena oficiálním webem jezera a podklady DIAMO; bez věcné změny.
+4. **fact_004 — památníky bitvy u Chlumce a Přestanova:** opraveno autorství ruského pomníku: architektonický návrh Pietro Nobile, sochařská výzdoba Josef Max. Ztráta ruky ruského velitele Alexandra Ostermanna-Tolstého je nyní výslovně označena jako místní pověst, nikoli jistá historická skutečnost. Hromadný hrob je popsán jako hrob tisíců padlých, bez nepodložené přesné cifry 10 000.
+5. **fact_005 — kostel a raně středověké pohřebiště v Roudníkách:** odstraněn obecný wiki/sekundární zdroj; faktové zdroje omezeny na Státní archeologický seznam NPÚ a dokumentační záznam IISPP.
+
+### Nový fakt
+6. **fact_006 — hrad Kyšperk nad Unčínem:** nový fakt priority B, category history, map_category historical_monument. Hrad je v katastru Unčín u Krupky, tedy v geografickém rozsahu PSČ 40317. První písemná zpráva 1318/1319 spojuje hrad s Otou z Bergova; střežil obchodní cestu do Saska, kolem roku 1390 jej přestavěl Jan z Jenštejna a roku 1433 jej dobyl Jakoubek z Vřesovic. Datace požáru je v pramenech rozdílná: NPÚ uvádí 1526, archeologický archiv 1519; text proto používá „první polovina 16. století“ a rozdíl výslovně uvádí. Kulturní památka chráněná od 3. 5. 1958, zároveň ÚAN I. Oficiální web Krupky uvádí zákaz vstupu do areálu od 3. 7. 2024; tato informace je zachována jako návštěvní upozornění. Poloha je approximate, ne exact. Všech 7 jazykových verzí ověřeno read-backem.
+   - NPÚ ISAD: https://isad.npu.cz/hrad-kysperk-zricenina-261
+   - NPÚ Památkový katalog: https://pamatkovykatalog.cz/pravni-ochrana/zricenina-hradu-kysperk-155063
+   - Visit Krupka: https://www.visitkrupka.cz/cs/tipy-na-vylet/hrad-kysperk.html
+   - Archeologický archiv: https://digiarchiv.aiscr.cz/print/BIB-0000188?lang=cs
+
+### Kontrola hranic a správních údajů
+- Unčín je výslovně uveden v geografické autoritě PSČ 40317; Kyšperk proto není sousední lokalita přidaná omylem.
+- Rozhledna Radejčín nebyla zařazena: ověřený zdroj ji umisťuje do katastrálního území Prackovice nad Labem, mimo PSČ 40317.
+- Správní údaje zůstaly city Chabařovice, district null, county Ústí nad Labem, state Ústecký kraj. `access_point_verified` zůstává false; oficiální poštovní záznam a přesný vstupní bod nebyly v tomto kroku znovu geodeticky ověřeny.
+- Read-back: 40317 má nyní 6 faktů a 6 položek v každé jazykové faktové řadě (CS/DE/EN/ES/FR/IT/NL); žádný český master text není kratší než 350 znaků.
+- Stav záznamu a data_version nebyly měněny; žádná publikace, záloha ani Neon import neprovedeny.
+- **Nový součet rozsahu:** 24 PSČ / 118 faktů. Pokračovat věcnou kontrolou zdrojů u 40321.
