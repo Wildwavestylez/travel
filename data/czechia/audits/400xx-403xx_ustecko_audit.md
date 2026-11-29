@@ -808,3 +808,23 @@ Po dokončení detailní kontroly všech 24 PSČ byl proveden nový agregovaný 
 **Výsledek PSČ 40010:** zdrojová kontrola uzavřena PASS WITH NOTE; opraveno označení pověsti a zpřesněna výška hlavního vrcholu. Záznam zůstává validated / data_version=1.
 
 **Další PSČ pro věcnou kontrolu zdrojů:** 40011.
+
+
+## 44. Věcná kontrola zdrojů — 40011
+
+**Stav:** 40011 — PASS. Všechny tři faktové řady mají přímou oporu v oficiálních městských, obvodních a odborných zdrojích; nebyla nutná věcná oprava.
+
+### Výsledek po jednotlivých faktových řadách
+
+1. **fact_001 — Erbenova vyhlídka:** město potvrzuje polohu na Brandtově výšině v 420 m n. m., otevření kamenné věže v roce 1933, její pojmenování po Alexandru Erbenovi (nikoli po K. J. Erbenovi) a zvýšení při obnově v roce 2006. Český rozhlas doplňuje historii předchozích rozhleden: první z roku 1888, zřícení dřevěné nástavby 1898, zničení druhé věže vichřicí 1903 a zásah bleskem do provizorní podezdívky 1911. ÚMO Severní Terasa potvrzuje celkovou výšku 15 m a oficiální zpřístupnění po navýšení 15. 10. 2006. Obsahově podloženo.
+2. **fact_002 — sídliště Severní Terasa:** odborná karta ÚSTÍ///AUSSIG potvrzuje soutěž vyhlášenou v roce 1962, 31 soutěžních týmů a vítěznou trojici Václav Krejčí, Josef Gabriel a Mojmír Böhm. ÚMO Severní Terasa potvrzuje podrobný územní plán z roku 1965 a zahájení první etapy v roce 1969. Oficiální stránka Centrálního parku potvrzuje původní název Park Družba od konce 60. let a dokončení poslední fáze v roce 1983 pod názvem Sady míru. Obsahově podloženo.
+3. **fact_003 — Bertino údolí:** ÚMO Severní Terasa potvrzuje pojmenování po Bertě/ Berthě Schaffnerové, její iniciativu k úpravě údolí na příměstský lesopark v 80. letech 19. století, historickou těžbu stříbra doloženou od roku 1438, pozůstatky štol, umělý vodopád vysoký 3,5 m a revitalizaci stezky v roce 2003. Oficiální městská brožura Vodopády potvrzuje vznik vodopádu v roce 1890; městská naučná stezka a místní zdroj doplňují přírodní a geologické informace. Obsahově podloženo.
+
+### Správní údaje a zdrojová integrita
+
+- Česká pošta potvrzuje pobočku 40011 na adrese Stříbrnická 3034/10, Ústí nad Labem–Severní Terasa; okres Ústí nad Labem a Ústecký kraj. Metadata city/county/state/district (Ústí nad Labem / Ústí nad Labem / Ústecký kraj / Severní Terasa) jsou správná.
+- Agregovaný read-back: 3/3 faktů v každém jazyce cs/de/en/es/fr/it/nl; 0 českých master textů pod 350 znaků; 0 prázdných překladových polí; 0 chybějících root_sources; 0 duplicitních root URL.
+
+**Výsledek PSČ 40011:** zdrojová kontrola uzavřena PASS bez obsahových oprav. Záznam zůstává validated / data_version=1.
+
+**Další PSČ pro věcnou kontrolu zdrojů:** 40301.
