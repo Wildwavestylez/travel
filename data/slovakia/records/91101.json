@@ -21,9 +21,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://visit.trencin.sk/trenciansky-hrad/",
+        "https://www.pamiatkynaslovensku.sk/hrad-trencin",
+        "https://trencin.sk/pre-obcanov/o-meste/historia-mesta/historia-trencina/"
       ],
       "map_category": "castle",
       "location": {
@@ -43,8 +43,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s4",
-        "s5"
+        "https://visit.trencin.sk/en/roman-inscription-on-the-rock/",
+        "https://vici.org/vici/16479/"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -64,8 +64,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s6",
-        "s7"
+        "https://visit.trencin.sk/prve-pisomne-pramene-o-meste/",
+        "https://slovakia.travel/en/trencin"
       ],
       "map_category": "historic_city",
       "location": null
@@ -77,9 +77,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s8",
-        "s9",
-        "s10"
+        "https://trencin.sk/archivne-okienko/jezuiti-v-luteranskom-rime-370-rokov-gymnazia-v-trencine/",
+        "https://www.pamiatkynaslovensku.sk/vyhladavanie-trencin-kostol-sv-frantiska-xaverskeho",
+        "https://trnava-vuc.sk/wp-content/uploads/2022/05/4762-1-sakralne-cykloturisticke-trasy-v-okoli-dunaja-svk.pdf"
       ],
       "map_category": "religious_site",
       "location": {
@@ -99,8 +99,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s11",
-        "s12"
+        "https://visit.trencin.sk/en/synagogue-synagoga/",
+        "https://www.pamiatkynaslovensku.sk/trencin-neologicka-synagoga"
       ],
       "map_category": "religious_site",
       "location": {
@@ -120,9 +120,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s13",
-        "s14",
-        "s15"
+        "https://trencin.sk/aktuality/oslavy-prvej-pisomnej-zmienky-o-opatovej-nad-vahom/",
+        "https://visit.trencin.sk/trasa-02-trencin-trencianske-teplice-cez-opatovu/",
+        "https://www.pamiatkynaslovensku.sk/opatova-trencin-kostol-sv-stanislava"
       ],
       "map_category": "religious_site",
       "location": {
@@ -142,9 +142,9 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s16",
-        "s17",
-        "s18"
+        "https://visit.trencin.sk/podujatia/?id=8769",
+        "https://visit.trencin.sk/trasa-15-trencin-trencianske-teplice-cez-kubricu/",
+        "https://poi.oma.sk/n810409378"
       ],
       "map_category": "nature",
       "location": {
@@ -164,9 +164,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s19",
-        "s20",
-        "s21"
+        "https://trencin.sk/wp-content/uploads/2018/01/Kronika-mesta-Trenc%CC%8Ci%CC%81n-%E2%80%93-rok-2009.pdf",
+        "https://www.pamiatkynaslovensku.sk/trencianske-biskupice-trencin-kostol-sv-kozmu-a-damiana",
+        "https://apsida.sk/c/8542/trencin-biskupice"
       ],
       "map_category": "religious_site",
       "location": {
@@ -197,151 +197,126 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Visit Trenčín – Trenčiansky hrad",
       "url": "https://visit.trencin.sk/trenciansky-hrad/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Pamiatky na Slovensku – Hrad Trenčín",
       "url": "https://www.pamiatkynaslovensku.sk/hrad-trencin",
       "type": "specialist"
     },
     {
-      "id": "s3",
       "title": "Mesto Trenčín – História mesta",
       "url": "https://trencin.sk/pre-obcanov/o-meste/historia-mesta/historia-trencina/",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Visit Trenčín – Roman inscription on the rock",
       "url": "https://visit.trencin.sk/en/roman-inscription-on-the-rock/",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Vici.org – Trenčín Laugaricio Roman inscription, geolocation",
       "url": "https://vici.org/vici/16479/",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Visit Trenčín – Prvé písomné pramene o meste",
       "url": "https://visit.trencin.sk/prve-pisomne-pramene-o-meste/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Slovakia.travel – Trenčín, history and historic centre",
       "url": "https://slovakia.travel/en/trencin",
       "type": "official"
     },
     {
-      "id": "s8",
       "title": "Mesto Trenčín – Jezuiti v luteránskom Ríme: 370 rokov gymnázia",
       "url": "https://trencin.sk/archivne-okienko/jezuiti-v-luteranskom-rime-370-rokov-gymnazia-v-trencine/",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Pamiatky na Slovensku – Kostol sv. Františka Xaverského, Trenčín",
       "url": "https://www.pamiatkynaslovensku.sk/vyhladavanie-trencin-kostol-sv-frantiska-xaverskeho",
       "type": "specialist"
     },
     {
-      "id": "s10",
       "title": "Trenčiansky samosprávny kraj – Rehoľné rády v dunajskom regióne",
       "url": "https://trnava-vuc.sk/wp-content/uploads/2022/05/4762-1-sakralne-cykloturisticke-trasy-v-okoli-dunaja-svk.pdf",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Visit Trenčín – Synagogue",
       "url": "https://visit.trencin.sk/en/synagogue-synagoga/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Pamiatky na Slovensku – Neologická synagóga v Trenčíne",
       "url": "https://www.pamiatkynaslovensku.sk/trencin-neologicka-synagoga",
       "type": "specialist"
     },
     {
-      "id": "s13",
       "title": "Mesto Trenčín – Oslavy prvej písomnej zmienky o Opatovej nad Váhom",
       "url": "https://trencin.sk/aktuality/oslavy-prvej-pisomnej-zmienky-o-opatovej-nad-vahom/",
       "type": "official"
     },
     {
-      "id": "s14",
       "title": "Visit Trenčín – Trasa Trenčín – Trenčianske Teplice cez Opatovú",
       "url": "https://visit.trencin.sk/trasa-02-trencin-trencianske-teplice-cez-opatovu/",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "Pamiatky na Slovensku – Kostol sv. Stanislava v Opatovej",
       "url": "https://www.pamiatkynaslovensku.sk/opatova-trencin-kostol-sv-stanislava",
       "type": "specialist"
     },
     {
-      "id": "s16",
       "title": "Visit Trenčín – Prameň, ktorý rozpráva: Kubranská kyselka",
       "url": "https://visit.trencin.sk/podujatia/?id=8769",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Mesto Trenčín – Kubrá a Kubrica, prírodné a historické súvislosti",
       "url": "https://visit.trencin.sk/trasa-15-trencin-trencianske-teplice-cez-kubricu/",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "OpenStreetMap / OMA – Kubranská kyselka, location",
       "url": "https://poi.oma.sk/n810409378",
       "type": "specialist"
     },
     {
-      "id": "s19",
       "title": "Mesto Trenčín – Kronika mesta 2009, dejiny Trenčianskych Biskupíc",
       "url": "https://trencin.sk/wp-content/uploads/2018/01/Kronika-mesta-Trenc%CC%8Ci%CC%81n-%E2%80%93-rok-2009.pdf",
       "type": "official"
     },
     {
-      "id": "s20",
       "title": "Pamiatky na Slovensku – Kostol sv. Kozmu a Damiána v Trenčianskych Biskupiciach",
       "url": "https://www.pamiatkynaslovensku.sk/trencianske-biskupice-trencin-kostol-sv-kozmu-a-damiana",
       "type": "specialist"
     },
     {
-      "id": "s21",
       "title": "Apsida – Trenčín-Biskupice, kostol sv. Kozmu a Damiána",
       "url": "https://apsida.sk/c/8542/trencin-biskupice",
       "type": "specialist"
     },
     {
-      "id": "s22",
       "title": "Slovenská pošta – Zoznam vybraných pôšt, Trenčín 1, PSČ 91101",
       "url": "https://www.posta.sk/en/files/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
       "type": "official"
     },
     {
-      "id": "s23",
       "title": "Slovenská pošta – Vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s24",
       "title": "PSČ 911 01 – zoznam obcí a mestských častí Trenčína",
       "url": "https://www.pscpsc.eu/sk?psc=911-01",
       "type": "other"
     },
     {
-      "id": "s25",
       "title": "OpenStreetMap / OMA – Mierové námestie, Trenčín, representative point",
       "url": "https://trencin.oma.sk/u/mierove-namestie",
       "type": "specialist"
