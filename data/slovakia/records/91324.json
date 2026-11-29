@@ -21,9 +21,9 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s8",
-        "s9",
-        "s10"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_32aecae3-43d0-4251-9915-5ff7bdf6870e",
+        "https://www.kastielpatrovec.sk/",
+        "https://poi.oma.sk/n11656213880"
       ],
       "map_category": "architecture",
       "location": {
@@ -43,9 +43,9 @@
       "category": "nature_and_landscape",
       "priority": "C",
       "sources": [
-        "s11",
-        "s12",
-        "s13"
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
+        "https://turistika.oma.sk/-9514986",
+        "https://poi.oma.sk/n6425645351"
       ],
       "map_category": "nature",
       "location": {
@@ -65,9 +65,9 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s14",
-        "s15",
-        "s16"
+        "https://www.geology.sk/wp-content/uploads/documents/foto/MS/2006_2_109-123.pdf",
+        "https://www.velkahradna.sk/obec/historia-obce",
+        "https://www.mindat.org/loc-159474.html"
       ],
       "map_category": "technical_heritage",
       "location": {
@@ -87,9 +87,9 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s2",
-        "s3",
-        "s7"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_da29d572-3f57-45ef-8ace-d958d4d4c1aa",
+        "https://www.svinna.sk/historia-obce.html",
+        "https://mojafarnost.sk/kostoly/kostol-svinna-povysenia-svateho-kriza"
       ],
       "map_category": "religious_site",
       "location": {
@@ -109,10 +109,10 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s2",
-        "s4",
-        "s5",
-        "s6"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_da29d572-3f57-45ef-8ace-d958d4d4c1aa",
+        "https://www.svinna.sk/osobnosti-obce.html",
+        "https://www.gmab.sk/hlavna-stranka/o-galerii/autori-v-zbierkach-gmab/autori-v-zbierkach-gmab-g-k/gross-hugo-1894-1971.html",
+        "https://poi.oma.sk/n5979720164"
       ],
       "map_category": "personality",
       "location": {
@@ -132,7 +132,7 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s17"
+        "https://hornany.sk/obec-3/historia-casova-os/"
       ],
       "map_category": "local_culture",
       "location": {
@@ -152,8 +152,8 @@
       "category": "heritage_and_monuments",
       "priority": "D",
       "sources": [
-        "s18",
-        "s19"
+        "https://www.pamiatkynaslovensku.sk/hornany-kostol-sedembolestnej-panny-marie",
+        "https://poi.oma.sk/w128490285"
       ],
       "map_category": "religious_site",
       "location": {
@@ -169,121 +169,101 @@
   ],
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Svinná – Pošta Svinná, PSČ 913 24 a doručovanie pre tri obce",
       "url": "https://www.svinna.sk/posta.html",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Ústredný portál verejnej správy – informácie o obci Svinná",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_da29d572-3f57-45ef-8ace-d958d4d4c1aa",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Obec Svinná – história obce a sakrálne pamiatky",
       "url": "https://www.svinna.sk/historia-obce.html",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Obec Svinná – osobnosti obce: Ján Haranta a Hugo Gross",
       "url": "https://www.svinna.sk/osobnosti-obce.html",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Galéria Miloša Alexandra Bazovského – Hugo Gross (1894–1971)",
       "url": "https://www.gmab.sk/hlavna-stranka/o-galerii/autori-v-zbierkach-gmab/autori-v-zbierkach-gmab-g-k/gross-hugo-1894-1971.html",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "OpenStreetMap / OMA – Obecný úrad Svinná, súradnice a poloha",
       "url": "https://poi.oma.sk/n5979720164",
       "type": "other"
     },
     {
-      "id": "s7",
       "title": "Mojafarnost.sk – Kostol Povýšenia Svätého kríža, Svinná, GPS",
       "url": "https://mojafarnost.sk/kostoly/kostol-svinna-povysenia-svateho-kriza",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Ústredný portál verejnej správy – Veľká Hradná, administratívne údaje",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_32aecae3-43d0-4251-9915-5ff7bdf6870e",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Kaštieľ Patrovec – história panstva a rekonštrukcia (2026)",
       "url": "https://www.kastielpatrovec.sk/",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "OpenStreetMap / OMA – Kaštieľ Patrovec, GPS a poloha",
       "url": "https://poi.oma.sk/n11656213880",
       "type": "other"
     },
     {
-      "id": "s11",
       "title": "Správa CHKO Biele Karpaty – Prírodná pamiatka Svinica",
       "url": "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "OpenStreetMap / OMA – Náučný chodník Potok Svinica a okolie, trasa",
       "url": "https://turistika.oma.sk/-9514986",
       "type": "other"
     },
     {
-      "id": "s13",
       "title": "OpenStreetMap / OMA – informačný panel náučného chodníka v Patrovci, GPS",
       "url": "https://poi.oma.sk/n6425645351",
       "type": "other"
     },
     {
-      "id": "s14",
       "title": "Geologický ústav SAV – Magnetitová mineralizácia na lokalite Železník",
       "url": "https://www.geology.sk/wp-content/uploads/documents/foto/MS/2006_2_109-123.pdf",
       "type": "university"
     },
     {
-      "id": "s15",
       "title": "Obec Veľká Hradná – história obce a staré banské práce na Železníku",
       "url": "https://www.velkahradna.sk/obec/historia-obce",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Mindat – Železník, mineral locality and coordinates",
       "url": "https://www.mindat.org/loc-159474.html",
       "type": "specialist"
     },
     {
-      "id": "s17",
       "title": "Obec Horňany – história obce a panský pivovar",
       "url": "https://hornany.sk/obec-3/historia-casova-os/",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "Pamiatky na Slovensku – Kostol Sedembolestnej Panny Márie, Horňany",
       "url": "https://www.pamiatkynaslovensku.sk/hornany-kostol-sedembolestnej-panny-marie",
       "type": "specialist"
     },
     {
-      "id": "s19",
       "title": "OpenStreetMap / OMA – kostol v Horňanoch, poloha a alternatívne označenie",
       "url": "https://poi.oma.sk/w128490285",
       "type": "other"
     },
     {
-      "id": "s20",
       "title": "Slovenská pošta – oficiálne vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
