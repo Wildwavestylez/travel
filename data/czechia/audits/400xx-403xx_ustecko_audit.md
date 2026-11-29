@@ -481,3 +481,24 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40331 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40332.
+
+
+## 30. Detailní kontrola překladů — 40332
+
+**Stav:** dokončeno pro celé PSČ 40332; všech 6 faktů zkontrolováno proti českému master textu ve všech šesti cílových jazycích (DE/EN/ES/FR/IT/NL). Kontrola zahrnovala historii měděných závodů a právní status židovského podniku za okupace, nejistotu počátků těžby u štoly Anna, architektonickou terminologii kostela v Roztokách, rozlišení kostela a starší kaple v Povrlech, středověké johanitské vazby a správní vývoj Neštědic.
+
+### Provedená oprava
+
+- **fact_003 / DE, EN, ES, FR, IT, NL:** doslovné překlady výrazu „jednolodní centrální stavba“ byly v některých jazycích neidiomatické nebo nejasné. Formulace byly zpřesněny tak, aby jasně vyjadřovaly centrální půdorys a jedinou, osmibokou loď kostela. Německá verze používá „einschiffiger Zentralbau“, ostatní jazyky nyní výslovně popisují centrální půdorys a jednu loď.
+- Dřívější oprava nizozemského výrazu „voor de oorlog“ na „voor de oorlogsinspanning“ u fact_001 zůstává správná; při detailní kontrole byla potvrzena.
+
+### Read-back a validace
+
+- Opraveno 6 překladových polí (text fact_003 v DE/EN/ES/FR/IT/NL); cílený read-back potvrdil nové znění.
+- 6/6 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40332 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40334.
