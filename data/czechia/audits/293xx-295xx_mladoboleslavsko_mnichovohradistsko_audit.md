@@ -322,4 +322,33 @@ Hash rozsahu:
 
 Při spuštění zálohovací funkce došlo k timeoutu volajícího SQL požadavku, proto nebylo spuštění opakováno naslepo. Následná kontrola Dropboxu potvrdila vytvořenou složku a všechny tři soubory; manifest byl samostatně načten a ověřen. Záloha je tedy potvrzena podle výsledného stavu Dropboxu, nikoli podle samotného HTTP/SQL požadavku.
 
-**Konečný stav bloku:** OBSAHOVÉ KONTROLY PASS · ADMINISTRATIVNÍ JSON PASS (40/40 county + state; 39× Mladá Boleslav, 1× Praha-východ) · 40/40 PSČ V5/PUBLISHED · 332 FAKTŮ. Původní záloha 2026-11-28 je administrativně správná, ale neobsahuje čtyři nová fakta a jejich mapové body z 2026-11-29; nová záloha čeká na výslovný pokyn.
+**Konečný stav bloku:** OBSAHOVÉ KONTROLY PASS · ADMINISTRATIVNÍ JSON PASS (40/40 county + state; 39× Mladá Boleslav, 1× Praha-východ) · 40/40 PSČ V5/PUBLISHED · 332 FAKTŮ · 332 MAPOVÝCH BODŮ · NOVÁ ZÁLOHA VERIFIED 2026-11-29; původní záloha přesunuta do Dropbox Deleted files.
+
+
+## 8.3 Nová záloha po doplnění čtyř faktů — 2026-11-29
+
+Původní záloha z 2026-11-28 byla nahrazena novým snapshotem až po úspěšném vytvoření a ověření nové zálohy.
+
+**Nová složka Dropbox:**
+`/Apps/TRAVEL-Backup-Kalsped/TRAVEL_BACKUP/AUDITED/CZ_AUDIT_MLADABOLESLAVSKO_29301-29501_2026-11-29T01-12-39-277Z/`
+
+Obsah nové zálohy:
+- `backup.json` — 40 poštovních záznamů, 332 mapových bodů a 1 validační schéma; 2 953 474 bajtů.
+- `restore.sql` — obnovovací SQL; 2 654 247 bajtů.
+- `manifest.json` — přesný rozsah, počty, SHA-256 a výsledek validace; 2 444 bajtů.
+
+**Ověření:**
+- Před exportem proběhl read-only preview: 40/40 přesných českých PSČ, 332 mapových bodů, 1 validační schéma.
+- Výsledek zálohovací funkce: `BACKUP_AND_READBACK_VERIFIED`.
+- `validation.status=VERIFIED`, `readback_verified=true`, `all_three_files_sha256_verified=true`.
+- SHA-256 každého ze tří souborů byl porovnán s read-backem z Dropboxu a shoduje se.
+- Nový manifest byl samostatně načten zpět z Dropboxu; potvrzuje 40 PSČ, 332 mapových bodů a stejný scope hash `79892fb5826162f47c382400b3e2ee9f2c87afc6d029cbec05ce5973c83434f0`.
+- Export obsahuje čtyři nová fakta a jejich mapové body doplněné 2026-11-29.
+- Záloha je pouze pro přesný rozsah 40 českých PSČ; žádné databázové zápisy nebyly provedeny.
+
+**Původní záloha odstraněna z aktivní cesty Dropboxu:**
+`/Apps/TRAVEL-Backup-Kalsped/TRAVEL_BACKUP/AUDITED/CZ_AUDIT_MLADABOLESLAVSKO_29301-29501_2026-11-28T19-45-39-214Z/`
+
+Dropbox operace `delete` skončila stavem `completed`, položka byla přesunuta do oblasti Deleted files a původní cesta následně vrátila `NOT_FOUND`. Nejde o trvalé vymazání; Dropbox umožňuje obnovu smazaných souborů/složek podle svého retenčního režimu.
+
+**Konečný stav:** 40/40 PSČ V5/published · 332 faktů · 332 mapových bodů · administrativní JSON 40/40 · nová záloha VERIFIED · stará záloha odstraněna z aktivní cesty. Bez read-only locku a bez Neon importu.
