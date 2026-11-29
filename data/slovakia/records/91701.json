@@ -1,4 +1,592 @@
 {
   "postcode": "91701",
-  "status": "placeholder"
+  "city": "Trnava",
+  "district": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "representative_place": "Historické centrum Trnavy – okolie Trojičného námestia",
+  "representative_point": {
+    "lat": 48.37796175,
+    "lon": 17.5855279
+  },
+  "access_point": {
+    "lat": 48.37796175,
+    "lon": 17.5855279
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Trnava – první svobodné královské město na Slovensku",
+      "text": "Trnava vyrostla na křižovatce obchodních cest; první písemná zmínka o ní pochází z roku 1211. Roku 1238 jí uherský král Béla IV. udělil výsady svobodného královského města jako prvnímu městu na území dnešního Slovenska. Přímé podřízení koruně a městská privilegia podpořily rozvoj řemesel, obchodu i pravidelného městského půdorysu. Ve 13. století opevněné město zaujímalo přibližně 56 hektarů. Roku 1543 se sem po osmanském dobytí Ostřihomi přestěhoval její arcibiskup a kapitula; Trnava se na téměř tři století stala významným církevním a kulturním centrem Uherského království. Historické jádro je městskou památkovou rezervací od roku 1987.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.trnava.sk/stranka/historia-a-pamiatky",
+        "https://www.trnava.sk/content/files/transparentnost/vyrocna_sprava2023.pdf",
+        "https://slovakia.travel/en/trnava"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Historické centrum Trnavy – reprezentativní bod u Městské věže",
+        "address": "Trojičné námestie 1, 917 01 Trnava, Slovakia",
+        "lat": 48.37796175,
+        "lon": 17.5855279,
+        "type": "historic_district",
+        "accuracy": "area_representative",
+        "source": "https://www.trnava.sk/registre/417/trnava-tourism"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Katedrála sv. Jana Křtitele a monumentální univerzitní oltář",
+      "text": "Raně barokní Katedrála sv. Jana Křtitele vznikla jako součást univerzitního areálu. Italský stavitel Pietro Spazzo ji dokončil k vysvěcení roku 1637; jednolodní chrám s dvojicí věží měří přibližně 61 metrů na délku a 28 metrů na šířku. Jeho nejvýraznějším dílem je monumentální celodřevěný hlavní oltář dokončený roku 1640. Na jeho tvorbě se podíleli vídeňští mistři B. Knilling a V. Knoth spolu s trnavským řezbářem V. Stadlerem a mistrem Ferdinandem z Cífera. Oltář je vysoký 20,3 metru a široký 14,8 metru. Od roku 1977 je chrám metropolitní katedrálou; v roce 2003 jej navštívil papež Jan Pavel II.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.trnava.sk/stranka/historia-a-pamiatky",
+        "https://slovakia.travel/en/cathedral-of-st-john-the-baptist-trnava",
+        "https://www.truni.sk/en/city-trnava-0",
+        "https://www.crz.gov.sk/zmluva/12862466/",
+        "https://trnava.oma.sk/u/univerzitne-namestie/1"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Katedrála sv. Jana Křtitele",
+        "address": "Univerzitné námestie 1, 917 01 Trnava, Slovakia",
+        "lat": 48.3798552,
+        "lon": 17.5880016,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://trnava.oma.sk/u/univerzitne-namestie/1"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Renesanční Městská věž s hodinami ze 17. a 18. století",
+      "text": "Městská věž na Trojičném náměstí byla postavena roku 1574 jako pozorovatelna a dodnes patří k nejvýraznějším symbolům Trnavy. Osmipodlažní stavba dosahuje výšky 57 metrů; vyhlídková ochodza se nachází 29 metrů nad zemí a vede k ní 143 schodů. Po požáru původního hodinového stroje byl roku 1729 instalován nový mechanismus, který ovládá pět ciferníků. Zvony pocházejí z roku 1692 a odbíjejí čtvrthodiny i celé hodiny. Na jižním průčelí se dochovaly jediné historické sluneční hodiny ve městě. Věž dnes slouží také jako sídlo turistického informačního centra.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "https://www.trnava.sk/stranka/historia-a-pamiatky",
+        "https://www.trnava.sk/registre/417/trnava-tourism",
+        "https://www.regiontrnava.sk/produkt/mestska-veza"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Městská věž Trnava",
+        "address": "Trojičné námestie 1, 917 01 Trnava, Slovakia",
+        "lat": 48.37796175,
+        "lon": 17.5855279,
+        "type": "lookout_tower",
+        "accuracy": "exact",
+        "source": "https://www.trnava.sk/registre/417/trnava-tourism"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Synagoga Status Quo Ante – židovská paměť a současné umění",
+      "text": "Dvojvěžová synagoga židovské obce Status Quo Ante byla postavena v letech 1891–1897 podle projektu vídeňského architekta Jakoba Gartnera. Její neomítané cihlové průčelí a bazilikálně uspořádaný modlitební prostor s ženskou galerií nesenou litinovými sloupy patří k výrazným dokladům židovské architektury na západním Slovensku. Po druhé světové válce byla budova využívána jako sklad a poškodila ji přestavba i požár. Galéria Jána Koniarka ji získala v roce 1994 a proměnila v Centrum současného umění; vlastník ji obnovil v letech 2015–2016. Před vstupem stojí památník obětem holokaustu. Trnava měla roku 1930 přibližně 2 728 židovských obyvatel.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.regiontrnava.sk/produkt/synagoga-status-quo-ante",
+        "https://www.slovak-jewish-heritage.org/sk/pamiatky-cesty/trnava-synagoga-status-quo-ante/",
+        "https://www.gjk.sk/kontakt",
+        "https://www.slovak-jewish-heritage.org/route-sites/trnava-status-quo-ante-synagogue/"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Synagoga Status Quo Ante – Centrum současného umění",
+        "address": "Halenárska 2, 917 01 Trnava, Slovakia",
+        "lat": 48.378028,
+        "lon": 17.59,
+        "type": "synagogue",
+        "accuracy": "exact",
+        "source": "https://www.slovak-jewish-heritage.org/sk/pamiatky-cesty/trnava-synagoga-status-quo-ante/"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Alfréd Wetzler – trnavský rodák, který podal svědectví o Osvětimi",
+      "text": "V Trnavě se 10. května 1918 narodil Alfréd Wetzler, pozdější spisovatel vystupující pod jménem Jozef Lánik. Za protižidovských opatření musel opustit gymnázium a roku 1942 byl deportován přes tábor v Seredi do Auschwitz-Birkenau. Dne 7. dubna 1944 se mu podařilo uprchnout společně s Rudolfem Vrbou. Po příchodu na Slovensko oba muži v Žilině podali podrobné svědectví o organizaci tábora, vraždění vězňů a fungování vyhlazovacího systému; jejich zpráva se dostala k židovským představitelům, spojencům i dalším institucím. Wetzlerovu památku připomíná pamětní deska uvnitř trnavské synagogy na Halenárské ulici.",
+      "category": "people",
+      "priority": "A",
+      "sources": [
+        "https://www.trnava.sk/userfiles/file/nzr%20november%20web%281%29.pdf",
+        "https://lekcja.auschwitz.org/en_15_ucieczki/sco_27.html",
+        "https://www.auschwitz.org/en/history/informing-the-world/reports-by-auschwitz-escapees/",
+        "https://www.vets.cz/vpm/mista/obec/3646-trnava/Halen%C3%A1rska/"
+      ],
+      "map_category": "personality",
+      "location": {
+        "name": "Pamětní deska Alfréda Wetzlera v synagoze Status Quo Ante",
+        "address": "Halenárska 2, 917 01 Trnava, Slovakia",
+        "lat": 48.378028,
+        "lon": 17.59,
+        "type": "memorial",
+        "accuracy": "exact",
+        "source": "https://www.vets.cz/vpm/mista/obec/3646-trnava/Halen%C3%A1rska/"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Gotický kostel sv. Heleny s oltářem z doby kolem roku 1500",
+      "text": "Kostel sv. Heleny patří k nejstarším dochovaným sakrálním stavbám Trnavy. Vznikl přibližně v polovině 14. století v blízkosti městského opevnění, původně jako špitální kostel. Později byla k původní svatyni přistavěna loď a v 17. století prošel objekt barokní úpravou; v 18. století přibyly kaple a sakristie. Na průčelí je plasticky zdobená edikula se sochami světců a v interiéru se zachovala gotická křížová klenba i pastoforium. Jižní kaple ukrývá výjimečný deskový oltář z doby kolem roku 1500, označovaný za nejstarší a jediný svého druhu v Trnavě.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "https://www.trnava.sk/stranka/historia-a-pamiatky",
+        "https://www.outdooractive.com/en/poi/dolne-povazie/kostol-sv.-heleny/802071067/",
+        "https://login.apsida.sk/c/1369/trnava-kostol-sv-heleny"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kostel sv. Heleny",
+        "address": "Hlavná 18/47, 917 01 Trnava, Slovakia",
+        "lat": 48.374007,
+        "lon": 17.587382,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.outdooractive.com/en/poi/dolne-povazie/kostol-sv.-heleny/802071067/"
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Koppelova vila – příběh židovské podnikatelské rodiny",
+      "text": "Koppelova vila na Zeleném kríčku je spojena s rodinou židovských podnikatelů a velkostatkářů, která po generace patřila k hospodářsky významným trnavským rodinám. Ignác Koppel si zde na přelomu 19. a 20. století vybudoval reprezentativní sídlo přestavbou starších objektů; vila získala historizující podobu a zahradu navazující na městské opevnění. V roce 1939 byl židovský majetek rodiny arizován a vila přešla pod nucenou správu. Ignác Koppel zůstal v Trnavě a podle dochovaných svědectví zahynul v koncentračním táboře. Dnes je vila sídlem Galérie Jána Koniarka a připomíná zároveň městskou architekturu i osud židovských obyvatel za holokaustu.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.trnava.sk/userfiles/file/NzR%20jun%2014%20eu.pdf",
+        "https://www.trnava.sk/userfiles/file/NzR%20j%C3%BAl%2014%20eu.pdf",
+        "https://www.gjk.sk/o-galerii",
+        "https://trnava.oma.sk/u/zeleny-kricok/3"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Koppelova vila – Galéria Jána Koniarka",
+        "address": "Zelený kríčok 3, 917 01 Trnava, Slovakia",
+        "lat": 48.3804922,
+        "lon": 17.5822313,
+        "type": "historic_villa",
+        "accuracy": "approximate",
+        "source": "https://trnava.oma.sk/u/zeleny-kricok/3"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "https://www.posta.sk/psc; https://www.posta.sk/files/683e96a095a74ed1797e3d31/manual-pre-implementaciu-produktov-expres-kurier-na-postu-a-balik-na-postu.pdf",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Slovenská pošta – vyhľadávanie PSČ a zoznam obslužných pôšt",
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-29",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "PSČ 917 01 je doloženo pro Trnavu 1 a pro konkrétní adresy v historickém centru a na Zelenom kríčku; Trnava má zároveň další samostatná geografická PSČ, proto tento záznam nepokrývá celé město.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Mesto Trnava – oficiální poloha turistického informačního centra a historické památky; oficiální adresy institucí a jejich geografické body ověřené proti mapovým a regionálním zdrojům."
+  },
+  "sources": [
+    {
+      "title": "Mesto Trnava – História a pamiatky",
+      "url": "https://www.trnava.sk/stranka/historia-a-pamiatky",
+      "type": "official"
+    },
+    {
+      "title": "Mesto Trnava – Výročná správa 2023, história mesta",
+      "url": "https://www.trnava.sk/content/files/transparentnost/vyrocna_sprava2023.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Slovakia.travel – Trnava",
+      "url": "https://slovakia.travel/en/trnava",
+      "type": "official"
+    },
+    {
+      "title": "Mesto Trnava – Trnava Tourism, adresa a GPS Mestskej veže",
+      "url": "https://www.trnava.sk/registre/417/trnava-tourism",
+      "type": "official"
+    },
+    {
+      "title": "Slovakia.travel – Katedrála sv. Jána Krstiteľa",
+      "url": "https://slovakia.travel/en/cathedral-of-st-john-the-baptist-trnava",
+      "type": "official"
+    },
+    {
+      "title": "Trnavská univerzita – City of Trnava",
+      "url": "https://www.truni.sk/en/city-trnava-0",
+      "type": "university"
+    },
+    {
+      "title": "Centrálny register zmlúv – adresa Univerzitného námestia 1",
+      "url": "https://www.crz.gov.sk/zmluva/12862466/",
+      "type": "official"
+    },
+    {
+      "title": "OpenStreetMap/OMA – Univerzitné námestie 1",
+      "url": "https://trnava.oma.sk/u/univerzitne-namestie/1",
+      "type": "specialist"
+    },
+    {
+      "title": "Región Trnava – Mestská veža",
+      "url": "https://www.regiontrnava.sk/produkt/mestska-veza",
+      "type": "regional"
+    },
+    {
+      "title": "Región Trnava – Synagóga Status Quo Ante",
+      "url": "https://www.regiontrnava.sk/produkt/synagoga-status-quo-ante",
+      "type": "regional"
+    },
+    {
+      "title": "Slovenská cesta židovského kultúrneho dedičstva – Trnavská synagóga Status Quo Ante",
+      "url": "https://www.slovak-jewish-heritage.org/sk/pamiatky-cesty/trnava-synagoga-status-quo-ante/",
+      "type": "specialist"
+    },
+    {
+      "title": "Galéria Jána Koniarka – kontakt a adresa synagógy",
+      "url": "https://www.gjk.sk/kontakt",
+      "type": "official"
+    },
+    {
+      "title": "Slovak Jewish Heritage – Trnava Status Quo Ante Synagogue",
+      "url": "https://www.slovak-jewish-heritage.org/route-sites/trnava-status-quo-ante-synagogue/",
+      "type": "specialist"
+    },
+    {
+      "title": "Mesto Trnava – príbeh rodiny Koppelovcov, 1. časť",
+      "url": "https://www.trnava.sk/userfiles/file/NzR%20jun%2014%20eu.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Mesto Trnava – príbeh rodiny Koppelovcov, 2. časť",
+      "url": "https://www.trnava.sk/userfiles/file/NzR%20j%C3%BAl%2014%20eu.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Galéria Jána Koniarka – história galérie a Koppelova vila",
+      "url": "https://www.gjk.sk/o-galerii",
+      "type": "official"
+    },
+    {
+      "title": "OpenStreetMap/OMA – Zelený kríčok 3",
+      "url": "https://trnava.oma.sk/u/zeleny-kricok/3",
+      "type": "specialist"
+    },
+    {
+      "title": "Mesto Trnava – miestna štúdia dejín a adresa Alfréda Wetzlera",
+      "url": "https://www.trnava.sk/userfiles/file/nzr%20november%20web%281%29.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Auschwitz Memorial – Escape on 7 April 1944",
+      "url": "https://lekcja.auschwitz.org/en_15_ucieczki/sco_27.html",
+      "type": "museum"
+    },
+    {
+      "title": "Auschwitz-Birkenau Memorial – Reports by Auschwitz escapees",
+      "url": "https://www.auschwitz.org/en/history/informing-the-world/reports-by-auschwitz-escapees/",
+      "type": "museum"
+    },
+    {
+      "title": "Vojenská pietní místa – pamětní deska Alfréda Wetzlera v Trnavě",
+      "url": "https://www.vets.cz/vpm/mista/obec/3646-trnava/Halen%C3%A1rska/",
+      "type": "specialist"
+    },
+    {
+      "title": "Experience Trnava Region – Kostol sv. Heleny",
+      "url": "https://www.outdooractive.com/en/poi/dolne-povazie/kostol-sv.-heleny/802071067/",
+      "type": "regional"
+    },
+    {
+      "title": "Apsida – Kostol sv. Heleny v Trnave",
+      "url": "https://login.apsida.sk/c/1369/trnava-kostol-sv-heleny",
+      "type": "specialist"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Historické centrum Trnavy – okolí Trojičného náměstí",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Trnava – první svobodné královské město na Slovensku",
+          "text": "Trnava vyrostla na křižovatce obchodních cest; první písemná zmínka o ní pochází z roku 1211. Roku 1238 jí uherský král Béla IV. udělil výsady svobodného královského města jako prvnímu městu na území dnešního Slovenska. Přímé podřízení koruně a městská privilegia podpořily rozvoj řemesel, obchodu i pravidelného městského půdorysu. Ve 13. století opevněné město zaujímalo přibližně 56 hektarů. Roku 1543 se sem po osmanském dobytí Ostřihomi přestěhoval její arcibiskup a kapitula; Trnava se na téměř tři století stala významným církevním a kulturním centrem Uherského království. Historické jádro je městskou památkovou rezervací od roku 1987."
+        },
+        {
+          "id": "fact_002",
+          "title": "Katedrála sv. Jana Křtitele a monumentální univerzitní oltář",
+          "text": "Raně barokní Katedrála sv. Jana Křtitele vznikla jako součást univerzitního areálu. Italský stavitel Pietro Spazzo ji dokončil k vysvěcení roku 1637; jednolodní chrám s dvojicí věží měří přibližně 61 metrů na délku a 28 metrů na šířku. Jeho nejvýraznějším dílem je monumentální celodřevěný hlavní oltář dokončený roku 1640. Na jeho tvorbě se podíleli vídeňští mistři B. Knilling a V. Knoth spolu s trnavským řezbářem V. Stadlerem a mistrem Ferdinandem z Cífera. Oltář je vysoký 20,3 metru a široký 14,8 metru. Od roku 1977 je chrám metropolitní katedrálou; v roce 2003 jej navštívil papež Jan Pavel II."
+        },
+        {
+          "id": "fact_003",
+          "title": "Renesanční Městská věž s hodinami ze 17. a 18. století",
+          "text": "Městská věž na Trojičném náměstí byla postavena roku 1574 jako pozorovatelna a dodnes patří k nejvýraznějším symbolům Trnavy. Osmipodlažní stavba dosahuje výšky 57 metrů; vyhlídková ochodza se nachází 29 metrů nad zemí a vede k ní 143 schodů. Po požáru původního hodinového stroje byl roku 1729 instalován nový mechanismus, který ovládá pět ciferníků. Zvony pocházejí z roku 1692 a odbíjejí čtvrthodiny i celé hodiny. Na jižním průčelí se dochovaly jediné historické sluneční hodiny ve městě. Věž dnes slouží také jako sídlo turistického informačního centra."
+        },
+        {
+          "id": "fact_004",
+          "title": "Synagoga Status Quo Ante – židovská paměť a současné umění",
+          "text": "Dvojvěžová synagoga židovské obce Status Quo Ante byla postavena v letech 1891–1897 podle projektu vídeňského architekta Jakoba Gartnera. Její neomítané cihlové průčelí a bazilikálně uspořádaný modlitební prostor s ženskou galerií nesenou litinovými sloupy patří k výrazným dokladům židovské architektury na západním Slovensku. Po druhé světové válce byla budova využívána jako sklad a poškodila ji přestavba i požár. Galéria Jána Koniarka ji získala v roce 1994 a proměnila v Centrum současného umění; vlastník ji obnovil v letech 2015–2016. Před vstupem stojí památník obětem holokaustu. Trnava měla roku 1930 přibližně 2 728 židovských obyvatel."
+        },
+        {
+          "id": "fact_005",
+          "title": "Alfréd Wetzler – trnavský rodák, který podal svědectví o Osvětimi",
+          "text": "V Trnavě se 10. května 1918 narodil Alfréd Wetzler, pozdější spisovatel vystupující pod jménem Jozef Lánik. Za protižidovských opatření musel opustit gymnázium a roku 1942 byl deportován přes tábor v Seredi do Auschwitz-Birkenau. Dne 7. dubna 1944 se mu podařilo uprchnout společně s Rudolfem Vrbou. Po příchodu na Slovensko oba muži v Žilině podali podrobné svědectví o organizaci tábora, vraždění vězňů a fungování vyhlazovacího systému; jejich zpráva se dostala k židovským představitelům, spojencům i dalším institucím. Wetzlerovu památku připomíná pamětní deska uvnitř trnavské synagogy na Halenárské ulici."
+        },
+        {
+          "id": "fact_006",
+          "title": "Gotický kostel sv. Heleny s oltářem z doby kolem roku 1500",
+          "text": "Kostel sv. Heleny patří k nejstarším dochovaným sakrálním stavbám Trnavy. Vznikl přibližně v polovině 14. století v blízkosti městského opevnění, původně jako špitální kostel. Později byla k původní svatyni přistavěna loď a v 17. století prošel objekt barokní úpravou; v 18. století přibyly kaple a sakristie. Na průčelí je plasticky zdobená edikula se sochami světců a v interiéru se zachovala gotická křížová klenba i pastoforium. Jižní kaple ukrývá výjimečný deskový oltář z doby kolem roku 1500, označovaný za nejstarší a jediný svého druhu v Trnavě."
+        },
+        {
+          "id": "fact_007",
+          "title": "Koppelova vila – příběh židovské podnikatelské rodiny",
+          "text": "Koppelova vila na Zeleném kríčku je spojena s rodinou židovských podnikatelů a velkostatkářů, která po generace patřila k hospodářsky významným trnavským rodinám. Ignác Koppel si zde na přelomu 19. a 20. století vybudoval reprezentativní sídlo přestavbou starších objektů; vila získala historizující podobu a zahradu navazující na městské opevnění. V roce 1939 byl židovský majetek rodiny arizován a vila přešla pod nucenou správu. Ignác Koppel zůstal v Trnavě a podle dochovaných svědectví zahynul v koncentračním táboře. Dnes je vila sídlem Galérie Jána Koniarka a připomíná zároveň městskou architekturu i osud židovských obyvatel za holokaustu."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Historisches Zentrum von Trnava – Umgebung des Dreifaltigkeitsplatzes",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Trnava – die erste freie Königsstadt der Slowakei",
+          "text": "Trnava entstand an der Kreuzung von Handelswegen; erstmals schriftlich erwähnt wurde die Stadt 1211. Im Jahr 1238 verlieh ihr der ungarische König Béla IV. als erster Stadt auf dem Gebiet der heutigen Slowakei die Privilegien einer freien Königsstadt. Die Rechte förderten Handwerk, Handel und einen regelmäßigen Stadtgrundriss. Im 13. Jahrhundert umfasste die befestigte Stadt etwa 56 Hektar. 1543 zogen nach der osmanischen Eroberung von Esztergom dessen Erzbischof und Kapitel nach Trnava; fast drei Jahrhunderte lang war die Stadt ein bedeutendes kirchliches und kulturelles Zentrum Ungarns. Die historische Altstadt ist seit 1987 ein Denkmalschutzgebiet."
+        },
+        {
+          "id": "fact_002",
+          "title": "Die Kathedrale Johannes des Täufers und ihr monumentaler Universitätsaltar",
+          "text": "Die frühbarocke Kathedrale entstand als Teil des Universitätskomplexes. Der italienische Baumeister Pietro Spazzo vollendete sie 1637. Die einschiffige Kirche mit zwei Türmen ist etwa 61 Meter lang und 28 Meter breit. Ihr bedeutendstes Kunstwerk ist der vollständig aus Holz gefertigte Hauptaltar von 1640. Daran wirkten die Wiener Meister B. Knilling und V. Knoth sowie der Trnavaer Bildhauer V. Stadler und Meister Ferdinand aus Cífer mit. Der Altar ist 20,3 Meter hoch und 14,8 Meter breit. Seit 1977 ist die Kirche Metropolitankathedrale; 2003 besuchte Papst Johannes Paul II. den Dom."
+        },
+        {
+          "id": "fact_003",
+          "title": "Der Renaissanceturm mit einer Uhr aus dem 17. und 18. Jahrhundert",
+          "text": "Der Stadtturm am Dreifaltigkeitsplatz wurde 1574 als Beobachtungsturm errichtet und ist eines der Wahrzeichen von Trnava. Das achtstöckige Bauwerk ist 57 Meter hoch; die Aussichtsgalerie liegt 29 Meter über dem Boden und ist über 143 Stufen erreichbar. Nach einem Brand wurde 1729 ein neuer Uhrmechanismus installiert, der fünf Zifferblätter antreibt. Die Glocken stammen aus dem Jahr 1692 und schlagen Viertelstunden und volle Stunden. An der Südfassade ist die einzige erhaltene historische Sonnenuhr der Stadt zu sehen. Heute beherbergt der Turm auch die Touristeninformation."
+        },
+        {
+          "id": "fact_004",
+          "title": "Die Synagoge Status Quo Ante – jüdisches Gedächtnis und zeitgenössische Kunst",
+          "text": "Die zweiturmige Synagoge der Gemeinde Status Quo Ante wurde 1891–1897 nach Plänen des Wiener Architekten Jakob Gartner errichtet. Ihre unverputzte Ziegelfassade und der basilikaartige Gebetsraum mit einer von gusseisernen Säulen getragenen Frauenempore sind bedeutende Zeugnisse jüdischer Architektur in der Westslowakei. Nach dem Krieg diente das Gebäude als Lager und wurde durch Umbauten und einen Brand beschädigt. Die Ján-Koniar-Galerie übernahm es 1994 und richtete darin ein Zentrum für zeitgenössische Kunst ein; 2015–2016 wurde es restauriert. Vor dem Eingang steht ein Holocaust-Denkmal. 1930 lebten in Trnava rund 2.728 jüdische Einwohner."
+        },
+        {
+          "id": "fact_005",
+          "title": "Alfréd Wetzler – ein in Trnava geborener Zeuge von Auschwitz",
+          "text": "Alfréd Wetzler, der später unter dem Namen Jozef Lánik schrieb, wurde am 10. Mai 1918 in Trnava geboren. Aufgrund antisemitischer Maßnahmen musste er das Gymnasium verlassen und wurde 1942 über das Lager Sereď nach Auschwitz-Birkenau deportiert. Am 7. April 1944 gelang ihm gemeinsam mit Rudolf Vrba die Flucht. In Žilina schilderten beide Männer anschließend detailliert die Lagerorganisation, die Ermordung der Gefangenen und das Vernichtungssystem. Ihr Bericht erreichte jüdische Vertreter, die Alliierten und weitere Institutionen. Eine Gedenktafel im Inneren der Trnavaer Synagoge erinnert an Wetzler."
+        },
+        {
+          "id": "fact_006",
+          "title": "Die gotische Helenenkirche mit einem Altar aus der Zeit um 1500",
+          "text": "Die Helenenkirche gehört zu den ältesten erhaltenen Sakralbauten von Trnava. Sie entstand etwa in der Mitte des 14. Jahrhunderts nahe der Stadtbefestigung und diente ursprünglich als Spitalskirche. Später kam ein Kirchenschiff hinzu; im 17. Jahrhundert erhielt das Gebäude eine barocke Umgestaltung, im 18. Jahrhundert folgten Kapellen und Sakristei. Die Fassade schmückt eine Ädikula mit Heiligenfiguren. Im Inneren blieben ein gotisches Kreuzrippengewölbe und ein Sakramentshäuschen erhalten. Die südliche Kapelle beherbergt einen außergewöhnlichen Flügelaltar um 1500, der als ältester und einziger seiner Art in Trnava gilt."
+        },
+        {
+          "id": "fact_007",
+          "title": "Die Koppel-Villa – die Geschichte einer jüdischen Unternehmerfamilie",
+          "text": "Die Koppel-Villa am Zelený kríčok ist mit einer jüdischen Unternehmer- und Großgrundbesitzerfamilie verbunden, die zu den wirtschaftlich bedeutenden Familien von Trnava gehörte. Um 1900 machte Ignác Koppel das Anwesen durch den Umbau älterer Gebäude zu seinem Wohnsitz; die Villa erhielt ein historistisches Erscheinungsbild und einen Garten nahe der Stadtbefestigung. 1939 wurde das jüdische Vermögen der Familie arisiert und die Villa unter Zwangsverwaltung gestellt. Ignác Koppel blieb in Trnava und kam nach überlieferten Zeugenaussagen in einem Konzentrationslager ums Leben. Heute ist die Villa Sitz der Ján-Koniar-Galerie und erinnert an die Architektur und das Schicksal der jüdischen Einwohner."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Historic centre of Trnava – around Trinity Square",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Trnava – the first free royal town in Slovakia",
+          "text": "Trnava grew at the crossroads of trade routes; its first written mention dates to 1211. In 1238, King Béla IV of Hungary granted it the privileges of a free royal town, the first town in present-day Slovakia to receive them. The rights encouraged crafts, trade and a planned urban layout. In the 13th century, the fortified town covered about 56 hectares. In 1543, after the Ottoman conquest of Esztergom, its archbishop and chapter moved to Trnava. For almost three centuries the town became an important ecclesiastical and cultural centre of the Kingdom of Hungary. Its historic core has been a Town Monument Reserve since 1987."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Cathedral of St John the Baptist and its monumental university altar",
+          "text": "The Early Baroque cathedral was built as part of the university complex and completed by Italian builder Pietro Spazzo in 1637. The single-nave, twin-towered church is about 61 metres long and 28 metres wide. Its outstanding feature is the monumental all-wood main altar completed in 1640. Its makers included Viennese masters B. Knilling and V. Knoth, Trnava carver V. Stadler and master Ferdinand from Cífer. The altar is 20.3 metres high and 14.8 metres wide. The church has been a metropolitan cathedral since 1977; Pope John Paul II visited it in 2003."
+        },
+        {
+          "id": "fact_003",
+          "title": "The Renaissance Town Tower and its 17th- and 18th-century clock",
+          "text": "The Town Tower on Trinity Square was built in 1574 as a watchtower and remains one of Trnava’s best-known landmarks. The eight-storey structure is 57 metres high; its viewing gallery is 29 metres above ground and reached by 143 steps. A new clock mechanism was installed in 1729 after a fire and drives five clock faces. The bells date from 1692 and strike the quarters and full hours. The south façade preserves the only historic sundial remaining in the city. The tower also houses the regional tourist information centre."
+        },
+        {
+          "id": "fact_004",
+          "title": "The Status Quo Ante Synagogue – Jewish memory and contemporary art",
+          "text": "The twin-towered synagogue of the Status Quo Ante community was built in 1891–1897 to a design by Vienna-based architect Jakob Gartner. Its exposed brick façade and basilica-like prayer hall, with a women’s gallery supported by cast-iron columns, are notable examples of Jewish architecture in western Slovakia. After the war it was used as a warehouse and damaged by alterations and fire. The Ján Koniarek Gallery acquired it in 1994 and made it a Centre for Contemporary Art; it was restored in 2015–2016. A Holocaust memorial stands outside. In 1930, Trnava had about 2,728 Jewish residents."
+        },
+        {
+          "id": "fact_005",
+          "title": "Alfréd Wetzler – a Trnava-born witness to Auschwitz",
+          "text": "Alfréd Wetzler, who later wrote as Jozef Lánik, was born in Trnava on 10 May 1918. Antisemitic measures forced him to leave secondary school, and in 1942 he was deported via Sereď to Auschwitz-Birkenau. On 7 April 1944 he escaped with Rudolf Vrba. In Žilina the two men gave a detailed account of the camp’s organisation, the murder of prisoners and the extermination system. Their report reached Jewish representatives, the Allies and other institutions. A memorial plaque inside Trnava’s synagogue commemorates Wetzler."
+        },
+        {
+          "id": "fact_006",
+          "title": "The Gothic Church of St Helena and its altar from around 1500",
+          "text": "The Church of St Helena is among Trnava’s oldest surviving religious buildings. Built around the middle of the 14th century near the town fortifications, it originally served as a hospital church. A nave was later added; the building was remodelled in the Baroque style in the 17th century, with chapels and a sacristy added in the 18th. Its façade features a sculpted aedicule with saints. Inside, a Gothic rib vault and a sacrament niche survive. The south chapel contains an exceptional panel altarpiece from around 1500, considered the oldest and only work of its kind in Trnava."
+        },
+        {
+          "id": "fact_007",
+          "title": "Koppel Villa – the story of a Jewish business family",
+          "text": "Koppel Villa on Zelený kríčok is associated with a Jewish family of entrepreneurs and large landowners, among Trnava’s economically important families. Around 1900, Ignác Koppel made the property his residence by rebuilding older structures; the villa acquired a historicist appearance and a garden beside the town fortifications. In 1939 the family’s Jewish property was Aryanised and the villa placed under forced administration. Ignác Koppel remained in Trnava and, according to surviving testimony, died in a concentration camp. Today the villa houses the Ján Koniarek Gallery and recalls the city’s architecture and the fate of its Jewish residents."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Centro histórico de Trnava – entorno de la plaza de la Trinidad",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Trnava, la primera ciudad real libre de Eslovaquia",
+          "text": "Trnava creció en el cruce de rutas comerciales; su primera mención escrita data de 1211. En 1238, el rey húngaro Béla IV le concedió los privilegios de ciudad real libre, siendo la primera localidad de la actual Eslovaquia en recibirlos. Estos derechos impulsaron los oficios, el comercio y un trazado urbano planificado. En el siglo XIII, la ciudad fortificada ocupaba unas 56 hectáreas. En 1543, tras la conquista otomana de Esztergom, su arzobispo y el cabildo se trasladaron a Trnava. Durante casi tres siglos fue un centro eclesiástico y cultural del Reino de Hungría. Su casco histórico es Reserva Monumental Urbana desde 1987."
+        },
+        {
+          "id": "fact_002",
+          "title": "La catedral de San Juan Bautista y su monumental altar universitario",
+          "text": "La catedral barroca temprana formaba parte del complejo universitario y fue terminada por Pietro Spazzo en 1637. El templo de una nave y dos torres mide unos 61 metros de largo y 28 de ancho. Destaca el monumental altar mayor de madera, terminado en 1640. En él trabajaron los maestros vieneses B. Knilling y V. Knoth, el tallista V. Stadler de Trnava y el maestro Ferdinand de Cífer. El altar mide 20,3 metros de alto y 14,8 de ancho. Desde 1977 la iglesia es catedral metropolitana; en 2003 la visitó el papa Juan Pablo II."
+        },
+        {
+          "id": "fact_003",
+          "title": "La torre renacentista y su reloj de los siglos XVII y XVIII",
+          "text": "La Torre Municipal de la plaza de la Trinidad se construyó en 1574 como torre de vigilancia y sigue siendo un símbolo de Trnava. El edificio de ocho plantas alcanza 57 metros; la galería panorámica está a 29 metros del suelo y se llega por 143 escalones. Tras un incendio se instaló en 1729 un nuevo mecanismo que acciona cinco esferas. Las campanas datan de 1692 y marcan los cuartos y las horas. En la fachada sur se conserva el único reloj de sol histórico de la ciudad. La torre alberga también el centro regional de información turística."
+        },
+        {
+          "id": "fact_004",
+          "title": "La sinagoga Status Quo Ante: memoria judía y arte contemporáneo",
+          "text": "La sinagoga de dos torres de la comunidad Status Quo Ante se construyó entre 1891 y 1897 según el proyecto de Jakob Gartner, arquitecto vienés. Su fachada de ladrillo visto y la sala basilical con galería para mujeres sostenida por columnas de hierro fundido son ejemplos destacados de arquitectura judía en el oeste de Eslovaquia. Tras la guerra se utilizó como almacén y sufrió reformas y un incendio. La Galería Ján Koniarek la adquirió en 1994 y la convirtió en Centro de Arte Contemporáneo; fue restaurada en 2015–2016. Ante la entrada hay un memorial del Holocausto. En 1930 Trnava tenía unos 2.728 habitantes judíos."
+        },
+        {
+          "id": "fact_005",
+          "title": "Alfréd Wetzler, testigo de Auschwitz nacido en Trnava",
+          "text": "Alfréd Wetzler, que más tarde escribió como Jozef Lánik, nació en Trnava el 10 de mayo de 1918. Las medidas antisemitas le obligaron a dejar el instituto y en 1942 fue deportado a Auschwitz-Birkenau a través de Sereď. El 7 de abril de 1944 escapó junto con Rudolf Vrba. En Žilina ambos ofrecieron un testimonio detallado sobre la organización del campo, el asesinato de prisioneros y el sistema de exterminio. Su informe llegó a representantes judíos, a los Aliados y a otras instituciones. Una placa en el interior de la sinagoga de Trnava recuerda a Wetzler."
+        },
+        {
+          "id": "fact_006",
+          "title": "La iglesia gótica de Santa Elena y su retablo de hacia 1500",
+          "text": "La iglesia de Santa Elena es uno de los edificios religiosos más antiguos conservados de Trnava. Se construyó hacia mediados del siglo XIV cerca de las fortificaciones y originalmente fue una iglesia hospitalaria. Más tarde se añadió una nave; en el siglo XVII llegó la reforma barroca y en el XVIII se añadieron capillas y sacristía. La fachada tiene una edícula escultórica con santos. En el interior se conservan una bóveda gótica de crucería y un sagrario mural. La capilla sur alberga un retablo de tablas de alrededor de 1500, considerado el más antiguo y el único de su tipo en Trnava."
+        },
+        {
+          "id": "fact_007",
+          "title": "La villa Koppel y la historia de una familia empresarial judía",
+          "text": "La villa Koppel está vinculada a una familia judía de empresarios y grandes propietarios agrícolas, importante en la economía de Trnava. Hacia 1900, Ignác Koppel transformó edificios anteriores en su residencia; la villa adquirió un aspecto historicista y un jardín junto a las fortificaciones. En 1939 los bienes judíos de la familia fueron arianizados y la villa quedó bajo administración forzosa. Ignác Koppel permaneció en Trnava y, según testimonios conservados, murió en un campo de concentración. Hoy la villa alberga la Galería Ján Koniarek y recuerda la arquitectura urbana y el destino de los habitantes judíos."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Centre historique de Trnava – autour de la place de la Trinité",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Trnava, première ville royale libre de Slovaquie",
+          "text": "Trnava s’est développée au carrefour de routes commerciales ; sa première mention écrite date de 1211. En 1238, le roi de Hongrie Béla IV lui accorda les privilèges de ville royale libre, une première sur le territoire de l’actuelle Slovaquie. Ces droits favorisèrent l’artisanat, le commerce et un plan urbain régulier. Au XIIIe siècle, la ville fortifiée couvrait environ 56 hectares. En 1543, après la conquête ottomane d’Esztergom, son archevêque et son chapitre s’installèrent à Trnava. Pendant près de trois siècles, la ville fut un centre ecclésiastique et culturel du royaume de Hongrie. Son centre historique est une réserve urbaine du patrimoine depuis 1987."
+        },
+        {
+          "id": "fact_002",
+          "title": "La cathédrale Saint-Jean-Baptiste et son monumental autel universitaire",
+          "text": "La cathédrale baroque précoce fut construite dans le complexe universitaire et achevée par Pietro Spazzo en 1637. L’église à nef unique et deux tours mesure environ 61 mètres de long et 28 mètres de large. Son chef-d’œuvre est le maître-autel entièrement en bois, achevé en 1640. Les maîtres viennois B. Knilling et V. Knoth y participèrent avec V. Stadler, sculpteur sur bois de Trnava, et le maître Ferdinand de Cífer. L’autel mesure 20,3 mètres de haut et 14,8 mètres de large. L’église est cathédrale métropolitaine depuis 1977 ; Jean-Paul II l’a visitée en 2003."
+        },
+        {
+          "id": "fact_003",
+          "title": "La tour Renaissance et son horloge des XVIIe et XVIIIe siècles",
+          "text": "La tour municipale de la place de la Trinité fut construite en 1574 comme tour d’observation et reste un symbole de Trnava. L’édifice de huit étages atteint 57 mètres ; la galerie panoramique se trouve à 29 mètres du sol et s’atteint par 143 marches. Après un incendie, un nouveau mécanisme fut installé en 1729 et commande cinq cadrans. Les cloches datent de 1692 et sonnent les quarts d’heure et les heures. La façade sud conserve le seul cadran solaire historique de la ville. La tour abrite aussi le centre régional d’information touristique."
+        },
+        {
+          "id": "fact_004",
+          "title": "La synagogue Status Quo Ante, mémoire juive et art contemporain",
+          "text": "La synagogue à deux tours de la communauté Status Quo Ante fut construite entre 1891 et 1897 sur les plans de l’architecte viennois Jakob Gartner. Sa façade en briques apparentes et sa salle basilicale avec galerie des femmes soutenue par des colonnes en fonte sont des exemples remarquables d’architecture juive dans l’ouest de la Slovaquie. Après la guerre, le bâtiment servit d’entrepôt et fut endommagé par des transformations et un incendie. La galerie Ján Koniarek l’acquit en 1994 et y installa un Centre d’art contemporain ; il fut restauré en 2015–2016. Un mémorial de la Shoah se trouve devant l’entrée. En 1930, Trnava comptait environ 2 728 habitants juifs."
+        },
+        {
+          "id": "fact_005",
+          "title": "Alfréd Wetzler, témoin d’Auschwitz né à Trnava",
+          "text": "Alfréd Wetzler, qui écrivit plus tard sous le nom de Jozef Lánik, est né à Trnava le 10 mai 1918. Les mesures antisémites l’obligèrent à quitter le lycée et, en 1942, il fut déporté à Auschwitz-Birkenau via Sereď. Le 7 avril 1944, il s’évada avec Rudolf Vrba. À Žilina, les deux hommes livrèrent un témoignage détaillé sur l’organisation du camp, le meurtre des détenus et le système d’extermination. Leur rapport parvint à des représentants juifs, aux Alliés et à d’autres institutions. Une plaque à l’intérieur de la synagogue de Trnava rappelle Wetzler."
+        },
+        {
+          "id": "fact_006",
+          "title": "L’église gothique Sainte-Hélène et son retable datant d’environ 1500",
+          "text": "L’église Sainte-Hélène compte parmi les plus anciens édifices religieux conservés de Trnava. Construite vers le milieu du XIVe siècle près des fortifications, elle servit d’abord d’église hospitalière. Une nef fut ensuite ajoutée ; l’édifice fut remanié dans le style baroque au XVIIe siècle, puis des chapelles et une sacristie furent ajoutées au XVIIIe siècle. La façade est ornée d’une édicule sculptée avec des saints. À l’intérieur subsistent une voûte gothique à nervures et un tabernacle mural. La chapelle sud abrite un retable à panneaux vers 1500, considéré comme le plus ancien et le seul de ce type à Trnava."
+        },
+        {
+          "id": "fact_007",
+          "title": "La villa Koppel, histoire d’une famille juive d’entrepreneurs",
+          "text": "La villa Koppel est liée à une famille juive d’entrepreneurs et de grands propriétaires terriens qui compta parmi les familles économiquement importantes de Trnava. Vers 1900, Ignác Koppel transforma des bâtiments plus anciens pour en faire sa résidence ; la villa prit un aspect historiciste et fut dotée d’un jardin près des fortifications. En 1939, les biens juifs de la famille furent aryanisés et la villa placée sous administration forcée. Ignác Koppel resta à Trnava et, selon les témoignages conservés, mourut dans un camp de concentration. Aujourd’hui, la villa abrite la galerie Ján Koniarek et rappelle l’architecture urbaine ainsi que le destin des habitants juifs."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Centro storico di Trnava – dintorni di Piazza della Trinità",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Trnava, la prima città regia libera della Slovacchia",
+          "text": "Trnava crebbe all’incrocio di vie commerciali; la prima menzione scritta risale al 1211. Nel 1238 il re d’Ungheria Béla IV le concesse i privilegi di città regia libera, prima città dell’attuale Slovacchia a riceverli. I diritti favorirono artigianato, commercio e una struttura urbana pianificata. Nel XIII secolo la città fortificata occupava circa 56 ettari. Nel 1543, dopo la conquista ottomana di Esztergom, l’arcivescovo e il capitolo si trasferirono a Trnava. Per quasi tre secoli la città fu un centro ecclesiastico e culturale del Regno d’Ungheria. Il centro storico è Riserva Monumentale Urbana dal 1987."
+        },
+        {
+          "id": "fact_002",
+          "title": "La cattedrale di San Giovanni Battista e il monumentale altare universitario",
+          "text": "La cattedrale del primo Barocco fu costruita nel complesso universitario e completata da Pietro Spazzo nel 1637. La chiesa a navata unica e doppia torre è lunga circa 61 metri e larga 28. Il capolavoro è l’altare maggiore interamente in legno, completato nel 1640. Vi lavorarono i maestri viennesi B. Knilling e V. Knoth, l’intagliatore V. Stadler di Trnava e il maestro Ferdinand di Cífer. L’altare è alto 20,3 metri e largo 14,8. Dal 1977 la chiesa è cattedrale metropolitana; nel 2003 fu visitata da papa Giovanni Paolo II."
+        },
+        {
+          "id": "fact_003",
+          "title": "La torre rinascimentale e l’orologio dei secoli XVII e XVIII",
+          "text": "La Torre civica in Piazza della Trinità fu costruita nel 1574 come torre di osservazione ed è ancora un simbolo di Trnava. L’edificio di otto piani raggiunge 57 metri; la galleria panoramica si trova a 29 metri e si raggiunge salendo 143 gradini. Dopo un incendio, nel 1729 fu installato un nuovo meccanismo che aziona cinque quadranti. Le campane risalgono al 1692 e battono quarti e ore. Sulla facciata meridionale si conserva l’unica meridiana storica rimasta in città. La torre ospita anche il centro regionale di informazioni turistiche."
+        },
+        {
+          "id": "fact_004",
+          "title": "La sinagoga Status Quo Ante: memoria ebraica e arte contemporanea",
+          "text": "La sinagoga a due torri della comunità Status Quo Ante fu costruita tra il 1891 e il 1897 su progetto di Jakob Gartner. La facciata in mattoni a vista e la sala basilicale con galleria femminile su colonne in ghisa sono esempi notevoli di architettura ebraica nella Slovacchia occidentale. Dopo la guerra l’edificio fu usato come magazzino e danneggiato da modifiche e incendio. La Galleria Ján Koniarek lo acquisì nel 1994 e vi istituì un Centro per l’arte contemporanea; fu restaurato nel 2015–2016. Davanti all’ingresso si trova un memoriale dell’Olocausto. Nel 1930 Trnava contava circa 2.728 abitanti ebrei."
+        },
+        {
+          "id": "fact_005",
+          "title": "Alfréd Wetzler, testimone di Auschwitz nato a Trnava",
+          "text": "Alfréd Wetzler, che in seguito scrisse come Jozef Lánik, nacque a Trnava il 10 maggio 1918. Le misure antisemite lo costrinsero a lasciare il ginnasio e nel 1942 fu deportato ad Auschwitz-Birkenau passando per Sereď. Il 7 aprile 1944 fuggì con Rudolf Vrba. A Žilina i due uomini fornirono una testimonianza dettagliata sull’organizzazione del campo, l’uccisione dei prigionieri e il sistema di sterminio. Il rapporto raggiunse rappresentanti ebraici, gli Alleati e altre istituzioni. Una targa commemorativa nella sinagoga di Trnava ricorda Wetzler."
+        },
+        {
+          "id": "fact_006",
+          "title": "La chiesa gotica di Sant’Elena e la pala d’altare del 1500 circa",
+          "text": "La chiesa di Sant’Elena è uno dei più antichi edifici religiosi conservati di Trnava. Fu costruita verso la metà del XIV secolo vicino alle fortificazioni e serviva originariamente come chiesa ospedaliera. In seguito fu aggiunta una navata; nel XVII secolo arrivò la trasformazione barocca e nel XVIII furono aggiunte cappelle e sacrestia. La facciata è ornata da un’edicola scolpita con santi. All’interno restano una volta gotica a crociera e un tabernacolo murale. La cappella meridionale custodisce una pala a pannelli intorno al 1500, considerata la più antica e l’unica del suo genere a Trnava."
+        },
+        {
+          "id": "fact_007",
+          "title": "Villa Koppel, la storia di una famiglia ebrea di imprenditori",
+          "text": "Villa Koppel è legata a una famiglia ebrea di imprenditori e grandi proprietari terrieri, importante nell’economia di Trnava. Intorno al 1900 Ignác Koppel trasformò edifici preesistenti nella propria residenza; la villa assunse un aspetto storicista e fu dotata di un giardino vicino alle fortificazioni. Nel 1939 i beni ebraici della famiglia furono arianizzati e la villa passò sotto amministrazione coatta. Ignác Koppel rimase a Trnava e, secondo testimonianze conservate, morì in un campo di concentramento. Oggi la villa ospita la Galleria Ján Koniarek e ricorda l’architettura urbana e il destino degli abitanti ebrei."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Historisch centrum van Trnava – omgeving van het Drievuldigheidsplein",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Trnava – de eerste vrije koningsstad van Slowakije",
+          "text": "Trnava ontstond op het kruispunt van handelsroutes; de eerste schriftelijke vermelding dateert uit 1211. In 1238 verleende de Hongaarse koning Béla IV de stad de privileges van een vrije koningsstad. Het was de eerste stad in het huidige Slowakije die deze rechten kreeg. De privileges stimuleerden ambachten, handel en een planmatige stadsstructuur. In de 13e eeuw besloeg de ommuurde stad ongeveer 56 hectare. In 1543 verhuisden na de Ottomaanse verovering van Esztergom de aartsbisschop en het kapittel naar Trnava. Bijna drie eeuwen lang was de stad een kerkelijk en cultureel centrum van het Koninkrijk Hongarije. De historische binnenstad is sinds 1987 beschermd stadsgezicht."
+        },
+        {
+          "id": "fact_002",
+          "title": "De kathedraal van Johannes de Doper en het monumentale universiteitsaltaar",
+          "text": "De vroegbarokke kathedraal maakte deel uit van het universiteitscomplex en werd in 1637 voltooid door de Italiaanse bouwmeester Pietro Spazzo. De eenbeukige kerk met twee torens is ongeveer 61 meter lang en 28 meter breed. Het belangrijkste kunstwerk is het volledig houten hoofdaltaar uit 1640. Daaraan werkten de Weense meesters B. Knilling en V. Knoth mee, evenals V. Stadler uit Trnava en meester Ferdinand uit Cífer. Het altaar is 20,3 meter hoog en 14,8 meter breed. Sinds 1977 is de kerk een metropolitane kathedraal; paus Johannes Paulus II bezocht haar in 2003."
+        },
+        {
+          "id": "fact_003",
+          "title": "De renaissancistische stadstoren met een uurwerk uit de 17e en 18e eeuw",
+          "text": "De stadstoren aan het Drievuldigheidsplein werd in 1574 als uitkijktoren gebouwd en is nog altijd een bekend symbool van Trnava. Het gebouw telt acht verdiepingen en is 57 meter hoog; de uitkijkgalerij ligt 29 meter boven de grond en is bereikbaar via 143 treden. Na een brand werd in 1729 een nieuw uurwerk geplaatst dat vijf wijzerplaten aandrijft. De klokken dateren uit 1692 en slaan kwartieren en hele uren. Aan de zuidgevel is de enige historische zonnewijzer van de stad bewaard gebleven. De toren huisvest ook het regionale toeristeninformatiecentrum."
+        },
+        {
+          "id": "fact_004",
+          "title": "De synagoge Status Quo Ante – Joods erfgoed en hedendaagse kunst",
+          "text": "De synagoge met twee torens van de gemeenschap Status Quo Ante werd in 1891–1897 gebouwd naar een ontwerp van de Weense architect Jakob Gartner. De bakstenen gevel en de basiliekvormige gebedsruimte met vrouwengalerij op gietijzeren zuilen zijn bijzondere voorbeelden van Joodse architectuur in West-Slowakije. Na de oorlog diende het gebouw als opslagruimte en raakte het beschadigd door verbouwingen en brand. De Ján Koniarek-galerie verwierf het in 1994 en maakte er een centrum voor hedendaagse kunst van; in 2015–2016 werd het gerestaureerd. Voor de ingang staat een Holocaustmonument. In 1930 telde Trnava ongeveer 2.728 Joodse inwoners."
+        },
+        {
+          "id": "fact_005",
+          "title": "Alfréd Wetzler – in Trnava geboren getuige van Auschwitz",
+          "text": "Alfréd Wetzler, die later onder de naam Jozef Lánik schreef, werd op 10 mei 1918 in Trnava geboren. Door antisemitische maatregelen moest hij de middelbare school verlaten en in 1942 werd hij via Sereď naar Auschwitz-Birkenau gedeporteerd. Op 7 april 1944 ontsnapte hij samen met Rudolf Vrba. In Žilina beschreven de twee mannen de kamporganisatie, de moord op gevangenen en het vernietigingssysteem. Hun rapport bereikte Joodse vertegenwoordigers, de geallieerden en andere instellingen. Een gedenkplaat in de synagoge van Trnava herinnert aan Wetzler."
+        },
+        {
+          "id": "fact_006",
+          "title": "De gotische Sint-Helenakerk met een altaar uit circa 1500",
+          "text": "De Sint-Helenakerk is een van de oudste bewaard gebleven religieuze gebouwen van Trnava. De kerk werd rond het midden van de 14e eeuw bij de stadsmuren gebouwd en diende oorspronkelijk als hospitaalkerk. Later kwam er een schip bij; in de 17e eeuw volgde een barokke verbouwing en in de 18e eeuw werden kapellen en een sacristie toegevoegd. De gevel heeft een gebeeldhouwde aedicula met heiligen. Binnen zijn een gotisch kruisribgewelf en een sacramentsnis bewaard. In de zuidelijke kapel staat een bijzonder paneelaltaar van rond 1500, het oudste en enige werk van dit type in Trnava."
+        },
+        {
+          "id": "fact_007",
+          "title": "Villa Koppel – het verhaal van een Joodse ondernemersfamilie",
+          "text": "Villa Koppel is verbonden met een Joodse familie van ondernemers en grootgrondbezitters die generaties lang economisch belangrijk was in Trnava. Rond 1900 verbouwde Ignác Koppel oudere gebouwen tot zijn representatieve woonhuis; de villa kreeg een historiserend uiterlijk en een tuin naast de stadsmuren. In 1939 werden de Joodse bezittingen van de familie onteigend en geariseerd en kwam de villa onder gedwongen beheer. Ignác Koppel bleef in Trnava en overleed volgens overgeleverde getuigenissen in een concentratiekamp. Tegenwoordig is de villa de zetel van de Ján Koniarek-galerie en herinnert zij aan de architectuur en het lot van de Joodse inwoners."
+        }
+      ]
+    }
+  },
+  "status": "validated"
 }
