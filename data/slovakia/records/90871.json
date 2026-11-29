@@ -21,9 +21,9 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_756abed9-316a-4435-a7d2-f5bc34428bbb",
+        "https://www.moravskysvatyjan.sk/wp-content/uploads/2023/06/PRO-Mor.Sv_.Jan-2021-2027.pdf",
+        "https://zmo-zahorie.sk/moravsky-svaty-jan/"
       ],
       "location": null,
       "map_category": "historic_city"
@@ -35,9 +35,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s4",
-        "s5",
-        "s6"
+        "https://www.mestosastinstraze.sk/mesto/mikroregion-sastinsko/clenovia/obec-moravsky-svaty-jan-41sk.html",
+        "https://www.moravskysvatyjan.sk/wp-content/uploads/PHSR_moravsky_svaty_jan.pdf",
+        "https://moravsky-svaty-jan.oma.sk/c/881"
       ],
       "location": {
         "name": "Habánska kaplnka, Kaníža",
@@ -56,8 +56,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s7",
-        "s8"
+        "https://www.pamiatkynaslovensku.sk/moravsky-svaty-jan",
+        "https://www.moravskysvatyjan.sk/wp-content/uploads/2023/06/PRO-Mor.Sv_.Jan-2021-2027.pdf"
       ],
       "location": {
         "name": "Kaštieľ, Moravský Svätý Ján",
@@ -76,8 +76,8 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s9",
-        "s10"
+        "https://www.pamiatkynaslovensku.sk/moravsky-svaty-jan-kostol-sv-jana-krstitela",
+        "https://www.moravskysvatyjan.sk/wp-content/uploads/2023/06/PRO-Mor.Sv_.Jan-2021-2027.pdf"
       ],
       "location": {
         "name": "Kostol sv. Jána Krstiteľa, Moravský Svätý Ján",
@@ -96,8 +96,8 @@
       "category": "culture_and_industry",
       "priority": "A",
       "sources": [
-        "s1",
-        "s3"
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_756abed9-316a-4435-a7d2-f5bc34428bbb",
+        "https://zmo-zahorie.sk/moravsky-svaty-jan/"
       ],
       "location": null,
       "map_category": "local_culture"
@@ -109,8 +109,8 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s11",
-        "s12"
+        "https://www.spravaciest.sk/2024/05/20/hranicny-priechod-moravsky-svaty-jan-hohenau-je-bojiskom-nielen-s-prirodou/",
+        "https://rokovania.gov.sk/download.dat?id=17E85D89183542A883734B36F43966CD-101CCBF368BDA53E9E2B4D131605278A"
       ],
       "location": null,
       "map_category": "technical_heritage"
@@ -122,9 +122,9 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s13",
-        "s14",
-        "s15"
+        "https://www.e-obce.sk/obec/moravskysvatyjan/3-priroda.html",
+        "https://trnava-vuc.sk/wp-content/uploads/2022/02/4808_koncepcia-mobility-moravska-cyklotrasa.pdf",
+        "https://www.moravskysvatyjan.sk/wp-content/uploads/2023/06/PRO-Mor.Sv_.Jan-2021-2027.pdf"
       ],
       "location": null,
       "map_category": "nature"
@@ -147,91 +147,76 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Ústredný portál verejnej správy – Moravský Svätý Ján",
       "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_756abed9-316a-4435-a7d2-f5bc34428bbb",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Moravský Svätý Ján – Program rozvoja obce",
       "url": "https://www.moravskysvatyjan.sk/wp-content/uploads/2023/06/PRO-Mor.Sv_.Jan-2021-2027.pdf",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "ZMO Záhorie – Moravský Svätý Ján",
       "url": "https://zmo-zahorie.sk/moravsky-svaty-jan/",
       "type": "regional"
     },
     {
-      "id": "s4",
       "title": "Mesto Šaštín-Stráže – Habáni a Habánsky dvor v Moravskom Svätom Jáne",
       "url": "https://www.mestosastinstraze.sk/mesto/mikroregion-sastinsko/clenovia/obec-moravsky-svaty-jan-41sk.html",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "Obec Moravský Svätý Ján – Územný plán a historické jadro",
       "url": "https://www.moravskysvatyjan.sk/wp-content/uploads/PHSR_moravsky_svaty_jan.pdf",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "OMA – Kaplnka Panny Márie na Habánskom dvore",
       "url": "https://moravsky-svaty-jan.oma.sk/c/881",
       "type": "other"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Kaštieľ Moravský Svätý Ján",
       "url": "https://www.pamiatkynaslovensku.sk/moravsky-svaty-jan",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Obec Moravský Svätý Ján – Program rozvoja obce, kaštieľ a park",
       "url": "https://www.moravskysvatyjan.sk/wp-content/uploads/2023/06/PRO-Mor.Sv_.Jan-2021-2027.pdf",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Pamiatky na Slovensku – Kostol sv. Jána Krstiteľa",
       "url": "https://www.pamiatkynaslovensku.sk/moravsky-svaty-jan-kostol-sv-jana-krstitela",
       "type": "specialist"
     },
     {
-      "id": "s10",
       "title": "Obec Moravský Svätý Ján – Program rozvoja obce, pamiatky",
       "url": "https://www.moravskysvatyjan.sk/wp-content/uploads/2023/06/PRO-Mor.Sv_.Jan-2021-2027.pdf",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Správa a údržba ciest TTSK – Hraničný priechod Moravský Svätý Ján–Hohenau",
       "url": "https://www.spravaciest.sk/2024/05/20/hranicny-priechod-moravsky-svaty-jan-hohenau-je-bojiskom-nielen-s-prirodou/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Vláda SR – Bývalé hraničné priechody na vnútornej hranici s Rakúskom",
       "url": "https://rokovania.gov.sk/download.dat?id=17E85D89183542A883734B36F43966CD-101CCBF368BDA53E9E2B4D131605278A",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "E-OBCE – Moravský Svätý Ján, prírodné pomery",
       "url": "https://www.e-obce.sk/obec/moravskysvatyjan/3-priroda.html",
       "type": "other"
     },
     {
-      "id": "s14",
       "title": "Trnavský samosprávny kraj – Koncepcia mobility, Moravská cyklotrasa",
       "url": "https://trnava-vuc.sk/wp-content/uploads/2022/02/4808_koncepcia-mobility-moravska-cyklotrasa.pdf",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "Obec Moravský Svätý Ján – Program rozvoja obce, ochrana prírody",
       "url": "https://www.moravskysvatyjan.sk/wp-content/uploads/2023/06/PRO-Mor.Sv_.Jan-2021-2027.pdf",
       "type": "official"
