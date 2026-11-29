@@ -1,7 +1,7 @@
 # Auditní tahák — Mladoboleslavsko a Mnichovohradišťsko (293xx–295xx)
 
 **Kanonické ID:** `CZ-MLADOBOLESLAVSKO-MNICHOVOHRADISTSKO-293XX-295XX`  
-**Stav:** AUDIT COMPLETE — PUBLISHED V5 — 4 DOPLNĚNÍ OVĚŘENA — BACKUP 2026-11-28 PŘEDCHÁZÍ DOPLNĚNÍM  
+**Stav:** REOPENED — ADMINISTRATIVE SCHEMA MISMATCH — 40/40 PSČ PUBLISHED V5  
 **Poslední checkpoint:** 2026-11-29 — navazující kontrola turistické úplnosti doplnila 3 zásadní fakty do 29301 a 1 osobnost do 29501; všech 7 jazyků a 4 mapové body ověřeny read-backem. Všech 40 PSČ zůstává V5/published. Záloha z 2026-11-28 je ověřena, ale tyto čtyři nové položky neobsahuje; nová záloha nebyla spuštěna, protože vyžaduje výslovný pokyn uživatele.  
 **Rozsah:** 40 přesných PSČ podle `data/czechia/sequence.json` a `data/czechia/reference/ruian_postcodes.csv`.
 
@@ -188,6 +188,27 @@ Po původním uzavření auditu byly při nové rešerši nalezeny čtyři zása
 **Záloha:** existující záloha z 2026-11-28 zůstává ověřena pro tehdejších 328 faktů/mapových bodů. Čtyři nově doplněné položky v ní nejsou. Nová záloha nebyla spuštěna — podle závazného promptu se spouští pouze na výslovný pokyn uživatele.
 
 
+### 4.9 Znovuotevření auditu — administrativní metadata a exportní schéma (2026-11-29)
+
+Při následné kontrole Dropbox souboru `backup.json` byla zjištěna závažná chyba, která nebyla zachycena v předchozím závěrečném auditu.
+
+**Read-back zálohy a porovnání se Supabase:**
+- 40/40 řádků obsahuje `municipality`.
+- `region` (kraj) je vyplněn pouze u 14/40 řádků; u 26/40 je NULL.
+- `district` je vyplněn pouze u 2/40 řádků. Pozor: podle kanonického `schema.json` znamená `district` městskou/obecní část nebo čtvrť, nikoli okres; NULL je přípustný, pokud taková přesnější část není relevantní.
+- Databázová tabulka `public.postal_codes` obsahuje sloupce `city`, `municipality`, `district`, `region`, ale nemá sloupec `county` ani `state`.
+- Kanonické `data/czechia/schema.json` naopak vyžaduje `district`, `county` a `state`; `county` a `state` mohou být nullable, ale jejich klíče musí být součástí výsledného JSON.
+- Exportní `backup.json` používá databázovou strukturu `district`/`region`, nikoli kanonickou strukturu `district`/`county`/`state`. Jde o nesoulad databázového modelu a exportního kontraktu, nikoli jen o chybějící textové hodnoty.
+
+**Důsledek:** administrativní kontrola rozsahu 293xx–295xx se znovu otevírá. Předchozí formulace o čisté administrativní kontrole byla předčasná a nesprávná. Obsahové fakty, překlady a mapové body zůstávají ověřené, ale audit nelze označit za plně uzavřený, dokud nebude:
+1. pro všech 40 PSČ doložen okres a kraj podle sídla příslušné pošty;
+2. rozhodnuto, zda databáze dostane kanonická pole `county` a `state`, nebo zda export provede explicitní mapování z odpovídajících ověřených zdrojů;
+3. opraven exportní JSON tak, aby odpovídal `schema.json`;
+4. provedena validace AJV a read-back výsledného JSONu;
+5. vytvořena nová záloha po opravě administrativních metadat a po zahrnutí čtyř obsahových doplnění z 2026-11-29.
+
+**Bezpečnostní stav:** při tomto zjištění nebyla změněna žádná hodnota v Supabase, nebyla spuštěna nová záloha, nebyl změněn V5/status publikovaných záznamů a nebyl aktivován read-only lock. Existující záloha z 2026-11-28 je historicky ověřená, ale nevyhovuje nově zjištěnému administrativnímu/exportnímu požadavku a neobsahuje čtyři pozdější fakta.
+
 ## 5. Geolokační doplnění všech původních location:null
 
 Podle závazné hierarchie v `prompt_rework.md` a `CONTENT_STANDARD.md` nebyla přesná souřadnice podmínkou. Pokud konkrétní naleziště nebo historický objekt neměl bezpečně doložený bod, byl zvolen skutečný veřejný orientační bod v obci nebo doložený konec historické trasy. Název `location.name` vždy označuje skutečný fyzický bod, nikoli předstírané místo nálezu. Přesnost je označena `approximate` nebo `historical_approximate`; žádný orientační bod není prezentován jako přesné naleziště.
@@ -297,4 +318,4 @@ Hash rozsahu:
 
 Při spuštění zálohovací funkce došlo k timeoutu volajícího SQL požadavku, proto nebylo spuštění opakováno naslepo. Následná kontrola Dropboxu potvrdila vytvořenou složku a všechny tři soubory; manifest byl samostatně načten a ověřen. Záloha je tedy potvrzena podle výsledného stavu Dropboxu, nikoli podle samotného HTTP/SQL požadavku.
 
-**Konečný stav bloku:** AUDIT COMPLETE · 40/40 PSČ · V5 · PUBLISHED · 332 FAKTŮ. Záloha 2026-11-28 ověřena pro původní stav 328 faktů; nové 4 položky čekají na zálohu až po výslovném pokynu uživatele.
+**Konečný stav bloku:** OBSAHOVÉ KONTROLY PASS · 40/40 PSČ V5/PUBLISHED · 332 FAKTŮ. ADMINISTRATIVNÍ METADATA A EXPORTNÍ SCHÉMA REOPENED — 40 okresních hodnot chybí jako samostatné pole, 26 krajských hodnot NULL; původní záloha 2026-11-28 neobsahuje čtyři nová fakta a neodpovídá kanonickému administrativnímu kontraktu.
