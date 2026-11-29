@@ -75,7 +75,7 @@
     {
       "id": "fact_004",
       "title": "Místní muzeum v někdejší faře – dům, který vypráví dějiny obce",
-      "category": "museum",
+      "category": "heritage_and_monuments",
       "priority": "A",
       "map_category": "museum",
       "sources": [
@@ -139,7 +139,8 @@
       "map_category": "nature",
       "sources": [
         "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
-        "https://moravskelieskove.sk/wp-content/uploads/dokumenty/uzemny-plan/cistopis-textova-cast-smmqek.pdf"
+        "https://moravskelieskove.sk/wp-content/uploads/dokumenty/uzemny-plan/cistopis-textova-cast-smmqek.pdf",
+        "https://web.kurzy.cz/wiki/Baricovie_l%C3%BAky"
       ],
       "location": {
         "name": "Přírodní památka Baricovie lúky – reprezentativní bod chráněné louky",
@@ -148,7 +149,7 @@
         "lon": 17.73,
         "type": "protected_area",
         "accuracy": "area_representative",
-        "source": "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/"
+        "source": "https://web.kurzy.cz/wiki/Baricovie_l%C3%BAky"
       },
       "text": "Nad osadou Šance se nachází přírodní památka Baricovie lúky, vyhlášená roku 1994 na ploše 1,62 hektaru. Chrání květnaté louky s výskytem několika druhů orchidejí, kosatce trávolistého a vzácné kapradiny hadivky obecné. Z živočichů zde ochranáři zaznamenali mimo jiné modráska bahenního, drobnou myšku, plšíka lískového a chřástala polního. Lokalita je součástí evropsky významného území Holubyho kopanice a ukazuje, jakou přírodní hodnotu mají i malé, tradičně obhospodařované louky v kopaničiarské krajině Bílých Karpat."
     },
@@ -164,7 +165,7 @@
       ],
       "location": {
         "name": "Pažitných mlyn – historická mlýnská budova",
-        "address": "Moravské Lieskové 1186, Slovensko",
+        "address": null,
         "lat": 48.834194,
         "lon": 17.772667,
         "type": "historic_mill",
@@ -293,6 +294,11 @@
       "title": "Obec Moravské Lieskové – Lieskovská Challenge 2026",
       "url": "https://moravskelieskove.sk/udalosti/nezaradene/lieskovska-challenge-2026/",
       "type": "official"
+    },
+    {
+      "title": "Baricovie lúky – poloha a souřadnice chráněného území",
+      "url": "https://web.kurzy.cz/wiki/Baricovie_l%C3%BAky",
+      "type": "other"
     }
   ],
   "translations": {
