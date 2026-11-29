@@ -235,3 +235,24 @@ Tento průchod neuzavírá jazykovou kvalitu ani věcnou správnost zdrojů. Pok
 - PSČ 40003 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
 
 **Další PSČ:** 40004.
+
+
+## 17. Detailní kontrola překladů — 40004
+
+**Stav:** dokončeno pro celé PSČ 40004; všech 4 fakta zkontrolována proti českému master textu v DE/EN/ES/FR/IT/NL. Kontrola zahrnovala historické názvy a tituly, letopočty, přemístěné lavice z kostela v Mostě, technické parametry elektrárny a správní vývoj Trmic.
+
+### Provedené opravy
+
+- **fact_003 / DE, EN, ES, FR, IT, NL:** původní překlady v různých jazycích tvrdily nebo naznačovaly kogeneraci (kombinovanou výrobu elektřiny a tepla), zatímco český master uvádí pouze přeměnu provozu na teplárnu. Formulace byly sjednoceny na obecné označení teplárny: DE Heizwerk, EN heating plant, ES planta térmica, FR centrale thermique, IT centrale termica, NL warmtecentrale.
+- **fact_003 / ES:** „capacidad eléctrica de las tierras checas“ nesprávně rozšiřovalo geografický referent z Čech na celé české země. Opraveno na „capacidad de las centrales eléctricas de Bohemia“.
+
+### Read-back a validace
+
+- Opraveno 7 překladových polí (6 jazykových textů fact_003 + 1 upřesnění španělského textu v témže faktu); cílený read-back potvrdil nové znění.
+- 4/4 faktů v každém z jazyků cs/de/en/es/fr/it/nl.
+- 0 českých master textů pod 350 znaků.
+- 0 prázdných title/text položek.
+- 0 nesouladů ID mezi českým masterem a překlady; 0 duplicitních kontrolovaných ID.
+- PSČ 40004 lze považovat za uzavřené v oblasti E2 překladů; věcná kontrola zdrojů a správních údajů je samostatně otevřená.
+
+**Další PSČ:** 40007.
