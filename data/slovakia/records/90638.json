@@ -21,8 +21,8 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s3",
-        "s4"
+        "https://www.pralesy.sk/lokality/lokality-pralesov.html?id=82&task=view",
+        "https://www.krasneslovensko.eu/bratislavsky-kraj/vysoka-male-karpaty"
       ],
       "location": {
         "name": "Vrch Vysoká",
@@ -41,8 +41,8 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s1",
-        "s2"
+        "https://rohoznik.sk/obec/historia-obce/pamiatky-obce/",
+        "https://www.staremapy.sk/n/6640/pansky-dom/"
       ],
       "location": {
         "name": "Panský dom – historická horáreň",
@@ -61,8 +61,8 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s5",
-        "s6"
+        "https://admin.krasypodhoranu.sk/uploads/krasy-podhoranu/originals/e53f6622-9b28-4a37-a118-1120623b1eca.pdf",
+        "https://rohoznik.sk/obec/historia-obce/"
       ],
       "location": {
         "name": "Synagoga Rohožník",
@@ -81,9 +81,9 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s7",
-        "s8",
-        "s9"
+        "https://www.pamiatkynaslovensku.sk/rohoznik-zvonica",
+        "https://www.pamiatkynaslovensku.sk/rohoznik-kostol-nanebovzatia-panny-marie",
+        "https://www.planetslovakia.sk/pamiatky/zvonica-rohoznik"
       ],
       "location": {
         "name": "Renesanční zvonica Rohožník",
@@ -102,7 +102,7 @@
       "category": "heritage_and_monuments",
       "priority": "C",
       "sources": [
-        "s1"
+        "https://rohoznik.sk/obec/historia-obce/pamiatky-obce/"
       ],
       "location": {
         "name": "Kaplnka svätej Rozálie",
@@ -121,8 +121,8 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s10",
-        "s11"
+        "https://encyklopedieknihy.cz/index.php/Peter_Bornemisza",
+        "https://www.sav.sk/journals/uploads/04271153%C5%A0p%C3%A1niov%C3%A1%20Lichnerov%C3%A1%20Nemcov%C3%A1.pdf"
       ],
       "location": null,
       "map_category": "cultural_site"
@@ -134,9 +134,9 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "s12",
-        "s13",
-        "s14"
+        "https://www.biskupice.sk/modules/file_storage/download.php?file=d0c03343%7C544&inline=1",
+        "https://www.asb.sk/aktualne/tvorime-zaklady-buducnosti-profil-spolocnosti-holcim-slovensko-as",
+        "https://koda.kominari.cz/?action=karta&cislo=A251"
       ],
       "location": {
         "name": "Cementáreň Rohožník – priemyselný areál",
@@ -155,7 +155,7 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s15"
+        "https://rohoznik.sk/obec/historia-obce/v-rokoch-1622-1918/"
       ],
       "location": null,
       "map_category": "historical_monument"
@@ -178,109 +178,91 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Rohožník – Pamiatky obce",
       "url": "https://rohoznik.sk/obec/historia-obce/pamiatky-obce/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "StareMapy.sk – Panský dom, historická horáreň",
       "url": "https://www.staremapy.sk/n/6640/pansky-dom/",
       "type": "specialist"
     },
     {
-      "id": "s3",
       "title": "Pralesy.sk – Vysoká, pralesové lokality",
       "url": "https://www.pralesy.sk/lokality/lokality-pralesov.html?id=82&task=view",
       "type": "specialist"
     },
     {
-      "id": "s4",
       "title": "Krásne Slovensko – Vysoká v Malých Karpatoch",
       "url": "https://www.krasneslovensko.eu/bratislavsky-kraj/vysoka-male-karpaty",
       "type": "regional"
     },
     {
-      "id": "s5",
       "title": "Krásy podhoranu – turistická mapa a kultúrne body Rohožníka",
       "url": "https://admin.krasypodhoranu.sk/uploads/krasy-podhoranu/originals/e53f6622-9b28-4a37-a118-1120623b1eca.pdf",
       "type": "regional"
     },
     {
-      "id": "s6",
       "title": "Obec Rohožník – história obce a synagóga",
       "url": "https://rohoznik.sk/obec/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – zvonica v Rohožníku",
       "url": "https://www.pamiatkynaslovensku.sk/rohoznik-zvonica",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "Pamiatky na Slovensku – Kostol Nanebovzatia Panny Márie",
       "url": "https://www.pamiatkynaslovensku.sk/rohoznik-kostol-nanebovzatia-panny-marie",
       "type": "specialist"
     },
     {
-      "id": "s9",
       "title": "Planet Slovakia – zvonica Rohožník",
       "url": "https://www.planetslovakia.sk/pamiatky/zvonica-rohoznik",
       "type": "regional"
     },
     {
-      "id": "s10",
       "title": "Encyklopedie knihy – Peter Bornemisza",
       "url": "https://encyklopedieknihy.cz/index.php/Peter_Bornemisza",
       "type": "specialist"
     },
     {
-      "id": "s11",
       "title": "Slovenská akadémia vied – Valentín Mančkovič, uhorský tlačiar",
       "url": "https://www.sav.sk/journals/uploads/04271153%C5%A0p%C3%A1niov%C3%A1%20Lichnerov%C3%A1%20Nemcov%C3%A1.pdf",
       "type": "university"
     },
     {
-      "id": "s12",
       "title": "Holcim – história priemyselného komplexu v Rohožníku",
       "url": "https://www.biskupice.sk/modules/file_storage/download.php?file=d0c03343%7C544&inline=1",
       "type": "specialist"
     },
     {
-      "id": "s13",
       "title": "ASB – Profil spoločnosti Holcim Slovensko",
       "url": "https://www.asb.sk/aktualne/tvorime-zaklady-buducnosti-profil-spolocnosti-holcim-slovensko-as",
       "type": "news"
     },
     {
-      "id": "s14",
       "title": "KODA – priemyselný areál Cementáreň Rohožník",
       "url": "https://koda.kominari.cz/?action=karta&cislo=A251",
       "type": "specialist"
     },
     {
-      "id": "s15",
       "title": "Obec Rohožník – V rokoch 1622–1918, povstanie poddaných",
       "url": "https://rohoznik.sk/obec/historia-obce/v-rokoch-1622-1918/",
       "type": "official"
     },
     {
-      "id": "s16",
       "title": "Slovenská pošta – vyhľadávanie PSČ",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Úrad pre verejné obstarávanie – obec Rohožník, PSČ 90638",
       "url": "https://www.uvo.gov.sk/vestnik-a-registre/vestnik/oznamenie/detail/1367773?cHash=aeb3c2bbb786f1806fc0296f570c92d6",
       "type": "official"
     },
     {
-      "id": "s18",
       "title": "Obec Rohožník – PHSR, administratívne a geografické údaje",
       "url": "https://rohoznik.sk/wp-content/uploads/2024/05/PHSR-2015-2020.pdf",
       "type": "official"
