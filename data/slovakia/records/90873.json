@@ -21,10 +21,10 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3",
-        "s4"
+        "https://www.levare.sk/o-obci/informacie-o-obci/historia/historia-obce",
+        "https://www.levare.sk/o-obci/informacie-o-obci/kultura/habanske-muzeum",
+        "https://www.pamiatky.sk/ochrana-pamiatok/zasady-ochrany-pamiatkovej-rezervacie/zasady-ochrany-pr-velke-levare-habansky-dvor",
+        "https://slovakia.travel/habansky-dvor-velke-levare"
       ],
       "map_category": "cultural_site",
       "location": {
@@ -44,8 +44,8 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s1",
-        "s5"
+        "https://www.levare.sk/o-obci/informacie-o-obci/historia/historia-obce",
+        "https://www.naspark.sk/sk/park/14-park-velke-levare"
       ],
       "map_category": "architecture",
       "location": {
@@ -65,9 +65,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s1",
-        "s6",
-        "s7"
+        "https://www.levare.sk/o-obci/informacie-o-obci/historia/historia-obce",
+        "https://farnost.velkelevare.info/historia/kostol-mena-panny-marie/",
+        "https://www.pamiatkynaslovensku.sk/velke-levare-kostol-mena-panny-marie"
       ],
       "map_category": "religious_site",
       "location": {
@@ -87,8 +87,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s1",
-        "s8"
+        "https://www.levare.sk/o-obci/informacie-o-obci/historia/historia-obce",
+        "https://poi.oma.sk/w73748634"
       ],
       "map_category": "religious_site",
       "location": {
@@ -108,8 +108,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s9",
-        "s1"
+        "https://farnost.velkelevare.info/historia/habanska-kaplnka/",
+        "https://www.levare.sk/o-obci/informacie-o-obci/historia/historia-obce"
       ],
       "map_category": "religious_site",
       "location": {
@@ -129,8 +129,8 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s10",
-        "s1"
+        "https://www.levare.sk/novinky/zacali-sme-obnovu-barokoveho-praniera",
+        "https://www.levare.sk/o-obci/informacie-o-obci/historia/historia-obce"
       ],
       "map_category": "historical_monument",
       "location": {
@@ -150,8 +150,8 @@
       "category": "nature_and_landscape",
       "priority": "B",
       "sources": [
-        "s11",
-        "s12"
+        "https://www.biomonitoring.sk/InternalGeoportal/ProtectedSites/DetailSites/147",
+        "https://www.levare.sk/files/documents/strategicke-dokumenty/navrh-zad-up-c.2/oznamenie_o_sd_upn-o_velke_levare_2_2024.pdf"
       ],
       "map_category": "nature",
       "location": {
@@ -171,8 +171,8 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s1",
-        "s13"
+        "https://www.levare.sk/o-obci/informacie-o-obci/historia/historia-obce",
+        "https://www.vodnemlyny.sk/mlyny/estates/detail/1105"
       ],
       "map_category": "technical_heritage",
       "location": {
@@ -192,7 +192,7 @@
       "category": "history",
       "priority": "C",
       "sources": [
-        "s1"
+        "https://www.levare.sk/o-obci/informacie-o-obci/historia/historia-obce"
       ],
       "map_category": "historical_monument",
       "location": null
@@ -204,8 +204,8 @@
       "category": "people",
       "priority": "C",
       "sources": [
-        "s14",
-        "s15"
+        "https://www.zahorskemuzeum.sk/en/stefanek-anton-dr-15-4-1877-velke-levare-29-4-1964-ziar-nad-hronom/",
+        "https://encyklopedie.soc.cas.cz/w/%C5%A0tef%C3%A1nek_Anton"
       ],
       "map_category": "personality",
       "location": {
@@ -236,103 +236,86 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Veľké Leváre – História obce",
       "url": "https://www.levare.sk/o-obci/informacie-o-obci/historia/historia-obce",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Veľké Leváre – Habánske múzeum",
       "url": "https://www.levare.sk/o-obci/informacie-o-obci/kultura/habanske-muzeum",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Pamiatkový úrad SR – Zásady ochrany PR Veľké Leváre – Habánsky dvor",
       "url": "https://www.pamiatky.sk/ochrana-pamiatok/zasady-ochrany-pamiatkovej-rezervacie/zasady-ochrany-pr-velke-levare-habansky-dvor",
       "type": "official"
     },
     {
-      "id": "s4",
       "title": "Slovakia.travel – Habánsky dvor, Veľké Leváre",
       "url": "https://slovakia.travel/habansky-dvor-velke-levare",
       "type": "official"
     },
     {
-      "id": "s5",
       "title": "NaS Park – Park Veľké Leváre",
       "url": "https://www.naspark.sk/sk/park/14-park-velke-levare",
       "type": "specialist"
     },
     {
-      "id": "s6",
       "title": "Farnosť Veľké Leváre – Kostol Mena Panny Márie",
       "url": "https://farnost.velkelevare.info/historia/kostol-mena-panny-marie/",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Pamiatky na Slovensku – Kostol Mena Panny Márie, Veľké Leváre",
       "url": "https://www.pamiatkynaslovensku.sk/velke-levare-kostol-mena-panny-marie",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "OMA – Evanjelický a. v. kostol, Veľké Leváre",
       "url": "https://poi.oma.sk/w73748634",
       "type": "other"
     },
     {
-      "id": "s9",
       "title": "Farnosť Veľké Leváre – Habánska kaplnka",
       "url": "https://farnost.velkelevare.info/historia/habanska-kaplnka/",
       "type": "primary"
     },
     {
-      "id": "s10",
       "title": "Obec Veľké Leváre – Začali sme obnovu barokového praniera",
       "url": "https://www.levare.sk/novinky/zacali-sme-obnovu-barokoveho-praniera",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Štátny geoportál biomonitoring – Abrod",
       "url": "https://www.biomonitoring.sk/InternalGeoportal/ProtectedSites/DetailSites/147",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "Obec Veľké Leváre – územnoplánovací dokument Natura 2000",
       "url": "https://www.levare.sk/files/documents/strategicke-dokumenty/navrh-zad-up-c.2/oznamenie_o_sd_upn-o_velke_levare_2_2024.pdf",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Databáza vodných mlynov na Slovensku – Dopjerov vodný mlyn",
       "url": "https://www.vodnemlyny.sk/mlyny/estates/detail/1105",
       "type": "specialist"
     },
     {
-      "id": "s14",
       "title": "Záhorské múzeum – Anton Štefánek",
       "url": "https://www.zahorskemuzeum.sk/en/stefanek-anton-dr-15-4-1877-velke-levare-29-4-1964-ziar-nad-hronom/",
       "type": "museum"
     },
     {
-      "id": "s15",
       "title": "Sociologická encyklopedie – Anton Štefánek",
       "url": "https://encyklopedie.soc.cas.cz/w/%C5%A0tef%C3%A1nek_Anton",
       "type": "specialist"
     },
     {
-      "id": "s16",
       "title": "Bratislavský kraj – turistický průvodce, Habánsky dvor Veľké Leváre (souřadnice)",
       "url": "https://www.gob.sk/Static/Blog_att/2092/860344de225fc208dcddde06e4db84e1.pdf",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Slovenská pošta – Zoznam vybraných pôšt na predaj eKolkov k 15.04.2023",
       "url": "https://www.posta.sk/subory/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
       "type": "official"
