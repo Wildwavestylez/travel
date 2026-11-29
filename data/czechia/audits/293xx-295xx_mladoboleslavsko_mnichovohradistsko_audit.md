@@ -31,7 +31,7 @@ Bez 294xx čísel, která v sequence/RÚIAN nejsou.
 ## 3. Stav databáze při checkpointu
 
 - 40/40 záznamů existuje v `public.postal_codes`.
-- Původní inventura: 323 faktů; po doplnění 6 osobností, odstranění 2 duplicit a přidání bitvy u Mnichova Hradiště: **328 faktů**.
+- Původní inventura: 323 faktů; po doplnění 6 osobností, odstranění 2 duplicit a přidání bitvy u Mnichova Hradiště: **328 faktů**. Po navazující kontrole turistické úplnosti 2026-11-29: **332 faktů**.
 - Stav záznamů při inventuře: 22 `validated`, 18 `placeholder`; žádný záznam nebyl publikován ani převeden na V5.
 - Všechny kontrolované JSON povinné klíče jsou přítomny v 40/40; `facts` je pole a `translations` objekt. Administrativní `city/county/state` jsou vyplněny.
 - **29501 — překladová struktura dokončena:** 19 faktů; všech 7 jazyků (cs/de/en/es/fr/it/nl) má přesně 19 položek. Původních 18 faktů bylo doplněno po trojicích; `fact_019` o bitvě z roku 1866 zůstal zachován. Read-back: 19/19 unikátních ID v každém jazyce, 0 osiřelých CS ID a 0 rozdílů `translations.cs` proti masteru. Záznam zůstává `status=placeholder` a `REVIEW REQUIRED` do uzavření ostatních auditních kontrol.
@@ -248,7 +248,7 @@ Významné zdroje pro další práci:
 - Po dokončení každého PSČ zaznamenat stručný checkpoint: počet faktů, 7 jazyků, opravy, validace, nevyřešené výjimky.
 - Pokračovat přesně podle `sequence.json`; nevracet se k již uzavřenému PSČ bez konkrétní vady nebo nového důkazu.
 
-**Další krok:** obsahový audit 293xx–295xx je uzavřen. Všech 40 PSČ má ověřené sídlo pošty, opravené administrativní části, 328 faktů s úplnými překlady, žádné nevyřešené `location:null`, žádné zjištěné přesné duplicity a čistou strukturální/enum i reklamní kontrolu. **Publikace zůstává samostatný krok:** V5, `status=published`, import do Neonu, backup ani read-only lock se neprovedou bez výslovného pokynu uživatele. Mapová synchronizace do `explorer_map_points` je proto odložena do tohoto autorizovaného kroku.
+**Další krok:** obsahový audit 293xx–295xx je uzavřen. Všech 40 PSČ má ověřené sídlo pošty, opravené administrativní části, **332 faktů** s úplnými překlady v sedmi jazycích, žádné nevyřešené `location:null`, žádné zjištěné přesné duplicity a čistou strukturální/enum i reklamní kontrolu. Všech 40 záznamů zůstává V5/published. Čtyři nové fakty a jejich mapové body byly doplněny a ověřeny 2026-11-29. Záloha z 2026-11-28 je ověřena pouze pro tehdejší stav 328 faktů/mapových bodů; čtyři nové položky v ní nejsou. Nová záloha ani read-only lock nebyly spuštěny, protože vyžadují výslovný pokyn uživatele. Import do Neonu nebyl součástí tohoto kroku.
 
 
 ## 8. Publikace V5 a ověřená záloha — 2026-11-28
