@@ -547,3 +547,31 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Překlady:** předchozí checkpoint uzavírá sémantickou kontrolu všech 2 328/2 328 cizojazyčných položek; 379 cílených oprav bylo read-backem ověřeno. Kontrola se neopakovala.
 - **Technické limity tohoto závěrečného běhu:** pokus o automatizované porovnání zdrojových URL přes všech 45 jednotlivých databázových čtení překročil limit volání nástrojů a nebyl dokončen. Nebyl proto učiněn nový závěr o duplicitách sdílených URL. Již hotová kontrola 0 přesných duplicit českých titulků/textů zůstává platná. Neprováděl se AJV ani jiný samostatný validační běh.
 - **Závěr:** `REVIEW REQUIRED`. Zbývají dvě skutečné otevřené položky: 68711/fact_007 (nedostatečně doložený zdroj polohy) a 68755 (placeholder/lifecycle). Sdílené zdrojové URL nebylo v tomto běhu možné nově plošně porovnat. Bez publikace, změny `data_version`/`status`, zálohy, read-only locku a Neon importu.
+
+
+## Doplnění auditu C — sdílené zdrojové URL a duplicity mezi PSČ (2026-11-30)
+
+### Výsledek porovnání
+
+- **Skutečný obsahový překryv nalezen:** 68737/fact_013 a 68738/fact_005 původně popisovaly stejnou přírodní rezervaci Kolébky. Měly shodný reprezentativní bod 49.0124, 17.37523, stejnou rozlohu 95,86 ha a sdílely zdroje krajského webu, CENIA a AstroCesty. Nešlo jen o společný obecný zdroj, ale o duplicitní zpracování téhož chráněného území.
+- **Primární přiřazení PR Kolébky ponecháno v 68737 (Polešovice):** územní plán Polešovic výslovně uvádí nejcennější část lesa Kolébky na katastru Polešovic a popisuje vyhlášení PR. Rezervace přitom zasahuje také do katastrů Nedakonic a Uherského Ostrohu; samotný přesah není důvodem k druhému faktu. Viz https://www.polesovice.cz/e_download.php?file=data%2Feditor%2F275csabove_3.pdf&original=Pol-tex3-F+A.pdf a https://priroda.zlinskykraj.cz/kolebky.
+- **Oprava provedena v 68738/fact_005:** původní smíšený text o Kolébkách a EVL Nedakonický les byl přepracován výhradně na samostatnou evropsky významnou lokalitu Nedakonický les (CZ0724107; 1 524,7909 ha). Zachován je odkaz na PR Kolébky pouze jako na samostatně vyhlášené území, které se s EVL překrývá. Ověření AOPK/ISOP uvádí překryv PR Kolébky s EVL; nejde tedy o totožné chráněné území: https://portal.nature.cz/w/uzemi-3114.
+- V 68738 byly aktualizovány český master text, titulek, zdrojový seznam a typ/název lokace; všech sedm jazyků (cs/de/en/es/fr/it/nl) bylo upraveno. Read-back potvrdil 9/9 faktů v každém jazykovém poli, master text 701 znaků, nový titulek a zdroje AOPK/DRUSOP. `data_version=2` a `status=validated` zůstaly beze změny. Souřadnice zůstaly beze změny; bod leží v překryvu PR Kolébky a EVL Nedakonický les.
+
+### Ostatní přesné sdílené URL — bez obsahové duplicity
+
+1. `ich.unesco.org/...00564` — 68604/fact_003 (kunovická Jízda králů) a 68725/fact_002 (hlucká Jízda králů). Společný zápis UNESCO dokládá jednu širší tradici, ale místní obřadní podoby a jejich popisy jsou rozdílné; ponecháno.
+2. PDF Slováckého muzea `lidove-stavby-zname-nezname-uherskohradistsko-2.pdf` — 68712/fact_002 (kostel v Bílovicích) a 68733/fact_001/fact_005 (sakrální a lidová architektura Hradčovic). Jde o regionální odborný přehled pro různé objekty; ponecháno.
+3. `muzeumbojkovska.cz/ic-bojkovska/obce-mikroregionu` — 68732/fact_004–006 a 68771/fact_002/fact_007. Obecný přehled mikroregionu slouží jako kontext pro odlišné obce, muzeum a válečnou událost; nejde o stejný příběh; ponecháno.
+
+### Drobné technické duplicity zdrojů uvnitř jednotlivých faktů
+
+- 68603/fact_008 obsahuje stejnou URL `old.mic.uh.cz/lokalita/42/` dvakrát.
+- 68604/fact_008 obsahuje stejnou URL `popovice.cz/obec/kulturni-dedictvi-a-priroda/` dvakrát.
+Jde o redundantní položky v poli sources, nikoli o duplicitní fakta mezi PSČ; obsah zůstal beze změny.
+
+### Stav navazujících položek
+
+- **68711:** předchozí upozornění na polohu Mokřadu pod Padělky je uživatelem označeno jako vyřešené; znovu neotevírat.
+- **68755:** lifecycle placeholder je záměrně odložen na závěrečné společné uzavření; není předmětem aktuální kontroly sdílených URL.
+- **Výsledek kontroly C:** potvrzený obsahový překryv Kolébky/Nedakonický les byl rozdělen na dvě odlišné chráněné entity a oprava byla ověřena. Ostatní zjištěná sdílená URL jsou legitimní společné regionální zdroje.
