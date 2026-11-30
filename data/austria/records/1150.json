@@ -1,4 +1,601 @@
 {
   "postcode": "1150",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Rudolfsheim-Fünfhaus",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Schwendermarkt",
+  "representative_point": {
+    "lat": 48.1878,
+    "lon": 16.3334
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "category": "history",
+      "priority": "A",
+      "map_category": "transport_hub",
+      "title": "Westbahnhof: západní brána Vídně od roku 1858",
+      "text": "Vídeňské západní nádraží bylo otevřeno roku 1858 jako stanice železnice císařovny Alžběty, předchůdkyně dnešní Westbahn. Spojení s lineckým a salcburským směrem pomohlo proměnit někdejší předměstí v hustěji zastavěnou městskou čtvrť. Poválečná nádražní hala vznikla v letech 1949–1954 podle návrhu architektů Roberta Hartingera, Seppa Wöhnharta a Franze Xavera Schlarbauma. Při přestavbě dokončené v roce 2011 byla historická hala zachována a doplněna komplexem BahnhofCity Wien West. Westbahnhof tak spojuje ranou železniční expanzi monarchie s poválečnou modernizací a současnou dopravou.",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-15.pdf",
+        "https://bahnhofcitywienwest.oebb.at/de/center/geschichte-daten-fakten",
+        "https://presse.wien.gv.at/presse/1990/12/14/rudolfsheim-fuenfhaus-jubilierte-100-jahre-bei-wien"
+      ],
+      "location": {
+        "name": "Wien Westbahnhof",
+        "address": "Europaplatz 2, 1150 Wien, Austria",
+        "lat": 48.1967,
+        "lon": 16.3377,
+        "type": "railway_station",
+        "accuracy": "approximate",
+        "source": "https://bahnhofcitywienwest.oebb.at/de/center/geschichte-daten-fakten"
+      }
+    },
+    {
+      "id": "fact_002",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "sports_venue",
+      "title": "Wiener Stadthalle: poválečná architektura Rolanda Rainera",
+      "text": "Wiener Stadthalle vznikla v letech 1954–1958 podle návrhu architekta Rolanda Rainera, který zvítězil v mezinárodní soutěži vypsané roku 1952. Základní kámen byl položen 18. října 1953 a slavnostní otevření se konalo 21. června 1958. Komplex byl od počátku koncipován jako moderní víceúčelové centrum pro sport, koncerty, výstavy a velké veřejné akce. Rainer navrhl také část interiérového vybavení a ikonické skládací židle, zatímco umělecká díla dalších autorů byla začleněna do architektury. Stadthalle se stala jedním z výrazných symbolů poválečné obnovy Vídně a hostila mimo jiné Eurovision Song Contest 2015.",
+      "sources": [
+        "https://www.stadthalle.com/de/geschichte/zeitleiste",
+        "https://www.stadthalle.com/de/geschichte/details/50024/1958-Eroeffnung-der-Wiener-Stadthalle"
+      ],
+      "location": {
+        "name": "Wiener Stadthalle",
+        "address": "Roland-Rainer-Platz 1, 1150 Wien, Austria",
+        "lat": 48.2024,
+        "lon": 16.3347,
+        "type": "sports_facility",
+        "accuracy": "approximate",
+        "source": "https://www.stadthalle.com/de/geschichte/details/50024/1958-Eroeffnung-der-Wiener-Stadthalle"
+      }
+    },
+    {
+      "id": "fact_003",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "map_category": "cultural_site",
+      "title": "Meiselmarkt a vodojem Schmelz: tržnice uvnitř historické vodárenské stavby",
+      "text": "Meiselmarkt je jedinou vídeňskou tržnicí umístěnou celou v budově. Její dnešní podoba vznikla přestavbou bývalého vodojemu Schmelz, vybudovaného v letech 1870–1873 při stavbě první vídeňské vysokotlaké vodovodní soustavy. Nádrž uchovávala pitnou vodu pro první a další vnitřní obvody města; později byla rozšířena a její technické zázemí zahrnovalo šoupátkovou komoru s potrubím a uzávěry. Po vybudování nového vodojemu v oblasti Gablenzgasse ztratil starý objekt původní funkci. Nový Meiselmarkt byl otevřen roku 1995 a zachoval charakteristické klenby někdejší vodní komory. Jde o pozoruhodné spojení městské infrastruktury, adaptivního využití průmyslového dědictví a každodenního tržiště.",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/meiselmarkt-1150",
+        "https://www.wien.gv.at/pdf/ma31/alte-schieberkammer.pdf",
+        "https://www.wien.gv.at/freizeit/maerzpark"
+      ],
+      "location": {
+        "name": "Meiselmarkt – ehemaliger Wasserbehälter Schmelz",
+        "address": "Hütteldorfer Straße  bazar / Meiselstraße, 1150 Wien, Austria",
+        "lat": 48.1985,
+        "lon": 16.3278,
+        "type": "historic_industrial_site",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/pdf/ma31/alte-schieberkammer.pdf"
+      }
+    },
+    {
+      "id": "fact_004",
+      "category": "history",
+      "priority": "A",
+      "map_category": "historic_city",
+      "title": "Od Fünfhausu a Reindorfu k dnešnímu patnáctému obvodu",
+      "text": "Území dnešního Rudolfsheim-Fünfhausu tvořila řada samostatných předměstských sídel, mimo jiné Fünfhaus, Sechshaus, Reindorf, Rustendorf a Braunhirschen. Jejich rozvoj zesílil v 18. a 19. století; v roce 1863 se Braunhirschen, Reindorf a Rustendorf spojily v obec Rudolfsheim, pojmenovanou po korunním princi Rudolfovi. Po připojení k Vídni v letech 1890–1892 připadl Fünfhaus do 15. obvodu, zatímco Rudolfsheim a Sechshaus vytvořily tehdejší 14. obvod. Oba obvody byly spojeny roku 1938 a název Rudolfsheim-Fünfhaus se používá od roku 1957. Místní identitu formovala také železnice, plynárenský provoz a dělnické spolky; roku 1867 zde vznikl První vídeňský dělnický vzdělávací spolek.",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-15.pdf",
+        "https://www.wien.gv.at/rudolfsheim-fuenfhaus/",
+        "https://presse.wien.gv.at/presse/1990/12/14/rudolfsheim-fuenfhaus-jubilierte-100-jahre-bei-wien"
+      ],
+      "location": {
+        "name": "Historické jádro Fünfhausu – Reindorfgasse a okolí",
+        "address": null,
+        "lat": 48.1901,
+        "lon": 16.3313,
+        "type": "historic_district",
+        "accuracy": "area_representative",
+        "source": "https://presse.wien.gv.at/presse/1990/12/14/rudolfsheim-fuenfhaus-jubilierte-100-jahre-bei-wien"
+      }
+    },
+    {
+      "id": "fact_005",
+      "category": "history",
+      "priority": "B",
+      "map_category": "park_garden",
+      "title": "Märzpark: park na místě největšího vídeňského obecního hřbitova",
+      "text": "Märzpark vznikl na místě někdejšího Schmelzer Friedhofu, který měl přibližně 74 000 m² a patřil k největším, respektive byl největším z vídeňských obecních hřbitovů. V revolučním roce 1848 se zde opevnili příslušníci mobilní gardy a o hřbitov se vedly tvrdé boje. Název parku připomíná oběti březnových událostí; po přenesení ostatků na Ústřední hřbitov roku 1888 zůstal v parku drobný pamětní kámen. Hřbitov byl přeměněn na veřejný park a ten byl otevřen roku 1928. Dnes tvoří zelené zázemí sousední Wiener Stadthalle.",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/maerzpark"
+      ],
+      "location": {
+        "name": "Märzpark",
+        "address": "Märzstraße, 1150 Wien, Austria",
+        "lat": 48.2021,
+        "lon": 16.3371,
+        "type": "park",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/freizeit/maerzpark"
+      }
+    },
+    {
+      "id": "fact_006",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "map_category": "religious_site",
+      "title": "Maria vom Siege: neogotická dominanta Fünfhausu",
+      "text": "Monumentální kostel Maria vom Siege na Mariahilfer Gürtel navrhl Friedrich von Schmidt, architekt pozdější vídeňské radnice. Stavba probíhala v letech 1868–1875 a patří k výrazným příkladům vídeňské neogotiky. Její neobvyklá centrální kompozice spojuje gotizující cihlovou architekturu s osmibokým hlavním prostorem a kupolí. Kostel byl vybudován pro rychle rostoucí předměstskou farnost Fünfhaus, jejíž potřeba nového chrámu se řešila už od poloviny 19. století. V roce 2015 převzala monumentální stavbu koptická pravoslavná obec, takže objekt dnes připomíná nejen růst někdejšího předměstí, ale také proměny náboženské mapy Vídně.",
+      "sources": [
+        "https://www.wien.gv.at/umwelt/vorzeigeprojekt-kirche-maria-vom-siege",
+        "https://sammlung.wienmuseum.at/objekt/146014-15-mariahilfer-guertel-neue-fuenfhauser-kirche-maria-vom-siege-plan-der-gewoelbe/",
+        "https://www.inge-scheidl.at/gebaeudegalerie/sakralbauten-in-wien/8-15/15-mariahilfer-guertel-maria-vom-siege"
+      ],
+      "location": {
+        "name": "Kirche Maria vom Siege",
+        "address": "Mariahilfer Gürtel  приз, 1150 Wien, Austria",
+        "lat": 48.1978,
+        "lon": 16.3375,
+        "type": "church",
+        "accuracy": "approximate",
+        "source": "https://sammlung.wienmuseum.at/objekt/146014-15-mariahilfer-guertel-neue-fuenfhauser-kirche-maria-vom-siege-plan-der-gewoelbe/"
+      }
+    },
+    {
+      "id": "fact_007",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "map_category": "local_culture",
+      "title": "Schwendermarkt: předměstský rybí trh s historií od roku 1833",
+      "text": "Schwendermarkt patří k nejstarším vídeňským trhům a jeho počátky sahají do roku 1833. Původně větší tržiště na Äußere Mariahilfer Straße bývalo především rybím trhem a sloužilo rychle rostoucím předměstím na západním okraji Vídně. V průběhu 20. století se jeho podoba i rozsah měnily; v roce 2002 prošel přestavbou a obnovou. Dnešní menší trh si zachoval roli místního centra každodenního života, s potravinami, specialitami a gastronomií. Jeho význam nespočívá v monumentální architektuře, ale v kontinuitě sousedského tržiště, které přežilo rozsáhlé proměny čtvrti.",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/schwendermarkt-1150",
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-15.pdf"
+      ],
+      "location": {
+        "name": "Schwendermarkt",
+        "address": "Schwendermarkt, 1150 Wien, Austria",
+        "lat": 48.1878,
+        "lon": 16.3334,
+        "type": "market",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/freizeit/schwendermarkt-1150"
+      }
+    },
+    {
+      "id": "fact_008",
+      "category": "history",
+      "priority": "B",
+      "map_category": "museum",
+      "title": "Bezirksmuseum Rudolfsheim-Fünfhaus: paměť předměstí a dělnického života",
+      "text": "Místní muzeum uchovává dějiny patnáctého vídeňského obvodu prostřednictvím fotografií, dokumentů a předmětů každodenního života. Jeho předchůdce, spolek Rudolfsheim-Fünfhauser Heimatstube, byl založen 20. května 1964; muzeum získalo prostory v obvodní radnici a otevřelo se veřejnosti 14. června 1972 výstavou věnovanou železnici Westbahn. Samotná radniční budova v Rosinagasse 4 byla postavena v letech 1882–1884 podle návrhu Gustava Matthiese a Aloise Schumachera na místě někdejšího pivovarského dvora Fünfhausu. Sbírky připomínají proměnu předměstí, průmysl, řemesla, bydlení i sociální dějiny místních obyvatel.",
+      "sources": [
+        "https://www.bezirksmuseum.at/museum/rudolfsheim-fuenfhaus/"
+      ],
+      "location": {
+        "name": "Bezirksmuseum Rudolfsheim-Fünfhaus",
+        "address": "Rosinagasse 4, 1150 Wien, Austria",
+        "lat": 48.1904,
+        "lon": 16.3316,
+        "type": "museum",
+        "accuracy": "approximate",
+        "source": "https://www.bezirksmuseum.at/museum/rudolfsheim-fuenfhaus/"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post – offizieller Filialen-Webdruck (22.03.2022) führt die Filiale 1150 an Europaplatz 3; zusätzlich führt die Postfilialenübersicht die 1150-Filiale mit dieser Adresse. Das belegt die postalische Zuordnung der Filiale, nicht die Polygon-Grenze des Zustellgebiets.",
+    "geographic_test_data": false,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post",
+    "postcode_source_dataset": "Postfilialen mit Post-Webdruck; Post Express International Schwerpunktfilialen",
+    "postcode_source_release": "22.03.2022; abgerufen 2026-11-30",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Die Post-Unterlagen führen die Filiale 1150 an Europaplatz 3, 1150 Wien. Der ältere Filialen-Webdruck belegt die damalige physische Zuordnung; ein aktueller Betriebsstatus wurde damit nicht bestätigt.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Stadt Wien und Statistik Austria: Rudolfsheim-Fünfhaus ist der 15. Gemeindebezirk der Statutarstadt Wien. Es wird keine exakte PLZ-Polygonabgrenzung behauptet."
+  },
+  "sources": [
+    {
+      "title": "Stadt Wien – Geschichte des 15. Bezirks",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-15.pdf",
+      "type": "official"
+    },
+    {
+      "title": "ÖBB BahnhofCity Wien West – Geschichte, Daten und Fakten",
+      "url": "https://bahnhofcitywienwest.oebb.at/de/center/geschichte-daten-fakten",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Stadthalle – Zeitleiste",
+      "url": "https://www.stadthalle.com/de/geschichte/zeitleiste",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Stadthalle – Eröffnung 1958",
+      "url": "https://www.stadthalle.com/de/geschichte/details/50024/1958-Eroeffnung-der-Wiener-Stadthalle",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Meiselmarkt",
+      "url": "https://www.wien.gv.at/freizeit/meiselmarkt-1150",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Alte Schieberkammer",
+      "url": "https://www.wien.gv.at/pdf/ma31/alte-schieberkammer.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Märzpark",
+      "url": "https://www.wien.gv.at/freizeit/maerzpark",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Schwendermarkt",
+      "url": "https://www.wien.gv.at/freizeit/schwendermarkt-1150",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Bezirksmuseen – Rudolfsheim-Fünfhaus",
+      "url": "https://www.bezirksmuseum.at/museum/rudolfsheim-fuenfhaus/",
+      "type": "museum"
+    },
+    {
+      "title": "Stadt Wien – Rudolfsheim-Fünfhaus",
+      "url": "https://www.wien.gv.at/rudolfsheim-fuenfhaus/",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Archivmeldung zur Bezirksgeschichte 1990",
+      "url": "https://presse.wien.gv.at/presse/1990/12/14/rudolfsheim-fuenfhaus-jubilierte-100-jahre-bei-wien",
+      "type": "archive"
+    },
+    {
+      "title": "Stadt Wien – Kirche Maria vom Siege: energetická renovace a historie",
+      "url": "https://www.wien.gv.at/umwelt/vorzeigeprojekt-kirche-maria-vom-siege",
+      "type": "official"
+    },
+    {
+      "title": "Wien Museum – Maria vom Siege, architektonické plány",
+      "url": "https://sammlung.wienmuseum.at/objekt/146014-15-mariahilfer-guertel-neue-fuenfhauser-kirche-maria-vom-siege-plan-der-gewoelbe/",
+      "type": "museum"
+    },
+    {
+      "title": "Inge Scheidl – Pfarrkirche Maria vom Siege, 15. Bezirk",
+      "url": "https://www.inge-scheidl.at/gebaeudegalerie/sakralbauten-in-wien/8-15/15-mariahilfer-guertel-maria-vom-siege",
+      "type": "specialist"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (22.03.2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Post Express International Schwerpunktfilialen",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Geschaeftlich/Versenden/Paket/Post-Express-International-Schwerpunktfilialen.pdf",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Schwendermarkt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Westbahnhof: západní brána Vídně od roku 1858",
+          "text": "Vídeňské západní nádraží bylo otevřeno roku 1858 jako stanice železnice císařovny Alžběty, předchůdkyně dnešní Westbahn. Spojení s lineckým a salcburským směrem pomohlo proměnit někdejší předměstí v hustěji zastavěnou městskou čtvrť. Poválečná nádražní hala vznikla v letech 1949–1954 podle návrhu architektů Roberta Hartingera, Seppa Wöhnharta a Franze Xavera Schlarbauma. Při přestavbě dokončené v roce 2011 byla historická hala zachována a doplněna komplexem BahnhofCity Wien West. Westbahnhof tak spojuje ranou železniční expanzi monarchie s poválečnou modernizací a současnou dopravou."
+        },
+        {
+          "id": "fact_002",
+          "title": "Wiener Stadthalle: poválečná architektura Rolanda Rainera",
+          "text": "Wiener Stadthalle vznikla v letech 1954–1958 podle návrhu architekta Rolanda Rainera, který zvítězil v mezinárodní soutěži vypsané roku 1952. Základní kámen byl položen 18. října 1953 a slavnostní otevření se konalo 21. června 1958. Komplex byl od počátku koncipován jako moderní víceúčelové centrum pro sport, koncerty, výstavy a velké veřejné akce. Rainer navrhl také část interiérového vybavení a ikonické skládací židle, zatímco umělecká díla dalších autorů byla začleněna do architektury. Stadthalle se stala jedním z výrazných symbolů poválečné obnovy Vídně a hostila mimo jiné Eurovision Song Contest 2015."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meiselmarkt a vodojem Schmelz: tržnice uvnitř historické vodárenské stavby",
+          "text": "Meiselmarkt je jedinou vídeňskou tržnicí umístěnou celou v budově. Její dnešní podoba vznikla přestavbou bývalého vodojemu Schmelz, vybudovaného v letech 1870–1873 při stavbě první vídeňské vysokotlaké vodovodní soustavy. Nádrž uchovávala pitnou vodu pro první a další vnitřní obvody města; později byla rozšířena a její technické zázemí zahrnovalo šoupátkovou komoru s potrubím a uzávěry. Po vybudování nového vodojemu v oblasti Gablenzgasse ztratil starý objekt původní funkci. Nový Meiselmarkt byl otevřen roku 1995 a zachoval charakteristické klenby někdejší vodní komory. Jde o pozoruhodné spojení městské infrastruktury, adaptivního využití průmyslového dědictví a každodenního tržiště."
+        },
+        {
+          "id": "fact_004",
+          "title": "Od Fünfhausu a Reindorfu k dnešnímu patnáctému obvodu",
+          "text": "Území dnešního Rudolfsheim-Fünfhausu tvořila řada samostatných předměstských sídel, mimo jiné Fünfhaus, Sechshaus, Reindorf, Rustendorf a Braunhirschen. Jejich rozvoj zesílil v 18. a 19. století; v roce 1863 se Braunhirschen, Reindorf a Rustendorf spojily v obec Rudolfsheim, pojmenovanou po korunním princi Rudolfovi. Po připojení k Vídni v letech 1890–1892 připadl Fünfhaus do 15. obvodu, zatímco Rudolfsheim a Sechshaus vytvořily tehdejší 14. obvod. Oba obvody byly spojeny roku 1938 a název Rudolfsheim-Fünfhaus se používá od roku 1957. Místní identitu formovala také železnice, plynárenský provoz a dělnické spolky; roku 1867 zde vznikl První vídeňský dělnický vzdělávací spolek."
+        },
+        {
+          "id": "fact_005",
+          "title": "Märzpark: park na místě největšího vídeňského obecního hřbitova",
+          "text": "Märzpark vznikl na místě někdejšího Schmelzer Friedhofu, který měl přibližně 74 000 m² a patřil k největším, respektive byl největším z vídeňských obecních hřbitovů. V revolučním roce 1848 se zde opevnili příslušníci mobilní gardy a o hřbitov se vedly tvrdé boje. Název parku připomíná oběti březnových událostí; po přenesení ostatků na Ústřední hřbitov roku 1888 zůstal v parku drobný pamětní kámen. Hřbitov byl přeměněn na veřejný park a ten byl otevřen roku 1928. Dnes tvoří zelené zázemí sousední Wiener Stadthalle."
+        },
+        {
+          "id": "fact_006",
+          "title": "Maria vom Siege: neogotická dominanta Fünfhausu",
+          "text": "Monumentální kostel Maria vom Siege na Mariahilfer Gürtel navrhl Friedrich von Schmidt, architekt pozdější vídeňské radnice. Stavba probíhala v letech 1868–1875 a patří k výrazným příkladům vídeňské neogotiky. Její neobvyklá centrální kompozice spojuje gotizující cihlovou architekturu s osmibokým hlavním prostorem a kupolí. Kostel byl vybudován pro rychle rostoucí předměstskou farnost Fünfhaus, jejíž potřeba nového chrámu se řešila už od poloviny 19. století. V roce 2015 převzala monumentální stavbu koptická pravoslavná obec, takže objekt dnes připomíná nejen růst někdejšího předměstí, ale také proměny náboženské mapy Vídně."
+        },
+        {
+          "id": "fact_007",
+          "title": "Schwendermarkt: předměstský rybí trh s historií od roku 1833",
+          "text": "Schwendermarkt patří k nejstarším vídeňským trhům a jeho počátky sahají do roku 1833. Původně větší tržiště na Äußere Mariahilfer Straße bývalo především rybím trhem a sloužilo rychle rostoucím předměstím na západním okraji Vídně. V průběhu 20. století se jeho podoba i rozsah měnily; v roce 2002 prošel přestavbou a obnovou. Dnešní menší trh si zachoval roli místního centra každodenního života, s potravinami, specialitami a gastronomií. Jeho význam nespočívá v monumentální architektuře, ale v kontinuitě sousedského tržiště, které přežilo rozsáhlé proměny čtvrti."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bezirksmuseum Rudolfsheim-Fünfhaus: paměť předměstí a dělnického života",
+          "text": "Místní muzeum uchovává dějiny patnáctého vídeňského obvodu prostřednictvím fotografií, dokumentů a předmětů každodenního života. Jeho předchůdce, spolek Rudolfsheim-Fünfhauser Heimatstube, byl založen 20. května 1964; muzeum získalo prostory v obvodní radnici a otevřelo se veřejnosti 14. června 1972 výstavou věnovanou železnici Westbahn. Samotná radniční budova v Rosinagasse 4 byla postavena v letech 1882–1884 podle návrhu Gustava Matthiese a Aloise Schumachera na místě někdejšího pivovarského dvora Fünfhausu. Sbírky připomínají proměnu předměstí, průmysl, řemesla, bydlení i sociální dějiny místních obyvatel."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Schwendermarkt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Westbahnhof: Wiens Tor nach Westen seit 1858",
+          "text": "Der Wiener Westbahnhof wurde 1858 als Bahnhof der Kaiserin-Elisabeth-Bahn eröffnet, der Vorgängerin der heutigen Westbahn. Die Verbindung Richtung Linz und Salzburg trug dazu bei, die ehemaligen Vororte zu einem dichter bebauten Stadtgebiet zu entwickeln. Die Nachkriegshalle entstand 1949–1954 nach Plänen von Robert Hartinger, Sepp Wöhnhart und Franz Xaver Schlarbaum. Beim Umbau, der 2011 abgeschlossen wurde, blieb die historische Halle erhalten und wurde durch die BahnhofCity Wien West ergänzt. Der Bahnhof verbindet damit die frühe Eisenbahnentwicklung der Monarchie mit dem Wiederaufbau der Nachkriegszeit und dem heutigen Verkehr."
+        },
+        {
+          "id": "fact_002",
+          "title": "Wiener Stadthalle: Nachkriegsarchitektur von Roland Rainer",
+          "text": "Die Wiener Stadthalle entstand 1954–1958 nach Plänen des Architekten Roland Rainer, der einen 1952 ausgeschriebenen internationalen Wettbewerb gewann. Die Grundsteinlegung fand am 18. Oktober 1953 statt, eröffnet wurde die Anlage am 21. Juni 1958. Von Anfang an war sie als modernes Mehrzweckzentrum für Sport, Konzerte, Ausstellungen und Großveranstaltungen konzipiert. Rainer entwarf auch Teile der Ausstattung und die berühmten stapelbaren Stühle; Kunstwerke weiterer Künstler wurden in die Architektur integriert. Die Stadthalle wurde zu einem Symbol des Nachkriegs-Wien und war unter anderem 2015 Austragungsort des Eurovision Song Contest."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meiselmarkt und Wasserbehälter Schmelz: eine Markthalle im historischen Speicher",
+          "text": "Der Meiselmarkt ist Wiens einziger Markt, der sich vollständig in einem Gebäude befindet. Seine heutige Form entstand durch den Umbau des ehemaligen Wasserbehälters Schmelz, der 1870–1873 im Zuge des Baus der Ersten Wiener Hochquellenleitung errichtet wurde. Der Speicher versorgte den ersten und weitere innere Bezirke mit Trinkwasser; später wurde er erweitert und verfügte über eine Schieberkammer mit Rohren und Absperrorganen. Nach dem Bau eines neuen Behälters im Bereich Gablenzgasse verlor die alte Anlage ihre ursprüngliche Funktion. Der neue Meiselmarkt wurde 1995 eröffnet und bewahrte die charakteristischen Gewölbe des früheren Wasserspeichers. Hier treffen städtische Infrastruktur, die Umnutzung industriellen Erbes und ein alltäglicher Markt aufeinander."
+        },
+        {
+          "id": "fact_004",
+          "title": "Von Fünfhaus und Reindorf zum heutigen 15. Bezirk",
+          "text": "Das Gebiet des heutigen Rudolfsheim-Fünfhaus bestand aus mehreren eigenständigen Vororten, darunter Fünfhaus, Sechshaus, Reindorf, Rustendorf und Braunhirschen. Ihre Entwicklung beschleunigte sich im 18. und 19. Jahrhundert; 1863 schlossen sich Braunhirschen, Reindorf und Rustendorf zur Gemeinde Rudolfsheim zusammen, benannt nach Kronprinz Rudolf. Nach der Eingemeindung nach Wien 1890–1892 kam Fünfhaus zum 15. Bezirk, während Rudolfsheim und Sechshaus den damaligen 14. Bezirk bildeten. Beide Bezirke wurden 1938 vereinigt; der Name Rudolfsheim-Fünfhaus gilt seit 1957. Die lokale Identität prägten auch Eisenbahn, Gaswerk und Arbeitervereine: 1867 entstand hier der Erste Wiener Arbeiterbildungsverein."
+        },
+        {
+          "id": "fact_005",
+          "title": "Märzpark: ein Park auf dem Gelände des größten Wiener Gemeindefriedhofs",
+          "text": "Der Märzpark liegt auf dem ehemaligen Schmelzer Friedhof, der rund 74.000 Quadratmeter groß war und als größter Wiener Gemeindefriedhof galt. Während der Revolution von 1848 verschanzten sich hier Angehörige der Mobilgarde; um den Friedhof wurde heftig gekämpft. Der Name des Parks erinnert an die Opfer der Märzereignisse. Nachdem die sterblichen Überreste 1888 auf den Zentralfriedhof überführt worden waren, blieb ein kleiner Gedenkstein im Park. Der Friedhof wurde in eine öffentliche Grünanlage umgewandelt, die 1928 eröffnet wurde. Heute bildet der Park den grünen Freiraum neben der Wiener Stadthalle."
+        },
+        {
+          "id": "fact_006",
+          "title": "Maria vom Siege: neugotisches Wahrzeichen von Fünfhaus",
+          "text": "Die monumentale Kirche Maria vom Siege am Mariahilfer Gürtel wurde von Friedrich von Schmidt entworfen, dem Architekten des späteren Wiener Rathauses. Der Bau erfolgte 1868–1875 und zählt zu den markanten Beispielen der Wiener Neugotik. Ihre ungewöhnliche Zentralanlage verbindet neugotische Ziegelarchitektur mit einem achteckigen Hauptraum und einer Kuppel. Die Kirche entstand für die rasch wachsende Vorstadtpfarre Fünfhaus, deren Bedarf an einem neuen Gotteshaus bereits seit der Mitte des 19. Jahrhunderts diskutiert wurde. 2015 übernahm die koptisch-orthodoxe Gemeinde das monumentale Gebäude. Es erinnert damit sowohl an das Wachstum der Vorstadt als auch an den Wandel der religiösen Landschaft Wiens."
+        },
+        {
+          "id": "fact_007",
+          "title": "Schwendermarkt: ein Vorstadt-Fischmarkt mit Geschichte seit 1833",
+          "text": "Der Schwendermarkt zählt zu den ältesten Wiener Märkten; seine Anfänge reichen bis 1833 zurück. Der früher größere Markt an der Äußeren Mariahilfer Straße war einst vor allem ein Fischmarkt und versorgte die rasch wachsenden Vororte am westlichen Stadtrand. Im Laufe des 20. Jahrhunderts veränderten sich Gestalt und Umfang; 2002 wurde der Markt umgebaut und saniert. Der heutige kleinere Markt erfüllt weiterhin eine wichtige Funktion als lokales Zentrum des Alltagslebens, mit Lebensmitteln, Spezialitäten und Gastronomie. Seine Bedeutung liegt weniger in monumentaler Architektur als in der Kontinuität eines Nachbarschaftsmarktes, der die großen Veränderungen des Viertels überstanden hat."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bezirksmuseum Rudolfsheim-Fünfhaus: Erinnerung an Vorstadt und Arbeiterleben",
+          "text": "Das Bezirksmuseum bewahrt die Geschichte des 15. Wiener Gemeindebezirks anhand von Fotografien, Dokumenten und Gegenständen des Alltags. Der Vorgängerverein Rudolfsheim-Fünfhauser Heimatstube wurde am 20. Mai 1964 gegründet; später erhielt das Museum Räume im Amtshaus und wurde am 14. Juni 1972 mit einer Ausstellung zur Westbahn eröffnet. Das Amtshaus in der Rosinagasse 4 wurde 1882–1884 nach Plänen von Gustav Matthies und Alois Schumacher an der Stelle des ehemaligen Fünfhauser Brauhauses errichtet. Die Sammlungen behandeln die Entwicklung der Vororte, Industrie, Handwerk, Wohnen und Sozialgeschichte der Bevölkerung."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Schwendermarkt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Westbahnhof: Vienna’s western gateway since 1858",
+          "text": "Vienna’s Westbahnhof opened in 1858 as a station on the Kaiserin Elisabeth Railway, predecessor of today’s Western Railway. The connection towards Linz and Salzburg helped transform the former suburbs into a more densely built-up urban district. The post-war station hall was built between 1949 and 1954 to a design by Robert Hartinger, Sepp Wöhnhart and Franz Xaver Schlarbaum. During the redevelopment completed in 2011, the historic hall was retained and integrated into the BahnhofCity Wien West complex. The station therefore links the monarchy’s early railway expansion with post-war reconstruction and contemporary transport."
+        },
+        {
+          "id": "fact_002",
+          "title": "Wiener Stadthalle: Roland Rainer’s post-war architecture",
+          "text": "The Wiener Stadthalle was built between 1954 and 1958 to designs by architect Roland Rainer, winner of an international competition held in 1952. Its foundation stone was laid on 18 October 1953 and it officially opened on 21 June 1958. From the outset, it was conceived as a modern multi-purpose venue for sport, concerts, exhibitions and major public events. Rainer also designed elements of its interior fittings and its iconic stackable chairs, while artworks by other artists were integrated into the architecture. The Stadthalle became a landmark of post-war Vienna and hosted, among other events, the 2015 Eurovision Song Contest."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meiselmarkt and the Schmelz reservoir: a market inside historic waterworks",
+          "text": "The Meiselmarkt is Vienna’s only market located entirely inside a building. Its present form resulted from the conversion of the former Schmelz water reservoir, built in 1870–1873 as part of the First Vienna Mountain Spring Water Main. The reservoir stored drinking water for the first and other inner districts; it was later enlarged and included a valve chamber with pipes and controls. After a new reservoir was built in the Gablenzgasse area, the old structure lost its original function. The new Meiselmarkt opened in 1995, retaining the characteristic vaults of the former water chamber. It is an unusual combination of urban infrastructure, adaptive reuse of industrial heritage and an everyday market."
+        },
+        {
+          "id": "fact_004",
+          "title": "From Fünfhaus and Reindorf to today’s 15th district",
+          "text": "The area of today’s Rudolfsheim-Fünfhaus once consisted of several independent suburbs, including Fünfhaus, Sechshaus, Reindorf, Rustendorf and Braunhirschen. Their growth accelerated in the 18th and 19th centuries; in 1863 Braunhirschen, Reindorf and Rustendorf merged to form the municipality of Rudolfsheim, named after Crown Prince Rudolf. Following incorporation into Vienna in 1890–1892, Fünfhaus became part of the 15th district, while Rudolfsheim and Sechshaus formed the then 14th district. The two districts were merged in 1938, and the name Rudolfsheim-Fünfhaus has been used since 1957. Railways, gasworks and workers’ associations also shaped local identity; the First Vienna Workers’ Education Association was founded here in 1867."
+        },
+        {
+          "id": "fact_005",
+          "title": "Märzpark: a park on the site of Vienna’s largest municipal cemetery",
+          "text": "Märzpark occupies the site of the former Schmelz Cemetery, which covered about 74,000 square metres and was the largest of Vienna’s municipal cemeteries. During the 1848 Revolution, members of the mobile guard entrenched themselves here and fierce fighting took place around the cemetery. The park’s name commemorates the victims of the March events. After the remains were transferred to the Central Cemetery in 1888, a small memorial stone remained in the park. The cemetery was converted into a public park, which opened in 1928. Today it provides green space beside the Wiener Stadthalle."
+        },
+        {
+          "id": "fact_006",
+          "title": "Maria vom Siege: a neo-Gothic landmark of Fünfhaus",
+          "text": "The monumental Maria vom Siege church on the Mariahilfer Gürtel was designed by Friedrich von Schmidt, architect of the later Vienna City Hall. Built between 1868 and 1875, it is a notable example of Viennese neo-Gothic architecture. Its unusual central plan combines Gothic Revival brickwork with an octagonal main space and a dome. The church was built for the rapidly growing suburban parish of Fünfhaus, which had needed a new place of worship since the mid-19th century. In 2015 the monumental building was taken over by the Coptic Orthodox community. It therefore reflects both the growth of the former suburb and changes in Vienna’s religious landscape."
+        },
+        {
+          "id": "fact_007",
+          "title": "Schwendermarkt: a suburban fish market dating back to 1833",
+          "text": "Schwendermarkt is one of Vienna’s oldest markets, with origins dating back to 1833. The formerly larger market on Äußere Mariahilfer Straße was once primarily a fish market serving the rapidly growing suburbs on the city’s western edge. Its appearance and size changed during the 20th century; it was renovated and redesigned in 2002. The smaller market today continues to serve as a local centre of everyday life, offering food, specialities and places to eat. Its importance lies less in monumental architecture than in the continuity of a neighbourhood market that has survived major changes to the district."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bezirksmuseum Rudolfsheim-Fünfhaus: preserving suburban and working-class history",
+          "text": "The district museum preserves the history of Vienna’s 15th district through photographs, documents and objects from everyday life. Its predecessor association, Rudolfsheim-Fünfhauser Heimatstube, was founded on 20 May 1964; the museum later received rooms in the district town hall and opened to the public on 14 June 1972 with an exhibition on the Western Railway. The town hall at Rosinagasse 4 was built in 1882–1884 to designs by Gustav Matthies and Alois Schumacher, on the site of the former Fünfhaus brewery yard. The collections document the suburbs’ transformation, industry, crafts, housing and local social history."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Schwendermarkt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Westbahnhof: la puerta occidental de Viena desde 1858",
+          "text": "La estación Wien Westbahnhof abrió en 1858 como estación del ferrocarril de la emperatriz Isabel, precursor del actual ferrocarril del Oeste. La conexión hacia Linz y Salzburgo contribuyó a transformar los antiguos suburbios en una zona urbana más densamente edificada. La nave ferroviaria de posguerra se construyó entre 1949 y 1954 según el proyecto de Robert Hartinger, Sepp Wöhnhart y Franz Xaver Schlarbaum. En la remodelación terminada en 2011 se conservó la nave histórica y se integró en el complejo BahnhofCity Wien West. La estación enlaza así la primera expansión ferroviaria de la monarquía con la reconstrucción de posguerra y el transporte actual."
+        },
+        {
+          "id": "fact_002",
+          "title": "Wiener Stadthalle: arquitectura de posguerra de Roland Rainer",
+          "text": "La Wiener Stadthalle se construyó entre 1954 y 1958 según el proyecto del arquitecto Roland Rainer, ganador de un concurso internacional convocado en 1952. La primera piedra se colocó el 18 de octubre de 1953 y la inauguración oficial tuvo lugar el 21 de junio de 1958. Desde el principio se concibió como un moderno recinto polivalente para deporte, conciertos, exposiciones y grandes actos públicos. Rainer diseñó también parte del mobiliario interior y las célebres sillas apilables; las obras de otros artistas se integraron en la arquitectura. La Stadthalle se convirtió en un símbolo de la Viena de posguerra y acogió, entre otros eventos, Eurovisión 2015."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meiselmarkt y el depósito de Schmelz: un mercado dentro de una histórica obra hidráulica",
+          "text": "El Meiselmarkt es el único mercado de Viena situado íntegramente dentro de un edificio. Su forma actual surgió de la transformación del antiguo depósito de agua de Schmelz, construido entre 1870 y 1873 como parte de la primera conducción de agua de manantial de Viena. El depósito almacenaba agua potable para el primer distrito y otros distritos interiores; más tarde fue ampliado y contaba con una cámara de válvulas y tuberías. Tras construirse un nuevo depósito en la zona de Gablenzgasse, la instalación antigua perdió su función original. El nuevo Meiselmarkt abrió en 1995 y conservó las características bóvedas de la antigua cámara de agua. Es una combinación singular de infraestructura urbana, reutilización del patrimonio industrial y mercado cotidiano."
+        },
+        {
+          "id": "fact_004",
+          "title": "De Fünfhaus y Reindorf al actual distrito 15",
+          "text": "El territorio del actual Rudolfsheim-Fünfhaus estaba formado por varios suburbios independientes, entre ellos Fünfhaus, Sechshaus, Reindorf, Rustendorf y Braunhirschen. Su desarrollo se aceleró en los siglos XVIII y XIX; en 1863 Braunhirschen, Reindorf y Rustendorf se unieron para formar el municipio de Rudolfsheim, llamado así por el príncipe heredero Rodolfo. Tras su incorporación a Viena en 1890–1892, Fünfhaus pasó a formar parte del distrito 15, mientras Rudolfsheim y Sechshaus integraron el entonces distrito 14. Ambos distritos se fusionaron en 1938 y el nombre Rudolfsheim-Fünfhaus se utiliza desde 1957. El ferrocarril, las instalaciones de gas y las asociaciones obreras también marcaron la identidad local; aquí se fundó en 1867 la Primera Asociación Vienesa de Educación Obrera."
+        },
+        {
+          "id": "fact_005",
+          "title": "Märzpark: un parque en el antiguo mayor cementerio municipal de Viena",
+          "text": "Märzpark ocupa el lugar del antiguo cementerio de Schmelz, que tenía unos 74.000 metros cuadrados y era el mayor de los cementerios municipales de Viena. Durante la revolución de 1848, miembros de la guardia móvil se atrincheraron aquí y se libraron duros combates en torno al cementerio. El nombre del parque recuerda a las víctimas de los sucesos de marzo. Tras trasladarse los restos al Cementerio Central en 1888, quedó en el parque una pequeña piedra conmemorativa. El cementerio se transformó en parque público, inaugurado en 1928. Hoy ofrece un espacio verde junto a la Wiener Stadthalle."
+        },
+        {
+          "id": "fact_006",
+          "title": "Maria vom Siege: un hito neogótico de Fünfhaus",
+          "text": "La monumental iglesia Maria vom Siege, situada en Mariahilfer Gürtel, fue diseñada por Friedrich von Schmidt, arquitecto del posterior Ayuntamiento de Viena. Construida entre 1868 y 1875, es un destacado ejemplo del neogótico vienés. Su inusual planta central combina arquitectura de ladrillo neogótica con un espacio principal octogonal y una cúpula. Se construyó para la parroquia suburbana de Fünfhaus, en rápido crecimiento, que necesitaba un nuevo templo desde mediados del siglo XIX. En 2015 el edificio monumental pasó a manos de la comunidad copta ortodoxa. Por ello refleja tanto el crecimiento del antiguo suburbio como los cambios en el paisaje religioso de Viena."
+        },
+        {
+          "id": "fact_007",
+          "title": "Schwendermarkt: un mercado suburbano de pescado desde 1833",
+          "text": "Schwendermarkt es uno de los mercados más antiguos de Viena y sus orígenes se remontan a 1833. El mercado, antiguamente más grande y situado en Äußere Mariahilfer Straße, fue en su día sobre todo un mercado de pescado que abastecía a los suburbios en rápido crecimiento del oeste de la ciudad. Durante el siglo XX cambiaron su aspecto y dimensiones; en 2002 fue renovado y remodelado. El mercado más pequeño de hoy sigue siendo un centro local de la vida cotidiana, con alimentos, productos especiales y gastronomía. Su importancia reside menos en la arquitectura monumental que en la continuidad de un mercado vecinal que ha sobrevivido a grandes transformaciones del barrio."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bezirksmuseum Rudolfsheim-Fünfhaus: memoria de los suburbios y de la vida obrera",
+          "text": "El museo del distrito conserva la historia del distrito 15 de Viena mediante fotografías, documentos y objetos de la vida cotidiana. La asociación precursora Rudolfsheim-Fünfhauser Heimatstube se fundó el 20 de mayo de 1964; más tarde el museo obtuvo salas en el ayuntamiento distrital y abrió al público el 14 de junio de 1972 con una exposición sobre el ferrocarril del Oeste. El edificio del ayuntamiento, en Rosinagasse 4, se construyó entre 1882 y 1884 según el proyecto de Gustav Matthies y Alois Schumacher, en el solar de la antigua cervecería de Fünfhaus. Las colecciones documentan la transformación de los suburbios, la industria, los oficios, la vivienda y la historia social de sus habitantes."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Schwendermarkt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Westbahnhof : la porte occidentale de Vienne depuis 1858",
+          "text": "La gare de Wien Westbahnhof a ouvert en 1858 comme gare du chemin de fer de l’impératrice Élisabeth, précurseur de l’actuelle ligne de l’Ouest. La liaison vers Linz et Salzbourg a contribué à transformer les anciens faubourgs en un quartier urbain plus dense. La halle ferroviaire d’après-guerre a été construite entre 1949 et 1954 d’après les plans de Robert Hartinger, Sepp Wöhnhart et Franz Xaver Schlarbaum. Lors de la rénovation achevée en 2011, la halle historique a été conservée et intégrée au complexe BahnhofCity Wien West. La gare relie ainsi les débuts de l’expansion ferroviaire de la monarchie à la reconstruction d’après-guerre et aux transports actuels."
+        },
+        {
+          "id": "fact_002",
+          "title": "Wiener Stadthalle : l’architecture d’après-guerre de Roland Rainer",
+          "text": "La Wiener Stadthalle a été construite entre 1954 et 1958 selon les plans de l’architecte Roland Rainer, lauréat d’un concours international lancé en 1952. La première pierre a été posée le 18 octobre 1953 et l’inauguration officielle a eu lieu le 21 juin 1958. Dès l’origine, elle a été conçue comme un équipement polyvalent moderne destiné au sport, aux concerts, aux expositions et aux grands événements publics. Rainer a également conçu une partie du mobilier intérieur et les célèbres chaises empilables ; des œuvres d’autres artistes ont été intégrées à l’architecture. La Stadthalle est devenue un symbole de la Vienne d’après-guerre et a notamment accueilli l’Eurovision en 2015."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meiselmarkt et réservoir de Schmelz : un marché dans un ancien ouvrage hydraulique",
+          "text": "Le Meiselmarkt est le seul marché de Vienne entièrement installé dans un bâtiment. Sa forme actuelle résulte de la transformation de l’ancien réservoir d’eau de Schmelz, construit entre 1870 et 1873 dans le cadre de la première conduite d’eau de source de Vienne. Le réservoir stockait l’eau potable destinée au premier arrondissement et à d’autres quartiers intérieurs ; il a ensuite été agrandi et comportait une chambre de vannes et des conduites. Après la construction d’un nouveau réservoir dans le secteur de la Gablenzgasse, l’ancienne installation a perdu sa fonction initiale. Le nouveau Meiselmarkt a ouvert en 1995 et a conservé les voûtes caractéristiques de l’ancienne chambre hydraulique. Le lieu associe de façon remarquable infrastructure urbaine, reconversion du patrimoine industriel et marché de quartier."
+        },
+        {
+          "id": "fact_004",
+          "title": "De Fünfhaus et Reindorf à l’actuel 15e arrondissement",
+          "text": "Le territoire de l’actuel Rudolfsheim-Fünfhaus était constitué de plusieurs faubourgs indépendants, notamment Fünfhaus, Sechshaus, Reindorf, Rustendorf et Braunhirschen. Leur développement s’est accéléré aux XVIIIe et XIXe siècles ; en 1863, Braunhirschen, Reindorf et Rustendorf ont fusionné pour former la commune de Rudolfsheim, nommée d’après le prince héritier Rodolphe. Après leur incorporation à Vienne en 1890–1892, Fünfhaus a rejoint le 15e arrondissement, tandis que Rudolfsheim et Sechshaus formaient alors le 14e. Les deux arrondissements ont été réunis en 1938 et le nom Rudolfsheim-Fünfhaus est utilisé depuis 1957. Le chemin de fer, les installations gazières et les associations ouvrières ont aussi façonné l’identité locale ; la première association viennoise d’éducation ouvrière y a été fondée en 1867."
+        },
+        {
+          "id": "fact_005",
+          "title": "Märzpark : un parc sur le site de l’ancien plus grand cimetière municipal de Vienne",
+          "text": "Le Märzpark occupe l’emplacement de l’ancien cimetière de Schmelz, qui couvrait environ 74 000 m² et était le plus grand des cimetières municipaux de Vienne. Pendant la révolution de 1848, des membres de la garde mobile s’y sont retranchés et de violents combats ont eu lieu autour du cimetière. Le nom du parc rappelle les victimes des événements de mars. Après le transfert des dépouilles au cimetière central en 1888, une petite pierre commémorative est restée dans le parc. Le cimetière a été transformé en parc public, inauguré en 1928. Aujourd’hui, il constitue un espace vert à côté de la Wiener Stadthalle."
+        },
+        {
+          "id": "fact_006",
+          "title": "Maria vom Siege : un monument néogothique de Fünfhaus",
+          "text": "L’église monumentale Maria vom Siege, située sur le Mariahilfer Gürtel, a été conçue par Friedrich von Schmidt, architecte du futur hôtel de ville de Vienne. Construite entre 1868 et 1875, elle compte parmi les exemples marquants du néogothique viennois. Son plan central inhabituel associe une architecture de brique néogothique à un espace principal octogonal et à une coupole. Elle a été édifiée pour la paroisse de Fünfhaus, faubourg en pleine croissance qui avait besoin d’un nouveau lieu de culte depuis le milieu du XIXe siècle. En 2015, la communauté copte orthodoxe a repris le bâtiment monumental. L’église témoigne ainsi de la croissance de l’ancien faubourg et de l’évolution du paysage religieux viennois."
+        },
+        {
+          "id": "fact_007",
+          "title": "Schwendermarkt : un marché aux poissons de faubourg depuis 1833",
+          "text": "Le Schwendermarkt est l’un des plus anciens marchés de Vienne ; ses origines remontent à 1833. Autrefois plus vaste, le marché situé sur l’Äußere Mariahilfer Straße était principalement un marché aux poissons qui approvisionnait les faubourgs en expansion à l’ouest de la ville. Son aspect et sa taille ont évolué au cours du XXe siècle ; il a été rénové et réaménagé en 2002. Le marché actuel, plus petit, reste un centre de la vie quotidienne locale, avec des produits alimentaires, des spécialités et des établissements de restauration. Son intérêt tient moins à une architecture monumentale qu’à la continuité d’un marché de quartier qui a traversé les grandes transformations du secteur."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bezirksmuseum Rudolfsheim-Fünfhaus : mémoire des faubourgs et du monde ouvrier",
+          "text": "Le musée d’arrondissement conserve l’histoire du 15e arrondissement de Vienne à travers des photographies, des documents et des objets de la vie quotidienne. L’association qui l’a précédé, Rudolfsheim-Fünfhauser Heimatstube, a été fondée le 20 mai 1964 ; le musée a ensuite obtenu des salles dans la mairie d’arrondissement et a ouvert au public le 14 juin 1972 avec une exposition consacrée au chemin de fer de l’Ouest. La mairie, située Rosinagasse 4, a été construite en 1882–1884 d’après les plans de Gustav Matthies et Alois Schumacher, sur le site de l’ancienne brasserie de Fünfhaus. Les collections documentent la transformation des faubourgs, l’industrie, l’artisanat, le logement et l’histoire sociale des habitants."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Schwendermarkt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Westbahnhof: la porta occidentale di Vienna dal 1858",
+          "text": "La stazione Wien Westbahnhof fu inaugurata nel 1858 come stazione della ferrovia dell’imperatrice Elisabetta, antesignana dell’attuale Westbahn. Il collegamento verso Linz e Salisburgo contribuì a trasformare gli antichi sobborghi in un’area urbana più densamente edificata. La sala ferroviaria del dopoguerra fu realizzata tra il 1949 e il 1954 su progetto di Robert Hartinger, Sepp Wöhnhart e Franz Xaver Schlarbaum. Durante la ristrutturazione conclusa nel 2011, la sala storica è stata conservata e integrata nel complesso BahnhofCity Wien West. La stazione collega così la prima espansione ferroviaria della monarchia con la ricostruzione del dopoguerra e i trasporti contemporanei."
+        },
+        {
+          "id": "fact_002",
+          "title": "Wiener Stadthalle: l’architettura del dopoguerra di Roland Rainer",
+          "text": "La Wiener Stadthalle fu costruita tra il 1954 e il 1958 su progetto dell’architetto Roland Rainer, vincitore di un concorso internazionale indetto nel 1952. La posa della prima pietra avvenne il 18 ottobre 1953 e l’inaugurazione ufficiale il 21 giugno 1958. Fin dall’inizio fu concepita come un moderno centro polifunzionale per sport, concerti, mostre e grandi eventi pubblici. Rainer progettò anche parti degli arredi interni e le celebri sedie impilabili; opere di altri artisti furono integrate nell’architettura. La Stadthalle divenne un simbolo della Vienna del dopoguerra e nel 2015 ospitò, tra l’altro, l’Eurovision Song Contest."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meiselmarkt e il serbatoio di Schmelz: un mercato in una storica infrastruttura idrica",
+          "text": "Il Meiselmarkt è l’unico mercato di Vienna interamente ospitato in un edificio. La sua forma attuale deriva dalla riconversione dell’ex serbatoio d’acqua di Schmelz, costruito tra il 1870 e il 1873 nell’ambito della prima condotta viennese di acqua sorgiva. Il serbatoio conservava acqua potabile per il primo distretto e per altri quartieri interni; in seguito fu ampliato e comprendeva una camera delle valvole con tubazioni e saracinesche. Dopo la costruzione di un nuovo serbatoio nella zona di Gablenzgasse, la vecchia struttura perse la funzione originaria. Il nuovo Meiselmarkt aprì nel 1995, conservando le caratteristiche volte dell’antica camera d’acqua. È un’interessante combinazione di infrastruttura urbana, riuso del patrimonio industriale e mercato quotidiano."
+        },
+        {
+          "id": "fact_004",
+          "title": "Da Fünfhaus e Reindorf all’attuale 15º distretto",
+          "text": "L’area dell’attuale Rudolfsheim-Fünfhaus era composta da diversi sobborghi indipendenti, tra cui Fünfhaus, Sechshaus, Reindorf, Rustendorf e Braunhirschen. Il loro sviluppo accelerò nel XVIII e XIX secolo; nel 1863 Braunhirschen, Reindorf e Rustendorf si unirono formando il comune di Rudolfsheim, chiamato così in onore del principe ereditario Rodolfo. Dopo l’annessione a Vienna nel 1890–1892, Fünfhaus entrò nel 15º distretto, mentre Rudolfsheim e Sechshaus formarono l’allora 14º distretto. I due distretti furono uniti nel 1938 e il nome Rudolfsheim-Fünfhaus è in uso dal 1957. Anche ferrovie, impianti del gas e associazioni operaie segnarono l’identità locale; qui fu fondata nel 1867 la Prima associazione viennese per l’istruzione dei lavoratori."
+        },
+        {
+          "id": "fact_005",
+          "title": "Märzpark: un parco sull’area del più grande cimitero comunale di Vienna",
+          "text": "Il Märzpark sorge sul sito dell’antico cimitero di Schmelz, che copriva circa 74.000 metri quadrati ed era il più grande dei cimiteri comunali viennesi. Durante la rivoluzione del 1848, membri della guardia mobile si barricarono qui e intorno al cimitero si combatterono scontri violenti. Il nome del parco ricorda le vittime degli eventi di marzo. Dopo il trasferimento dei resti al Cimitero Centrale nel 1888, nel parco rimase una piccola lapide commemorativa. Il cimitero fu trasformato in parco pubblico, inaugurato nel 1928. Oggi offre uno spazio verde accanto alla Wiener Stadthalle."
+        },
+        {
+          "id": "fact_006",
+          "title": "Maria vom Siege: un monumento neogotico di Fünfhaus",
+          "text": "La monumentale chiesa Maria vom Siege, sul Mariahilfer Gürtel, fu progettata da Friedrich von Schmidt, architetto del successivo Municipio di Vienna. Costruita tra il 1868 e il 1875, è uno degli esempi più significativi del neogotico viennese. La sua insolita pianta centrale combina l’architettura neogotica in mattoni con uno spazio principale ottagonale e una cupola. Fu edificata per la parrocchia del sobborgo di Fünfhaus, in rapida crescita e bisognosa di una nuova chiesa già dalla metà del XIX secolo. Nel 2015 l’edificio monumentale è passato alla comunità copto-ortodossa. La chiesa testimonia così sia la crescita dell’antico sobborgo sia i cambiamenti del panorama religioso viennese."
+        },
+        {
+          "id": "fact_007",
+          "title": "Schwendermarkt: un mercato ittico di periferia dal 1833",
+          "text": "Lo Schwendermarkt è uno dei mercati più antichi di Vienna e le sue origini risalgono al 1833. Un tempo più grande, il mercato sull’Äußere Mariahilfer Straße era soprattutto un mercato del pesce che riforniva i sobborghi in rapida crescita a ovest della città. Nel corso del XX secolo l’aspetto e le dimensioni cambiarono; nel 2002 il mercato fu ristrutturato e rinnovato. Oggi il mercato, più piccolo, continua a essere un centro della vita quotidiana locale, con alimentari, specialità e ristorazione. La sua importanza non sta tanto nell’architettura monumentale quanto nella continuità di un mercato di quartiere sopravvissuto alle grandi trasformazioni della zona."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bezirksmuseum Rudolfsheim-Fünfhaus: memoria dei sobborghi e della vita operaia",
+          "text": "Il museo distrettuale conserva la storia del 15º distretto di Vienna attraverso fotografie, documenti e oggetti della vita quotidiana. L’associazione precorritrice Rudolfsheim-Fünfhauser Heimatstube fu fondata il 20 maggio 1964; in seguito il museo ottenne alcuni locali nel municipio distrettuale e aprì al pubblico il 14 giugno 1972 con una mostra dedicata alla Westbahn. Il municipio in Rosinagasse 4 fu costruito nel 1882–1884 su progetto di Gustav Matthies e Alois Schumacher, sul sito dell’antico birrificio di Fünfhaus. Le collezioni documentano la trasformazione dei sobborghi, l’industria, l’artigianato, l’abitare e la storia sociale degli abitanti."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Schwendermarkt",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Westbahnhof: de westelijke toegangspoort van Wenen sinds 1858",
+          "text": "Het station Wien Westbahnhof werd in 1858 geopend als station van de Keizerin Elisabethspoorweg, de voorloper van de huidige Westbahn. De verbinding richting Linz en Salzburg droeg bij aan de ontwikkeling van de voormalige voorsteden tot een dichter bebouwd stadsgebied. De naoorlogse stationshal werd tussen 1949 en 1954 gebouwd naar ontwerp van Robert Hartinger, Sepp Wöhnhart en Franz Xaver Schlarbaum. Bij de verbouwing, voltooid in 2011, bleef de historische hal behouden en werd deze opgenomen in het complex BahnhofCity Wien West. Het station verbindt zo de vroege spoorweguitbreiding van de monarchie met de wederopbouw na de oorlog en het huidige vervoer."
+        },
+        {
+          "id": "fact_002",
+          "title": "Wiener Stadthalle: naoorlogse architectuur van Roland Rainer",
+          "text": "De Wiener Stadthalle werd tussen 1954 en 1958 gebouwd naar ontwerp van architect Roland Rainer, die een internationale wedstrijd uit 1952 won. De eerste steen werd gelegd op 18 oktober 1953; de officiële opening vond plaats op 21 juni 1958. Vanaf het begin was het complex bedoeld als een modern multifunctioneel centrum voor sport, concerten, tentoonstellingen en grote evenementen. Rainer ontwierp ook delen van het interieur en de beroemde stapelbare stoelen; kunstwerken van andere kunstenaars werden in de architectuur opgenomen. De Stadthalle werd een herkenningspunt van het naoorlogse Wenen en was onder meer in 2015 gastheer van het Eurovisie Songfestival."
+        },
+        {
+          "id": "fact_003",
+          "title": "Meiselmarkt en het waterreservoir Schmelz: een markt in een historisch waterwerk",
+          "text": "De Meiselmarkt is de enige markt in Wenen die volledig in een gebouw is gevestigd. De huidige vorm ontstond door de verbouwing van het voormalige waterreservoir Schmelz, dat in 1870–1873 werd gebouwd als onderdeel van de eerste Weense Hochquellenleitung. Het reservoir bewaarde drinkwater voor het eerste en andere binnenste stadsdistricten; later werd het uitgebreid en kreeg het een afsluiterkamer met leidingen en schuiven. Na de bouw van een nieuw reservoir in de omgeving van de Gablenzgasse verloor de oude installatie haar oorspronkelijke functie. De nieuwe Meiselmarkt opende in 1995 en behield de karakteristieke gewelven van de vroegere waterkamer. Het is een bijzondere combinatie van stedelijke infrastructuur, hergebruik van industrieel erfgoed en een dagelijkse markt."
+        },
+        {
+          "id": "fact_004",
+          "title": "Van Fünfhaus en Reindorf naar het huidige 15e district",
+          "text": "Het gebied van het huidige Rudolfsheim-Fünfhaus bestond uit verschillende zelfstandige voorsteden, waaronder Fünfhaus, Sechshaus, Reindorf, Rustendorf en Braunhirschen. Hun ontwikkeling versnelde in de 18e en 19e eeuw; in 1863 fuseerden Braunhirschen, Reindorf en Rustendorf tot de gemeente Rudolfsheim, genoemd naar kroonprins Rudolf. Na de opname in Wenen in 1890–1892 werd Fünfhaus onderdeel van het 15e district, terwijl Rudolfsheim en Sechshaus het toenmalige 14e district vormden. De twee districten werden in 1938 samengevoegd; de naam Rudolfsheim-Fünfhaus wordt sinds 1957 gebruikt. Spoorwegen, gasfabrieken en arbeidersverenigingen vormden eveneens de lokale identiteit; in 1867 werd hier de Eerste Weense Arbeidersopleidingsvereniging opgericht."
+        },
+        {
+          "id": "fact_005",
+          "title": "Märzpark: een park op de plek van de grootste gemeentelijke begraafplaats van Wenen",
+          "text": "Märzpark ligt op de plek van de voormalige begraafplaats Schmelz, die ongeveer 74.000 vierkante meter besloeg en de grootste gemeentelijke begraafplaats van Wenen was. Tijdens de revolutie van 1848 verschansten leden van de mobiele garde zich hier en werd er hevig gevochten rond de begraafplaats. De naam van het park herinnert aan de slachtoffers van de gebeurtenissen in maart. Nadat de stoffelijke resten in 1888 naar de Centrale Begraafplaats waren overgebracht, bleef een klein gedenkteken in het park staan. De begraafplaats werd omgevormd tot een openbaar park, dat in 1928 werd geopend. Tegenwoordig vormt het een groene ruimte naast de Wiener Stadthalle."
+        },
+        {
+          "id": "fact_006",
+          "title": "Maria vom Siege: een neogotisch herkenningspunt van Fünfhaus",
+          "text": "De monumentale kerk Maria vom Siege aan de Mariahilfer Gürtel werd ontworpen door Friedrich von Schmidt, de architect van het latere Weense stadhuis. De kerk werd tussen 1868 en 1875 gebouwd en is een markant voorbeeld van de Weense neogotiek. De bijzondere centrale plattegrond combineert neogotische baksteenarchitectuur met een achthoekige hoofdruimte en een koepel. De kerk werd gebouwd voor de snel groeiende voorstadparochie Fünfhaus, die al sinds het midden van de 19e eeuw behoefte had aan een nieuw gebedshuis. In 2015 nam de Koptisch-orthodoxe gemeenschap het monumentale gebouw over. De kerk weerspiegelt daarmee zowel de groei van de voormalige voorstad als veranderingen in het religieuze landschap van Wenen."
+        },
+        {
+          "id": "fact_007",
+          "title": "Schwendermarkt: een voorstedelijke vismarkt met een geschiedenis sinds 1833",
+          "text": "De Schwendermarkt is een van de oudste markten van Wenen; de oorsprong gaat terug tot 1833. De vroeger grotere markt aan de Äußere Mariahilfer Straße was ooit vooral een vismarkt en bevoorraadde de snel groeiende voorsteden aan de westkant van de stad. In de loop van de 20e eeuw veranderden uiterlijk en omvang; in 2002 werd de markt verbouwd en gerenoveerd. De huidige, kleinere markt blijft een lokaal centrum van het dagelijks leven, met levensmiddelen, specialiteiten en horeca. De betekenis ligt minder in monumentale architectuur dan in de continuïteit van een buurtmarkt die grote veranderingen in de wijk heeft doorstaan."
+        },
+        {
+          "id": "fact_008",
+          "title": "Bezirksmuseum Rudolfsheim-Fünfhaus: herinnering aan de voorsteden en arbeidersgeschiedenis",
+          "text": "Het districtsmuseum bewaart de geschiedenis van het 15e Weense district aan de hand van foto's, documenten en voorwerpen uit het dagelijks leven. De voorgangervereniging Rudolfsheim-Fünfhauser Heimatstube werd op 20 mei 1964 opgericht; later kreeg het museum ruimten in het districtshuis en opende het op 14 juni 1972 met een tentoonstelling over de Westbahn. Het districtshuis aan de Rosinagasse 4 werd in 1882–1884 ontworpen door Gustav Matthies en Alois Schumacher, op de plek van de voormalige brouwerij van Fünfhaus. De collecties documenteren de ontwikkeling van de voorsteden, industrie, ambachten, wonen en de sociale geschiedenis van de inwoners."
+        }
+      ]
+    }
+  }
 }
