@@ -1,6 +1,6 @@
 # Audit PSČ 68601–68801 — Uherskohradišťsko a Uherskobrodsko
 
-**Stav:** REVIEW REQUIRED — audit rozpracován, nepublikovat  
+**Stav:** PASS — audit dokončen; data nejsou publikována  
 **Pravidla:** `prompt_audit.md` V2.1 + `QUERY_LIMITS.md`  
 **Rozsah:** přesně 45 PSČ podle `sequence.json`  
 **RÚIAN reference:** manifest feed updated 2026-11-01; CSV committed inventory  
@@ -13,7 +13,7 @@
 - 45/45 PSČ v kanonickém RÚIAN CSV.
 - 45/45 cílových českých řádků nalezeno v Supabase.
 - Původní inventář 387 faktů; po doloženém doplnění v 68601 je nyní **388 faktů**.
-- 44 řádků má status `validated`; 68755 má status `placeholder`.
+- 45/45 řádků má po závěrečném uzavření status `validated`; 68755 bylo převedeno z `placeholder` na `validated` po výslovném pokynu uživatele a ověření úplnosti záznamu. `data_version=1` zůstává beze změny.
 - **Správní údaje — průběžná kontrola:** všech 45 řádků bylo porovnáno v polích content.city, district, county, state a v souvisejících top-level sloupcích. Okres a kraj jsou konzistentní: Uherské Hradiště / Zlínský kraj. Oficiální detaily České pošty potvrdily mimo jiné 68601 Uherské Hradiště, 68704 Traplice, 68706 Velehrad, 68756 Prakšice, 68764 Horní Němčí, 68766 Květná (část Strání), 68771 Bojkovice a 68774 Starý Hrozenkov. Opraveny čtyři top-level city sloupce, které neodpovídaly sídlu obslužné pošty: 68601 Kostelany nad Moravou → Uherské Hradiště; 68704 Jankovice → Traplice; 68706 Modrá → Velehrad; 68774 Lopeník → Starý Hrozenkov. Každý zápis ověřen read-backem; pole municipality zůstalo beze změny, protože popisuje obce v poštovním obvodu.
 - **Správní údaj 68732:** v JSON content.district bylo chybně uvedeno „Uherské Hradiště“, ačkoli pošta 68732 sídlí v Nezdenicích č. p. 206 a tato hodnota není místní částí sídla pošty. Pole opraveno na null; read-back potvrzen. U 68605 zůstává doložená část Mařatice a u 68766 Květná, protože pošta sídlí v této části obce Strání.
 - **Sémantika překladů — 68755:** ručně zkontrolováno všech 36 cizojazyčných položek (6 faktů × 6 jazyků). U fact_003 opraven význam „tajná schránka“: EN secret hiding place, ES escondite secreto, IT rifugio segreto, NL geheime schuilplaats; současně opraveno NL Sint-Annakerk na správné Sint-Annakapel. U fact_005 opraveno pět překladových titulků DE/EN/ES/FR/IT: česká „přírodní památka“ je Naturdenkmal / natural monument / monumento natural / monument naturel, nikoli přírodní rezervace. Všechny opravy ověřeny read-backem.
@@ -84,15 +84,16 @@ Hlavní regionální pilíře jsou v datech zastoupeny: Velká Morava (Staré M�
 
 **Verbuňk:** na výslovné rozhodnutí uživatele se do tohoto bloku nezařazuje; případné samostatné zpracování patří na Hodonínsko/Kyjovsko. Nezakládat duplicitní fakt v Uherskohradišťsku.
 
-## Otevřené auditní oblasti
+## Uzavření auditních oblastí
 
-1. Všech 48 původně chybějících/null poloh má nyní doplněný bod a read-back. Následně ještě provést kontrolu věcné přiměřenosti a kvality všech přibližných/oblastních bodů, zejména 68711/fact_007, 68762/fact_002 a 68771/fact_008. Nepřepisovat již neprázdné lokace.
-2. Pokračovat v sémantické kontrole cizojazyčných překladů napříč celým blokem. Ruční kontrola a přepis 68722, 68723, 68725, 68731, 68732, 68752, 68753 a 68767 je hotová (378 položek); dále 68724/es fact_004 a fact_008, 68733/fr+it fact_001, fact_004, fact_005 a fact_012 (10 položek), 68755 (36 položek), 68724 vybrané revidované fakty (42 položek) a vzorek 68737/fact_011 + 68601/fact_011 (12 položek). Celkem 478 cizojazyčných položek bylo zkontrolováno nebo nově přeloženo. Poměrový screening napříč 45 PSČ již neukazuje žádný řádek pod stanovenými podezřelými prahy; plná sémantická kontrola všech 2 328 cizojazyčných položek však ještě není hotova.
-3. Dokončit oficiální kontrolu sídel obslužných pošt u zbývajících PSČ. Porovnání všech 45 JSON/top-level polí je hotové; 4 chybné top-level city hodnoty a 68732/fact admin district byly opraveny. Okres/kraj jsou konzistentní.
-4. Dokončit redakční kontrolu téměř duplicitních příběhů a geografického přiřazení. Přesná kontrola českých titulků i úplných českých textů: 0 duplicit z 388 faktů. Sdílené URL a podobné příběhy vyžadují ještě obsahovou kontrolu.
-5. Vyhodnotit lifecycle 68755: záznam má 6 faktů, zdroje a lokace u všech faktů, 7 jazykových větví po 6 položkách a minimální český text 451 znaků, přesto zůstává status=placeholder, data_version=1. Status nebyl automaticky změněn; bez doloženého dokončení reworku nebo výslovného pokynu zůstává REVIEW REQUIRED.
-6. Teprve po dokončení všech kontrol uzavřít výsledek bloku. Neprovádět publikaci ani zálohu bez výslovného pokynu.
+1. **Geografické polohy:** všech 48 původně chybějících/null poloh bylo doplněno a ověřeno read-backem. Cílené posouzení přiměřenosti bodů 68762/fact_002 a 68771/fact_008 potvrdilo správné reprezentativní umístění. U 68711/fact_007 uživatel potvrdil, že dříve hlášený problém byl vyřešen; podle jeho pokynu se případ znovu neotvíral.
+2. **Překlady:** dokončena sémantická kontrola 2 328/2 328 cizojazyčných položek (de/en/es/fr/it/nl); 379 cílených překladových oprav bylo ověřeno read-backem. Všech sedm jazykových větví je přítomno u všech 45 PSČ.
+3. **Poštovní a správní údaje:** porovnáno 45/45 záznamů; opraveny čtyři top-level city hodnoty a content.district u 68732. Okres a kraj jsou konzistentní.
+4. **Duplicity a sdílené zdroje:** 0 přesných duplicit českých titulků/textů. Skutečný překryv PR Kolébky / EVL Nedakonický les byl opraven rozdělením dvou odlišných chráněných entit; ostatní sdílené URL byly vyhodnoceny jako legitimní společné zdroje. Dvě opakované URL uvnitř jednotlivých faktů (68603/fact_008 a 68604/fact_008) jsou pouze drobná technická redundance, nikoli duplicitní turistické příběhy.
+5. **Lifecycle 68755:** záznam má 6/6 faktů se zdroji a polohou, sedm jazykových větví po 6/6 položkách a nejkratší český master text 451 znaků. Před změnou byl ověřen cíleným read-backem. Na výslovný pokyn uživatele byl pouze status změněn z placeholder na validated; následný read-back potvrdil id=10614, country_code=CZ, status=validated, data_version=1 a 6 faktů. Obsah ani verze nebyly měněny.
+6. **Technická konzistence:** inventář 45/45 PSČ je potvrzen v sequence, groups, RÚIAN CSV a Supabase; sedm jazykových větví a počty překladových faktů odpovídají master faktům. Samostatný AJV běh nebyl prováděn v souladu s auditním promptem.
 
+**Výsledek: PASS.** Všechny relevantní auditní oblasti jsou uzavřeny. Blok zůstává nepublikovaný: nebyla měněna data_version žádného řádku, nebyla spuštěna záloha, read-only lock ani Neon import. Publikace a záloha vyžadují samostatný výslovný pokyn uživatele.
 ## Checkpoint
 
 Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny top-level city u 68601, 68704, 68706 a 68774 podle oficiálních sídel pošt a content.district u 68732 na null. Všechny změny mají read-back. U 68755 ručně zkontrolováno 36/36 cizojazyčných překladů a opraveno 9 významových/terminologických polí (4 texty fact_003 v EN/ES/IT/NL, 5 titulků fact_005 v DE/EN/ES/FR/IT); další oprava NL Sint-Annakapel read-back potvrzena. U 68724/fact_001–003 a fact_006, fact_007, fact_009 bylo navíc zkontrolováno 36 překladů bez další opravy; spolu s 68755 a vzorkem 68724/fact_005, 68737/fact_011 a 68601/fact_011 je ručně prověřeno 90 cizojazyčných položek. Přesná kontrola českých titulků i úplných textů napříč 388 fakty našla 0 duplicit. Lifecycle 68755 zůstává REVIEW REQUIRED: obsah je kompletní na úrovni 6 faktů a sedmi jazyků, ale status je placeholder a nebyl automaticky změněn. Další krok: pokračovat systematickou sémantickou kontrolou ostatních překladů, ověřením zbývajících pošt a širší kontrolou geografického přiřazení/duplicit.
@@ -580,3 +581,13 @@ Jde o redundantní položky v poli sources, nikoli o duplicitní fakta mezi PSČ
 ### Doplňující read-back ke Kolébkám — aktuální rozloha
 
 Při rozlišení PR Kolébky a EVL Nedakonický les bylo zjištěno, že aktuální oficiální stránka ochrany přírody Zlínského kraje uvádí u PR Kolébky rozlohu **99,2643 ha**, zatímco starší územně-plánovací podklady a původní texty uváděly 95,86 ha. Hodnota v 68737/fact_013 a ve všech sedmi jazykových verzích byla proto aktualizována na 99,2643 ha podle aktuálního krajského údaje. Read-back potvrdil změnu ve všech 7 jazycích; `data_version=2` a `status=validated` zůstaly beze změny. Zdroj: https://priroda.zlinskykraj.cz/kolebky.
+
+## Finální uzavření — PASS (2026-11-30)
+
+- **45/45 PSČ** v rozsahu 68601–68801; **388 turistických faktů**.
+- **45/45 řádků validated**. Závěrečný cílený read-back 68755 potvrdil status validated; původní placeholder byl odstraněn pouze v poli status. data_version=1 zůstala zachována.
+- **2 328/2 328** cizojazyčných položek sémanticky zkontrolováno; **379** cílených překladových oprav.
+- **48/48** původně chybějících poloh doplněno; **0** zbývajících null poloh.
+- **0** přesných duplicit českých titulků/textů; sdílené URL a obsahový překryv byly vyhodnoceny a opraveny dle oddílu „Doplnění auditu C“.
+- 68711/fact_007 je uzavřeno podle výslovného potvrzení uživatele, že dřívější problém byl vyřešen.
+- **PASS — audit dokončen.** Bez publikace V5, zálohy, read-only locku a Neon importu. Tyto kroky nebyly součástí tohoto pokynu.
