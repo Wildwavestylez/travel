@@ -228,3 +228,16 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - V tomto průchodu bylo cíleně opraveno **12 překladových textů** (fact_003 a fact_009, vždy šest jazyků). **Read-back PASS:** všech 12 změn načteno zpět; nejkratší text má 586 znaků a nejdelší 705 znaků. Český master i české překladové pole zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 244** (1 184 + 60). Kumulativní počet cíleně opravených překladových textů nyní činí **173** (161 + 12).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68741 (Medlovice a Újezdec u Osvětiman)
+
+- **68741:** porovnáno všech 48 cizojazyčných položek (8 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány porcelanitový lom v Medlovicích, drobné památky Hostějova, vinařská historie Újezdce, kaple sv. Petra a Pavla a Petropavlovské hody, památník rumunského vojáka Nicolae Cristiho, kaple Panny Marie a kříže v Medlovicích, dějiny školy a spolků a svobodný dvorec Hostějova.
+- **fact_001:** ve všech šesti jazycích doplněno, že výslunné svahy lomu hostí vedle vzácných rostlin a motýlů také další bezobratlé.
+- **fact_003:** ve všech šesti jazycích zpřesněna poloha historických vinic na jižních svazích Chvístů a Medlovského kopce.
+- **fact_004:** ve všech šesti jazycích doplněna tradice výstav vín; zachováno propojení Petropavlovských hodků s koncem června, Havlovských hodů a vinařského roku.
+- **fact_002, fact_005–008:** překlady zachovávají místní památky, archeologický status katastru Hostějova, události osvobození 26. dubna 1945, jméno rumunského vojáka Nicolae Cristiho, 17 padlých z Újezdce v první světové válce, chronologii kaplí a křížů, školu v letech 1907–1977, spolky od let 1922/1926 a správní změny Hostějova. Bez dalších nutných oprav.
+- Cíleně opraveno **18 překladových textů** (fact_001, fact_003 a fact_004, vždy šest jazyků). **Read-back PASS:** všech 18 položek načteno zpět; nejkratší má 428 znaků, nejdelší 546 znaků. Český master i české překladové pole zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 292** (1 244 + 48). Kumulativní počet cíleně opravených překladových textů nyní činí **191** (173 + 18).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
