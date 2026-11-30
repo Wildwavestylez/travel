@@ -337,3 +337,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - U pošty je zachováno přesné sídlo Traplice č. p. 240, bývalý obecní dům z roku 1927 a současné funkce knihovny a dalších služeb. **Bez nutnosti opravy.** Všech 36 překladů zachovává podstatné informace, důležitá čísla, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 664** (1 628 + 36). Kumulativní počet cíleně opravených překladových textů zůstává **233**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68705 (Jalubí)
+
+- **68705:** porovnáno všech 30 cizojazyčných položek (5 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány replika větrného mlýna holandského typu, barokní kostel sv. Jana Křtitele, dvojice mýtných kamenů, historické hrnčířství a rozhledna Špačkárna ve Velehradských vinohradech.
+- Překlady zachovávají nejistotu datace původního mlýna (pravděpodobně kolem 1840), jeho rozebrání 1938, vznik repliky 2007–2008 podle jediné fotografie, původ kamenů ze stodoly v Zahnašovicích, kolaudaci v lednu 2009 i náklady pod milion korun.
+- U kostela zůstává chronologie gotického předchůdce (doklad 1405, zánik za husitských válek), dokončení barokní stavby 1763, spolupráce Ignáce Raaba a Ondřeje Schweigela a obnova hlavního oltáře 2014. U mýtných kamenů jsou zachovány iniciály C. W., osmiramenné kolo, doklad 1689 a dvojí funkce: vymezení klášterního majetku i výběr mílového mýta.
+- Hrnčířství zachovává založení cechu 1721, odbytiště Břeclav a Šaštín a jména posledních hrnčířů Josefa Vojtka a Františka Achillese (zemřeli 1937). U rozhledny jsou zachovány rok 2026, výška přibližně 6 m, vinařství Hruška, výhledové body i historický význam hotařských budek a plašení špačků.
+- **Bez nutnosti opravy.** Všech 30 překladů zachovává podstatné informace, důležitá čísla, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 694** (1 664 + 30). Kumulativní počet cíleně opravených překladových textů zůstává **233**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
