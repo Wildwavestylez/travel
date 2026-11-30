@@ -185,3 +185,14 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Ostatní překlady zachovávají význam, data, počty i historickou míru jistoty; u fact_004 jsou některé názvy botanických druhů překládány obecněji, ale nebyla provedena nepodložená taxonomická náhrada.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 094** (1 034 + 60). Cíleně opraveno dalších 6 textů v 68752/fact_005.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
+
+
+## Pokračování sémantické revize — 68765 (Strání)
+
+- **68765:** porovnáno všech 36 cizojazyčných položek (6 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Revize se zaměřila na fašankový mečový tanec „pod šable“, Liechtensteinský zámeček, historickou celnici Třicátek, přírodní památky Záhumenice a Hrnčárky a kostel Povýšení sv. Kříže.
+- Zjištěny opakované obsahové ztráty: u fact_001 chyběly návštěvy domácností a obřadní použití šavlí; u fact_002 stáje, vozovny a fragmenty starší ornamentální výzdoby; u fact_003 výslovný údaj o skladování odevzdaného zboží a kontext celní kontroly; u fact_004 horní povodí přítoku Klanečnice a přesné vymezení chráněných druhů; u fact_005 přesnější vzdálenost, nadmořská výška, pěnovcové prameniště a konkrétní požadavky vyhlašovacího předpisu; u fact_006 podrobnosti o sbírce mezi farníky a architektonickém významu stavby před první světovou válkou.
+- Všech **36 překladových textů** bylo nově synchronizováno podle českých masterů včetně důležitých dat, místních názvů, počtů a míry jistoty. Českých master textů ani titulků se změny nedotkly.
+- **Read-back PASS:** po zápisu načteno zpět všech 36 položek; žádná není prázdná, nejkratší má 659 znaků a nejdelší 830 znaků. Počet jazykových záznamů odpovídá 6 faktům × 6 jazykům.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 130** (1 094 + 36). Kumulativní počet cíleně opravených překladových textů nyní činí **113** (dosavadních 77 + 36).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
