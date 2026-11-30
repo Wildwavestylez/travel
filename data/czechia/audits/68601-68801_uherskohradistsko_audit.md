@@ -407,3 +407,17 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveny **4 překladové texty** (ES/FR/IT/NL, fact_006). Zápis do jediného řádku 68603 a následné načtení zpět potvrdily všechny čtyři aktualizované texty; český master ani ostatní jazyky nebyly změněny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 910** (1 862 + 48). Kumulativní počet cíleně opravených překladových textů nyní činí **242** (238 + 4).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68604 (Kunovice, Podolí, Popovice)
+
+- **68604:** porovnáno všech 54 cizojazyčných položek (9 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány Panský dvůr a dějiny Kunovic, kostel sv. Petra a Pavla, Jízda králů, Slovácké letecké muzeum, Aircraft Industries a letiště Kunovice, historie Podolí a dvě kaple, Popovice a zvon z roku 1508, Potomákovo muzeum a pohyblivý betlém a Amfík Bukovina.
+- **fact_001:** doplněna úprava areálu v 19. století a přesné datum prohlášení kulturní památkou (15. září 1994) ve všech šesti jazycích.
+- **fact_002:** doplněno jméno faráře Bartoloměje, kaplana královny Konstancie, uvedeného v přímém dokladu farnosti roku 1235; zpřesněna vazba na faráře Jana Nepomuka Merttena při přestavbě 1759–1761.
+- **fact_003:** zpřesněn rozsah zápisu UNESCO: na seznam nehmotného kulturního dědictví byla roku 2011 zapsána tradice Jízdy králů na jihovýchodní Moravě, nikoli výhradně kunovická lokální slavnost. Místní varianta v Kunovicích zůstává správně samostatně popsaná.
+- **fact_009:** doplněno, že Amfík Bukovina vedle koncertů a sportovních aktivit nabízí také ubytování a letní venkovní posezení.
+- Ostatní překlady zachovávají počty a data Panského dvora, zvonů Marie a Josef z roku 1991, obnovení Jízdy králů v roce 1996, prototyp XL-410 Matylda s prvním letem 16. dubna 1969 a evidenci muzejní sbírky od 2018, výrobu více než 1 200 letounů L-410 a provoz neveřejného mezinárodního letiště, rozdílné písemné datace Podolí 1220/1228 a Popovic 1220/1247, přenesení zvonu z roku 1508 v roce 1948 a desetiminutovou scénu pohyblivého betléma. Zachována i výslovná poznámka, že betlém byl o Vánocích 2025 dočasně mimo provoz.
+- Cíleně opraveno **24 překladových textů** (fact_001, fact_002, fact_003 a fact_009, vždy šest jazyků). **Read-back PASS:** všech 24 změn načteno zpět; nejkratší text má 528 znaků, nejdelší 687 znaků. Český master i české překladové pole zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 964** (1 910 + 54). Kumulativní počet cíleně opravených překladových textů nyní činí **266** (242 + 24).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
