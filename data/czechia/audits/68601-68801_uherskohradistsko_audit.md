@@ -454,3 +454,18 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Bez nutnosti opravy.** Všech 30 překladů zachovává podstatné informace, důležitá data, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 048** (2 018 + 30). Kumulativní počet cíleně opravených překladových textů zůstává **272**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68734 (Újezdec a Těšov)
+
+- **68734:** porovnáno všech 78 cizojazyčných položek (13 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány farní kostel sv. Jana Křtitele, kaple sv. Anny v Těšově, Újezdecká stezka, chráněné památky a archeologická území, železnice Vlárská dráha a nádraží Újezdec, krojové hody a folklor, Sokol Újezdec–Těšov, přírodní památka Újezdecký les, přírodovědná stezka u nádrže, pomník obětem obou světových válek a Sedlářův mlýn.
+- **fact_001:** doplněna původní kostelní poloha na hřbitově, pozdější demolice a datace křížové cesty do roku 1917.
+- **fact_002:** doplněno autorství návrhu kaple sv. Anny místním zedníkem Janem Haluzou a skutečnost, že Těšov byl v době poválečné výstavby kaple samostatnou obcí.
+- **fact_005:** doplněna možnost projít trasu za každého počasí a odbočka k železniční stanici Újezdec u Luhačovic.
+- **fact_007:** doplněna typová podoba původní staniční budovy Rakouské společnosti státní dráhy a její rozšíření v letech 1904 a 1912 před náhradou novou výpravnou v letech 1972–1974.
+- **fact_008:** zpřesněna role hodové chasy jako samostatné skupiny mladých účastníků a organizátorů hodů; místní výraz „hodová chasa“ zůstává uveden a vysvětlen ve všech šesti jazycích.
+- **fact_003, fact_004, fact_006, fact_009–013:** kontrolovány datace, rozměry, jména, technické parametry a historická nejistota. Překlady zachovávají dataci kaple v Těšově 1947, archeologická území, památky a sochu Jana Nepomuckého z 1911, železniční spojení 1888 a odbočku 1905, popravu Jana Hanáka 17. srpna 1943, tradice hody, 77,9 ha přírodní památky a správný druh bourovce trnkového Eriogaster catax, 80 dřevořezeb a kapacitu nádrže 9 600 m³, jména obětí a parametry mlýna včetně Francisovy turbíny 18 koní. Bez dalších nutných oprav.
+- Cíleně opraveno **30 překladových textů** (fact_001, fact_002, fact_005, fact_007 a fact_008, vždy šest jazyků). **Read-back PASS:** všech 30 změn načteno zpět; nejkratší text má 446 znaků a nejdelší 652 znaků. Český master i české překladové pole zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 126** (2 048 + 78). Kumulativní počet cíleně opravených překladových textů nyní činí **302** (272 + 30).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
