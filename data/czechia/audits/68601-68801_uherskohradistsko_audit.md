@@ -385,3 +385,14 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveny **2 překladové texty** (ES/fact_005 a FR/fact_008). **Read-back PASS:** oba texty načteny zpět a ověřeny konkrétními kontrolními výrazy; české master texty a ostatní překlady beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 802** (1 754 + 48). Kumulativní počet cíleně opravených překladových textů nyní činí **237** (235 + 2).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68709 (Boršice, Stříbrnice, Tučapy)
+
+- **68709:** porovnáno všech 60 cizojazyčných položek (10 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány paleolitické sídliště lovců mamutů na Chrástce, boršické vinařství a historické sklepy, kostel sv. Václava a cisterciácká obnova, lovecké právo ve Stříbrnicích, kaple sv. Prokopa a zvon Jana Křtitele Malečka, kostel sv. Prokopa, Stříbrnické paseky, pravěké a středověké Tučapy, přírodní památka Koukolky a kostel sv. Cyrila a Metoděje.
+- **fact_005:** opravena významová chyba ve španělštině. Původní „campana de madera“ znamenalo dřevěný zvon; český master uvádí dřevěnou zvonici na místě dnešní kaple. Nově „campanario de madera“ správně označuje zvonici. Samostatně zůstává uvedena dochovaná zvonová hlavice odlita roku 1692 Janem Křtitelem Malečkem.
+- Ostatní překlady zachovávají dataci gravettienského osídlení 26–24 tisíc let před současností, nález mamutího klu roku 1902, vinařskou tradici od 14. století a 91 ha vinic roku 1669, obnovu kostela cisterciáky po roce 1453, dvanáct stříbrnických lovčích a zánik loveckého práva roku 1749, zvon z roku 1692 a kapli 1749–1750, kostelní věž 33,3 m, 27 padlých z první světové války, historii pasek a jejich začlenění do Přírodního parku Chřiby, dataci Tučap 1131, seznam paleolitických poloh, rozlohu Koukolků 1,3615 ha a vysvěcení kostela v Tučapech roku 1934.
+- Cíleně opraven **1 překladový text** (ES/fact_005). **Read-back PASS:** text načten zpět; ověřeno „campanario de madera“ a nepřítomnost chybného „campana de madera“. Český master i ostatní překlady zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 862** (1 802 + 60). Kumulativní počet cíleně opravených překladových textů nyní činí **238** (237 + 1).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
