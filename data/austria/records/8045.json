@@ -1,4 +1,514 @@
 {
   "postcode": "8045",
-  "status": "placeholder"
+  "city": "Graz",
+  "district": "Andritz",
+  "county": "Statutarstadt Graz",
+  "state": "Steiermark",
+  "representative_place": "Andritz a severní okraj Grazu směrem ke Kalkleitenu a Weinitzenu",
+  "representative_point": {
+    "lat": 47.10235,
+    "lon": 15.42142
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Maschinenfabrik Andritz – z malé slévárny světový technologický podnik",
+      "text": "Historie průmyslového Andritzu je neoddělitelně spojena s továrnou, kterou zde roku 1852 založil maďarský podnikatel Josef Körösi. V areálu někdejší Trummermühle začal budovat slévárnu a strojírnu, jež zpočátku vyráběla kovové zboží, například drátěné hřebíky, řetězy, železné mříže a kříže. Roku 1900 se podnik změnil na akciovou společnost Maschinenfabrik Andritz. Ve 20. století rozšířil výrobu mimo jiné o čerpadla, vodní turbíny, jeřáby a papírenské stroje. Dnešní ANDRITZ AG zůstává významným průmyslovým zaměstnavatelem Grazu; její výrobní areál v Andritzu má přibližně 95 000 m² a vyrábí komponenty pro desítky typů technologických zařízení. Příběh ukazuje, jak se severní předměstí Grazu proměnilo v průmyslové centrum s mezinárodním dosahem.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "ANDRITZ – History of ANDRITZ",
+        "ANDRITZ AG – Graz headquarters and manufacturing site",
+        "Stadt Graz – Umweltserver: Andritz AG"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Historický areál ANDRITZ AG",
+        "address": "Stattegger Straße 18, 8045 Graz, Österreich",
+        "lat": 47.10851,
+        "lon": 15.42319,
+        "type": "factory",
+        "accuracy": "approximate",
+        "source": "https://graz.aufstadtplan.de/stattegger-strasse/18"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Papierfabrik Arland – od papírenského mlýna k průmyslovému areálu",
+      "text": "Na území dnešní čtvrti Arland v Andritzu stál od roku 1790 papírenský mlýn, který založil mistr zámečník Johann Pirker. V polovině 19. století byl podnik přeměněn na mechanickou papírnu a pod vedením Karla Kranze se od roku 1859 výrazně rozrostl. Závod se stal jedním z hlavních zaměstnavatelů severního Grazu; roku 1913 se proměnil v akciovou společnost. V roce 1939 získala většinu akcií rodina Czerweny von Arland, podle níž se dodnes jmenuje Arlandgrund a okolní Arlandsiedlung. Továrna přežila druhou světovou válku, ale po hospodářských potížích byla v roce 1990 definitivně uzavřena. Na jejím pozemku následně vznikla obytná zástavba. Papírenská minulost zůstává čitelná v místních názvech, zejména v ulici Papierfabrikgasse.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "Graz Museum / Universalmuseum Joanneum – 12. Bezirk ANDRITZ: Die Papierfabrik Arland",
+        "Stadt Graz – Kinderstadtteilführer Andritz: Andritz einst und jetzt",
+        "Technische Universität Wien – Räumliche Entwicklungsplanung Andritz/Stattegg, historische Entwicklung"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Bývalý areál Papierfabrik Arland – Arlandgründe",
+        "address": "Papierfabrikgasse, 8045 Graz, Österreich",
+        "lat": 47.10081,
+        "lon": 15.41805,
+        "type": "historic_industrial_site",
+        "accuracy": "area_representative",
+        "source": "https://www.museum-joanneum.at/museum-fuer-geschichte/entdecken/kulturgeschichte-online/graz-ein-streifzug-durch-die-landeshauptstadt/12-bezirk-andritz/"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Stukitzbad – tradiční letní koupaliště v Andritzu",
+      "text": "Stukitzbad patří k dlouhodobým rekreačním místům severního Grazu. Podnětem k jeho vybudování byl potok Schöckelbach: roku 1932 zde Anna Stukitz zřídila venkovní koupaliště, které postupně vyrostlo v oblíbené rodinné letní zařízení. Dnes nabízí 25metrový bazén s oddělenou neplaveckou částí, skluzavku, dětský bazén a rozsáhlý prostor pro hry a odpočinek. Součástí areálu je také Stukitzsauna. Koupaliště leží nedaleko Andritzer Hauptplatz a je dobře dostupné městskou dopravou. Jeho historie připomíná, že Andritz nebyl jen průmyslovým předměstím, ale také místem každodenního života, sousedských setkávání a letní rekreace.",
+      "category": "local_story",
+      "priority": "B",
+      "sources": [
+        "Graz Museum / Universalmuseum Joanneum – 12. Bezirk ANDRITZ: Stukitzbad",
+        "Holding Graz – Stukitzbad / Stukitzsauna",
+        "Graz Tourismus – Stukitzbad"
+      ],
+      "map_category": "visitor_attraction",
+      "location": {
+        "name": "Stukitzbad",
+        "address": "Andritzer Reichsstraße 25, 8045 Graz, Österreich",
+        "lat": 47.1023,
+        "lon": 15.4246,
+        "type": "swimming_pool",
+        "accuracy": "approximate",
+        "source": "https://www.holding-graz.at/de/freizeit/stukitzbad/"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Ulrichsbrunn – poutní kostel, pramen a lourdeská jeskyně",
+      "text": "Ulrichsbrunn je historické poutní místo ukryté v zeleni na severozápadním úpatí Reinerkogelu. Místní tradice spojuje pramen s legendou o uzdravení hraběte Ulricha z Göstingu na počátku 14. století; příběh je třeba chápat jako poutní legendu, nikoli jako ověřenou historickou událost. Kamenný kostel zasvěcený svatému Ulrichovi nechal roku 1689 vystavět hrabě Seyfried von Eggenberg. Roku 1917 koupil areál kněz Josef Berghold a zahájil budování napodobeniny lourdeské jeskyně; voda z původního pramene byla svedena do jeskyně, která získala jméno Maria Quell. Kostel, jeskyně, pramen i další drobné sakrální prvky jsou dnes chráněným souborem a místo zůstává cílem návštěvníků, poutníků i lidí hledajících klid.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "Seelsorgeraum Graz-Nord – Ulrichsbrunn: Kulturgut in Graz-Andritz",
+        "Seelsorgeraum Graz-Nord – Wie entstand Ulrichsbrunn?",
+        "Bundesdenkmalamt – Denkmalliste Steiermark: Wallfahrtskirche hl. Ulrich zu Ulrichsbrunn und Lourdes-Grotte",
+        "ORF Steiermark – Der Kraftort am Stadtrand"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Wallfahrtskirche St. Ulrich zu Ulrichsbrunn",
+        "address": "Ulrichsweg 18, 8045 Graz, Österreich",
+        "lat": 47.09734,
+        "lon": 15.42939,
+        "type": "pilgrimage_site",
+        "accuracy": "approximate",
+        "source": "https://www.kirche-graz-nord.at/pfarre/94008/pfarren/andritz/ulrichskirche/ulrichskircheartikel/article/45934.html"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Wasserwerk Andritz – klíčový zdroj pitné vody pro Graz",
+      "text": "Severní část Grazu se stala zásadní pro městské zásobování pitnou vodou na počátku 20. století. Po otevření prvního městského vodárenského zařízení v Körösistraße v roce 1872 rostla spotřeba a město potřebovalo další zdroj. V oblasti St. Gottharter Au v Andritzu proto vybudovalo druhé vodárenské zařízení, které zahájilo provoz roku 1908. V roce 1911 převzala městská obec celý vodárenský provoz. Areál v Andritzu se stal jedním z pilířů zásobování města a jeho význam přetrval i po modernizaci infrastruktury. Dnešní Kompetenzzentrum Wasserwirtschaft v Wasserwerkgasse navazuje na tuto tradici: Holding Graz zde provozuje vodohospodářské zázemí a laboratoř, která pravidelně kontroluje kvalitu pitné vody z několika zdrojů zásobujících město.",
+      "category": "geography_and_context",
+      "priority": "A",
+      "sources": [
+        "Holding Graz – 150 Jahre Wasserversorgung in Graz",
+        "Holding Graz – Kompetenzzentrum Wasserwirtschaft / Wasserlabor",
+        "Technische Universität Wien – Räumliche Entwicklungsplanung Andritz/Stattegg: Geschichte der Wasserversorgung"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Kompetenzzentrum Wasserwirtschaft",
+        "address": "Wasserwerkgasse 9–12, 8045 Graz, Österreich",
+        "lat": 47.10153,
+        "lon": 15.41565,
+        "type": "waterworks",
+        "accuracy": "approximate",
+        "source": "https://www.holding-graz.at/de/wasser/150-jahre-wasserversorgung-in-graz/"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Tramvaj do Andritzu – spojení s centrem Grazu od roku 1903",
+      "text": "Rozvoj Andritzu výrazně urychlilo tramvajové spojení s centrem Grazu. Elektrická tramvaj začala jezdit až na Andritzer Hauptplatz 9. dubna 1903; trať překonala tehdejší hranici města a pomohla propojit dosud samostatné předměstí s městským hospodářským a společenským životem. Linka se stala důležitou pro dojíždění zaměstnanců továren i pro každodenní cestování obyvatel. Andritzer Hauptplatz se díky konečné zastávce proměnil v přirozené centrum čtvrti. Andritz byl k městu správně připojen až roku 1938, takže tramvajové spojení předcházelo začlenění o několik desetiletí. Dnešní tramvajové linky navazují na tuto více než stoletou dopravní tradici.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "Stadt Graz – BIG: Über Andritz (August 2022)",
+        "Graz Museum / Universalmuseum Joanneum – 12. Bezirk ANDRITZ",
+        "Holding Graz – Liniennetz und Haltestelle Andritz"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Andritzer Hauptplatz – historická tramvajová konečná",
+        "address": "Andritzer Hauptplatz, 8045 Graz, Österreich",
+        "lat": 47.10235,
+        "lon": 15.42142,
+        "type": "transport_hub",
+        "accuracy": "approximate",
+        "source": "https://www.graz.at/cms/dokumente/10385742_7747759/48ed5d0c/BIGAug2022Web.pdf"
+      }
+    }
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "title": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen: 8045",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?event=changePaging&search=&seqCode=598c5vaxpkprtj&show=all",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Steiermark",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_6.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit PWD (Filiale 8045, Andritzer Reichsstraße 37a)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "ANDRITZ – History of ANDRITZ",
+      "url": "https://www.andritz.com/group-en/about-us/gr-history",
+      "type": "primary"
+    },
+    {
+      "title": "ANDRITZ AG – Graz headquarters and manufacturing site",
+      "url": "https://www.andritz.com/group-en/gr-andritz-ag-graz",
+      "type": "primary"
+    },
+    {
+      "title": "Stadt Graz – Umweltserver: Andritz AG",
+      "url": "https://www.umwelt.graz.at/cms/beitrag/10429460/13631615/Andritz_AG.html",
+      "type": "official"
+    },
+    {
+      "title": "Graz Museum / Universalmuseum Joanneum – 12. Bezirk ANDRITZ",
+      "url": "https://www.museum-joanneum.at/museum-fuer-geschichte/entdecken/kulturgeschichte-online/graz-ein-streifzug-durch-die-landeshauptstadt/12-bezirk-andritz/",
+      "type": "museum"
+    },
+    {
+      "title": "Stadt Graz – Kinderstadtteilführer Andritz: Andritz einst und jetzt",
+      "url": "https://www.graz.at/cms/dokumente/10386452_7752318/115b5d96/Kinderstadtteilf%C3%BChrer%20Andritz.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Technische Universität Wien – Räumliche Entwicklungsplanung Andritz/Stattegg, historische Entwicklung",
+      "url": "https://p2.dap.tuwien.ac.at/p2_22_andritzstattegg/userfiles/downloads/Endbericht_G1.pdf",
+      "type": "university"
+    },
+    {
+      "title": "Holding Graz – Stukitzbad / Stukitzsauna",
+      "url": "https://www.holding-graz.at/de/freizeit/stukitzbad/",
+      "type": "official"
+    },
+    {
+      "title": "Graz Tourismus – Stukitzbad",
+      "url": "https://www.graztourismus.at/de/sightseeing-kultur/sehenswuerdigkeiten/stu-kitz-bad_shg_2304",
+      "type": "regional"
+    },
+    {
+      "title": "Seelsorgeraum Graz-Nord – Ulrichsbrunn: Kulturgut in Graz-Andritz",
+      "url": "https://www.kirche-graz-nord.at/pfarre/94008/pfarren/andritz/ulrichskirche/ulrichskircheartikel/article/45934.html",
+      "type": "official"
+    },
+    {
+      "title": "Seelsorgeraum Graz-Nord – Wie entstand Ulrichsbrunn?",
+      "url": "https://www.kirche-graz-nord.at/pfarre/94008/pfarren/andritz/ulrichskirche/ulrichskircheartikel/article/45936.html",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalliste Steiermark 2025",
+      "url": "https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/NEU_Steiermark_DML_2025.pdf",
+      "type": "official"
+    },
+    {
+      "title": "ORF Steiermark – Der Kraftort am Stadtrand: Ulrichsbrunn",
+      "url": "https://steiermark.orf.at/magazin/stories/3097786/",
+      "type": "news"
+    },
+    {
+      "title": "Holding Graz – 150 Jahre Wasserversorgung in Graz",
+      "url": "https://www.holding-graz.at/de/wasser/150-jahre-wasserversorgung-in-graz/",
+      "type": "official"
+    },
+    {
+      "title": "Holding Graz – Kompetenzzentrum Wasserwirtschaft / Wasserlabor",
+      "url": "https://www.holding-graz.at/de/wasser/wasserlabor/",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Graz – BIG: Über Andritz (August 2022)",
+      "url": "https://www.graz.at/cms/dokumente/10385742_7747759/48ed5d0c/BIGAug2022Web.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Holding Graz – Liniennetz und Haltestelle Andritz",
+      "url": "https://www.holding-graz.at/de/linie/linie-n-9-andritz-jakominiplatz/",
+      "type": "official"
+    },
+    {
+      "title": "Graz Stadtplan – amtlicher Online-Stadtplan",
+      "url": "https://www.graz.at/cms/beitrag/10295945/8115447/Online_Karte_StadtplanStadtkarte.html",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Andritz a severní okraj Grazu směrem ke Kalkleitenu a Weinitzenu",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Maschinenfabrik Andritz – z malé slévárny světový technologický podnik",
+          "text": "Historie průmyslového Andritzu je neoddělitelně spojena s továrnou, kterou zde roku 1852 založil maďarský podnikatel Josef Körösi. V areálu někdejší Trummermühle začal budovat slévárnu a strojírnu, jež zpočátku vyráběla kovové zboží, například drátěné hřebíky, řetězy, železné mříže a kříže. Roku 1900 se podnik změnil na akciovou společnost Maschinenfabrik Andritz. Ve 20. století rozšířil výrobu mimo jiné o čerpadla, vodní turbíny, jeřáby a papírenské stroje. Dnešní ANDRITZ AG zůstává významným průmyslovým zaměstnavatelem Grazu; její výrobní areál v Andritzu má přibližně 95 000 m² a vyrábí komponenty pro desítky typů technologických zařízení. Příběh ukazuje, jak se severní předměstí Grazu proměnilo v průmyslové centrum s mezinárodním dosahem."
+        },
+        {
+          "id": "fact_002",
+          "title": "Papierfabrik Arland – od papírenského mlýna k průmyslovému areálu",
+          "text": "Na území dnešní čtvrti Arland v Andritzu stál od roku 1790 papírenský mlýn, který založil mistr zámečník Johann Pirker. V polovině 19. století byl podnik přeměněn na mechanickou papírnu a pod vedením Karla Kranze se od roku 1859 výrazně rozrostl. Závod se stal jedním z hlavních zaměstnavatelů severního Grazu; roku 1913 se proměnil v akciovou společnost. V roce 1939 získala většinu akcií rodina Czerweny von Arland, podle níž se dodnes jmenuje Arlandgrund a okolní Arlandsiedlung. Továrna přežila druhou světovou válku, ale po hospodářských potížích byla v roce 1990 definitivně uzavřena. Na jejím pozemku následně vznikla obytná zástavba. Papírenská minulost zůstává čitelná v místních názvech, zejména v ulici Papierfabrikgasse."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stukitzbad – tradiční letní koupaliště v Andritzu",
+          "text": "Stukitzbad patří k dlouhodobým rekreačním místům severního Grazu. Podnětem k jeho vybudování byl potok Schöckelbach: roku 1932 zde Anna Stukitz zřídila venkovní koupaliště, které postupně vyrostlo v oblíbené rodinné letní zařízení. Dnes nabízí 25metrový bazén s oddělenou neplaveckou částí, skluzavku, dětský bazén a rozsáhlý prostor pro hry a odpočinek. Součástí areálu je také Stukitzsauna. Koupaliště leží nedaleko Andritzer Hauptplatz a je dobře dostupné městskou dopravou. Jeho historie připomíná, že Andritz nebyl jen průmyslovým předměstím, ale také místem každodenního života, sousedských setkávání a letní rekreace."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ulrichsbrunn – poutní kostel, pramen a lourdeská jeskyně",
+          "text": "Ulrichsbrunn je historické poutní místo ukryté v zeleni na severozápadním úpatí Reinerkogelu. Místní tradice spojuje pramen s legendou o uzdravení hraběte Ulricha z Göstingu na počátku 14. století; příběh je třeba chápat jako poutní legendu, nikoli jako ověřenou historickou událost. Kamenný kostel zasvěcený svatému Ulrichovi nechal roku 1689 vystavět hrabě Seyfried von Eggenberg. Roku 1917 koupil areál kněz Josef Berghold a zahájil budování napodobeniny lourdeské jeskyně; voda z původního pramene byla svedena do jeskyně, která získala jméno Maria Quell. Kostel, jeskyně, pramen i další drobné sakrální prvky jsou dnes chráněným souborem a místo zůstává cílem návštěvníků, poutníků i lidí hledajících klid."
+        },
+        {
+          "id": "fact_005",
+          "title": "Wasserwerk Andritz – klíčový zdroj pitné vody pro Graz",
+          "text": "Severní část Grazu se stala zásadní pro městské zásobování pitnou vodou na počátku 20. století. Po otevření prvního městského vodárenského zařízení v Körösistraße v roce 1872 rostla spotřeba a město potřebovalo další zdroj. V oblasti St. Gottharter Au v Andritzu proto vybudovalo druhé vodárenské zařízení, které zahájilo provoz roku 1908. V roce 1911 převzala městská obec celý vodárenský provoz. Areál v Andritzu se stal jedním z pilířů zásobování města a jeho význam přetrval i po modernizaci infrastruktury. Dnešní Kompetenzzentrum Wasserwirtschaft v Wasserwerkgasse navazuje na tuto tradici: Holding Graz zde provozuje vodohospodářské zázemí a laboratoř, která pravidelně kontroluje kvalitu pitné vody z několika zdrojů zásobujících město."
+        },
+        {
+          "id": "fact_006",
+          "title": "Tramvaj do Andritzu – spojení s centrem Grazu od roku 1903",
+          "text": "Rozvoj Andritzu výrazně urychlilo tramvajové spojení s centrem Grazu. Elektrická tramvaj začala jezdit až na Andritzer Hauptplatz 9. dubna 1903; trať překonala tehdejší hranici města a pomohla propojit dosud samostatné předměstí s městským hospodářským a společenským životem. Linka se stala důležitou pro dojíždění zaměstnanců továren i pro každodenní cestování obyvatel. Andritzer Hauptplatz se díky konečné zastávce proměnil v přirozené centrum čtvrti. Andritz byl k městu správně připojen až roku 1938, takže tramvajové spojení předcházelo začlenění o několik desetiletí. Dnešní tramvajové linky navazují na tuto více než stoletou dopravní tradici."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Andritz und der nördliche Grazer Stadtrand in Richtung Kalkleiten und Weinitzen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Maschinenfabrik Andritz – von der kleinen Gießerei zum globalen Technologiekonzern",
+          "text": "Die Industriegeschichte von Andritz ist eng mit einem Werk verbunden, das der ungarische Unternehmer Josef Körösi hier 1852 gründete. Auf dem Gelände der ehemaligen Trummermühle errichtete er eine Eisengießerei und Maschinenfabrik, die zunächst Metallwaren wie Drahtstifte, Ketten, Eisengitter und Grabkreuze herstellte. 1900 wurde das Unternehmen in eine Aktiengesellschaft umgewandelt und firmierte als Maschinenfabrik Andritz. Im 20. Jahrhundert erweiterte es seine Produktion unter anderem um Pumpen, Wasserturbinen, Kräne und Papiermaschinen. Die heutige ANDRITZ AG ist weiterhin ein bedeutender Industriebetrieb in Graz. Ihr Grazer Fertigungsstandort umfasst rund 95.000 m² und produziert Komponenten für zahlreiche Anlagen und technische Systeme. Die Geschichte zeigt, wie sich der nördliche Grazer Vorort zu einem international bedeutenden Industriestandort entwickelte."
+        },
+        {
+          "id": "fact_002",
+          "title": "Papierfabrik Arland – von der Papiermühle zum Industrieareal",
+          "text": "Auf dem Gebiet des heutigen Arland in Andritz befand sich ab 1790 eine Papiermühle, die der Schlossermeister Johann Pirker gegründet hatte. In der Mitte des 19. Jahrhunderts wurde der Betrieb zu einer mechanischen Papierfabrik umgebaut und ab 1859 unter Karl Kranz stark erweitert. Das Werk wurde zu einem der wichtigsten Arbeitgeber im Norden von Graz; 1913 wurde es in eine Aktiengesellschaft umgewandelt. 1939 erwarb die Familie Czerweny von Arland die Mehrheit der Aktien. Nach ihr sind bis heute der Arlandgrund und die umliegende Arlandsiedlung benannt. Die Fabrik überstand den Zweiten Weltkrieg, wurde nach wirtschaftlichen Schwierigkeiten jedoch 1990 endgültig stillgelegt. Auf dem Gelände entstand später Wohnbebauung. Die industrielle Vergangenheit lebt in den örtlichen Namen weiter, besonders in der Papierfabrikgasse."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stukitzbad – ein traditionsreiches Sommerbad in Andritz",
+          "text": "Das Stukitzbad gehört seit langem zu den beliebten Freizeiteinrichtungen im Norden von Graz. Der Schöckelbach gab den Anstoß zum Bau: 1932 richtete Anna Stukitz hier ein Freibad ein, das sich nach und nach zu einem beliebten Familienbad entwickelte. Heute bietet die Anlage ein 25-Meter-Becken mit abgetrenntem Nichtschwimmerbereich, eine Wasserrutsche, ein Kinderbecken und großzügige Flächen zum Spielen und Erholen. Zum Areal gehört auch die Stukitzsauna. Das Bad liegt unweit des Andritzer Hauptplatzes und ist gut mit öffentlichen Verkehrsmitteln erreichbar. Seine Geschichte erinnert daran, dass Andritz nicht nur ein Industrievorort war, sondern auch ein Ort des Alltagslebens, der Nachbarschaft und der sommerlichen Erholung."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ulrichsbrunn – Wallfahrtskirche, Quelle und Lourdesgrotte",
+          "text": "Ulrichsbrunn ist ein historischer Wallfahrtsort im Grünen am nordwestlichen Fuß des Reinerkogels. Die örtliche Überlieferung verbindet die Quelle mit der Legende von der Heilung des Grafen Ulrich von Gösting zu Beginn des 14. Jahrhunderts; diese Erzählung ist als Wallfahrtslegende und nicht als gesichertes historisches Ereignis zu verstehen. Die steinerne, dem heiligen Ulrich geweihte Kirche ließ Graf Seyfried von Eggenberg 1689 errichten. 1917 erwarb der Priester Josef Berghold das Areal und begann mit dem Bau einer Nachbildung der Lourdesgrotte. Das Wasser der ursprünglichen Quelle wurde in die Grotte geleitet, die den Namen Maria Quell erhielt. Kirche, Grotte, Quelle und weitere sakrale Kleindenkmäler bilden heute ein geschütztes Ensemble. Der Ort ist weiterhin Ziel von Besuchern, Pilgern und Menschen, die Ruhe suchen."
+        },
+        {
+          "id": "fact_005",
+          "title": "Wasserwerk Andritz – eine wichtige Quelle für die Grazer Trinkwasserversorgung",
+          "text": "Der Norden von Graz wurde zu Beginn des 20. Jahrhunderts für die städtische Trinkwasserversorgung besonders wichtig. Nach der Eröffnung des ersten städtischen Wasserwerks in der Körösistraße 1872 stieg der Verbrauch, und die Stadt benötigte eine weitere Quelle. Deshalb errichtete sie in der St. Gottharter Au in Andritz ein zweites Wasserwerk, das 1908 den Betrieb aufnahm. 1911 übernahm die Stadtgemeinde den gesamten Wasserbetrieb. Das Werk in Andritz wurde zu einer tragenden Säule der Versorgung und behielt seine Bedeutung auch nach späteren Modernisierungen. Das heutige Kompetenzzentrum Wasserwirtschaft in der Wasserwerkgasse knüpft an diese Tradition an: Holding Graz betreibt hier wasserwirtschaftliche Einrichtungen und ein Labor, das die Qualität des Trinkwassers aus mehreren Versorgungsquellen regelmäßig kontrolliert."
+        },
+        {
+          "id": "fact_006",
+          "title": "Die Straßenbahn nach Andritz – Verbindung mit dem Grazer Zentrum seit 1903",
+          "text": "Die Entwicklung von Andritz wurde durch die Straßenbahnverbindung mit dem Grazer Zentrum wesentlich beschleunigt. Am 9. April 1903 fuhr erstmals eine elektrische Straßenbahn bis zum Andritzer Hauptplatz. Die Strecke überschritt die damalige Stadtgrenze und verband den bis dahin eigenständigen Vorort mit dem wirtschaftlichen und gesellschaftlichen Leben der Stadt. Sie wurde für den Arbeitsweg der Fabrikbeschäftigten und für den Alltag der Bevölkerung wichtig. Durch die Endstation entwickelte sich der Andritzer Hauptplatz zum natürlichen Zentrum des Stadtteils. Andritz wurde erst 1938 verwaltungsmäßig in Graz eingemeindet; die Straßenbahnverbindung bestand somit schon Jahrzehnte zuvor. Die heutigen Straßenbahnlinien führen diese über hundertjährige Verkehrstradition fort."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Andritz and the northern edge of Graz towards Kalkleiten and Weinitzen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Andritz Machine Works – from a small foundry to a global technology group",
+          "text": "The industrial history of Andritz is inseparable from a factory founded here in 1852 by Hungarian entrepreneur Josef Körösi. On the site of the former Trummermühle, he established an iron foundry and machine works that initially produced metal goods such as wire nails, chains, iron railings and grave crosses. In 1900 the company became a joint-stock corporation under the name Maschinenfabrik Andritz. During the twentieth century it expanded into pumps, water turbines, cranes and paper-making machinery, among other products. Today, ANDRITZ AG remains a major industrial employer in Graz. Its manufacturing site in Graz covers around 95,000 square metres and produces components for many types of industrial equipment and systems. Its history illustrates how a northern suburb of Graz developed into an industrial centre with a global reach."
+        },
+        {
+          "id": "fact_002",
+          "title": "Arland Paper Mill – from a paper mill to an industrial district",
+          "text": "A paper mill founded in 1790 by master locksmith Johann Pirker once stood in the area now known as Arland in Andritz. In the mid-nineteenth century it was converted into a mechanical paper factory and expanded considerably under Karl Kranz from 1859. The factory became one of the most important employers in northern Graz and was incorporated as a joint-stock company in 1913. In 1939 the Czerweny von Arland family acquired a majority of its shares, giving their name to the Arlandgrund and the surrounding Arlandsiedlung. The factory continued operating through the Second World War but finally closed in 1990 after economic difficulties. Housing was later built on the former industrial site. The paper-making past remains visible in local place names, especially Papierfabrikgasse."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stukitzbad – a traditional outdoor swimming pool in Andritz",
+          "text": "Stukitzbad has long been one of the northern Graz district’s best-known leisure facilities. The Schöckelbach stream inspired its creation: in 1932 Anna Stukitz established an outdoor swimming pool here, which gradually developed into a popular family bathing facility. Today it has a 25-metre pool with a separate non-swimmer area, a water slide, a children’s pool and generous spaces for play and relaxation. The site also includes the Stukitz sauna. The pool is close to Andritzer Hauptplatz and is easily reached by public transport. Its history recalls that Andritz was not only an industrial suburb, but also a place of everyday life, neighbourhood gatherings and summer recreation."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ulrichsbrunn – pilgrimage church, spring and Lourdes grotto",
+          "text": "Ulrichsbrunn is a historic pilgrimage site set among greenery at the north-western foot of the Reinerkogel. Local tradition links its spring to a legend about the healing of Count Ulrich of Gösting in the early fourteenth century; this should be understood as a pilgrimage legend rather than a verified historical event. The stone church dedicated to Saint Ulrich was built in 1689 by Count Seyfried von Eggenberg. In 1917, priest Josef Berghold acquired the site and began creating a replica of the Lourdes grotto. Water from the original spring was diverted into the grotto, which became known as Maria Quell. The church, grotto, spring and other small religious features now form a protected ensemble. The site continues to attract visitors, pilgrims and people seeking a quiet place."
+        },
+        {
+          "id": "fact_005",
+          "title": "Andritz Waterworks – a key source of Graz’s drinking water",
+          "text": "Northern Graz became important to the city’s drinking-water supply at the beginning of the twentieth century. After the first municipal waterworks opened in Körösistraße in 1872, demand increased and the city needed another source. It therefore built a second waterworks in the St. Gottharter Au area of Andritz, which began operating in 1908. In 1911 the municipality took over the entire water supply operation. The Andritz facility became one of the pillars of the city’s supply system and retained its importance through later modernisation. Today’s Kompetenzzentrum Wasserwirtschaft in Wasserwerkgasse continues this tradition: Holding Graz operates water-management facilities and a laboratory here, regularly testing the quality of drinking water from several sources supplying the city."
+        },
+        {
+          "id": "fact_006",
+          "title": "The tram to Andritz – connected to central Graz since 1903",
+          "text": "The tram connection to central Graz greatly accelerated Andritz’s development. The first electric tram reached Andritzer Hauptplatz on 9 April 1903. The line crossed the city boundary of the time and connected what was then an independent suburb with the city’s economic and social life. It became important for factory workers commuting to their jobs and for residents’ everyday journeys. The terminus helped turn Andritzer Hauptplatz into the district’s natural centre. Andritz was not incorporated into the municipality of Graz until 1938, so the tram link predated the administrative merger by several decades. Today’s tram services continue this more than century-old transport tradition."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Andritz y el extremo norte de Graz hacia Kalkleiten y Weinitzen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Fábrica de maquinaria de Andritz: de una pequeña fundición a un grupo tecnológico mundial",
+          "text": "La historia industrial de Andritz está ligada a una fábrica fundada aquí en 1852 por el empresario húngaro Josef Körösi. En el emplazamiento del antiguo molino Trummermühle creó una fundición y una fábrica de maquinaria que al principio producían artículos metálicos como clavos de alambre, cadenas, rejas de hierro y cruces funerarias. En 1900 la empresa se convirtió en sociedad anónima con el nombre de Maschinenfabrik Andritz. Durante el siglo XX amplió su producción a bombas, turbinas hidráulicas, grúas y maquinaria para fabricar papel, entre otros productos. Hoy ANDRITZ AG sigue siendo un importante empleador industrial de Graz. Su centro de fabricación en la ciudad ocupa unos 95.000 m² y produce componentes para numerosos equipos y sistemas industriales. Su trayectoria muestra cómo un suburbio del norte de Graz se transformó en un centro industrial de alcance internacional."
+        },
+        {
+          "id": "fact_002",
+          "title": "Fábrica de papel Arland: de molino papelero a distrito industrial",
+          "text": "En la zona del actual barrio de Arland, en Andritz, existía desde 1790 un molino papelero fundado por el maestro cerrajero Johann Pirker. A mediados del siglo XIX se transformó en una fábrica mecánica de papel y, desde 1859, creció considerablemente bajo la dirección de Karl Kranz. La fábrica llegó a ser uno de los principales empleadores del norte de Graz y en 1913 se convirtió en sociedad anónima. En 1939 la familia Czerweny von Arland adquirió la mayoría de las acciones y dio nombre al Arlandgrund y al conjunto residencial Arlandsiedlung. La fábrica siguió funcionando durante la Segunda Guerra Mundial, pero cerró definitivamente en 1990 tras atravesar dificultades económicas. Más tarde se construyeron viviendas en el antiguo recinto industrial. El pasado papelero sigue presente en los nombres locales, especialmente en Papierfabrikgasse."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stukitzbad: una piscina al aire libre tradicional en Andritz",
+          "text": "Stukitzbad lleva mucho tiempo siendo uno de los espacios recreativos más conocidos del norte de Graz. El arroyo Schöckelbach inspiró su creación: en 1932 Anna Stukitz estableció aquí una piscina al aire libre que con el tiempo se convirtió en un popular complejo familiar. Hoy cuenta con una piscina de 25 metros, una zona separada para quienes no saben nadar, un tobogán acuático, una piscina infantil y amplios espacios para jugar y descansar. El recinto también incluye la sauna Stukitz. La piscina está cerca de Andritzer Hauptplatz y tiene buenas conexiones de transporte público. Su historia recuerda que Andritz no fue solo un suburbio industrial, sino también un lugar de vida cotidiana, convivencia vecinal y ocio veraniego."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ulrichsbrunn: iglesia de peregrinación, manantial y gruta de Lourdes",
+          "text": "Ulrichsbrunn es un lugar histórico de peregrinación rodeado de vegetación al pie noroccidental del Reinerkogel. La tradición local relaciona su manantial con una leyenda sobre la curación del conde Ulrich de Gösting a comienzos del siglo XIV; debe entenderse como una leyenda de peregrinación y no como un hecho histórico demostrado. La iglesia de piedra dedicada a san Ulrico fue construida en 1689 por el conde Seyfried von Eggenberg. En 1917 el sacerdote Josef Berghold adquirió el recinto y comenzó a crear una réplica de la gruta de Lourdes. El agua del manantial original fue conducida hasta la gruta, que recibió el nombre de Maria Quell. La iglesia, la gruta, el manantial y otros pequeños elementos religiosos forman hoy un conjunto protegido. El lugar sigue atrayendo a visitantes, peregrinos y personas que buscan tranquilidad."
+        },
+        {
+          "id": "fact_005",
+          "title": "Abastecimiento de agua de Andritz: una fuente clave de agua potable para Graz",
+          "text": "El norte de Graz adquirió gran importancia para el abastecimiento de agua potable de la ciudad a comienzos del siglo XX. Tras la apertura de la primera instalación municipal de agua en Körösistraße en 1872, aumentó la demanda y la ciudad necesitó otra fuente. Por ello construyó una segunda instalación en la zona de St. Gottharter Au, en Andritz, que comenzó a funcionar en 1908. En 1911 el municipio asumió todo el servicio de abastecimiento de agua. La instalación de Andritz se convirtió en uno de los pilares del suministro urbano y mantuvo su importancia después de las modernizaciones. El actual Kompetenzzentrum Wasserwirtschaft de Wasserwerkgasse continúa esa tradición: Holding Graz gestiona allí instalaciones de gestión hídrica y un laboratorio que controla periódicamente la calidad del agua potable procedente de varias fuentes que abastecen la ciudad."
+        },
+        {
+          "id": "fact_006",
+          "title": "El tranvía a Andritz: conexión con el centro de Graz desde 1903",
+          "text": "La conexión de tranvía con el centro de Graz aceleró notablemente el desarrollo de Andritz. El primer tranvía eléctrico llegó a Andritzer Hauptplatz el 9 de abril de 1903. La línea cruzó la antigua frontera municipal y conectó el entonces suburbio independiente con la vida económica y social de la ciudad. Fue importante para los desplazamientos de los trabajadores de las fábricas y para los viajes cotidianos de los residentes. La terminal convirtió Andritzer Hauptplatz en el centro natural del barrio. Andritz no se incorporó administrativamente a Graz hasta 1938, por lo que la conexión tranviaria existía varias décadas antes de la anexión. Las líneas actuales continúan esta tradición de transporte de más de un siglo."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Andritz et la périphérie nord de Graz en direction de Kalkleiten et Weinitzen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Usine de machines d’Andritz – d’une petite fonderie à un groupe technologique mondial",
+          "text": "L’histoire industrielle d’Andritz est indissociable d’une usine fondée ici en 1852 par l’entrepreneur hongrois Josef Körösi. Sur le site de l’ancien moulin Trummermühle, il créa une fonderie et une usine de machines qui fabriquaient d’abord des objets métalliques tels que des clous, des chaînes, des grilles en fer et des croix funéraires. En 1900, l’entreprise devint une société par actions sous le nom de Maschinenfabrik Andritz. Au XXe siècle, elle élargit notamment sa production aux pompes, turbines hydrauliques, grues et machines à papier. Aujourd’hui, ANDRITZ AG demeure un employeur industriel majeur de Graz. Son site de fabrication dans la ville couvre environ 95 000 m² et produit des composants pour de nombreux équipements et systèmes industriels. Son histoire montre comment un faubourg du nord de Graz est devenu un centre industriel de portée internationale."
+        },
+        {
+          "id": "fact_002",
+          "title": "Papeterie Arland – du moulin à papier au quartier industriel",
+          "text": "Un moulin à papier fondé en 1790 par le maître serrurier Johann Pirker se trouvait autrefois dans le secteur de l’actuel quartier Arland, à Andritz. Au milieu du XIXe siècle, il fut transformé en papeterie mécanique et considérablement agrandi à partir de 1859 sous la direction de Karl Kranz. L’usine devint l’un des principaux employeurs du nord de Graz et fut transformée en société par actions en 1913. En 1939, la famille Czerweny von Arland acquit la majorité des actions et donna son nom à l’Arlandgrund et à l’ensemble résidentiel Arlandsiedlung. L’usine poursuivit son activité pendant la Seconde Guerre mondiale, mais ferma définitivement en 1990 après des difficultés économiques. Des logements furent ensuite construits sur l’ancien site industriel. Le passé papetier demeure visible dans les noms locaux, notamment celui de la Papierfabrikgasse."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stukitzbad – une piscine estivale traditionnelle à Andritz",
+          "text": "Depuis longtemps, le Stukitzbad compte parmi les lieux de loisirs les plus connus du nord de Graz. Le ruisseau Schöckelbach inspira sa création : en 1932, Anna Stukitz y aménagea une piscine en plein air qui devint progressivement un établissement familial apprécié. Aujourd’hui, le complexe comprend un bassin de 25 mètres avec une zone non-nageurs séparée, un toboggan aquatique, une pataugeoire et de vastes espaces de jeux et de détente. Le site abrite également le sauna Stukitz. La piscine se trouve près de l’Andritzer Hauptplatz et est bien desservie par les transports publics. Son histoire rappelle qu’Andritz n’était pas seulement un faubourg industriel, mais aussi un lieu de vie quotidienne, de rencontres entre voisins et de loisirs estivaux."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ulrichsbrunn – église de pèlerinage, source et grotte de Lourdes",
+          "text": "Ulrichsbrunn est un lieu de pèlerinage historique entouré de verdure au pied nord-ouest du Reinerkogel. La tradition locale associe sa source à une légende selon laquelle le comte Ulrich de Gösting aurait été guéri au début du XIVe siècle ; il faut la comprendre comme une légende de pèlerinage et non comme un événement historique vérifié. L’église en pierre dédiée à saint Ulrich fut construite en 1689 par le comte Seyfried von Eggenberg. En 1917, le prêtre Josef Berghold acquit le domaine et entreprit d’y aménager une réplique de la grotte de Lourdes. L’eau de la source d’origine fut conduite dans la grotte, qui prit le nom de Maria Quell. L’église, la grotte, la source et d’autres petits éléments religieux forment aujourd’hui un ensemble protégé. Le lieu attire toujours visiteurs, pèlerins et personnes en quête de tranquillité."
+        },
+        {
+          "id": "fact_005",
+          "title": "Usine des eaux d’Andritz – une source essentielle d’eau potable pour Graz",
+          "text": "Le nord de Graz prit une importance particulière pour l’approvisionnement en eau potable de la ville au début du XXe siècle. Après l’ouverture de la première installation municipale de la Körösistraße en 1872, la consommation augmenta et la ville eut besoin d’une nouvelle ressource. Elle construisit donc une deuxième usine des eaux dans le secteur de St. Gottharter Au, à Andritz, mise en service en 1908. En 1911, la municipalité reprit l’ensemble du service des eaux. L’installation d’Andritz devint l’un des piliers de l’approvisionnement urbain et conserva son importance malgré les modernisations ultérieures. L’actuel Kompetenzzentrum Wasserwirtschaft de la Wasserwerkgasse s’inscrit dans cette continuité : Holding Graz y exploite des installations de gestion de l’eau et un laboratoire qui contrôle régulièrement la qualité de l’eau potable provenant de plusieurs ressources alimentant la ville."
+        },
+        {
+          "id": "fact_006",
+          "title": "Le tramway vers Andritz – relié au centre de Graz depuis 1903",
+          "text": "La liaison par tramway avec le centre de Graz accéléra considérablement le développement d’Andritz. Le premier tramway électrique atteignit l’Andritzer Hauptplatz le 9 avril 1903. La ligne franchissait l’ancienne limite municipale et reliait ce qui était alors un faubourg indépendant à la vie économique et sociale de la ville. Elle devint importante pour les déplacements des ouvriers des usines et pour les trajets quotidiens des habitants. Le terminus fit de l’Andritzer Hauptplatz le centre naturel du quartier. Andritz ne fut rattaché administrativement à Graz qu’en 1938 : la liaison par tramway la précédait donc de plusieurs décennies. Les lignes actuelles prolongent cette tradition de transport vieille de plus d’un siècle."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Andritz e la periferia settentrionale di Graz verso Kalkleiten e Weinitzen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Fabbrica di macchine Andritz – da una piccola fonderia a un gruppo tecnologico globale",
+          "text": "La storia industriale di Andritz è inseparabile da uno stabilimento fondato qui nel 1852 dall’imprenditore ungherese Josef Körösi. Nell’area dell’ex mulino Trummermühle egli realizzò una fonderia e un’officina meccanica che inizialmente producevano articoli metallici come chiodi, catene, grate di ferro e croci funerarie. Nel 1900 l’impresa divenne una società per azioni con il nome di Maschinenfabrik Andritz. Nel corso del Novecento ampliò la produzione includendo, tra l’altro, pompe, turbine idrauliche, gru e macchine per la carta. Oggi ANDRITZ AG è ancora un importante datore di lavoro industriale a Graz. Il suo stabilimento produttivo cittadino si estende per circa 95.000 m² e realizza componenti per numerosi impianti e sistemi industriali. La sua storia mostra come un sobborgo settentrionale di Graz si sia trasformato in un centro industriale di portata internazionale."
+        },
+        {
+          "id": "fact_002",
+          "title": "Cartiera Arland – da mulino per la carta a quartiere industriale",
+          "text": "Nell’area dell’attuale quartiere Arland, ad Andritz, sorgeva dal 1790 un mulino per la carta fondato dal maestro fabbro Johann Pirker. A metà Ottocento fu trasformato in una cartiera meccanica e dal 1859 si ampliò notevolmente sotto la guida di Karl Kranz. Lo stabilimento divenne uno dei principali datori di lavoro nel nord di Graz e nel 1913 fu trasformato in società per azioni. Nel 1939 la famiglia Czerweny von Arland acquisì la maggioranza delle azioni e diede il nome all’Arlandgrund e al vicino complesso residenziale Arlandsiedlung. La fabbrica continuò a funzionare durante la Seconda guerra mondiale, ma chiuse definitivamente nel 1990 dopo difficoltà economiche. In seguito sull’ex area industriale furono costruite abitazioni. Il passato cartario sopravvive nei nomi locali, soprattutto in Papierfabrikgasse."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stukitzbad – una piscina estiva tradizionale ad Andritz",
+          "text": "Da lungo tempo lo Stukitzbad è uno dei luoghi ricreativi più conosciuti del nord di Graz. Il torrente Schöckelbach ispirò la sua creazione: nel 1932 Anna Stukitz vi realizzò una piscina all’aperto che nel tempo divenne un apprezzato impianto balneare per famiglie. Oggi offre una vasca da 25 metri con zona separata per non nuotatori, uno scivolo acquatico, una piscina per bambini e ampi spazi per giocare e rilassarsi. Nel complesso si trova anche la sauna Stukitz. La piscina è vicina all’Andritzer Hauptplatz ed è facilmente raggiungibile con i mezzi pubblici. La sua storia ricorda che Andritz non era soltanto un sobborgo industriale, ma anche un luogo di vita quotidiana, incontri di quartiere e svago estivo."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ulrichsbrunn – chiesa di pellegrinaggio, sorgente e grotta di Lourdes",
+          "text": "Ulrichsbrunn è un antico luogo di pellegrinaggio immerso nel verde ai piedi nord-occidentali del Reinerkogel. La tradizione locale collega la sorgente a una leggenda sulla guarigione del conte Ulrich von Gösting all’inizio del XIV secolo; va intesa come leggenda devozionale e non come evento storico verificato. La chiesa in pietra dedicata a san Ulrico fu costruita nel 1689 dal conte Seyfried von Eggenberg. Nel 1917 il sacerdote Josef Berghold acquistò l’area e iniziò a realizzare una replica della grotta di Lourdes. L’acqua della sorgente originaria fu convogliata nella grotta, che prese il nome di Maria Quell. La chiesa, la grotta, la sorgente e altri piccoli elementi sacri costituiscono oggi un complesso tutelato. Il luogo continua ad attirare visitatori, pellegrini e persone in cerca di tranquillità."
+        },
+        {
+          "id": "fact_005",
+          "title": "Acquedotto di Andritz – una fonte essenziale di acqua potabile per Graz",
+          "text": "Il nord di Graz divenne particolarmente importante per l’approvvigionamento idrico della città all’inizio del Novecento. Dopo l’apertura del primo impianto municipale nella Körösistraße nel 1872, i consumi aumentarono e la città ebbe bisogno di una nuova fonte. Fu quindi costruito un secondo acquedotto nella zona di St. Gottharter Au, ad Andritz, entrato in funzione nel 1908. Nel 1911 il comune assunse la gestione dell’intero servizio idrico. L’impianto di Andritz divenne uno dei pilastri dell’approvvigionamento cittadino e mantenne la propria importanza anche dopo le successive modernizzazioni. L’attuale Kompetenzzentrum Wasserwirtschaft in Wasserwerkgasse prosegue questa tradizione: Holding Graz vi gestisce strutture per la gestione idrica e un laboratorio che controlla regolarmente la qualità dell’acqua potabile proveniente da diverse fonti che riforniscono la città."
+        },
+        {
+          "id": "fact_006",
+          "title": "Il tram per Andritz – collegamento con il centro di Graz dal 1903",
+          "text": "Il collegamento tranviario con il centro di Graz accelerò notevolmente lo sviluppo di Andritz. Il primo tram elettrico raggiunse l’Andritzer Hauptplatz il 9 aprile 1903. La linea superava l’allora confine cittadino e collegava il sobborgo, ancora autonomo, alla vita economica e sociale della città. Divenne importante per gli spostamenti dei lavoratori delle fabbriche e per i viaggi quotidiani degli abitanti. Il capolinea contribuì a trasformare l’Andritzer Hauptplatz nel centro naturale del quartiere. Andritz fu incorporata amministrativamente a Graz soltanto nel 1938, quindi il collegamento tranviario precedette l’annessione di diversi decenni. Le linee attuali proseguono questa tradizione di trasporto lunga oltre un secolo."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Andritz en de noordelijke rand van Graz richting Kalkleiten en Weinitzen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Machinefabriek Andritz – van kleine gieterij tot internationale technologiegroep",
+          "text": "De industriële geschiedenis van Andritz is onlosmakelijk verbonden met een fabriek die de Hongaarse ondernemer Josef Körösi hier in 1852 oprichtte. Op het terrein van de voormalige Trummermühle bouwde hij een ijzergieterij en machinefabriek die aanvankelijk metalen producten maakte, zoals draadnagels, kettingen, ijzeren hekken en grafkruisen. In 1900 werd het bedrijf een naamloze vennootschap onder de naam Maschinenfabrik Andritz. In de twintigste eeuw breidde het de productie onder meer uit met pompen, waterturbines, kranen en papiermachines. Het huidige ANDRITZ AG is nog steeds een belangrijke industriële werkgever in Graz. De productielocatie in Graz beslaat ongeveer 95.000 m² en maakt onderdelen voor tal van industriële installaties en systemen. De geschiedenis laat zien hoe een noordelijke voorstad van Graz uitgroeide tot een industriecentrum met internationale betekenis."
+        },
+        {
+          "id": "fact_002",
+          "title": "Papierfabriek Arland – van papiermolen tot industriegebied",
+          "text": "In het gebied van de huidige wijk Arland in Andritz stond vanaf 1790 een papiermolen die was opgericht door meester-slotemaker Johann Pirker. Halverwege de negentiende eeuw werd deze omgebouwd tot een mechanische papierfabriek en vanaf 1859 sterk uitgebreid onder leiding van Karl Kranz. De fabriek werd een van de belangrijkste werkgevers in het noorden van Graz en werd in 1913 een naamloze vennootschap. In 1939 verwierf de familie Czerweny von Arland de meerderheid van de aandelen; haar naam leeft voort in Arlandgrund en de omliggende woonwijk Arlandsiedlung. De fabriek bleef tijdens de Tweede Wereldoorlog in bedrijf, maar sloot na economische problemen definitief in 1990. Later kwam er woningbouw op het voormalige fabrieksterrein. Het papierverleden is nog herkenbaar in lokale namen, vooral in Papierfabrikgasse."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stukitzbad – een traditioneel openluchtzwembad in Andritz",
+          "text": "Het Stukitzbad is al lange tijd een van de bekendste recreatieplekken in het noorden van Graz. De beek Schöckelbach vormde de aanleiding voor de aanleg: in 1932 richtte Anna Stukitz hier een openluchtbad in, dat geleidelijk uitgroeide tot een populair familiebad. Tegenwoordig beschikt het over een 25-meterbad met een afgescheiden gedeelte voor niet-zwemmers, een waterglijbaan, een kinderbad en ruime plekken om te spelen en te ontspannen. Op het terrein bevindt zich ook de Stukitzsauna. Het zwembad ligt vlak bij de Andritzer Hauptplatz en is goed bereikbaar met het openbaar vervoer. De geschiedenis herinnert eraan dat Andritz niet alleen een industriële voorstad was, maar ook een plek voor het dagelijks leven, buurtontmoetingen en zomerse ontspanning."
+        },
+        {
+          "id": "fact_004",
+          "title": "Ulrichsbrunn – bedevaartskerk, bron en Lourdesgrot",
+          "text": "Ulrichsbrunn is een historische bedevaartplaats in het groen aan de noordwestelijke voet van de Reinerkogel. De plaatselijke traditie verbindt de bron met een legende over de genezing van graaf Ulrich von Gösting aan het begin van de veertiende eeuw; dit moet worden gezien als een bedevaartlegende en niet als een bewezen historische gebeurtenis. De stenen kerk gewijd aan Sint-Ulrich werd in 1689 gebouwd door graaf Seyfried von Eggenberg. In 1917 kocht priester Josef Berghold het terrein en begon hij met de aanleg van een replica van de grot van Lourdes. Het water uit de oorspronkelijke bron werd naar de grot geleid, die de naam Maria Quell kreeg. De kerk, grot, bron en andere kleine religieuze elementen vormen tegenwoordig een beschermd geheel. De plek trekt nog altijd bezoekers, pelgrims en mensen die rust zoeken."
+        },
+        {
+          "id": "fact_005",
+          "title": "Waterwerk Andritz – een belangrijke bron voor het drinkwater van Graz",
+          "text": "Het noorden van Graz werd aan het begin van de twintigste eeuw belangrijk voor de drinkwatervoorziening van de stad. Na de opening van de eerste gemeentelijke waterinstallatie in de Körösistraße in 1872 nam de vraag toe en had de stad een tweede bron nodig. Daarom bouwde zij een tweede waterwerk in het gebied St. Gottharter Au in Andritz, dat in 1908 in bedrijf werd genomen. In 1911 nam de gemeente de volledige watervoorziening over. Het waterwerk in Andritz werd een van de pijlers van de stedelijke watervoorziening en bleef ook na latere moderniseringen belangrijk. Het huidige Kompetenzzentrum Wasserwirtschaft aan de Wasserwerkgasse zet die traditie voort: Holding Graz beheert hier watertechnische voorzieningen en een laboratorium dat de kwaliteit controleert van drinkwater uit verschillende bronnen die de stad bevoorraden."
+        },
+        {
+          "id": "fact_006",
+          "title": "De tram naar Andritz – sinds 1903 verbonden met het centrum van Graz",
+          "text": "De tramverbinding met het centrum van Graz versnelde de ontwikkeling van Andritz aanzienlijk. Op 9 april 1903 reed de eerste elektrische tram tot aan de Andritzer Hauptplatz. De lijn stak de toenmalige stadsgrens over en verbond de destijds zelfstandige voorstad met het economische en sociale leven van de stad. De verbinding werd belangrijk voor fabrieksarbeiders die naar hun werk reisden en voor het dagelijkse vervoer van inwoners. Het eindpunt maakte van de Andritzer Hauptplatz het natuurlijke centrum van de wijk. Andritz werd pas in 1938 bestuurlijk bij Graz gevoegd; de tramverbinding bestond dus al tientallen jaren eerder. De huidige tramlijnen zetten deze meer dan honderd jaar oude vervoersgeschiedenis voort."
+        }
+      ]
+    }
+  },
+  "verification": {
+    "plz_source": "EDM aktuální seznam potvrzuje 8045 jako geografické adresní PSČ a přiřazuje jej k částem Grazu (12. Bezirk Andritz) a k sídlům Kalkleiten, Weinitzen, Buch, Hochgreit, Hohenberg a Oberschöckl. Statistik Austria uvádí konkrétní ulice v městské části Andritz s PSČ 8045. Österreichische Post ve svém seznamu provozoven uvádí Filiale 8045 na Andritzer Reichsstraße 37a, Graz-Andritz; nezávislé aktuální adresáře potvrzují stejnou adresu. Geografická vazba je doložena na úrovni adresních a místopisných vztahů, nikoli polygonem.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; RTR jako nezávislý inventární kontrolní zdroj.",
+    "postcode_source_dataset": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen; Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Steiermark; Österreichische Post – Filialen mit Post-Webdruck",
+    "postcode_source_release": "EDM aktuální seznam načten 2026-11-30; Statistik Austria 2026; Österreichische Post Filialen mit PWD, 22.03.2022; aktuální adresáře ověřeny 2026-11-30",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": "PSČ 8045 má doložené geografické vazby na Andritz a několik dalších sídel v severním okolí Grazu. Záznam nevyvozuje přesnou hranici z administrativních obvodů ani z poštovní adresy a nepředstírá polygon. Poštovní provozovna 8045 je v seznamu Österreichische Post uvedena na Andritzer Reichsstraße 37a v Grazu-Andritz.",
+    "delivery_office_note": "Österreichische Post ve veřejném seznamu Filialen mit Post-Webdruck uvádí Postfiliale 8045 na Andritzer Reichsstraße 37a, 8045 Graz-Andritz. Aktuální nezávislé adresáře potvrzují stejnou adresu. Fyzická obec i městská část jsou jednoznačné: Graz, Andritz. Přesný souřadnicový bod provozovny nebyl ověřen přímo v aktuálním oficiálním Filialfinderu, proto access_point zůstává null.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV a Statistik Austria pro adresní a administrativní vztahy; EDM pro přiřazení PSČ k sídlům a obcím; Österreichische Post pro existenci a přiřazení poštovní provozovny."
+  },
+  "district_type": "municipal_district",
+  "status": "validated"
 }
