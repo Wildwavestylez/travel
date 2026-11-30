@@ -130,3 +130,16 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 
 - **Sémantická revize 68774 (Starý Hrozenkov, Žítková, Kopanice):** porovnáno všech 42 cizojazyčných položek (7 faktů × 6 jazyků). Překlady zachovávají datum a charakter bitvy roku 1663, osmanské a tatarské oddíly, výzkum žítkovských bohyní včetně obou posledních doložených představitelek, původ rozptýleného osídlení Kopanic, počty a čísla roubených domů ve Vyškovci, správní chronologii Vápenic i přeshraniční kořeny slavností od roku 1922 a jejich pravidelnou podobu od 1956. U fact_007 některé jazyky zobecňují konkrétní prstnatce na vzácné orchideje; význam a ochrana biotopů zůstávají zachovány, ale druhové názvy jsou vhodným kandidátem na zpřesnění v dalším průchodu. Bez bezprostřední opravy.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v tomto bloku nyní činí **764** (722 + 42). Bez změny dat v Supabase v tomto průchodu.
+
+
+
+## Pokračování sémantické revize — 68756
+
+- **68756 (Pašovice a Prakšice):** porovnáno všech 78 cizojazyčných položek (13 faktů × 6 jazyků) s českými master texty.
+- U fact_001 bylo v překladech nepřesně převedeno historické „20 lánů“ jako obecné land units/Flächeneinheiten; opraveno na zachování české historické jednotky lán s vysvětlující glosou.
+- U fact_003 bylo „měřic“ převáděno jako obecné vineyard land-units. Opraveno na zachování historické jednotky měřice s vysvětlující glosou; nebyl proveden nepodložený přepočet na moderní plochu. Zachovány počty 81 (před 1620), 114 (1749) a 99 (1767).
+- U fact_008 byly doplněny údaje, které překlady vynechávaly: přímé boje v Pašovicích trvaly pět dní (26. 4.–1. 5. 1945) a boje zničily řadu domů a hospodářských budov. Zachován postup rumunských jednotek údolím Holomně, čtyři místní oběti a pohřbení tří sovětských vojáků s rumunským důstojníkem.
+- U fact_009 doplněno přesné datum vyhlášení hrušně Planuše památným stromem: 1. března 2004; zachováno možné vysazení kolem roku 1750 jako nejistý údaj a účast mezi 12 finalisty Stromu roku 2008.
+- Všech 24 opravených cizojazyčných textů (4 fakta × 6 jazyků) bylo načteno zpět; české master texty beze změny. Zbývajících 54 cizojazyčných položek v tomto řádku bylo zkontrolováno bez nutnosti další opravy.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **842** (764 + 78). Celkem je v průběžném soupisu 48 opravených překladových textů v dotčených řádcích 68766, 68771 a 68756; stav řádku 68774 bez oprav.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
