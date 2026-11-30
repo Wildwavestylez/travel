@@ -1,4 +1,490 @@
 {
   "postcode": "8043",
-  "status": "placeholder"
+  "city": "Graz",
+  "district": "Mariatrost",
+  "county": "Statutarstadt Graz",
+  "state": "Steiermark",
+  "representative_place": "Mariagrün a okolí vrchu Platte v severovýchodním Grazu",
+  "representative_point": {
+    "lat": 47.1032,
+    "lon": 15.4601
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Mariagrüner Kirche – poutní kostel a svatební místo Petera Roseggera",
+      "text": "Mariagrüner Kirche je drobný poutní kostel zasvěcený Navštívení Panny Marie, jehož počátky sahají k roku 1663. Hlavní centrální stavba vznikla roku 1668, v roce 1695 získala čtyřpatrovou zvonici a dnešní podobu interiéru dosáhla při úpravách roku 1852. Právě zde se 13. května 1873 oženil štýrský spisovatel Peter Rosegger s Annou Pichler. Kostel tak spojuje barokní sakrální architekturu s významnou událostí kulturních dějin Štýrska.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "Katholische Kirche Steiermark – Stationskaplanei Graz-Mariagrün",
+        "Bundesdenkmalamt – Denkmalliste Steiermark (23.06.2026)",
+        "Graz Tourismus – Flanieren zwischen Rosenhain und Mariagrün"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Mariagrüner Kirche, Stoffbauerweg 5",
+        "address": "Stoffbauerweg 5, 8043 Graz, Österreich",
+        "lat": 47.0981,
+        "lon": 15.45341,
+        "type": "church",
+        "accuracy": "approximate",
+        "source": "https://www.katholische-kirche-steiermark.at/goto/instvisitenkarte/1544/Stationskaplanei_Graz_Mariagr__n"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Mariagrüner Wald – les, který pomohl zachránit Peter Rosegger",
+      "text": "Městský les Mariagrüner Wald o rozloze přibližně 24 hektarů je neobvyklým zeleným útočištěm na severovýchodním okraji Grazu. Když se v 90. letech 19. století objevily plány na jeho vykácení a zastavění, spisovatel Peter Rosegger se proti nim veřejně postavil. V článku „Mariagrün in Gefahr“ z 18. listopadu 1894 vyzval obyvatele, aby les zachránili. Díky veřejné kampani a sbírce získal Kroisbach-Mariatroster Verschönerungsverein pozemky pro přírodní park; roku 1904 přešel les do vlastnictví města s podmínkou zachovat jej jako les. Příběh patří k raným příkladům městské ochrany přírody ve Štýrsku.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "Historischer Verein für Steiermark – Reinhard Farkas: Landschaftspflege und Naturschutz bei Peter Rosegger",
+        "Johann Joseph Fux Konservatorium – Jahresbericht 2024/25: Mariagrüner Wald"
+      ],
+      "map_category": "nature",
+      "location": {
+        "name": "Mariagrüner Wald – orientační bod v městském lese",
+        "address": "Mariagrüner Wald, 8043 Graz, Österreich",
+        "lat": 47.09614,
+        "lon": 15.45083,
+        "type": "woodland",
+        "accuracy": "area_representative",
+        "source": "https://de.wikipedia.org/wiki/Mariagr%C3%BCner_Wald"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Bývalé sanatorium Mariagrün – průkopnická soukromá klinika",
+      "text": "Budova na Schönbrunngasse 30 vznikla v letech 1885–1886 jako soukromé sanatorium Mariagrün, které založil psychiatr Richard von Krafft-Ebing. Pro svou dobu šlo o moderně vybavené zařízení pro léčbu nervových onemocnění; hlavní budova byla navržena v novorenesančním stylu a v letech 1902–1903 rozšířena s prvky secese. Sanatorium fungovalo do konce 20. let 20. století. Dnes je historická budova památkově chráněná a slouží městu jako zařízení péče o děti. Připomíná významné období dějin psychiatrie i proměnu někdejší soukromé kliniky v občanskou infrastrukturu.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "TU Graz – Forschungsbericht OEKO-ID: ehemaliges Sanatorium Mariagrün",
+        "Uniklinikum Graz – Klinoptikum 03/2009: Richard von Krafft-Ebing",
+        "Bundesdenkmalamt – Denkmalliste Steiermark (23.06.2026)"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Ehemaliges Sanatorium Mariagrün, Schönbrunngasse 30",
+        "address": "Schönbrunngasse 30, 8043 Graz, Österreich",
+        "lat": 47.090086,
+        "lon": 15.455245,
+        "type": "building",
+        "accuracy": "exact",
+        "source": "https://commons.wikimedia.org/wiki/File:Haus_des_Kindes_OID_121793_detail.jpg"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Stephanienwarte – historická rozhledna na vrchu Platte",
+      "text": "Na vrcholu Platte ve výšce 651 metrů stojí osmnáct metrů vysoká cihlová rozhledna Stephanienwarte. Na tomto místě vznikl už roku 1839 dřevěný vyhlídkový pavilon; dnešní zděnou věž postavil Štýrský horský spolek v roce 1880 a pojmenoval ji po belgické princezně Stéphanii, manželce korunního prince Rudolfa. Rakouský alpský spolek ji s podporou města obnovil v roce 1979 a další památková rekonstrukce proběhla v roce 2016. Z vyhlídkové plošiny je široký výhled na Graz a okolní štýrskou krajinu.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "GBG Graz – Naherholung: Platte und Stephanienwarte",
+        "Österreichischer Alpenverein Sektion Graz – Aussichtswarten",
+        "Bundesdenkmalamt – Denkmalliste Steiermark (23.06.2026)"
+      ],
+      "map_category": "viewpoint_landscape",
+      "location": {
+        "name": "Stephanienwarte, Plattensteig 24",
+        "address": "Plattensteig 24, 8043 Graz, Österreich",
+        "lat": 47.11226,
+        "lon": 15.46875,
+        "type": "lookout_tower",
+        "accuracy": "exact",
+        "source": "https://graz.aufstadtplan.de/plattensteig/24?index=p"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Schloss Kroisbach – barokní šlechtické sídlo nad údolím Mariagrün",
+      "text": "Schloss Kroisbach, někdy označovaný také jako Haignitzhof, stojí na západním svahu vrchu Platte nad údolím Mariagrün. Zámek nechal v letech 1650–1655 postavit pro hraběte Abundia Inzaghiho zednický mistr Domenico Rossi. Další přestavby proběhly roku 1694 a v 19. století. Dochovaná obytná část je dvoupatrová obdélná budova se dvěma vnitřními dvory; západní trakt završuje dřevěná věžička s cibulovou střechou. Ochrana památky se vztahuje na obytný trakt, který je evidován v rakouském památkovém registru.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "AustriaWiki – Schloss Kroisbach",
+        "Bundesdenkmalamt – Denkmalliste Steiermark (23.06.2026)"
+      ],
+      "map_category": "castle",
+      "location": {
+        "name": "Schloss Kroisbach, Unterer Plattenweg 49",
+        "address": "Unterer Plattenweg 49, 8043 Graz, Österreich",
+        "lat": 47.09739,
+        "lon": 15.45722,
+        "type": "castle",
+        "accuracy": "approximate",
+        "source": "https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/Stmk._2024_5059POS_formatiert.pdf"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Mariae-Krönungs-Kapelle – barokní kaple s původním oltářem",
+      "text": "Nedaleko poutního kostela Mariagrün stojí malá kaple Mariae-Krönungs-Kapelle, postavená pravděpodobně kolem roku 1678. Čtvercová stavba má zvlněné štíty a původní kované železné dveřní křídlo v profilovaném obloukovém portálu. Uvnitř se dochoval valeně klenutý prostor se sloupovým oltářem v takzvaném „Knorpelstil“, dekorativním pozdně barokním stylu připomínajícím rostlinné a chrupavčité tvary. Hlavní oltářní obraz zobrazuje korunování Panny Marie, v horním obraze je svatý František z Assisi. Kaple je samostatně evidovanou kulturní památkou.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "AustriaWiki im Austria-Forum – denkmalgeschützte Objekte in Graz/Mariatrost",
+        "Bundesdenkmalamt – Denkmalliste Steiermark (23.06.2026)"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Mariae-Krönungs-Kapelle, Stoffbauerweg 6",
+        "address": "Stoffbauerweg 6, 8043 Graz, Österreich",
+        "lat": 47.09891,
+        "lon": 15.45097,
+        "type": "chapel",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/de/W126117427"
+      }
+    }
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "title": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?d-49520-o=1&d-49520-p=1&d-49520-s=1&seqCode=598c5vaxpkprtj&ubastyle_lang=de&ubastyle_nav=true",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Steiermark (10.08.2026)",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_6.pdf",
+      "type": "official"
+    },
+    {
+      "title": "RIS – Bundesverwaltungsgericht: Postfilialen Graz-Kroisbach und Graz-Mariatrost (2016)",
+      "url": "https://ris.bka.gv.at/Dokumente/Bvwg/BVWGT_20161115_W106_2120209_1_00/BVWGT_20161115_W106_2120209_1_00.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Postpartner 8043 Graz – Hilmteichstraße 115 (aktuální veřejný adresář)",
+      "url": "https://post-at.open-closed.net/graz",
+      "type": "other"
+    },
+    {
+      "title": "Katholische Kirche Steiermark – Stationskaplanei Graz-Mariagrün",
+      "url": "https://www.katholische-kirche-steiermark.at/goto/instvisitenkarte/1544/Stationskaplanei_Graz_Mariagr__n",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalliste Steiermark (23.06.2026)",
+      "url": "https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/Stmk._2024_5059POS_formatiert.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Graz Tourismus – Flanieren zwischen Rosenhain und Mariagrün",
+      "url": "https://www.graztourismus.at/de/erholung-freizeit-sport/spazieren-wandern/tour-uebersicht/flanieren-zwischen-rosenhain-und-mariagruen_td_6549",
+      "type": "official"
+    },
+    {
+      "title": "Historischer Verein für Steiermark – Reinhard Farkas: Landschaftspflege und Naturschutz bei Peter Rosegger",
+      "url": "https://www.historischerverein-stmk.at/wp-content/uploads/B_Jg67_Reinhard-FARKAS-Landschaftspflege-und-Naturschutz-bei-Peter-Rosegger.pdf",
+      "type": "specialist"
+    },
+    {
+      "title": "Johann Joseph Fux Konservatorium – Jahresbericht 2024/25: Mariagrüner Wald",
+      "url": "https://www.kons-stmk.at/fileadmin/kons/04_service/jahresberichte/Jahresbericht_2024-25.pdf",
+      "type": "official"
+    },
+    {
+      "title": "TU Graz – Forschungsbericht OEKO-ID: ehemaliges Sanatorium Mariagrün",
+      "url": "https://www.diglib.tugraz.at/download.php?id=561a585f2375c&location=browse",
+      "type": "university"
+    },
+    {
+      "title": "Uniklinikum Graz – Klinoptikum 03/2009: Richard von Krafft-Ebing",
+      "url": "https://www.uniklinikumgraz.at/fileadmin/media/lkh-univ-klinikum-graz/Uniklinikum/ueber_uns/Klinoptikum/Klinoptikum-03-2009.pdf",
+      "type": "university"
+    },
+    {
+      "title": "GBG Graz – Naherholung: Platte und Stephanienwarte",
+      "url": "https://www.gbg.graz.at/cms/beitrag/10441484/9344104/",
+      "type": "official"
+    },
+    {
+      "title": "Österreichischer Alpenverein Sektion Graz – Aussichtswarten",
+      "url": "https://www.alpenverein.at/graz/huetten/aussichtswarten.php",
+      "type": "specialist"
+    },
+    {
+      "title": "AustriaWiki – Schloss Kroisbach",
+      "url": "https://de.wikipedia.org/wiki/Schloss_Kroisbach",
+      "type": "specialist"
+    },
+    {
+      "title": "AustriaWiki im Austria-Forum – denkmalgeschützte Objekte in Graz/Mariatrost",
+      "url": "https://austria-forum.org/af/AustriaWiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Graz/Mariatrost",
+      "type": "specialist"
+    },
+    {
+      "title": "Mapcarta – Mariae-Krönungs-Kapelle",
+      "url": "https://mapcarta.com/de/W126117427",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Mariagrün a okolí vrchu Platte",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Mariagrüner Kirche – poutní kostel a svatební místo Petera Roseggera",
+          "text": "Mariagrüner Kirche je drobný poutní kostel zasvěcený Navštívení Panny Marie, jehož počátky sahají k roku 1663. Hlavní centrální stavba vznikla roku 1668, v roce 1695 získala čtyřpatrovou zvonici a dnešní podobu interiéru dosáhla při úpravách roku 1852. Právě zde se 13. května 1873 oženil štýrský spisovatel Peter Rosegger s Annou Pichler. Kostel tak spojuje barokní sakrální architekturu s významnou událostí kulturních dějin Štýrska."
+        },
+        {
+          "id": "fact_002",
+          "title": "Mariagrüner Wald – les, který pomohl zachránit Peter Rosegger",
+          "text": "Městský les Mariagrüner Wald o rozloze přibližně 24 hektarů je neobvyklým zeleným útočištěm na severovýchodním okraji Grazu. Když se v 90. letech 19. století objevily plány na jeho vykácení a zastavění, spisovatel Peter Rosegger se proti nim veřejně postavil. V článku „Mariagrün in Gefahr“ z 18. listopadu 1894 vyzval obyvatele, aby les zachránili. Díky veřejné kampani a sbírce získal Kroisbach-Mariatroster Verschönerungsverein pozemky pro přírodní park; roku 1904 přešel les do vlastnictví města s podmínkou zachovat jej jako les. Příběh patří k raným příkladům městské ochrany přírody ve Štýrsku."
+        },
+        {
+          "id": "fact_003",
+          "title": "Bývalé sanatorium Mariagrün – průkopnická soukromá klinika",
+          "text": "Budova na Schönbrunngasse 30 vznikla v letech 1885–1886 jako soukromé sanatorium Mariagrün, které založil psychiatr Richard von Krafft-Ebing. Pro svou dobu šlo o moderně vybavené zařízení pro léčbu nervových onemocnění; hlavní budova byla navržena v novorenesančním stylu a v letech 1902–1903 rozšířena s prvky secese. Sanatorium fungovalo do konce 20. let 20. století. Dnes je historická budova památkově chráněná a slouží městu jako zařízení péče o děti. Připomíná významné období dějin psychiatrie i proměnu někdejší soukromé kliniky v občanskou infrastrukturu."
+        },
+        {
+          "id": "fact_004",
+          "title": "Stephanienwarte – historická rozhledna na vrchu Platte",
+          "text": "Na vrcholu Platte ve výšce 651 metrů stojí osmnáct metrů vysoká cihlová rozhledna Stephanienwarte. Na tomto místě vznikl už roku 1839 dřevěný vyhlídkový pavilon; dnešní zděnou věž postavil Štýrský horský spolek v roce 1880 a pojmenoval ji po belgické princezně Stéphanii, manželce korunního prince Rudolfa. Rakouský alpský spolek ji s podporou města obnovil v roce 1979 a další památková rekonstrukce proběhla v roce 2016. Z vyhlídkové plošiny je široký výhled na Graz a okolní štýrskou krajinu."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schloss Kroisbach – barokní šlechtické sídlo nad údolím Mariagrün",
+          "text": "Schloss Kroisbach, někdy označovaný také jako Haignitzhof, stojí na západním svahu vrchu Platte nad údolím Mariagrün. Zámek nechal v letech 1650–1655 postavit pro hraběte Abundia Inzaghiho zednický mistr Domenico Rossi. Další přestavby proběhly roku 1694 a v 19. století. Dochovaná obytná část je dvoupatrová obdélná budova se dvěma vnitřními dvory; západní trakt završuje dřevěná věžička s cibulovou střechou. Ochrana památky se vztahuje na obytný trakt, který je evidován v rakouském památkovém registru."
+        },
+        {
+          "id": "fact_006",
+          "title": "Mariae-Krönungs-Kapelle – barokní kaple s původním oltářem",
+          "text": "Nedaleko poutního kostela Mariagrün stojí malá kaple Mariae-Krönungs-Kapelle, postavená pravděpodobně kolem roku 1678. Čtvercová stavba má zvlněné štíty a původní kované železné dveřní křídlo v profilovaném obloukovém portálu. Uvnitř se dochoval valeně klenutý prostor se sloupovým oltářem v takzvaném „Knorpelstil“, dekorativním pozdně barokním stylu připomínajícím rostlinné a chrupavčité tvary. Hlavní oltářní obraz zobrazuje korunování Panny Marie, v horním obraze je svatý František z Assisi. Kaple je samostatně evidovanou kulturní památkou."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Mariagrün und die Umgebung der Platte",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Wallfahrtskirche Mariagrün – historisches Heiligtum und Peter Roseggers Hochzeitskirche",
+          "text": "Die kleine Wallfahrtskirche Mariagrün ist der Heimsuchung Mariens geweiht; ihre Anfänge reichen bis 1663 zurück. Der zentrale Kirchenbau entstand 1668, 1695 erhielt er einen viergeschossigen Glockenturm, und die heutige Innenraumgestaltung wurde 1852 erreicht. Am 13. Mai 1873 heiratete hier der steirische Schriftsteller Peter Rosegger Anna Pichler. Die Kirche verbindet barocke Sakralarchitektur mit einem wichtigen Ereignis der steirischen Kulturgeschichte."
+        },
+        {
+          "id": "fact_002",
+          "title": "Mariagrüner Wald – der von Peter Rosegger gerettete Stadtwald",
+          "text": "Der rund 24 Hektar große Mariagrüner Wald ist eine grüne Rückzugslandschaft am nordöstlichen Stadtrand von Graz. Als in den 1890er-Jahren Pläne zur Abholzung und Bebauung aufkamen, wandte sich der Schriftsteller Peter Rosegger öffentlich dagegen. In seinem Artikel „Mariagrün in Gefahr“ vom 18. November 1894 rief er die Bevölkerung zur Rettung des Waldes auf. Dank der öffentlichen Kampagne und einer Spendensammlung erwarb der Kroisbach-Mariatroster Verschönerungsverein Grundstücke für einen Naturpark; 1904 ging der Wald mit der Auflage, ihn als Wald zu erhalten, in den Besitz der Stadt über. Die Geschichte zählt zu den frühen Beispielen städtischen Naturschutzes in der Steiermark."
+        },
+        {
+          "id": "fact_003",
+          "title": "Ehemaliges Sanatorium Mariagrün – eine private Klinik mit Pioniercharakter",
+          "text": "Das Gebäude in der Schönbrunngasse 30 entstand 1885–1886 als privates Sanatorium Mariagrün, gegründet vom Psychiater Richard von Krafft-Ebing. Für seine Zeit war es eine modern ausgestattete Einrichtung zur Behandlung von Nervenkrankheiten; das Hauptgebäude wurde im Neorenaissancestil errichtet und 1902–1903 mit Jugendstilelementen erweitert. Das Sanatorium blieb bis Ende der 1920er-Jahre in Betrieb. Heute steht das historische Gebäude unter Denkmalschutz und wird von der Stadt für Kinderbetreuung genutzt. Es erinnert an ein bedeutendes Kapitel der Psychiatriegeschichte und an den Wandel einer Privatklinik zu einer öffentlichen Einrichtung."
+        },
+        {
+          "id": "fact_004",
+          "title": "Stephanienwarte – historischer Aussichtsturm auf der Platte",
+          "text": "Auf dem 651 Meter hohen Gipfel der Platte steht die 18 Meter hohe gemauerte Stephanienwarte. Bereits 1839 gab es an dieser Stelle einen hölzernen Aussichtspavillon; den heutigen Turm errichtete der Steirische Gebirgsverein 1880 und benannte ihn nach Prinzessin Stephanie von Belgien, der Ehefrau von Kronprinz Rudolf. Der Österreichische Alpenverein renovierte den Turm 1979 mit Unterstützung der Stadt; eine weitere denkmalgerechte Sanierung erfolgte 2016. Von der Aussichtsplattform bietet sich ein weiter Blick über Graz und die steirische Landschaft."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schloss Kroisbach – ein barocker Adelssitz über dem Mariagrüntal",
+          "text": "Schloss Kroisbach, auch Haignitzhof genannt, liegt am Westhang der Platte über dem Mariagrüntal. Der Maurermeister Domenico Rossi errichtete das Schloss 1650–1655 für Graf Abundio Inzaghi. Weitere Umbauten folgten 1694 und im 19. Jahrhundert. Der erhaltene Wohntrakt ist ein zweigeschossiger rechteckiger Bau mit zwei Innenhöfen; den Westtrakt krönt ein hölzerner Dachreiter mit Zwiebelhaube. Der Denkmalschutz umfasst den Wohntrakt, der im österreichischen Denkmalregister eingetragen ist."
+        },
+        {
+          "id": "fact_006",
+          "title": "Mariae-Krönungs-Kapelle – eine barocke Kapelle mit historischem Altar",
+          "text": "Unweit der Wallfahrtskirche Mariagrün steht die kleine Mariae-Krönungs-Kapelle, die vermutlich um 1678 errichtet wurde. Der quadratische Bau besitzt geschweifte Giebel und ein originales schmiedeeisernes Türgitter im profilierten Rundbogenportal. Im Inneren sind ein tonnengewölbter Raum und ein Säulenaltar im sogenannten Knorpelstil erhalten, einer dekorativen spätbarocken Formensprache mit pflanzlich-knorpelartigen Motiven. Das Altarblatt zeigt die Krönung Marias, das Oberbild den heiligen Franz von Assisi. Die Kapelle ist als eigenständiges Kulturgut geschützt."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Mariagrün and the surrounding Platte hillside",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Mariagrün Pilgrimage Church – historic sanctuary and Peter Rosegger’s wedding church",
+          "text": "The small pilgrimage church of Mariagrün is dedicated to the Visitation of Mary and dates back to a chapel founded in 1663. The central church was built in 1668, received a four-storey bell tower in 1695, and reached its present interior form in 1852. On 13 May 1873, Styrian writer Peter Rosegger married Anna Pichler here. The church links Baroque religious architecture with an important event in Styrian cultural history."
+        },
+        {
+          "id": "fact_002",
+          "title": "Mariagrüner Wald – the city woodland Peter Rosegger helped save",
+          "text": "The approximately 24-hectare Mariagrüner Wald is a green refuge on Graz’s northeastern edge. When plans emerged in the 1890s to clear and develop the woodland, writer Peter Rosegger publicly opposed them. In his article “Mariagrün in Gefahr” of 18 November 1894, he called on residents to save the forest. A public campaign and fundraising enabled the Kroisbach-Mariatrost beautification association to acquire plots for a nature park; in 1904 the woodland passed to the city on the condition that it remain forest. The story is an early example of urban nature conservation in Styria."
+        },
+        {
+          "id": "fact_003",
+          "title": "Former Mariagrün Sanatorium – a pioneering private clinic",
+          "text": "The building at Schönbrunngasse 30 was constructed in 1885–1886 as the private Mariagrün Sanatorium, founded by psychiatrist Richard von Krafft-Ebing. It was a modern facility for the treatment of nervous disorders for its time; the main building was designed in the Neo-Renaissance style and enlarged in 1902–1903 with Art Nouveau elements. The sanatorium operated until the end of the 1920s. Today the historic building is protected as a monument and is used by the city for childcare. It recalls an important chapter in the history of psychiatry and the transformation of a private clinic into a civic facility."
+        },
+        {
+          "id": "fact_004",
+          "title": "Stephanienwarte – a historic lookout tower on the Platte",
+          "text": "An 18-metre masonry lookout tower, the Stephanienwarte, stands on the 651-metre summit of the Platte. A wooden viewing pavilion had already stood here in 1839; the Styrian Mountain Association built the present tower in 1880 and named it after Princess Stéphanie of Belgium, wife of Crown Prince Rudolf. The Austrian Alpine Club renovated it in 1979 with city support, and a further heritage renovation took place in 2016. The viewing platform offers wide views across Graz and the Styrian countryside."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schloss Kroisbach – a Baroque country seat above the Mariagrün valley",
+          "text": "Schloss Kroisbach, also known as Haignitzhof, stands on the western slope of the Platte above the Mariagrün valley. Master mason Domenico Rossi built the castle between 1650 and 1655 for Count Abundio Inzaghi. Further alterations followed in 1694 and during the 19th century. The surviving residential wing is a two-storey rectangular building with two courtyards; a small wooden turret with an onion-shaped roof crowns the western wing. Monument protection applies to the residential wing, which is listed in Austria’s heritage register."
+        },
+        {
+          "id": "fact_006",
+          "title": "Mariae-Krönungs-Kapelle – a Baroque chapel with its historic altar",
+          "text": "A short distance from the Mariagrün pilgrimage church stands the small Mariae-Krönungs-Kapelle, probably built around 1678. The square building has curved gables and an original wrought-iron door grille in its moulded round-arched portal. Inside, a barrel-vaulted space and a columned altar in the so-called Knorpelstil survive; this is a decorative late-Baroque style with plant- and cartilage-like forms. The altarpiece depicts the Coronation of Mary, while the upper painting shows Saint Francis of Assisi. The chapel is protected as an independent heritage monument."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Mariagrün y las laderas de la colina Platte",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Iglesia de peregrinación de Mariagrün: santuario histórico y lugar de la boda de Peter Rosegger",
+          "text": "La pequeña iglesia de peregrinación de Mariagrün está dedicada a la Visitación de María y tiene su origen en una capilla fundada en 1663. El edificio central se construyó en 1668, recibió un campanario de cuatro pisos en 1695 y alcanzó su forma interior actual en 1852. El 13 de mayo de 1873, el escritor estirio Peter Rosegger se casó aquí con Anna Pichler. La iglesia une la arquitectura religiosa barroca con un acontecimiento importante de la historia cultural de Estiria."
+        },
+        {
+          "id": "fact_002",
+          "title": "Mariagrüner Wald: el bosque urbano que Peter Rosegger ayudó a salvar",
+          "text": "El bosque Mariagrüner Wald, de unas 24 hectáreas, es un refugio verde en el extremo nororiental de Graz. Cuando en la década de 1890 surgieron planes para talarlo y urbanizarlo, el escritor Peter Rosegger se opuso públicamente. En su artículo «Mariagrün in Gefahr», del 18 de noviembre de 1894, pidió a los habitantes que salvaran el bosque. Una campaña pública y una colecta permitieron a la asociación de embellecimiento de Kroisbach-Mariatrost adquirir terrenos para crear un parque natural; en 1904 el bosque pasó a ser propiedad municipal con la condición de conservarlo como tal. La historia es un ejemplo temprano de protección de la naturaleza en una ciudad de Estiria."
+        },
+        {
+          "id": "fact_003",
+          "title": "Antiguo sanatorio Mariagrün: una clínica privada pionera",
+          "text": "El edificio de Schönbrunngasse 30 se construyó en 1885–1886 como sanatorio privado Mariagrün, fundado por el psiquiatra Richard von Krafft-Ebing. Para su época era un centro moderno dedicado al tratamiento de enfermedades nerviosas; el edificio principal se diseñó en estilo neorrenacentista y se amplió en 1902–1903 con elementos modernistas. El sanatorio funcionó hasta finales de la década de 1920. Hoy el edificio histórico está protegido como monumento y la ciudad lo utiliza para servicios de cuidado infantil. Recuerda un capítulo importante de la historia de la psiquiatría y la transformación de una clínica privada en una instalación pública."
+        },
+        {
+          "id": "fact_004",
+          "title": "Stephanienwarte: torre histórica de observación en la Platte",
+          "text": "En la cima de la Platte, a 651 metros de altitud, se alza la torre de observación de mampostería Stephanienwarte, de 18 metros de altura. En este lugar ya existía un pabellón de madera en 1839; la Asociación Estiria de Montaña construyó la torre actual en 1880 y la bautizó en honor a la princesa Estefanía de Bélgica, esposa del príncipe heredero Rodolfo. El Club Alpino Austríaco la renovó en 1979 con apoyo municipal y en 2016 se realizó otra restauración patrimonial. Desde la plataforma se contemplan amplias vistas de Graz y del paisaje estirio."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schloss Kroisbach: residencia barroca sobre el valle de Mariagrün",
+          "text": "Schloss Kroisbach, también llamado Haignitzhof, se encuentra en la ladera occidental de la Platte, sobre el valle de Mariagrün. El maestro albañil Domenico Rossi construyó el castillo entre 1650 y 1655 para el conde Abundio Inzaghi. Hubo nuevas reformas en 1694 y durante el siglo XIX. El ala residencial conservada es un edificio rectangular de dos plantas con dos patios interiores; el ala oeste está coronada por una pequeña torrecilla de madera con techo en forma de cebolla. La protección patrimonial se aplica al ala residencial, inscrita en el registro austriaco de monumentos."
+        },
+        {
+          "id": "fact_006",
+          "title": "Mariae-Krönungs-Kapelle: capilla barroca con su altar histórico",
+          "text": "Cerca de la iglesia de peregrinación de Mariagrün se encuentra la pequeña capilla Mariae-Krönungs-Kapelle, construida probablemente hacia 1678. El edificio cuadrado tiene frontones curvos y conserva una reja de hierro forjado original en el portal de arco de medio punto. En el interior se mantienen una bóveda de cañón y un altar de columnas del llamado estilo Knorpelstil, una forma decorativa del barroco tardío con motivos vegetales y cartilaginosos. El retablo representa la Coronación de María y la pintura superior muestra a san Francisco de Asís. La capilla está protegida como monumento independiente."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Mariagrün et les pentes de la colline Platte",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Église de pèlerinage de Mariagrün – sanctuaire historique et lieu du mariage de Peter Rosegger",
+          "text": "La petite église de pèlerinage de Mariagrün est dédiée à la Visitation de la Vierge et trouve son origine dans une chapelle fondée en 1663. L’édifice central fut construit en 1668, reçut un clocher de quatre étages en 1695 et prit sa forme intérieure actuelle en 1852. Le 13 mai 1873, l’écrivain styrien Peter Rosegger y épousa Anna Pichler. L’église associe architecture religieuse baroque et événement important de l’histoire culturelle de la Styrie."
+        },
+        {
+          "id": "fact_002",
+          "title": "Mariagrüner Wald – la forêt urbaine que Peter Rosegger a contribué à sauver",
+          "text": "La forêt Mariagrüner Wald, d’environ 24 hectares, constitue un refuge de verdure à la périphérie nord-est de Graz. Lorsque des projets d’abattage et d’urbanisation apparurent dans les années 1890, l’écrivain Peter Rosegger s’y opposa publiquement. Dans son article « Mariagrün in Gefahr » du 18 novembre 1894, il appela les habitants à sauver la forêt. Une campagne publique et une collecte permirent à l’association d’embellissement de Kroisbach-Mariatrost d’acquérir des parcelles pour créer un parc naturel ; en 1904, la forêt passa à la ville à condition d’être conservée comme telle. Cette histoire compte parmi les premiers exemples de protection de la nature en milieu urbain en Styrie."
+        },
+        {
+          "id": "fact_003",
+          "title": "Ancien sanatorium Mariagrün – une clinique privée pionnière",
+          "text": "Le bâtiment du 30, Schönbrunngasse fut construit en 1885–1886 comme sanatorium privé Mariagrün, fondé par le psychiatre Richard von Krafft-Ebing. Pour son époque, il s’agissait d’un établissement moderne destiné au traitement des maladies nerveuses ; le bâtiment principal fut conçu dans le style néo-Renaissance puis agrandi en 1902–1903 avec des éléments Art nouveau. Le sanatorium fonctionna jusqu’à la fin des années 1920. Aujourd’hui, le bâtiment historique est protégé au titre du patrimoine et accueille un service municipal de garde d’enfants. Il rappelle un chapitre important de l’histoire de la psychiatrie et la transformation d’une clinique privée en équipement public."
+        },
+        {
+          "id": "fact_004",
+          "title": "Stephanienwarte – une tour d’observation historique sur la Platte",
+          "text": "Au sommet de la Platte, à 651 mètres d’altitude, se dresse la Stephanienwarte, une tour d’observation maçonnée de 18 mètres. Un pavillon d’observation en bois existait déjà à cet endroit en 1839 ; la tour actuelle fut construite en 1880 par l’Association styrienne de montagne et nommée en l’honneur de la princesse Stéphanie de Belgique, épouse du prince héritier Rodolphe. Le Club alpin autrichien la restaura en 1979 avec le soutien de la ville, puis une nouvelle restauration patrimoniale eut lieu en 2016. La plateforme offre une large vue sur Graz et les paysages styrien."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schloss Kroisbach – résidence baroque au-dessus de la vallée de Mariagrün",
+          "text": "Schloss Kroisbach, également appelé Haignitzhof, se trouve sur le versant ouest de la Platte, au-dessus de la vallée de Mariagrün. Le maître maçon Domenico Rossi construisit le château entre 1650 et 1655 pour le comte Abundio Inzaghi. D’autres transformations eurent lieu en 1694 puis au XIXe siècle. L’aile résidentielle conservée est un bâtiment rectangulaire de deux étages avec deux cours intérieures ; une tourelle en bois coiffée d’un toit en bulbe couronne l’aile ouest. La protection patrimoniale concerne cette aile résidentielle, inscrite au registre autrichien des monuments."
+        },
+        {
+          "id": "fact_006",
+          "title": "Mariae-Krönungs-Kapelle – une chapelle baroque et son autel historique",
+          "text": "À proximité de l’église de pèlerinage de Mariagrün se trouve la petite chapelle Mariae-Krönungs-Kapelle, probablement construite vers 1678. L’édifice carré possède des pignons courbes et conserve une grille de porte en fer forgé d’origine dans son portail en plein cintre mouluré. À l’intérieur subsistent une voûte en berceau et un autel à colonnes de style dit « Knorpelstil », une forme décorative du baroque tardif aux motifs végétaux et cartilagineux. Le retable représente le Couronnement de Marie et le tableau supérieur montre saint François d’Assise. La chapelle est protégée comme monument à part entière."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Mariagrün e i pendii della collina Platte",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Chiesa di pellegrinaggio di Mariagrün – santuario storico e luogo delle nozze di Peter Rosegger",
+          "text": "La piccola chiesa di pellegrinaggio di Mariagrün è dedicata alla Visitazione di Maria e trae origine da una cappella fondata nel 1663. L’edificio centrale fu costruito nel 1668, ricevette un campanile di quattro piani nel 1695 e raggiunse l’attuale forma degli interni nel 1852. Il 13 maggio 1873 lo scrittore stiriano Peter Rosegger vi sposò Anna Pichler. La chiesa unisce l’architettura religiosa barocca a un evento importante della storia culturale della Stiria."
+        },
+        {
+          "id": "fact_002",
+          "title": "Mariagrüner Wald – il bosco urbano che Peter Rosegger contribuì a salvare",
+          "text": "Il bosco Mariagrüner Wald, esteso per circa 24 ettari, è un rifugio verde all’estremità nord-orientale di Graz. Quando negli anni Novanta dell’Ottocento emersero progetti per abbatterlo e urbanizzarlo, lo scrittore Peter Rosegger si oppose pubblicamente. Nel suo articolo «Mariagrün in Gefahr» del 18 novembre 1894 invitò gli abitanti a salvare il bosco. Una campagna pubblica e una raccolta di fondi permisero all’associazione per il decoro di Kroisbach-Mariatrost di acquistare terreni per un parco naturale; nel 1904 il bosco passò alla città con l’obbligo di conservarlo come tale. La vicenda è uno dei primi esempi di tutela della natura in ambito urbano in Stiria."
+        },
+        {
+          "id": "fact_003",
+          "title": "Ex sanatorio Mariagrün – una clinica privata pionieristica",
+          "text": "L’edificio in Schönbrunngasse 30 fu costruito nel 1885–1886 come sanatorio privato Mariagrün, fondato dallo psichiatra Richard von Krafft-Ebing. Per l’epoca era una struttura moderna per la cura delle malattie nervose; l’edificio principale fu progettato in stile neorinascimentale e ampliato nel 1902–1903 con elementi Art Nouveau. Il sanatorio rimase in funzione fino alla fine degli anni Venti. Oggi l’edificio storico è tutelato come monumento e viene utilizzato dalla città per servizi di assistenza all’infanzia. Ricorda un capitolo importante della storia della psichiatria e la trasformazione di una clinica privata in una struttura civica."
+        },
+        {
+          "id": "fact_004",
+          "title": "Stephanienwarte – storica torre panoramica sulla Platte",
+          "text": "Sulla cima della Platte, a 651 metri di quota, sorge la Stephanienwarte, una torre panoramica in muratura alta 18 metri. In questo luogo esisteva già nel 1839 un padiglione panoramico in legno; la torre attuale fu costruita nel 1880 dall’Associazione stiriana di montagna e intitolata alla principessa Stefania del Belgio, moglie del principe ereditario Rodolfo. Il Club Alpino Austriaco la restaurò nel 1979 con il sostegno della città e nel 2016 seguì un ulteriore intervento di restauro conservativo. Dalla piattaforma si gode un ampio panorama su Graz e sul paesaggio stiriano."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schloss Kroisbach – residenza barocca sopra la valle di Mariagrün",
+          "text": "Schloss Kroisbach, noto anche come Haignitzhof, si trova sul versante occidentale della Platte, sopra la valle di Mariagrün. Il maestro muratore Domenico Rossi costruì il castello tra il 1650 e il 1655 per il conte Abundio Inzaghi. Altre modifiche seguirono nel 1694 e nel XIX secolo. L’ala residenziale conservata è un edificio rettangolare a due piani con due cortili interni; l’ala occidentale è coronata da una piccola torretta lignea con tetto a cipolla. La tutela monumentale riguarda l’ala residenziale, iscritta nel registro austriaco dei beni culturali."
+        },
+        {
+          "id": "fact_006",
+          "title": "Mariae-Krönungs-Kapelle – cappella barocca con altare storico",
+          "text": "Vicino alla chiesa di pellegrinaggio di Mariagrün si trova la piccola cappella Mariae-Krönungs-Kapelle, probabilmente costruita intorno al 1678. L’edificio quadrato presenta frontoni curvi e conserva l’originale grata in ferro battuto nel portale ad arco a tutto sesto. All’interno si trovano una volta a botte e un altare a colonne nel cosiddetto stile Knorpelstil, una forma decorativa del tardo barocco con motivi vegetali e cartilaginei. La pala d’altare raffigura l’Incoronazione di Maria, mentre il dipinto superiore mostra san Francesco d’Assisi. La cappella è tutelata come monumento autonomo."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Mariagrün en de hellingen van de Platte",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Bedevaartskerk Mariagrün – historisch heiligdom en trouwkerk van Peter Rosegger",
+          "text": "De kleine bedevaartskerk van Mariagrün is gewijd aan Maria Visitatie en vindt haar oorsprong in een kapel die in 1663 werd gesticht. De centrale kerk werd in 1668 gebouwd, kreeg in 1695 een vier verdiepingen hoge klokkentoren en bereikte in 1852 haar huidige interieurvorm. Op 13 mei 1873 trouwde de Stiermarkse schrijver Peter Rosegger hier met Anna Pichler. De kerk verbindt barokke religieuze architectuur met een belangrijke gebeurtenis uit de culturele geschiedenis van Stiermarken."
+        },
+        {
+          "id": "fact_002",
+          "title": "Mariagrüner Wald – het stadsbos dat Peter Rosegger hielp redden",
+          "text": "Het ongeveer 24 hectare grote Mariagrüner Wald is een groene toevlucht aan de noordoostelijke rand van Graz. Toen in de jaren 1890 plannen ontstonden om het bos te kappen en te bebouwen, verzette schrijver Peter Rosegger zich daar publiekelijk tegen. In zijn artikel ‘Mariagrün in Gefahr’ van 18 november 1894 riep hij de inwoners op het bos te redden. Dankzij een publieke campagne en een inzameling kon de vereniging voor verfraaiing van Kroisbach-Mariatrost grond aankopen voor een natuurpark; in 1904 kwam het bos in handen van de stad, met de voorwaarde dat het bos zou blijven. Het verhaal is een vroeg voorbeeld van natuurbescherming in een Stiermarkse stad."
+        },
+        {
+          "id": "fact_003",
+          "title": "Voormalig sanatorium Mariagrün – een vooruitstrevende privékliniek",
+          "text": "Het gebouw aan de Schönbrunngasse 30 werd in 1885–1886 gebouwd als het particuliere sanatorium Mariagrün, opgericht door psychiater Richard von Krafft-Ebing. Voor die tijd was het een moderne instelling voor de behandeling van zenuwaandoeningen; het hoofdgebouw werd ontworpen in neorenaissancestijl en in 1902–1903 uitgebreid met Jugendstil-elementen. Het sanatorium bleef tot het einde van de jaren twintig in gebruik. Tegenwoordig is het historische gebouw beschermd erfgoed en gebruikt de stad het voor kinderopvang. Het herinnert aan een belangrijk hoofdstuk uit de geschiedenis van de psychiatrie en de overgang van een privékliniek naar een publieke voorziening."
+        },
+        {
+          "id": "fact_004",
+          "title": "Stephanienwarte – historische uitkijktoren op de Platte",
+          "text": "Op de 651 meter hoge top van de Platte staat de 18 meter hoge gemetselde uitkijktoren Stephanienwarte. Op deze plek stond al in 1839 een houten uitkijkpaviljoen; de huidige toren werd in 1880 gebouwd door de Stiermarkse Bergvereniging en genoemd naar prinses Stéphanie van België, de vrouw van kroonprins Rudolf. De Oostenrijkse Alpenvereniging restaureerde de toren in 1979 met steun van de stad; in 2016 volgde opnieuw een erfgoedrenovatie. Vanaf het platform is er een weids uitzicht over Graz en het Stiermarkse landschap."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schloss Kroisbach – barok landgoed boven het dal van Mariagrün",
+          "text": "Schloss Kroisbach, ook bekend als Haignitzhof, ligt op de westelijke helling van de Platte boven het dal van Mariagrün. Meester-metselaar Domenico Rossi bouwde het kasteel tussen 1650 en 1655 voor graaf Abundio Inzaghi. Verdere verbouwingen volgden in 1694 en in de negentiende eeuw. De bewaard gebleven woonvleugel is een rechthoekig gebouw van twee verdiepingen met twee binnenplaatsen; de westvleugel wordt bekroond door een houten dakruitertje met uivormige spits. De monumentenbescherming geldt voor de woonvleugel, die in het Oostenrijkse erfgoedregister staat."
+        },
+        {
+          "id": "fact_006",
+          "title": "Mariae-Krönungs-Kapelle – barokke kapel met historisch altaar",
+          "text": "Niet ver van de bedevaartskerk Mariagrün staat de kleine kapel Mariae-Krönungs-Kapelle, waarschijnlijk gebouwd rond 1678. Het vierkante gebouw heeft gebogen geveltoppen en een oorspronkelijk smeedijzeren deurrooster in het geprofileerde rondboogportaal. Binnen zijn een tongewelf en een zuilenaltaar in de zogenoemde Knorpelstil bewaard gebleven, een decoratieve laatbarokke stijl met plantaardige en kraakbeenachtige vormen. Het altaarstuk toont de kroning van Maria; het bovenste schilderij stelt de heilige Franciscus van Assisi voor. De kapel is als zelfstandig monument beschermd."
+        }
+      ]
+    }
+  },
+  "verification": {
+    "plz_source": "EDM Portal potvrzuje 8043 jako geografické PSČ a přiřazuje jej k městským obvodům Andritz, Geidorf a Mariatrost. Statistik Austria ve vydání 10.08.2026 uvádí konkrétní ulice v Mariatrost s PLZ 8043. Starší Postfiliale 8043 Graz-Kroisbach a 8044 Graz-Mariatrost byly podle rozhodnutí BVwG uzavřeny mezi listopadem 2011 a říjnem 2012 a jejich agendu převzaly Post-Partner. Aktuální veřejný adresář uvádí Postpartner 8043 na Hilmteichstraße 115; přesné geokódování tohoto místa nebylo spolehlivě ověřeno, proto access_point zůstává null. BDA a oficiální institucionální adresy dokládají konkrétní objekty 8043 v Mariatrost. Rozsah je doložen na úrovni adresních a místopisných vazeb, nikoli polygonem.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; RTR jako nezávislý inventární kontrolní zdroj.",
+    "postcode_source_dataset": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen; Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Steiermark; RIS – BVwG Postfilialen Graz; veřejný adresář poštovních servisních míst",
+    "postcode_source_release": "EDM aktuální seznam načten 2026-11-30; Statistik Austria 10.08.2026; RIS rozhodnutí 15.11.2016; aktuální veřejný adresář načten 2026-11-30",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": "PSČ 8043 je geografické a EDM je přiřazuje k městským obvodům Andritz, Geidorf a Mariatrost. Statistik Austria dokládá konkrétní adresy 8043 v Mariatrost. Přesná hranice PSČ není doložena polygonem; záznam proto nepovažuje celé městské obvody za území 8043. Aktuální veřejný adresář uvádí Postpartner 8043 na Hilmteichstraße 115 v Grazu, avšak přesné souřadnice pobočky nebyly nezávisle ověřeny.",
+    "delivery_office_note": "Původní Postfilialen 8043 Graz-Kroisbach a 8044 Graz-Mariatrost byly podle rozhodnutí BVwG uzavřeny mezi listopadem 2011 a říjnem 2012 a jejich agendu převzaly Post-Partner. Aktuální veřejný adresář uvádí Postpartner 8043 na Hilmteichstraße 115, Graz. Obec Graz je jednoznačná; district Mariatrost vychází z polohy adresy v této části města. Protože nebyl ověřen spolehlivý bod pobočky, access_point je null a access_point_verified=false.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV Adressregister a Statistik Austria pro adresní a administrativní vztahy; EDM pro přiřazení PSČ k městským obvodům; Österreichische Post a RIS pro poštovní přiřazení a provozní historii."
+  },
+  "district_type": "municipal_district",
+  "status": "validated"
 }
