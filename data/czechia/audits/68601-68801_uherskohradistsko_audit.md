@@ -196,3 +196,21 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Read-back PASS:** po zápisu načteno zpět všech 36 položek; žádná není prázdná, nejkratší má 659 znaků a nejdelší 830 znaků. Počet jazykových záznamů odpovídá 6 faktům × 6 jazykům.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 130** (1 094 + 36). Kumulativní počet cíleně opravených překladových textů nyní činí **113** (dosavadních 77 + 36).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68754 (Bánov)
+
+- **68754:** porovnáno všech 54 cizojazyčných položek (9 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány kostel sv. Martina a socha sv. Jana Nepomuckého, archeologická lokalita Hrádek a zaniklý hrad, parašutista Josef Bublík, městečko a semenkářská tradice, epidemie cholery roku 1831, bánovská komora, nádrž Ordějov a zaniklý dvůr, evropsky významná lokalita Remízy u Bánova a současný folklorní život.
+- U **fact_001** doplněny do všech jazyků vazba barokní přestavby na projekt spojovaný s Domenicem Martinellim, datace sochy sv. Jana Nepomuckého do druhé poloviny 18. století a rozlišení originálu uloženého v obřadní síni obecního úřadu od kopie na původním místě.
+- U **fact_002** doplněn rok otevření andezitového lomu (1932) a skutečnost, že přírodní památka chrání výrazný projev třetihorní vulkanické činnosti.
+- U **fact_003** doplněna přesná noc vysazení (27.–28. dubna 1942), lokalita Křivoklátsko, datum odhalení desky na rodném domě (20. června 2022) a druhá pamětní deska na místní škole nesoucí Bublíkovo jméno.
+- U **fact_004** doplněno, že šlo o tři výroční a jeden týdenní trh, a zachován hospodářský kontext sezónního odchodu za prací i význam semenkářství pro překonávání ekonomických obtíží.
+- U **fact_006** zpřesněno využití komor pro sušené plodiny i zásoby pro domácnost a hospodářství a příčiny zániku většiny staveb: rozšiřování silnice v letech 1936–1938 a proměna hospodaření.
+- U **fact_007** doplněno geografické vymezení mezi Bánovem, Suchou Lozí a Bystřicí pod Lopeníkem a posloupnost zániku dvora Ordějov: zatopení při napouštění nádrže, havarijní poškození a demolice v roce 1986.
+- U **fact_008** doplněna přesná rozloha překrývající se přírodní památky Remízy u Bánova (15,82 ha) a rok jejího vyhlášení (2013), odlišené od větší evropsky významné lokality Natura 2000 (67,4 ha; 2005).
+- U **fact_009** doplněna tradice semenkářů a domácího pálení ovocných destilátů jako součást někdejšího obchodního a zemědělského charakteru obce.
+- **fact_005 (cholera 1831):** všech šest překladů zkontrolováno; zachovávají rok, údaj „více než sto“ obětí, místo Před vrbkou, cestu směrem ke Kopcům i vysoký kříž. Bez nutnosti opravy.
+- Celkem bylo nově synchronizováno **48 překladových textů** v osmi výše uvedených faktech; české master texty a titulky zůstaly beze změny. **Read-back PASS:** všech 48 změn načteno zpět; nejkratší text má 530 znaků, nejdelší 733 znaků; potvrzeno 8 faktů × 6 jazyků.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 184** (1 130 + 54). Kumulativní počet cíleně opravených překladových textů nyní činí **161** (113 + 48).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
