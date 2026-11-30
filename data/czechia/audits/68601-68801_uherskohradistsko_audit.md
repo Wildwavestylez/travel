@@ -24,12 +24,16 @@
 - **68724/fact_009:** doplněny parametry zvonu Ondřej, jeho původ, převoz do zvonice roku 1881, sgrafitová výzdoba Jana Köhlera a restaurátorská obnova z roku 2010.
 - **68737/fact_011:** český master text rozšířen z 342 na 585 znaků doplněním doloženého kontextu pruského vpádu roku 1866; všech šest cizojazyčných překladů aktualizováno. Read-back: 14 faktů ve všech sedmi jazykových polích.
 - **Krátké texty:** všech 8 původně identifikovaných master textů pod 350 znaky je nyní vyřešeno; následné read-backy potvrdily, že dotčené řádky splňují hranici.
-- **Lokace — průběžný stav:** původně 48 faktů s chybějící/null `location`; po doložených doplněních zbývá **42**. Zatím byly vyřešeny tyto cíle:
-  - 68710/fact_001–003: veřejný orientační bod Obecní úřad Zlechov (přesné souřadnice adresy z Czech POINT; `accuracy=approximate`, protože nejde o přesné archeologické naleziště).
+- **Lokace — průběžný stav:** původně 48 faktů s chybějící/null `location`; po doložených doplněních zbývá **36**. Dosud vyřešeno 12 cílových lokací:
+  - 68710/fact_001–003: veřejný orientační bod Obecní úřad Zlechov (souřadnice adresy z Czech POINT; `accuracy=approximate`, protože nejde o přesné archeologické naleziště).
   - 68711/fact_006: Kostel Neposkvrněného početí Panny Marie v Topolné jako orientační bod záchranného nálezu, který odborný zdroj popisuje jako nález poblíž kostela (`accuracy=approximate`).
   - 68713/fact_005: Obecní úřad Březolupy jako veřejný orientační bod pro historický cholerový hřbitov v trati Buchlov, jehož přesná poloha je podle obce nedoložená (`accuracy=approximate`).
   - 68713/fact_007: lokalita Lapač jako reprezentativní bod archeologického prostoru mezi Březolupy a Šarovy (`accuracy=area_representative`).
-  - Všechny čtyři cílené zápisy byly ověřeny read-backem. U již existujících neprázdných souřadnic nebyla provedena žádná změna.
+  - 68722/fact_003: Přírodní koupaliště Albatros jako veřejný orientační bod soustavy štěrkových jezer (`accuracy=area_representative`).
+  - 68722/fact_005: zvonice Chylice u č. p. 11; souřadnice jsou adresním bodem domu, proto `accuracy=approximate`.
+  - 68722/fact_006 a fact_008: Obecní úřad Ostrožská Nová Ves jako veřejný orientační bod pro historickou komunitu novokřtěnců a místní tradici kraslic (`accuracy=approximate`).
+  - 68723/fact_007 a fact_008: centrum Ostrožské Lhoty jako veřejný orientační bod pro archeologický nález na konci ulice Lánka a historickou událost cholery (`accuracy=approximate`); přesné body událostí nebyly v podkladech doloženy.
+  - Všechny cílené zápisy byly ověřeny read-backem. U již existujících neprázdných souřadnic nebyla provedena žádná změna.
 - **68711/fact_007 — Mokřad pod Padělky:** null zatím ponechán pouze dočasně, nikoli uzavřen jako neřešitelný. Oficiální obecní prameny lokalizují mokřad na západním okraji Topolné pod hrází v trati Padělky, u Studénky; další krok je určit obhajitelný reprezentativní bod v samotném mokřadu podle mapového podkladu.
 - **68724/fact_008:** poloha zůstává null. Rešerše potvrdila, že klasicistní kaplička z roku 1834 stojí při výjezdu z Kvačic na pravé straně Hradišťské ulice, ale zatím nebyl bezpečně určen konkrétní mapový bod; je nutné pokračovat v dohledání, null není považován za finální.
 - **68801:** Muzeum Jana Amose Komenského je již obsaženo v `fact_002`; nový duplicitní fakt se nepřidává.
@@ -45,7 +49,7 @@ Hlavní regionální pilíře jsou v datech zastoupeny: Velká Morava (Staré M�
 
 ## Otevřené auditní oblasti
 
-1. Pokračovat v řešení 42 chybějících/null poloh podle hierarchie v `prompt_audit.md`: nejprve objekt, pak konkrétní lokalita nebo oblastní reprezentant, poté veřejný orientační bod; null až po vyčerpání těchto možností. U každého cíle uvádět pravdivou úroveň přesnosti a zdroj polohy. Nepřepisovat již neprázdné lokace.
+1. Pokračovat v řešení 36 chybějících/null poloh podle hierarchie v `prompt_audit.md`: nejprve objekt, pak konkrétní lokalita nebo oblastní reprezentant, poté veřejný orientační bod; null až po vyčerpání těchto možností. U každého cíle uvádět pravdivou úroveň přesnosti a zdroj polohy. Nepřepisovat již neprázdné lokace.
 2. Dokončit sémantickou kontrolu cizojazyčných překladů; dosavadní automatická kontrola potvrzuje pouze přítomnost, počty, neprázdnost a českou synchronizaci. U nově upravených záznamů je třeba ještě nezávisle zkontrolovat jazykovou kvalitu a význam.
 3. Prověřit administrativní údaje (sídlo obslužné pošty, okres, kraj) proti autoritám stanoveným Content Standardem.
 4. Dokončit kontrolu zjevných duplicit faktů/názvů/URL napříč blokem a kontrolu přiřazení faktů k PSČ.
@@ -54,4 +58,4 @@ Hlavní regionální pilíře jsou v datech zastoupeny: Velká Morava (Staré M�
 
 ## Checkpoint
 
-Dokončeno v tomto běhu: znovu prostudována pravidla pro null polohy v `prompt_audit.md` a související hierarchie; vyřešeno 6 původně chybějících/null lokací v PSČ 68710, 68711 a 68713 s read-backem. U 68711/fact_007 se pokračuje v mapovém dohledání mokřadu Pod Padělky; null zatím není považován za konečný. Další krok: dokončit 68711/fact_007 a 68724/fact_008, pak pokračovat zbylými cílovými PSČ po jednom DB řádku podle Query Limits.
+Dokončeno v tomto běhu: znovu prostudována pravidla pro null polohy v `prompt_audit.md` a související hierarchie; vyřešeno 12 původně chybějících/null lokací v PSČ 68710, 68711, 68713, 68722 a 68723 s read-backem. U 68711/fact_007 se pokračuje v mapovém dohledání mokřadu Pod Padělky; null zatím není považován za konečný. Další krok: dokončit 68711/fact_007 a 68724/fact_008, pak pokračovat zbylými cílovými PSČ po jednom DB řádku podle Query Limits.
