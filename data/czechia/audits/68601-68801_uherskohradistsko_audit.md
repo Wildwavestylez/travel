@@ -326,3 +326,14 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Bez nutnosti opravy.** Všech 48 překladů zachovává podstatné informace, důležitá čísla, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 628** (1 580 + 48). Kumulativní počet cíleně opravených překladových textů zůstává **233**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68704 (Jankovice, Košíky, Sušice, Huštěnovice, Traplice)
+
+- **68704:** porovnáno všech 36 cizojazyčných položek (6 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány kostel Nanebevzetí Panny Marie v Jankovicích a jeho netopýří kolonie, kaple v Košíkách a Na Sýpčinách, pravěké a středověké osídlení Sušic, kostel sv. Anny v Huštěnovicích, Kateřinské hody s právem, kudlovické kaple a vinohrady a bývalý obecní dům v Traplicích, kde dnes sídlí pošta 68704.
+- Překlady zachovávají spor Jankovic a Košíků o umístění kostela a poměr financování (2/3 náboženský fond, 1/3 obecní práce), druhy netopýrů v půdním prostoru a věži, dar 50 zlatých na kapli v Košíkách, datum vysvěcení 15. září 1889, paleolitický nález z Kocovů přibližně 80 000 let starý a archeologicky doloženou tvrz zakladatele Suche.
+- Zachována je také chronologie Kateřinských hodů (počátky 1921, první stárci 1923), vinařská data (1466 a 31 ha v Paňhájích roku 1657), datace kaple sv. Jana Křtitele (1747), opatrně formulované autorství Ondřeje Zahnera a obnova roku 1999, stejně jako náklady kaple v Traplicích (8,269 mil. Kč), svěcení 5. září 2009 a 781. výročí obce.
+- U pošty je zachováno přesné sídlo Traplice č. p. 240, bývalý obecní dům z roku 1927 a současné funkce knihovny a dalších služeb. **Bez nutnosti opravy.** Všech 36 překladů zachovává podstatné informace, důležitá čísla, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 664** (1 628 + 36). Kumulativní počet cíleně opravených překladových textů zůstává **233**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
