@@ -156,3 +156,13 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Všech 19 upravených cizojazyčných textů bylo po zápisu načteno zpět; české master texty beze změny. Ostatních 65 cizojazyčných položek v tomto řádku bylo zkontrolováno bez nutnosti další opravy.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **926** (842 + 84). Průběžný součet cíleně opravených překladových textů v řádcích 68766, 68771, 68756 a 68761 činí **67**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
+
+
+
+## Pokračování sémantické revize — 68762 (Dolní Němčí)
+
+- **68762:** porovnáno všech 60 cizojazyčných položek (10 faktů × 6 jazyků) s českými master texty. Zvláštní pozornost byla věnována rozdílným historickým datacím 1261/1358 a 1437/1505, archeologickému datování, nejisté lokalizaci bitvy na Luckém poli a aktuálnímu oznámení o plánovaném ukončení výroby obuvi v březnu 2027.
+- U fact_003 čtyři překlady ES/FR/IT/NL vynechávaly závěrečné upozornění českého masteru, že místo připomíná středověký pohraniční střet, nikoli bezpečně lokalizované bojiště. Všechny čtyři texty byly doplněny; německá a anglická verze již tuto míru nejistoty zachovávaly.
+- Všechny čtyři opravené texty byly načteny zpět a ověřeny. Ostatní kontrolované překlady zachovávají význam a důležitou míru nejistoty; bez dalších nutných zásahů.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **986** (926 + 60). Průběžný součet cíleně opravených překladových textů v řádcích 68766, 68771, 68756, 68761 a 68762 činí **71**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
