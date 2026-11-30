@@ -1,4 +1,322 @@
 {
   "postcode": "1300",
-  "status": "placeholder"
+  "city": "Schwechat",
+  "district": "Mannswörth",
+  "county": "Bezirk Bruck an der Leitha",
+  "state": "Niederösterreich",
+  "representative_place": "Flughafen Wien-Schwechat – Terminalbereich",
+  "representative_point": {
+    "lat": 48.1203,
+    "lon": 16.5636
+  },
+  "access_point": null,
+  "district_type": "settlement",
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Od vojenského letiště k mezinárodnímu uzlu",
+      "text": "Na místě dnešního letiště vzniklo roku 1938 vojenské letiště. Po válce jej převzalo britské letectvo jako RAF Station Schwechat. Civilní letiště v dnešní podobě zahájilo provoz v lednu 1954; v prvním celém roce odbavilo 64 211 cestujících. Z původně skromného poválečného provozu vyrostlo jedno z hlavních evropských leteckých spojení.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "Flughafen Wien – 70 Jahre Flughafen Wien"
+      ],
+      "map_category": "visitor_attraction",
+      "location": {
+        "name": "Flughafen Wien-Schwechat – Terminalbereich",
+        "lat": 48.1203,
+        "lon": 16.5636,
+        "type": "airport",
+        "accuracy": "approximate",
+        "source": "https://viennaairport.com/70Jahre"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Letištní věž vysoká 109 metrů",
+      "text": "Nová řídicí věž byla otevřena v roce 2005 a dosahuje výšky 109 metrů. Letiště ji ve své jubilejní chronologii označuje za nejvyšší letištní věž v Evropě. Její výška i poloha z ní udělaly výrazný orientační bod celého areálu.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "Flughafen Wien – 70 Jahre Flughafen Wien"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Flughafen Wien – řídicí věž",
+        "lat": 48.1191,
+        "lon": 16.5622,
+        "type": "building",
+        "accuracy": "approximate",
+        "source": "https://viennaairport.com/70Jahre"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Největší rakouská volně stojící fotovoltaická elektrárna",
+      "text": "Jižně od ranveje 11/29 byla v květnu 2022 uvedena do provozu fotovoltaická plocha o rozloze 24 hektarů s přibližně 55 000 panely. Letiště ji označuje za největší volně stojící fotovoltaickou elektrárnu v Rakousku. V dalších letech rozšířilo solární výrobu také o střechy hangárů, nákladového centra, parkovacích domů a kancelářských budov.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "Flughafen Wien – Sonnenstrom"
+      ],
+      "map_category": "science_site",
+      "location": {
+        "name": "Fotovoltaická elektrárna Flughafen Wien, jižně od dráhy 11/29",
+        "lat": 48.1078,
+        "lon": 16.5675,
+        "type": "power_station",
+        "accuracy": "approximate",
+        "source": "https://viennaairport.com/sonnenstrom"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Návštěvnický svět s výpravou do provozu letiště",
+      "text": "Besucherwelt umožňuje nahlédnout do každodenního provozu letiště. Program začíná autobusovou projížďkou po odbavovací ploše, při níž lze zblízka sledovat letadla a jejich přípravu. Následující multimediální expozice ukazuje let z pohledu pilota, cestu odbaveného zavazadla i práci letového dispečera. Jde o neobvyklou možnost poznat letiště nejen jako cestující.",
+      "category": "tourism_and_surroundings",
+      "priority": "B",
+      "sources": [
+        "Flughafen Wien – Besucherwelt"
+      ],
+      "map_category": "museum",
+      "location": {
+        "name": "Besucherwelt Flughafen Wien",
+        "lat": 48.1212,
+        "lon": 16.5605,
+        "type": "museum",
+        "accuracy": "approximate",
+        "source": "https://besucherwelt.viennaairport.com/"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post, Feldbeschreibung Adress-Data (09/2021), která výslovně označuje 1300 jako PLZ-Gebiet a uvádí adresní příklad Flughafen Wien-Schwechat, Objekt 470, Ortschaft Mannswörth, Gemeinde Schwechat; oficiální seznam Postpartner uvádí 1300 Wien-Flughafen, Office Park 3; aktuální EDM seznam spojuje 1300 s Ortschaft Mannswörth.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; RTR jako nezávislý inventární kontrolní zdroj.",
+    "postcode_source_dataset": "Österreichische Post – Feldbeschreibung Adress-Data; EDM Portal – aktuelle Liste österreichischer Postleitzahlen",
+    "postcode_source_release": "Post Adress-Data 09/2021; EDM aktuální seznam načten 2026-11-30; Postpartner seznam VOR, vydání dohledané jako 2024",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": true,
+    "postcode_conflict_note": "EDM přiřazuje Ortschaft Mannswörth ke dvěma PSČ, 1300 a 2320. Österreichische Post potvrzuje konkrétní adresu Flughafen Wien-Schwechat, Objekt 470, v Ortschaft Mannswörth s PSČ 1300 a současně označuje 1300 jako PLZ-Gebiet; Postpartner 1300 je veden na Office Park 3. Zdroje tak dokládají geografickou vazbu 1300 k areálu letiště v katastrální obci Mannswörth, nikoli však přesnou hranici vůči PSČ 2320. Záznam proto pokrývá pouze doložený areál letiště a nepřisuzuje 1300 celé Mannswörth.",
+    "delivery_office_note": "Oficiální seznam Österreichische Post pro Postpartner mit VOR Top-Jugendticket uvádí Postpartner 1300 Wien-Flughafen na adrese Office Park 3, Niederösterreich. Bestimmungsort Wien-Flughafen není politickou obcí; EDM a úřední evidence přiřazují Ortschaft Mannswörth k obci Schwechat. Samostatný aktuální záznam z Filialfinderu nebyl nalezen, proto je access_point ponechán null.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV Adressregister a EDM Portal pro adresní/locality vazbu; Statistik Austria a úřední evidence Niederösterreich pro administrativní obec, okres a spolkovou zemi."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Feldbeschreibung Adress-Data (09/2021)",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Geschaeftlich/Werben/Feldbeschreibung-Adress-Data_09_2021.pdf?rev=3911a9c1-7db5-4a0d-95a8-bce6df4d1c66",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postpartner mit VOR Top-Jugendticket",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Privat/Filialen/P025_381-VOR-Filialliste-PP-1-RZ.pdf",
+      "type": "official"
+    },
+    {
+      "title": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?entireLsq=true&seqCode=598c5vaxpkprtj",
+      "type": "official"
+    },
+    {
+      "title": "Flughafen Wien – 70 Jahre Flughafen Wien",
+      "url": "https://viennaairport.com/70Jahre",
+      "type": "official"
+    },
+    {
+      "title": "Flughafen Wien – Sonnenstrom",
+      "url": "https://viennaairport.com/sonnenstrom",
+      "type": "official"
+    },
+    {
+      "title": "Flughafen Wien – Besucherwelt",
+      "url": "https://besucherwelt.viennaairport.com/",
+      "type": "official"
+    },
+    {
+      "title": "Wasserbuch Niederösterreich – Flughafen Wien AG, KG Mannswörth",
+      "url": "https://wis.noe.gv.at/wbo_wb_auszug.aspx?ANL_ID=N231166R3&ATTR=Y&GIS=wbo_wb_search.WWW_GIS_URL_INTERNET&PICTURE=Y&STYLE=wbext&TREE=N",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Letiště Vídeň-Schwechat – prostor terminálů",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Od vojenského letiště k mezinárodnímu uzlu",
+          "text": "Na místě dnešního letiště vzniklo roku 1938 vojenské letiště. Po válce jej převzalo britské letectvo jako RAF Station Schwechat. Civilní letiště v dnešní podobě zahájilo provoz v lednu 1954; v prvním celém roce odbavilo 64 211 cestujících. Z původně skromného poválečného provozu vyrostlo jedno z hlavních evropských leteckých spojení."
+        },
+        {
+          "id": "fact_002",
+          "title": "Letištní věž vysoká 109 metrů",
+          "text": "Nová řídicí věž byla otevřena v roce 2005 a dosahuje výšky 109 metrů. Letiště ji ve své jubilejní chronologii označuje za nejvyšší letištní věž v Evropě. Její výška i poloha z ní udělaly výrazný orientační bod celého areálu."
+        },
+        {
+          "id": "fact_003",
+          "title": "Největší rakouská volně stojící fotovoltaická elektrárna",
+          "text": "Jižně od ranveje 11/29 byla v květnu 2022 uvedena do provozu fotovoltaická plocha o rozloze 24 hektarů s přibližně 55 000 panely. Letiště ji označuje za největší volně stojící fotovoltaickou elektrárnu v Rakousku. V dalších letech rozšířilo solární výrobu také o střechy hangárů, nákladového centra, parkovacích domů a kancelářských budov."
+        },
+        {
+          "id": "fact_004",
+          "title": "Návštěvnický svět s výpravou do provozu letiště",
+          "text": "Besucherwelt umožňuje nahlédnout do každodenního provozu letiště. Program začíná autobusovou projížďkou po odbavovací ploše, při níž lze zblízka sledovat letadla a jejich přípravu. Následující multimediální expozice ukazuje let z pohledu pilota, cestu odbaveného zavazadla i práci letového dispečera. Jde o neobvyklou možnost poznat letiště nejen jako cestující."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Flughafen Wien-Schwechat – Terminalbereich",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Vom Militärflugplatz zum internationalen Drehkreuz",
+          "text": "Auf dem Gelände des heutigen Flughafens entstand 1938 ein Militärflugplatz. Nach dem Krieg übernahmen britische Streitkräfte den Standort als RAF Station Schwechat. Der zivile Flughafen in seiner heutigen Form nahm im Jänner 1954 den Betrieb auf; im ersten vollen Betriebsjahr zählte er 64.211 Passagiere. Aus dem bescheidenen Nachkriegsbetrieb entwickelte sich eines der wichtigen europäischen Luftverkehrsdrehkreuze."
+        },
+        {
+          "id": "fact_002",
+          "title": "Der 109 Meter hohe Flughafentower",
+          "text": "Der neue Tower wurde 2005 eröffnet und ist 109 Meter hoch. In seiner Jubiläumschronik bezeichnet der Flughafen ihn als höchsten Flughafentower Europas. Höhe und Lage machen ihn zu einem weithin sichtbaren Orientierungspunkt des Areals."
+        },
+        {
+          "id": "fact_003",
+          "title": "Österreichs größte freistehende Photovoltaikanlage",
+          "text": "Südlich der Piste 11/29 ging im Mai 2022 eine 24 Hektar große Photovoltaikanlage mit rund 55.000 Modulen in Betrieb. Der Flughafen bezeichnet sie als Österreichs größte Freiflächen-Photovoltaikanlage. In den folgenden Jahren kamen weitere Solaranlagen auf Hangars, dem Air Cargo Center, Parkhäusern und Bürogebäuden hinzu."
+        },
+        {
+          "id": "fact_004",
+          "title": "Die Besucherwelt macht den Flughafenbetrieb erlebbar",
+          "text": "Die Besucherwelt gibt Einblicke in den Alltag eines internationalen Flughafens. Zum Programm gehört zunächst eine Busrundfahrt über das Vorfeld, bei der Flugzeuge und ihre Abfertigung aus nächster Nähe zu sehen sind. Eine anschließende Multimedia-Ausstellung zeigt einen Flug aus Cockpitperspektive, den Weg eines Koffers und die Arbeit der Fluglotsen. So lässt sich der Flughafen auch ohne Flugreise entdecken."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Vienna International Airport – terminal area",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "From military airfield to international hub",
+          "text": "A military airfield was established on the site of today's airport in 1938. After the war, British forces took it over as RAF Station Schwechat. The civilian airport in its present form began operating in January 1954; during its first full year it handled 64,211 passengers. The modest post-war facility grew into one of Europe's major aviation hubs."
+        },
+        {
+          "id": "fact_002",
+          "title": "The airport's 109-metre control tower",
+          "text": "The new control tower opened in 2005 and stands 109 metres high. In its anniversary history, the airport describes it as Europe's tallest airport control tower. Its height and position make it a prominent landmark across the airport site."
+        },
+        {
+          "id": "fact_003",
+          "title": "Austria's largest ground-mounted solar farm",
+          "text": "A 24-hectare photovoltaic installation with around 55,000 panels began operating south of runway 11/29 in May 2022. The airport describes it as Austria's largest ground-mounted solar power plant. Further solar installations were later added to hangars, the Air Cargo Center, car parks and office buildings."
+        },
+        {
+          "id": "fact_004",
+          "title": "The Visitor World takes guests behind the scenes",
+          "text": "The airport's Visitor World offers an insight into the daily operation of a major international airport. The experience begins with a bus tour of the apron, bringing aircraft and ground handling into close view. A multimedia exhibition then presents a flight from the cockpit perspective, the journey of checked luggage and the work of air traffic controllers. It is a way to explore the airport without taking a flight."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Aeropuerto de Viena-Schwechat – zona de terminales",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "De aeródromo militar a centro aéreo internacional",
+          "text": "En el emplazamiento del actual aeropuerto se estableció un aeródromo militar en 1938. Tras la guerra, las fuerzas británicas lo utilizaron como RAF Station Schwechat. El aeropuerto civil en su forma actual comenzó a operar en enero de 1954; durante su primer año completo recibió a 64.211 pasajeros. De aquella modesta instalación de posguerra surgió uno de los principales centros de conexión aérea de Europa."
+        },
+        {
+          "id": "fact_002",
+          "title": "La torre de control de 109 metros",
+          "text": "La nueva torre de control se inauguró en 2005 y alcanza los 109 metros de altura. En su cronología conmemorativa, el aeropuerto la presenta como la torre de control aeroportuaria más alta de Europa. Su altura y ubicación la convierten en un punto de referencia visible en todo el recinto."
+        },
+        {
+          "id": "fact_003",
+          "title": "La mayor planta solar fotovoltaica sobre suelo de Austria",
+          "text": "En mayo de 2022 entró en funcionamiento, al sur de la pista 11/29, una instalación fotovoltaica de 24 hectáreas con unos 55.000 paneles. El aeropuerto la identifica como la mayor planta fotovoltaica sobre suelo de Austria. En los años siguientes añadió otras instalaciones solares en hangares, el centro de carga aérea, aparcamientos y edificios de oficinas."
+        },
+        {
+          "id": "fact_004",
+          "title": "El Visitor World permite descubrir el trabajo del aeropuerto",
+          "text": "El Visitor World del aeropuerto ofrece una mirada a la actividad diaria de una gran infraestructura aérea. La visita comienza con un recorrido en autobús por la plataforma, desde donde se observan de cerca los aviones y su asistencia en tierra. Después, una exposición multimedia muestra un vuelo desde la cabina, el recorrido de una maleta facturada y el trabajo de los controladores aéreos. Es una forma de conocer el aeropuerto sin viajar en avión."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Aéroport de Vienne-Schwechat – zone des terminaux",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "D'un aérodrome militaire à une plateforme internationale",
+          "text": "Un aérodrome militaire fut établi sur le site de l'aéroport actuel en 1938. Après la guerre, les forces britanniques l'exploitèrent sous le nom de RAF Station Schwechat. L'aéroport civil sous sa forme actuelle entra en service en janvier 1954 ; il accueillit 64 211 passagers lors de sa première année complète. Cette modeste installation d'après-guerre est devenue l'une des grandes plateformes aériennes européennes."
+        },
+        {
+          "id": "fact_002",
+          "title": "La tour de contrôle de 109 mètres",
+          "text": "La nouvelle tour de contrôle fut inaugurée en 2005 et mesure 109 mètres de haut. Dans sa chronologie anniversaire, l'aéroport la présente comme la plus haute tour de contrôle d'aéroport d'Europe. Sa hauteur et sa position en font un repère marquant dans l'ensemble du site."
+        },
+        {
+          "id": "fact_003",
+          "title": "La plus grande centrale photovoltaïque au sol d'Autriche",
+          "text": "En mai 2022, une installation photovoltaïque de 24 hectares et d'environ 55 000 panneaux a été mise en service au sud de la piste 11/29. L'aéroport la décrit comme la plus grande centrale photovoltaïque au sol d'Autriche. D'autres installations solaires ont ensuite été ajoutées sur les hangars, le centre de fret aérien, les parkings et les immeubles de bureaux."
+        },
+        {
+          "id": "fact_004",
+          "title": "Le Visitor World dévoile les coulisses de l'aéroport",
+          "text": "Le Visitor World de l'aéroport permet de découvrir le fonctionnement quotidien d'une grande plateforme aérienne. La visite commence par un circuit en bus sur le tarmac, au plus près des avions et de leur prise en charge au sol. Une exposition multimédia présente ensuite un vol vu du cockpit, le parcours d'un bagage enregistré et le travail des contrôleurs aériens. Une manière de découvrir l'aéroport sans prendre l'avion."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Aeroporto di Vienna-Schwechat – area dei terminal",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Da campo d'aviazione militare a hub internazionale",
+          "text": "Nel 1938 sul sito dell'attuale aeroporto fu realizzato un campo d'aviazione militare. Dopo la guerra le forze britanniche lo utilizzarono come RAF Station Schwechat. L'aeroporto civile nella sua forma attuale entrò in funzione nel gennaio 1954; nel primo anno completo accolse 64.211 passeggeri. Da quella modesta struttura del dopoguerra è nato uno dei principali hub aerei europei."
+        },
+        {
+          "id": "fact_002",
+          "title": "La torre di controllo alta 109 metri",
+          "text": "La nuova torre di controllo fu inaugurata nel 2005 e raggiunge i 109 metri di altezza. Nella cronologia celebrativa, l'aeroporto la definisce la torre di controllo aeroportuale più alta d'Europa. L'altezza e la posizione ne fanno un punto di riferimento ben visibile nell'intero complesso."
+        },
+        {
+          "id": "fact_003",
+          "title": "Il più grande impianto fotovoltaico a terra dell'Austria",
+          "text": "Nel maggio 2022 è entrato in funzione, a sud della pista 11/29, un impianto fotovoltaico di 24 ettari con circa 55.000 pannelli. L'aeroporto lo definisce il più grande impianto fotovoltaico a terra dell'Austria. Negli anni successivi sono stati aggiunti altri impianti solari sui tetti degli hangar, del centro cargo, dei parcheggi e degli edifici per uffici."
+        },
+        {
+          "id": "fact_004",
+          "title": "Il Visitor World racconta il lavoro dell'aeroporto",
+          "text": "Il Visitor World dell'aeroporto offre uno sguardo sul funzionamento quotidiano di un grande scalo internazionale. La visita inizia con un tour in autobus sull'area di piazzale, per osservare da vicino gli aerei e le operazioni di assistenza a terra. Una mostra multimediale presenta poi un volo dal punto di vista della cabina di pilotaggio, il percorso di un bagaglio e il lavoro dei controllori del traffico aereo. È un modo per conoscere l'aeroporto anche senza partire."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Luchthaven Wenen-Schwechat – terminalzone",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Van militair vliegveld tot internationale hub",
+          "text": "Op de plek van de huidige luchthaven werd in 1938 een militair vliegveld aangelegd. Na de oorlog namen Britse strijdkrachten het over als RAF Station Schwechat. De burgerluchthaven in haar huidige vorm ging in januari 1954 in bedrijf; in het eerste volledige jaar verwerkte zij 64.211 passagiers. De bescheiden naoorlogse luchthaven groeide uit tot een van de belangrijkste luchtvaartknooppunten van Europa."
+        },
+        {
+          "id": "fact_002",
+          "title": "De verkeerstoren van 109 meter",
+          "text": "De nieuwe verkeerstoren werd in 2005 geopend en is 109 meter hoog. In zijn jubileumoverzicht noemt de luchthaven dit de hoogste verkeerstoren van een luchthaven in Europa. Door zijn hoogte en ligging is de toren een opvallend herkenningspunt op het terrein."
+        },
+        {
+          "id": "fact_003",
+          "title": "De grootste grondgebonden zonnecentrale van Oostenrijk",
+          "text": "Ten zuiden van startbaan 11/29 werd in mei 2022 een fotovoltaïsche installatie van 24 hectare met ongeveer 55.000 panelen in gebruik genomen. De luchthaven noemt dit de grootste grondgebonden zonnecentrale van Oostenrijk. Later kwamen er extra zonnepanelen op hangars, het Air Cargo Center, parkeergarages en kantoorgebouwen."
+        },
+        {
+          "id": "fact_004",
+          "title": "In de Besucherwelt kijk je achter de schermen van de luchthaven",
+          "text": "De Besucherwelt van de luchthaven laat zien hoe een grote internationale luchthaven dagelijks werkt. Het bezoek begint met een bustour over het platform, waar vliegtuigen en de grondafhandeling van dichtbij te zien zijn. Daarna toont een multimedia-expositie een vlucht vanuit de cockpit, de route van ingecheckte bagage en het werk van luchtverkeersleiders. Zo ontdek je de luchthaven ook zonder zelf te vliegen."
+        }
+      ]
+    }
+  },
+  "status": "validated"
 }
