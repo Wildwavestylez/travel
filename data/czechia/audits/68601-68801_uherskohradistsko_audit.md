@@ -575,3 +575,8 @@ Jde o redundantní položky v poli sources, nikoli o duplicitní fakta mezi PSČ
 - **68711:** předchozí upozornění na polohu Mokřadu pod Padělky je uživatelem označeno jako vyřešené; znovu neotevírat.
 - **68755:** lifecycle placeholder je záměrně odložen na závěrečné společné uzavření; není předmětem aktuální kontroly sdílených URL.
 - **Výsledek kontroly C:** potvrzený obsahový překryv Kolébky/Nedakonický les byl rozdělen na dvě odlišné chráněné entity a oprava byla ověřena. Ostatní zjištěná sdílená URL jsou legitimní společné regionální zdroje.
+
+
+### Doplňující read-back ke Kolébkám — aktuální rozloha
+
+Při rozlišení PR Kolébky a EVL Nedakonický les bylo zjištěno, že aktuální oficiální stránka ochrany přírody Zlínského kraje uvádí u PR Kolébky rozlohu **99,2643 ha**, zatímco starší územně-plánovací podklady a původní texty uváděly 95,86 ha. Hodnota v 68737/fact_013 a ve všech sedmi jazykových verzích byla proto aktualizována na 99,2643 ha podle aktuálního krajského údaje. Read-back potvrdil změnu ve všech 7 jazycích; `data_version=2` a `status=validated` zůstaly beze změny. Zdroj: https://priroda.zlinskykraj.cz/kolebky.
