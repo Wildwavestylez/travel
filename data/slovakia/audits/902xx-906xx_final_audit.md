@@ -18,7 +18,7 @@ Původních 27 JSON záznamů mělo při zahájení `status=validated`. V rámci
 | 90201 | 13 | 0 | validated | validated | absent / absent |
 | 90203 | 8 | 1 | validated | validated | absent / absent |
 | 90301 | 9 | 1 | validated | validated | absent / absent |
-| 90501 | 9 | 2 | validated | validated | absent / absent |
+| 90501 | 10 | 2 | validated | validated | absent / absent |
 | 90602 | 6 | 2 | validated | validated | absent / absent |
 | 90603 | 7 | 2 | validated | validated | absent / absent |
 | 90604 | 10 | 5 | validated | validated | absent / absent |
@@ -44,7 +44,7 @@ Původních 27 JSON záznamů mělo při zahájení `status=validated`. V rámci
 | 90641 | 2 | 0 | new | validated | absent / absent |
 | 90645 | 5 | 2 | validated | validated | absent / absent |
 
-**Souhrn:** 28 záznamů, 208 faktů, 7 jazykových větví, 166 faktů s mapovou lokalitou a 42 záměrně ponechaných `location=null`. Všech 28 záznamů je validated; 0 published; 0 placeholder.
+**Souhrn:** 28 záznamů, 209 faktů, 7 jazykových větví, 167 faktů s mapovou lokalitou a 42 záměrně ponechaných `location=null`. Všech 28 záznamů je validated; 0 published; 0 placeholder.
 
 ## Zásadní obsahová rešerše a doplnění
 
