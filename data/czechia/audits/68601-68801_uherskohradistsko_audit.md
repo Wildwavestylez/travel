@@ -214,3 +214,17 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Celkem bylo nově synchronizováno **48 překladových textů** v osmi výše uvedených faktech; české master texty a titulky zůstaly beze změny. **Read-back PASS:** všech 48 změn načteno zpět; nejkratší text má 530 znaků, nejdelší 733 znaků; potvrzeno 8 faktů × 6 jazyků.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 184** (1 130 + 54). Kumulativní počet cíleně opravených překladových textů nyní činí **161** (113 + 48).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68751 (Nivnice)
+
+- **68751:** porovnáno všech 60 cizojazyčných položek (10 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány Bartkův mlýn a nejistota přesného rodiště J. A. Komenského, příběh pomníku Komenského, kostel sv. Andělů strážných, expozice Nivnická izba, kaple Nejsvětější Trojice na Čupech, kaple Panny Marie Růžencové na Hůrce, Nivnická riviéra, dějiny obce, tradice babkovníků a válečné památníky.
+- **fact_001:** překlady zachovávají nejistotu přesného rodiště Komenského, soukromé vlastnictví mlýna, pamětní desku z roku 1942 i časovou osu pamětní síně (otevřena 1992, od 2002 v budově školy). Bez opravy.
+- **fact_002:** zachovány letopočty 1885, 1892 a 1956 i přesun sochy z Uherského Brodu do Nivnice. Bez opravy.
+- **fact_003:** ve všech šesti jazycích doplněna přesná noc vysazení (27.–28. dubna 1942), lokalita Křivoklátsko, datum odhalení desky na rodném domě (20. června 2022) a druhá pamětní deska na místní škole nesoucí Bublíkovo jméno.
+- **fact_004–008 a fact_010:** kontrolovány chronologie kostela, muzeální expozice, kaple, rozměry bazénů Nivnické riviéry, historická chronologie Nivnice a válečné památníky. Významné letopočty, počty, názvy a míra jistoty zůstávají zachovány; bez další nutné opravy.
+- **fact_009:** v šesti jazycích doplněno, že babkovníci při obchůzce tančili s děvčaty; zachovány jsou dřevěné šavle, odměna ve slanině nebo penězích, obnovení obchůzky souborem Nivnička v roce 1993 a zapojení dětí a spolků od konce 90. let.
+- V tomto průchodu bylo cíleně opraveno **12 překladových textů** (fact_003 a fact_009, vždy šest jazyků). **Read-back PASS:** všech 12 změn načteno zpět; nejkratší text má 586 znaků a nejdelší 705 znaků. Český master i české překladové pole zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 244** (1 184 + 60). Kumulativní počet cíleně opravených překladových textů nyní činí **173** (161 + 12).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
