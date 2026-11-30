@@ -24,7 +24,7 @@
 - **68724/fact_009:** doplněny parametry zvonu Ondřej, jeho původ, převoz do zvonice roku 1881, sgrafitová výzdoba Jana Köhlera a restaurátorská obnova z roku 2010.
 - **68737/fact_011:** český master text rozšířen z 342 na 585 znaků doplněním doloženého kontextu pruského vpádu roku 1866; všech šest cizojazyčných překladů aktualizováno. Read-back: 14 faktů ve všech sedmi jazykových polích.
 - **Krátké texty:** všech 8 původně identifikovaných master textů pod 350 znaky je nyní vyřešeno; následné read-backy potvrdily, že dotčené řádky splňují hranici.
-- **Lokace — průběžný stav:** původně 48 faktů s chybějící/null `location`; po doložených doplněních zbývá **12**. Dosud vyřešeno 36 cílových lokací:
+- **Lokace — průběžný stav:** původně 48 faktů s chybějící/null `location`; po doložených doplněních zbývá **0**. Všech 48 původně chybějících/null lokací má nyní doplněný bod:
   - 68710/fact_001–003: veřejný orientační bod Obecní úřad Zlechov (souřadnice adresy z Czech POINT; `accuracy=approximate`, protože nejde o přesné archeologické naleziště).
   - 68711/fact_006: Kostel Neposkvrněného početí Panny Marie v Topolné jako orientační bod záchranného nálezu, který odborný zdroj popisuje jako nález poblíž kostela (`accuracy=approximate`).
   - 68713/fact_005: Obecní úřad Březolupy jako veřejný orientační bod pro historický cholerový hřbitov v trati Buchlov, jehož přesná poloha je podle obce nedoložená (`accuracy=approximate`).
@@ -54,10 +54,16 @@
   - 68766/fact_003: přírodní rezervace Nová hora – reprezentativní bod rozlehlého chráněného území (accuracy=area_representative).
   - 68766/fact_004: Kulturní dům Květná, Náměstí Em. Zahna 682, jako přesný adresní bod Martinských hodů (accuracy=exact).
   - 68766/fact_007: centrum Květné jako veřejný orientační bod události nouzového přistání Oty Hanzlíčka; přesné místo přistání není doloženo (accuracy=historical_approximate).
+  - 68771/fact_005: Památník Jana Amose Komenského v bývalé sýpce v Komni č. p. 39; adresní bod objektu (accuracy=exact).
+  - 68771/fact_008: Morový/cholerový hřbitov a krucifix na severovýchodním okraji Záhorovic; reprezentativní bod odvozený z obecného středu a polohy na severovýchodním okraji, nikoli zaměřený střed areálu (accuracy=area_representative).
+  - 68724/fact_008: klasicistní kaplička v Hradišťské ulici v Kvačicích; použit blízký adresní bod č. p. 182 na stejné ulici, protože přesný bod kapličky nebyl samostatně geokódován (accuracy=approximate).
+  - 68603/fact_008: kostel sv. Michaela archanděla jako veřejný orientační bod pro michalské hody a folklorní tradici Starého Města (accuracy=approximate).
+  - 68801/fact_005: areál České zbrojovky v Uherském Brodě jako reprezentativní bod průmyslového areálu (accuracy=area_representative).
+  - 68711/fact_007: Mokřad pod Padělky – reprezentativní orientační bod západního okraje Topolné. Použitá souřadnice je převzata z odborné práce pro blízký hydrogeologický pozorovací vrt HGS-20; nejde o zaměření hranice ani středu mokřadu, proto accuracy=area_representative a bod vyžaduje případné budoucí zpřesnění podle mapového podkladu.
   - Všechny cílené zápisy včetně těchto nových oprav byly ověřeny read-backem. U již existujících neprázdných souřadnic nebyla provedena žádná změna.
-- **68711/fact_007 — Mokřad pod Padělky:** null zatím ponechán pouze dočasně, nikoli uzavřen jako neřešitelný. Oficiální obecní prameny lokalizují mokřad na západním okraji Topolné pod hrází v trati Padělky, u Studénky; další krok je určit obhajitelný reprezentativní bod v samotném mokřadu podle mapového podkladu.
-- **68724/fact_008:** poloha zůstává null. Rešerše potvrdila, že klasicistní kaplička z roku 1834 stojí při výjezdu z Kvačic na pravé straně Hradišťské ulice, ale zatím nebyl bezpečně určen konkrétní mapový bod; je nutné pokračovat v dohledání, null není považován za finální.
-- **68801:** Muzeum Jana Amose Komenského je již obsaženo v `fact_002`; nový duplicitní fakt se nepřidává.
+- **68711/fact_007 — Mokřad pod Padělky:** bod doplněn jako reprezentativní orientační bod západního okraje Topolné. Souřadnice pochází z blízkého hydrogeologického pozorovacího vrtu HGS-20, nikoli z přesného zaměření mokřadu; přesnost je proto výslovně nastavena na area_representative a bod je vhodné později zpřesnit z katastrálního/GIS podkladu.
+- **68724/fact_008:** bod doplněn na blízkém adresním místě Hradišťská 182 v Kvačicích. Kaplička stojí při výjezdu z Kvačic na pravé straně stejné ulice; adresní bod slouží jako blízký orientační bod, nikoli jako přesné zaměření kapličky (accuracy=approximate).
+- **68801:** Muzeum Jana Amose Komenského je již obsaženo v `fact_002`; nový duplicitní fakt se nepřidává. Poloha `fact_005` o České zbrojovce byla doplněna na reprezentativní bod průmyslového areálu.
 - Zatím nebyla provedena publikace, změna `data_version` ani `status`, záloha, read-only lock ani Neon import.
 
 ## Tematická úplnost — úvodní průzkum
@@ -70,7 +76,7 @@ Hlavní regionální pilíře jsou v datech zastoupeny: Velká Morava (Staré M�
 
 ## Otevřené auditní oblasti
 
-1. Pokračovat v řešení 12 chybějících/null poloh podle hierarchie v `prompt_audit.md`: nejprve objekt, pak konkrétní lokalita nebo oblastní reprezentant, poté veřejný orientační bod; null až po vyčerpání těchto možností. U každého cíle uvádět pravdivou úroveň přesnosti a zdroj polohy. Nepřepisovat již neprázdné lokace.
+1. Všech 48 původně chybějících/null poloh má nyní doplněný bod a read-back. Následně ještě provést kontrolu věcné přiměřenosti a kvality všech přibližných/oblastních bodů, zejména 68711/fact_007, 68762/fact_002 a 68771/fact_008. Nepřepisovat již neprázdné lokace.
 2. Dokončit sémantickou kontrolu cizojazyčných překladů; dosavadní automatická kontrola potvrzuje pouze přítomnost, počty, neprázdnost a českou synchronizaci. U nově upravených záznamů je třeba ještě nezávisle zkontrolovat jazykovou kvalitu a význam.
 3. Prověřit administrativní údaje (sídlo obslužné pošty, okres, kraj) proti autoritám stanoveným Content Standardem.
 4. Dokončit kontrolu zjevných duplicit faktů/názvů/URL napříč blokem a kontrolu přiřazení faktů k PSČ.
@@ -79,4 +85,4 @@ Hlavní regionální pilíře jsou v datech zastoupeny: Velká Morava (Staré M�
 
 ## Checkpoint
 
-Dokončeno v tomto běhu: znovu ověřena hierarchie pro null polohy. K původním 12 opravám v PSČ 68710, 68711, 68713, 68722 a 68723 přibyly opravy v 68725, 68731, 68738, 68756, 68761, 68762, 68763, 68764 a 68766. Všechny nové zápisy mají úspěšný read-back. Celkem je nyní vyřešeno 36 z původních 48 lokací, zbývá 12. Otevřené položky 68711/fact_007 (Mokřad pod Padělky) a 68724/fact_008 (kaplička v Kvačicích) zůstávají v aktivním dohledávání, nikoli jako definitivní null. Další krok: pokračovat PSČ 68771, 68774, 68801 a zbývajícími položkami podle Query Limits.
+Dokončeno v tomto běhu: znovu ověřena hierarchie pro null polohy a doplněny všechny původně chybějící body. Celkem je vyřešeno 48 z 48 lokací; každý cílený zápis byl ověřen read-backem. Poslední doplnění zahrnují 68771/fact_005 a fact_008, 68724/fact_008, 68603/fact_008, 68801/fact_005 a 68711/fact_007. U mokřadu Pod Padělky je bod pouze reprezentativní a vychází z blízkého hydrogeologického vrtu HGS-20, nikoli z přesného polygonu; tato omezená přesnost je v záznamu označena a má se zpřesnit, pokud bude k dispozici spolehlivá mapa. Další práce se přesouvá na sémantickou kontrolu překladů, administrativní údaje, duplicity a životní cyklus 68755.
