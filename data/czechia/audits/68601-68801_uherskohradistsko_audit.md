@@ -289,3 +289,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveno **12 překladových textů** (fact_002 a fact_003, vždy šest jazyků). **Read-back PASS:** všech 12 položek načteno zpět; nejkratší má 527 znaků, nejdelší 654 znaků. Český master i české překladové pole zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 490** (1 442 + 48). Kumulativní počet cíleně opravených překladových textů nyní činí **215** (203 + 12).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68713 (Březolupy)
+
+- **68713:** porovnáno všech 42 cizojazyčných položek (7 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány březolupský zámek a Podzámčí, kostel Nanebevzetí Panny Marie, barokní socha sv. Jana Nepomuckého, plochodrážní ovál, epidemie cholery roku 1866 a zaniklý hřbitov, rybník Hluboček a lom Chrástka a archeologické polohy v trati Lapač.
+- Překlady zachovávají chronologii zámku (tvrz doložená 1600, zpustošení vsi 1621, raně barokní přestavba od 1650, archeologický výzkum 2018 se 148 artefakty, Baťa od 1929 a konfiskace 1949), stejně jako fáze výstavby kostela (1774/1785/1788/1802), vznik samostatné farnosti 1857 a přístavbu věže 1873.
+- U sochy sv. Jana Nepomuckého je zachováno datum 1727, donátorka Marie Františka Forgáčová, opatrně formulované autorství Antona Rigy i přemístění roku 1867. Plochá dráha zachovává údaje 10 000 m³ zeminy, 10 000 pracovních hodin, první závod 16. července 1961 a návštěvnost 2 500 / 10 000 / 11 000 diváků.
+- Překlady cholery zachovávají všech 83 obětí, období 3. srpna až 25. září 1866, jedenáct úmrtí dne 14. srpna, údaj o 59 z 180 domů a nejistou polohu zaniklého hřbitova. U archeologického Lapače zůstává zachována nejistota slovanského datování do 9. století i pozdně laténský horizont přibližně 120–50 př. n. l.; přesné sondy nejsou nepodloženě geolokalizovány.
+- **Bez nutnosti opravy.** Všech 42 překladů zachovává podstatné informace, důležitá čísla, názvy i míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 532** (1 490 + 42). Kumulativní počet cíleně opravených překladových textů zůstává **215**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
