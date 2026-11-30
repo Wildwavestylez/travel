@@ -1,4 +1,460 @@
 {
   "postcode": "1200",
-  "status": "placeholder"
+  "city": "Wien",
+  "district": "Brigittenau",
+  "county": "Wien (Statutarstadt)",
+  "state": "Wien",
+  "representative_place": "Brigittenau – Hannovermarkt a nábřeží Handelskai",
+  "representative_point": {
+    "lat": 48.2348,
+    "lon": 16.371
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Brigittenau mezi Dunajem a Dunajským kanálem",
+      "text": "Vídeňská Brigittenau leží mezi Dunajem a Dunajským kanálem; městská statistika ji popisuje jako ostrovní část města. Vodní plochy proto tvoří významnou součást jejího území. Dnešní podoba krajiny je úzce spojená s regulací Dunaje, dokončenou v roce 1875, která odvodnila velkou část tehdejšího záplavového území.",
+      "category": "geography_and_context",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Die Brigittenau in Zahlen 2024",
+        "Stadt Wien – Masterplan: Das Umland"
+      ],
+      "map_category": "nature",
+      "location": {
+        "name": "Brigittenau – Gebiet zwischen Donau und Donaukanal",
+        "address": null,
+        "lat": 48.239,
+        "lon": 16.372,
+        "type": "landscape",
+        "accuracy": "area_representative",
+        "source": "Stadt Wien – Brigittenau in Zahlen; repräsentativer Punkt des Stadtteils."
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Brigittakapelle a lidová slavnost Brigitta-Kirtag",
+      "text": "Kaple svaté Brigity, podle níž získala Brigittenau své jméno, byla postavena roku 1651. Brzy se u ní začala konat každoroční pouťová slavnost Brigitta-Kirtag. V 19. století přitahovala desetitisíce návštěvníků a proměnila se ve velké lidové veselí; její tradici ukončil revoluční rok 1848.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Brigitta-Kirtag und Geschichte der Brigittakapelle",
+        "Stadt Wien – Die Brigittenau in Zahlen 2024"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Brigittakapelle",
+        "address": "Forsthausgasse, 1200 Wien",
+        "lat": 48.238,
+        "lon": 16.369,
+        "type": "chapel",
+        "accuracy": "approximate",
+        "source": "Stadt Wien – historische Meldung zum Brigitta-Kirtag; Standort angenähert."
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Od záplavové nivy k městské čtvrti",
+      "text": "Brigittenau byla původně rozsáhlým lužním a záplavovým územím. Výraznější zástavba se rozvíjela až od poloviny 19. století a zásadní proměnu umožnila regulace Dunaje dokončená roku 1875. Ta odvodnila velkou část území a vytvořila podmínky pro další městský rozvoj.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Die Brigittenau in Zahlen 2024",
+        "Stadt Wien – Masterplan: Das Umland"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Brigittenau – ehemaliges Überschwemmungsgebiet",
+        "address": null,
+        "lat": 48.235,
+        "lon": 16.374,
+        "type": "landscape",
+        "accuracy": "area_representative",
+        "source": "Stadt Wien – Bezirkschronik und Masterplan; repräsentativer Punkt."
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Hannovermarkt – trh s historií od roku 1850",
+      "text": "Hannovermarkt patří k nejstarším vídeňským trhům. Jeho předchůdce vznikl roku 1850 pod názvem Brigittamarkt; jméno Hannovermarkt se používá od roku 1930. V letech 1963 až 1965 byl trh přestavěn do jednotné podoby s řadami stánků připomínajícími orientální bazar. Vedle běžného tržního sortimentu je známý také zemědělským trhem.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "Stadt Wien – Hannovermarkt: Öffnungszeiten, Adresse, Angebot"
+      ],
+      "map_category": "local_culture",
+      "location": {
+        "name": "Hannovermarkt",
+        "address": "Hannovermarkt, 1200 Wien",
+        "lat": 48.2307,
+        "lon": 16.3675,
+        "type": "market",
+        "accuracy": "approximate",
+        "source": "Stadt Wien – Hannovermarkt; Mittelpunkt des Marktes angenähert."
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Brigittenau se stala samostatným okresem roku 1900",
+      "text": "Brigittenau byla při začlenění vídeňských předměstí roku 1850 připojena ke druhému městskému obvodu Leopoldstadt. Samostatným 20. vídeňským Gemeindebezirkem se stala 24. března 1900. Její znak připomíná dvě historická území: stříbrná kotva symbolizuje Brigittenau a svatý Jan Nepomucký někdejší Zwischenbrücken.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "Stadt Wien – 90 Jahre Brigittenau",
+        "Stadt Wien – Die Brigittenau in Zahlen 2024"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Amtshaus Brigittenau am Brigittaplatz",
+        "address": "Brigittaplatz 10, 1200 Wien",
+        "lat": 48.2371,
+        "lon": 16.3692,
+        "type": "town_hall",
+        "accuracy": "approximate",
+        "source": "Stadt Wien – 90 Jahre Brigittenau; Adresse des Bezirksamts."
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Millennium Tower a proměna nábřeží Handelskai",
+      "text": "Millennium Tower byl dokončen a otevřen roku 1999. Se svou výškou 202 metrů byl tehdy nejvyšším rakouským mrakodrapem; prvenství později převzal DC Tower v 22. obvodu. Věž je součástí komplexu Millennium City s obchody, zábavou, kancelářemi a bydlením u dopravního uzlu Handelskai.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Das kleine 1x23 der Wiener Bezirke: Brigittenau",
+        "Stadt Wien – Die Brigittenau in Zahlen 2024"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Millennium Tower",
+        "address": "Handelskai 94–96, 1200 Wien",
+        "lat": 48.2406,
+        "lon": 16.3768,
+        "type": "building",
+        "accuracy": "approximate",
+        "source": "Stadt Wien – Bezirksstatistik Brigittenau; Gebäudepunkt angenähert."
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post, Postfilialen mit Post-Webdruck (Stand 22.03.2022) und aktuelle Post-Angaben zur Wunsch-Abholstation; EDM-Portal, Österreichische Postleitzahlen; BEV Österreichisches Adressregister.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; RTR als unabhängiges Kontrollinventar.",
+    "postcode_source_dataset": "EDM-Portal – Österreichische Postleitzahlen; Österreichische Post – Postfilialen mit Post-Webdruck",
+    "postcode_source_release": "EDM aktuelle Gesamtliste, geprüft 30.11.2026; Postfilialen-Verzeichnis Stand 22.03.2022",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Österreichische Post führt die Filiale 1200 unter Dresdner Straße 116–118, 1200 Wien im offiziellen Verzeichnis „Postfilialen mit Post-Webdruck“ (Stand 22.03.2022). Die aktuelle Post-Seite für Wunsch-Abholstationen nennt dieselbe Adresse; der aktuelle Filialstatus ist damit nicht eigenständig belegt. Die physische Adresse liegt in der politischen Gemeinde Wien.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV Österreichisches Adressregister für amtliche Adressen und räumliche Gemeindezuordnung; Statistik Austria und Stadt Wien für administrative Einheiten."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (Stand 22.03.2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Wunsch-Poststation und Wunsch-Postfiliale",
+      "url": "https://www.post.at/g/c/paket-services-wunsch-poststation-postfiliale",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Gesamtliste Österreichische Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?entireLsq=true&seqCode=598c5vaxpkprtj",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister",
+      "url": "https://www.bev.gv.at/Services/Produkte/Adressregister/Oesterreichisches-Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Die Brigittenau in Zahlen 2024",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-20-2024.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Brigittenau in Zahlen / Bezirksstatistik",
+      "url": "https://www.wien.gv.at/statistik/bezirk-brigittenau",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Brigitta-Kirtag und Geschichte der Brigittakapelle",
+      "url": "https://presse.wien.gv.at/historische-rk/1980/-/asset_publisher/wlyuW1CMwd9x/content/juni-1980?inheritRedirect=true&redirect=%2Fhistorische-rk%2F1980",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Hannovermarkt: Öffnungszeiten, Adresse, Angebot",
+      "url": "https://www.wien.gv.at/freizeit/hannovermarkt-1200",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 90 Jahre Brigittenau",
+      "url": "https://presse.wien.gv.at/1990/04/25/90-jahre-brigittenau",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Das kleine 1x23 der Wiener Bezirke: Brigittenau",
+      "url": "https://presse.wien.gv.at/2015/02/06/das-kleine-1x23-der-wiener-bezirke-brigittenau",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Masterplan: Das Umland",
+      "url": "https://www.wien.gv.at/pdf/ma21/masterplan.pdf",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Brigittenau – Hannovermarkt a nábřeží Handelskai",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Brigittenau mezi Dunajem a Dunajským kanálem",
+          "text": "Vídeňská Brigittenau leží mezi Dunajem a Dunajským kanálem; městská statistika ji popisuje jako ostrovní část města. Vodní plochy proto tvoří významnou součást jejího území. Dnešní podoba krajiny je úzce spojená s regulací Dunaje, dokončenou v roce 1875, která odvodnila velkou část tehdejšího záplavového území."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brigittakapelle a lidová slavnost Brigitta-Kirtag",
+          "text": "Kaple svaté Brigity, podle níž získala Brigittenau své jméno, byla postavena roku 1651. Brzy se u ní začala konat každoroční pouťová slavnost Brigitta-Kirtag. V 19. století přitahovala desetitisíce návštěvníků a proměnila se ve velké lidové veselí; její tradici ukončil revoluční rok 1848."
+        },
+        {
+          "id": "fact_003",
+          "title": "Od záplavové nivy k městské čtvrti",
+          "text": "Brigittenau byla původně rozsáhlým lužním a záplavovým územím. Výraznější zástavba se rozvíjela až od poloviny 19. století a zásadní proměnu umožnila regulace Dunaje dokončená roku 1875. Ta odvodnila velkou část území a vytvořila podmínky pro další městský rozvoj."
+        },
+        {
+          "id": "fact_004",
+          "title": "Hannovermarkt – trh s historií od roku 1850",
+          "text": "Hannovermarkt patří k nejstarším vídeňským trhům. Jeho předchůdce vznikl roku 1850 pod názvem Brigittamarkt; jméno Hannovermarkt se používá od roku 1930. V letech 1963 až 1965 byl trh přestavěn do jednotné podoby s řadami stánků připomínajícími orientální bazar. Vedle běžného tržního sortimentu je známý také zemědělským trhem."
+        },
+        {
+          "id": "fact_005",
+          "title": "Brigittenau se stala samostatným okresem roku 1900",
+          "text": "Brigittenau byla při začlenění vídeňských předměstí roku 1850 připojena ke druhému městskému obvodu Leopoldstadt. Samostatným 20. vídeňským Gemeindebezirkem se stala 24. března 1900. Její znak připomíná dvě historická území: stříbrná kotva symbolizuje Brigittenau a svatý Jan Nepomucký někdejší Zwischenbrücken."
+        },
+        {
+          "id": "fact_006",
+          "title": "Millennium Tower a proměna nábřeží Handelskai",
+          "text": "Millennium Tower byl dokončen a otevřen roku 1999. Se svou výškou 202 metrů byl tehdy nejvyšším rakouským mrakodrapem; prvenství později převzal DC Tower v 22. obvodu. Věž je součástí komplexu Millennium City s obchody, zábavou, kancelářemi a bydlením u dopravního uzlu Handelskai."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Brigittenau – Hannovermarkt und Handelskai",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Brigittenau zwischen Donau und Donaukanal",
+          "text": "Die Wiener Brigittenau liegt zwischen der Donau und dem Donaukanal; die Stadtstatistik beschreibt sie als Inselgebiet. Gewässer sind daher ein prägendes Element des Bezirks. Die heutige Landschaft hängt eng mit der 1875 abgeschlossenen Donauregulierung zusammen, durch die ein großer Teil des ehemaligen Überschwemmungsgebiets trockengelegt wurde."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brigittakapelle und der Brigitta-Kirtag",
+          "text": "Die Brigittakapelle, nach der die Brigittenau benannt ist, wurde 1651 errichtet. Bald danach entwickelte sich hier jährlich der Brigitta-Kirtag. Im 19. Jahrhundert zog das Fest Zehntausende Besucher an und wurde zu einem großen Volksfest; das Revolutionsjahr 1848 setzte der Tradition ein Ende."
+        },
+        {
+          "id": "fact_003",
+          "title": "Vom Überschwemmungsgebiet zum Stadtviertel",
+          "text": "Die Brigittenau war ursprünglich ein ausgedehntes Auen- und Überschwemmungsgebiet. Eine dichtere Bebauung entwickelte sich erst ab der Mitte des 19. Jahrhunderts; entscheidend war die 1875 abgeschlossene Donauregulierung. Sie legte große Teile des Gebiets trocken und ermöglichte die weitere Stadtentwicklung."
+        },
+        {
+          "id": "fact_004",
+          "title": "Hannovermarkt – Markttradition seit 1850",
+          "text": "Der Hannovermarkt zählt zu den traditionsreichen Wiener Märkten. Sein Vorgänger entstand 1850 unter dem Namen Brigittamarkt; den Namen Hannovermarkt trägt er seit 1930. Zwischen 1963 und 1965 wurde er mit einheitlichen, basarähnlichen Ladenzeilen neu gestaltet. Neben dem regulären Marktangebot ist auch der Bauernmarkt ein Merkmal."
+        },
+        {
+          "id": "fact_005",
+          "title": "Brigittenau wurde 1900 ein eigener Wiener Gemeindebezirk",
+          "text": "Bei der Eingemeindung der Wiener Vororte im Jahr 1850 wurde die Brigittenau dem zweiten Bezirk Leopoldstadt zugeordnet. Am 24. März 1900 wurde sie zum selbstständigen 20. Wiener Gemeindebezirk. Das Bezirkswappen erinnert an die beiden historischen Gebiete: Der silberne Anker steht für die Brigittenau, der heilige Johannes Nepomuk für Zwischenbrücken."
+        },
+        {
+          "id": "fact_006",
+          "title": "Millennium Tower und der Wandel am Handelskai",
+          "text": "Der Millennium Tower wurde 1999 fertiggestellt und eröffnet. Mit 202 Metern war er damals Österreichs höchster Wolkenkratzer; später übernahm der DC Tower im 22. Bezirk diesen Rang. Der Turm ist Teil der Millennium City mit Geschäften, Unterhaltung, Büros und Wohnungen am Verkehrsknoten Handelskai."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Brigittenau – Hannover Market and Handelskai waterfront",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Brigittenau between the Danube and Danube Canal",
+          "text": "Vienna’s Brigittenau lies between the Danube and the Danube Canal; the city’s statistics describe it as an island district. Water therefore forms a significant part of its landscape. Its present form is closely linked to the Danube regulation completed in 1875, which drained much of the former floodplain."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brigitta Chapel and its traditional fair",
+          "text": "Brigitta Chapel, which gave Brigittenau its name, was built in 1651. An annual pilgrimage fair, the Brigitta-Kirtag, soon developed beside it. In the 19th century it attracted tens of thousands of visitors and grew into a major popular festival; the revolutions of 1848 brought the tradition to an end."
+        },
+        {
+          "id": "fact_003",
+          "title": "From floodplain to urban district",
+          "text": "Brigittenau was originally an extensive floodplain and wetland area. More substantial urban development began only in the mid-19th century, and the Danube regulation completed in 1875 was decisive. It drained much of the area and made further urban development possible."
+        },
+        {
+          "id": "fact_004",
+          "title": "Hannover Market – a market dating back to 1850",
+          "text": "Hannover Market is one of Vienna’s long-established markets. Its predecessor opened in 1850 as the Brigittamarkt; it received the name Hannovermarkt in 1930. Between 1963 and 1965 it was rebuilt with a unified layout of bazaar-like rows of stalls. Its offer also includes a notable farmers’ market."
+        },
+        {
+          "id": "fact_005",
+          "title": "Brigittenau became Vienna’s 20th district in 1900",
+          "text": "When Vienna’s suburbs were incorporated in 1850, Brigittenau became part of the second district, Leopoldstadt. On 24 March 1900 it became Vienna’s independent 20th municipal district. Its coat of arms recalls two historic areas: the silver anchor represents Brigittenau, while Saint John of Nepomuk represents Zwischenbrücken."
+        },
+        {
+          "id": "fact_006",
+          "title": "Millennium Tower and the transformation of Handelskai",
+          "text": "Millennium Tower was completed and opened in 1999. At 202 metres, it was then Austria’s tallest skyscraper, until the DC Tower in the 22nd district took the title. The tower forms part of Millennium City, a complex of shops, entertainment, offices and homes beside the Handelskai transport hub."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Brigittenau – mercado Hannover y paseo del Handelskai",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Brigittenau entre el Danubio y el canal del Danubio",
+          "text": "Brigittenau, en Viena, se encuentra entre el Danubio y el canal del Danubio; las estadísticas municipales la describen como una zona insular. El agua forma así una parte importante de su paisaje. Su configuración actual está estrechamente relacionada con la regulación del Danubio, concluida en 1875, que drenó gran parte de la antigua llanura inundable."
+        },
+        {
+          "id": "fact_002",
+          "title": "Capilla de Brigitta y su fiesta popular",
+          "text": "La capilla de Santa Brígida, que dio nombre a Brigittenau, se construyó en 1651. Pronto surgió junto a ella la feria anual Brigitta-Kirtag. En el siglo XIX atraía a decenas de miles de visitantes y se convirtió en una gran fiesta popular; las revoluciones de 1848 pusieron fin a la tradición."
+        },
+        {
+          "id": "fact_003",
+          "title": "De llanura inundable a barrio urbano",
+          "text": "Brigittenau fue originalmente una extensa zona de humedales y llanuras inundables. La urbanización más intensa comenzó a mediados del siglo XIX y la regulación del Danubio, terminada en 1875, fue decisiva. Drenó gran parte del territorio y permitió su desarrollo urbano."
+        },
+        {
+          "id": "fact_004",
+          "title": "Mercado Hannover: tradición desde 1850",
+          "text": "El mercado Hannover es uno de los mercados tradicionales de Viena. Su antecesor nació en 1850 con el nombre de Brigittamarkt; el nombre Hannovermarkt se utiliza desde 1930. Entre 1963 y 1965 fue reconstruido con filas uniformes de puestos de estilo bazar. También destaca por su mercado de productos agrícolas."
+        },
+        {
+          "id": "fact_005",
+          "title": "Brigittenau se convirtió en el distrito 20 de Viena en 1900",
+          "text": "Cuando los suburbios se incorporaron a Viena en 1850, Brigittenau pasó a formar parte del segundo distrito, Leopoldstadt. El 24 de marzo de 1900 se convirtió en el distrito municipal independiente número 20. Su escudo recuerda dos territorios históricos: el ancla plateada representa Brigittenau y san Juan Nepomuceno, Zwischenbrücken."
+        },
+        {
+          "id": "fact_006",
+          "title": "Millennium Tower y la transformación del Handelskai",
+          "text": "La Millennium Tower se terminó e inauguró en 1999. Con 202 metros, entonces era el rascacielos más alto de Austria, hasta que la DC Tower del distrito 22 la superó. La torre forma parte de Millennium City, un complejo de tiendas, ocio, oficinas y viviendas junto al nudo de transporte de Handelskai."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Brigittenau – marché Hannover et quais du Handelskai",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Brigittenau entre le Danube et le canal du Danube",
+          "text": "À Vienne, Brigittenau se situe entre le Danube et le canal du Danube ; les statistiques municipales la décrivent comme un territoire insulaire. L’eau occupe donc une place importante dans son paysage. Sa forme actuelle est liée à la régulation du Danube, achevée en 1875, qui a asséché une grande partie de l’ancienne plaine inondable."
+        },
+        {
+          "id": "fact_002",
+          "title": "Chapelle Sainte-Brigitte et sa fête populaire",
+          "text": "La chapelle Sainte-Brigitte, qui a donné son nom à Brigittenau, fut construite en 1651. La fête annuelle Brigitta-Kirtag se développa bientôt à ses abords. Au XIXe siècle, elle attirait des dizaines de milliers de visiteurs et devint une grande fête populaire ; les événements de 1848 mirent fin à cette tradition."
+        },
+        {
+          "id": "fact_003",
+          "title": "De plaine inondable à quartier urbain",
+          "text": "Brigittenau était à l’origine une vaste zone humide et une plaine inondable. L’urbanisation plus importante ne commença qu’au milieu du XIXe siècle ; la régulation du Danube, achevée en 1875, fut déterminante. Elle assécha une grande partie du territoire et permit son développement urbain."
+        },
+        {
+          "id": "fact_004",
+          "title": "Marché Hannover : une tradition depuis 1850",
+          "text": "Le marché Hannover compte parmi les marchés traditionnels de Vienne. Son prédécesseur fut créé en 1850 sous le nom de Brigittamarkt ; il porte le nom de Hannovermarkt depuis 1930. Entre 1963 et 1965, il fut reconstruit avec des rangées uniformes d’étals évoquant un bazar. Il accueille également un marché de producteurs."
+        },
+        {
+          "id": "fact_005",
+          "title": "Brigittenau devient le 20e arrondissement de Vienne en 1900",
+          "text": "Lors de l’intégration des faubourgs à Vienne en 1850, Brigittenau fut rattaché au deuxième arrondissement, Leopoldstadt. Le 24 mars 1900, il devint le 20e arrondissement municipal indépendant de Vienne. Son blason rappelle deux territoires historiques : l’ancre d’argent représente Brigittenau et saint Jean Népomucène, Zwischenbrücken."
+        },
+        {
+          "id": "fact_006",
+          "title": "Millennium Tower et transformation du Handelskai",
+          "text": "La Millennium Tower fut achevée et inaugurée en 1999. Avec ses 202 mètres, elle était alors le plus haut gratte-ciel d’Autriche, avant d’être dépassée par la DC Tower dans le 22e arrondissement. Elle fait partie de Millennium City, un ensemble de commerces, de loisirs, de bureaux et de logements près du pôle de transport Handelskai."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Brigittenau – mercato Hannover e lungofiume Handelskai",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Brigittenau tra il Danubio e il Canale del Danubio",
+          "text": "La Brigittenau viennese si trova tra il Danubio e il Canale del Danubio; le statistiche cittadine la descrivono come un territorio insulare. L’acqua è quindi un elemento importante del suo paesaggio. La forma attuale è legata alla regolazione del Danubio, completata nel 1875, che prosciugò gran parte dell’antica pianura alluvionale."
+        },
+        {
+          "id": "fact_002",
+          "title": "Cappella di Brigitta e la sua festa popolare",
+          "text": "La cappella di Santa Brigida, che ha dato il nome alla Brigittenau, fu costruita nel 1651. Nei suoi pressi nacque presto la festa annuale Brigitta-Kirtag. Nel XIX secolo attirava decine di migliaia di visitatori e divenne una grande festa popolare; gli eventi del 1848 ne posero fine."
+        },
+        {
+          "id": "fact_003",
+          "title": "Da pianura alluvionale a quartiere urbano",
+          "text": "In origine la Brigittenau era un’estesa zona umida e pianura alluvionale. Lo sviluppo edilizio più intenso iniziò a metà Ottocento e fu decisiva la regolazione del Danubio, completata nel 1875. L’intervento prosciugò gran parte dell’area e rese possibile l’ulteriore sviluppo urbano."
+        },
+        {
+          "id": "fact_004",
+          "title": "Mercato Hannover: una tradizione dal 1850",
+          "text": "Il mercato Hannover è uno dei mercati storici di Vienna. Il suo predecessore nacque nel 1850 con il nome di Brigittamarkt; il nome Hannovermarkt è in uso dal 1930. Tra il 1963 e il 1965 fu ricostruito con file uniformi di bancarelle in stile bazar. Ospita anche un mercato agricolo."
+        },
+        {
+          "id": "fact_005",
+          "title": "Nel 1900 Brigittenau divenne il 20º distretto di Vienna",
+          "text": "Con l’annessione dei sobborghi a Vienna nel 1850, la Brigittenau entrò a far parte del secondo distretto, Leopoldstadt. Il 24 marzo 1900 divenne il 20º distretto municipale autonomo di Vienna. Lo stemma ricorda due territori storici: l’ancora d’argento rappresenta la Brigittenau e san Giovanni Nepomuceno rappresenta Zwischenbrücken."
+        },
+        {
+          "id": "fact_006",
+          "title": "Millennium Tower e la trasformazione di Handelskai",
+          "text": "La Millennium Tower fu completata e inaugurata nel 1999. Con i suoi 202 metri era allora il grattacielo più alto dell’Austria, finché la DC Tower nel 22º distretto non la superò. La torre fa parte della Millennium City, complesso con negozi, intrattenimento, uffici e abitazioni vicino al nodo di trasporto di Handelskai."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Brigittenau – Hannovermarkt en de Handelskai-oever",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Brigittenau tussen de Donau en het Donaukanaal",
+          "text": "Het Weense Brigittenau ligt tussen de Donau en het Donaukanaal; de stadsstatistieken beschrijven het als een eilandgebied. Water vormt daardoor een belangrijk onderdeel van het landschap. De huidige vorm hangt nauw samen met de Donau-regulering, die in 1875 werd voltooid en een groot deel van het vroegere overstromingsgebied drooglegde."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brigittakapel en het traditionele volksfeest",
+          "text": "De Brigittakapel, waaraan Brigittenau zijn naam dankt, werd in 1651 gebouwd. Al snel ontstond ernaast de jaarlijkse kermis Brigitta-Kirtag. In de 19e eeuw trok het feest tienduizenden bezoekers en groeide het uit tot een groot volksfeest; de revoluties van 1848 maakten een einde aan de traditie."
+        },
+        {
+          "id": "fact_003",
+          "title": "Van uiterwaard tot stadswijk",
+          "text": "Brigittenau was oorspronkelijk een uitgestrekt moeras- en overstromingsgebied. Grootschaliger bebouwing kwam pas vanaf het midden van de 19e eeuw op gang; de Donau-regulering, voltooid in 1875, was doorslaggevend. Daardoor werd een groot deel van het gebied drooggelegd en kon de verdere stedelijke ontwikkeling beginnen."
+        },
+        {
+          "id": "fact_004",
+          "title": "Hannovermarkt – een markttraditie sinds 1850",
+          "text": "De Hannovermarkt is een van de traditionele markten van Wenen. De voorganger ontstond in 1850 onder de naam Brigittamarkt; sinds 1930 wordt de naam Hannovermarkt gebruikt. Tussen 1963 en 1965 werd de markt herbouwd met een uniforme opstelling van bazaarachtige winkelrijen. Ook de boerenmarkt is een kenmerk van de plek."
+        },
+        {
+          "id": "fact_005",
+          "title": "Brigittenau werd in 1900 het 20e Weense district",
+          "text": "Toen de Weense voorsteden in 1850 werden ingelijfd, werd Brigittenau onderdeel van het tweede district, Leopoldstadt. Op 24 maart 1900 werd het een zelfstandig 20e Weens gemeentelijk district. Het wapen herinnert aan twee historische gebieden: het zilveren anker staat voor Brigittenau en de heilige Johannes Nepomuk voor Zwischenbrücken."
+        },
+        {
+          "id": "fact_006",
+          "title": "Millennium Tower en de verandering van de Handelskai",
+          "text": "De Millennium Tower werd in 1999 voltooid en geopend. Met een hoogte van 202 meter was het destijds de hoogste wolkenkrabber van Oostenrijk, totdat de DC Tower in het 22e district die titel overnam. De toren maakt deel uit van Millennium City met winkels, entertainment, kantoren en woningen bij vervoersknooppunt Handelskai."
+        }
+      ]
+    }
+  },
+  "status": "validated"
 }
