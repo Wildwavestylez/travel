@@ -486,3 +486,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveno **42 překladových textů** (fact_002–008, vždy šest jazyků). **Read-back PASS:** všech 42 změn načteno zpět; nejkratší text má 452 znaků a nejdelší 730 znaků. Český master i české překladové pole zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 204** (2 126 + 78). Kumulativní počet cíleně opravených překladových textů nyní činí **344** (302 + 42).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68801 (Uherský Brod, Havřice, Maršov)
+
+- **68801:** porovnáno všech 42 cizojazyčných položek (7 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány vznik brodu a povýšení na královské město roku 1272, Komenského dětství a nejistota jeho rodiště, městské hradby a Nivnická brána, židovská obec a hřbitov v Neradicích, vznik České zbrojovky, vinohrady a cihelna v Havřicích a sesuv Maršova roku 1967.
+- Překlady zachovávají nejstarší písemnou zmínku 1140 a přesné datum povýšení 29. října 1272, Komenského narození 28. března 1592 a úmrtí obou rodičů v roce 1604, rozměry opevnění (1,7 m široké, 10 m vysoké, obvod 2 109 m) a zboření tří bran roku 1874.
+- U židovského hřbitova zůstávají zachovány příchod komunity nejpozději v 15. století, nový hřbitov z roku 1870, plocha přes 7 400 m², 1 085 náhrobků a obřadní síň z roku 1906 s připomínkou obětí holocaustu. U České zbrojovky je správně uvedena výstavba roku 1936 jako pobočky, zahájení výroby počátkem 1937, letecké kulomety i přesměrování výroby za okupace.
+- Havřice zachovávají nejstarší průmyslový podnik v okolí, vinařské sklepy a stavby ve svazích; u Maršova zůstává přesně uvedeno 33 domů a přibližně 117 obyvatel před sesuvem, zánik asi třetiny domů a vznik lokality Nový Maršov v Uherském Brodě.
+- **Bez nutnosti opravy.** Všech 42 překladů zachovává podstatné informace, důležitá data, počty, názvy i míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 246** (2 204 + 42). Kumulativní počet cíleně opravených překladových textů zůstává **344**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
