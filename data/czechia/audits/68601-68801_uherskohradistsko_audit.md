@@ -421,3 +421,14 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveno **24 překladových textů** (fact_001, fact_002, fact_003 a fact_009, vždy šest jazyků). **Read-back PASS:** všech 24 změn načteno zpět; nejkratší text má 528 znaků, nejdelší 687 znaků. Český master i české překladové pole zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 964** (1 910 + 54). Kumulativní počet cíleně opravených překladových textů nyní činí **266** (242 + 24).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68605 (Mařatice)
+
+- **68605:** porovnáno všech 36 cizojazyčných položek (6 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány historické vinohrady a měšťanské sklepy ve Vinohradské ulici, Park Rochus a lokalita Natura 2000, skanzen Rochus, kaple sv. Rocha a morová paměť, kostel Nanebevzetí Panny Marie s varhanami Antonína Salingera a památná mařatická oskeruše.
+- **fact_002:** nalezena zásadní taxonomická chyba v pěti jazycích: „bourovec trnkový“ byl zaměněn za motýla Thecla betulae (ostružáček trnkový / brown hairstreak). Správným druhem je bourovec trnkový **Eriogaster catax**, můra. Všech šest jazykových verzí nyní výslovně uvádí Eriogaster catax; použity odpovídající běžné názvy a vědecký název pro jednoznačnost. Zápis ve všech šesti jazycích byl ověřen read-backem.
+- Ostatní překlady zachovávají nejstarší doklady vinohradů (nejpozději 16. století), vznik sklepů od druhé poloviny 17. století, původní lis v domě U Lisu, rozlohu Parku Rochus téměř 60 ha, počty více než 100 druhů ptáků a 50 druhů motýlů, starou stodolu přenesenou z Břestku, dvě usedlosti a vinný sklep ve skanzenu, chronologii kaple sv. Rocha a sochy sv. Rozálie, stavbu kostela 1613–1614, 315 píšťal varhan a jejich obnovu 2022 i záchranu potomstva oskeruše vysazeného v listopadu 2019.
+- Cíleně opraveno **6 překladových textů** (fact_002, všech šest jazyků). **Read-back PASS:** všech šest položek obsahuje Eriogaster catax; český master i ostatní fakta zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 000** (1 964 + 36). Kumulativní počet cíleně opravených překladových textů nyní činí **272** (266 + 6).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
