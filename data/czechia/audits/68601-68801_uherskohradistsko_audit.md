@@ -241,3 +241,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveno **18 překladových textů** (fact_001, fact_003 a fact_004, vždy šest jazyků). **Read-back PASS:** všech 18 položek načteno zpět; nejkratší má 428 znaků, nejdelší 546 znaků. Český master i české překladové pole zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 292** (1 244 + 48). Kumulativní počet cíleně opravených překladových textů nyní činí **191** (173 + 18).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68742 (Osvětimany)
+
+- **68742:** porovnáno všech 48 cizojazyčných položek (8 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány hradisko sv. Klimenta, kostel sv. Havla, středověká tvrz a buchlovské panství, soubor drobných sakrálních památek, vodní nádrž Osvětimany, Ski Park Osvětimany, Havelské hody s právem a kroj a pomník obětem světových válek.
+- U hradiska sv. Klimenta překlady zachovávají zásadní míru nejistoty: místní tradice spojuje horu s Cyrilem a Metodějem a ostatky sv. Klimenta, avšak hrob Metoděje ani velkomoravský klášter nebyly archeologicky prokázány. Zachována je také chronologie augustiniánského proboštství (doklady od 1358, zničení husity 1421).
+- U kostela sv. Havla jsou zachovány stavební období, 38m věž, kazatelna ze 17. století, varhany Karla Neussera z roku 1889 a výmalba kopule Josefem Kubíčkem roku 1906.
+- Kontrola dalších faktů potvrdila správné zachování údajů o středověké tvrzi a připojení k buchlovskému panství, památkách a hraničních kamenech, rozloze nádrže 7,4 ha a absenci pravidelného hygienického monitoringu vody, parametrech Ski Parku (400m červená, 100m dětská trať, převýšení 98m), kroji a zaniklém zvyku „mlácení kačera“ i jménech obětí nacistické okupace Rudolfu Cvekovi a Antonínu Krmencovi.
+- **Bez nutnosti opravy.** Všech 48 překladů zachovává podstatné informace, letopočty, počty, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 340** (1 292 + 48). Kumulativní počet cíleně opravených překladových textů zůstává **191**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
