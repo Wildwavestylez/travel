@@ -1,4 +1,551 @@
 {
   "postcode": "91925",
-  "status": "placeholder"
+  "city": "Šúrovce",
+  "district": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "representative_place": "Kostel sv. Michala archanděla a historické jádro Šúrovců",
+  "representative_point": {
+    "lat": 48.332557,
+    "lon": 17.717349
+  },
+  "access_point": {
+    "lat": 48.332557,
+    "lon": 17.717349
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Šúr, čtyři historická sídla a dávné osídlení",
+      "text": "Dnešní Šúrovce vznikly postupným spojením čtyř původně samostatných sídel: Veľkých Šúrovců, Zemianských Šúrovců, Valtov Šúru a Varov Šúru. Veľké a Zemianske Šúrovce se spojily roku 1944, Valtov Šúr byl připojen roku 1955 a Varov Šúr roku 1973. Název Šúr souvisí podle odborné literatury s mokřadní, rašelinnou a občas zaplavovanou krajinou. Archeologie dokládá osídlení od neolitu a kontinuitu sídelního areálu přinejmenším od 9. do 13. století. Často uváděné písemné zmínky z let 1241 a 1256 jsou historicky sporné; studie Vladimíra Rábika upozorňuje na chybné datování i nejistou identifikaci těchto listin. Za bezpečnější doklady považuje zprávy z let 1291 a 1322.",
+      "category": "history",
+      "priority": "C",
+      "sources": [
+        "https://www.academia.edu/115396639/Studia_Historica_Tyrnaviensia_XIX",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_ef3e5313-be15-434e-bfbc-39293982c808",
+        "https://www.surovce.sk/obec/historia/"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Historické jádro Šúrovců – orientační bod u kostela sv. Michala",
+        "lat": 48.3325815,
+        "lon": 17.7171626,
+        "type": "historic_settlement",
+        "accuracy": "historical_approximate",
+        "source": "https://poi.oma.sk/n6349159770",
+        "address": null
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Kostel sv. Michala a starobylá šúrovská farnost",
+      "text": "Dominantou historického jádra je klasicistní kostel sv. Michala archanděla, postavený v letech 1793–1811 na místě staršího chrámu. Předchůdce dnešního kostela se v písemných pramenech připomíná roku 1322; existence farnosti se pravděpodobně dokládá už roku 1291. Historik Vladimír Rábik upozorňuje, že zasvěcení sv. Michalovi může navazovat na velkomoravskou vrstvu křesťanské tradice, jde však o odbornou interpretaci, nikoli přímo doložené datum založení kostela. Současná jednolodní stavba má oválné zakončení presbytáře a štíhlou věž s barokizující bání. Před kostelem stojí také sloup se sousoším Nejsvětější Trojice z roku 1781.",
+      "category": "heritage_and_monuments",
+      "priority": "C",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/surovce-kostol-sv-michala-archanjela",
+        "https://www.surovce.sk/obec/historia/",
+        "https://www.academia.edu/115396639/Studia_Historica_Tyrnaviensia_XIX"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kostel sv. Michala archanděla",
+        "lat": 48.332557,
+        "lon": 17.717349,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/surovce-kostol-sv-michala-archanjela",
+        "address": null
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Novogotická kaple Sedmibolestné Panny Marie",
+      "text": "V západní části Šúrovců stojí kaple Sedmibolestné Panny Marie, postavená roku 1869. Drobná novogotická stavba má polygonálně uzavřený presbytář, lomená okna a štíhlou zvoničku s výraznou zvonovitou střechou. Na začátku 21. století se její stav výrazně zhoršil: v roce 2011 měla narušenou statiku i střechu a hrozilo její zřícení. Obnova se uskutečnila za podpory Nadace Ing. Ľudovíta Ďuriša, která podle odborného přehledu investovala do rekonstrukce a úpravy okolí více než 100 000 eur. Kaple byla zachráněna a znovu slouží svému účelu. Je připomínkou samostatného historického jádra Zemianských Šúrovců.",
+      "category": "heritage_and_monuments",
+      "priority": "D",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/surovce-kaplnka-sedembolestnej-panny-marie",
+        "https://www.trnavskyhlas.sk/c/4206-historicka-kaplnka-sa-takmer-zrutila/",
+        "https://www.surovce.sk/obec/historia/"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kaple Sedmibolestné Panny Marie",
+        "lat": 48.332667,
+        "lon": 17.713306,
+        "type": "chapel",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/surovce-kaplnka-sedembolestnej-panny-marie",
+        "address": "Krakovská 49/68, 919 25 Šúrovce, Slovensko"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Kaple sv. Josefa ve Varovém Šúru a tragédie na Váhu",
+      "text": "Kaple sv. Josefa ve Varovém Šúru vznikla v letech 1884–1885 na místě starší zvonice. Její stavbu připomíná tragédie z roku 1879: při cestě lodí přes Váh na pouť ke sv. Urbanovi se převrátila loďka a utopilo se čtrnáct farníků. Na vybudování kaple přispěli krajané žijící v Americe a slavnostně požehnána byla 25. dubna 1885. V roce 1912 byla rozšířena a změněna na malý kostel. Novogotická stavba má polygonální závěr, vestavěnou věž a obloučkový vlys; ve výklencích průčelí jsou sochy sv. Floriána a sv. Vendelína z roku 1928. Kaple tak spojuje místní sakrální architekturu s pamětí tragické události na řece.",
+      "category": "local_story",
+      "priority": "C",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/varov-sur-surovce-kaplnka-sv-jozefa",
+        "https://www.surovce.sk/obec/historia/"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kaple sv. Josefa ve Varovém Šúru",
+        "lat": 48.339158,
+        "lon": 17.733223,
+        "type": "chapel",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/varov-sur-surovce-kaplnka-sv-jozefa",
+        "address": null
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Kaple Božského Srdce ve Valtovém Šúru",
+      "text": "Ve Valtovém Šúru stojí drobná novogotická kaple Božského Srdce Ježíšova, vybudovaná přibližně v letech 1900–1910. Podle místní historie její vznik umožnil dar rodáků, kteří odešli do Ameriky. Kaple byla původně zasazena do osy kaštanové aleje, která dnes již zanikla. Její průčelí završuje štít s malou věžičkou na konzolách, nároží zdůrazňují diagonální dvoustupňové pilíře a vstup má lomený oblouk. Stavba stojí uprostřed někdejší samostatné vsi Valtov Šúr, jejíž název a místní identita se v Šúrovcích používají dodnes. Připomíná, že dnešní obec není jen jedním historickým sídlem, ale souborem několika původních vesnic.",
+      "category": "architecture_and_urbanism",
+      "priority": "D",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/valtov-sur-surovce-kaplnka-bozskeho-srdca-jezisovho",
+        "https://www.surovce.sk/obec/historia/",
+        "https://www.academia.edu/115396639/Studia_Historica_Tyrnaviensia_XIX"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kaple Božského Srdce Ježíšova ve Valtovém Šúru",
+        "lat": 48.325598,
+        "lon": 17.725268,
+        "type": "chapel",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/valtov-sur-surovce-kaplnka-bozskeho-srdca-jezisovho",
+        "address": null
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Výšivky, košíkářství a řemeslná tradice jednotlivých částí",
+      "text": "Historické části Šúrovců měly vedle zemědělství také vlastní drobné řemeslné tradice. Obecní historický přehled uvádí, že ve Šúrovcích a Valtovém Šúru bylo rozšířené vyšívání, zatímco ve Varovém Šúru se lidé věnovali košíkářství. Nejde tedy o jednu obecnou „lidovou tradici“ připsanou celé oblasti bez rozlišení: jednotlivé sídelní celky si uchovávaly vlastní pracovní a kulturní zvyklosti. Jejich někdejší samostatnost připomínají i historické obecní pečeti, které patří k pramenům pro poznání místní správy a identity. Tyto údaje zachycují každodenní kulturu venkovského Pováží, nikoli pouze slavnostní folklór.",
+      "category": "culture_and_industry",
+      "priority": "D",
+      "sources": [
+        "https://www.surovce.sk/obec/historia/",
+        "https://www.surovce.sk/e_download.php?file=data%2Feditor%2F26sk_1.pdf&original=Program+hospod%C3%A1rskeho+rozvoja+a+soci%C3%A1lneho+rozvoja+na+roky+2024+-+2028+-+Obec+Šúrovce.pdf",
+        "https://www.academia.edu/115396639/Studia_Historica_Tyrnaviensia_XIX"
+      ],
+      "map_category": "local_culture",
+      "location": {
+        "name": "Šúrovce – orientační bod historického sídelního jádra",
+        "lat": 48.3325815,
+        "lon": 17.7171626,
+        "type": "historic_settlement",
+        "accuracy": "area_representative",
+        "source": "https://surovce.oma.sk/",
+        "address": null
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Střet uherských vojsk s husity u Valtovského Šúru",
+      "text": "Místní historické přehledy připomínají střet uherského vojska krále Zikmunda s husity v okolí dnešního katastru Valtovského Šúru roku 1430. Událost je spojována s vojenskými střety v západním Slovensku v době husitských výprav. Přesná poloha bojiště není v použitých pramenech spolehlivě určena a sekundární chronologie se rozchází i v uváděném dni bitvy. Proto je bezpečné uvádět pouze rok a širší okolí Valtovského Šúru, nikoli konkrétní bojiště ani přesné datum. Příběh přesto připomíná strategickou polohu nížinné krajiny na cestách mezi Povážím a Trnavskem v pozdním středověku.",
+      "category": "history",
+      "priority": "D",
+      "sources": [
+        "https://www.surovce.sk/obec/historia/",
+        "https://encyklopediapoznania.sk/clanok/10132/historia-obce-surovce-v-rokoch"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Valtov Šúr – orientační bod místní části, nikoli ověřené místo bojiště",
+        "lat": 48.3241557,
+        "lon": 17.7254918,
+        "type": "historic_settlement",
+        "accuracy": "historical_approximate",
+        "source": "https://poi.oma.sk/n6349130494",
+        "address": null
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "https://www.posta.sk/psc",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Oficiálne vyhľadávanie PSČ Slovenskej pošty (dynamický výsledok konkrétneho dotazu sa nepodarilo získať v textovom výstupe). Geografické priradenie 919 25 k Šúrovciam podporuje oficiálna obecná adresa 919 25 a mapové údaje OMA/OpenStreetMap, ktoré uvádzajú PSČ 919 25 ako celé pre Šúrovce.",
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": null,
+    "postcode_override_reason": null,
+    "geographic_authority": "Ústredný portál verejnej správy a oficiálna obecná stránka pre obec, okres a kraj; odborná historická štúdia a mapové údaje OpenStreetMap/OMA pre sídelné a geografické body."
+  },
+  "sources": [
+    {
+      "title": "Slovenská pošta – vyhľadávanie PSČ",
+      "url": "https://www.posta.sk/psc",
+      "type": "official"
+    },
+    {
+      "title": "919 25 – geografické údaje PSČ (OMA/OpenStreetMap)",
+      "url": "https://91925.oma.sk/",
+      "type": "other"
+    },
+    {
+      "title": "Šúrovce – mapové a sídelné údaje (OMA/OpenStreetMap)",
+      "url": "https://surovce.oma.sk/",
+      "type": "other"
+    },
+    {
+      "title": "Kostol sv. Michala – mapový bod (OMA/OpenStreetMap)",
+      "url": "https://poi.oma.sk/n6349159770",
+      "type": "other"
+    },
+    {
+      "title": "Valtov Šúr – mapový bod (OMA/OpenStreetMap)",
+      "url": "https://poi.oma.sk/n6349130494",
+      "type": "other"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – informácie o Šúrovciach",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_ef3e5313-be15-434e-bfbc-39293982c808",
+      "type": "official"
+    },
+    {
+      "title": "Obec Šúrovce – História",
+      "url": "https://www.surovce.sk/obec/historia/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Šúrovce – Základné údaje a geografická poloha",
+      "url": "https://www.surovce.sk/obec/zakladne-udaje/",
+      "type": "official"
+    },
+    {
+      "title": "Vladimír Rábik – Šúrovce v najstarších písomných dokladoch, Studia Historica Tyrnaviensia XIX (2017)",
+      "url": "https://www.academia.edu/115396639/Studia_Historica_Tyrnaviensia_XIX",
+      "type": "university"
+    },
+    {
+      "title": "Obec Šúrovce – Program hospodárskeho a sociálneho rozvoja 2024–2028",
+      "url": "https://www.surovce.sk/e_download.php?file=data%2Feditor%2F26sk_1.pdf&original=Program+hospod%C3%A1rskeho+rozvoja+a+soci%C3%A1lneho+rozvoja+na+roky+2024+-+2028+-+Obec+Šúrovce.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Kostol sv. Michala archanjela",
+      "url": "https://www.pamiatkynaslovensku.sk/surovce-kostol-sv-michala-archanjela",
+      "type": "specialist"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Kaplnka Sedembolestnej Panny Márie",
+      "url": "https://www.pamiatkynaslovensku.sk/surovce-kaplnka-sedembolestnej-panny-marie",
+      "type": "specialist"
+    },
+    {
+      "title": "Trnavský hlas – Historická kaplnka sa takmer zrútila",
+      "url": "https://www.trnavskyhlas.sk/c/4206-historicka-kaplnka-sa-takmer-zrutila/",
+      "type": "regional"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Kaplnka sv. Jozefa vo Varovom Šúri",
+      "url": "https://www.pamiatkynaslovensku.sk/varov-sur-surovce-kaplnka-sv-jozefa",
+      "type": "specialist"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Kaplnka Božského Srdca vo Valtovom Šúri",
+      "url": "https://www.pamiatkynaslovensku.sk/valtov-sur-surovce-kaplnka-bozskeho-srdca-jezisovho",
+      "type": "specialist"
+    },
+    {
+      "title": "Encyklopédia poznania – História obce Šúrovce",
+      "url": "https://encyklopediapoznania.sk/clanok/10132/historia-obce-surovce-v-rokoch",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "de": {
+      "representative_place": "St.-Michael-Erzengel-Kirche und historischer Ortskern von Šúrovce",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Šúr, vier historische Siedlungen und eine lange Besiedlungsgeschichte",
+          "text": "Das heutige Šúrovce entstand durch den schrittweisen Zusammenschluss von vier ursprünglich selbstständigen Siedlungen: Veľké Šúrovce, Zemianske Šúrovce, Valtov Šúr und Varov Šúr. Veľké und Zemianske Šúrovce wurden 1944 vereinigt, Valtov Šúr kam 1955 hinzu und Varov Šúr 1973. Der Name Šúr hängt laut Fachliteratur mit sumpfigen, torfigen und zeitweise überschwemmten Landschaften zusammen. Archäologische Funde belegen eine Besiedlung seit dem Neolithikum und eine Siedlungskontinuität mindestens vom 9. bis zum 13. Jahrhundert. Die häufig genannten schriftlichen Erwähnungen von 1241 und 1256 sind historisch umstritten: Der Historiker Vladimír Rábik weist auf eine fehlerhafte Datierung und eine unsichere Identifizierung der Urkunden hin. Sicherer sind Belege aus den Jahren 1291 und 1322."
+        },
+        {
+          "id": "fact_002",
+          "title": "St.-Michael-Kirche und die alte Pfarrei von Šúrovce",
+          "text": "Das historische Zentrum wird von der klassizistischen Kirche des Erzengels Michael geprägt, die 1793–1811 an der Stelle eines älteren Sakralbaus errichtet wurde. Ihr Vorgänger wird 1322 schriftlich erwähnt; eine Pfarrei bestand wahrscheinlich bereits 1291. Der Historiker Vladimír Rábik weist darauf hin, dass das Michaelspatrozinium möglicherweise an eine großmährische christliche Tradition anknüpft. Dies ist jedoch eine wissenschaftliche Deutung und kein direkt belegtes Gründungsdatum der Kirche. Der heutige einschiffige Bau besitzt einen oval geschlossenen Chor und einen schlanken Turm mit barockisierender Haube. Vor der Kirche steht außerdem eine Säule mit einer Dreifaltigkeitsgruppe aus dem Jahr 1781."
+        },
+        {
+          "id": "fact_003",
+          "title": "Neugotische Kapelle der Sieben Schmerzen Mariens",
+          "text": "Im westlichen Teil von Šúrovce steht die 1869 errichtete Kapelle der Sieben Schmerzen Mariens. Der kleine neugotische Bau besitzt einen polygonalen Chorabschluss, Spitzbogenfenster und einen schlanken Glockenturm mit markantem glockenförmigem Dach. Zu Beginn des 21. Jahrhunderts verschlechterte sich ihr Zustand erheblich: 2011 waren die Statik und das Dach beschädigt, und es drohte der Einsturz. Die Restaurierung erfolgte mit Unterstützung der Stiftung Ing. Ľudovít Ďuriš, die laut Fachbericht mehr als 100.000 Euro in die Sanierung und die Gestaltung der Umgebung investierte. Die Kapelle wurde gerettet und dient wieder ihrem Zweck. Sie erinnert an den eigenständigen historischen Ortsteil Zemianske Šúrovce."
+        },
+        {
+          "id": "fact_004",
+          "title": "Josefskapelle in Varov Šúr und die Tragödie an der Waag",
+          "text": "Die Josefskapelle in Varov Šúr entstand 1884–1885 an der Stelle eines älteren Glockenturms. Anlass für ihren Bau war eine Tragödie von 1879: Bei einer Bootsfahrt über die Waag zu einer Wallfahrt zum heiligen Urban kenterte das Boot, und vierzehn Pfarrangehörige ertranken. Auswanderer aus Amerika beteiligten sich an den Baukosten; die Kapelle wurde am 25. April 1885 feierlich geweiht. 1912 wurde sie erweitert und zu einer kleinen Kirche umgebaut. Der neugotische Bau hat einen polygonalen Chor, einen integrierten Turm und einen Bogenfries. In den Fassadennischen stehen Statuen des heiligen Florian und des heiligen Wendelin aus dem Jahr 1928. Die Kapelle verbindet lokale Sakralarchitektur mit dem Gedenken an das Unglück auf dem Fluss."
+        },
+        {
+          "id": "fact_005",
+          "title": "Kapelle des Heiligsten Herzens Jesu in Valtov Šúr",
+          "text": "In Valtov Šúr steht eine kleine neugotische Kapelle des Heiligsten Herzens Jesu, die etwa zwischen 1900 und 1910 errichtet wurde. Der örtlichen Geschichte zufolge wurde ihr Bau durch eine Spende ausgewanderter Einwohner in Amerika ermöglicht. Ursprünglich stand die Kapelle in der Achse einer Kastanienallee, die heute nicht mehr besteht. Die Fassade wird von einem Giebel mit kleinem Türmchen auf Konsolen abgeschlossen; die Ecken sind durch diagonale zweistufige Strebepfeiler betont, und der Eingang besitzt einen Spitzbogen. Das Gebäude steht im Zentrum des ehemals selbstständigen Dorfes Valtov Šúr, dessen Name und lokale Identität in Šúrovce bis heute weiterleben. Es erinnert daran, dass die heutige Gemeinde aus mehreren historischen Siedlungen besteht."
+        },
+        {
+          "id": "fact_006",
+          "title": "Stickerei, Korbflechterei und das Handwerk der Ortsteile",
+          "text": "Neben der Landwirtschaft hatten die historischen Ortsteile von Šúrovce auch eigene handwerkliche Traditionen. Laut der Gemeindegeschichte war Stickerei in Šúrovce und Valtov Šúr verbreitet, während man sich in Varov Šúr der Korbflechterei widmete. Es handelt sich also nicht um eine undifferenzierte Volkskultur, die der ganzen Gegend ohne Unterscheidung zugeschrieben wird: Die einzelnen Siedlungen bewahrten eigene Arbeits- und Kulturgewohnheiten. An ihre frühere Selbstständigkeit erinnern auch die historischen Gemeindesiegel, die wichtige Quellen für die lokale Verwaltung und Identität sind. Diese Hinweise dokumentieren den Alltag der ländlichen Waag-Region und nicht nur festliche Folklore."
+        },
+        {
+          "id": "fact_007",
+          "title": "Zusammenstoß ungarischer Truppen mit den Hussiten bei Valtov Šúr",
+          "text": "Örtliche historische Darstellungen erinnern an einen Zusammenstoß zwischen den ungarischen Truppen König Sigismunds und den Hussiten im Jahr 1430 in der Umgebung des heutigen Katasters von Valtov Šúr. Das Ereignis wird mit den militärischen Auseinandersetzungen in der Westslowakei während der Hussitenzüge verbunden. Der genaue Ort des Schlachtfeldes lässt sich anhand der herangezogenen Quellen nicht zuverlässig bestimmen; auch die sekundären Chronologien nennen unterschiedliche Tage. Deshalb lässt sich sicher nur das Jahr und die weitere Umgebung von Valtov Šúr angeben, nicht ein konkretes Schlachtfeld oder ein exaktes Datum. Die Überlieferung erinnert dennoch an die strategische Lage der Niederungslandschaft an den Wegen zwischen dem Waagtal und der Region Trnava im Spätmittelalter."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Church of St Michael the Archangel and the historic centre of Šúrovce",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Šúr, four historic settlements and a long history of habitation",
+          "text": "Modern Šúrovce developed through the gradual merger of four formerly independent settlements: Veľké Šúrovce, Zemianske Šúrovce, Valtov Šúr and Varov Šúr. Veľké and Zemianske Šúrovce joined in 1944, Valtov Šúr was added in 1955 and Varov Šúr in 1973. Specialist literature links the name Šúr with marshy, peaty and periodically flooded terrain. Archaeological finds show settlement from the Neolithic and continuity of habitation from at least the 9th to the 13th century. The frequently cited written references of 1241 and 1256 are historically disputed: historian Vladimír Rábik points to incorrect dating and uncertainty over whether the documents refer to this place. References from 1291 and 1322 are considered more secure."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Church of St Michael and the ancient parish of Šúrovce",
+          "text": "The historic centre is dominated by the Classicist Church of St Michael the Archangel, built between 1793 and 1811 on the site of an older church. Its predecessor is mentioned in written sources in 1322, while a parish probably existed as early as 1291. Historian Vladimír Rábik notes that the dedication to St Michael may continue a Great Moravian layer of Christian tradition; this is a scholarly interpretation, not a directly documented foundation date. The present single-nave building has an oval-ended sanctuary and a slender tower with a Baroque-style cupola. A column bearing a sculpture of the Holy Trinity, dated 1781, stands in front of the church."
+        },
+        {
+          "id": "fact_003",
+          "title": "The Neo-Gothic Chapel of Our Lady of Sorrows",
+          "text": "The Chapel of Our Lady of Sorrows stands in the western part of Šúrovce and was built in 1869. This small Neo-Gothic building has a polygonal sanctuary, pointed windows and a slender bell turret with a distinctive bell-shaped roof. Its condition deteriorated seriously in the early 21st century: by 2011 its structure and roof were damaged and collapse was a real risk. Restoration was supported by the Ing. Ľudovít Ďuriš Foundation, which, according to a specialist account, invested more than €100,000 in the repair and improvement of the surroundings. The chapel was saved and returned to use. It recalls the separate historic settlement of Zemianske Šúrovce."
+        },
+        {
+          "id": "fact_004",
+          "title": "St Joseph's Chapel in Varov Šúr and the tragedy on the Váh",
+          "text": "St Joseph's Chapel in Varov Šúr was built in 1884–1885 on the site of an older belfry. Its construction commemorates a tragedy in 1879: a boat carrying parishioners across the Váh River to a pilgrimage for St Urban capsized, and fourteen people drowned. Emigrants living in America contributed to the building costs, and the chapel was solemnly blessed on 25 April 1885. In 1912 it was enlarged and converted into a small church. The Neo-Gothic building has a polygonal apse, an integrated tower and an arcaded frieze. Niches on its façade contain statues of St Florian and St Wendelin from 1928. The chapel links local religious architecture with the memory of a river tragedy."
+        },
+        {
+          "id": "fact_005",
+          "title": "The Chapel of the Sacred Heart of Jesus in Valtov Šúr",
+          "text": "Valtov Šúr is home to a small Neo-Gothic Chapel of the Sacred Heart of Jesus, built around 1900–1910. According to local history, its construction was made possible by a donation from emigrants who had settled in America. The chapel originally stood in line with a chestnut avenue, which has since disappeared. Its façade is crowned by a gable with a small turret supported on corbels; diagonal two-stage buttresses mark the corners, and the entrance has a pointed arch. The building stands in the centre of the formerly independent village of Valtov Šúr, whose name and local identity remain in use in Šúrovce. It recalls that the present municipality grew from several historic settlements."
+        },
+        {
+          "id": "fact_006",
+          "title": "Embroidery, basket weaving and the crafts of the former villages",
+          "text": "Alongside farming, the historic settlements of Šúrovce had their own craft traditions. The municipal history records embroidery as common in Šúrovce and Valtov Šúr, while basket weaving was practised in Varov Šúr. These were not simply one undifferentiated folk tradition attributed to the whole area: the individual settlements retained their own working and cultural customs. Their former independence is also reflected in historic municipal seals, which are valuable sources for understanding local administration and identity. These details document everyday rural culture in the Váh region, rather than only ceremonial folklore."
+        },
+        {
+          "id": "fact_007",
+          "title": "A clash between Hungarian forces and the Hussites near Valtov Šúr",
+          "text": "Local historical accounts recall a clash between the Hungarian forces of King Sigismund and the Hussites in 1430 near the present-day cadastral area of Valtov Šúr. The event is associated with military conflicts in western Slovakia during the Hussite campaigns. The precise battlefield cannot be reliably identified from the sources consulted, and secondary chronologies also disagree on the day. It is therefore safest to state only the year and the wider area around Valtov Šúr, rather than to identify an exact battlefield or date. The story nevertheless recalls the strategic position of this lowland landscape on routes between the Váh region and Trnava in the late Middle Ages."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Iglesia de San Miguel Arcángel y centro histórico de Šúrovce",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Šúr, cuatro asentamientos históricos y un poblamiento muy antiguo",
+          "text": "La Šúrovce actual se formó mediante la unión gradual de cuatro núcleos que antes eran independientes: Veľké Šúrovce, Zemianske Šúrovce, Valtov Šúr y Varov Šúr. Veľké y Zemianske Šúrovce se unieron en 1944, Valtov Šúr se incorporó en 1955 y Varov Šúr en 1973. La literatura especializada relaciona el nombre Šúr con terrenos pantanosos, turbosos e inundables. La arqueología demuestra ocupación desde el Neolítico y continuidad del poblamiento al menos entre los siglos IX y XIII. Las referencias escritas citadas a menudo para 1241 y 1256 son objeto de debate: el historiador Vladimír Rábik señala errores de datación y dudas sobre la identificación de esos documentos. Las referencias de 1291 y 1322 se consideran más seguras."
+        },
+        {
+          "id": "fact_002",
+          "title": "La iglesia de San Miguel y la antigua parroquia de Šúrovce",
+          "text": "El centro histórico está dominado por la iglesia clasicista de San Miguel Arcángel, construida entre 1793 y 1811 en el lugar de un templo anterior. Su predecesor aparece en documentos de 1322 y probablemente ya existía una parroquia en 1291. El historiador Vladimír Rábik señala que la advocación a san Miguel podría prolongar una tradición cristiana de época de la Gran Moravia; se trata de una interpretación académica, no de una fecha de fundación demostrada. El edificio actual tiene una sola nave, un presbiterio de cierre ovalado y una esbelta torre con remate de aire barroco. Delante de la iglesia se alza una columna con un grupo escultórico de la Santísima Trinidad fechado en 1781."
+        },
+        {
+          "id": "fact_003",
+          "title": "La capilla neogótica de Nuestra Señora de los Dolores",
+          "text": "En la parte occidental de Šúrovce se encuentra la capilla de Nuestra Señora de los Dolores, construida en 1869. Este pequeño edificio neogótico tiene un presbiterio poligonal, ventanas apuntadas y una esbelta torre-campanario con un tejado de forma acampanada. A comienzos del siglo XXI su estado empeoró gravemente: en 2011 presentaba problemas estructurales y daños en el tejado, y corría peligro de derrumbarse. La restauración contó con el apoyo de la Fundación Ing. Ľudovít Ďuriš, que, según una fuente especializada, invirtió más de 100.000 euros en la reconstrucción y el acondicionamiento del entorno. La capilla fue salvada y volvió a utilizarse. Recuerda el antiguo núcleo independiente de Zemianske Šúrovce."
+        },
+        {
+          "id": "fact_004",
+          "title": "La capilla de San José en Varov Šúr y la tragedia del Váh",
+          "text": "La capilla de San José de Varov Šúr se construyó entre 1884 y 1885 en el lugar de un antiguo campanario. Su construcción recuerda una tragedia de 1879: una barca que transportaba feligreses a través del río Váh para peregrinar a san Urbano volcó y murieron ahogadas catorce personas. Los emigrantes residentes en América contribuyeron a financiar la obra y la capilla fue bendecida solemnemente el 25 de abril de 1885. En 1912 se amplió y se transformó en una pequeña iglesia. El edificio neogótico tiene un ábside poligonal, una torre integrada y un friso de arquillos. En las hornacinas de la fachada hay estatuas de san Florián y san Vendelín de 1928. La capilla une la arquitectura religiosa local con la memoria de la tragedia fluvial."
+        },
+        {
+          "id": "fact_005",
+          "title": "La capilla del Sagrado Corazón de Jesús en Valtov Šúr",
+          "text": "En Valtov Šúr se encuentra una pequeña capilla neogótica del Sagrado Corazón de Jesús, construida aproximadamente entre 1900 y 1910. Según la historia local, su construcción fue posible gracias a una donación de emigrantes establecidos en América. Originalmente estaba alineada con una avenida de castaños que ya ha desaparecido. La fachada termina en un frontón con una pequeña torrecilla sobre ménsulas; las esquinas están reforzadas por contrafuertes diagonales de dos niveles y la entrada tiene un arco apuntado. El edificio se alza en el centro del antiguo pueblo independiente de Valtov Šúr, cuyo nombre y cuya identidad local siguen presentes en Šúrovce. Recuerda que el municipio actual nació de varios asentamientos históricos."
+        },
+        {
+          "id": "fact_006",
+          "title": "Bordados, cestería y oficios de los antiguos pueblos",
+          "text": "Además de la agricultura, los antiguos núcleos de Šúrovce tenían sus propias tradiciones artesanales. La historia municipal señala que el bordado estaba extendido en Šúrovce y Valtov Šúr, mientras que en Varov Šúr se practicaba la cestería. No se trata de una única tradición popular indiferenciada atribuida a toda la zona: cada asentamiento conservaba sus propias costumbres laborales y culturales. La antigua autonomía también queda reflejada en los sellos históricos de los municipios, que constituyen fuentes valiosas para conocer la administración y la identidad locales. Estos datos documentan la cultura cotidiana del campo en la región del Váh, no solo el folclore festivo."
+        },
+        {
+          "id": "fact_007",
+          "title": "Enfrentamiento entre tropas húngaras y husitas cerca de Valtov Šúr",
+          "text": "Las fuentes históricas locales recuerdan un enfrentamiento entre las tropas húngaras del rey Segismundo y los husitas en 1430, en las proximidades del actual término catastral de Valtov Šúr. El episodio se relaciona con los conflictos militares de la Eslovaquia occidental durante las campañas husitas. Las fuentes consultadas no permiten localizar con seguridad el campo de batalla y las cronologías secundarias tampoco coinciden en el día. Por ello, lo prudente es indicar solo el año y el entorno general de Valtov Šúr, sin atribuir una ubicación ni una fecha exactas. La historia recuerda, aun así, la posición estratégica de esta llanura en las rutas entre el valle del Váh y la región de Trnava a finales de la Edad Media."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Église Saint-Michel-Archange et centre historique de Šúrovce",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Šúr, quatre anciens villages et une occupation très ancienne",
+          "text": "La commune actuelle de Šúrovce s’est formée par la réunion progressive de quatre localités autrefois indépendantes : Veľké Šúrovce, Zemianske Šúrovce, Valtov Šúr et Varov Šúr. Veľké et Zemianske Šúrovce ont fusionné en 1944, Valtov Šúr a été rattaché en 1955 et Varov Šúr en 1973. La littérature spécialisée relie le nom Šúr aux terrains marécageux, tourbeux et parfois inondés. L’archéologie atteste une occupation dès le Néolithique et une continuité de peuplement au moins du IXe au XIIIe siècle. Les mentions écrites souvent citées pour 1241 et 1256 sont discutées : l’historien Vladimír Rábik relève des erreurs de datation et une identification incertaine des chartes. Les références de 1291 et 1322 sont considérées comme plus sûres."
+        },
+        {
+          "id": "fact_002",
+          "title": "L’église Saint-Michel et l’ancienne paroisse de Šúrovce",
+          "text": "Le centre historique est dominé par l’église classique Saint-Michel-Archange, construite entre 1793 et 1811 à l’emplacement d’un édifice religieux plus ancien. Son prédécesseur est mentionné dans les sources écrites en 1322 et une paroisse existait probablement dès 1291. L’historien Vladimír Rábik souligne que le patronage de saint Michel pourrait prolonger une tradition chrétienne de l’époque de la Grande-Moravie ; il s’agit toutefois d’une interprétation savante et non d’une date de fondation directement attestée. L’édifice actuel possède une nef unique, un chœur à terminaison ovale et une tour élancée coiffée d’un dôme d’inspiration baroque. Devant l’église se trouve une colonne portant un groupe sculpté de la Sainte Trinité daté de 1781."
+        },
+        {
+          "id": "fact_003",
+          "title": "La chapelle néogothique de Notre-Dame des Sept Douleurs",
+          "text": "Dans la partie occidentale de Šúrovce se trouve la chapelle Notre-Dame des Sept Douleurs, construite en 1869. Ce petit édifice néogothique possède un chœur polygonal, des fenêtres en arc brisé et un clocher élancé coiffé d’un toit en forme de cloche. Son état s’est fortement dégradé au début du XXIe siècle : en 2011, la structure et la toiture étaient endommagées et un effondrement était à craindre. La restauration a été soutenue par la fondation Ing. Ľudovít Ďuriš, qui aurait investi plus de 100 000 euros dans la rénovation et l’aménagement des abords. La chapelle a été sauvée et a retrouvé son usage. Elle rappelle l’ancien village indépendant de Zemianske Šúrovce."
+        },
+        {
+          "id": "fact_004",
+          "title": "La chapelle Saint-Joseph de Varov Šúr et la tragédie du Váh",
+          "text": "La chapelle Saint-Joseph de Varov Šúr a été construite en 1884–1885 à l’emplacement d’un ancien clocher. Sa construction commémore une tragédie survenue en 1879 : une barque transportant des paroissiens sur le Váh pour un pèlerinage à saint Urbain a chaviré et quatorze personnes se sont noyées. Des émigrés installés en Amérique ont contribué au financement et la chapelle a été bénie solennellement le 25 avril 1885. En 1912, elle a été agrandie et transformée en petite église. L’édifice néogothique possède un chevet polygonal, une tour intégrée et une frise d’arcatures. Des niches de la façade abritent des statues de saint Florian et de saint Vendelin datant de 1928. La chapelle associe l’architecture religieuse locale à la mémoire du drame fluvial."
+        },
+        {
+          "id": "fact_005",
+          "title": "La chapelle du Sacré-Cœur de Jésus à Valtov Šúr",
+          "text": "Valtov Šúr possède une petite chapelle néogothique du Sacré-Cœur de Jésus, construite vers 1900–1910. Selon l’histoire locale, sa construction a été rendue possible grâce au don d’habitants émigrés en Amérique. À l’origine, la chapelle se trouvait dans l’axe d’une allée de châtaigniers aujourd’hui disparue. Sa façade est couronnée d’un pignon avec une petite tourelle portée par des consoles ; les angles sont soulignés par des contreforts diagonaux à deux niveaux et l’entrée est en arc brisé. L’édifice se trouve au centre de l’ancien village indépendant de Valtov Šúr, dont le nom et l’identité locale restent présents à Šúrovce. Il rappelle que la commune actuelle est issue de plusieurs localités historiques."
+        },
+        {
+          "id": "fact_006",
+          "title": "Broderie, vannerie et artisanat des anciens villages",
+          "text": "Outre l’agriculture, les anciens villages de Šúrovce possédaient leurs propres traditions artisanales. L’histoire municipale indique que la broderie était répandue à Šúrovce et Valtov Šúr, tandis que la vannerie était pratiquée à Varov Šúr. Il ne s’agit donc pas d’une tradition populaire uniforme attribuée indistinctement à toute la région : chaque localité conservait ses propres habitudes de travail et de culture. Leur ancienne autonomie est également rappelée par les sceaux historiques des communes, qui constituent des sources importantes pour connaître l’administration et l’identité locales. Ces éléments documentent la culture quotidienne des campagnes de la région du Váh, et pas seulement le folklore des fêtes."
+        },
+        {
+          "id": "fact_007",
+          "title": "Affrontement entre les troupes hongroises et les Hussites près de Valtov Šúr",
+          "text": "Les récits historiques locaux mentionnent un affrontement entre les troupes hongroises du roi Sigismond et les Hussites en 1430, près du territoire cadastral actuel de Valtov Šúr. L’événement est associé aux conflits militaires de l’ouest de la Slovaquie pendant les campagnes hussites. Les sources consultées ne permettent pas de localiser avec certitude le champ de bataille et les chronologies secondaires divergent également sur le jour. Il est donc prudent de ne retenir que l’année et les environs de Valtov Šúr, sans indiquer un site ni une date exacte. Ce récit rappelle néanmoins la position stratégique de cette plaine sur les routes entre la vallée du Váh et la région de Trnava à la fin du Moyen Âge."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Chiesa di San Michele Arcangelo e centro storico di Šúrovce",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Šúr, quattro insediamenti storici e un popolamento antico",
+          "text": "L’attuale Šúrovce si è formata attraverso la graduale unione di quattro insediamenti un tempo indipendenti: Veľké Šúrovce, Zemianske Šúrovce, Valtov Šúr e Varov Šúr. Veľké e Zemianske Šúrovce si unirono nel 1944, Valtov Šúr fu incorporato nel 1955 e Varov Šúr nel 1973. La letteratura specialistica collega il nome Šúr a terreni paludosi, torbosi e talvolta allagati. I reperti archeologici attestano un insediamento dal Neolitico e una continuità abitativa almeno dal IX al XIII secolo. Le menzioni scritte spesso citate per il 1241 e il 1256 sono controverse: lo storico Vladimír Rábik segnala errori di datazione e incertezze nell’identificazione dei documenti. Le testimonianze del 1291 e del 1322 sono considerate più sicure."
+        },
+        {
+          "id": "fact_002",
+          "title": "La chiesa di San Michele e l’antica parrocchia di Šúrovce",
+          "text": "Il centro storico è dominato dalla chiesa classicista di San Michele Arcangelo, costruita tra il 1793 e il 1811 sul sito di un edificio religioso precedente. Il predecessore è citato nelle fonti scritte nel 1322 e una parrocchia probabilmente esisteva già nel 1291. Lo storico Vladimír Rábik osserva che la dedicazione a san Michele potrebbe continuare una tradizione cristiana dell’epoca della Grande Moravia; si tratta però di un’interpretazione accademica, non di una data di fondazione direttamente documentata. L’edificio attuale ha una sola navata, un presbiterio con terminazione ovale e una torre slanciata con cupola di gusto barocco. Davanti alla chiesa si trova anche una colonna con un gruppo scultoreo della Santissima Trinità datato 1781."
+        },
+        {
+          "id": "fact_003",
+          "title": "La cappella neogotica della Madonna Addolorata",
+          "text": "Nella parte occidentale di Šúrovce si trova la cappella della Madonna Addolorata, costruita nel 1869. Questo piccolo edificio neogotico presenta un presbiterio poligonale, finestre a sesto acuto e un esile campanile con una copertura a forma di campana. All’inizio del XXI secolo le sue condizioni peggiorarono gravemente: nel 2011 la struttura e il tetto erano danneggiati e si temeva il crollo. Il restauro fu sostenuto dalla Fondazione Ing. Ľudovít Ďuriš, che secondo una fonte specialistica investì oltre 100.000 euro nella ricostruzione e nella sistemazione dell’area circostante. La cappella è stata salvata ed è tornata al suo uso. Ricorda il nucleo storico un tempo autonomo di Zemianske Šúrovce."
+        },
+        {
+          "id": "fact_004",
+          "title": "La cappella di San Giuseppe a Varov Šúr e la tragedia del Váh",
+          "text": "La cappella di San Giuseppe a Varov Šúr fu costruita nel 1884–1885 sul sito di un antico campanile. La sua edificazione ricorda una tragedia del 1879: una barca che trasportava i fedeli attraverso il fiume Váh per un pellegrinaggio a san Urbano si capovolse e quattordici persone annegarono. Gli emigrati residenti in America contribuirono alle spese e la cappella fu solennemente benedetta il 25 aprile 1885. Nel 1912 venne ampliata e trasformata in una piccola chiesa. L’edificio neogotico ha un’abside poligonale, una torre incorporata e un fregio ad archetti. Nelle nicchie della facciata si trovano statue di san Floriano e san Vendelino del 1928. La cappella unisce l’architettura religiosa locale alla memoria della tragedia sul fiume."
+        },
+        {
+          "id": "fact_005",
+          "title": "La cappella del Sacro Cuore di Gesù a Valtov Šúr",
+          "text": "A Valtov Šúr si trova una piccola cappella neogotica del Sacro Cuore di Gesù, costruita intorno al 1900–1910. Secondo la storia locale, la sua costruzione fu resa possibile da una donazione di emigrati stabilitisi in America. In origine la cappella era allineata con un viale di castagni, oggi scomparso. La facciata è coronata da un frontone con una piccola torretta sostenuta da mensole; gli angoli sono evidenziati da contrafforti diagonali a due livelli e l’ingresso ha un arco a sesto acuto. L’edificio sorge al centro dell’antico villaggio autonomo di Valtov Šúr, il cui nome e la cui identità locale sono ancora presenti a Šúrovce. Ricorda che il comune attuale è nato dall’unione di diversi insediamenti storici."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ricami, cesteria e tradizioni artigianali degli antichi villaggi",
+          "text": "Accanto all’agricoltura, gli antichi insediamenti di Šúrovce avevano proprie tradizioni artigianali. La storia comunale ricorda che il ricamo era diffuso a Šúrovce e Valtov Šúr, mentre a Varov Šúr si praticava la cesteria. Non si tratta quindi di un’unica tradizione popolare indistinta attribuita a tutta la zona: i singoli insediamenti conservavano proprie abitudini lavorative e culturali. La loro precedente autonomia è ricordata anche dagli antichi sigilli comunali, fonti preziose per conoscere l’amministrazione e l’identità locale. Questi elementi documentano la cultura quotidiana rurale della regione del Váh, non soltanto il folclore delle feste."
+        },
+        {
+          "id": "fact_007",
+          "title": "Scontro tra le truppe ungheresi e gli Ussiti vicino a Valtov Šúr",
+          "text": "Le ricostruzioni storiche locali ricordano uno scontro tra le truppe ungheresi del re Sigismondo e gli Ussiti nel 1430, nei pressi dell’attuale territorio catastale di Valtov Šúr. L’episodio è collegato ai conflitti militari della Slovacchia occidentale durante le campagne ussite. Le fonti consultate non permettono di individuare con certezza il campo di battaglia e anche le cronologie secondarie riportano giorni differenti. È quindi prudente indicare soltanto l’anno e la zona più ampia di Valtov Šúr, senza assegnare un luogo o una data esatti. La vicenda ricorda comunque la posizione strategica di questa pianura sulle vie tra la valle del Váh e la regione di Trnava nel tardo Medioevo."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Sint-Michaël-Aartsengelkerk en het historische centrum van Šúrovce",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Šúr, vier historische nederzettingen en een lange bewoningsgeschiedenis",
+          "text": "Het huidige Šúrovce ontstond door de geleidelijke samenvoeging van vier nederzettingen die vroeger zelfstandig waren: Veľké Šúrovce, Zemianske Šúrovce, Valtov Šúr en Varov Šúr. Veľké en Zemianske Šúrovce werden in 1944 samengevoegd, Valtov Šúr werd in 1955 toegevoegd en Varov Šúr in 1973. Volgens vakliteratuur houdt de naam Šúr verband met moerassige, venige en soms overstroomde grond. Archeologische vondsten tonen bewoning vanaf het neolithicum en een nederzettingscontinuïteit ten minste van de 9e tot de 13e eeuw. De vaak genoemde schriftelijke vermeldingen uit 1241 en 1256 zijn historisch omstreden: historicus Vladimír Rábik wijst op dateringsfouten en onzekerheid over de identificatie van de oorkonden. Verwijzingen uit 1291 en 1322 gelden als betrouwbaarder."
+        },
+        {
+          "id": "fact_002",
+          "title": "De Sint-Michaëlskerk en de oude parochie van Šúrovce",
+          "text": "Het historische centrum wordt gedomineerd door de classicistische kerk van Sint-Michaël de Aartsengel, gebouwd tussen 1793 en 1811 op de plaats van een oudere kerk. De voorganger wordt in schriftelijke bronnen uit 1322 genoemd; waarschijnlijk bestond er al in 1291 een parochie. Historicus Vladimír Rábik merkt op dat de toewijding aan Sint-Michaël mogelijk voortbouwt op een christelijke traditie uit de Groot-Moravische periode. Dit is echter een wetenschappelijke interpretatie en geen rechtstreeks bewezen stichtingsdatum. Het huidige gebouw heeft één schip, een ovaal afgesloten koor en een slanke toren met een barok aandoende bekroning. Voor de kerk staat ook een zuil met een beeldengroep van de Heilige Drie-eenheid uit 1781."
+        },
+        {
+          "id": "fact_003",
+          "title": "De neogotische kapel van Onze-Lieve-Vrouw van Smarten",
+          "text": "In het westelijke deel van Šúrovce staat de kapel van Onze-Lieve-Vrouw van Smarten, gebouwd in 1869. Dit kleine neogotische gebouw heeft een veelhoekig koor, spitsboogvensters en een slanke klokkentoren met een opvallend klokvormig dak. Aan het begin van de 21e eeuw verslechterde de toestand sterk: in 2011 waren de constructie en het dak beschadigd en dreigde instorting. De restauratie werd gesteund door de Stichting Ing. Ľudovít Ďuriš, die volgens een specialistische bron meer dan 100.000 euro investeerde in het herstel en de inrichting van de omgeving. De kapel werd gered en is weer in gebruik. Zij herinnert aan de vroegere zelfstandige nederzetting Zemianske Šúrovce."
+        },
+        {
+          "id": "fact_004",
+          "title": "De Sint-Jozefkapel in Varov Šúr en de tragedie op de Váh",
+          "text": "De Sint-Jozefkapel in Varov Šúr werd in 1884–1885 gebouwd op de plaats van een oudere klokkentoren. Aanleiding was een tragedie in 1879: een boot met parochianen die de Váh overstaken op weg naar een bedevaart voor Sint-Urbanus sloeg om, waarbij veertien mensen verdronken. Emigranten die in Amerika woonden droegen bij aan de bouwkosten; de kapel werd op 25 april 1885 plechtig ingezegend. In 1912 werd zij uitgebreid en omgevormd tot een kleine kerk. Het neogotische gebouw heeft een veelhoekige apsis, een ingebouwde toren en een boogfries. In nissen aan de gevel staan beelden van Sint-Florianus en Sint-Wendelinus uit 1928. De kapel verbindt lokale religieuze architectuur met de herinnering aan de tragedie op de rivier."
+        },
+        {
+          "id": "fact_005",
+          "title": "De kapel van het Heilig Hart van Jezus in Valtov Šúr",
+          "text": "In Valtov Šúr staat een kleine neogotische kapel van het Heilig Hart van Jezus, gebouwd rond 1900–1910. Volgens de lokale geschiedenis werd de bouw mogelijk gemaakt door een schenking van inwoners die naar Amerika waren geëmigreerd. Oorspronkelijk stond de kapel op één lijn met een kastanjelaan die inmiddels verdwenen is. De gevel wordt bekroond door een topgevel met een klein torentje op consoles; de hoeken worden benadrukt door diagonale steunberen met twee niveaus en de ingang heeft een spitsboog. Het gebouw staat midden in het vroegere zelfstandige dorp Valtov Šúr, waarvan de naam en lokale identiteit in Šúrovce nog steeds voortleven. Het herinnert eraan dat de huidige gemeente uit verschillende historische nederzettingen is ontstaan."
+        },
+        {
+          "id": "fact_006",
+          "title": "Borduurwerk, mandenvlechten en ambachten van de vroegere dorpen",
+          "text": "Naast landbouw hadden de historische nederzettingen van Šúrovce hun eigen ambachtelijke tradities. Volgens de gemeentelijke geschiedenis was borduurwerk gebruikelijk in Šúrovce en Valtov Šúr, terwijl men zich in Varov Šúr bezighield met mandenvlechten. Het ging dus niet om één ongedifferentieerde volkstraditie die zonder onderscheid aan de hele streek wordt toegeschreven: de afzonderlijke nederzettingen behielden hun eigen werk- en cultuurgewoonten. Hun vroegere zelfstandigheid blijkt ook uit historische gemeentelijke zegels, die waardevolle bronnen zijn voor de plaatselijke bestuursgeschiedenis en identiteit. Deze gegevens documenteren het dagelijkse plattelandsleven in de Váh-regio, niet alleen de feestelijke folklore."
+        },
+        {
+          "id": "fact_007",
+          "title": "Een treffen tussen Hongaarse troepen en de Hussieten bij Valtov Šúr",
+          "text": "Lokale historische overzichten vermelden een treffen tussen de Hongaarse troepen van koning Sigismund en de Hussieten in 1430, in de omgeving van het huidige kadastrale gebied van Valtov Šúr. De gebeurtenis wordt in verband gebracht met de militaire conflicten in West-Slowakije tijdens de Hussitische veldtochten. De geraadpleegde bronnen maken het niet mogelijk het slagveld met zekerheid te lokaliseren; ook secundaire chronologieën verschillen over de dag. Daarom is het veilig alleen het jaar en de ruimere omgeving van Valtov Šúr te noemen, zonder een exacte plaats of datum vast te leggen. Het verhaal herinnert wel aan de strategische ligging van dit laagland aan routes tussen het Váh-dal en de regio Trnava in de late middeleeuwen."
+        }
+      ]
+    },
+    "cs": {
+      "representative_place": "Kostel sv. Michala archanděla a historické jádro Šúrovců",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Šúr, čtyři historická sídla a dávné osídlení",
+          "text": "Dnešní Šúrovce vznikly postupným spojením čtyř původně samostatných sídel: Veľkých Šúrovců, Zemianských Šúrovců, Valtov Šúru a Varov Šúru. Veľké a Zemianske Šúrovce se spojily roku 1944, Valtov Šúr byl připojen roku 1955 a Varov Šúr roku 1973. Název Šúr souvisí podle odborné literatury s mokřadní, rašelinnou a občas zaplavovanou krajinou. Archeologie dokládá osídlení od neolitu a kontinuitu sídelního areálu přinejmenším od 9. do 13. století. Často uváděné písemné zmínky z let 1241 a 1256 jsou historicky sporné; studie Vladimíra Rábika upozorňuje na chybné datování i nejistou identifikaci těchto listin. Za bezpečnější doklady považuje zprávy z let 1291 a 1322."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kostel sv. Michala a starobylá šúrovská farnost",
+          "text": "Dominantou historického jádra je klasicistní kostel sv. Michala archanděla, postavený v letech 1793–1811 na místě staršího chrámu. Předchůdce dnešního kostela se v písemných pramenech připomíná roku 1322; existence farnosti se pravděpodobně dokládá už roku 1291. Historik Vladimír Rábik upozorňuje, že zasvěcení sv. Michalovi může navazovat na velkomoravskou vrstvu křesťanské tradice, jde však o odbornou interpretaci, nikoli přímo doložené datum založení kostela. Současná jednolodní stavba má oválné zakončení presbytáře a štíhlou věž s barokizující bání. Před kostelem stojí také sloup se sousoším Nejsvětější Trojice z roku 1781."
+        },
+        {
+          "id": "fact_003",
+          "title": "Novogotická kaple Sedmibolestné Panny Marie",
+          "text": "V západní části Šúrovců stojí kaple Sedmibolestné Panny Marie, postavená roku 1869. Drobná novogotická stavba má polygonálně uzavřený presbytář, lomená okna a štíhlou zvoničku s výraznou zvonovitou střechou. Na začátku 21. století se její stav výrazně zhoršil: v roce 2011 měla narušenou statiku i střechu a hrozilo její zřícení. Obnova se uskutečnila za podpory Nadace Ing. Ľudovíta Ďuriša, která podle odborného přehledu investovala do rekonstrukce a úpravy okolí více než 100 000 eur. Kaple byla zachráněna a znovu slouží svému účelu. Je připomínkou samostatného historického jádra Zemianských Šúrovců."
+        },
+        {
+          "id": "fact_004",
+          "title": "Kaple sv. Josefa ve Varovém Šúru a tragédie na Váhu",
+          "text": "Kaple sv. Josefa ve Varovém Šúru vznikla v letech 1884–1885 na místě starší zvonice. Její stavbu připomíná tragédie z roku 1879: při cestě lodí přes Váh na pouť ke sv. Urbanovi se převrátila loďka a utopilo se čtrnáct farníků. Na vybudování kaple přispěli krajané žijící v Americe a slavnostně požehnána byla 25. dubna 1885. V roce 1912 byla rozšířena a změněna na malý kostel. Novogotická stavba má polygonální závěr, vestavěnou věž a obloučkový vlys; ve výklencích průčelí jsou sochy sv. Floriána a sv. Vendelína z roku 1928. Kaple tak spojuje místní sakrální architekturu s pamětí tragické události na řece."
+        },
+        {
+          "id": "fact_005",
+          "title": "Kaple Božského Srdce ve Valtovém Šúru",
+          "text": "Ve Valtovém Šúru stojí drobná novogotická kaple Božského Srdce Ježíšova, vybudovaná přibližně v letech 1900–1910. Podle místní historie její vznik umožnil dar rodáků, kteří odešli do Ameriky. Kaple byla původně zasazena do osy kaštanové aleje, která dnes již zanikla. Její průčelí završuje štít s malou věžičkou na konzolách, nároží zdůrazňují diagonální dvoustupňové pilíře a vstup má lomený oblouk. Stavba stojí uprostřed někdejší samostatné vsi Valtov Šúr, jejíž název a místní identita se v Šúrovcích používají dodnes. Připomíná, že dnešní obec není jen jedním historickým sídlem, ale souborem několika původních vesnic."
+        },
+        {
+          "id": "fact_006",
+          "title": "Výšivky, košíkářství a řemeslná tradice jednotlivých částí",
+          "text": "Historické části Šúrovců měly vedle zemědělství také vlastní drobné řemeslné tradice. Obecní historický přehled uvádí, že ve Šúrovcích a Valtovém Šúru bylo rozšířené vyšívání, zatímco ve Varovém Šúru se lidé věnovali košíkářství. Nejde tedy o jednu obecnou „lidovou tradici“ připsanou celé oblasti bez rozlišení: jednotlivé sídelní celky si uchovávaly vlastní pracovní a kulturní zvyklosti. Jejich někdejší samostatnost připomínají i historické obecní pečeti, které patří k pramenům pro poznání místní správy a identity. Tyto údaje zachycují každodenní kulturu venkovského Pováží, nikoli pouze slavnostní folklór."
+        },
+        {
+          "id": "fact_007",
+          "title": "Střet uherských vojsk s husity u Valtovského Šúru",
+          "text": "Místní historické přehledy připomínají střet uherského vojska krále Zikmunda s husity v okolí dnešního katastru Valtovského Šúru roku 1430. Událost je spojována s vojenskými střety v západním Slovensku v době husitských výprav. Přesná poloha bojiště není v použitých pramenech spolehlivě určena a sekundární chronologie se rozchází i v uváděném dni bitvy. Proto je bezpečné uvádět pouze rok a širší okolí Valtovského Šúru, nikoli konkrétní bojiště ani přesné datum. Příběh přesto připomíná strategickou polohu nížinné krajiny na cestách mezi Povážím a Trnavskem v pozdním středověku."
+        }
+      ]
+    }
+  },
+  "district_type": null,
+  "status": "validated"
 }
