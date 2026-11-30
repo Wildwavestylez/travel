@@ -1,4 +1,442 @@
 {
   "postcode": "8036",
-  "status": "placeholder"
+  "city": "Graz",
+  "district": "Ries",
+  "county": "Statutarstadt Graz",
+  "state": "Steiermark",
+  "representative_place": "Areál univerzitní nemocnice a lékařské univerzity v Grazu",
+  "representative_point": {
+    "lat": 47.07971,
+    "lon": 15.46656
+  },
+  "access_point": {
+    "name": "Postfiliale im Areal des LKH-Univ. Klinikum Graz",
+    "address": "Stiftingtalstraße 3–7, 8036 Graz, Österreich",
+    "lat": 47.07971,
+    "lon": 15.46656,
+    "source": "https://assets.post.at/-/media/Dokumente/De/Privat/Filialen/Sodapop-Filialliste-2025.pdf"
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Univerzitní nemocnice z roku 1912 – moderní areál své doby",
+      "text": "Na místě dnešního areálu kliniky funguje nemocnice od roku 1912. Po desetileté přípravě a výstavbě byla 12. května uvedena do provozu jako tehdy největší a nejmodernější nemocnice v Evropě. Rozlehlý šedesátihektarový komplex vynikal jednotnou architekturou v duchu secese a vlastními technickými provozy: měl vlastní zásobování vodou a elektřinou, hospodářství, zahradnictví i prádelnu. V roce 1913 zde bylo 1 640 lůžek.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "LKH-Univ. Klinikum Graz – Daten & Fakten"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "LKH-Universitätsklinikum Graz, historický areál",
+        "address": "Auenbruggerplatz 1, 8036 Graz, Österreich",
+        "lat": 47.07971,
+        "lon": 15.46656,
+        "type": "architectural_ensemble",
+        "accuracy": "approximate",
+        "source": "https://www.uniklinikumgraz.at/ueber-uns/fakten"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Gražská medicína má tradici od roku 1863",
+      "text": "Kořeny dnešní Medizinische Universität Graz sahají k založení lékařské fakulty Univerzity ve Štýrském Hradci 13. ledna 1863. Předcházelo mu zavedení medicínsko-chirurgického studia v roce 1782 za Josefa II. Samostatnou univerzitou se lékařská fakulta stala 1. ledna 2004. Historická kontinuita spojuje výuku, výzkum a klinickou péči v jednom z nejvýznamnějších rakouských medicínských center.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "Medizinische Universität Graz – Geschichte"
+      ],
+      "map_category": "science_site",
+      "location": {
+        "name": "Medizinische Universität Graz, Auenbruggerplatz",
+        "address": "Auenbruggerplatz 2, 8036 Graz, Österreich",
+        "lat": 47.07971,
+        "lon": 15.46656,
+        "type": "university",
+        "accuracy": "approximate",
+        "source": "https://www.medunigraz.at/geschichte"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Leopold Auenbrugger a zrod poklepové diagnostiky",
+      "text": "Johann Leopold Auenbrugger se narodil v Grazu 19. listopadu 1722. Jako lékař ve Vídni si všiml, že poklepávání na hrudník vytváří podle pod ním ležících struktur rozdílný zvuk. Tuto metodu, dnes známou jako perkuse, zveřejnil v roce 1761; současníci ji zpočátku přijímali zdrženlivě a její význam docenili až později. Perkuse se následně stala jednou ze základních součástí fyzikálního lékařského vyšetření. Jeho jméno nese náměstí a adresy uvnitř klinického areálu.",
+      "category": "people",
+      "priority": "A",
+      "sources": [
+        "LKH-Univ. Klinikum Graz – Klinoptikum 4/2022: Johann Leopold Auenbrugger"
+      ],
+      "map_category": "personality",
+      "location": {
+        "name": "Auenbruggerplatz, areál univerzitní nemocnice",
+        "address": "Auenbruggerplatz, 8036 Graz, Österreich",
+        "lat": 47.07971,
+        "lon": 15.46656,
+        "type": "historic_square",
+        "accuracy": "approximate",
+        "source": "https://www.uniklinikumgraz.at/fileadmin/media/lkh-univ-klinikum-graz/Uniklinikum/ueber_uns/Klinoptikum/Klinoptikum_4_2022.pdf"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Tříkilometrový podzemní dopravní systém nemocnice",
+      "text": "Rozsáhlý areál nemocnice si postupně vyžádal vlastní logistiku. Od roku 1993 vznikal podzemní tunelový systém dlouhý přibližně tři kilometry, kterým se přepravují ležící pacienti i nemocniční materiál – například jídlo, prádlo, léky a odpad. Nad zemí začal už v roce 1977 jezdit vnitroareálový autobus a od roku 2003 jeho provoz navazuje na centrální vstupní centrum. Jde o méně viditelnou, ale důležitou součást fungování obrovského klinického kampusu.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "LKH-Univ. Klinikum Graz – Klinoptikum 1/2007: Geschichte der internen Verkehrswege"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Logistický a dopravní systém LKH-Universitätsklinikum Graz",
+        "address": "Auenbruggerplatz 1, 8036 Graz, Österreich",
+        "lat": 47.0802,
+        "lon": 15.468,
+        "type": "infrastructure",
+        "accuracy": "area_representative",
+        "source": "https://www.uniklinikumgraz.at/fileadmin/media/lkh-univ-klinikum-graz/Uniklinikum/ueber_uns/Klinoptikum/Klinoptikum-01-2007.pdf"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Nacistické pronásledování zasáhlo i gražskou medicínu",
+      "text": "Po připojení Rakouska k nacistickému Německu v březnu 1938 bylo z politických, náboženských a rasových důvodů propuštěno či vyhnáno 17 procent vyučujících a téměř třetina studentů tehdejší lékařské fakulty. Mezi nuceně odcházejícími byli také nositelé Nobelovy ceny Otto Loewi, Viktor Hess a Erwin Schrödinger. Tato kapitola připomíná, že dějiny univerzitní medicíny nejsou jen příběhem vědeckého pokroku, ale také obětí totalitního režimu.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "Medizinische Universität Graz – Geschichte"
+      ],
+      "map_category": "science_site",
+      "location": {
+        "name": "Medizinische Universität Graz, historické pracoviště lékařské fakulty",
+        "address": "Auenbruggerplatz 2, 8036 Graz, Österreich",
+        "lat": 47.07971,
+        "lon": 15.46656,
+        "type": "university",
+        "accuracy": "approximate",
+        "source": "https://www.medunigraz.at/geschichte"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Klinické dovednosti se tu učí v simulačním centru",
+      "text": "Medizinische Universität Graz vybudovala Clinical Skills Center, které univerzita označuje za první svého druhu v Rakousku. Studenti si zde mohou prakticky osvojovat klinické postupy a komunikační dovednosti v kontrolovaném výukovém prostředí ještě před jejich využitím v péči o pacienty. Centrum ilustruje propojení historické lékařské tradice Grazu s moderními metodami vzdělávání a výzkumu.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "Medizinische Universität Graz – Geschichte"
+      ],
+      "map_category": "science_site",
+      "location": {
+        "name": "Medizinische Universität Graz, klinický kampus",
+        "address": "Auenbruggerplatz 2, 8036 Graz, Österreich",
+        "lat": 47.07971,
+        "lon": 15.46656,
+        "type": "university",
+        "accuracy": "approximate",
+        "source": "https://www.medunigraz.at/geschichte"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "EDM Portal uvádí 8036 pro části městských obvodů Graz-Ries (10. Bezirk) a Graz-Geidorf (3. Bezirk). Österreichische Post uvádí pobočku 8036 Graz na Stiftingtalstraße 3–7; oficiální web LKH potvrzuje Postfiliale na této adrese v nemocničním areálu. Med Uni Graz dokládá konkrétní adresy 8036 na Auenbruggerplatz 1, 2 a 25. Rozsah je doložen na úrovni adresních a městských částí, nikoli polygonem.",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Österreichische Post; RTR jako nezávislý inventární kontrolní zdroj.",
+    "postcode_source_dataset": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen; Österreichische Post – Filialliste 2025; Medizinische Universität Graz – Standortübersicht",
+    "postcode_source_release": "EDM aktuální seznam načten 2026-11-30; Österreichische Post Filialliste 2025; oficiální stránky LKH a Med Uni Graz načteny 2026-11-30",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": "8036 je geografické PSČ, které EDM přiřazuje městským obvodům Ries a Geidorf. Oficiální Med Uni Graz uvádí adresy Auenbruggerplatz 1, 2 a 25 pod 8036, zatímco jiné části širšího kampusu na Neue Stiftingtalstraße mají 8010. Záznam proto pokrývá jen doložené geografické vztahy PSČ 8036 a nepřenáší na něj celý medicínský kampus.",
+    "delivery_office_note": "Österreichische Post – Filialliste 2025 uvádí Filiale 8036 Graz, Stiftingtalstraße 3–7. Oficiální LKH-Univ. Klinikum Graz potvrzuje na Stiftingtalstraße 3–7 Postfiliale v nemocničním vstupním centru. Adresa je v městské části Ries, politická obec Graz.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV Adressregister a Statistik Austria pro adresní a administrativní vztahy; EDM pro přiřazení PSČ k městským obvodům; Österreichische Post pro poštovní přiřazení."
+  },
+  "sources": [
+    {
+      "title": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?d-49520-o=1&d-49520-p=1&d-49520-s=1&seqCode=598c5vaxpkprtj&ubastyle_lang=de&ubastyle_nav=true",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Filialliste 2025",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Privat/Filialen/Sodapop-Filialliste-2025.pdf",
+      "type": "official"
+    },
+    {
+      "title": "LKH-Univ. Klinikum Graz – Daten & Fakten",
+      "url": "https://www.uniklinikumgraz.at/ueber-uns/fakten",
+      "type": "official"
+    },
+    {
+      "title": "Medizinische Universität Graz – Geschichte",
+      "url": "https://www.medunigraz.at/geschichte",
+      "type": "university"
+    },
+    {
+      "title": "LKH-Univ. Klinikum Graz – Rund ums Klinikum",
+      "url": "https://www.uniklinikumgraz.at/patienten/infrastruktur",
+      "type": "official"
+    },
+    {
+      "title": "LKH-Univ. Klinikum Graz – Klinoptikum 4/2022: Johann Leopold Auenbrugger",
+      "url": "https://www.uniklinikumgraz.at/fileadmin/media/lkh-univ-klinikum-graz/Uniklinikum/ueber_uns/Klinoptikum/Klinoptikum_4_2022.pdf",
+      "type": "university"
+    },
+    {
+      "title": "LKH-Univ. Klinikum Graz – Klinoptikum 1/2007: Geschichte der internen Verkehrswege",
+      "url": "https://www.uniklinikumgraz.at/fileadmin/media/lkh-univ-klinikum-graz/Uniklinikum/ueber_uns/Klinoptikum/Klinoptikum-01-2007.pdf",
+      "type": "university"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Areál univerzitní nemocnice a lékařské univerzity v Grazu",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Univerzitní nemocnice z roku 1912 – moderní areál své doby",
+          "text": "Na místě dnešního areálu kliniky funguje nemocnice od roku 1912. Po desetileté přípravě a výstavbě byla 12. května uvedena do provozu jako tehdy největší a nejmodernější nemocnice v Evropě. Rozlehlý šedesátihektarový komplex vynikal jednotnou architekturou v duchu secese a vlastními technickými provozy: měl vlastní zásobování vodou a elektřinou, hospodářství, zahradnictví i prádelnu. V roce 1913 zde bylo 1 640 lůžek."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gražská medicína má tradici od roku 1863",
+          "text": "Kořeny dnešní Medizinische Universität Graz sahají k založení lékařské fakulty Univerzity ve Štýrském Hradci 13. ledna 1863. Předcházelo mu zavedení medicínsko-chirurgického studia v roce 1782 za Josefa II. Samostatnou univerzitou se lékařská fakulta stala 1. ledna 2004. Historická kontinuita spojuje výuku, výzkum a klinickou péči v jednom z nejvýznamnějších rakouských medicínských center."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopold Auenbrugger a zrod poklepové diagnostiky",
+          "text": "Johann Leopold Auenbrugger se narodil v Grazu 19. listopadu 1722. Jako lékař ve Vídni si všiml, že poklepávání na hrudník vytváří podle pod ním ležících struktur rozdílný zvuk. Tuto metodu, dnes známou jako perkuse, zveřejnil v roce 1761; současníci ji zpočátku přijímali zdrženlivě a její význam docenili až později. Perkuse se následně stala jednou ze základních součástí fyzikálního lékařského vyšetření. Jeho jméno nese náměstí a adresy uvnitř klinického areálu."
+        },
+        {
+          "id": "fact_004",
+          "title": "Tříkilometrový podzemní dopravní systém nemocnice",
+          "text": "Rozsáhlý areál nemocnice si postupně vyžádal vlastní logistiku. Od roku 1993 vznikal podzemní tunelový systém dlouhý přibližně tři kilometry, kterým se přepravují ležící pacienti i nemocniční materiál – například jídlo, prádlo, léky a odpad. Nad zemí začal už v roce 1977 jezdit vnitroareálový autobus a od roku 2003 jeho provoz navazuje na centrální vstupní centrum. Jde o méně viditelnou, ale důležitou součást fungování obrovského klinického kampusu."
+        },
+        {
+          "id": "fact_005",
+          "title": "Nacistické pronásledování zasáhlo i gražskou medicínu",
+          "text": "Po připojení Rakouska k nacistickému Německu v březnu 1938 bylo z politických, náboženských a rasových důvodů propuštěno či vyhnáno 17 procent vyučujících a téměř třetina studentů tehdejší lékařské fakulty. Mezi nuceně odcházejícími byli také nositelé Nobelovy ceny Otto Loewi, Viktor Hess a Erwin Schrödinger. Tato kapitola připomíná, že dějiny univerzitní medicíny nejsou jen příběhem vědeckého pokroku, ale také obětí totalitního režimu."
+        },
+        {
+          "id": "fact_006",
+          "title": "Klinické dovednosti se tu učí v simulačním centru",
+          "text": "Medizinische Universität Graz vybudovala Clinical Skills Center, které univerzita označuje za první svého druhu v Rakousku. Studenti si zde mohou prakticky osvojovat klinické postupy a komunikační dovednosti v kontrolovaném výukovém prostředí ještě před jejich využitím v péči o pacienty. Centrum ilustruje propojení historické lékařské tradice Grazu s moderními metodami vzdělávání a výzkumu."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Klinik- und MedUni-Campus in Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Das Universitätsklinikum von 1912 – eine moderne Anlage ihrer Zeit",
+          "text": "Am Standort des heutigen Klinikums wird seit 1912 ein Krankenhaus betrieben. Nach zehnjähriger Planung und Bauzeit wurde es am 12. Mai als damals größtes und modernstes Krankenhaus Europas in Betrieb genommen. Der rund 60 Hektar große Komplex zeichnete sich durch eine einheitliche Architektur im Jugendstil und eigene technische Einrichtungen aus: Er verfügte über Wasser- und Stromversorgung, Landwirtschaft, Gärtnerei und Wäscherei. 1913 gab es hier 1.640 Betten."
+        },
+        {
+          "id": "fact_002",
+          "title": "Die Grazer Medizin hat eine Tradition seit 1863",
+          "text": "Die Wurzeln der heutigen Medizinischen Universität Graz reichen bis zur Gründung der Medizinischen Fakultät der Grazer Universität am 13. Jänner 1863 zurück. Vorausgegangen war 1782 unter Joseph II. die Einführung des medizinisch-chirurgischen Studiums. Am 1. Jänner 2004 wurde die Fakultät eine eigenständige Universität. Diese Kontinuität verbindet Lehre, Forschung und klinische Versorgung an einem der bedeutenden medizinischen Standorte Österreichs."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopold Auenbrugger und die Entstehung der Perkussion",
+          "text": "Johann Leopold Auenbrugger wurde am 19. November 1722 in Graz geboren. Als Arzt in Wien bemerkte er, dass beim Beklopfen des Brustkorbs je nach den darunterliegenden Strukturen unterschiedliche Klänge entstehen. 1761 veröffentlichte er diese Methode, die heute als Perkussion bekannt ist. Zeitgenossen begegneten ihr zunächst zurückhaltend; ihre Bedeutung wurde erst später erkannt. Die Perkussion wurde zu einem grundlegenden Bestandteil der körperlichen Untersuchung. Sein Name lebt im Platz und in den Adressen des Klinikgeländes weiter."
+        },
+        {
+          "id": "fact_004",
+          "title": "Das drei Kilometer lange unterirdische Transportsystem",
+          "text": "Der weitläufige Krankenhauskomplex benötigte eine eigene Logistik. Ab 1993 entstand ein rund drei Kilometer langes unterirdisches Tunnelsystem, durch das liegende Patientinnen und Patienten sowie Material wie Essen, Wäsche, Medikamente und Abfälle transportiert werden. Bereits seit 1977 verkehrt oberirdisch ein Klinikbus; seit 2003 ist sein Betrieb mit dem zentralen Eingangsbereich verbunden. Das System ist ein wenig sichtbarer, aber wichtiger Teil des großen Klinikcampus."
+        },
+        {
+          "id": "fact_005",
+          "title": "Die NS-Verfolgung traf auch die Grazer Medizin",
+          "text": "Nach dem Anschluss Österreichs an das nationalsozialistische Deutschland im März 1938 wurden aus politischen, religiösen und rassistischen Gründen 17 Prozent der Lehrenden und beinahe ein Drittel der Studierenden der damaligen Medizinischen Fakultät entlassen oder vertrieben. Unter den Vertriebenen waren auch die Nobelpreisträger Otto Loewi, Viktor Hess und Erwin Schrödinger. Dieses Kapitel erinnert daran, dass die Geschichte der Universitätsmedizin nicht nur wissenschaftlicher Fortschritt, sondern auch das Leid unter einer Diktatur bedeutet."
+        },
+        {
+          "id": "fact_006",
+          "title": "Klinische Fertigkeiten werden im Simulationszentrum geübt",
+          "text": "Die Medizinische Universität Graz richtete ein Clinical Skills Center ein, das die Universität als das erste seiner Art in Österreich bezeichnet. Studierende können dort klinische Verfahren und kommunikative Fähigkeiten in einer kontrollierten Lernumgebung praktisch üben, bevor sie diese in der Patientenversorgung anwenden. Das Zentrum verbindet die lange medizinische Tradition von Graz mit modernen Methoden der Ausbildung und Forschung."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "The university hospital and medical campus in Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "The university hospital of 1912 – a modern campus for its time",
+          "text": "A hospital has operated on the site of today’s university hospital since 1912. After ten years of planning and construction, it opened on 12 May as what was then Europe’s largest and most modern hospital. The roughly 60-hectare complex was notable for its unified Art Nouveau architecture and independent technical facilities: it had its own water and electricity supplies, farm, gardens and laundry. In 1913 it had 1,640 beds."
+        },
+        {
+          "id": "fact_002",
+          "title": "Graz medical education has a history dating to 1863",
+          "text": "The roots of today’s Medical University of Graz go back to the founding of the University of Graz Faculty of Medicine on 13 January 1863. This was preceded by the introduction of medical-surgical studies under Joseph II in 1782. On 1 January 2004, the faculty became an independent university. This long continuity brings together teaching, research and clinical care at one of Austria’s major medical centres."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopold Auenbrugger and the birth of percussion diagnosis",
+          "text": "Johann Leopold Auenbrugger was born in Graz on 19 November 1722. While practising medicine in Vienna, he noticed that tapping the chest produced different sounds depending on the structures beneath it. He published this method in 1761; it is now known as percussion. His contemporaries were initially sceptical, and its importance was recognised only later. Percussion became a basic part of physical medical examination. His name is preserved in the square and addresses across the hospital grounds."
+        },
+        {
+          "id": "fact_004",
+          "title": "The hospital’s three-kilometre underground transport system",
+          "text": "The hospital’s extensive grounds gradually required their own logistics. From 1993, an underground tunnel system about three kilometres long was built to transport patients on stretchers and hospital supplies such as food, laundry, medicines and waste. Above ground, an internal hospital bus has operated since 1977, and since 2003 its service has been linked to the central entrance centre. This largely unseen network is an important part of the huge clinical campus."
+        },
+        {
+          "id": "fact_005",
+          "title": "Nazi persecution also struck medicine in Graz",
+          "text": "After Austria’s annexation by Nazi Germany in March 1938, 17 per cent of the teaching staff and almost one third of students at the Faculty of Medicine were dismissed or expelled for political, religious or racial reasons. Those forced out included Nobel laureates Otto Loewi, Viktor Hess and Erwin Schrödinger. This chapter shows that the history of university medicine is not only a story of scientific progress, but also of victims of a totalitarian regime."
+        },
+        {
+          "id": "fact_006",
+          "title": "Clinical skills are taught in a simulation centre",
+          "text": "The Medical University of Graz established a Clinical Skills Center, which the university describes as the first of its kind in Austria. Students can practise clinical procedures and communication skills in a controlled teaching environment before applying them in patient care. The centre illustrates how Graz’s long medical tradition is connected with modern approaches to education and research."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "El campus del hospital universitario y de medicina de Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "El hospital universitario de 1912, un complejo moderno para su época",
+          "text": "En el emplazamiento del actual hospital universitario funciona un centro hospitalario desde 1912. Tras diez años de planificación y obras, entró en servicio el 12 de mayo como el hospital más grande y moderno de Europa en aquel momento. El complejo, de unas 60 hectáreas, destacaba por su arquitectura modernista uniforme y sus instalaciones técnicas propias: disponía de suministro de agua y electricidad, explotación agrícola, jardines y lavandería. En 1913 contaba con 1.640 camas."
+        },
+        {
+          "id": "fact_002",
+          "title": "La medicina de Graz tiene una tradición que se remonta a 1863",
+          "text": "Los orígenes de la actual Universidad Médica de Graz se remontan a la fundación de la Facultad de Medicina de la Universidad de Graz, el 13 de enero de 1863. Antes, en 1782, bajo José II, se había introducido la formación médico-quirúrgica. El 1 de enero de 2004, la facultad se convirtió en una universidad independiente. Esta continuidad reúne docencia, investigación y atención clínica en uno de los principales centros médicos de Austria."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopold Auenbrugger y el nacimiento del diagnóstico por percusión",
+          "text": "Johann Leopold Auenbrugger nació en Graz el 19 de noviembre de 1722. Como médico en Viena observó que, al golpear el tórax, se producen sonidos diferentes según las estructuras subyacentes. Publicó este método en 1761; hoy se conoce como percusión. Sus contemporáneos lo recibieron inicialmente con escepticismo y su importancia se reconoció más tarde. La percusión se convirtió en una parte básica de la exploración física. Su nombre permanece en la plaza y las direcciones del recinto hospitalario."
+        },
+        {
+          "id": "fact_004",
+          "title": "El sistema subterráneo de transporte del hospital, de tres kilómetros",
+          "text": "La extensión del hospital hizo necesario desarrollar una logística propia. Desde 1993 se construyó un sistema subterráneo de túneles de unos tres kilómetros para transportar pacientes en camilla y materiales como comida, ropa, medicamentos y residuos. En superficie funciona un autobús interno desde 1977 y, desde 2003, su servicio está conectado con el centro de entrada principal. Esta red poco visible es una parte importante del enorme campus clínico."
+        },
+        {
+          "id": "fact_005",
+          "title": "La persecución nazi también afectó a la medicina de Graz",
+          "text": "Tras la anexión de Austria a la Alemania nazi en marzo de 1938, fueron expulsados o destituidos por motivos políticos, religiosos o raciales el 17 % del profesorado y casi un tercio de los estudiantes de la Facultad de Medicina. Entre quienes tuvieron que marcharse estaban los premios Nobel Otto Loewi, Viktor Hess y Erwin Schrödinger. Este episodio recuerda que la historia de la medicina universitaria no es solo una historia de progreso científico, sino también de víctimas de un régimen totalitario."
+        },
+        {
+          "id": "fact_006",
+          "title": "Las habilidades clínicas se enseñan en un centro de simulación",
+          "text": "La Universidad Médica de Graz creó un Clinical Skills Center que la propia institución presenta como el primero de su tipo en Austria. Allí los estudiantes pueden practicar procedimientos clínicos y habilidades de comunicación en un entorno docente controlado antes de aplicarlos en la atención a pacientes. El centro muestra cómo la larga tradición médica de Graz se combina con métodos modernos de enseñanza e investigación."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Le campus hospitalier et médical universitaire de Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "L’hôpital universitaire de 1912, un complexe moderne pour son époque",
+          "text": "Un hôpital fonctionne sur le site de l’actuel centre hospitalier universitaire depuis 1912. Après dix ans de planification et de construction, il a été mis en service le 12 mai comme le plus grand et le plus moderne hôpital d’Europe de l’époque. Le complexe d’environ 60 hectares se distinguait par son architecture Art nouveau homogène et ses propres installations techniques : alimentation en eau et en électricité, exploitation agricole, jardins et blanchisserie. En 1913, il comptait 1 640 lits."
+        },
+        {
+          "id": "fact_002",
+          "title": "La médecine à Graz possède une tradition remontant à 1863",
+          "text": "Les origines de l’actuelle Université médicale de Graz remontent à la création de la faculté de médecine de l’université de Graz, le 13 janvier 1863. Elle avait été précédée par l’introduction d’études médico-chirurgicales en 1782 sous Joseph II. Le 1er janvier 2004, la faculté est devenue une université autonome. Cette longue continuité réunit enseignement, recherche et soins cliniques dans l’un des grands centres médicaux d’Autriche."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopold Auenbrugger et la naissance du diagnostic par percussion",
+          "text": "Johann Leopold Auenbrugger est né à Graz le 19 novembre 1722. Médecin à Vienne, il remarqua que la percussion de la poitrine produisait des sons différents selon les structures sous-jacentes. Il publia cette méthode en 1761 ; elle est aujourd’hui appelée percussion. Ses contemporains l’accueillirent d’abord avec réserve et son importance ne fut reconnue que plus tard. La percussion est devenue un élément fondamental de l’examen clinique. Son nom demeure dans la place et les adresses du campus hospitalier."
+        },
+        {
+          "id": "fact_004",
+          "title": "Le réseau de transport souterrain de trois kilomètres de l’hôpital",
+          "text": "L’étendue du complexe hospitalier a progressivement nécessité une logistique propre. À partir de 1993, un réseau de tunnels souterrains d’environ trois kilomètres a été construit pour transporter les patients sur brancard ainsi que la nourriture, le linge, les médicaments et les déchets. En surface, un bus interne circule depuis 1977 ; depuis 2003, son service est relié au centre d’entrée principal. Ce réseau peu visible constitue un élément essentiel de l’immense campus clinique."
+        },
+        {
+          "id": "fact_005",
+          "title": "La persécution nazie a également frappé la médecine à Graz",
+          "text": "Après l’annexion de l’Autriche à l’Allemagne nazie en mars 1938, 17 % du corps enseignant et près d’un tiers des étudiants de la faculté de médecine furent renvoyés ou expulsés pour des raisons politiques, religieuses ou raciales. Parmi les personnes contraintes de partir figuraient les lauréats du prix Nobel Otto Loewi, Viktor Hess et Erwin Schrödinger. Cet épisode rappelle que l’histoire de la médecine universitaire est aussi marquée par les victimes d’un régime totalitaire."
+        },
+        {
+          "id": "fact_006",
+          "title": "Les compétences cliniques sont enseignées dans un centre de simulation",
+          "text": "L’Université médicale de Graz a créé un Clinical Skills Center, que l’établissement présente comme le premier de ce type en Autriche. Les étudiants peuvent y pratiquer des gestes cliniques et des compétences de communication dans un environnement pédagogique contrôlé avant de les appliquer auprès des patients. Le centre illustre le lien entre la longue tradition médicale de Graz et les méthodes modernes d’enseignement et de recherche."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Il campus dell’ospedale universitario e della medicina di Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "L’ospedale universitario del 1912, un complesso moderno per la sua epoca",
+          "text": "Sul sito dell’attuale ospedale universitario opera una struttura ospedaliera dal 1912. Dopo dieci anni di progettazione e lavori, entrò in funzione il 12 maggio come il più grande e moderno ospedale d’Europa dell’epoca. Il complesso di circa 60 ettari si distingueva per l’architettura Art Nouveau uniforme e per i propri impianti tecnici: disponeva di approvvigionamento idrico ed elettrico, azienda agricola, giardini e lavanderia. Nel 1913 contava 1.640 posti letto."
+        },
+        {
+          "id": "fact_002",
+          "title": "La medicina a Graz ha una tradizione che risale al 1863",
+          "text": "Le origini dell’attuale Università di Medicina di Graz risalgono alla fondazione della facoltà di medicina dell’Università di Graz, il 13 gennaio 1863. In precedenza, nel 1782, sotto Giuseppe II era stato introdotto lo studio medico-chirurgico. Il 1º gennaio 2004 la facoltà è diventata un’università autonoma. Questa lunga continuità unisce insegnamento, ricerca e assistenza clinica in uno dei principali centri medici austriaci."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopold Auenbrugger e la nascita della diagnosi tramite percussione",
+          "text": "Johann Leopold Auenbrugger nacque a Graz il 19 novembre 1722. Come medico a Vienna notò che percuotendo il torace si producono suoni diversi a seconda delle strutture sottostanti. Pubblicò il metodo nel 1761; oggi è noto come percussione. Inizialmente i contemporanei lo accolsero con scetticismo e la sua importanza fu riconosciuta solo in seguito. La percussione divenne una componente fondamentale dell’esame obiettivo. Il suo nome è ricordato nella piazza e negli indirizzi del complesso ospedaliero."
+        },
+        {
+          "id": "fact_004",
+          "title": "Il sistema di trasporto sotterraneo dell’ospedale, lungo tre chilometri",
+          "text": "L’estensione del complesso ospedaliero ha richiesto nel tempo una logistica propria. Dal 1993 è stato realizzato un sistema di gallerie sotterranee lungo circa tre chilometri, utilizzato per trasportare pazienti barellati e materiali come cibo, biancheria, medicinali e rifiuti. In superficie è attivo un autobus interno dal 1977; dal 2003 il servizio è collegato al centro d’ingresso principale. Questa rete poco visibile è una parte importante dell’enorme campus clinico."
+        },
+        {
+          "id": "fact_005",
+          "title": "La persecuzione nazista colpì anche la medicina di Graz",
+          "text": "Dopo l’annessione dell’Austria alla Germania nazista nel marzo 1938, il 17% dei docenti e quasi un terzo degli studenti della facoltà di medicina furono licenziati o espulsi per motivi politici, religiosi o razziali. Tra coloro che furono costretti a lasciare il paese vi erano anche i premi Nobel Otto Loewi, Viktor Hess ed Erwin Schrödinger. Questo capitolo ricorda che la storia della medicina universitaria non è soltanto una storia di progresso scientifico, ma anche di vittime di un regime totalitario."
+        },
+        {
+          "id": "fact_006",
+          "title": "Le competenze cliniche si apprendono in un centro di simulazione",
+          "text": "L’Università di Medicina di Graz ha istituito un Clinical Skills Center, che l’ateneo definisce il primo del suo genere in Austria. Gli studenti possono esercitarsi nelle procedure cliniche e nelle capacità comunicative in un ambiente didattico controllato prima di applicarle nell’assistenza ai pazienti. Il centro mostra il legame tra la lunga tradizione medica di Graz e i moderni metodi di formazione e ricerca."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "De campus van het academisch ziekenhuis en de medische universiteit in Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Het academisch ziekenhuis uit 1912, een modern complex voor zijn tijd",
+          "text": "Op de plaats van het huidige academische ziekenhuis is sinds 1912 een ziekenhuis gevestigd. Na tien jaar voorbereiding en bouw werd het op 12 mei in gebruik genomen als destijds het grootste en modernste ziekenhuis van Europa. Het complex van ongeveer 60 hectare viel op door zijn samenhangende art-nouveauarchitectuur en eigen technische voorzieningen: het had een eigen water- en elektriciteitsvoorziening, boerderij, tuinen en wasserij. In 1913 waren er 1.640 bedden."
+        },
+        {
+          "id": "fact_002",
+          "title": "De geneeskunde in Graz heeft een traditie die teruggaat tot 1863",
+          "text": "De wortels van de huidige Medische Universiteit Graz gaan terug tot de oprichting van de medische faculteit van de Universiteit Graz op 13 januari 1863. Daaraan vooraf ging de invoering van medisch-chirurgisch onderwijs onder Jozef II in 1782. Op 1 januari 2004 werd de faculteit een zelfstandige universiteit. Deze lange traditie verbindt onderwijs, onderzoek en klinische zorg in een van de belangrijkste medische centra van Oostenrijk."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopold Auenbrugger en het ontstaan van de percussiediagnostiek",
+          "text": "Johann Leopold Auenbrugger werd op 19 november 1722 in Graz geboren. Als arts in Wenen merkte hij dat het bekloppen van de borstkas verschillende klanken oplevert, afhankelijk van de onderliggende structuren. Hij publiceerde deze methode in 1761; tegenwoordig heet zij percussie. Tijdgenoten stonden er aanvankelijk sceptisch tegenover en de betekenis werd pas later erkend. Percussie werd een vast onderdeel van lichamelijk onderzoek. Zijn naam leeft voort in het plein en de adressen op het ziekenhuisterrein."
+        },
+        {
+          "id": "fact_004",
+          "title": "Het ondergrondse transportsysteem van drie kilometer",
+          "text": "Het uitgestrekte ziekenhuiscomplex had geleidelijk een eigen logistiek nodig. Vanaf 1993 werd een ondergronds tunnelsysteem van ongeveer drie kilometer aangelegd voor het vervoer van patiënten op brancards en materialen zoals voedsel, wasgoed, medicijnen en afval. Bovengronds rijdt sinds 1977 een interne ziekenhuisbus; sinds 2003 sluit de dienst aan op het centrale entreegebouw. Dit grotendeels onzichtbare netwerk is een belangrijk onderdeel van de enorme klinische campus."
+        },
+        {
+          "id": "fact_005",
+          "title": "De nazi-vervolging trof ook de geneeskunde in Graz",
+          "text": "Na de annexatie van Oostenrijk door nazi-Duitsland in maart 1938 werd 17 procent van het onderwijzend personeel en bijna een derde van de studenten van de medische faculteit ontslagen of verdreven om politieke, religieuze of raciale redenen. Onder degenen die moesten vertrekken waren ook Nobelprijswinnaars Otto Loewi, Viktor Hess en Erwin Schrödinger. Dit hoofdstuk herinnert eraan dat de geschiedenis van de academische geneeskunde niet alleen vooruitgang kent, maar ook slachtoffers van een totalitair regime."
+        },
+        {
+          "id": "fact_006",
+          "title": "Klinische vaardigheden worden geoefend in een simulatiecentrum",
+          "text": "De Medische Universiteit Graz richtte een Clinical Skills Center op, dat de universiteit omschrijft als het eerste in zijn soort in Oostenrijk. Studenten kunnen er klinische handelingen en communicatieve vaardigheden oefenen in een gecontroleerde leeromgeving voordat zij deze in de patiëntenzorg toepassen. Het centrum laat zien hoe de lange medische traditie van Graz verbonden wordt met moderne methoden van onderwijs en onderzoek."
+        }
+      ]
+    }
+  },
+  "district_type": "municipal_district",
+  "status": "validated"
 }
