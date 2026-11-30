@@ -373,3 +373,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveny **2 překladové texty** (ES/fact_001 a NL/fact_004). **Read-back PASS:** oba texty načteny zpět a ověřeny konkrétními kontrolními výrazy; české master texty a ostatní překlady beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 754** (1 712 + 42). Kumulativní počet cíleně opravených překladových textů nyní činí **235** (233 + 2).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68708 (Buchlovice, Buchlov, Břestek, Chabaně)
+
+- **68708:** porovnáno všech 48 cizojazyčných položek (8 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány zámek Buchlovice a schůzka ministrů Aehrenthala a Izvolského v roce 1908, hrad Buchlov, kaple sv. Barbory na Modle a rodové hrobky, sirné lázně Smraďavka/Leopoldov, Břestecká skála, sekvojovec na Chabaních, dějiny Břestku a přírodní rezervace Holý kopec s pravěkým hradištěm.
+- **fact_005:** opraven španělský překlad vegetace Břestecké skály. Původní „robledales-hayedos“ znamenalo dubovo-bukové lesy, zatímco český master uvádí karpatské dubohabřiny. Nově „robledales-carpeñales“ zachovává habr; ostatní jazyky měly správné dubohabřiny.
+- **fact_008:** opraven francouzský výraz „oppidum“ pro pravěké hradiště Holého kopce, protože mohl nepodloženě naznačovat konkrétní typ keltského opevněného sídla. Nově „site fortifié préhistorique“ zachovává neutrální význam českého „hradiště“.
+- Ostatní překlady zachovávají dataci a rodové vazby zámku, diplomatické jednání 15.–16. září 1908, královský status a nikdy nedobytý hrad Buchlov, čtyři hrobky pod kaplí sv. Barbory, sirný pramen popsaný roku 1580 Tomášem Jordánem z Klausenburgu, rozměry Břestecké skály a plochu přírodní památky, parametry sekvojovce (32 m, obvod 612 cm) i nejistotu tvrzení o jeho evropském prvenství podle objemu kmene.
+- Cíleně opraveny **2 překladové texty** (ES/fact_005 a FR/fact_008). **Read-back PASS:** oba texty načteny zpět a ověřeny konkrétními kontrolními výrazy; české master texty a ostatní překlady beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 802** (1 754 + 48). Kumulativní počet cíleně opravených překladových textů nyní činí **237** (235 + 2).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
