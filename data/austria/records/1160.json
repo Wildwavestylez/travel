@@ -1,4 +1,592 @@
 {
   "postcode": "1160",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Ottakring",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Yppenplatz",
+  "representative_point": {
+    "lat": 48.2141,
+    "lon": 16.3373
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "map_category": "technical_heritage",
+      "title": "Ottakringer Brauerei: pivovar založený roku 1837",
+      "text": "Ottakringer Brauerei patří k nejvýraznějším průmyslovým a kulturním symbolům šestnáctého vídeňského obvodu. Její počátky sahají do roku 1837, kdy klášter Klosterneuburg povolil mlynářskému mistru Heinrichu Plankovi založit pivovar. Areál se začal budovat na pozemku o rozloze přibližně 8 000 m² a v následujícím roce zahájil provoz. V té době měl Ottakring podobu malé předměstské obce s přibližně 150 domy. Pivovar přežil proměnu vesnického předměstí v průmyslový dělnický obvod a dodnes je posledním velkým pivovarem ve Vídni. Jeho areál dnes slouží také kulturním a společenským akcím.",
+      "sources": [
+        "https://www.ottakringerbrauerei.at/de/unsere-biere/ueber-ottakringer/",
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-16-2024.pdf"
+      ],
+      "location": {
+        "name": "Ottakringer Brauerei",
+        "address": "Ottakringer Platz 1, 1160 Wien, Austria",
+        "lat": 48.2147,
+        "lon": 16.3117,
+        "type": "brewery",
+        "accuracy": "approximate",
+        "source": "https://www.ottakringerbrauerei.at/de/unsere-biere/ueber-ottakringer/"
+      }
+    },
+    {
+      "id": "fact_002",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "map_category": "local_culture",
+      "title": "Brunnenmarkt a Yppenplatz: dlouhý pouliční trh s multikulturní historií",
+      "text": "Brunnenmarkt vznikl roku 1786 kolem veřejné studny na Thaliastraße a postupně se rozšířil do Brunnengasse. Studna, která dala trhu jméno, zanikla v roce 1880, samotné tržiště však dál rostlo a proměňovalo se spolu s obyvatelstvem Ottakringu. V severní části navazuje na Yppenplatz, kde se nacházejí zděné stálé tržní stánky. Bývalý Yppenmarkt byl s Brunnenmarktem sloučen v roce 2009 a po rozsáhlé obnově byl trh znovu otevřen v roce 2010. Dnešní trh měří přibližně 948 metrů a má kolem 170 stánků; jeho nabídka i atmosféra odrážejí dlouhodobé migrační a kulturní proměny Vídně.",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/brunnenmarkt-yppenplatz-1160",
+        "https://presse.wien.gv.at/2022/07/01/stadtgeschichte-aus-unterschiedlichen-blickwinkeln-erzaehlt-der-brunnenmarkt-im-wandel-gestern-heute-morgen",
+        "https://presse.wien.gv.at/presse/2003/04/02/buergerbeteiligung-im-brunnenviertel"
+      ],
+      "location": {
+        "name": "Brunnenmarkt – Yppenplatz",
+        "address": "Brunnengasse / Yppenplatz, 1160 Wien, Austria",
+        "lat": 48.2141,
+        "lon": 16.3373,
+        "type": "market",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/freizeit/brunnenmarkt-yppenplatz-1160"
+      }
+    },
+    {
+      "id": "fact_003",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "architecture",
+      "title": "Sandleitenhof: největší obecní obytný komplex první republiky",
+      "text": "Sandleitenhof v západním Ottakringu patří k nejvýznamnějším vídeňským obecním obytným souborům meziválečného období. Byl vybudován na konci 20. let 20. století a při dokončení nabízel téměř 1 600 bytů. V době svého vzniku byl označován za největší obecní obytný dům první rakouské republiky. Jeho rozsah a urbanistické řešení představují typický příklad vídeňské bytové politiky, která měla zlepšit nevyhovující podmínky dělnického obyvatelstva prostřednictvím rozsáhlé výstavby městských bytů. Sandleitenhof není jen obytným komplexem, ale také místem spojeným s politickými a společenskými dějinami Vídně, včetně únorových bojů roku 1934.",
+      "sources": [
+        "https://presse.wien.gv.at/2003/09/06/erfolgreiches-geburtstagsfest-75-jahre-sandleitenhof",
+        "https://www.wien.gv.at/freizeit/kongresspark",
+        "https://www.bezirksmuseum.at/museum/ottakring/"
+      ],
+      "location": {
+        "name": "Sandleitenhof",
+        "address": "Sandleitengasse, 1160 Wien, Austria",
+        "lat": 48.2162,
+        "lon": 16.3066,
+        "type": "residential_ensemble",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/freizeit/kongresspark"
+      }
+    },
+    {
+      "id": "fact_004",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "map_category": "sports_venue",
+      "title": "Kongreßpark a Kongreßbad: městská rekreace jako sociální politika",
+      "text": "Kongreßpark byl otevřen roku 1928 na území bývalého pískoviště a skládky, které bylo upraveno navážkou zeminy. Už od roku 1905 se s tímto prostorem počítalo jako se součástí vídeňského Zeleného pásu lesů a luk. Ve stejném roce 1928 zde podle plánů architekta Ericha Leischnera otevřelo Kongreßbad, známé také jako „Kongerl“. Park, koupaliště a sousední obytný komplex Sandleitenhof tvořily součást městské politiky zaměřené na zlepšení životních podmínek dělnických rodin. Koupaliště bylo navíc vybudováno v rámci mimořádného programu na zmírnění nezaměstnanosti. Jeho charakteristický hlavní trakt s červeno-bílými dřevěnými prvky je památkově chráněn.",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/kongresspark",
+        "https://presse.wien.gv.at/2009/08/07/historisch-interessante-badeorte-in-wien"
+      ],
+      "location": {
+        "name": "Kongreßbad",
+        "address": "Julius-Meinl-Gasse 7A, 1160 Wien, Austria",
+        "lat": 48.2138,
+        "lon": 16.3075,
+        "type": "swimming_pool",
+        "accuracy": "approximate",
+        "source": "https://presse.wien.gv.at/2009/08/07/historisch-interessante-badeorte-in-wien"
+      }
+    },
+    {
+      "id": "fact_005",
+      "category": "nature_and_landscape",
+      "priority": "B",
+      "map_category": "viewpoint_landscape",
+      "title": "Jubiläumswarte na Gallitzinbergu: vyhlídka nad západní Vídní",
+      "text": "Jubiläumswarte stojí na Gallitzinbergu ve výšce přibližně 494 metrů nad mořem a je jednou z výrazných vyhlídek západního okraje Vídně. Její jméno odkazuje na padesáté výročí vlády císaře Františka Josefa I. v roce 1898, kdy zde byla vztyčena první vyhlídková věž. Současná železobetonová věž byla vybudována v letech 1955–1956, měří přibližně 31 metrů a nabízí kruhový výhled na město i okolní krajinu. Věž leží na turistických trasách Vídeňského lesa a její okolí je spojeno také s městskou lesní školou, která byla otevřena v roce 1998 jako první zařízení svého druhu v Rakousku.",
+      "sources": [
+        "https://presse.wien.gv.at/2012/08/03/fertig-restauriert-jubilaeumswarte-wieder-fuer-besucher-geoeffnet",
+        "https://www.wien.gv.at/freizeit/stadtwanderweg4"
+      ],
+      "location": {
+        "name": "Jubiläumswarte",
+        "address": "Johann-Staud-Straße, 1160 Wien, Austria",
+        "lat": 48.2208,
+        "lon": 16.2677,
+        "type": "viewpoint",
+        "accuracy": "approximate",
+        "source": "https://presse.wien.gv.at/2012/08/03/fertig-restauriert-jubilaeumswarte-wieder-fuer-besucher-geoeffnet"
+      }
+    },
+    {
+      "id": "fact_006",
+      "category": "history",
+      "priority": "A",
+      "map_category": "historic_city",
+      "title": "Ottakring a Neulerchenfeld: od vesnic k průmyslovému dělnickému obvodu",
+      "text": "Ottakring je písemně doložen už v letech 1147–1167. Po staletí si zachovával vesnický charakter, který se v 19. století rychle změnil s industrializací a růstem obyvatelstva. Velký požár roku 1835 zničil značnou část tehdejšího Ottakringu. Roku 1849 se Ottakring a sousední Neulerchenfeld staly samostatnými obcemi; následně zde vznikaly továrny, nájemní domy a dělnické spolky. V roce 1892 byly obě obce připojeny k Vídni a vytvořily šestnáctý městský obvod. V roce 1910 dosáhl Ottakring historického populačního maxima 179 045 obyvatel. Kontrast mezi hustě zastavěným východem a zelenějšími svahy Wilhelminenbergu je dodnes patrný v charakteru obvodu.",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-16-2024.pdf",
+        "https://www.wien.gv.at/statistik/bezirk-ottakring",
+        "https://www.bezirksmuseum.at/museum/ottakring/"
+      ],
+      "location": {
+        "name": "Ottakringer Straße – historické jádro Ottakringu",
+        "address": null,
+        "lat": 48.2118,
+        "lon": 16.3194,
+        "type": "historic_district",
+        "accuracy": "area_representative",
+        "source": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-16-2024.pdf"
+      }
+    },
+    {
+      "id": "fact_007",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "museum",
+      "title": "Bezirksmuseum Ottakring: paměť vinařské vesnice, řemesel a průmyslu",
+      "text": "Bezirksmuseum Ottakring vypráví dějiny někdejších obcí Ottakring a Neulerchenfeld i jejich proměnu v šestnáctý vídeňský obvod. Muzeum bylo poprvé otevřeno 9. května 1937 po intenzivním sběru předmětů a dokumentů za podpory místních obyvatel. Za druhé světové války muselo být uzavřeno a po válce se přestěhovalo do budovy okresního úřadu na Richard-Wagner-Platz, kde bylo znovu otevřeno 18. května 1952. Expozice připomíná mimo jiné místní vinařství, tradiční výrobu harmonik, perleťářský podnik Krehan a řemeslné dílny. Sbírky tak ukazují, jak se venkovské předměstí proměnilo v průmyslovou a hustě obydlenou část metropole.",
+      "sources": [
+        "https://www.bezirksmuseum.at/museum/ottakring/",
+        "https://www.bezirksmuseum.at/besuchen/oeffnungszeiten-und-kontakt/"
+      ],
+      "location": {
+        "name": "Bezirksmuseum Ottakring",
+        "address": "Richard-Wagner-Platz 19b, 1160 Wien, Austria",
+        "lat": 48.2112,
+        "lon": 16.3191,
+        "type": "museum",
+        "accuracy": "approximate",
+        "source": "https://www.bezirksmuseum.at/museum/ottakring/"
+      }
+    },
+    {
+      "id": "fact_008",
+      "category": "history",
+      "priority": "B",
+      "map_category": "science_site",
+      "title": "Wilhelminenspital – dnešní Klinik Ottakring: nemocnice otevřená roku 1891",
+      "text": "Wilhelminenspital byl otevřen v roce 1891 jako významná městská nemocnice pro rychle rostoucí západní předměstí Vídně. Jeho vznik souvisel s prudkým nárůstem obyvatelstva a potřebou dostupné veřejné zdravotní péče v průmyslových čtvrtích. Areál se v průběhu 20. století rozšiřoval a modernizoval; od roku 2020 nese název Klinik Ottakring. Nemocniční komplex je důležitou součástí místní historie sociální infrastruktury a připomíná, že proměna Ottakringu v moderní městský obvod nebyla spojena pouze s továrnami a dělnickým bydlením, ale také s budováním veřejných služeb.",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-16-2024.pdf",
+        "https://www.wien.gv.at/statistik/bezirk-ottakring"
+      ],
+      "location": {
+        "name": "Klinik Ottakring",
+        "address": "Montleartstraße 37, 1160 Wien, Austria",
+        "lat": 48.2136,
+        "lon": 16.3082,
+        "type": "hospital",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/statistik/bezirk-ottakring"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post – offizieller Filialen-Webdruck (22.03.2022) führt die Filiale 1160 an Neulerchenfelder Straße 63, 1160 Wien; weitere eigenständige Filialcodes 1163, 1165 und 1166 sind gesondert aufgeführt. Dies belegt die postalische Zuordnung der Filiale, nicht eine PLZ-Polygon-Grenze.",
+    "geographic_test_data": false,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post",
+    "postcode_source_dataset": "Postfilialen mit Post-Webdruck",
+    "postcode_source_release": "22.03.2022",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Die Post-Unterlagen vom 22.03.2022 führen die Filiale 1160 an Neulerchenfelder Straße 63, Wien. Der historische Filialnachweis belegt die Zuordnung und die damalige Anschrift; ein aktueller Betriebsstatus wurde damit nicht bestätigt.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Stadt Wien und Statistik Austria: Ottakring ist der 16. Gemeindebezirk der Statutarstadt Wien. Es wird keine exakte PLZ-Polygonabgrenzung behauptet."
+  },
+  "sources": [
+    {
+      "title": "Stadt Wien – Ottakring in Zahlen / Geschichte des 16. Bezirks",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-16-2024.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Ottakringer Brauerei – Über Ottakringer und Unternehmensgeschichte",
+      "url": "https://www.ottakringerbrauerei.at/de/unsere-biere/ueber-ottakringer/",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Brunnenmarkt und Yppenplatz",
+      "url": "https://www.wien.gv.at/freizeit/brunnenmarkt-yppenplatz-1160",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Der Brunnenmarkt im Wandel",
+      "url": "https://presse.wien.gv.at/2022/07/01/stadtgeschichte-aus-unterschiedlichen-blickwinkeln-erzaehlt-der-brunnenmarkt-im-wandel-gestern-heute-morgen",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 75 Jahre Sandleitenhof",
+      "url": "https://presse.wien.gv.at/2003/09/06/erfolgreiches-geburtstagsfest-75-jahre-sandleitenhof",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Kongreßpark",
+      "url": "https://www.wien.gv.at/freizeit/kongresspark",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Historisch interessante Badeorte: Kongreßbad",
+      "url": "https://presse.wien.gv.at/2009/08/07/historisch-interessante-badeorte-in-wien",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Jubiläumswarte: Geschichte und Restaurierung",
+      "url": "https://presse.wien.gv.at/2012/08/03/fertig-restauriert-jubilaeumswarte-wieder-fuer-besucher-geoeffnet",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Stadtwanderweg 4 und Jubiläumswarte",
+      "url": "https://www.wien.gv.at/freizeit/stadtwanderweg4",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Bezirksmuseen – Bezirksmuseum Ottakring",
+      "url": "https://www.bezirksmuseum.at/museum/ottakring/",
+      "type": "museum"
+    },
+    {
+      "title": "Wiener Bezirksmuseen – Öffnungszeiten und Adresse Bezirksmuseum Ottakring",
+      "url": "https://www.bezirksmuseum.at/besuchen/oeffnungszeiten-und-kontakt/",
+      "type": "museum"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (22.03.2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Ottakring in Zahlen",
+      "url": "https://www.wien.gv.at/statistik/bezirk-ottakring",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Geschichte und Entwicklung des Brunnenviertels",
+      "url": "https://presse.wien.gv.at/presse/2003/04/02/buergerbeteiligung-im-brunnenviertel",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Yppenplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ottakringer Brauerei: pivovar založený roku 1837",
+          "text": "Ottakringer Brauerei patří k nejvýraznějším průmyslovým a kulturním symbolům šestnáctého vídeňského obvodu. Její počátky sahají do roku 1837, kdy klášter Klosterneuburg povolil mlynářskému mistru Heinrichu Plankovi založit pivovar. Areál se začal budovat na pozemku o rozloze přibližně 8 000 m² a v následujícím roce zahájil provoz. V té době měl Ottakring podobu malé předměstské obce s přibližně 150 domy. Pivovar přežil proměnu vesnického předměstí v průmyslový dělnický obvod a dodnes je posledním velkým pivovarem ve Vídni. Jeho areál dnes slouží také kulturním a společenským akcím."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brunnenmarkt a Yppenplatz: dlouhý pouliční trh s multikulturní historií",
+          "text": "Brunnenmarkt vznikl roku 1786 kolem veřejné studny na Thaliastraße a postupně se rozšířil do Brunnengasse. Studna, která dala trhu jméno, zanikla v roce 1880, samotné tržiště však dál rostlo a proměňovalo se spolu s obyvatelstvem Ottakringu. V severní části navazuje na Yppenplatz, kde se nacházejí zděné stálé tržní stánky. Bývalý Yppenmarkt byl s Brunnenmarktem sloučen v roce 2009 a po rozsáhlé obnově byl trh znovu otevřen v roce 2010. Dnešní trh měří přibližně 948 metrů a má kolem 170 stánků; jeho nabídka i atmosféra odrážejí dlouhodobé migrační a kulturní proměny Vídně."
+        },
+        {
+          "id": "fact_003",
+          "title": "Sandleitenhof: největší obecní obytný komplex první republiky",
+          "text": "Sandleitenhof v západním Ottakringu patří k nejvýznamnějším vídeňským obecním obytným souborům meziválečného období. Byl vybudován na konci 20. let 20. století a při dokončení nabízel téměř 1 600 bytů. V době svého vzniku byl označován za největší obecní obytný dům první rakouské republiky. Jeho rozsah a urbanistické řešení představují typický příklad vídeňské bytové politiky, která měla zlepšit nevyhovující podmínky dělnického obyvatelstva prostřednictvím rozsáhlé výstavby městských bytů. Sandleitenhof není jen obytným komplexem, ale také místem spojeným s politickými a společenskými dějinami Vídně, včetně únorových bojů roku 1934."
+        },
+        {
+          "id": "fact_004",
+          "title": "Kongreßpark a Kongreßbad: městská rekreace jako sociální politika",
+          "text": "Kongreßpark byl otevřen roku 1928 na území bývalého pískoviště a skládky, které bylo upraveno navážkou zeminy. Už od roku 1905 se s tímto prostorem počítalo jako se součástí vídeňského Zeleného pásu lesů a luk. Ve stejném roce 1928 zde podle plánů architekta Ericha Leischnera otevřelo Kongreßbad, známé také jako „Kongerl“. Park, koupaliště a sousední obytný komplex Sandleitenhof tvořily součást městské politiky zaměřené na zlepšení životních podmínek dělnických rodin. Koupaliště bylo navíc vybudováno v rámci mimořádného programu na zmírnění nezaměstnanosti. Jeho charakteristický hlavní trakt s červeno-bílými dřevěnými prvky je památkově chráněn."
+        },
+        {
+          "id": "fact_005",
+          "title": "Jubiläumswarte na Gallitzinbergu: vyhlídka nad západní Vídní",
+          "text": "Jubiläumswarte stojí na Gallitzinbergu ve výšce přibližně 494 metrů nad mořem a je jednou z výrazných vyhlídek západního okraje Vídně. Její jméno odkazuje na padesáté výročí vlády císaře Františka Josefa I. v roce 1898, kdy zde byla vztyčena první vyhlídková věž. Současná železobetonová věž byla vybudována v letech 1955–1956, měří přibližně 31 metrů a nabízí kruhový výhled na město i okolní krajinu. Věž leží na turistických trasách Vídeňského lesa a její okolí je spojeno také s městskou lesní školou, která byla otevřena v roce 1998 jako první zařízení svého druhu v Rakousku."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ottakring a Neulerchenfeld: od vesnic k průmyslovému dělnickému obvodu",
+          "text": "Ottakring je písemně doložen už v letech 1147–1167. Po staletí si zachovával vesnický charakter, který se v 19. století rychle změnil s industrializací a růstem obyvatelstva. Velký požár roku 1835 zničil značnou část tehdejšího Ottakringu. Roku 1849 se Ottakring a sousední Neulerchenfeld staly samostatnými obcemi; následně zde vznikaly továrny, nájemní domy a dělnické spolky. V roce 1892 byly obě obce připojeny k Vídni a vytvořily šestnáctý městský obvod. V roce 1910 dosáhl Ottakring historického populačního maxima 179 045 obyvatel. Kontrast mezi hustě zastavěným východem a zelenějšími svahy Wilhelminenbergu je dodnes patrný v charakteru obvodu."
+        },
+        {
+          "id": "fact_007",
+          "title": "Bezirksmuseum Ottakring: paměť vinařské vesnice, řemesel a průmyslu",
+          "text": "Bezirksmuseum Ottakring vypráví dějiny někdejších obcí Ottakring a Neulerchenfeld i jejich proměnu v šestnáctý vídeňský obvod. Muzeum bylo poprvé otevřeno 9. května 1937 po intenzivním sběru předmětů a dokumentů za podpory místních obyvatel. Za druhé světové války muselo být uzavřeno a po válce se přestěhovalo do budovy okresního úřadu na Richard-Wagner-Platz, kde bylo znovu otevřeno 18. května 1952. Expozice připomíná mimo jiné místní vinařství, tradiční výrobu harmonik, perleťářský podnik Krehan a řemeslné dílny. Sbírky tak ukazují, jak se venkovské předměstí proměnilo v průmyslovou a hustě obydlenou část metropole."
+        },
+        {
+          "id": "fact_008",
+          "title": "Wilhelminenspital – dnešní Klinik Ottakring: nemocnice otevřená roku 1891",
+          "text": "Wilhelminenspital byl otevřen v roce 1891 jako významná městská nemocnice pro rychle rostoucí západní předměstí Vídně. Jeho vznik souvisel s prudkým nárůstem obyvatelstva a potřebou dostupné veřejné zdravotní péče v průmyslových čtvrtích. Areál se v průběhu 20. století rozšiřoval a modernizoval; od roku 2020 nese název Klinik Ottakring. Nemocniční komplex je důležitou součástí místní historie sociální infrastruktury a připomíná, že proměna Ottakringu v moderní městský obvod nebyla spojena pouze s továrnami a dělnickým bydlením, ale také s budováním veřejných služeb."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Yppenplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ottakringer Brauerei: eine Brauerei aus dem Jahr 1837",
+          "text": "Die Ottakringer Brauerei zählt zu den prägenden Industrie- und Kultursymbolen des 16. Wiener Gemeindebezirks. Ihre Geschichte begann 1837, als das Stift Klosterneuburg dem aus Rannersdorf stammenden Müllermeister Heinrich Plank die Gründung einer Brauerei genehmigte. Die Anlage entstand auf einem rund 8.000 Quadratmeter großen Grundstück und nahm im folgenden Jahr den Betrieb auf. Damals war Ottakring noch ein kleiner Vorort mit etwa 150 Häusern. Die Brauerei überstand den Wandel vom Dorf zum industriell geprägten Arbeiterbezirk und ist heute die letzte große Brauerei Wiens. Das Gelände dient inzwischen auch als Veranstaltungsort für Kultur und Gesellschaft."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brunnenmarkt und Yppenplatz: ein langer Straßenmarkt mit multikultureller Geschichte",
+          "text": "Der Brunnenmarkt entstand 1786 rund um einen öffentlichen Brunnen in der Thaliastraße und breitete sich später in die Brunnengasse aus. Der namensgebende Brunnen verschwand 1880, der Markt entwickelte sich jedoch gemeinsam mit der Bevölkerung Ottakrings weiter. Im Norden schließt der Yppenplatz an, wo sich die einzigen gemauerten Marktstände befinden. Der frühere Yppenmarkt wurde 2009 mit dem Brunnenmarkt zusammengelegt; nach einer umfassenden Sanierung wurde der Markt 2010 neu eröffnet. Heute ist er rund 948 Meter lang und umfasst etwa 170 Stände. Angebot und Atmosphäre spiegeln die langjährigen Migrations- und Kulturveränderungen Wiens wider."
+        },
+        {
+          "id": "fact_003",
+          "title": "Sandleitenhof: die größte kommunale Wohnhausanlage der Ersten Republik",
+          "text": "Der Sandleitenhof im westlichen Ottakring zählt zu den bedeutendsten Wiener Gemeindebauten der Zwischenkriegszeit. Er wurde gegen Ende der 1920er-Jahre errichtet und bot bei seiner Fertigstellung fast 1.600 Wohnungen. Damals galt er als größte kommunale Wohnhausanlage der Ersten Österreichischen Republik. Seine Größe und städtebauliche Gestaltung stehen beispielhaft für die Wiener Wohnungspolitik, die durch umfangreichen Gemeindewohnbau die schwierigen Lebensbedingungen der Arbeiterschaft verbessern sollte. Der Sandleitenhof ist nicht nur eine Wohnanlage, sondern auch ein Ort der politischen und gesellschaftlichen Geschichte Wiens, unter anderem im Zusammenhang mit den Februarkämpfen 1934."
+        },
+        {
+          "id": "fact_004",
+          "title": "Kongreßpark und Kongreßbad: städtische Erholung als Sozialpolitik",
+          "text": "Der Kongreßpark wurde 1928 auf einem ehemaligen Sandgewinnungs- und Deponiegelände eröffnet, das zuvor mit Erdreich verbessert worden war. Bereits 1905 war die Fläche als Teil des Wiener Wald- und Wiesengürtels vorgesehen. Im selben Jahr 1928 eröffnete hier nach Plänen des Architekten Erich Leischner das Kongreßbad, auch „Kongerl“ genannt. Park, Bad und die benachbarte Wohnhausanlage Sandleitenhof waren Teil einer Stadtpolitik, die die Lebensbedingungen der Arbeiterfamilien verbessern sollte. Das Bad wurde außerdem im Rahmen eines außerordentlichen Programms zur Linderung der Arbeitslosigkeit errichtet. Sein charakteristischer Haupttrakt mit rot-weißen Holzelementen steht unter Denkmalschutz."
+        },
+        {
+          "id": "fact_005",
+          "title": "Jubiläumswarte am Gallitzinberg: Aussicht über das westliche Wien",
+          "text": "Die Jubiläumswarte steht am Gallitzinberg auf etwa 494 Metern Seehöhe und zählt zu den markanten Aussichtspunkten am westlichen Stadtrand Wiens. Ihr Name erinnert an das 50-jährige Regierungsjubiläum Kaiser Franz Josephs I. im Jahr 1898, zu dem hier ein erster Aussichtsturm errichtet wurde. Der heutige Stahlbetonturm entstand 1955–1956, ist rund 31 Meter hoch und bietet einen Rundblick über die Stadt und die umliegende Landschaft. Die Warte liegt an Wanderwegen im Wienerwald; in ihrer Nähe befindet sich auch die 1998 eröffnete Waldschule Ottakring, die als erste Einrichtung dieser Art in Österreich gilt."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ottakring und Neulerchenfeld: vom Dorf zum industriellen Arbeiterbezirk",
+          "text": "Ottakring ist bereits für die Jahre 1147–1167 urkundlich belegt. Über Jahrhunderte bewahrte der Ort seinen dörflichen Charakter, der sich im 19. Jahrhundert durch Industrialisierung und Bevölkerungswachstum rasch veränderte. Ein großer Brand zerstörte 1835 weite Teile des damaligen Ottakrings. 1849 wurden Ottakring und das benachbarte Neulerchenfeld selbstständige Gemeinden; anschließend entstanden Fabriken, Mietshäuser und Arbeitervereine. 1892 wurden beide Gemeinden nach Wien eingemeindet und bildeten den 16. Bezirk. 1910 erreichte Ottakring mit 179.045 Einwohnern einen historischen Höchststand. Der Gegensatz zwischen dem dicht bebauten Osten und den grüneren Hängen des Wilhelminenbergs prägt den Bezirk bis heute."
+        },
+        {
+          "id": "fact_007",
+          "title": "Bezirksmuseum Ottakring: Erinnerung an Weinbau, Handwerk und Industrie",
+          "text": "Das Bezirksmuseum Ottakring erzählt die Geschichte der ehemaligen Gemeinden Ottakring und Neulerchenfeld und deren Entwicklung zum 16. Wiener Gemeindebezirk. Nach intensiver Sammeltätigkeit und mit Unterstützung der Bevölkerung wurde das Museum am 9. Mai 1937 erstmals eröffnet. Während des Zweiten Weltkriegs musste es schließen; nach dem Krieg übersiedelte es in das Amtshaus am Richard-Wagner-Platz und wurde dort am 18. Mai 1952 wiedereröffnet. Die Ausstellung erinnert unter anderem an den Weinbau, eine original erhaltene Harmonika-Werkstatt, die Perlmutterwarenfabrik Krehan und verschiedene Handwerksbetriebe. Die Sammlungen zeigen, wie aus einem ländlichen Vorort ein industriell geprägter und dicht besiedelter Teil der Metropole wurde."
+        },
+        {
+          "id": "fact_008",
+          "title": "Wilhelminenspital – heute Klinik Ottakring: ein Krankenhaus seit 1891",
+          "text": "Das Wilhelminenspital wurde 1891 als bedeutendes städtisches Krankenhaus für die rasch wachsenden westlichen Vororte Wiens eröffnet. Seine Gründung stand im Zusammenhang mit dem starken Bevölkerungswachstum und dem Bedarf an zugänglicher öffentlicher Gesundheitsversorgung in den Industrievierteln. Im 20. Jahrhundert wurde die Anlage erweitert und modernisiert; seit 2020 trägt sie den Namen Klinik Ottakring. Der Krankenhauskomplex ist ein wichtiger Teil der lokalen Geschichte der sozialen Infrastruktur. Er erinnert daran, dass die Entwicklung Ottakrings zum modernen Stadtbezirk nicht nur mit Fabriken und Arbeiterwohnungen, sondern auch mit dem Ausbau öffentlicher Dienstleistungen verbunden war."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Yppenplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ottakringer Brewery: a brewery founded in 1837",
+          "text": "The Ottakringer Brewery is one of the defining industrial and cultural landmarks of Vienna’s 16th district. Its origins date to 1837, when Klosterneuburg Abbey granted miller Heinrich Plank, originally from Rannersdorf, permission to establish a brewery. The complex was developed on a site of about 8,000 square metres and began operating the following year. At the time, Ottakring was still a small suburb with around 150 houses. The brewery survived the transformation from village to industrial working-class district and remains Vienna’s last large brewery. Today its grounds also host cultural and social events."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brunnenmarkt and Yppenplatz: a long street market with a multicultural history",
+          "text": "Brunnenmarkt began in 1786 around a public fountain on Thaliastraße and gradually expanded into Brunnengasse. The fountain that gave the market its name disappeared in 1880, but the market continued to evolve with Ottakring’s population. At its northern end it meets Yppenplatz, home to the market’s only permanently built stalls. The former Yppenmarkt merged with Brunnenmarkt in 2009, and after major renovation the market reopened in 2010. Today it is about 948 metres long and has around 170 stalls. Its range of goods and atmosphere reflect Vienna’s long history of migration and cultural change."
+        },
+        {
+          "id": "fact_003",
+          "title": "Sandleitenhof: the largest municipal housing complex of the First Republic",
+          "text": "Sandleitenhof in western Ottakring is one of Vienna’s most important municipal housing complexes from the interwar period. Built towards the end of the 1920s, it provided almost 1,600 apartments when completed. At the time it was described as the largest municipal housing estate of the First Austrian Republic. Its scale and urban design exemplify Vienna’s housing policy, which sought to improve the difficult living conditions of working-class families through large-scale public housing. Sandleitenhof is not merely a residential complex but also a place connected with Vienna’s political and social history, including the February fighting of 1934."
+        },
+        {
+          "id": "fact_004",
+          "title": "Kongreßpark and Kongreßbad: public recreation as social policy",
+          "text": "Kongreßpark opened in 1928 on a former sand-extraction site and rubbish dump that had been improved with layers of soil. The area had already been planned in 1905 as part of Vienna’s green belt of woods and meadows. In the same year, the Kongreßbad, also known as the “Kongerl”, opened here to designs by architect Erich Leischner. The park, swimming pool and neighbouring Sandleitenhof housing complex were part of municipal policies intended to improve working families’ living conditions. The pool was also built as part of an extraordinary programme to alleviate unemployment. Its distinctive main building, with red-and-white timber elements, is protected as a monument."
+        },
+        {
+          "id": "fact_005",
+          "title": "Jubiläumswarte on Gallitzinberg: views over western Vienna",
+          "text": "Jubiläumswarte stands on Gallitzinberg at an elevation of about 494 metres and is one of the notable viewpoints on Vienna’s western edge. Its name recalls the 50th anniversary of Emperor Franz Joseph I’s reign in 1898, when the first observation tower was erected here. The present reinforced-concrete tower was built in 1955–1956, is about 31 metres high and offers panoramic views of the city and surrounding landscape. The tower lies on walking routes through the Vienna Woods; nearby is the Ottakring Forest School, opened in 1998 as Austria’s first facility of its kind."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ottakring and Neulerchenfeld: from villages to an industrial working-class district",
+          "text": "Ottakring is documented in written sources as early as 1147–1167. For centuries it retained a village character, which changed rapidly in the 19th century with industrialisation and population growth. A major fire destroyed large parts of Ottakring in 1835. In 1849 Ottakring and neighbouring Neulerchenfeld became independent municipalities; factories, tenement housing and workers’ associations subsequently emerged. In 1892 both municipalities were incorporated into Vienna and formed the 16th district. In 1910 Ottakring reached a historic population peak of 179,045. The contrast between the densely built eastern area and the greener slopes of Wilhelminenberg remains visible today."
+        },
+        {
+          "id": "fact_007",
+          "title": "Ottakring District Museum: preserving the memory of vineyards, crafts and industry",
+          "text": "The Ottakring District Museum tells the story of the former municipalities of Ottakring and Neulerchenfeld and their transformation into Vienna’s 16th district. After an intensive collecting effort supported by local residents, the museum first opened on 9 May 1937. It had to close during the Second World War and moved after the war to the district office at Richard-Wagner-Platz, where it reopened on 18 May 1952. Exhibits include material on local wine-growing, an original harmonica workshop, the Krehan mother-of-pearl factory and traditional crafts. The collections show how a rural suburb became an industrial and densely populated part of the metropolis."
+        },
+        {
+          "id": "fact_008",
+          "title": "Wilhelminenspital – now Klinik Ottakring: a hospital opened in 1891",
+          "text": "Wilhelminenspital opened in 1891 as a major municipal hospital serving Vienna’s rapidly growing western suburbs. Its foundation reflected the sharp rise in population and the need for accessible public healthcare in industrial districts. The complex was expanded and modernised during the 20th century; since 2020 it has been called Klinik Ottakring. The hospital is an important part of the district’s social-infrastructure history. It shows that Ottakring’s transformation into a modern urban district involved not only factories and workers’ housing but also the development of public services."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Yppenplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Cervecería Ottakringer: una fábrica fundada en 1837",
+          "text": "La cervecería Ottakringer es uno de los símbolos industriales y culturales del distrito 16 de Viena. Sus orígenes se remontan a 1837, cuando la abadía de Klosterneuburg autorizó al molinero Heinrich Plank, originario de Rannersdorf, a fundar una cervecería. El complejo se construyó en un terreno de unos 8.000 metros cuadrados y comenzó a funcionar al año siguiente. En aquella época Ottakring todavía era un pequeño suburbio de unas 150 casas. La cervecería sobrevivió a la transformación del pueblo en un distrito industrial y obrero y sigue siendo la última gran cervecería de Viena. Hoy sus instalaciones también acogen actos culturales y sociales."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brunnenmarkt y Yppenplatz: un largo mercado callejero de historia multicultural",
+          "text": "Brunnenmarkt nació en 1786 alrededor de una fuente pública en Thaliastraße y se extendió gradualmente por Brunnengasse. La fuente que dio nombre al mercado desapareció en 1880, pero el mercado siguió evolucionando junto con la población de Ottakring. En su extremo norte conecta con Yppenplatz, donde se encuentran los únicos puestos de mercado construidos de forma permanente. El antiguo mercado de Yppen se unió a Brunnenmarkt en 2009 y, tras una amplia renovación, el mercado reabrió en 2010. Hoy mide unos 948 metros y cuenta con alrededor de 170 puestos. Su oferta y ambiente reflejan la larga historia de migración y cambio cultural de Viena."
+        },
+        {
+          "id": "fact_003",
+          "title": "Sandleitenhof: el mayor conjunto municipal de viviendas de la Primera República",
+          "text": "Sandleitenhof, en el oeste de Ottakring, es uno de los conjuntos de vivienda municipal más importantes de Viena del periodo de entreguerras. Se construyó a finales de la década de 1920 y, al completarse, ofrecía casi 1.600 viviendas. En aquella época se describía como el mayor conjunto municipal de viviendas de la Primera República austríaca. Su escala y diseño urbano ejemplifican la política de vivienda de Viena, que pretendía mejorar las difíciles condiciones de vida de las familias trabajadoras mediante grandes proyectos de vivienda pública. Sandleitenhof no es solo un conjunto residencial, sino también un lugar vinculado a la historia política y social de Viena, incluidos los combates de febrero de 1934."
+        },
+        {
+          "id": "fact_004",
+          "title": "Kongreßpark y Kongreßbad: el ocio público como política social",
+          "text": "Kongreßpark se inauguró en 1928 en un antiguo lugar de extracción de arena y vertedero que se acondicionó con capas de tierra. Ya en 1905 se había previsto que el terreno formara parte del cinturón verde de bosques y praderas de Viena. Ese mismo año abrió aquí Kongreßbad, también conocido como «Kongerl», según el proyecto del arquitecto Erich Leischner. El parque, la piscina y el conjunto residencial Sandleitenhof formaban parte de una política municipal destinada a mejorar las condiciones de vida de las familias trabajadoras. La piscina también se construyó dentro de un programa extraordinario para aliviar el desempleo. Su edificio principal, con elementos de madera rojos y blancos, está protegido como monumento."
+        },
+        {
+          "id": "fact_005",
+          "title": "Jubiläumswarte en Gallitzinberg: vistas sobre el oeste de Viena",
+          "text": "Jubiläumswarte se encuentra en Gallitzinberg, a unos 494 metros sobre el nivel del mar, y es uno de los miradores destacados del oeste de Viena. Su nombre recuerda el 50.º aniversario del reinado del emperador Francisco José I en 1898, cuando se levantó aquí la primera torre de observación. La torre actual de hormigón armado se construyó entre 1955 y 1956, mide unos 31 metros y ofrece vistas panorámicas de la ciudad y del paisaje circundante. Está situada en rutas de senderismo del Bosque de Viena; cerca se encuentra la Escuela Forestal de Ottakring, inaugurada en 1998 como la primera institución de este tipo en Austria."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ottakring y Neulerchenfeld: de pueblos a distrito industrial y obrero",
+          "text": "Ottakring aparece documentado por escrito ya entre 1147 y 1167. Durante siglos conservó un carácter rural, que cambió rápidamente en el siglo XIX debido a la industrialización y al crecimiento de la población. Un gran incendio destruyó buena parte de Ottakring en 1835. En 1849 Ottakring y la vecina Neulerchenfeld se convirtieron en municipios independientes; después surgieron fábricas, viviendas de alquiler y asociaciones obreras. En 1892 ambos municipios se incorporaron a Viena y formaron el distrito 16. En 1910 Ottakring alcanzó un máximo histórico de 179.045 habitantes. El contraste entre el este densamente edificado y las laderas más verdes de Wilhelminenberg sigue siendo visible hoy."
+        },
+        {
+          "id": "fact_007",
+          "title": "Museo del distrito de Ottakring: memoria de viñedos, oficios e industria",
+          "text": "El Museo del Distrito de Ottakring narra la historia de los antiguos municipios de Ottakring y Neulerchenfeld y su transformación en el distrito 16 de Viena. Tras una intensa labor de recopilación apoyada por la población local, el museo abrió por primera vez el 9 de mayo de 1937. Tuvo que cerrar durante la Segunda Guerra Mundial y, después de la guerra, se trasladó al ayuntamiento distrital de Richard-Wagner-Platz, donde reabrió el 18 de mayo de 1952. La exposición incluye materiales sobre la viticultura local, un taller original de fabricación de acordeones, la fábrica de artículos de nácar Krehan y distintos oficios tradicionales. Las colecciones muestran cómo un suburbio rural se convirtió en una parte industrial y densamente poblada de la metrópoli."
+        },
+        {
+          "id": "fact_008",
+          "title": "Wilhelminenspital, hoy Klinik Ottakring: un hospital inaugurado en 1891",
+          "text": "Wilhelminenspital abrió en 1891 como un importante hospital municipal para los suburbios occidentales de Viena, en rápido crecimiento. Su creación respondió al fuerte aumento de la población y a la necesidad de atención sanitaria pública accesible en los barrios industriales. El complejo se amplió y modernizó durante el siglo XX; desde 2020 se llama Klinik Ottakring. El hospital forma parte importante de la historia de la infraestructura social del distrito. Recuerda que la transformación de Ottakring en un distrito urbano moderno no estuvo ligada solo a fábricas y viviendas obreras, sino también al desarrollo de servicios públicos."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Yppenplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Brasserie Ottakringer : une brasserie fondée en 1837",
+          "text": "La brasserie Ottakringer est l’un des symboles industriels et culturels du 16e arrondissement de Vienne. Son histoire commence en 1837, lorsque l’abbaye de Klosterneuburg autorisa le maître meunier Heinrich Plank, originaire de Rannersdorf, à fonder une brasserie. Le complexe fut aménagé sur un terrain d’environ 8 000 m² et entra en activité l’année suivante. À cette époque, Ottakring était encore un petit faubourg d’environ 150 maisons. La brasserie a survécu à la transformation du village en quartier industriel et ouvrier et demeure la dernière grande brasserie de Vienne. Son site accueille aujourd’hui également des événements culturels et sociaux."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brunnenmarkt et Yppenplatz : un long marché de rue à l’histoire multiculturelle",
+          "text": "Le Brunnenmarkt est né en 1786 autour d’une fontaine publique de la Thaliastraße et s’est progressivement étendu dans la Brunnengasse. La fontaine qui lui a donné son nom a disparu en 1880, mais le marché a continué à évoluer avec la population d’Ottakring. Au nord, il rejoint la Yppenplatz, où se trouvent les seuls étals maçonnés permanents du marché. L’ancien Yppenmarkt a fusionné avec le Brunnenmarkt en 2009 ; après une rénovation complète, le marché a rouvert en 2010. Il mesure aujourd’hui environ 948 mètres et compte près de 170 étals. Son offre et son ambiance reflètent la longue histoire migratoire et les transformations culturelles de Vienne."
+        },
+        {
+          "id": "fact_003",
+          "title": "Sandleitenhof : le plus grand ensemble municipal de logements de la Première République",
+          "text": "Le Sandleitenhof, dans l’ouest d’Ottakring, est l’un des ensembles de logements municipaux les plus importants de Vienne pendant l’entre-deux-guerres. Construit à la fin des années 1920, il comptait près de 1 600 appartements à son achèvement. Il était alors considéré comme le plus grand ensemble de logements municipaux de la Première République autrichienne. Son ampleur et son urbanisme illustrent la politique viennoise du logement, qui cherchait à améliorer les conditions de vie difficiles des familles ouvrières grâce à de vastes programmes de logements publics. Le Sandleitenhof est aussi un lieu lié à l’histoire politique et sociale de Vienne, notamment aux combats de février 1934."
+        },
+        {
+          "id": "fact_004",
+          "title": "Kongreßpark et Kongreßbad : les loisirs publics comme politique sociale",
+          "text": "Le Kongreßpark a ouvert en 1928 sur un ancien site d’extraction de sable et une décharge, aménagés par apport de terre. Dès 1905, le terrain avait été prévu comme partie de la ceinture verte de bois et de prairies de Vienne. La même année, le Kongreßbad, également appelé « Kongerl », y a ouvert selon les plans de l’architecte Erich Leischner. Le parc, la piscine et l’ensemble résidentiel voisin de Sandleitenhof faisaient partie d’une politique municipale visant à améliorer les conditions de vie des familles ouvrières. La piscine a aussi été construite dans le cadre d’un programme exceptionnel de lutte contre le chômage. Son bâtiment principal caractéristique, avec ses éléments de bois rouges et blancs, est classé monument historique."
+        },
+        {
+          "id": "fact_005",
+          "title": "Jubiläumswarte sur le Gallitzinberg : un panorama sur l’ouest de Vienne",
+          "text": "La Jubiläumswarte se trouve sur le Gallitzinberg, à environ 494 mètres d’altitude, et constitue l’un des points de vue remarquables de l’ouest de Vienne. Son nom rappelle le cinquantième anniversaire du règne de l’empereur François-Joseph Ier en 1898, année de construction de la première tour d’observation. La tour actuelle en béton armé a été construite en 1955–1956 ; elle mesure environ 31 mètres et offre un panorama sur la ville et les paysages environnants. Elle se situe sur des sentiers de randonnée du Wienerwald ; à proximité se trouve également l’école forestière d’Ottakring, ouverte en 1998 comme premier établissement de ce type en Autriche."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ottakring et Neulerchenfeld : de villages à un quartier industriel et ouvrier",
+          "text": "Ottakring est attesté dans les documents dès 1147–1167. Pendant des siècles, le lieu a conservé son caractère villageois, qui a rapidement changé au XIXe siècle avec l’industrialisation et la croissance démographique. Un grand incendie a détruit une grande partie d’Ottakring en 1835. En 1849, Ottakring et le village voisin de Neulerchenfeld sont devenus des communes indépendantes ; des usines, des immeubles locatifs et des associations ouvrières s’y sont ensuite développés. En 1892, les deux communes ont été intégrées à Vienne et ont formé le 16e arrondissement. En 1910, Ottakring a atteint un maximum historique de 179 045 habitants. Le contraste entre l’est densément bâti et les pentes plus vertes du Wilhelminenberg reste visible aujourd’hui."
+        },
+        {
+          "id": "fact_007",
+          "title": "Musée d’arrondissement d’Ottakring : mémoire des vignobles, des métiers et de l’industrie",
+          "text": "Le musée d’arrondissement d’Ottakring raconte l’histoire des anciennes communes d’Ottakring et de Neulerchenfeld et leur transformation en 16e arrondissement de Vienne. Après une vaste collecte soutenue par les habitants, le musée a ouvert pour la première fois le 9 mai 1937. Il a dû fermer pendant la Seconde Guerre mondiale puis a déménagé après la guerre dans les locaux de l’administration d’arrondissement sur la Richard-Wagner-Platz, où il a rouvert le 18 mai 1952. L’exposition présente notamment la viticulture locale, un atelier de fabrication d’accordéons conservé d’origine, la manufacture d’objets en nacre Krehan et différents métiers artisanaux. Les collections montrent comment un faubourg rural est devenu une partie industrielle et densément peuplée de la métropole."
+        },
+        {
+          "id": "fact_008",
+          "title": "Wilhelminenspital, aujourd’hui Klinik Ottakring : un hôpital ouvert en 1891",
+          "text": "Le Wilhelminenspital a ouvert en 1891 comme grand hôpital municipal destiné aux faubourgs occidentaux de Vienne, alors en forte croissance. Sa création répondait à l’augmentation rapide de la population et au besoin de soins publics accessibles dans les quartiers industriels. Le complexe a été agrandi et modernisé au cours du XXe siècle ; depuis 2020, il porte le nom de Klinik Ottakring. L’hôpital fait partie intégrante de l’histoire des infrastructures sociales du quartier. Il rappelle que la transformation d’Ottakring en arrondissement urbain moderne ne s’est pas limitée aux usines et aux logements ouvriers, mais a également impliqué le développement des services publics."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Yppenplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Birrificio Ottakringer: una fabbrica fondata nel 1837",
+          "text": "Il birrificio Ottakringer è uno dei simboli industriali e culturali del 16º distretto di Vienna. Le sue origini risalgono al 1837, quando l’abbazia di Klosterneuburg autorizzò il mugnaio Heinrich Plank, originario di Rannersdorf, a fondare un birrificio. Il complesso fu realizzato su un terreno di circa 8.000 metri quadrati ed entrò in funzione l’anno successivo. All’epoca Ottakring era ancora un piccolo sobborgo con circa 150 case. Il birrificio sopravvisse alla trasformazione del villaggio in quartiere industriale e operaio ed è oggi l’ultimo grande birrificio di Vienna. L’area ospita anche eventi culturali e sociali."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brunnenmarkt e Yppenplatz: un lungo mercato di strada dalla storia multiculturale",
+          "text": "Il Brunnenmarkt nacque nel 1786 attorno a una fontana pubblica sulla Thaliastraße e si estese gradualmente nella Brunnengasse. La fontana che gli diede il nome scomparve nel 1880, ma il mercato continuò a evolversi insieme alla popolazione di Ottakring. A nord si collega con Yppenplatz, dove si trovano gli unici banchi fissi in muratura del mercato. L’ex Yppenmarkt fu unito al Brunnenmarkt nel 2009 e, dopo un’importante ristrutturazione, il mercato riaprì nel 2010. Oggi è lungo circa 948 metri e conta circa 170 banchi. L’offerta e l’atmosfera riflettono la lunga storia migratoria e le trasformazioni culturali di Vienna."
+        },
+        {
+          "id": "fact_003",
+          "title": "Sandleitenhof: il più grande complesso di edilizia municipale della Prima Repubblica",
+          "text": "Il Sandleitenhof, nella parte occidentale di Ottakring, è uno dei più importanti complessi di edilizia popolare municipale di Vienna tra le due guerre. Fu costruito alla fine degli anni Venti e, una volta completato, offriva quasi 1.600 appartamenti. All’epoca era considerato il più grande complesso residenziale comunale della Prima Repubblica austriaca. Le sue dimensioni e il suo progetto urbanistico esemplificano la politica abitativa viennese, che mirava a migliorare le difficili condizioni di vita delle famiglie operaie attraverso grandi programmi di edilizia pubblica. Il Sandleitenhof è anche un luogo legato alla storia politica e sociale di Vienna, compresi gli scontri del febbraio 1934."
+        },
+        {
+          "id": "fact_004",
+          "title": "Kongreßpark e Kongreßbad: il tempo libero pubblico come politica sociale",
+          "text": "Il Kongreßpark fu inaugurato nel 1928 su un’ex area di estrazione della sabbia e discarica, sistemata con riporti di terra. Già nel 1905 il terreno era stato previsto come parte della cintura verde di boschi e prati di Vienna. Nello stesso anno aprì qui il Kongreßbad, chiamato anche «Kongerl», su progetto dell’architetto Erich Leischner. Il parco, la piscina e il vicino complesso residenziale Sandleitenhof facevano parte di una politica municipale volta a migliorare le condizioni di vita delle famiglie operaie. La piscina fu inoltre costruita nell’ambito di un programma straordinario per contrastare la disoccupazione. Il suo caratteristico edificio principale, con elementi lignei rossi e bianchi, è tutelato come monumento."
+        },
+        {
+          "id": "fact_005",
+          "title": "Jubiläumswarte sul Gallitzinberg: panorama sulla Vienna occidentale",
+          "text": "La Jubiläumswarte sorge sul Gallitzinberg a circa 494 metri sul livello del mare ed è uno dei punti panoramici più noti della periferia occidentale di Vienna. Il nome ricorda il cinquantesimo anniversario del regno dell’imperatore Francesco Giuseppe I nel 1898, quando qui fu eretta la prima torre panoramica. L’attuale torre in cemento armato fu costruita tra il 1955 e il 1956, è alta circa 31 metri e offre una vista a 360 gradi sulla città e sul paesaggio circostante. Si trova lungo i sentieri escursionistici del Bosco Viennese; nelle vicinanze si trova anche la scuola forestale di Ottakring, inaugurata nel 1998 come prima struttura del genere in Austria."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ottakring e Neulerchenfeld: da villaggi a quartiere industriale e operaio",
+          "text": "Ottakring è documentata per iscritto già tra il 1147 e il 1167. Per secoli mantenne un carattere rurale, che nel XIX secolo cambiò rapidamente con l’industrializzazione e la crescita demografica. Un grande incendio distrusse gran parte di Ottakring nel 1835. Nel 1849 Ottakring e la vicina Neulerchenfeld divennero comuni autonomi; in seguito sorsero fabbriche, case d’affitto e associazioni operaie. Nel 1892 entrambi i comuni furono incorporati a Vienna e formarono il 16º distretto. Nel 1910 Ottakring raggiunse il massimo storico di 179.045 abitanti. Il contrasto tra l’est densamente edificato e i pendii più verdi del Wilhelminenberg è ancora visibile oggi."
+        },
+        {
+          "id": "fact_007",
+          "title": "Museo distrettuale di Ottakring: memoria di vigneti, artigianato e industria",
+          "text": "Il Museo distrettuale di Ottakring racconta la storia degli ex comuni di Ottakring e Neulerchenfeld e la loro trasformazione nel 16º distretto di Vienna. Dopo un’intensa raccolta sostenuta dagli abitanti, il museo aprì per la prima volta il 9 maggio 1937. Dovette chiudere durante la Seconda guerra mondiale e nel dopoguerra si trasferì nella sede dell’amministrazione distrettuale a Richard-Wagner-Platz, dove riaprì il 18 maggio 1952. L’esposizione comprende testimonianze della viticoltura locale, un laboratorio originale di armoniche, la fabbrica di oggetti in madreperla Krehan e vari mestieri tradizionali. Le collezioni mostrano come un sobborgo rurale sia diventato una parte industriale e densamente popolata della metropoli."
+        },
+        {
+          "id": "fact_008",
+          "title": "Wilhelminenspital, oggi Klinik Ottakring: un ospedale aperto nel 1891",
+          "text": "Il Wilhelminenspital aprì nel 1891 come importante ospedale municipale per i sobborghi occidentali di Vienna, in rapida crescita. La sua fondazione rispondeva al forte aumento della popolazione e alla necessità di un’assistenza sanitaria pubblica accessibile nei quartieri industriali. Nel corso del XX secolo il complesso fu ampliato e modernizzato; dal 2020 si chiama Klinik Ottakring. L’ospedale è una parte importante della storia delle infrastrutture sociali del distretto. Ricorda che la trasformazione di Ottakring in un moderno quartiere urbano non fu legata soltanto a fabbriche e abitazioni operaie, ma anche allo sviluppo dei servizi pubblici."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Yppenplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ottakringer Brouwerij: een brouwerij uit 1837",
+          "text": "De Ottakringer Brouwerij is een van de kenmerkende industriële en culturele symbolen van het 16e Weense district. De geschiedenis begon in 1837, toen de abdij van Klosterneuburg molenaar Heinrich Plank uit Rannersdorf toestemming gaf om een brouwerij op te richten. Het complex werd gebouwd op een terrein van ongeveer 8.000 vierkante meter en ging het jaar daarop in bedrijf. Ottakring was toen nog een kleine voorstad met ongeveer 150 huizen. De brouwerij overleefde de verandering van dorp naar industrieel arbeidersdistrict en is tegenwoordig de laatste grote brouwerij van Wenen. Het terrein wordt nu ook gebruikt voor culturele en maatschappelijke evenementen."
+        },
+        {
+          "id": "fact_002",
+          "title": "Brunnenmarkt en Yppenplatz: een lange straatmarkt met een multiculturele geschiedenis",
+          "text": "De Brunnenmarkt ontstond in 1786 rond een openbare fontein aan de Thaliastraße en breidde zich later uit naar de Brunnengasse. De fontein waaraan de markt zijn naam dankt, verdween in 1880, maar de markt bleef zich ontwikkelen met de bevolking van Ottakring. In het noorden sluit hij aan op de Yppenplatz, waar de enige permanent gemetselde marktkramen staan. De voormalige Yppenmarkt werd in 2009 samengevoegd met de Brunnenmarkt; na een grondige renovatie ging de markt in 2010 opnieuw open. Tegenwoordig is hij ongeveer 948 meter lang en telt hij rond de 170 kramen. Het aanbod en de sfeer weerspiegelen de lange migratiegeschiedenis en culturele veranderingen van Wenen."
+        },
+        {
+          "id": "fact_003",
+          "title": "Sandleitenhof: het grootste gemeentelijke woningcomplex van de Eerste Republiek",
+          "text": "De Sandleitenhof in westelijk Ottakring is een van de belangrijkste gemeentelijke woningcomplexen van Wenen uit het interbellum. Het werd aan het einde van de jaren twintig gebouwd en bood bij voltooiing bijna 1.600 woningen. Destijds gold het als het grootste gemeentelijke woningcomplex van de Eerste Oostenrijkse Republiek. De omvang en stedenbouwkundige opzet zijn kenmerkend voor het Weense huisvestingsbeleid, dat de moeilijke leefomstandigheden van arbeidersgezinnen wilde verbeteren met grootschalige sociale woningbouw. De Sandleitenhof is niet alleen een wooncomplex, maar ook een plek die verbonden is met de politieke en sociale geschiedenis van Wenen, waaronder de gevechten van februari 1934."
+        },
+        {
+          "id": "fact_004",
+          "title": "Kongreßpark en Kongreßbad: openbare recreatie als sociaal beleid",
+          "text": "Het Kongreßpark werd in 1928 geopend op een voormalig zandwinningsgebied en vuilstortterrein dat met grond was opgehoogd. Het gebied was al in 1905 aangewezen als onderdeel van de Weense groene gordel van bossen en weiden. In hetzelfde jaar opende hier het Kongreßbad, ook bekend als het ‘Kongerl’, naar ontwerp van architect Erich Leischner. Het park, het zwembad en het naastgelegen woningcomplex Sandleitenhof maakten deel uit van gemeentelijk beleid om de leefomstandigheden van arbeidersgezinnen te verbeteren. Het zwembad werd bovendien gebouwd in het kader van een buitengewoon programma ter bestrijding van werkloosheid. Het karakteristieke hoofdgebouw met rood-witte houten elementen is beschermd als monument."
+        },
+        {
+          "id": "fact_005",
+          "title": "Jubiläumswarte op de Gallitzinberg: uitzicht over westelijk Wenen",
+          "text": "De Jubiläumswarte staat op de Gallitzinberg op ongeveer 494 meter boven zeeniveau en is een van de markante uitzichtpunten aan de westkant van Wenen. De naam verwijst naar het vijftigjarig regeringsjubileum van keizer Franz Joseph I in 1898, toen hier de eerste uitkijktoren werd gebouwd. De huidige toren van gewapend beton werd in 1955–1956 gebouwd, is ongeveer 31 meter hoog en biedt een panoramisch uitzicht over de stad en het omliggende landschap. De toren ligt aan wandelroutes door het Wienerwald; vlakbij bevindt zich ook de in 1998 geopende Waldschule Ottakring, de eerste instelling van dit type in Oostenrijk."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ottakring en Neulerchenfeld: van dorpen tot industrieel arbeidersdistrict",
+          "text": "Ottakring wordt al in schriftelijke bronnen uit 1147–1167 vermeld. Eeuwenlang behield de plaats een dorps karakter, dat in de 19e eeuw snel veranderde door industrialisatie en bevolkingsgroei. Een grote brand verwoestte in 1835 grote delen van Ottakring. In 1849 werden Ottakring en het naburige Neulerchenfeld zelfstandige gemeenten; daarna ontstonden fabrieken, huurkazernes en arbeidersverenigingen. In 1892 werden beide gemeenten bij Wenen gevoegd en vormden zij het 16e district. In 1910 bereikte Ottakring een historisch inwonertal van 179.045. Het contrast tussen het dichtbebouwde oosten en de groenere hellingen van de Wilhelminenberg is vandaag nog zichtbaar."
+        },
+        {
+          "id": "fact_007",
+          "title": "Districtsmuseum Ottakring: herinnering aan wijngaarden, ambachten en industrie",
+          "text": "Het Districtsmuseum Ottakring vertelt de geschiedenis van de voormalige gemeenten Ottakring en Neulerchenfeld en hun ontwikkeling tot het 16e Weense district. Na een intensieve verzamelactie met steun van de plaatselijke bevolking opende het museum voor het eerst op 9 mei 1937. Tijdens de Tweede Wereldoorlog moest het sluiten; na de oorlog verhuisde het naar het districtskantoor aan de Richard-Wagner-Platz, waar het op 18 mei 1952 heropende. De tentoonstelling omvat onder meer materiaal over de plaatselijke wijnbouw, een authentieke harmonikawerkplaats, de parelmoerfabriek Krehan en traditionele ambachten. De collecties laten zien hoe een landelijke voorstad veranderde in een industrieel en dichtbevolkt deel van de metropool."
+        },
+        {
+          "id": "fact_008",
+          "title": "Wilhelminenspital – nu Klinik Ottakring: een ziekenhuis geopend in 1891",
+          "text": "Het Wilhelminenspital werd in 1891 geopend als een belangrijk gemeentelijk ziekenhuis voor de snel groeiende westelijke voorsteden van Wenen. De oprichting hield verband met de sterke bevolkingsgroei en de behoefte aan toegankelijke openbare gezondheidszorg in de industriële wijken. In de 20e eeuw werd het complex uitgebreid en gemoderniseerd; sinds 2020 heet het Klinik Ottakring. Het ziekenhuis vormt een belangrijk onderdeel van de geschiedenis van de sociale infrastructuur van het district. Het herinnert eraan dat de ontwikkeling van Ottakring tot een modern stadsdistrict niet alleen draaide om fabrieken en arbeiderswoningen, maar ook om de uitbouw van openbare voorzieningen."
+        }
+      ]
+    }
+  }
 }
