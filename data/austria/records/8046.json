@@ -1,4 +1,504 @@
 {
   "postcode": "8046",
-  "status": "placeholder"
+  "city": "Graz",
+  "district": "St. Veit (Andritz)",
+  "county": "Statutarstadt Graz",
+  "state": "Steiermark",
+  "representative_place": "Historické jádro St. Veit a severní svahy Statteggu",
+  "representative_point": {
+    "lat": 47.11665,
+    "lon": 15.4121
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Pfarrkirche sv. Víta ve St. Veit – středověké farní centrum severního Grazu",
+      "text": "St. Veit byl po staletí duchovním centrem severního okolí Grazu. Fara je doložena už roku 1226 a středověký kostel byl kolem roku 1657 nahrazen novostavbou podle návrhu Domenica Sciassii. Na výzdobě hlavního oltáře se podíleli Hans Adam Weissenkircher a Andreas Marx. Zvláštní pozornost si zaslouží pozdně gotická křtitelnice datovaná přibližně do let 1460–1480. Součástí historického souboru je také hřbitov, kaple a fara; přes ulici vede k chrámu krytý spojovací oblouk, který vznikl v 18. století. Kostel tak dodnes uchovává podobu někdejšího samostatného sídelního jádra St. Veit, začleněného do Grazu v roce 1938.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "map_category": "religious_site",
+      "sources": [
+        "Pfarre Graz-St. Veit – Geschichte und Kunst",
+        "Bundesdenkmalamt – Verordnung Graz: Pfarrkirche hl. Veit und Friedhof",
+        "EDM Portal – Austrian cities: Sankt Veit, PLZ 8046"
+      ],
+      "location": {
+        "name": "Pfarrkirche hl. Veit",
+        "address": "St.-Veiter-Straße 86, 8046 Graz, Österreich",
+        "lat": 47.1159,
+        "lon": 15.41134,
+        "type": "church",
+        "accuracy": "approximate",
+        "source": "https://www.katholische-kirche-steiermark.at/goto/instvisitenkarte/1519/Pfarre_Graz_St__Veit"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Schloss St. Gotthard – někdejší klášterní hospodářský dvůr",
+      "text": "Schloss St. Gotthard v severním Andritzu stojí na místě staršího hospodářského dvora, který je v historických pramenech spojován s benediktinským klášterem St. Lambrecht. Současná zámecká stavba vznikla v polovině 17. století, přibližně v letech 1654–1659, podle projektu Domenica Sciassii. Původní zámecká kaple byla v roce 1808 zbořena, protože překážela tehdejšímu majiteli ve výhledu. V areálu se dochovaly části historického hospodářského zázemí a architektonické detaily z období raného baroka. Schloss St. Gotthard je chráněnou kulturní památkou a připomíná někdejší venkovské majetkové a zemědělské struktury na severním okraji Grazu.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "map_category": "castle",
+      "sources": [
+        "Bundesdenkmalamt – Denkmalliste Steiermark: Schloss St. Gotthard",
+        "Universalmuseum Joanneum – 12. Bezirk ANDRITZ",
+        "BauKultur Steiermark – Umbau des Wirtschaftsgebäudes, Schloss St. Gotthard"
+      ],
+      "location": {
+        "name": "Schloss St. Gotthard",
+        "address": "Andritzer Reichsstraße 160, 8046 Graz, Österreich",
+        "lat": 47.111789,
+        "lon": 15.403069,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/Stmk._2024_5059POS_formatiert.pdf"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Stattegger Kalköfen – poslední svědci místního vápenictví",
+      "text": "Dva historické vápenné pece v části Ursprung obce Stattegg připomínají průmysl, který kdysi živil zdejší rodiny a využíval místní vápencové horniny. Rozvoj vápenictví souvisel s geologickou stavbou pohoří Schöckl a s výskytem starých vápenců; kolem roku 1890 zde Franz Jammernegg vybudoval vápenku a štěrkovnu. V nejlepším období se v pecích vypalovalo přibližně 8 000 tun vápna ročně. Provoz byl definitivně ukončen v roce 1966 a obě zachované pece byly prohlášeny za památkově chráněné v roce 1981. K areálu vedla polní železnice napojená na vlečku strojírny Andritz, takže zdejší suroviny byly přímo propojeny s průmyslovým severem Grazu.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "map_category": "technical_heritage",
+      "sources": [
+        "Bundesdenkmalamt – Denkmalliste Steiermark: Zwei Kalköfen, Kalkofenweg 1",
+        "Gemeinde Stattegg – Sehenswürdigkeiten: Historische Kalköfen",
+        "Gemeinde Stattegg – Unser Stattegg: Rätselhafte Geologie, Bauernöfen und Kalkwerk",
+        "TU Graz – Hochwasserereignisse in Stattegg: Geologie und Kalköfen"
+      ],
+      "location": {
+        "name": "Historické vápenné pece Stattegg",
+        "address": "Kalkofenweg 1, 8046 Stattegg, Österreich",
+        "lat": 47.1385,
+        "lon": 15.42367,
+        "type": "historic_industrial_site",
+        "accuracy": "exact",
+        "source": "https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/_Steiermark_DML_2022.pdf"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Alpengarten Rannach – botanická zahrada na křemenném svahu",
+      "text": "Na svazích Rannachu nad Statteggem vznikla botanická zahrada věnovaná především vysokohorské a alpské květeně. Zahrada leží na neobvyklém křemenném suťovém podloží, které vytváří odlišné podmínky pro rostliny a přispívá k její botanické zajímavosti. Dnes ji spravuje stejnojmenný neziskový spolek, který pečuje o zachování místa a představuje návštěvníkům místní i alpskou flóru. Kromě výsadeb zde najdeme malý rybník, bylinkovou stezku a tradiční venkovskou zahrádku. Zahrada je součástí rekreační krajiny severně od Grazu a její návštěva propojuje poznávání přírody s výhledy do Štýrska.",
+      "category": "nature_and_landscape",
+      "priority": "B",
+      "map_category": "nature",
+      "sources": [
+        "Gemeinde Stattegg – Sehenswürdigkeiten: Alpengarten Rannach",
+        "Erlebnisregion Graz – Alpengarten Rannach",
+        "Verbundlinie – Alpengarten Rannach"
+      ],
+      "location": {
+        "name": "Alpengarten Rannach",
+        "address": "Rannachstraße 176, 8046 Stattegg, Österreich",
+        "lat": 47.14579,
+        "lon": 15.3896,
+        "type": "arboretum",
+        "accuracy": "approximate",
+        "source": "https://www.steiermark.com/de/Region-Graz/Region/Kultur-und-Ausflugsziele/Ausflugsziele/Alpengarten-Rannach_isd_83591731"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Andritz-Ursprung – mohutná krasová pramenice u Statteggu",
+      "text": "Andritz-Ursprung, známý také jako Jakob-Lorber-Quelle, je výrazná krasová pramenice na úpatí masivu Schöckl v obci Stattegg. Pramen vyvěrá z vápencového podloží a jeho průměrná vydatnost se uvádí přibližně 210 litrů za sekundu; významně přispívá k vodnosti Andritzb autoru. Název může mást: pramen není skutečným prameništěm celého Andritzb autoru, jehož horní tok přitéká z prostoru Rannachu. Místo získalo také kulturní rozměr díky spojení se spirituálním myslitelem Jakobem Lorberem, po němž nese alternativní jméno. Už v 19. století šlo o oblíbený výletní cíl a roku 1830 jej navštívil císař František I.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "map_category": "nature",
+      "sources": [
+        "Stadt Graz – Auf dem Stattegger Radweg stadtauswärts",
+        "Gemeinde Stattegg – Sehenswürdigkeiten: Ursprungquelle",
+        "TU Graz – Hochwasserereignisse in Stattegg: Ursprung-Quelle (Jakob-Lorber-Quelle)",
+        "Universalmuseum Joanneum – 12. Bezirk ANDRITZ: Andritz-Ursprung"
+      ],
+      "location": {
+        "name": "Andritz-Ursprung / Jakob-Lorber-Quelle",
+        "address": "Am Ursprung, 8046 Stattegg, Österreich",
+        "lat": 47.13619,
+        "lon": 15.4255,
+        "type": "natural_feature",
+        "accuracy": "approximate",
+        "source": "https://www.graz.at/cms/beitrag/10255451/7776200/Auf_dem_Stattegger_Radweg_stadtauswaerts.html"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Gutshof Melbler-Peter – renesanční statek z 16. století",
+      "text": "Bývalý statek Melbler-Peter v severním Andritzu patří k nejzajímavějším dochovaným venkovským stavbám této části Grazu. Jeho jádro vzniklo ve druhé čtvrtině 16. století, kdy jej nechal vystavět Achaz Färber von Nechelheim jako hospodářský dvůr a viniční usedlost. Objekt později přešel pod panství Gösting a až do roku 1770 sloužil jako vinařský statek. Název Melbler-Peter se váže k Peteru Stranzovi, který usedlost získal roku 1783 a vedle hospodaření se věnoval také obchodu s moukou. Stavba si zachovala pozdně renesanční prvky, zejména kamenné portály, klenuté prostory a někdejší letní lodžii. Připomíná dobu, kdy se na svazích nad Grazem rozkládaly vinice a samostatné zemědělské dvory.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "map_category": "historical_monument",
+      "sources": [
+        "Baugeschichte – Rannachstraße 31: Melbler-Peter",
+        "Bundesdenkmalamt – Denkmalliste Steiermark: Anlage ehem. Gutshof Melbler-Peter"
+      ],
+      "location": {
+        "name": "Bývalý Gutshof Melbler-Peter",
+        "address": "Rannachstraße 31, 8046 Graz, Österreich",
+        "lat": 47.117931,
+        "lon": 15.407881,
+        "type": "historic_estate",
+        "accuracy": "exact",
+        "source": "https://baugeschichte.at/Rannachstra%C3%9Fe_31"
+      }
+    }
+  ],
+  "photo": null,
+  "sources": [
+    {
+      "title": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen: 8046",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?event=changePaging&lsCode=jmbc7s5j57jrqc&seqCode=598c5vaxpkprtj&show=all",
+      "type": "official"
+    },
+    {
+      "title": "EDM Portal – Austrian cities / Ortschaften: PLZ 8046 und Gemeindezuordnung",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?lsCode=uv3fy9a499dxin&seqCode=8yc33c74k8xcc2",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Steiermark",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_6.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Pfarre Graz-St. Veit – Geschichte und Kunst",
+      "url": "https://www.katholische-kirche-steiermark.at/goto/instvisitenkarte/1519/Pfarre_Graz_St__Veit",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Verordnung Graz: Pfarrkirche hl. Veit und Friedhof",
+      "url": "https://www.bda.gv.at/dam/jcr%3Aa9389fc2-0eb9-4b46-a5f1-660ad166330a/Verordnung_Graz_Statutarstadt.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalliste Steiermark: Schloss St. Gotthard",
+      "url": "https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/Stmk._2024_5059POS_formatiert.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Universalmuseum Joanneum – 12. Bezirk ANDRITZ",
+      "url": "https://www.museum-joanneum.at/museum-fuer-geschichte/entdecken/kulturgeschichte-online/graz-ein-streifzug-durch-die-landeshauptstadt/12-bezirk-andritz",
+      "type": "museum"
+    },
+    {
+      "title": "BauKultur Steiermark – Umbau des Wirtschaftsgebäudes, Schloss St. Gotthard",
+      "url": "https://www.baukultur-steiermark.at/projekte/umbau-des-wirtschaftsgebaeudes-schloss-st-gotthard-graz-st-veit/",
+      "type": "regional"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalliste Steiermark: Zwei Kalköfen, Kalkofenweg 1",
+      "url": "https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/_Steiermark_DML_2022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Gemeinde Stattegg – Sehenswürdigkeiten",
+      "url": "https://www.stattegg.eu/de/in-stattegg/sehenswuerdigkeiten/",
+      "type": "official"
+    },
+    {
+      "title": "Gemeinde Stattegg – Unser Stattegg: Rätselhafte Geologie, Bauernöfen und Kalkwerk",
+      "url": "https://www.stattegg.eu/fileadmin/Stattegg/Dokumente/B%C3%BCrgerinformation/3._Ausgabe_Unser_Stattegg_Herbst_2021_final.pdf",
+      "type": "official"
+    },
+    {
+      "title": "TU Graz – Hochwasserereignisse in Stattegg: Geologie und Kalköfen",
+      "url": "https://repository.tugraz.at/publications/marc21/8vfk7-hat37/files/701053_hoyer_erik_georg_2017.pdf?download=1",
+      "type": "university"
+    },
+    {
+      "title": "Erlebnisregion Graz – Alpengarten Rannach",
+      "url": "https://www.steiermark.com/de/Region-Graz/Region/Kultur-und-Ausflugsziele/Ausflugsziele/Alpengarten-Rannach_isd_83591731",
+      "type": "regional"
+    },
+    {
+      "title": "Verbundlinie – Alpengarten Rannach",
+      "url": "https://verbundlinie.at/de/freizeit-datenbank/alpengarten-rannach",
+      "type": "regional"
+    },
+    {
+      "title": "Stadt Graz – Auf dem Stattegger Radweg stadtauswärts",
+      "url": "https://www.graz.at/cms/beitrag/10255451/7776200/Auf_dem_Stattegger_Radweg_stadtauswaerts.html",
+      "type": "official"
+    },
+    {
+      "title": "Baugeschichte – Rannachstraße 31: Melbler-Peter",
+      "url": "https://baugeschichte.at/Rannachstra%C3%9Fe_31",
+      "type": "specialist"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalliste Steiermark: Anlage ehem. Gutshof Melbler-Peter",
+      "url": "https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/Stmk._2024_5059POS_formatiert.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Geocaching – ehemaliges Postamt 8046 Graz-St. Veit (sekundární historická informace)",
+      "url": "https://www.geocaching.com/geocache/GC3225N_st-veiter-kirche",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Historické jádro St. Veit a severní svahy Statteggu",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Pfarrkirche sv. Víta ve St. Veit – středověké farní centrum severního Grazu",
+          "text": "St. Veit byl po staletí duchovním centrem severního okolí Grazu. Fara je doložena už roku 1226 a středověký kostel byl kolem roku 1657 nahrazen novostavbou podle návrhu Domenica Sciassii. Na výzdobě hlavního oltáře se podíleli Hans Adam Weissenkircher a Andreas Marx. Zvláštní pozornost si zaslouží pozdně gotická křtitelnice datovaná přibližně do let 1460–1480. Součástí historického souboru je také hřbitov, kaple a fara; přes ulici vede k chrámu krytý spojovací oblouk, který vznikl v 18. století. Kostel tak dodnes uchovává podobu někdejšího samostatného sídelního jádra St. Veit, začleněného do Grazu v roce 1938."
+        },
+        {
+          "id": "fact_002",
+          "title": "Schloss St. Gotthard – někdejší klášterní hospodářský dvůr",
+          "text": "Schloss St. Gotthard v severním Andritzu stojí na místě staršího hospodářského dvora, který je v historických pramenech spojován s benediktinským klášterem St. Lambrecht. Současná zámecká stavba vznikla v polovině 17. století, přibližně v letech 1654–1659, podle projektu Domenica Sciassii. Původní zámecká kaple byla v roce 1808 zbořena, protože překážela tehdejšímu majiteli ve výhledu. V areálu se dochovaly části historického hospodářského zázemí a architektonické detaily z období raného baroka. Schloss St. Gotthard je chráněnou kulturní památkou a připomíná někdejší venkovské majetkové a zemědělské struktury na severním okraji Grazu."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stattegger Kalköfen – poslední svědci místního vápenictví",
+          "text": "Dva historické vápenné pece v části Ursprung obce Stattegg připomínají průmysl, který kdysi živil zdejší rodiny a využíval místní vápencové horniny. Rozvoj vápenictví souvisel s geologickou stavbou pohoří Schöckl a s výskytem starých vápenců; kolem roku 1890 zde Franz Jammernegg vybudoval vápenku a štěrkovnu. V nejlepším období se v pecích vypalovalo přibližně 8 000 tun vápna ročně. Provoz byl definitivně ukončen v roce 1966 a obě zachované pece byly prohlášeny za památkově chráněné v roce 1981. K areálu vedla polní železnice napojená na vlečku strojírny Andritz, takže zdejší suroviny byly přímo propojeny s průmyslovým severem Grazu."
+        },
+        {
+          "id": "fact_004",
+          "title": "Alpengarten Rannach – botanická zahrada na křemenném svahu",
+          "text": "Na svazích Rannachu nad Statteggem vznikla botanická zahrada věnovaná především vysokohorské a alpské květeně. Zahrada leží na neobvyklém křemenném suťovém podloží, které vytváří odlišné podmínky pro rostliny a přispívá k její botanické zajímavosti. Dnes ji spravuje stejnojmenný neziskový spolek, který pečuje o zachování místa a představuje návštěvníkům místní i alpskou flóru. Kromě výsadeb zde najdeme malý rybník, bylinkovou stezku a tradiční venkovskou zahrádku. Zahrada je součástí rekreační krajiny severně od Grazu a její návštěva propojuje poznávání přírody s výhledy do Štýrska."
+        },
+        {
+          "id": "fact_005",
+          "title": "Andritz-Ursprung – mohutná krasová pramenice u Statteggu",
+          "text": "Andritz-Ursprung, známý také jako Jakob-Lorber-Quelle, je výrazná krasová pramenice na úpatí masivu Schöckl v obci Stattegg. Pramen vyvěrá z vápencového podloží a jeho průměrná vydatnost se uvádí přibližně 210 litrů za sekundu; významně přispívá k vodnosti Andritzb autoru. Název může mást: pramen není skutečným prameništěm celého Andritzb autoru, jehož horní tok přitéká z prostoru Rannachu. Místo získalo také kulturní rozměr díky spojení se spirituálním myslitelem Jakobem Lorberem, po němž nese alternativní jméno. Už v 19. století šlo o oblíbený výletní cíl a roku 1830 jej navštívil císař František I."
+        },
+        {
+          "id": "fact_006",
+          "title": "Gutshof Melbler-Peter – renesanční statek z 16. století",
+          "text": "Bývalý statek Melbler-Peter v severním Andritzu patří k nejzajímavějším dochovaným venkovským stavbám této části Grazu. Jeho jádro vzniklo ve druhé čtvrtině 16. století, kdy jej nechal vystavět Achaz Färber von Nechelheim jako hospodářský dvůr a viniční usedlost. Objekt později přešel pod panství Gösting a až do roku 1770 sloužil jako vinařský statek. Název Melbler-Peter se váže k Peteru Stranzovi, který usedlost získal roku 1783 a vedle hospodaření se věnoval také obchodu s moukou. Stavba si zachovala pozdně renesanční prvky, zejména kamenné portály, klenuté prostory a někdejší letní lodžii. Připomíná dobu, kdy se na svazích nad Grazem rozkládaly vinice a samostatné zemědělské dvory."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Historischer Ortskern von St. Veit und die nördlichen Hänge von Stattegg",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Pfarrkirche St. Veit – mittelalterliches Pfarrzentrum im Norden von Graz",
+          "text": "St. Veit war über Jahrhunderte das geistliche Zentrum des nördlichen Grazer Umlands. Die Pfarre ist bereits 1226 urkundlich belegt; um 1657 wurde die mittelalterliche Kirche durch einen Neubau nach Plänen von Domenico Sciassia ersetzt. Am Hochaltar wirkten Hans Adam Weissenkircher und Andreas Marx mit. Besonders bemerkenswert ist das spätgotische Taufbecken aus der Zeit um 1460–1480. Zum historischen Ensemble gehören auch Friedhof, Kapelle und Pfarrhof; ein überdachter Verbindungsgang über der Straße entstand im 18. Jahrhundert. Die Kirche bewahrt bis heute das Erscheinungsbild des einst eigenständigen Siedlungskerns St. Veit, der 1938 nach Graz eingemeindet wurde."
+        },
+        {
+          "id": "fact_002",
+          "title": "Schloss St. Gotthard – einstiger Wirtschaftshof eines Klosters",
+          "text": "Schloss St. Gotthard im nördlichen Andritz steht an der Stelle eines älteren Wirtschaftshofes, der historisch mit dem Benediktinerstift St. Lambrecht verbunden war. Der heutige Schlossbau entstand in der Mitte des 17. Jahrhunderts, etwa zwischen 1654 und 1659, nach einem Entwurf von Domenico Sciassia. Die ursprüngliche Schlosskapelle wurde 1808 abgetragen, weil sie den damaligen Besitzer in seiner Aussicht störte. Teile der historischen Wirtschaftsgebäude und architektonische Details aus dem Frühbarock sind erhalten. Schloss St. Gotthard steht unter Denkmalschutz und erinnert an die früheren ländlichen Besitz- und Agrarstrukturen am nördlichen Stadtrand von Graz."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stattegger Kalköfen – letzte Zeugen des örtlichen Kalkgewerbes",
+          "text": "Zwei historische Kalköfen im Ortsteil Ursprung der Gemeinde Stattegg erinnern an ein Gewerbe, das einst Familien ernährte und die örtlichen Kalksteinvorkommen nutzte. Um 1890 errichtete der Grazer Unternehmer Franz Jammernegg hier ein Kalk- und Schotterwerk. In der Blütezeit wurden in den Öfen jährlich etwa 8.000 Tonnen Kalk gebrannt. Der Betrieb wurde 1966 endgültig eingestellt; die beiden erhaltenen Öfen stehen seit 1981 unter Denkmalschutz. Zum Werk führte eine Feldbahn, die an die Schleppbahn der Maschinenfabrik Andritz angeschlossen war – so waren die Rohstoffe direkt mit dem Industriegebiet im Norden von Graz verbunden."
+        },
+        {
+          "id": "fact_004",
+          "title": "Alpengarten Rannach – botanischer Garten auf einem Quarzhang",
+          "text": "An den Hängen der Rannach oberhalb von Stattegg entstand ein botanischer Garten, der vor allem der alpinen Pflanzenwelt gewidmet ist. Er liegt auf einem ungewöhnlichen Quarzschuttboden, der besondere Standortbedingungen schafft und zum botanischen Interesse beiträgt. Heute betreut ihn ein gleichnamiger gemeinnütziger Verein, der den Ort erhält und Besucherinnen und Besuchern die heimische und alpine Flora näherbringt. Neben den Pflanzungen gibt es einen kleinen Teich, einen Kräuterpfad und einen traditionellen Bauerngarten. Der Garten gehört zur Erholungslandschaft nördlich von Graz und verbindet Naturbildung mit Ausblicken über die Steiermark."
+        },
+        {
+          "id": "fact_005",
+          "title": "Andritz-Ursprung – eine ergiebige Karstquelle bei Stattegg",
+          "text": "Der Andritz-Ursprung, auch Jakob-Lorber-Quelle genannt, ist eine bedeutende Karstquelle am Fuß des Schöckl-Massivs in der Gemeinde Stattegg. Das Wasser tritt aus Kalkgestein aus; die durchschnittliche Schüttung wird mit etwa 210 Litern pro Sekunde angegeben und trägt wesentlich zur Wasserführung des Andritzbaches bei. Der Name kann irreführen: Die Quelle ist nicht der eigentliche Ursprung des gesamten Andritzbaches, dessen Oberlauf aus dem Gebiet der Rannach kommt. Einen kulturellen Bezug erhielt der Ort durch den spirituellen Denker Jakob Lorber, nach dem die Quelle auch benannt wird. Schon im 19. Jahrhundert war sie ein beliebtes Ausflugsziel; 1830 besuchte sie Kaiser Franz I."
+        },
+        {
+          "id": "fact_006",
+          "title": "Gutshof Melbler-Peter – Renaissancehof aus dem 16. Jahrhundert",
+          "text": "Der ehemalige Gutshof Melbler-Peter im nördlichen Andritz zählt zu den bemerkenswertesten erhaltenen ländlichen Bauten dieses Grazer Stadtteils. Sein Kern entstand im zweiten Viertel des 16. Jahrhunderts, als Achaz Färber von Nechelheim ihn als Wirtschaftshof und Weingut errichten ließ. Später gehörte das Anwesen zur Herrschaft Gösting und diente bis 1770 als Weingut. Der Name Melbler-Peter geht auf Peter Stranz zurück, der den Hof 1783 erwarb und neben der Landwirtschaft auch mit Mehl handelte. Das Gebäude bewahrt spätrenaissancezeitliche Elemente, darunter steinerne Portale, gewölbte Räume und eine ehemalige Sommerlaube. Es erinnert an die Zeit, als sich Weinberge und eigenständige landwirtschaftliche Höfe über den Hängen oberhalb von Graz erstreckten."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "The historic centre of St. Veit and the northern slopes of Stattegg",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Parish Church of St. Vitus – a medieval parish centre north of Graz",
+          "text": "For centuries, St. Veit was the spiritual centre of the area north of Graz. The parish is documented as early as 1226, and around 1657 the medieval church was replaced by a new building designed by Domenico Sciassia. Hans Adam Weissenkircher and Andreas Marx contributed to the high altar. A notable feature is the late-Gothic baptismal font dating from around 1460–1480. The historic ensemble also includes the cemetery, chapel and rectory; a covered passage linking the buildings across the street was built in the 18th century. The church preserves the character of the former independent settlement of St. Veit, incorporated into Graz in 1938."
+        },
+        {
+          "id": "fact_002",
+          "title": "Schloss St. Gotthard – a former monastic farm estate",
+          "text": "Schloss St. Gotthard in northern Andritz stands on the site of an older estate historically associated with the Benedictine Abbey of St. Lambrecht. The present castle was built in the mid-17th century, around 1654–1659, to a design by Domenico Sciassia. Its original chapel was demolished in 1808 because it obstructed the owner's view. Parts of the historic farm buildings and early Baroque architectural details survive. The castle is protected as a monument and recalls the rural landholding and agricultural structures that once characterised the northern edge of Graz."
+        },
+        {
+          "id": "fact_003",
+          "title": "Stattegg lime kilns – the last witnesses of local lime production",
+          "text": "Two historic lime kilns in the Ursprung locality of Stattegg recall an industry that once supported local families and used the area's limestone. Around 1890, Graz entrepreneur Franz Jammernegg established a lime and gravel works here. At its peak, the kilns produced about 8,000 tonnes of lime a year. Operations finally ceased in 1966, and the two surviving kilns have been protected monuments since 1981. A narrow-gauge field railway connected the works to the industrial siding of the Andritz machinery factory, linking local raw materials directly with northern Graz's industry."
+        },
+        {
+          "id": "fact_004",
+          "title": "Alpengarten Rannach – an alpine garden on quartz-rich slopes",
+          "text": "A botanical garden dedicated mainly to alpine flora was created on the slopes of the Rannach above Stattegg. It stands on unusual quartz scree, whose distinctive conditions add to its botanical interest. Today, a non-profit association of the same name cares for the site and introduces visitors to local and alpine plants. The garden also features a small pond, an herb path and a traditional cottage garden. It forms part of the recreational landscape north of Graz, combining nature education with views across Styria."
+        },
+        {
+          "id": "fact_005",
+          "title": "Andritz-Ursprung – a powerful karst spring near Stattegg",
+          "text": "Andritz-Ursprung, also known as the Jakob-Lorber Spring, is a notable karst spring at the foot of the Schöckl massif in the municipality of Stattegg. It emerges from limestone, with an average discharge reported at around 210 litres per second, making a substantial contribution to the Andritzbach stream. Despite its name, it is not the true source of the entire stream; the upper course flows from the Rannach area. The spring also has a cultural association with spiritual thinker Jakob Lorber, whose name it bears. It was already a popular excursion destination in the 19th century, and Emperor Francis I visited in 1830."
+        },
+        {
+          "id": "fact_006",
+          "title": "Gutshof Melbler-Peter – a Renaissance farmstead from the 16th century",
+          "text": "The former Melbler-Peter estate in northern Andritz is one of the most notable surviving rural buildings in this part of Graz. Its core dates from the second quarter of the 16th century, when Achaz Färber von Nechelheim built it as a working estate and vineyard. It later came under the Gösting estate and remained a vineyard until 1770. The name Melbler-Peter derives from Peter Stranz, who acquired the property in 1783 and also traded in flour. The building retains late-Renaissance features, including stone portals, vaulted spaces and a former summer loggia. It evokes the period when vineyards and independent farmsteads spread across the hills above Graz."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "El núcleo histórico de St. Veit y las laderas septentrionales de Stattegg",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Iglesia parroquial de San Vito – centro parroquial medieval al norte de Graz",
+          "text": "Durante siglos, St. Veit fue el centro espiritual de la zona situada al norte de Graz. La parroquia está documentada desde 1226 y, hacia 1657, la iglesia medieval fue sustituida por un nuevo edificio diseñado por Domenico Sciassia. Hans Adam Weissenkircher y Andreas Marx participaron en la decoración del altar mayor. Destaca la pila bautismal gótica tardía, fechada aproximadamente entre 1460 y 1480. El conjunto histórico incluye también el cementerio, una capilla y la casa parroquial; en el siglo XVIII se construyó un paso cubierto que conecta los edificios sobre la calle. La iglesia conserva el carácter del antiguo núcleo independiente de St. Veit, incorporado a Graz en 1938."
+        },
+        {
+          "id": "fact_002",
+          "title": "Schloss St. Gotthard – antigua explotación agrícola monástica",
+          "text": "Schloss St. Gotthard, en el norte de Andritz, ocupa el lugar de una antigua explotación agrícola vinculada históricamente a la abadía benedictina de St. Lambrecht. El castillo actual se construyó a mediados del siglo XVII, aproximadamente entre 1654 y 1659, según un proyecto de Domenico Sciassia. La capilla original fue demolida en 1808 porque obstaculizaba las vistas del entonces propietario. Se conservan partes de los edificios agrícolas históricos y detalles arquitectónicos del primer Barroco. El castillo está protegido como monumento y recuerda las antiguas estructuras rurales y agrícolas del extremo norte de Graz."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hornos de cal de Stattegg – últimos vestigios de la producción local de cal",
+          "text": "Dos hornos históricos de cal en el barrio de Ursprung, en Stattegg, recuerdan una actividad que daba sustento a las familias locales y aprovechaba la piedra caliza de la zona. Hacia 1890, el empresario de Graz Franz Jammernegg estableció aquí una fábrica de cal y grava. En su época de mayor actividad, los hornos producían unas 8.000 toneladas de cal al año. La explotación cerró definitivamente en 1966 y los dos hornos conservados están protegidos desde 1981. Una vía industrial conectaba la instalación con el ramal ferroviario de la fábrica de maquinaria de Andritz, uniendo las materias primas locales con la industria del norte de Graz."
+        },
+        {
+          "id": "fact_004",
+          "title": "Alpengarten Rannach – jardín botánico en una ladera de cuarzo",
+          "text": "En las laderas de Rannach, sobre Stattegg, se creó un jardín botánico dedicado principalmente a la flora alpina. Se encuentra sobre un singular terreno de derrubios de cuarzo, cuyas condiciones especiales aumentan su interés botánico. Actualmente lo cuida una asociación sin ánimo de lucro del mismo nombre, que conserva el lugar y acerca a los visitantes a las plantas locales y alpinas. El jardín también cuenta con un pequeño estanque, un sendero de hierbas y un jardín rural tradicional. Forma parte del paisaje recreativo al norte de Graz y combina educación natural con vistas a Estiria."
+        },
+        {
+          "id": "fact_005",
+          "title": "Andritz-Ursprung – un caudaloso manantial kárstico cerca de Stattegg",
+          "text": "Andritz-Ursprung, también conocido como Jakob-Lorber-Quelle, es un importante manantial kárstico al pie del macizo de Schöckl, en el municipio de Stattegg. El agua brota de la roca caliza y su caudal medio se cifra en unos 210 litros por segundo, contribuyendo de forma importante al arroyo Andritzbach. Pese a su nombre, no es el verdadero nacimiento de todo el arroyo, cuyo curso alto procede de la zona de Rannach. El lugar también está vinculado culturalmente al pensador espiritual Jakob Lorber, cuyo nombre lleva la fuente. Ya en el siglo XIX era un destino popular de excursión y el emperador Francisco I lo visitó en 1830."
+        },
+        {
+          "id": "fact_006",
+          "title": "Gutshof Melbler-Peter – finca renacentista del siglo XVI",
+          "text": "La antigua finca Melbler-Peter, en el norte de Andritz, es uno de los edificios rurales conservados más interesantes de esta parte de Graz. Su núcleo se construyó en el segundo cuarto del siglo XVI, cuando Achaz Färber von Nechelheim la levantó como explotación agrícola y viñedo. Más tarde pasó a depender del señorío de Gösting y siguió siendo una finca vitícola hasta 1770. El nombre Melbler-Peter procede de Peter Stranz, que adquirió la propiedad en 1783 y también comerciaba con harina. El edificio conserva elementos del Renacimiento tardío, como portales de piedra, espacios abovedados y una antigua logia de verano. Evoca la época en que viñedos y explotaciones agrícolas independientes cubrían las colinas sobre Graz."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Le centre historique de St. Veit et les versants nord de Stattegg",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Église paroissiale Saint-Vitus – centre paroissial médiéval au nord de Graz",
+          "text": "Pendant des siècles, St. Veit fut le centre spirituel de la région au nord de Graz. La paroisse est attestée dès 1226 et, vers 1657, l'église médiévale fut remplacée par un nouvel édifice conçu par Domenico Sciassia. Hans Adam Weissenkircher et Andreas Marx participèrent à la décoration du maître-autel. Les fonts baptismaux gothiques tardifs, datés d'environ 1460–1480, sont particulièrement remarquables. L'ensemble historique comprend également le cimetière, une chapelle et le presbytère ; un passage couvert reliant les bâtiments au-dessus de la rue fut construit au XVIIIe siècle. L'église conserve le caractère de l'ancien village indépendant de St. Veit, intégré à Graz en 1938."
+        },
+        {
+          "id": "fact_002",
+          "title": "Schloss St. Gotthard – ancien domaine agricole monastique",
+          "text": "Schloss St. Gotthard, dans le nord d'Andritz, occupe l'emplacement d'un ancien domaine agricole historiquement lié à l'abbaye bénédictine de St. Lambrecht. Le château actuel fut construit au milieu du XVIIe siècle, vers 1654–1659, d'après un projet de Domenico Sciassia. Sa chapelle d'origine fut démolie en 1808 parce qu'elle gênait la vue du propriétaire de l'époque. Des parties des bâtiments agricoles historiques et des détails architecturaux du premier baroque ont été conservés. Le château est classé monument historique et rappelle les anciennes structures foncières et agricoles de la périphérie nord de Graz."
+        },
+        {
+          "id": "fact_003",
+          "title": "Fours à chaux de Stattegg – derniers témoins de la production locale",
+          "text": "Deux fours à chaux historiques dans le quartier d'Ursprung, à Stattegg, témoignent d'une activité qui faisait vivre les familles locales et exploitait le calcaire de la région. Vers 1890, l'entrepreneur grazois Franz Jammernegg y créa une usine de chaux et de gravier. À son apogée, les fours produisaient environ 8 000 tonnes de chaux par an. L'exploitation cessa définitivement en 1966 et les deux fours conservés sont protégés depuis 1981. Une voie ferrée industrielle reliait le site à l'embranchement de l'usine de machines d'Andritz, reliant ainsi les matières premières locales à l'industrie du nord de Graz."
+        },
+        {
+          "id": "fact_004",
+          "title": "Alpengarten Rannach – jardin botanique sur un versant quartzique",
+          "text": "Un jardin botanique consacré principalement à la flore alpine a été créé sur les pentes de la Rannach, au-dessus de Stattegg. Il se trouve sur un terrain inhabituel d'éboulis de quartz, dont les conditions particulières renforcent l'intérêt botanique du site. Aujourd'hui, une association à but non lucratif du même nom entretient le jardin et fait découvrir aux visiteurs la flore locale et alpine. On y trouve également un petit étang, un sentier des herbes et un jardin paysan traditionnel. Le jardin fait partie du paysage de loisirs au nord de Graz et associe découverte de la nature et vues sur la Styrie."
+        },
+        {
+          "id": "fact_005",
+          "title": "Andritz-Ursprung – une puissante source karstique près de Stattegg",
+          "text": "Andritz-Ursprung, également appelée Jakob-Lorber-Quelle, est une importante source karstique au pied du massif du Schöckl, dans la commune de Stattegg. L'eau jaillit du calcaire et son débit moyen est estimé à environ 210 litres par seconde, contribuant largement au cours d'eau Andritzbach. Malgré son nom, elle n'est pas la véritable source de l'ensemble du ruisseau, dont le cours supérieur provient de la région de Rannach. Le lieu possède aussi une dimension culturelle liée au penseur spirituel Jakob Lorber, dont il porte le nom. Déjà au XIXe siècle, la source était une destination d'excursion appréciée ; l'empereur François Ier la visita en 1830."
+        },
+        {
+          "id": "fact_006",
+          "title": "Gutshof Melbler-Peter – domaine rural Renaissance du XVIe siècle",
+          "text": "L'ancien domaine Melbler-Peter, dans le nord d'Andritz, est l'un des bâtiments ruraux les mieux conservés de cette partie de Graz. Son noyau date du deuxième quart du XVIe siècle, lorsqu'Achaz Färber von Nechelheim le fit construire comme domaine agricole et vignoble. Il passa ensuite sous la seigneurie de Gösting et resta un domaine viticole jusqu'en 1770. Le nom Melbler-Peter vient de Peter Stranz, qui acquit la propriété en 1783 et faisait également commerce de farine. Le bâtiment conserve des éléments de la fin de la Renaissance, notamment des portails en pierre, des espaces voûtés et une ancienne loggia d'été. Il évoque l'époque où les vignobles et les fermes indépendantes couvraient les collines au-dessus de Graz."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Il centro storico di St. Veit e i versanti settentrionali di Stattegg",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Chiesa parrocchiale di San Vito – centro parrocchiale medievale a nord di Graz",
+          "text": "Per secoli St. Veit è stato il centro spirituale dell'area a nord di Graz. La parrocchia è documentata già nel 1226 e, intorno al 1657, la chiesa medievale fu sostituita da un nuovo edificio progettato da Domenico Sciassia. Hans Adam Weissenkircher e Andreas Marx contribuirono alla decorazione dell'altare maggiore. È particolarmente notevole il fonte battesimale tardogotico, databile intorno al 1460–1480. Il complesso storico comprende anche il cimitero, una cappella e la canonica; nel XVIII secolo fu costruito un passaggio coperto che collega gli edifici sopra la strada. La chiesa conserva il carattere dell'antico nucleo autonomo di St. Veit, incorporato a Graz nel 1938."
+        },
+        {
+          "id": "fact_002",
+          "title": "Schloss St. Gotthard – antica tenuta agricola monastica",
+          "text": "Schloss St. Gotthard, nella parte settentrionale di Andritz, sorge sul sito di una tenuta agricola più antica, storicamente collegata all'abbazia benedettina di St. Lambrecht. L'attuale castello fu costruito a metà del XVII secolo, circa tra il 1654 e il 1659, su progetto di Domenico Sciassia. La cappella originaria fu demolita nel 1808 perché ostacolava la vista del proprietario dell'epoca. Si sono conservate parti degli edifici agricoli storici e dettagli architettonici del primo Barocco. Il castello è tutelato come monumento e ricorda le antiche strutture fondiarie e agricole ai margini settentrionali di Graz."
+        },
+        {
+          "id": "fact_003",
+          "title": "Le fornaci da calce di Stattegg – ultime testimonianze della produzione locale",
+          "text": "Due fornaci storiche nel quartiere Ursprung di Stattegg ricordano un'attività che un tempo sosteneva le famiglie locali e sfruttava il calcare della zona. Intorno al 1890 l'imprenditore di Graz Franz Jammernegg vi fondò un impianto per la produzione di calce e ghiaia. Nel periodo di massima attività le fornaci producevano circa 8.000 tonnellate di calce all'anno. L'attività cessò definitivamente nel 1966 e le due fornaci superstiti sono tutelate dal 1981. Una ferrovia industriale a scartamento ridotto collegava l'impianto al raccordo della fabbrica di macchinari di Andritz, mettendo in relazione le materie prime locali con l'industria della parte nord di Graz."
+        },
+        {
+          "id": "fact_004",
+          "title": "Alpengarten Rannach – giardino botanico su un pendio di quarzo",
+          "text": "Sui pendii della Rannach sopra Stattegg è stato creato un giardino botanico dedicato soprattutto alla flora alpina. Sorge su un insolito terreno di detriti quarzosi, le cui caratteristiche contribuiscono al suo interesse botanico. Oggi è curato da un'associazione senza scopo di lucro che porta lo stesso nome e che conserva il luogo e presenta ai visitatori la flora locale e alpina. Il giardino comprende anche un piccolo stagno, un sentiero delle erbe e un tradizionale orto contadino. Fa parte del paesaggio ricreativo a nord di Graz e unisce l'educazione naturalistica a panorami sulla Stiria."
+        },
+        {
+          "id": "fact_005",
+          "title": "Andritz-Ursprung – una potente sorgente carsica vicino a Stattegg",
+          "text": "Andritz-Ursprung, nota anche come Jakob-Lorber-Quelle, è una notevole sorgente carsica ai piedi del massiccio dello Schöckl, nel comune di Stattegg. L'acqua sgorga dalla roccia calcarea e la portata media è stimata in circa 210 litri al secondo, contribuendo in modo significativo al torrente Andritzbach. Nonostante il nome, non è la vera sorgente dell'intero torrente, il cui corso superiore proviene dalla zona della Rannach. Il luogo ha anche un legame culturale con il pensatore spirituale Jakob Lorber, di cui porta il nome. Già nel XIX secolo era una meta escursionistica popolare e nel 1830 fu visitata dall'imperatore Francesco I."
+        },
+        {
+          "id": "fact_006",
+          "title": "Gutshof Melbler-Peter – tenuta rinascimentale del XVI secolo",
+          "text": "L'antica tenuta Melbler-Peter, nella parte settentrionale di Andritz, è uno degli edifici rurali meglio conservati di questa zona di Graz. Il nucleo risale al secondo quarto del XVI secolo, quando Achaz Färber von Nechelheim la fece costruire come azienda agricola e vigneto. In seguito passò sotto la signoria di Gösting e rimase una tenuta viticola fino al 1770. Il nome Melbler-Peter deriva da Peter Stranz, che acquistò la proprietà nel 1783 e si occupava anche del commercio di farina. L'edificio conserva elementi tardorinascimentali, tra cui portali in pietra, ambienti voltati e un'antica loggia estiva. Ricorda il periodo in cui vigneti e fattorie indipendenti si estendevano sulle colline sopra Graz."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "De historische dorpskern van St. Veit en de noordelijke hellingen van Stattegg",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Parochiekerk van Sint-Vitus – middeleeuws parochiecentrum ten noorden van Graz",
+          "text": "Eeuwenlang was St. Veit het geestelijke centrum van het gebied ten noorden van Graz. De parochie wordt al in 1226 vermeld; rond 1657 werd de middeleeuwse kerk vervangen door een nieuw gebouw naar ontwerp van Domenico Sciassia. Hans Adam Weissenkircher en Andreas Marx werkten mee aan het hoofdaltaar. Bijzonder is het laatgotische doopvont uit circa 1460–1480. Het historische ensemble omvat ook de begraafplaats, een kapel en de pastorie; in de 18e eeuw werd een overdekte doorgang gebouwd die de gebouwen boven de straat met elkaar verbindt. De kerk bewaart het karakter van de vroegere zelfstandige nederzetting St. Veit, die in 1938 bij Graz werd gevoegd."
+        },
+        {
+          "id": "fact_002",
+          "title": "Schloss St. Gotthard – voormalig monastiek landbouwdomein",
+          "text": "Schloss St. Gotthard in het noordelijke Andritz staat op de plaats van een ouder landbouwdomein dat historisch verbonden was met de benedictijnerabdij St. Lambrecht. Het huidige kasteel werd halverwege de 17e eeuw gebouwd, ongeveer tussen 1654 en 1659, naar een ontwerp van Domenico Sciassia. De oorspronkelijke kasteelkapel werd in 1808 afgebroken omdat zij het uitzicht van de toenmalige eigenaar belemmerde. Delen van de historische bedrijfsgebouwen en architectonische details uit de vroege barok zijn bewaard gebleven. Het kasteel is beschermd als monument en herinnert aan de vroegere landelijke eigendoms- en landbouwstructuren aan de noordrand van Graz."
+        },
+        {
+          "id": "fact_003",
+          "title": "Kalkovens van Stattegg – laatste getuigen van de lokale kalkproductie",
+          "text": "Twee historische kalkovens in de wijk Ursprung van Stattegg herinneren aan een bedrijfstak die ooit lokale gezinnen onderhield en gebruikmaakte van de kalksteen uit de omgeving. Rond 1890 richtte de ondernemer Franz Jammernegg uit Graz hier een kalk- en grindbedrijf op. Op het hoogtepunt produceerden de ovens ongeveer 8.000 ton kalk per jaar. De exploitatie werd in 1966 definitief beëindigd en de twee bewaard gebleven ovens zijn sinds 1981 beschermd. Een smalspoorlijn verbond het bedrijf met de industriële aansluiting van de machinefabriek Andritz en koppelde zo de lokale grondstoffen aan de industrie in het noorden van Graz."
+        },
+        {
+          "id": "fact_004",
+          "title": "Alpengarten Rannach – botanische tuin op een kwartshelling",
+          "text": "Op de hellingen van de Rannach boven Stattegg werd een botanische tuin aangelegd die vooral aan alpiene planten is gewijd. De tuin ligt op een bijzonder terrein van kwartsgruis, waarvan de specifieke omstandigheden bijdragen aan de botanische waarde. Tegenwoordig wordt de plek onderhouden door een gelijknamige non-profitvereniging, die de tuin in stand houdt en bezoekers kennis laat maken met de plaatselijke en alpiene flora. Er zijn ook een kleine vijver, een kruidenpad en een traditionele boerentuin. De tuin maakt deel uit van het recreatiegebied ten noorden van Graz en combineert natuureducatie met uitzicht over Stiermarken."
+        },
+        {
+          "id": "fact_005",
+          "title": "Andritz-Ursprung – een krachtige karstbron bij Stattegg",
+          "text": "Andritz-Ursprung, ook bekend als Jakob-Lorber-Quelle, is een belangrijke karstbron aan de voet van het Schöckl-massief in de gemeente Stattegg. Het water komt uit kalksteen; de gemiddelde afvoer bedraagt naar schatting ongeveer 210 liter per seconde en levert een belangrijke bijdrage aan de Andritzbach. Ondanks de naam is dit niet de eigenlijke bron van de hele beek; de bovenloop komt uit het gebied van de Rannach. De plek heeft ook een culturele band met de spirituele denker Jakob Lorber, naar wie de bron mede is genoemd. Al in de 19e eeuw was het een geliefde excursiebestemming; keizer Frans I bezocht de bron in 1830."
+        },
+        {
+          "id": "fact_006",
+          "title": "Gutshof Melbler-Peter – renaissanceboerderij uit de 16e eeuw",
+          "text": "Het voormalige landgoed Melbler-Peter in het noordelijke Andritz is een van de interessantste bewaard gebleven landelijke gebouwen in dit deel van Graz. De kern dateert uit het tweede kwart van de 16e eeuw, toen Achaz Färber von Nechelheim het liet bouwen als landbouwbedrijf en wijngoed. Later viel het onder het landgoed Gösting en bleef het tot 1770 een wijngoed. De naam Melbler-Peter verwijst naar Peter Stranz, die het bezit in 1783 verwierf en ook in meel handelde. Het gebouw heeft laat-renaissancistische kenmerken behouden, waaronder stenen portalen, gewelfde ruimten en een voormalige zomerloggia. Het herinnert aan de tijd waarin wijngaarden en zelfstandige boerderijen de heuvels boven Graz bedekten."
+        }
+      ]
+    }
+  },
+  "district_type": "city_quarter",
+  "status": "validated",
+  "verification": {
+    "plz_source": "EDM Portal – aktuální geografický seznam potvrzuje 8046 jako adresní PLZ a přiřazuje jej k místním částem Graz-Andritz a Graz-Gösting, k sídlům v obci Stattegg (mimo jiné Eichberg, Hub, Krail, Leber, Mühl, Neudorf, Rannach a Steingraben) a k lokalitě Sankt Veit v obci Gratkorn. EDM výslovně uvádí, že seznam vychází z regionálního členění Statistik Austria a obsahuje adresní PLZ Österreichische Post, nikoli Postfach-PLZ. Starší poštovní obvod 8046 byl označován Graz-St. Veit; bývalé poštovní pracoviště bylo podle sekundárního historického záznamu uzavřeno 1. 6. 2002. Záznam proto zachovává Graz jako fyzickou obec historického poštovního centra a neuvádí neověřenou současnou pobočku.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; RTR jako nezávislý inventární kontrolní zdroj.",
+    "postcode_source_dataset": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen; EDM Portal – Austrian cities / Ortschaften; Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Steiermark.",
+    "postcode_source_release": "EDM aktuální seznam načten 2026-11-30; Statistik Austria Straßenliste Steiermark; historická informace o uzavření Postamt 8046 Graz-St. Veit ověřena sekundárním záznamem.",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": "PLZ 8046 není totožné s jednou obcí ani jednou městskou částí. Aktuální EDM vazby potvrzují lokality v Grazu, Statteggu a Gratkornu. Záznam proto zahrnuje doložené lokality z více obcí a nepředstírá přesný polygon. Historické poštovní centrum 8046 bylo Graz-St. Veit; neexistuje zde ověřený současný Postfiliale 8046.",
+    "delivery_office_note": "Původní poštovní úřad nesl označení Postamt 8046 Graz-St. Veit a podle sekundárního historického záznamu byl uzavřen k 1. 6. 2002. Aktuální přehled městských poštovních míst uvádí v severním Grazu pobočku 8045 v Andritzer Reichsstraße, nikoli současnou pobočku 8046. Proto není přiřazena současná provozovna ani access_point; historické poštovní centrum St. Veit leží v politické obci Graz.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV a Statistik Austria pro adresní a administrativní vztahy; EDM pro přiřazení PLZ k sídlům a obcím; Österreichische Post pro existenci a účel adresního PLZ."
+  }
 }
