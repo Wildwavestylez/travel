@@ -118,7 +118,7 @@ Všech 27 existujících JSON záznamů mělo při zahájení `status=validated`
 - Nový záznam 90641 nebyl vytvořen a sekvence nebyla měněna, protože jde o audit existujících JSONů, nikoli o nové vytvoření sekvence. Před uzavřením celého rozsahu je třeba rozhodnout, zda má být 90641 samostatným geografickým záznamem.
 
 ### 90645 — U Hríchú
-- U Hríchú je administrativně osadou Štefanova, ale adresní přehledy odvozované z OSM uvádějí jeho hlavní PSČ jako 90877, zatímco polygonový přehled 90645 jej současně zobrazuje mezi místy v oblasti 90645.
+- U Hríchú je administrativně osadou Štefanova. OSM-odvozené adresní a polygonové přehledy jej spojují s oblastí 90645 i se sousední oblastí 90877; bez konkrétního adresního bodu a potvrzení Slovenské pošty nelze určit, zda jde o dvě rozdílné adresní skupiny, nebo o nepřesnost prostorového modelu.
 - Bez přímého adresního důkazu Slovenské pošty nelze rozhodnout, zda jde o rozdílné adresy uvnitř osady, nebo o nepřesnost prostorového modelu. Do 90645 nebyl přidán samostatný fakt o U Hríchú; `verification.postcode_conflict=true` zůstává a záznam je validated.
 - Podklady: https://allslovakia.info/psc/90645 ; https://allslovakia.info/mesto/u-hrichu ; https://www.zahorskemuzeum.sk/ivan-thebery-osada-u-hrichu-pri-stefanove/
 
