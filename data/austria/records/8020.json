@@ -1,4 +1,456 @@
 {
   "postcode": "8020",
-  "status": "placeholder"
+  "city": "Graz",
+  "district": "Lend",
+  "county": "Statutarstadt Graz",
+  "state": "Steiermark",
+  "representative_place": "Kunsthaus Graz, Lendkai 1",
+  "representative_point": {
+    "lat": 47.0701,
+    "lon": 15.4386
+  },
+  "access_point": {
+    "name": "Postfiliale 8020, Europaplatz 10",
+    "address": "Europaplatz 10, 8020 Graz, Österreich",
+    "lat": 47.0712,
+    "lon": 15.4168,
+    "source": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf"
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Kunsthaus Graz – přátelský mimozemšťan na břehu Muru",
+      "text": "Kunsthaus byl otevřen v roce 2003, kdy byl Graz Evropským hlavním městem kultury. Architekti Peter Cook a Colin Fournier navrhli biomorfní budovu, které se přezdívá „Friendly Alien“. Modrou fasádu tvoří více než tisíc zakřivených akrylátových panelů; střešní nástavby přivádějí denní světlo do výstavních prostor a prosklená vyhlídka Needle nabízí pohled na historické centrum. Budova zároveň začleňuje sousední historický Železný dům z roku 1848.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "Österreichische Post – A1-Expertinnen österreichweit (22.08.2023)"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Kunsthaus Graz, Lendkai 1",
+        "lat": 47.0701,
+        "lon": 15.4386,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://assets.post.at/-/media/Dokumente/De/Privat/Filialen/A1-Expertinnen-oesterreichweit-22082023.pdf"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Murinsel – plovoucí mušle, která spojila oba břehy",
+      "text": "Murinsel navrhl americký umělec a architekt Vito Acconci pro kulturní rok Graz 2003. Ocelová konstrukce ve tvaru otevřené mušle byla původně zamýšlena jako dočasná instalace, ale díky oblibě zůstala natrvalo. Přibližně padesát metrů dlouhá stavba je zakotvena v řece Mur a dvěma lávkami spojuje oba břehy. Uvnitř kombinuje kavárnu, malé amfiteátrové hlediště a prostor pro kulturní akce.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "Graz Tourismus – Kunsthaus Graz"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Murinsel, Lendkai 19",
+        "lat": 47.0717,
+        "lon": 15.4358,
+        "type": "architectural_ensemble",
+        "accuracy": "exact",
+        "source": "https://www.graztourismus.at/de/sightseeing-kultur/sehenswuerdigkeiten/kunsthaus-graz_shg_1462"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Zámek Eggenberg – barokní obraz vesmíru",
+      "text": "Stavbu zámku zahájil roku 1625 kníže Hans Ulrich von Eggenberg podle plánů Giovanniho Pietra de Pomise. Architektura byla koncipována jako symbolický obraz kosmu: čtyři věže odkazují na roční období, 365 oken na dny roku a reprezentační prostory na planetární a kalendářní řád. Zámek s parkem je od roku 2010 součástí památky UNESCO „Historické centrum města Graz a zámek Eggenberg“. V areálu se nachází také Planetensaal a sbírky Universalmuseum Joanneum.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "Graz Tourismus – Murinsel"
+      ],
+      "map_category": "castle",
+      "location": {
+        "name": "Schloss Eggenberg, Eggenberger Allee 90",
+        "lat": 47.0748,
+        "lon": 15.3997,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.graztourismus.at/de/sightseeing-kultur/sehenswuerdigkeiten/murinsel_shg_1470"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Andräkirche – kostel, který otevřel dveře současnému umění",
+      "text": "Farní kostel Graz-St. Andrä vybudovali dominikáni na počátku 17. století a vysvěcen byl 29. července 1635. Pozdně gotická trojlodní hala získávala barokní vybavení postupně během následujícího století. Od roku 1999 zdejší farnost vědomě vytváří prostor pro současné umění: dočasné intervence i trvalá díla vstupují do dialogu s interiérem kostela. V roce 2010 dostala novou podobu také fasáda podle návrhu Gustava Troggera.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "Stadt Graz – UNESCO-Weltkulturerbe Schloss Eggenberg"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Pfarrkirche Graz-St. Andrä, Maria-Stromberger-Gasse 9",
+        "lat": 47.0717,
+        "lon": 15.4286,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.graz.at/cms/beitrag/10255556/7776200/Unesco_Weltkulturerbe_Schloss_Eggenberg.html"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Lendplatz – trh, jehož tvar vytvořila řeka",
+      "text": "Jméno Lendplatz připomíná někdejší přistávání lodí na Mur. Obchodovalo se tu nejprve po vodě a později po souši; nepravidelný tvar náměstí vznikl vysoušením a zástavbou někdejších říčních ramen. Rozměry prostoru souvisejí s někdejšími dobytčími trhy. Dnešní farmářský trh navazuje na dlouhou obchodní tradici a jeho jižní část dodnes oživuje historická tržnice z konce 19. století a stálé stánky.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "Stadt Graz – Volksgarten: So hat sich der Park geändert (10.09.2025)"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Lendplatz, Graz",
+        "lat": 47.0753,
+        "lon": 15.4252,
+        "type": "historic_square",
+        "accuracy": "exact",
+        "source": "https://www.graz.at/cms/beitrag/10452254/8106610/Volksgarten_So_hat_sich_der_Park.html"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Volksgarten – park založený jako protiváha městského parku",
+      "text": "Volksgarten vznikl roku 1875 jako veřejná zelená plocha pro předměstí na pravém břehu Muru; v roce 1897 byl rozšířen. Zatímco městský Stadtpark sloužil reprezentativní části Grazu, Volksgarten měl být jeho protiváhou pro čtvrti Murvorstadt. V poválečných letech se stal také místem černého trhu a v srpnu 1945 tu při policejní razii zatkli 70 lidí. Dnes má přibližně 4,6 hektaru a je významným zeleným prostorem čtvrti Lend.",
+      "category": "nature_and_landscape",
+      "priority": "B",
+      "sources": [
+        "Stadt Graz – Märkte in Graz"
+      ],
+      "map_category": "park_garden",
+      "location": {
+        "name": "Volksgarten, Graz",
+        "lat": 47.0737,
+        "lon": 15.4244,
+        "type": "park",
+        "accuracy": "exact",
+        "source": "https://www.graz.at/cms/beitrag/10225033/7747212/Maerkte_in_Graz.html"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "EDM Portal 8020 přiřazuje PSČ městským obvodům Graz: Eggenberg, Puntigam, Gösting, Straßgang, Wetzelsdorf, Gries a Lend. Statistik Austria, adresní a PLZ adresář Štýrska (10.08.2026) potvrzuje konkrétní ulice v těchto obvodech s PLZ 8020. Österreichische Post uvádí fyzickou pobočku 8020 na Europaplatz 10.",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Österreichische Post; RTR jako nezávislý inventární kontrolní zdroj.",
+    "postcode_source_dataset": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen; Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Steiermark",
+    "postcode_source_release": "EDM aktuální seznam načten 2026-11-30; Statistik Austria PDF 2026-08-10; Österreichische Post PWD 2022-03-22; Post A1-Expertinnenliste 2023-08-22",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Österreichische Post PWD z 22.03.2022 uvádí Filiale 8020 na Europaplatz 10, 8020 Graz. Seznam Post A1-Expertinnen z 22.08.2023 potvrzuje stejnou adresu. Pobočka leží v politické obci Graz a v městském obvodu Lend; adresa je vedena pod PLZ 8020.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV Adressregister a Statistik Austria pro adresní a administrativní vztahy; EDM pro aktuální PLZ přiřazení obvodů a obcí."
+  },
+  "sources": [
+    {
+      "title": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?d-49520-o=1&d-49520-p=1&d-49520-s=1&seqCode=598c5vaxpkprtj&ubastyle_lang=de&ubastyle_nav=true",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Steiermark (10.08.2026)",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_6.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit PWD (22.03.2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – A1-Expertinnen österreichweit (22.08.2023)",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Privat/Filialen/A1-Expertinnen-oesterreichweit-22082023.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Graz Tourismus – Kunsthaus Graz",
+      "url": "https://www.graztourismus.at/de/sightseeing-kultur/sehenswuerdigkeiten/kunsthaus-graz_shg_1462",
+      "type": "official"
+    },
+    {
+      "title": "Graz Tourismus – Murinsel",
+      "url": "https://www.graztourismus.at/de/sightseeing-kultur/sehenswuerdigkeiten/murinsel_shg_1470",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Graz – UNESCO-Weltkulturerbe Schloss Eggenberg",
+      "url": "https://www.graz.at/cms/beitrag/10255556/7776200/Unesco_Weltkulturerbe_Schloss_Eggenberg.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Graz – Die Andräkirche",
+      "url": "https://www.graz.at/cms/beitrag/10271682/7776088",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Graz – Märkte in Graz",
+      "url": "https://www.graz.at/cms/beitrag/10225033/7747212/Maerkte_in_Graz.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Graz – Volksgarten: So hat sich der Park geändert (10.09.2025)",
+      "url": "https://www.graz.at/cms/beitrag/10452254/8106610/Volksgarten_So_hat_sich_der_Park.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Graz – Graz ist Baukultur: Lendplatz",
+      "url": "https://www.graz.at/cms/dokumente/10371830_8115447/01375b8b/Sammelmappe1_72dpifIssuu.pdf",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Kunsthaus a čtvrť Lend v Grazu",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kunsthaus Graz – přátelský mimozemšťan na břehu Muru",
+          "text": "Kunsthaus byl otevřen v roce 2003, kdy byl Graz Evropským hlavním městem kultury. Architekti Peter Cook a Colin Fournier navrhli biomorfní budovu, které se přezdívá „Friendly Alien“. Modrou fasádu tvoří více než tisíc zakřivených akrylátových panelů; střešní nástavby přivádějí denní světlo do výstavních prostor a prosklená vyhlídka Needle nabízí pohled na historické centrum. Budova zároveň začleňuje sousední historický Železný dům z roku 1848."
+        },
+        {
+          "id": "fact_002",
+          "title": "Murinsel – plovoucí mušle, která spojila oba břehy",
+          "text": "Murinsel navrhl americký umělec a architekt Vito Acconci pro kulturní rok Graz 2003. Ocelová konstrukce ve tvaru otevřené mušle byla původně zamýšlena jako dočasná instalace, ale díky oblibě zůstala natrvalo. Přibližně padesát metrů dlouhá stavba je zakotvena v řece Mur a dvěma lávkami spojuje oba břehy. Uvnitř kombinuje kavárnu, malé amfiteátrové hlediště a prostor pro kulturní akce."
+        },
+        {
+          "id": "fact_003",
+          "title": "Zámek Eggenberg – barokní obraz vesmíru",
+          "text": "Stavbu zámku zahájil roku 1625 kníže Hans Ulrich von Eggenberg podle plánů Giovanniho Pietra de Pomise. Architektura byla koncipována jako symbolický obraz kosmu: čtyři věže odkazují na roční období, 365 oken na dny roku a reprezentační prostory na planetární a kalendářní řád. Zámek s parkem je od roku 2010 součástí památky UNESCO „Historické centrum města Graz a zámek Eggenberg“. V areálu se nachází také Planetensaal a sbírky Universalmuseum Joanneum."
+        },
+        {
+          "id": "fact_004",
+          "title": "Andräkirche – kostel, který otevřel dveře současnému umění",
+          "text": "Farní kostel Graz-St. Andrä vybudovali dominikáni na počátku 17. století a vysvěcen byl 29. července 1635. Pozdně gotická trojlodní hala získávala barokní vybavení postupně během následujícího století. Od roku 1999 zdejší farnost vědomě vytváří prostor pro současné umění: dočasné intervence i trvalá díla vstupují do dialogu s interiérem kostela. V roce 2010 dostala novou podobu také fasáda podle návrhu Gustava Troggera."
+        },
+        {
+          "id": "fact_005",
+          "title": "Lendplatz – trh, jehož tvar vytvořila řeka",
+          "text": "Jméno Lendplatz připomíná někdejší přistávání lodí na Mur. Obchodovalo se tu nejprve po vodě a později po souši; nepravidelný tvar náměstí vznikl vysoušením a zástavbou někdejších říčních ramen. Rozměry prostoru souvisejí s někdejšími dobytčími trhy. Dnešní farmářský trh navazuje na dlouhou obchodní tradici a jeho jižní část dodnes oživuje historická tržnice z konce 19. století a stálé stánky."
+        },
+        {
+          "id": "fact_006",
+          "title": "Volksgarten – park založený jako protiváha městského parku",
+          "text": "Volksgarten vznikl roku 1875 jako veřejná zelená plocha pro předměstí na pravém břehu Muru; v roce 1897 byl rozšířen. Zatímco městský Stadtpark sloužil reprezentativní části Grazu, Volksgarten měl být jeho protiváhou pro čtvrti Murvorstadt. V poválečných letech se stal také místem černého trhu a v srpnu 1945 tu při policejní razii zatkli 70 lidí. Dnes má přibližně 4,6 hektaru a je významným zeleným prostorem čtvrti Lend."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Kunsthaus und Stadtteil Lend in Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kunsthaus Graz – der freundliche Außerirdische an der Mur",
+          "text": "Das Kunsthaus wurde 2003 eröffnet, als Graz Europäische Kulturhauptstadt war. Peter Cook und Colin Fournier entwarfen das biomorphe Gebäude, das den Spitznamen „Friendly Alien“ trägt. Die blaue Außenhaut besteht aus mehr als tausend gebogenen Acrylplatten; Dachaufsätze bringen Tageslicht in die Ausstellungsräume, und die verglaste Aussichtsplattform Needle bietet einen Blick auf die Altstadt. Das historische Eiserne Haus von 1848 wurde in den Bau integriert."
+        },
+        {
+          "id": "fact_002",
+          "title": "Murinsel – eine schwimmende Muschel verbindet beide Ufer",
+          "text": "Der US-amerikanische Künstler und Architekt Vito Acconci entwarf die Murinsel für das Kulturhauptstadtjahr 2003. Die stählerne Konstruktion in Form einer geöffneten Muschel war zunächst als temporäre Installation gedacht, blieb wegen ihrer Beliebtheit jedoch dauerhaft bestehen. Das rund fünfzig Meter lange Bauwerk ist in der Mur verankert und verbindet mit zwei Stegen beide Ufer. Im Inneren vereint es ein Café, ein kleines Amphitheater und einen Veranstaltungsraum."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Eggenberg – ein barockes Abbild des Kosmos",
+          "text": "Fürst Hans Ulrich von Eggenberg ließ den Schlossbau 1625 nach Plänen von Giovanni Pietro de Pomis beginnen. Die Architektur wurde als symbolisches Abbild des Kosmos konzipiert: Vier Türme stehen für die Jahreszeiten, 365 Fenster für die Tage des Jahres, und die Prunkräume folgen einer planetarischen und kalendarischen Ordnung. Schloss und Park gehören seit 2010 zum UNESCO-Welterbe „Stadt Graz – Historisches Zentrum und Schloss Eggenberg“. Zum Areal zählen auch der Planetensaal und Sammlungen des Universalmuseums Joanneum."
+        },
+        {
+          "id": "fact_004",
+          "title": "Die Andräkirche – ein Gotteshaus öffnet sich der zeitgenössischen Kunst",
+          "text": "Die Pfarrkirche Graz-St. Andrä wurde Anfang des 17. Jahrhunderts von den Dominikanern errichtet und am 29. Juli 1635 geweiht. Die spätgotische dreischiffige Staffelhalle erhielt ihre barocke Ausstattung schrittweise im folgenden Jahrhundert. Seit 1999 schafft die Pfarre bewusst Raum für zeitgenössische Kunst: Temporäre Interventionen und dauerhaft installierte Werke treten in Dialog mit dem Kirchenraum. 2010 erhielt auch die Fassade nach einem Entwurf von Gustav Troger eine neue Gestaltung."
+        },
+        {
+          "id": "fact_005",
+          "title": "Der Lendplatz – ein Markt, dessen Form der Fluss prägte",
+          "text": "Der Name Lendplatz erinnert an frühere Anlegestellen für Schiffe an der Mur. Zunächst wurde hier auf dem Wasser, später an Land gehandelt. Die unregelmäßige Form des Platzes entstand durch die Trockenlegung und Bebauung ehemaliger Flussarme. Seine Größe hängt mit den früheren Viehmärkten zusammen. Der heutige Bauernmarkt setzt die lange Handelstradition fort; im südlichen Teil beleben die historische Markthalle aus dem späten 19. Jahrhundert und feste Marktstände den Platz."
+        },
+        {
+          "id": "fact_006",
+          "title": "Der Volksgarten – als Gegenstück zum Stadtpark angelegt",
+          "text": "Der Volksgarten entstand 1875 als öffentliche Grünfläche für die Vorstadt am rechten Murufer und wurde 1897 erweitert. Während der Stadtpark dem repräsentativen Teil von Graz diente, sollte der Volksgarten ein Gegenstück für die Murvorstadt sein. In den ersten Nachkriegsjahren war er auch ein Ort des Schwarzhandels; bei einer Razzia im August 1945 wurden hier 70 Personen festgenommen. Heute umfasst der Park rund 4,6 Hektar und ist ein wichtiger Grünraum im Bezirk Lend."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Kunsthaus and the Lend district in Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kunsthaus Graz – the Friendly Alien on the banks of the Mur",
+          "text": "Kunsthaus opened in 2003, when Graz was European Capital of Culture. Peter Cook and Colin Fournier designed its biomorphic form, earning it the nickname “Friendly Alien”. The blue façade consists of more than a thousand curved acrylic panels; roof nozzles bring daylight into the galleries, while the glazed Needle viewing platform looks towards the historic centre. The design also incorporates the neighbouring Iron House, a pioneering cast-iron building dating from 1848."
+        },
+        {
+          "id": "fact_002",
+          "title": "Murinsel – a floating shell linking the two riverbanks",
+          "text": "American artist and architect Vito Acconci designed the Murinsel for Graz's 2003 European Capital of Culture programme. The open-shell-shaped steel structure was originally intended as a temporary installation, but its popularity secured it a permanent place in the river. Around fifty metres long, it is anchored in the Mur and connects both banks with two footbridges. Inside, it combines a café, a small amphitheatre and a venue for cultural events."
+        },
+        {
+          "id": "fact_003",
+          "title": "Eggenberg Palace – a Baroque image of the universe",
+          "text": "Prince Hans Ulrich von Eggenberg began building the palace in 1625 to plans by Giovanni Pietro de Pomis. Its architecture was conceived as a symbolic image of the cosmos: four towers refer to the seasons, 365 windows to the days of the year, and the state rooms follow planetary and calendrical patterns. Since 2010, the palace and park have formed part of the UNESCO World Heritage property “City of Graz – Historic Centre and Schloss Eggenberg”. The grounds also contain the Planetary Hall and collections of the Universalmuseum Joanneum."
+        },
+        {
+          "id": "fact_004",
+          "title": "Andräkirche – a church that opened its doors to contemporary art",
+          "text": "The parish church of Graz-St. Andrä was built by the Dominicans in the early 17th century and consecrated on 29 July 1635. Its late-Gothic three-aisled hall received its Baroque furnishings gradually over the following century. Since 1999, the parish has made room for contemporary art, with temporary interventions and permanent works entering into dialogue with the church interior. In 2010, the exterior façade was also redesigned by Gustav Troger."
+        },
+        {
+          "id": "fact_005",
+          "title": "Lendplatz – a market square shaped by the river",
+          "text": "The name Lendplatz recalls former landing places for boats on the Mur. Trade first took place on the water and later on land; the square's irregular shape emerged as former river branches were drained and built over. Its generous dimensions reflect its history as a cattle market. Today's farmers' market continues the long trading tradition, and the southern part is still animated by a historic market hall from the late 19th century and permanent stalls."
+        },
+        {
+          "id": "fact_006",
+          "title": "Volksgarten – a park created as a counterpart to the City Park",
+          "text": "Volksgarten was laid out in 1875 as a public green space for the suburb on the Mur's right bank and enlarged in 1897. While Stadtpark served Graz's more prestigious districts, Volksgarten was intended as its counterpart for the Murvorstadt. In the first post-war years it also became a black-market meeting place; a police raid in August 1945 led to the arrest of 70 people. Today the park covers around 4.6 hectares and is an important green space in Lend."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Kunsthaus y barrio de Lend en Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kunsthaus Graz, el «Friendly Alien» a orillas del Mur",
+          "text": "El Kunsthaus abrió en 2003, cuando Graz fue Capital Europea de la Cultura. Peter Cook y Colin Fournier diseñaron su forma biomórfica, que le valió el apodo «Friendly Alien». La fachada azul está formada por más de mil paneles curvos de acrílico; las piezas del techo introducen luz natural en las salas y la plataforma acristalada Needle ofrece vistas del centro histórico. El edificio integra además la histórica Casa de Hierro de 1848."
+        },
+        {
+          "id": "fact_002",
+          "title": "Murinsel, una concha flotante que une las dos orillas",
+          "text": "El artista y arquitecto estadounidense Vito Acconci diseñó la Murinsel para el año de Capital Europea de la Cultura de Graz en 2003. La estructura de acero con forma de concha abierta se concibió inicialmente como una instalación temporal, pero su popularidad hizo que permaneciera de forma permanente en el río. Tiene unos cincuenta metros de longitud, está anclada en el Mur y conecta ambas orillas mediante dos pasarelas. Reúne una cafetería, un pequeño anfiteatro y un espacio para actos culturales."
+        },
+        {
+          "id": "fact_003",
+          "title": "El palacio Eggenberg, una imagen barroca del universo",
+          "text": "El príncipe Hans Ulrich von Eggenberg inició la construcción en 1625 según los planos de Giovanni Pietro de Pomis. La arquitectura se concibió como representación simbólica del cosmos: las cuatro torres aluden a las estaciones, las 365 ventanas a los días del año y las salas principales siguen un orden planetario y calendárico. Desde 2010, el palacio y el parque forman parte del bien UNESCO «Ciudad de Graz: centro histórico y palacio Eggenberg». El recinto alberga también la Sala de los Planetas y colecciones del Universalmuseum Joanneum."
+        },
+        {
+          "id": "fact_004",
+          "title": "Andräkirche, una iglesia abierta al arte contemporáneo",
+          "text": "La iglesia parroquial de Graz-St. Andrä fue construida por los dominicos a comienzos del siglo XVII y consagrada el 29 de julio de 1635. Su nave de origen gótico tardío recibió el mobiliario barroco gradualmente durante el siglo siguiente. Desde 1999, la parroquia reserva espacio al arte contemporáneo: intervenciones temporales y obras permanentes dialogan con el interior religioso. En 2010, Gustav Troger también renovó el diseño de la fachada."
+        },
+        {
+          "id": "fact_005",
+          "title": "Lendplatz, un mercado cuyo trazado fue moldeado por el río",
+          "text": "El nombre Lendplatz recuerda los antiguos lugares de atraque de embarcaciones en el río Mur. Primero se comerciaba por agua y después por tierra; la forma irregular de la plaza surgió al desecarse y urbanizarse antiguos brazos del río. Sus dimensiones se explican por los antiguos mercados de ganado. El actual mercado de agricultores mantiene esa tradición, y en la zona sur siguen animando el espacio el mercado cubierto de finales del siglo XIX y los puestos fijos."
+        },
+        {
+          "id": "fact_006",
+          "title": "Volksgarten, un parque creado como contrapunto al Stadtpark",
+          "text": "Volksgarten se creó en 1875 como espacio verde público para el suburbio de la orilla derecha del Mur y se amplió en 1897. Mientras el Stadtpark servía a los sectores más representativos de Graz, Volksgarten debía ser su equivalente para la Murvorstadt. En los primeros años de posguerra también fue lugar de mercado negro; una redada policial en agosto de 1945 terminó con 70 detenciones. Hoy ocupa unas 4,6 hectáreas y es un importante espacio verde del distrito de Lend."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Kunsthaus et quartier de Lend à Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kunsthaus Graz, le «Friendly Alien» au bord de la Mur",
+          "text": "Le Kunsthaus a ouvert en 2003, lorsque Graz était Capitale européenne de la culture. Peter Cook et Colin Fournier ont conçu sa forme biomorphique, qui lui a valu le surnom de «Friendly Alien». La façade bleue se compose de plus de mille panneaux d’acrylique incurvés ; les éléments du toit apportent la lumière naturelle dans les salles et la plateforme vitrée Needle offre une vue sur le centre historique. Le bâtiment intègre également l’ancienne Maison de fer de 1848."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Murinsel, une coquille flottante reliant les deux rives",
+          "text": "L’artiste et architecte américain Vito Acconci a conçu la Murinsel pour l’année de Capitale européenne de la culture de Graz en 2003. Cette structure d’acier en forme de coquille ouverte devait être temporaire, mais son succès lui a permis de rester définitivement dans la rivière. Longue d’environ cinquante mètres, elle est ancrée dans la Mur et relie les deux rives par deux passerelles. Elle abrite un café, un petit amphithéâtre et un espace consacré aux événements culturels."
+        },
+        {
+          "id": "fact_003",
+          "title": "Le château d’Eggenberg, une représentation baroque de l’univers",
+          "text": "Le prince Hans Ulrich von Eggenberg lança la construction du château en 1625 d’après les plans de Giovanni Pietro de Pomis. L’architecture fut conçue comme une image symbolique du cosmos : les quatre tours évoquent les saisons, les 365 fenêtres les jours de l’année et les salles d’apparat suivent un ordre planétaire et calendaire. Depuis 2010, le château et son parc font partie du bien UNESCO « Ville de Graz – centre historique et château d’Eggenberg ». Le domaine abrite aussi la salle des Planètes et des collections de l’Universalmuseum Joanneum."
+        },
+        {
+          "id": "fact_004",
+          "title": "L’Andräkirche, une église ouverte à l’art contemporain",
+          "text": "L’église paroissiale Graz-St. Andrä fut construite par les dominicains au début du XVIIe siècle et consacrée le 29 juillet 1635. Sa nef-halle à trois vaisseaux, d’origine gothique tardive, reçut progressivement son mobilier baroque au cours du siècle suivant. Depuis 1999, la paroisse fait une place à l’art contemporain : des interventions temporaires et des œuvres permanentes dialoguent avec l’espace religieux. En 2010, Gustav Troger a également renouvelé la façade."
+        },
+        {
+          "id": "fact_005",
+          "title": "Le Lendplatz, un marché dont la forme a été dessinée par la rivière",
+          "text": "Le nom Lendplatz rappelle les anciens lieux d’accostage des bateaux sur la Mur. Le commerce s’y faisait d’abord par voie d’eau, puis par voie terrestre ; la forme irrégulière de la place est née de l’assèchement et de l’urbanisation d’anciens bras de la rivière. Ses dimensions s’expliquent par les anciens marchés aux bestiaux. Le marché fermier actuel perpétue cette tradition, tandis que la halle de la fin du XIXe siècle et les étals permanents animent toujours le sud de la place."
+        },
+        {
+          "id": "fact_006",
+          "title": "Le Volksgarten, un parc créé en contrepoint du Stadtpark",
+          "text": "Le Volksgarten fut aménagé en 1875 comme espace vert public pour le faubourg situé sur la rive droite de la Mur et agrandi en 1897. Alors que le Stadtpark servait les quartiers plus prestigieux de Graz, le Volksgarten devait offrir un équivalent à la Murvorstadt. Dans les premières années de l’après-guerre, il fut aussi un lieu de marché noir ; une rafle policière en août 1945 y conduisit à l’arrestation de 70 personnes. Aujourd’hui, le parc couvre environ 4,6 hectares et constitue un espace vert important du quartier de Lend."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Kunsthaus e quartiere di Lend a Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kunsthaus Graz, il «Friendly Alien» sulle rive della Mur",
+          "text": "Il Kunsthaus fu inaugurato nel 2003, quando Graz era Capitale europea della cultura. Peter Cook e Colin Fournier ne progettarono la forma biomorfica, da cui deriva il soprannome «Friendly Alien». La facciata blu è composta da oltre mille pannelli acrilici curvi; gli elementi sul tetto portano luce naturale nelle sale e la piattaforma panoramica vetrata Needle offre una vista sul centro storico. L’edificio integra anche la storica Casa di Ferro del 1848."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Murinsel, una conchiglia galleggiante che unisce le due rive",
+          "text": "L’artista e architetto statunitense Vito Acconci progettò la Murinsel per l’anno di Graz Capitale europea della cultura 2003. La struttura in acciaio a forma di conchiglia aperta era concepita come installazione temporanea, ma il successo ne ha garantito la permanenza nel fiume. Lunga circa cinquanta metri, è ancorata alla Mur e collega le due rive con due passerelle. Ospita un caffè, un piccolo anfiteatro e uno spazio per eventi culturali."
+        },
+        {
+          "id": "fact_003",
+          "title": "Il castello di Eggenberg, immagine barocca dell’universo",
+          "text": "Il principe Hans Ulrich von Eggenberg avviò la costruzione nel 1625 su progetto di Giovanni Pietro de Pomis. L’architettura fu concepita come rappresentazione simbolica del cosmo: le quattro torri richiamano le stagioni, le 365 finestre i giorni dell’anno e le sale seguono un ordine planetario e calendariale. Dal 2010 il castello e il parco fanno parte del sito UNESCO «Città di Graz – centro storico e castello di Eggenberg». Nel complesso si trovano anche la Sala dei Pianeti e collezioni dell’Universalmuseum Joanneum."
+        },
+        {
+          "id": "fact_004",
+          "title": "L’Andräkirche, una chiesa aperta all’arte contemporanea",
+          "text": "La chiesa parrocchiale Graz-St. Andrä fu costruita dai domenicani all’inizio del XVII secolo e consacrata il 29 luglio 1635. La struttura tardogotica a tre navate ricevette gradualmente gli arredi barocchi nel secolo successivo. Dal 1999 la parrocchia riserva spazio all’arte contemporanea: interventi temporanei e opere permanenti dialogano con l’ambiente sacro. Nel 2010 anche la facciata fu ripensata da Gustav Troger."
+        },
+        {
+          "id": "fact_005",
+          "title": "Lendplatz, un mercato modellato dal fiume",
+          "text": "Il nome Lendplatz ricorda gli antichi approdi delle imbarcazioni sulla Mur. In origine il commercio avveniva sull’acqua, poi sulla terraferma; la forma irregolare della piazza nacque dal prosciugamento e dall’edificazione degli antichi rami del fiume. Le dimensioni derivano dagli storici mercati del bestiame. L’attuale mercato contadino continua la tradizione; nella parte meridionale animano ancora la piazza il mercato coperto di fine Ottocento e i banchi permanenti."
+        },
+        {
+          "id": "fact_006",
+          "title": "Il Volksgarten, un parco creato come contrappeso allo Stadtpark",
+          "text": "Il Volksgarten fu realizzato nel 1875 come area verde pubblica per il sobborgo sulla riva destra della Mur e ampliato nel 1897. Mentre lo Stadtpark serviva la parte più rappresentativa di Graz, il Volksgarten doveva offrire un’alternativa alla Murvorstadt. Nei primi anni del dopoguerra fu anche un luogo di mercato nero; durante una retata nell’agosto 1945 furono arrestate 70 persone. Oggi il parco si estende per circa 4,6 ettari ed è un’importante area verde del quartiere Lend."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Kunsthaus en de wijk Lend in Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kunsthaus Graz, de ‘Friendly Alien’ aan de Mur",
+          "text": "Het Kunsthaus opende in 2003, toen Graz Culturele Hoofdstad van Europa was. Peter Cook en Colin Fournier ontwierpen de biomorfe vorm, die het gebouw de bijnaam ‘Friendly Alien’ opleverde. De blauwe gevel bestaat uit meer dan duizend gebogen acrylpanelen; dakopeningen brengen daglicht in de tentoonstellingsruimten en het glazen uitkijkplatform Needle kijkt uit over de historische binnenstad. Ook het IJzeren Huis uit 1848 is in het ontwerp opgenomen."
+        },
+        {
+          "id": "fact_002",
+          "title": "Murinsel, een drijvende schelp die beide oevers verbindt",
+          "text": "De Amerikaanse kunstenaar en architect Vito Acconci ontwierp de Murinsel voor Graz 2003. De stalen constructie in de vorm van een open schelp was aanvankelijk bedoeld als tijdelijke installatie, maar bleef dankzij haar populariteit permanent in de rivier liggen. Het bouwwerk is ongeveer vijftig meter lang, verankerd in de Mur en verbindt beide oevers met twee loopbruggen. Binnen zijn een café, een klein amfitheater en ruimte voor culturele evenementen."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Eggenberg, een barok beeld van het heelal",
+          "text": "Prins Hans Ulrich von Eggenberg liet in 1625 de bouw beginnen naar plannen van Giovanni Pietro de Pomis. De architectuur werd opgevat als symbolische voorstelling van de kosmos: de vier torens verwijzen naar de seizoenen, de 365 ramen naar de dagen van het jaar en de staatsiezalen volgen een planetaire en kalenderindeling. Sinds 2010 maken paleis en park deel uit van het UNESCO-werelderfgoed ‘Stad Graz – historisch centrum en Schloss Eggenberg’. Op het terrein bevinden zich ook de Planetensaal en collecties van het Universalmuseum Joanneum."
+        },
+        {
+          "id": "fact_004",
+          "title": "Andräkirche, een kerk die ruimte biedt aan hedendaagse kunst",
+          "text": "De parochiekerk Graz-St. Andrä werd begin 17e eeuw door de dominicanen gebouwd en op 29 juli 1635 ingewijd. De laatgotische driebeukige hallenkerk kreeg in de daaropvolgende eeuw geleidelijk een barok interieur. Sinds 1999 maakt de parochie bewust ruimte voor hedendaagse kunst: tijdelijke interventies en blijvende kunstwerken gaan een dialoog aan met de kerkruimte. In 2010 werd ook de gevel opnieuw vormgegeven door Gustav Troger."
+        },
+        {
+          "id": "fact_005",
+          "title": "Lendplatz, een marktplein gevormd door de rivier",
+          "text": "De naam Lendplatz herinnert aan vroegere aanlegplaatsen voor schepen aan de Mur. Eerst werd er over het water gehandeld, later over land; de onregelmatige vorm ontstond toen oude rivierarmen werden drooggelegd en bebouwd. De ruime afmetingen hangen samen met vroegere veemarkten. De huidige boerenmarkt zet de lange handelstraditie voort; aan de zuidkant geven de historische markthal uit het einde van de 19e eeuw en vaste marktkramen het plein levendigheid."
+        },
+        {
+          "id": "fact_006",
+          "title": "Volksgarten, een park als tegenhanger van het Stadtpark",
+          "text": "Volksgarten werd in 1875 aangelegd als openbaar groen voor de voorstad op de rechteroever van de Mur en in 1897 uitgebreid. Terwijl het Stadtpark vooral het representatieve deel van Graz bediende, moest Volksgarten een tegenhanger zijn voor de Murvorstadt. In de eerste naoorlogse jaren was het ook een plek voor zwarte handel; bij een politieactie in augustus 1945 werden hier 70 mensen gearresteerd. Tegenwoordig beslaat het park ongeveer 4,6 hectare en vormt het een belangrijke groene ruimte in Lend."
+        }
+      ]
+    }
+  },
+  "district_type": "municipal_district",
+  "status": "validated"
 }
