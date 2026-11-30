@@ -220,6 +220,28 @@
         "source": "https://www.pamiatkynaslovensku.sk/sobotiste-zidovsky-cintorin"
       },
       "map_category": "historical_monument"
+    },
+    {
+      "id": "fact_012",
+      "title": "Hrad Branč – pohraniční strážce cest z Moravy",
+      "text": "Zřícenina hradu Branč stojí na výrazném kopcovitém vrchu nad Podzámkem, místní částí obce Podbranč. Vznikla pravděpodobně ve druhé polovině 13. století jako pohraniční hrad, který střežil cesty z Moravy ke karpatským průsmykům. Písemné záznamy o hradu se objevují na přelomu 13. a 14. století. Branč se stal správním centrem rozsáhlého panství a během staletí vystřídal řadu majitelů. Koncem 17. století začal chátrat a od počátku 18. století nebyl obýván. Rozsáhlý areál tvořil dolní a střední hrad oddělené hlubokým příkopem; dodnes se zachovaly části obvodových zdí, bašt a palácových staveb. Zřícenina je výraznou historickou dominantou Kopanic a vrchol nabízí široký výhled na Myjavskou pahorkatinu a Bílé Karpaty.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.podbranc.sk/9959/zrucanina-hradu-branc",
+        "https://slovakia.travel/hrad-branc",
+        "https://www.pamiatkynaslovensku.sk/branc"
+      ],
+      "location": {
+        "name": "Zřícenina hradu Branč",
+        "address": null,
+        "lat": 48.733281,
+        "lon": 17.467037,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/branc"
+      },
+      "map_category": "castle"
     }
   ],
   "sources": [
@@ -397,11 +419,26 @@
       "title": "Židovský hřbitov v Sobotišti – poloha a dochované náhrobky",
       "url": "https://www.pamiatkynaslovensku.sk/sobotiste-zidovsky-cintorin",
       "type": "specialist"
+    },
+    {
+      "title": "Zrúcanina hradu Branč – oficiální historie a poloha",
+      "url": "https://www.podbranc.sk/9959/zrucanina-hradu-branc",
+      "type": "official"
+    },
+    {
+      "title": "Hrad Branč – regionální turistický přehled a historický význam",
+      "url": "https://slovakia.travel/hrad-branc",
+      "type": "regional"
+    },
+    {
+      "title": "Branč – památkověhistorický výzkum a souřadnice",
+      "url": "https://www.pamiatkynaslovensku.sk/branc",
+      "type": "specialist"
     }
   ],
   "photo": null,
   "verification": {
-    "plz_source": "https://www.posta.sk/psc; https://allslovakia.info/en/psc/90605; https://sita.sk/hladat-psc-postove-smerove-cislo/90605/",
+    "plz_source": "https://www.posta.sk/psc; https://allslovakia.info/en/psc/90605; https://sita.sk/hladat-psc-postove-smerove-cislo/90605/; oficiální adresa Obecního úradu Podbranč, Podbranč 219, PSČ 906 05: https://www.podbranc.sk/9957/kontaktne-udaje",
     "geographic_test_data": true,
     "access_point_verified": true,
     "postcode_authority": "Slovenská pošta",
@@ -411,7 +448,7 @@
     "postcode_conflict": false,
     "postcode_conflict_note": "PSČ 90605 zahrnuje Sobotište a další sídla/části v okolí Podbranče; reprezentativní obcí je podle doložené velikosti Sobotište. Přesné poštovní hranice jednotlivých místních částí nejsou z těchto veřejných přehledů vymezeny jako katastrální polygon. Do faktů jsou proto zahrnuta jen místa fyzicky doložená v Sobotišti.",
     "delivery_office_note": "Poštovní přehledy spojují PSČ 90605 s poštou Sobotište, ale umístění provozovny nebylo použito jako reprezentativní geografický bod.",
-    "geographic_authority": "ŠÚ SR a oficiální územní evidence pro okres a kraj; GeoNames a OpenStreetMap/Mapcarta pro sídelní polohu; poštovní rozsah porovnán s veřejnými přehledy PSČ"
+    "geographic_authority": "Oficiální adresa obce Podbranč 219, 906 05 potvrzuje, že geografický rozsah PSČ 906 05 zasahuje vedle Sobotiště také do Podbranče; obecní rozvojový program popisuje 37 osad a místních částí včetně Podzámku pod hradem Branč. Hrad Branč stojí v Podzámku a je zahrnut jako významná lokalita v rozsahu PSČ 906 05. Reprezentativní obcí zůstává Sobotište podle velikosti a hlavního sídla; přesný polygon doručovací oblasti se netvrdí. Okres Senica a Trnavský kraj jsou společné pro obě obce."
   },
   "translations": {
     "cs": {
@@ -471,6 +508,11 @@
           "id": "fact_011",
           "title": "Židovská komunita Sobotiště a zaniklá synagoga",
           "text": "Dějiny Sobotiště zahrnují také židovskou komunitu, jejíž přítomnost je doložena nejpozději v první polovině 18. století. Obecní daňový soupis z roku 1753 zaznamenal ve městečku 32 židovských rodin. Odborný výzkum židovské architektury na Slovensku uvádí, že synagoga v Sobotišti byla postavena roku 1763; po druhé světové válce byla přestavěna na obytný dům a její původní vzhled se téměř ztratil. Další dům v centru sloužil v první polovině 19. století jako rabínský dům a bejt midraš, tedy prostor pro studium a modlitbu; součástí zázemí byla také rituální lázeň a pekárna macesů. Tato místa připomínají někdejší náboženskou a kulturní rozmanitost městečka, nikoli zachovaný veřejný židovský památník."
+        },
+        {
+          "id": "fact_012",
+          "title": "Hrad Branč – pohraniční strážce cest z Moravy",
+          "text": "Zřícenina hradu Branč stojí na výrazném kopcovitém vrchu nad Podzámkem, místní částí obce Podbranč. Vznikla pravděpodobně ve druhé polovině 13. století jako pohraniční hrad, který střežil cesty z Moravy ke karpatským průsmykům. Písemné záznamy o hradu se objevují na přelomu 13. a 14. století. Branč se stal správním centrem rozsáhlého panství a během staletí vystřídal řadu majitelů. Koncem 17. století začal chátrat a od počátku 18. století nebyl obýván. Rozsáhlý areál tvořil dolní a střední hrad oddělené hlubokým příkopem; dodnes se zachovaly části obvodových zdí, bašt a palácových staveb. Zřícenina je výraznou historickou dominantou Kopanic a vrchol nabízí široký výhled na Myjavskou pahorkatinu a Bílé Karpaty."
         }
       ]
     },
@@ -531,6 +573,11 @@
           "id": "fact_011",
           "title": "Die jüdische Gemeinde von Sobotište und die verschwundene Synagoge",
           "text": "Zur Geschichte von Sobotište gehört auch eine jüdische Gemeinde, deren Anwesenheit spätestens in der ersten Hälfte des 18. Jahrhunderts belegt ist. Eine kommunale Steuerliste von 1753 verzeichnete im Marktflecken 32 jüdische Familien. Die wissenschaftliche Erforschung jüdischer Architektur in der Slowakei datiert die Synagoge von Sobotište auf 1763. Nach dem Zweiten Weltkrieg wurde sie zu einem Wohnhaus umgebaut; ihr ursprüngliches Erscheinungsbild ist weitgehend verloren. Ein weiteres Gebäude im Ortszentrum diente in der ersten Hälfte des 19. Jahrhunderts als Rabbinerhaus und Beit Midrasch, also als Ort des Studiums und Gebets; zum Komplex gehörten auch ein Ritualbad und eine Matzenbäckerei. Diese Orte erinnern an die frühere religiöse und kulturelle Vielfalt des Marktfleckens, nicht an ein erhaltenes öffentliches jüdisches Denkmal."
+        },
+        {
+          "id": "fact_012",
+          "title": "Burg Branč – Grenzburg an den Wegen aus Mähren",
+          "text": "Die Ruine der Burg Branč erhebt sich auf einem markanten Hügel oberhalb von Podzámok, einem Ortsteil der Gemeinde Podbranč. Sie entstand wahrscheinlich in der zweiten Hälfte des 13. Jahrhunderts als Grenzburg, die Wege aus Mähren zu den Karpatenpässen bewachte. Schriftliche Hinweise auf die Burg stammen aus der Wende vom 13. zum 14. Jahrhundert. Branč wurde zum Verwaltungszentrum einer ausgedehnten Herrschaft und wechselte im Laufe der Jahrhunderte mehrfach den Besitzer. Gegen Ende des 17. Jahrhunderts begann die Burg zu verfallen; seit dem frühen 18. Jahrhundert war sie unbewohnt. Die weitläufige Anlage bestand aus einer unteren und einer mittleren Burg, die durch einen tiefen Graben getrennt waren. Erhalten blieben Teile der Ringmauern, Bastionen und Palastbauten. Die Ruine ist ein markantes historisches Wahrzeichen der Region Kopanice; vom Gipfel bietet sich ein weiter Blick auf die Myjavaer Hügellandschaft und die Weißen Karpaten."
         }
       ]
     },
@@ -591,6 +638,11 @@
           "id": "fact_011",
           "title": "Sobotište’s Jewish community and its lost synagogue",
           "text": "The history of Sobotište also includes a Jewish community whose presence is documented by the first half of the 18th century. A municipal tax register from 1753 recorded 32 Jewish families in the market town. Research on Jewish architecture in Slovakia dates the synagogue in Sobotište to 1763. After the Second World War it was rebuilt as a residential house, and almost all of its original appearance was lost. Another building in the centre served in the first half of the 19th century as a rabbi’s house and a beit midrash, a place for study and prayer; the complex also included a ritual bath and a matzah bakery. These sites recall the town’s former religious and cultural diversity, rather than a surviving public Jewish memorial."
+        },
+        {
+          "id": "fact_012",
+          "title": "Branč Castle – a frontier stronghold guarding routes from Moravia",
+          "text": "The ruins of Branč Castle stand on a prominent hill above Podzámok, a locality within the municipality of Podbranč. The castle was probably built in the second half of the 13th century as a frontier stronghold guarding routes from Moravia towards the Carpathian passes. Written references to the castle appear around the turn of the 13th and 14th centuries. Branč became the administrative centre of an extensive estate and changed hands many times over the centuries. It began to fall into decay towards the end of the 17th century and had been abandoned by the early 18th century. The extensive complex consisted of a lower and an upper castle separated by a deep dry moat. Parts of the perimeter walls, bastions and palace buildings have survived. The ruins are a defining historic landmark of the Kopanice region, and the summit offers broad views over the Myjava Hills and the White Carpathians."
         }
       ]
     },
@@ -651,6 +703,11 @@
           "id": "fact_011",
           "title": "La comunidad judía de Sobotište y su sinagoga desaparecida",
           "text": "La historia de Sobotište incluye también una comunidad judía cuya presencia está documentada, como mínimo, desde la primera mitad del siglo XVIII. Un registro fiscal municipal de 1753 contabilizó 32 familias judías en la villa. La investigación académica sobre arquitectura judía en Eslovaquia fecha la sinagoga de Sobotište en 1763. Después de la Segunda Guerra Mundial fue transformada en vivienda y casi todo su aspecto original desapareció. Otro edificio del centro sirvió durante la primera mitad del siglo XIX como casa del rabino y beit midrash, es decir, un lugar de estudio y oración; el conjunto incluía también un baño ritual y una panadería de matzá. Estos lugares recuerdan la antigua diversidad religiosa y cultural de la villa, no un monumento judío público que se conserve."
+        },
+        {
+          "id": "fact_012",
+          "title": "Castillo de Branč: fortaleza fronteriza de las rutas desde Moravia",
+          "text": "Las ruinas del castillo de Branč se alzan sobre una colina destacada por encima de Podzámok, localidad perteneciente al municipio de Podbranč. Probablemente fue construido en la segunda mitad del siglo XIII como fortaleza fronteriza para proteger las rutas desde Moravia hacia los pasos de los Cárpatos. Las referencias escritas al castillo aparecen entre finales del siglo XIII y comienzos del XIV. Branč se convirtió en el centro administrativo de un extenso señorío y cambió de propietarios en numerosas ocasiones a lo largo de los siglos. Empezó a deteriorarse hacia finales del siglo XVII y quedó deshabitado a comienzos del XVIII. El amplio conjunto estaba formado por un castillo inferior y otro superior, separados por un profundo foso seco. Se conservan partes de las murallas perimetrales, los bastiones y los edificios palaciegos. La ruina es uno de los principales hitos históricos de la región de Kopanice, y desde la cima se disfruta de amplias vistas de las colinas de Myjava y de los Cárpatos Blancos."
         }
       ]
     },
@@ -711,6 +768,11 @@
           "id": "fact_011",
           "title": "La communauté juive de Sobotište et sa synagogue disparue",
           "text": "L’histoire de Sobotište comprend également une communauté juive dont la présence est attestée au plus tard dans la première moitié du XVIIIe siècle. Un registre fiscal communal de 1753 dénombrait 32 familles juives dans le bourg. Les recherches universitaires sur l’architecture juive en Slovaquie datent la synagogue de Sobotište de 1763. Après la Seconde Guerre mondiale, elle fut transformée en maison d’habitation et presque toute son apparence d’origine disparut. Un autre bâtiment du centre servit dans la première moitié du XIXe siècle de maison du rabbin et de beit midrash, lieu d’étude et de prière ; l’ensemble comprenait aussi un bain rituel et une boulangerie de pain azyme. Ces lieux rappellent l’ancienne diversité religieuse et culturelle du bourg, et non un monument juif public encore conservé."
+        },
+        {
+          "id": "fact_012",
+          "title": "Le château de Branč – forteresse frontalière sur les routes de Moravie",
+          "text": "Les ruines du château de Branč se dressent sur une colline remarquable au-dessus de Podzámok, localité de la commune de Podbranč. Le château fut probablement construit dans la seconde moitié du XIIIe siècle comme forteresse frontalière destinée à surveiller les routes reliant la Moravie aux cols des Carpates. Des mentions écrites du château apparaissent au tournant des XIIIe et XIVe siècles. Branč devint le centre administratif d'un vaste domaine et changea plusieurs fois de propriétaires au fil des siècles. Il commença à se dégrader vers la fin du XVIIe siècle et était inhabité dès le début du XVIIIe siècle. Le vaste ensemble comprenait un château inférieur et un château supérieur, séparés par un profond fossé sec. Des parties des remparts, des bastions et des bâtiments palatiaux ont été conservées. La ruine constitue un repère historique majeur de la région de Kopanice et son sommet offre un large panorama sur les collines de Myjava et les Carpates blanches."
         }
       ]
     },
@@ -771,6 +833,11 @@
           "id": "fact_011",
           "title": "La comunità ebraica di Sobotište e la sinagoga scomparsa",
           "text": "La storia di Sobotište comprende anche una comunità ebraica, la cui presenza è documentata almeno dalla prima metà del XVIII secolo. Un registro fiscale comunale del 1753 contava 32 famiglie ebraiche nel borgo. La ricerca accademica sull’architettura ebraica in Slovacchia data la sinagoga di Sobotište al 1763. Dopo la Seconda guerra mondiale fu trasformata in abitazione e quasi tutto l’aspetto originario andò perduto. Un altro edificio nel centro servì nella prima metà del XIX secolo come casa del rabbino e beit midrash, luogo di studio e preghiera; il complesso comprendeva anche un bagno rituale e un forno per il pane azzimo. Questi luoghi ricordano l’antica diversità religiosa e culturale del borgo, non un monumento ebraico pubblico ancora conservato."
+        },
+        {
+          "id": "fact_012",
+          "title": "Castello di Branč – fortezza di confine sulle vie dalla Moravia",
+          "text": "Le rovine del castello di Branč sorgono su una collina prominente sopra Podzámok, località appartenente al comune di Podbranč. Il castello fu probabilmente costruito nella seconda metà del XIII secolo come fortezza di confine per sorvegliare le vie dalla Moravia verso i valichi dei Carpazi. Le testimonianze scritte del castello compaiono tra la fine del XIII e l'inizio del XIV secolo. Branč divenne il centro amministrativo di un vasto dominio e nel corso dei secoli ebbe numerosi proprietari. Verso la fine del XVII secolo iniziò a decadere e all'inizio del XVIII secolo era già disabitato. Il complesso comprendeva un castello inferiore e uno superiore, separati da un profondo fossato asciutto. Sono rimaste parti delle mura perimetrali, dei bastioni e degli edifici palaziali. La rovina è uno dei principali punti di riferimento storici della regione di Kopanice e dalla cima si gode un'ampia vista sulle colline di Myjava e sui Carpazi Bianchi."
         }
       ]
     },
@@ -831,6 +898,11 @@
           "id": "fact_011",
           "title": "De Joodse gemeenschap van Sobotište en de verdwenen synagoge",
           "text": "De geschiedenis van Sobotište omvat ook een Joodse gemeenschap waarvan de aanwezigheid uiterlijk in de eerste helft van de 18e eeuw is gedocumenteerd. Een gemeentelijk belastingregister uit 1753 telde 32 Joodse families in het marktstadje. Academisch onderzoek naar Joodse architectuur in Slowakije dateert de synagoge van Sobotište op 1763. Na de Tweede Wereldoorlog werd zij verbouwd tot woonhuis en ging vrijwel haar oorspronkelijke uiterlijk verloren. Een ander gebouw in het centrum diende in de eerste helft van de 19e eeuw als rabbijnshuis en beit midrasj, een plaats voor studie en gebed; het complex omvatte ook een ritueel bad en een bakkerij voor matses. Deze plekken herinneren aan de vroegere religieuze en culturele diversiteit van het marktstadje, niet aan een bewaard gebleven openbaar Joods monument."
+        },
+        {
+          "id": "fact_012",
+          "title": "Kasteel Branč – grensvesting op de routes vanuit Moravië",
+          "text": "De ruïnes van kasteel Branč liggen op een markante heuvel boven Podzámok, een plaats binnen de gemeente Podbranč. Het kasteel werd waarschijnlijk in de tweede helft van de 13e eeuw gebouwd als grensvesting die de routes vanuit Moravië naar de Karpatenpassen bewaakte. Schriftelijke vermeldingen van het kasteel dateren uit de overgang van de 13e naar de 14e eeuw. Branč werd het bestuurlijke centrum van een uitgestrekt landgoed en wisselde in de loop der eeuwen meerdere keren van eigenaar. Tegen het einde van de 17e eeuw raakte het in verval; vanaf het begin van de 18e eeuw werd het niet meer bewoond. Het uitgestrekte complex bestond uit een benedenburcht en een bovenburcht, gescheiden door een diepe droge gracht. Delen van de ommuring, bastions en paleisgebouwen zijn bewaard gebleven. De ruïne is een belangrijk historisch herkenningspunt van de regio Kopanice; vanaf de top is er een weids uitzicht over de heuvels van Myjava en de Witte Karpaten."
         }
       ]
     }
