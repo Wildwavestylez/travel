@@ -349,3 +349,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Bez nutnosti opravy.** Všech 30 překladů zachovává podstatné informace, důležitá čísla, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 694** (1 664 + 30). Kumulativní počet cíleně opravených překladových textů zůstává **233**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68706 (Velehrad)
+
+- **68706:** porovnáno všech 18 cizojazyčných položek (3 fakta × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány dějiny cisterciáckého kláštera a baziliky, národní cyrilometodějská pouť a Dny lidí dobré vůle, kostel Zjevení Páně (Cyrilka) a barokní památky v předpolí klášterního areálu.
+- Překlady zachovávají založení kláštera roku 1205, vysvěcení východní části chrámu 1228, husitské vypálení 1421, požár 1681, titul basilica minor z roku 1928, rozšíření zasvěcení roku 1931 a Zlatou růži od Jana Pavla II. z roku 1985.
+- U pouti zůstává správně uvedeno konání kolem 5. července, desetitisíce účastníků, návštěva Jana Pavla II. v dubnu 1990 a zásadní rozlišení současného Velehradu od velkomoravského Veligradu.
+- U Cyriliky zůstává zachována pravděpodobná datace na konec 13. století a původní funkce pro návštěvníky v době přísné klauzury; dále kaple sv. Jana Nepomuckého z 1715, most přes Salašku 1764–1766 se sochami Ondřeje Schweigela a rozšíření Rozálky roku 1715 po překonané morové epidemii.
+- **Bez nutnosti opravy.** Všech 18 překladů zachovává podstatné informace, důležitá data, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 712** (1 694 + 18). Kumulativní počet cíleně opravených překladových textů zůstává **233**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
