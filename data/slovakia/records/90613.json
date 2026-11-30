@@ -126,7 +126,15 @@
         "https://www.brezova.sk/mesto/informacie-o-meste/historia/minulost-brezovej-pod-bradlom/",
         "https://www.pam.epocha.sk/pamatniky-zahorie/okres-myjava/samuel-jurkovic-1796-1873-brezova-pod-bradlom"
       ],
-      "location": null,
+      "location": {
+        "name": "Pamětník Samuela Jurkoviče – přibližné místo zaniklého rodného domu",
+        "address": "Horný rad 23, 906 13 Brezová pod Bradlom, Slovakia",
+        "lat": 48.6661158,
+        "lon": 17.5408698,
+        "type": "memorial",
+        "accuracy": "historical_approximate",
+        "source": "https://poi.oma.sk/n6024549228"
+      },
       "map_category": "personality"
     },
     {
@@ -138,9 +146,18 @@
       "sources": [
         "https://www.brezova.sk/modules/file_storage/download.php?file=9cc2e3b3%7C1010",
         "https://www.brezova.sk/mesto/informacie-o-meste/historia/minulost-brezovej-pod-bradlom/",
-        "https://www.brezova.sk/zivot-v-meste/turizmus/pamatihodnosti/pamatniky/"
+        "https://www.brezova.sk/zivot-v-meste/turizmus/pamatihodnosti/pamatniky/",
+        "https://www.krizom-krazom.online/pamatnik-jana-reptu-v-brezovej-pod-bradlom/"
       ],
-      "location": null,
+      "location": {
+        "name": "Pamětník Jána Repty a jeho partyzánů",
+        "address": null,
+        "lat": 48.6596081,
+        "lon": 17.5403903,
+        "type": "memorial",
+        "accuracy": "exact",
+        "source": "https://www.krizom-krazom.online/pamatnik-jana-reptu-v-brezovej-pod-bradlom/"
+      },
       "map_category": "historical_monument"
     },
     {
@@ -151,9 +168,18 @@
       "priority": "C",
       "sources": [
         "https://muzeumjurkovic.sk/vystavy-a-akcie",
-        "https://www.brezova.sk/mesto/informacie-o-meste/historia/minulost-brezovej-pod-bradlom/"
+        "https://www.brezova.sk/mesto/informacie-o-meste/historia/minulost-brezovej-pod-bradlom/",
+        "https://pam.epocha.sk/pamatniky-zahorie/okres-myjava/pomnik-slobody-brezova-pod-bradlom?sigplus=3814"
       ],
-      "location": null,
+      "location": {
+        "name": "Židovský hřbitov a pamětní deska obětem holokaustu v Brezové",
+        "address": null,
+        "lat": 48.6656747,
+        "lon": 17.5449364,
+        "type": "cemetery",
+        "accuracy": "exact",
+        "source": "https://pam.epocha.sk/pamatniky-zahorie/okres-myjava/pomnik-slobody-brezova-pod-bradlom?sigplus=3814"
+      },
       "map_category": "historical_monument"
     }
   ],
@@ -246,6 +272,16 @@
     {
       "title": "Samuel Jurkovič (1796–1873) – Pamätníky Záhoria",
       "url": "https://www.pam.epocha.sk/pamatniky-zahorie/okres-myjava/samuel-jurkovic-1796-1873-brezova-pod-bradlom",
+      "type": "specialist"
+    },
+    {
+      "title": "Pamätník Jána Reptu v Brezovej pod Bradlom – poloha a dejiny",
+      "url": "https://www.krizom-krazom.online/pamatnik-jana-reptu-v-brezovej-pod-bradlom/",
+      "type": "regional"
+    },
+    {
+      "title": "Pamätná tabuľa obetiam holokaustu na židovskom cintoríne v Brezovej – poloha",
+      "url": "https://pam.epocha.sk/pamatniky-zahorie/okres-myjava/pomnik-slobody-brezova-pod-bradlom?sigplus=3814",
       "type": "specialist"
     }
   ],
