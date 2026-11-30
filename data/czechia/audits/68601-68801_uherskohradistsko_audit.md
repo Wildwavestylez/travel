@@ -361,3 +361,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Bez nutnosti opravy.** Všech 18 překladů zachovává podstatné informace, důležitá data, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 712** (1 694 + 18). Kumulativní počet cíleně opravených překladových textů zůstává **233**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68707 (Tupesy)
+
+- **68707:** porovnáno všech 42 cizojazyčných položek (7 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány Muzeum tupeské keramiky a tupeská růže, slovanská polozemnice Za Branou, kaple Navštívení Panny Marie a hrnčířský kříž, barokní Boží muka a socha sv. Jana Nepomuckého, pobyty Svatopluka Čecha a Aloise Kalvody, památník návštěvy Jana Pavla II. a živé slovácké obyčeje včetně obnovy mužského lajblu.
+- **fact_001:** opraven španělský překlad „Habaner Majolika“ — dosavadní „mayólica de los habanos“ mylně odkazovalo na kubánské doutníky. Nově „mayólica habánica, vinculada a la tradición de los anabaptistas“ přesněji zachovává odkaz na habánskou majoliku.
+- **fact_004:** opraven nizozemský překlad „boží muka“: dosavadní „wegkruis“ označovalo kříž u cesty, správně je „wegkapelletje“ (drobná sakrální kaplička / wayside shrine). Ostatní jazykové ekvivalenty (Bildstock, wayside shrine, humilladero, oratoire, edicola votiva) význam zachovávají.
+- Ostatní překlady zachovávají chronologii muzea (1982/1991), hrnčířství (14 hrnčířů roku 1909, působení Jaroslava Úředníčka 1914–1920), první písemnou zmínku 1220 a klášterní majetek 1250, kapli 1851–1857, památky 1677 a 1735, kulturní návštěvy 1881/1915 a desku z 1913, přistání Jana Pavla II. 22. dubna 1990 i památník z 30. května 2021.
+- Cíleně opraveny **2 překladové texty** (ES/fact_001 a NL/fact_004). **Read-back PASS:** oba texty načteny zpět a ověřeny konkrétními kontrolními výrazy; české master texty a ostatní překlady beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 754** (1 712 + 42). Kumulativní počet cíleně opravených překladových textů nyní činí **235** (233 + 2).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
