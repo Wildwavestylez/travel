@@ -175,3 +175,13 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Všechny překlady zachovávají důležité letopočty, názvy, počty, druhové určení i historickou míru jistoty. U fact_005 je ve všech jazycích zachováno datum evakuace 16. dubna, osmnáctidenní trvání bojů a příjezd osvobozovacích jednotek 26. dubna. U fact_008 zůstává výška vrcholu 911 m odlišena od výšky rozhledny 21,9 m a zachováno je 101 schodů i válečná paměť vrcholu.
 - **Bez nutnosti opravy.** V tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 034** (986 + 48). Stav zůstává REVIEW REQUIRED; bez změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
+
+
+## Pokračování sémantické revize — 68752 (Korytná)
+
+- **68752:** porovnáno všech 60 cizojazyčných položek (10 faktů × 6 jazyků) s českými master texty.
+- Zkontrolována geografická charakteristika CHKO Bílé Karpaty, chronologie kostela sv. Václava a kapličky Nejsvětější Trojice, přírodní památka Nové louky, historický pramen Smraďačka, hrušeň Pavlových, muzeum 1939–1945, historické vpády a požár roku 1895, osvobození Korytné, jmenný seznam obětí i živé folklorní tradice.
+- **Oprava fact_005:** všech šest cizojazyčných verzí chybně převádělo „Tomáš Jordán z Kluže“ jako „Tomáš Jordán z Kladska“ (Kłodzko). Opraveno na Cluj ve všech šesti jazycích; všech šest aktualizovaných textů načteno zpět a ověřeno, že chybný název Kladsko nezůstal.
+- Ostatní překlady zachovávají význam, data, počty i historickou míru jistoty; u fact_004 jsou některé názvy botanických druhů překládány obecněji, ale nebyla provedena nepodložená taxonomická náhrada.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 094** (1 034 + 60). Cíleně opraveno dalších 6 textů v 68752/fact_005.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
