@@ -3,10 +3,10 @@
 - Datum auditu: 2026-11-30
 - Rozsah zadaný uživatelem: 902xx až 906xx
 - Inventář podle aktuálního `data/slovakia/sequence.json`: 28 záznamů v rozsahu
-- Auditní výsledek: **CONTENT AUDIT PASS**
+- Auditní výsledek: **CONTENT AUDIT PASS — READY FOR PUBLICATION**
 - Po dodatečné kontrole duplicity zajímavostí mezi 90641/90605 a 90645/90877 nebyla zjištěna žádná duplicitní zajímavost. Uživatel výslovně rozhodl, že poštovní/geografické konflikty těchto dvojic se dále neřeší; jejich stávající metadata `postcode_conflict=true` zůstávají pouze informativní.
 - GitHub archiv: opravy zapsány; přesné soubory byly po zápisu znovu načteny a ověřeny.
-- Neon: bez změn; nebyla udělena výslovná autorizace V5 + published.
+- Neon: bez změn; obsahový audit je uzavřen a rozsah je připraven k publikaci. Samotná synchronizace V5 + published dosud neproběhla.
 - Dropbox: záloha neprovedena; čeká na samostatný výslovný pokyn.
 
 ## Inventář a stav
@@ -178,8 +178,8 @@ Nezměněné záznamy: 90301, 90603, 90604, 90634, 90635 a 90645.
 
 - Cross-postcode kontrola duplicity zajímavostí pro dvojice 90641/90605 a 90645/90877 je dokončena; nebyly nalezeny duplicity.
 - Poštovní konflikty 90641/90605 a 90645/90877 se na výslovný pokyn uživatele dále neprověřují. Nejsou blokátorem obsahového auditu.
-- Zachovat `validated` až do samostatného výslovného pokynu V5 + published.
-- Neon synchronizaci a Dropbox backup provést pouze po odpovídající autorizaci.
+- **Audit je uzavřen jako READY FOR PUBLICATION.** Všech 28 záznamů zůstává ve stavu `validated`; žádný nebyl předčasně označen jako `published`.
+- Při následném pokynu k publikaci provést synchronizaci V5 + `published` do Neonu. Dropbox backup zůstává samostatným krokem a nebyl proveden.
 
 ## Dodatečná obsahová kontrola — 30. 11. 2026
 
