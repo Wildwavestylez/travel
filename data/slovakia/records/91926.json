@@ -1,4 +1,453 @@
 {
   "postcode": "91926",
-  "status": "placeholder"
+  "city": "Zavar",
+  "district": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "representative_place": "Historické jádro Zavara u kostela Narození Panny Marie",
+  "representative_point": {
+    "lat": 48.350682,
+    "lon": 17.673081
+  },
+  "access_point": {
+    "lat": 48.350682,
+    "lon": 17.673081
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Zavar od pravěkých sídlišť k první písemné zmínce",
+      "text": "Zavar leží na východním okraji Trnavské pahorkatiny, v krajině mezi nivami Blavy a Dudváhu. Archeologické nálezy dokládají osídlení už v neolitu a eneolitu; následovaly sídelní stopy z doby bronzové, halštatské, laténské, římské i velkomoravské. Obec se v písemných pramenech objevuje roku 1255 jako Zowvor, o rok později také jako Zowar. Středověké a novověké podoby názvu se měnily, než se ustálil dnešní Zavar. Historie místa tak nezačíná středověkou listinou: písemná zmínka zachycuje už dávno existující sídelní krajinu s mnohem staršími kořeny.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.zavar.sk/22874/historia-obce",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_22fc8f42-1820-4bb7-ab0b-9b8206508b31"
+      ],
+      "map_category": "archaeological_site",
+      "location": {
+        "name": "Zavar – orientační bod historického sídelního jádra",
+        "lat": 48.3515531,
+        "lon": 17.6736822,
+        "type": "historic_settlement",
+        "accuracy": "area_representative",
+        "source": "https://mapy.com/en/?id=1015717497&source=osm",
+        "address": null
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Novogotický kostel na místě staršího středověkého chrámu",
+      "text": "Dominantou Zavara je římskokatolický kostel Narození Panny Marie, postavený v letech 1907–1908 na místě mnohem staršího chrámu. Ten mohl mít románské jádro a jeho existenci nepřímo potvrzuje záznam o zdejším faráři Benediktovi v soupisu papežských desátků z let 1332–1337. Nová jednolodní stavba dostala novogotickou podobu, žebrové štukové klenby a věž vysokou 32,4 metru, zakončenou vysokou jehlancovou střechou a čtyřmi drobnými věžičkami. Původní vybavení zahrnovalo také pozdně barokní obraz Krista na Olivové hoře od salcburského malíře Josefa Zanussiho. Kostel spojuje středověké farní dějiny s výraznou architekturou počátku 20. století.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/zavar-kostol-narodenia-panny-marie",
+        "https://vvvw.apsida.sk/c/3891/zavar",
+        "https://www.zavar.sk/22890/novogoticky-kostol-narodenia-panny-marie"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Kostel Narození Panny Marie v Zavaru",
+        "lat": 48.350682,
+        "lon": 17.673081,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/zavar-kostol-narodenia-panny-marie",
+        "address": null
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Majláthovský kaštieľ, park a tradice sociální péče",
+      "text": "V centru Zavara stojí klasicistní kaštieľ, vybudovaný na začátku 19. století a rozšířený při přestavbě roku 1894. Patřil rodu Majláthů; baronka Štefánia Majláthová zde roku 1887 zřídila zařízení pro nemocné a potřebné, které od roku 1893 vedly sestry sv. Kříže. Po druhé světové válce byl objekt opraven a rozšířen a od roku 1958 sloužil sociální péči. Dnes je spojen se zařízením sociálních služeb Humánum. K historickému areálu patří také park, jehož vznik odborná studie klade do období po roce 1895 až na počátek 20. století. Příběh kaštieľa tak není jen šlechtickou architekturou, ale i dlouhou místní tradicí péče o zranitelné obyvatele.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/zavar",
+        "https://publikacie.uke.sav.sk/sites/default/files/2019_1_026_031_Moyzeova.pdf",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_22fc8f42-1820-4bb7-ab0b-9b8206508b31"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Majláthovský kaštieľ v Zavaru",
+        "lat": 48.351155,
+        "lon": 17.673385,
+        "type": "historic_estate",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/zavar",
+        "address": null
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Jozef Karol Viktorin – rodák a spoluzakladatel Matice slovenské",
+      "text": "V Zavaru se 12. března 1822 narodil Jozef Karol Viktorin, katolický kněz, národní buditel, publicista a významný vydavatel slovenské literatury. Patřil k zakládajícím osobnostem Matice slovenské a podílel se na organizování slovenského kulturního života v 19. století. Jako vydavatel podporoval mimo jiné básnická díla Jána Hollého a Andreje Sládkoviče i divadelní hry Jonáše Záborského. Jeho rodný dům na někdejší adrese Viktorinova 22 už nestojí; pamětní připomínka je dnes spojena s obecním úřadem a Domem tradícií. Viktorin zemřel roku 1874 v Budapešti a je pohřben ve Vyšehradu v dnešním Maďarsku. Zavar je tak rodištěm jedné z důležitých osobností slovenského národního a vydavatelského života.",
+      "category": "people",
+      "priority": "B",
+      "sources": [
+        "https://www.zavar.sk/22896/jozef-karol-viktorin-vydavatel-publicista",
+        "https://matica.sk/jozef-karol-viktorin/"
+      ],
+      "map_category": "personality",
+      "location": {
+        "name": "Obecní úřad a okolí Domu tradícií – orientační bod k památce J. K. Viktorina",
+        "lat": 48.3527721,
+        "lon": 17.6739818,
+        "type": "memorial",
+        "accuracy": "approximate",
+        "source": "https://www.zavar.sk/data/advertisement/zavar.sk/358937/131092_1699992336-68-2020_dwwa-zmluva-o-dodani-769-tovarov-wifi-pre-teba-swapt-ech-s-r-o-web-pdf.pdf",
+        "address": "Viktorínova 312/14, Zavar"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Gejza Dusík a pamětní pokoj slovenské operety",
+      "text": "Skladatel Gejza Dusík se narodil 1. dubna 1907 v Zavaru a stal se jednou z klíčových osobností slovenské populární hudby a operety. Po studiu medicíny se věnoval hudbě a v letech 1932–1936 studoval kompozici na Neues Wiener Konservatorium u Eugena Zándora. Je autorem dvanácti operet, mezi nimiž vynikly Modrá ruža, Pod cudzou vlajkou či Hrnčiarsky bál, a stovek písní, z nichž některé zlidověly. V roce 2021 otevřel Zavar v Domě tradícií samostatný pamětní pokoj. Dcera Dagmar Holomáňová věnovala obci předměty z pozůstalosti – ocenění, fotografie, korespondenci i skladatelovy vlastnoruční notové zápisy. Místní expozice tak uchovává hmatatelnou stopu rodáka, jehož melodie přesáhly hranice obce.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.zavar.sk/22895/gejza-dusik-hudobny-skladatel",
+        "https://hc.sk/o-slovenskej-hudbe/osobnost-detail/769-gejza-dusik",
+        "https://reginazapad.stvr.sk/clanky/kultura-a-hudba/287890/-spominanie-na-gejzu-dusika",
+        "https://reginazapad.stvr.sk/clanky/folklor-a-tradicie/269447/v-zavare-otvorili-dom-tradicii-aj-gejzu-dusika"
+      ],
+      "map_category": "museum",
+      "location": {
+        "name": "Dom tradícií obce Zavar – pamětní pokoj Gejzy Dusíka",
+        "lat": 48.3527721,
+        "lon": 17.6739818,
+        "type": "museum",
+        "accuracy": "approximate",
+        "source": "https://reginazapad.stvr.sk/clanky/folklor-a-tradicie/269447/v-zavare-otvorili-dom-tradicii-aj-gejzu-dusika",
+        "address": "Zavar, u obecního úřadu"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "https://www.posta.sk/psc",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Vyhľadávanie PSČ Slovenskej pošty; konkrétny dynamický výsledok dotazu sa nepodarilo získať v textovom výstupe. Geografické priradenie 919 26 k Zavaru podporuje oficiálna adresa Obce Zavar (Viktorínova 312/14, 919 26 Zavar), oficiálne obecné dokumenty a mapové údaje OMA/OpenStreetMap.",
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": null,
+    "postcode_override_reason": null,
+    "geographic_authority": "Ústredný portál verejnej správy a oficiálna stránka Obce Zavar pre administratívne a sídelné údaje; Mapy.com/OpenStreetMap a obecné GPS údaje pre polohu reprezentatívneho bodu a míst."
+  },
+  "sources": [
+    {
+      "title": "Slovenská pošta – vyhľadávanie PSČ",
+      "url": "https://www.posta.sk/psc",
+      "type": "official"
+    },
+    {
+      "title": "Obec Zavar – História obce",
+      "url": "https://www.zavar.sk/22874/historia-obce",
+      "type": "official"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – Informácie o obci Zavar",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_22fc8f42-1820-4bb7-ab0b-9b8206508b31",
+      "type": "official"
+    },
+    {
+      "title": "919 26 – geografické údaje PSČ (OMA/OpenStreetMap)",
+      "url": "https://91926.oma.sk/",
+      "type": "other"
+    },
+    {
+      "title": "Zavar – obec a poloha (Mapy.com/OpenStreetMap)",
+      "url": "https://mapy.com/en/?id=1015717497&source=osm",
+      "type": "other"
+    },
+    {
+      "title": "Zavar – Kostol Narodenia Panny Márie (Pamiatky na Slovensku)",
+      "url": "https://www.pamiatkynaslovensku.sk/zavar-kostol-narodenia-panny-marie",
+      "type": "specialist"
+    },
+    {
+      "title": "Zavar – Kostol Narodenia Panny Márie (Apsida)",
+      "url": "https://vvvw.apsida.sk/c/3891/zavar",
+      "type": "specialist"
+    },
+    {
+      "title": "Obec Zavar – Novogotický kostol Narodenia Panny Márie",
+      "url": "https://www.zavar.sk/22890/novogoticky-kostol-narodenia-panny-marie",
+      "type": "official"
+    },
+    {
+      "title": "Zavar – Majláthovský kaštieľ (Pamiatky na Slovensku)",
+      "url": "https://www.pamiatkynaslovensku.sk/zavar",
+      "type": "specialist"
+    },
+    {
+      "title": "Kultúrne pamiatky pri hodnotení kvality životného prostredia vidieckych sídel v okrese Trnava (Milena Moyzeová)",
+      "url": "https://publikacie.uke.sav.sk/sites/default/files/2019_1_026_031_Moyzeova.pdf",
+      "type": "university"
+    },
+    {
+      "title": "Obec Zavar – Jozef Karol Viktorin",
+      "url": "https://www.zavar.sk/22896/jozef-karol-viktorin-vydavatel-publicista",
+      "type": "official"
+    },
+    {
+      "title": "Matica slovenská – Jozef Karol Viktorin",
+      "url": "https://matica.sk/jozef-karol-viktorin/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Zavar – Gejza Dusík",
+      "url": "https://www.zavar.sk/22895/gejza-dusik-hudobny-skladatel",
+      "type": "official"
+    },
+    {
+      "title": "Hudobné centrum – Gejza Dusík",
+      "url": "https://hc.sk/o-slovenskej-hudbe/osobnost-detail/769-gejza-dusik",
+      "type": "official"
+    },
+    {
+      "title": "STVR Rádio Regina Západ – Spomínanie na Gejzu Dusíka",
+      "url": "https://reginazapad.stvr.sk/clanky/kultura-a-hudba/287890/-spominanie-na-gejzu-dusika",
+      "type": "news"
+    },
+    {
+      "title": "STVR Rádio Regina Západ – V Zavare otvorili dom tradícií – aj Gejzu Dusíka",
+      "url": "https://reginazapad.stvr.sk/clanky/folklor-a-tradicie/269447/v-zavare-otvorili-dom-tradicii-aj-gejzu-dusika",
+      "type": "news"
+    },
+    {
+      "title": "Obec Zavar – obecný úrad a poloha",
+      "url": "https://www.zavar.sk/22904/obecny-urad-kontakty-a-uradne-hodiny",
+      "type": "official"
+    },
+    {
+      "title": "Obec Zavar – poloha verejných prístupových bodov Wi-Fi (GPS údaje)",
+      "url": "https://www.zavar.sk/data/advertisement/zavar.sk/358937/131092_1699992336-68-2020_dwwa-zmluva-o-dodani-769-tovarov-wifi-pre-teba-swapt-ech-s-r-o-web-pdf.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Zavar – obec a miestne body (OMA/OpenStreetMap)",
+      "url": "https://www.oma.sk/n6185819271?s=poi",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Historické jádro Zavara",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Zavar od pravěkých sídlišť k první písemné zmínce",
+          "text": "Zavar leží na východním okraji Trnavské pahorkatiny, v krajině mezi nivami Blavy a Dudváhu. Archeologické nálezy dokládají osídlení už v neolitu a eneolitu; následovaly sídelní stopy z doby bronzové, halštatské, laténské, římské i velkomoravské. Obec se v písemných pramenech objevuje roku 1255 jako Zowvor, o rok později také jako Zowar. Středověké a novověké podoby názvu se měnily, než se ustálil dnešní Zavar. Historie místa tak nezačíná středověkou listinou: písemná zmínka zachycuje už dávno existující sídelní krajinu s mnohem staršími kořeny."
+        },
+        {
+          "id": "fact_002",
+          "title": "Novogotický kostel na místě staršího středověkého chrámu",
+          "text": "Dominantou Zavara je římskokatolický kostel Narození Panny Marie, postavený v letech 1907–1908 na místě mnohem staršího chrámu. Ten mohl mít románské jádro a jeho existenci nepřímo potvrzuje záznam o zdejším faráři Benediktovi v soupisu papežských desátků z let 1332–1337. Nová jednolodní stavba dostala novogotickou podobu, žebrové štukové klenby a věž vysokou 32,4 metru, zakončenou vysokou jehlancovou střechou a čtyřmi drobnými věžičkami. Původní vybavení zahrnovalo také pozdně barokní obraz Krista na Olivové hoře od salcburského malíře Josefa Zanussiho. Kostel spojuje středověké farní dějiny s výraznou architekturou počátku 20. století."
+        },
+        {
+          "id": "fact_003",
+          "title": "Majláthovský kaštieľ, park a tradice sociální péče",
+          "text": "V centru Zavara stojí klasicistní kaštieľ, vybudovaný na začátku 19. století a rozšířený při přestavbě roku 1894. Patřil rodu Majláthů; baronka Štefánia Majláthová zde roku 1887 zřídila zařízení pro nemocné a potřebné, které od roku 1893 vedly sestry sv. Kříže. Po druhé světové válce byl objekt opraven a rozšířen a od roku 1958 sloužil sociální péči. Dnes je spojen se zařízením sociálních služeb Humánum. K historickému areálu patří také park, jehož vznik odborná studie klade do období po roce 1895 až na počátek 20. století. Příběh kaštieľa tak není jen šlechtickou architekturou, ale i dlouhou místní tradicí péče o zranitelné obyvatele."
+        },
+        {
+          "id": "fact_004",
+          "title": "Jozef Karol Viktorin – rodák a spoluzakladatel Matice slovenské",
+          "text": "V Zavaru se 12. března 1822 narodil Jozef Karol Viktorin, katolický kněz, národní buditel, publicista a významný vydavatel slovenské literatury. Patřil k zakládajícím osobnostem Matice slovenské a podílel se na organizování slovenského kulturního života v 19. století. Jako vydavatel podporoval mimo jiné básnická díla Jána Hollého a Andreje Sládkoviče i divadelní hry Jonáše Záborského. Jeho rodný dům na někdejší adrese Viktorinova 22 už nestojí; pamětní připomínka je dnes spojena s obecním úřadem a Domem tradícií. Viktorin zemřel roku 1874 v Budapešti a je pohřben ve Vyšehradu v dnešním Maďarsku. Zavar je tak rodištěm jedné z důležitých osobností slovenského národního a vydavatelského života."
+        },
+        {
+          "id": "fact_005",
+          "title": "Gejza Dusík a pamětní pokoj slovenské operety",
+          "text": "Skladatel Gejza Dusík se narodil 1. dubna 1907 v Zavaru a stal se jednou z klíčových osobností slovenské populární hudby a operety. Po studiu medicíny se věnoval hudbě a v letech 1932–1936 studoval kompozici na Neues Wiener Konservatorium u Eugena Zándora. Je autorem dvanácti operet, mezi nimiž vynikly Modrá ruža, Pod cudzou vlajkou či Hrnčiarsky bál, a stovek písní, z nichž některé zlidověly. V roce 2021 otevřel Zavar v Domě tradícií samostatný pamětní pokoj. Dcera Dagmar Holomáňová věnovala obci předměty z pozůstalosti – ocenění, fotografie, korespondenci i skladatelovy vlastnoruční notové zápisy. Místní expozice tak uchovává hmatatelnou stopu rodáka, jehož melodie přesáhly hranice obce."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Historischer Ortskern von Zavar",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Zavar: von vorgeschichtlichen Siedlungen zur ersten schriftlichen Erwähnung",
+          "text": "Zavar liegt am östlichen Rand des Hügellands von Trnava, in einer Landschaft zwischen den Auen der Blava und der Dudváh. Archäologische Funde belegen Besiedlung bereits im Neolithikum und Äneolithikum; hinzu kommen Siedlungsspuren aus Bronzezeit, Hallstattzeit, Latènezeit, Römerzeit und der Zeit Großmährens. Schriftlich erscheint der Ort 1255 als Zowvor, ein Jahr später auch als Zowar. Die mittelalterlichen und neuzeitlichen Namensformen wechselten, bis sich die heutige Form Zavar durchsetzte. Die Geschichte des Ortes beginnt daher nicht erst mit der mittelalterlichen Urkunde: Sie bezeugt eine bereits lange bestehende Siedlungslandschaft mit wesentlich älteren Wurzeln."
+        },
+        {
+          "id": "fact_002",
+          "title": "Neugotische Kirche anstelle eines älteren mittelalterlichen Gotteshauses",
+          "text": "Das Wahrzeichen von Zavar ist die römisch-katholische Kirche Geburt Mariens, die 1907–1908 an der Stelle eines wesentlich älteren Gotteshauses errichtet wurde. Dessen Kern könnte romanisch gewesen sein; seine Existenz wird indirekt durch den Eintrag des örtlichen Pfarrers Benedikt im päpstlichen Zehntregister von 1332–1337 bestätigt. Der einschiffige Neubau erhielt eine neugotische Gestaltung, stuckierte Rippengewölbe und einen 32,4 Meter hohen Turm mit steilem Pyramidendach und vier kleinen Türmchen. Zur ursprünglichen Ausstattung gehörte auch das spätbarocke Gemälde Christus am Ölberg des aus Salzburg stammenden Malers Josef Zanussi. Die Kirche verbindet die mittelalterliche Pfarrgeschichte mit markanter Architektur des frühen 20. Jahrhunderts."
+        },
+        {
+          "id": "fact_003",
+          "title": "Das Majláth-Schloss, der Park und die Tradition sozialer Fürsorge",
+          "text": "Im Zentrum von Zavar steht ein klassizistisches Schloss, das Anfang des 19. Jahrhunderts errichtet und 1894 erweitert und umgebaut wurde. Es gehörte der Familie Majláth; Baronin Štefánia Majláth richtete hier 1887 eine Pflegeeinrichtung für Kranke und Bedürftige ein, die ab 1893 von Schwestern vom Heiligen Kreuz geführt wurde. Nach dem Zweiten Weltkrieg wurde das Gebäude instand gesetzt und erweitert; seit 1958 diente es der sozialen Betreuung. Heute ist es mit der Sozialeinrichtung Humánum verbunden. Zum historischen Ensemble gehört auch ein Park, dessen Entstehung eine Fachstudie in die Zeit nach 1895 bis zum Beginn des 20. Jahrhunderts datiert. Die Geschichte des Schlosses handelt somit nicht nur von adeliger Architektur, sondern auch von einer langen örtlichen Tradition der Fürsorge."
+        },
+        {
+          "id": "fact_004",
+          "title": "Jozef Karol Viktorin – Sohn des Ortes und Mitbegründer der Matica slovenská",
+          "text": "Am 12. März 1822 wurde in Zavar Jozef Karol Viktorin geboren, ein katholischer Priester, nationaler Erwecker, Publizist und bedeutender Herausgeber slowakischer Literatur. Er gehörte zu den Gründungspersönlichkeiten der Matica slovenská und wirkte im 19. Jahrhundert an der Organisation des slowakischen Kulturlebens mit. Als Verleger förderte er unter anderem die Dichtungen von Ján Hollý und Andrej Sládkovič sowie Theaterstücke von Jonáš Záborský. Sein Geburtshaus in der früheren Viktorinova-Straße 22 steht nicht mehr; heute erinnert eine Gedenkstätte im Umfeld des Gemeindeamts und des Hauses der Traditionen an ihn. Viktorin starb 1874 in Budapest und wurde in Visegrád im heutigen Ungarn beigesetzt. Zavar ist somit Geburtsort einer wichtigen Persönlichkeit des slowakischen National- und Verlagslebens."
+        },
+        {
+          "id": "fact_005",
+          "title": "Gejza Dusík und der Gedenkraum der slowakischen Operette",
+          "text": "Der Komponist Gejza Dusík wurde am 1. April 1907 in Zavar geboren und wurde zu einer Schlüsselfigur der slowakischen Unterhaltungsmusik und Operette. Nach einem Medizinstudium widmete er sich der Musik und studierte 1932–1936 Komposition am Neues Wiener Konservatorium bei Eugen Zándor. Er schrieb zwölf Operetten, darunter Modrá ruža, Pod cudzou vlajkou und Hrnčiarsky bál, sowie Hunderte Lieder, von denen einige zum Volksgut wurden. 2021 eröffnete Zavar im Haus der Traditionen einen eigenen Gedenkraum. Seine Tochter Dagmar Holomáňová schenkte der Gemeinde Erinnerungsstücke aus dem Nachlass – Auszeichnungen, Fotografien, Korrespondenz und eigenhändige Notenmanuskripte des Komponisten. Die Ausstellung bewahrt so eine greifbare Erinnerung an einen Sohn des Ortes, dessen Melodien weit über Zavar hinaus bekannt wurden."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Historic centre of Zavar",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Zavar: from prehistoric settlements to its first written record",
+          "text": "Zavar lies on the eastern edge of the Trnava Hills, in a landscape between the floodplains of the Blava and Dudváh rivers. Archaeological finds attest to settlement in the Neolithic and Eneolithic periods, followed by evidence from the Bronze Age, Hallstatt and La Tène periods, Roman times and the Great Moravian era. The village appears in written records in 1255 as Zowvor and a year later as Zowar. Its medieval and early modern name forms changed before the present form, Zavar, became established. The history of the place therefore does not begin with the medieval document: that record captures a settlement landscape whose roots are much older."
+        },
+        {
+          "id": "fact_002",
+          "title": "A Neo-Gothic church on the site of an older medieval sanctuary",
+          "text": "Zavar’s landmark is the Roman Catholic Church of the Nativity of the Virgin Mary, built in 1907–1908 on the site of a much older church. Its predecessor may have had a Romanesque core; its existence is indirectly confirmed by a record of the local priest Benedict in the papal tithe register of 1332–1337. The new single-nave building was designed in the Neo-Gothic style, with ribbed plaster vaults and a 32.4-metre tower topped by a steep pyramidal roof and four small turrets. Its original furnishings also included a late-Baroque painting of Christ on the Mount of Olives by Salzburg-born painter Josef Zanussi. The church links medieval parish history with striking early twentieth-century architecture."
+        },
+        {
+          "id": "fact_003",
+          "title": "The Majláth manor house, its park and a tradition of social care",
+          "text": "In the centre of Zavar stands a Neoclassical manor house built in the early nineteenth century and enlarged and remodelled in 1894. It belonged to the Majláth family; in 1887 Baroness Štefánia Majláth established a care home for sick and vulnerable people here, run by the Sisters of the Holy Cross from 1893. The building was repaired and enlarged after the Second World War and served social care from 1958. Today it is associated with the Humánum social-services institution. The historic grounds also include a park, whose origins a specialist study dates from after 1895 to the early twentieth century. The manor’s story is therefore not only one of aristocratic architecture, but also of a long local tradition of caring for vulnerable residents."
+        },
+        {
+          "id": "fact_004",
+          "title": "Jozef Karol Viktorin – a local-born figure and co-founder of Matica slovenská",
+          "text": "Jozef Karol Viktorin was born in Zavar on 12 March 1822. He was a Catholic priest, Slovak national revivalist, publicist and influential publisher of Slovak literature. He was among the founding figures of Matica slovenská and helped organise Slovak cultural life in the nineteenth century. As a publisher, he supported works by poets Ján Hollý and Andrej Sládkovič and plays by Jonáš Záborský. His birthplace at the former address Viktorinova 22 no longer exists; a memorial to him is now associated with the municipal office and House of Traditions. Viktorin died in Budapest in 1874 and was buried in Visegrád, in present-day Hungary. Zavar is thus the birthplace of an important figure in Slovak national and publishing history."
+        },
+        {
+          "id": "fact_005",
+          "title": "Gejza Dusík and the memorial room dedicated to Slovak operetta",
+          "text": "Composer Gejza Dusík was born in Zavar on 1 April 1907 and became one of the key figures in Slovak popular music and operetta. After studying medicine, he turned to music and studied composition at the Neues Wiener Konservatorium under Eugen Zándor from 1932 to 1936. He wrote twelve operettas, including Modrá ruža, Pod cudzou vlajkou and Hrnčiarsky bál, as well as hundreds of songs, some of which became widely known. In 2021, Zavar opened a dedicated memorial room in its House of Traditions. His daughter, Dagmar Holomáňová, donated objects from his estate, including awards, photographs, correspondence and handwritten musical scores. The local exhibition preserves a tangible record of a native son whose melodies reached far beyond the village."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Centro histórico de Zavar",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Zavar: de los asentamientos prehistóricos a la primera mención escrita",
+          "text": "Zavar se encuentra en el extremo oriental de las colinas de Trnava, en un paisaje situado entre las llanuras aluviales de los ríos Blava y Dudváh. Los hallazgos arqueológicos documentan asentamientos desde el Neolítico y el Eneolítico, seguidos de vestigios de la Edad del Bronce, los periodos de Hallstatt y La Tène, la época romana y la Gran Moravia. La localidad aparece en documentos en 1255 con el nombre de Zowvor y, un año después, como Zowar. Las formas medievales y modernas del topónimo cambiaron hasta consolidarse la forma actual, Zavar. Por tanto, la historia del lugar no comienza con el documento medieval: este registra un paisaje habitado cuyas raíces son mucho más antiguas."
+        },
+        {
+          "id": "fact_002",
+          "title": "Una iglesia neogótica en el lugar de un antiguo templo medieval",
+          "text": "El principal hito de Zavar es la iglesia católica romana de la Natividad de la Virgen María, construida entre 1907 y 1908 en el emplazamiento de un templo mucho más antiguo. Su predecesor pudo tener un núcleo románico; su existencia queda confirmada indirectamente por la mención del sacerdote local Benedicto en el registro de diezmos papales de 1332–1337. El nuevo edificio de una sola nave adoptó el estilo neogótico, con bóvedas de nervios estucadas y una torre de 32,4 metros rematada por un alto tejado piramidal y cuatro pequeñas torrecillas. El mobiliario original incluía también una pintura barroca tardía de Cristo en el Monte de los Olivos, obra del pintor Josef Zanussi, nacido en Salzburgo. La iglesia une la historia parroquial medieval con una arquitectura destacada de comienzos del siglo XX."
+        },
+        {
+          "id": "fact_003",
+          "title": "La mansión Majláth, su parque y una tradición de asistencia social",
+          "text": "En el centro de Zavar se encuentra una mansión neoclásica construida a comienzos del siglo XIX y ampliada y reformada en 1894. Perteneció a la familia Majláth; en 1887 la baronesa Štefánia Majláth fundó allí un centro de atención para enfermos y personas necesitadas, dirigido desde 1893 por las Hermanas de la Santa Cruz. Tras la Segunda Guerra Mundial, el edificio fue reparado y ampliado, y desde 1958 se destinó a la asistencia social. Hoy está vinculado a la institución de servicios sociales Humánum. El conjunto histórico incluye también un parque cuyo origen un estudio especializado sitúa entre después de 1895 y comienzos del siglo XX. La historia de la mansión no trata solo de arquitectura aristocrática, sino también de una larga tradición local de cuidado de las personas vulnerables."
+        },
+        {
+          "id": "fact_004",
+          "title": "Jozef Karol Viktorin, hijo de Zavar y cofundador de Matica slovenská",
+          "text": "Jozef Karol Viktorin nació en Zavar el 12 de marzo de 1822. Fue sacerdote católico, impulsor del renacimiento nacional eslovaco, publicista y destacado editor de literatura eslovaca. Formó parte de las figuras fundadoras de Matica slovenská y contribuyó a organizar la vida cultural eslovaca en el siglo XIX. Como editor apoyó, entre otras, obras poéticas de Ján Hollý y Andrej Sládkovič, así como piezas teatrales de Jonáš Záborský. Su casa natal, situada en la antigua dirección Viktorinova 22, ya no existe; hoy se le recuerda en un espacio conmemorativo relacionado con el ayuntamiento y la Casa de las Tradiciones. Viktorin murió en Budapest en 1874 y fue enterrado en Visegrád, en la actual Hungría. Zavar es, por tanto, el lugar de nacimiento de una figura importante de la historia nacional y editorial eslovaca."
+        },
+        {
+          "id": "fact_005",
+          "title": "Gejza Dusík y la sala conmemorativa de la opereta eslovaca",
+          "text": "El compositor Gejza Dusík nació en Zavar el 1 de abril de 1907 y se convirtió en una de las figuras clave de la música popular y la opereta eslovacas. Tras estudiar medicina, se dedicó a la música y entre 1932 y 1936 estudió composición en el Neues Wiener Konservatorium con Eugen Zándor. Escribió doce operetas, entre ellas Modrá ruža, Pod cudzou vlajkou y Hrnčiarsky bál, además de cientos de canciones, algunas de las cuales se hicieron muy populares. En 2021, Zavar inauguró una sala conmemorativa dedicada a él en la Casa de las Tradiciones. Su hija, Dagmar Holomáňová, donó objetos de su legado: premios, fotografías, correspondencia y partituras manuscritas del compositor. La exposición local conserva así un testimonio tangible de un hijo del pueblo cuyas melodías llegaron mucho más allá de Zavar."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Centre historique de Zavar",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Zavar, des habitats préhistoriques à la première mention écrite",
+          "text": "Zavar se trouve à l’extrémité orientale des collines de Trnava, dans un paysage situé entre les plaines alluviales des rivières Blava et Dudváh. Les découvertes archéologiques attestent une occupation dès le Néolithique et l’Énéolithique, suivie de traces datant de l’âge du bronze, des périodes de Hallstatt et de La Tène, de l’époque romaine et de la Grande-Moravie. Le village apparaît dans les sources écrites en 1255 sous le nom de Zowvor, puis en 1256 sous celui de Zowar. Les formes médiévales et modernes du nom ont varié avant que la forme actuelle, Zavar, ne s’impose. L’histoire du lieu ne commence donc pas avec le document médiéval : celui-ci témoigne d’un paysage habité dont les racines sont bien plus anciennes."
+        },
+        {
+          "id": "fact_002",
+          "title": "Une église néogothique sur le site d’un ancien sanctuaire médiéval",
+          "text": "Le monument emblématique de Zavar est l’église catholique romaine de la Nativité de la Vierge Marie, construite en 1907–1908 à l’emplacement d’un sanctuaire beaucoup plus ancien. Son prédécesseur aurait pu posséder un noyau roman ; son existence est indirectement confirmée par la mention du prêtre local Benoît dans le registre des dîmes pontificales de 1332–1337. Le nouvel édifice à nef unique adopte le style néogothique, avec des voûtes nervurées en stuc et une tour de 32,4 mètres surmontée d’un haut toit pyramidal et de quatre petites tourelles. Le mobilier d’origine comprenait également une peinture baroque tardive du Christ au mont des Oliviers, due au peintre Josef Zanussi, originaire de Salzbourg. L’église relie l’histoire paroissiale médiévale à une architecture marquante du début du XXe siècle."
+        },
+        {
+          "id": "fact_003",
+          "title": "Le manoir Majláth, son parc et une tradition d’action sociale",
+          "text": "Au centre de Zavar se trouve un manoir classique construit au début du XIXe siècle, puis agrandi et remanié en 1894. Il appartenait à la famille Majláth ; en 1887, la baronne Štefánia Majláth y créa un établissement de soins pour les malades et les personnes démunies, dirigé à partir de 1893 par les sœurs de la Sainte-Croix. Après la Seconde Guerre mondiale, le bâtiment fut réparé et agrandi ; il fut affecté à l’action sociale à partir de 1958. Il est aujourd’hui associé à l’établissement de services sociaux Humánum. L’ensemble historique comprend également un parc dont une étude spécialisée situe la création après 1895, jusqu’au début du XXe siècle. L’histoire du manoir ne relève donc pas seulement de l’architecture aristocratique, mais aussi d’une longue tradition locale de prise en charge des personnes vulnérables."
+        },
+        {
+          "id": "fact_004",
+          "title": "Jozef Karol Viktorin, enfant du pays et cofondateur de Matica slovenská",
+          "text": "Jozef Karol Viktorin est né à Zavar le 12 mars 1822. Prêtre catholique, acteur du renouveau national slovaque, publiciste et éditeur influent de littérature slovaque, il compta parmi les fondateurs de Matica slovenská et contribua à organiser la vie culturelle slovaque au XIXe siècle. En tant qu’éditeur, il soutint notamment les œuvres poétiques de Ján Hollý et d’Andrej Sládkovič, ainsi que les pièces de Jonáš Záborský. Sa maison natale, située à l’ancienne adresse Viktorinova 22, n’existe plus ; un lieu de mémoire qui lui est consacré est aujourd’hui associé à la mairie et à la Maison des traditions. Viktorin mourut à Budapest en 1874 et fut inhumé à Visegrád, dans l’actuelle Hongrie. Zavar est ainsi le lieu de naissance d’une personnalité importante de l’histoire nationale et éditoriale slovaque."
+        },
+        {
+          "id": "fact_005",
+          "title": "Gejza Dusík et la salle commémorative de l’opérette slovaque",
+          "text": "Le compositeur Gejza Dusík est né à Zavar le 1er avril 1907 et est devenu l’une des figures majeures de la musique populaire et de l’opérette slovaques. Après des études de médecine, il se consacra à la musique et étudia la composition au Neues Wiener Konservatorium auprès d’Eugen Zándor de 1932 à 1936. Il écrivit douze opérettes, dont Modrá ruža, Pod cudzou vlajkou et Hrnčiarsky bál, ainsi que des centaines de chansons, dont certaines sont devenues très populaires. En 2021, Zavar a ouvert une salle commémorative qui lui est consacrée dans la Maison des traditions. Sa fille, Dagmar Holomáňová, a fait don à la commune d’objets provenant de ses archives personnelles : distinctions, photographies, correspondance et partitions manuscrites. Cette exposition conserve une trace tangible de cet enfant du pays dont les mélodies ont largement dépassé les limites du village."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Centro storico di Zavar",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Zavar: dagli insediamenti preistorici alla prima menzione scritta",
+          "text": "Zavar si trova all’estremità orientale delle colline di Trnava, in un paesaggio compreso tra le pianure alluvionali dei fiumi Blava e Dudváh. I ritrovamenti archeologici attestano insediamenti già nel Neolitico e nell’Eneolitico, seguiti da tracce dell’età del bronzo, dei periodi di Hallstatt e La Tène, dell’epoca romana e della Grande Moravia. Il villaggio compare nelle fonti scritte nel 1255 come Zowvor e l’anno successivo come Zowar. Le forme medievali e moderne del nome cambiarono fino all’affermarsi della forma attuale, Zavar. La storia del luogo, quindi, non comincia con il documento medievale: esso registra un paesaggio abitato le cui radici sono molto più antiche."
+        },
+        {
+          "id": "fact_002",
+          "title": "Una chiesa neogotica sul sito di un antico edificio sacro medievale",
+          "text": "Il principale punto di riferimento di Zavar è la chiesa cattolica romana della Natività della Vergine Maria, costruita nel 1907–1908 sul sito di un edificio sacro molto più antico. Il predecessore potrebbe aver avuto un nucleo romanico; la sua esistenza è confermata indirettamente dalla menzione del sacerdote locale Benedetto nel registro delle decime papali del 1332–1337. Il nuovo edificio a navata unica fu realizzato in stile neogotico, con volte a costoloni intonacate e una torre alta 32,4 metri, sormontata da un alto tetto piramidale e da quattro piccole torrette. Gli arredi originari comprendevano anche un dipinto tardo-barocco di Cristo sul Monte degli Ulivi del pittore Josef Zanussi, originario di Salisburgo. La chiesa unisce la storia parrocchiale medievale a una notevole architettura dei primi del Novecento."
+        },
+        {
+          "id": "fact_003",
+          "title": "Il maniero Majláth, il parco e una tradizione di assistenza sociale",
+          "text": "Nel centro di Zavar sorge un maniero neoclassico costruito all’inizio del XIX secolo e ampliato e ristrutturato nel 1894. Apparteneva alla famiglia Majláth; nel 1887 la baronessa Štefánia Majláth vi fondò una struttura di assistenza per malati e persone bisognose, affidata dal 1893 alle suore della Santa Croce. Dopo la Seconda guerra mondiale l’edificio fu riparato e ampliato; dal 1958 fu destinato all’assistenza sociale. Oggi è collegato all’istituto di servizi sociali Humánum. Il complesso storico comprende anche un parco, la cui origine uno studio specialistico colloca tra il periodo successivo al 1895 e l’inizio del XX secolo. La storia del maniero non riguarda quindi soltanto l’architettura aristocratica, ma anche una lunga tradizione locale di cura delle persone vulnerabili."
+        },
+        {
+          "id": "fact_004",
+          "title": "Jozef Karol Viktorin, figlio di Zavar e cofondatore di Matica slovenská",
+          "text": "Jozef Karol Viktorin nacque a Zavar il 12 marzo 1822. Fu sacerdote cattolico, promotore del risveglio nazionale slovacco, pubblicista e importante editore di letteratura slovacca. Fu tra le figure fondatrici di Matica slovenská e contribuì all’organizzazione della vita culturale slovacca nel XIX secolo. Come editore sostenne, tra le altre, le opere poetiche di Ján Hollý e Andrej Sládkovič e i testi teatrali di Jonáš Záborský. La sua casa natale, al vecchio indirizzo Viktorinova 22, non esiste più; oggi un luogo commemorativo a lui dedicato è associato al municipio e alla Casa delle tradizioni. Viktorin morì a Budapest nel 1874 e fu sepolto a Visegrád, nell’attuale Ungheria. Zavar è dunque il luogo di nascita di una figura importante della storia nazionale ed editoriale slovacca."
+        },
+        {
+          "id": "fact_005",
+          "title": "Gejza Dusík e la sala commemorativa dell’operetta slovacca",
+          "text": "Il compositore Gejza Dusík nacque a Zavar il 1º aprile 1907 e divenne una delle figure chiave della musica popolare e dell’operetta slovacche. Dopo aver studiato medicina, si dedicò alla musica e dal 1932 al 1936 studiò composizione al Neues Wiener Konservatorium con Eugen Zándor. Scrisse dodici operette, tra cui Modrá ruža, Pod cudzou vlajkou e Hrnčiarsky bál, oltre a centinaia di canzoni, alcune delle quali divennero molto popolari. Nel 2021 Zavar ha aperto una sala commemorativa a lui dedicata nella Casa delle tradizioni. La figlia, Dagmar Holomáňová, ha donato al comune oggetti provenienti dal suo lascito: riconoscimenti, fotografie, corrispondenza e spartiti manoscritti del compositore. L’esposizione locale conserva così una testimonianza concreta di un figlio del paese le cui melodie hanno superato di gran lunga i confini del villaggio."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Historische dorpskern van Zavar",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Zavar: van prehistorische nederzettingen tot de eerste schriftelijke vermelding",
+          "text": "Zavar ligt aan de oostrand van de heuvels van Trnava, in een landschap tussen de overstromingsvlaktes van de rivieren Blava en Dudváh. Archeologische vondsten tonen bewoning aan vanaf het neolithicum en eneolithicum, gevolgd door sporen uit de bronstijd, de Hallstatt- en La Tène-periode, de Romeinse tijd en het Groot-Moravische tijdperk. Het dorp wordt in schriftelijke bronnen voor het eerst vermeld in 1255 als Zowvor en een jaar later als Zowar. De middeleeuwse en vroegmoderne naamvormen veranderden totdat de huidige vorm Zavar vaste voet kreeg. De geschiedenis van de plaats begint dus niet bij de middeleeuwse oorkonde: die legt een nederzettingslandschap vast waarvan de wortels veel ouder zijn."
+        },
+        {
+          "id": "fact_002",
+          "title": "Een neogotische kerk op de plek van een oudere middeleeuwse kerk",
+          "text": "Het herkenningspunt van Zavar is de rooms-katholieke kerk van de Geboorte van de Maagd Maria, gebouwd in 1907–1908 op de plek van een veel oudere kerk. De voorganger had mogelijk een romaanse kern; het bestaan ervan wordt indirect bevestigd door de vermelding van de plaatselijke priester Benedictus in het pauselijke tiendenregister van 1332–1337. Het nieuwe gebouw met één schip kreeg een neogotische vormgeving, gestucte kruisribgewelven en een 32,4 meter hoge toren met een steil piramidedak en vier kleine torentjes. Tot de oorspronkelijke inrichting behoorde ook een laatbarok schilderij van Christus op de Olijfberg van de uit Salzburg afkomstige schilder Josef Zanussi. De kerk verbindt de middeleeuwse parochiegeschiedenis met markante architectuur uit het begin van de twintigste eeuw."
+        },
+        {
+          "id": "fact_003",
+          "title": "Het Majláth-landhuis, het park en een traditie van sociale zorg",
+          "text": "In het centrum van Zavar staat een classicistisch landhuis, gebouwd aan het begin van de negentiende eeuw en uitgebreid en verbouwd in 1894. Het was eigendom van de familie Majláth; barones Štefánia Majláth richtte er in 1887 een verzorgingshuis op voor zieken en mensen in nood, dat vanaf 1893 werd geleid door zusters van het Heilig Kruis. Na de Tweede Wereldoorlog werd het gebouw hersteld en uitgebreid; vanaf 1958 kreeg het een functie in de sociale zorg. Tegenwoordig is het verbonden met de sociale-zorginstelling Humánum. Bij het historische complex hoort ook een park, waarvan een vakstudie de aanleg dateert tussen na 1895 en het begin van de twintigste eeuw. Het verhaal van het landhuis gaat dus niet alleen over adellijke architectuur, maar ook over een lange lokale traditie van zorg voor kwetsbare inwoners."
+        },
+        {
+          "id": "fact_004",
+          "title": "Jozef Karol Viktorin – geboren in Zavar en medeoprichter van Matica slovenská",
+          "text": "Jozef Karol Viktorin werd op 12 maart 1822 in Zavar geboren. Hij was katholiek priester, voorvechter van de Slowaakse nationale heropleving, publicist en invloedrijk uitgever van Slowaakse literatuur. Hij behoorde tot de oprichters van Matica slovenská en hielp in de negentiende eeuw het Slowaakse culturele leven organiseren. Als uitgever steunde hij onder meer dichtwerken van Ján Hollý en Andrej Sládkovič en toneelstukken van Jonáš Záborský. Zijn geboortehuis op het vroegere adres Viktorinova 22 bestaat niet meer; tegenwoordig is een herdenkingsplek voor hem verbonden met het gemeentehuis en het Huis van Tradities. Viktorin stierf in 1874 in Boedapest en werd begraven in Visegrád, in het huidige Hongarije. Zavar is daarmee de geboorteplaats van een belangrijke figuur uit de Slowaakse nationale en uitgeversgeschiedenis."
+        },
+        {
+          "id": "fact_005",
+          "title": "Gejza Dusík en de herdenkingskamer voor de Slowaakse operette",
+          "text": "Componist Gejza Dusík werd op 1 april 1907 in Zavar geboren en groeide uit tot een van de belangrijkste figuren in de Slowaakse lichte muziek en operette. Na een studie geneeskunde koos hij voor de muziek en studeerde hij van 1932 tot 1936 compositie aan het Neues Wiener Konservatorium bij Eugen Zándor. Hij schreef twaalf operettes, waaronder Modrá ruža, Pod cudzou vlajkou en Hrnčiarsky bál, en honderden liederen, waarvan sommige zeer populair werden. In 2021 opende Zavar in het Huis van Tradities een aparte herdenkingskamer. Zijn dochter Dagmar Holomáňová schonk de gemeente voorwerpen uit zijn nalatenschap, waaronder onderscheidingen, foto's, correspondentie en handgeschreven partituren. De plaatselijke tentoonstelling bewaart zo een tastbare herinnering aan een dorpsgenoot wiens melodieën veel verder reikten dan Zavar."
+        }
+      ]
+    }
+  },
+  "district_type": null,
+  "status": "validated"
 }
