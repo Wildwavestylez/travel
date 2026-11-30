@@ -277,3 +277,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Bez nutnosti opravy.** Všech 48 překladů zachovává podstatné informace, důležitá čísla, názvy i míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 442** (1 394 + 48). Kumulativní počet cíleně opravených překladových textů zůstává **203**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68711 (Topolná)
+
+- **68711:** porovnáno všech 48 cizojazyčných položek (8 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány dlouhovlnný vysílač Topolná, muzeum v přírodě se usedlostmi č. p. 90 a 93, středověké dějiny obce, kostel Neposkvrněného početí Panny Marie a zvony zabavené roku 1942, folklorní soubory Topolanka a Včelaran, eneolitická mísa kultury zvoncovitých pohárů, mokřad Pod Padělky a památník obětí okupace a vojákům Rudé armády.
+- **fact_002:** v šesti jazycích doplněna architektonická charakteristika tradičního pomoravského domu z nepálených cihel s komorou v patře a hospodářským traktem. Zachována odlišná role usedlosti č. p. 93 (expozice bydlení a praní/rybářství) a kovárny v č. p. 90.
+- **fact_003:** v šesti jazycích doplněn velký panský dvůr jako součást převážně zemědělského charakteru obce; zachována směna obcí potvrzená listinou Jana Lucemburského roku 1318, zástavy biskupů, prodej Zdeňkovi z Vartenberka roku 1582 a příslušnost k napajedelskému panství do roku 1848.
+- **fact_001, fact_004–008:** překlady zachovávají parametry vysílače (270 kHz, 1,5 MW, 270m stožáry, konec vysílání 31. 12. 2021 a odstřel 28. 7. 2022), církevní stavbu a ztracené čtyři zvony, folklorní chronologii 1899/1960 a termín hodů, nejistotu pohřebního výkladu eneolitické mísy (2300–2000 př. n. l.), obnovu mokřadu a šest neznámých sovětských vojáků v pamětním zápisu. Bez dalších nutných oprav.
+- Cíleně opraveno **12 překladových textů** (fact_002 a fact_003, vždy šest jazyků). **Read-back PASS:** všech 12 položek načteno zpět; nejkratší má 527 znaků, nejdelší 654 znaků. Český master i české překladové pole zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 490** (1 442 + 48). Kumulativní počet cíleně opravených překladových textů nyní činí **215** (203 + 12).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
