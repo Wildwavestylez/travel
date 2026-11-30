@@ -114,6 +114,7 @@ Všech 27 existujících JSON záznamů mělo při zahájení `status=validated`
 
 ### 90641 — chybějící záznam v inventáři
 - Číselný rozsah zadaný uživatelem zahrnuje také 90641, ale `sequence.json` ani adresář `data/slovakia/records/` neobsahují `90641.json`.
+- Platnost kódu je potvrzena samostatným oficiálním seznamem Slovenské pošty: Podbranč — 906 41 (`https://tandt.posta.sk/en/files/1305/list-of-non-automated-post-offices.pdf`). Tím je potvrzeno, že nejde o neplatné nebo smyšlené PSČ; stále však chybí jeho databázový záznam a položka v sekvenci.
 - Oficiální a turistické adresní podklady používají 90641 pro některé adresy v obci Podbranč, zatímco obecní dokumenty dokládají adresy v Podzámku pod 90605. Jde o adresní rozdělení v jedné rozsáhlé obci, nikoli o důvod přesouvat Hrad Branč bez ověření.
 - Nový záznam 90641 nebyl vytvořen a sekvence nebyla měněna, protože jde o audit existujících JSONů, nikoli o nové vytvoření sekvence. Před uzavřením celého rozsahu je třeba rozhodnout, zda má být 90641 samostatným geografickým záznamem.
 
