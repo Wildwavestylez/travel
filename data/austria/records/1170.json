@@ -1,4 +1,629 @@
 {
   "postcode": "1170",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Hernals",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Elterleinplatz",
+  "representative_point": {
+    "lat": 48.21837,
+    "lon": 16.33129
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Kalvarienbergkirche: poutní místo a svědek náboženských proměn Hernalsu",
+      "text": "Hernalská Kalvarienbergkirche je spojena s mimořádně výraznou náboženskou historií vídeňského předměstí. Starý kostel sv. Bartoloměje je písemně doložen roku 1301; při prvním osmanském obléhání Vídně v roce 1529 byl zničen a později obnoven. V 16. století sloužil také evangelickým věřícím, kteří sem přicházeli z Vídně na bohoslužby. Procesí od sv. Štěpána do Hernalsu se konalo od roku 1639. Základní kámen kalvárského areálu byl položen roku 1709 a dnešní větší kostel byl dokončen roku 1769. Při náletu 22. března 1945 byl těžce poškozen; bohoslužby se po obnově vrátily o Velikonocích 1948.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "location": {
+        "name": "Kalvarienbergkirche",
+        "lat": 48.21707,
+        "lon": 16.33185,
+        "type": "church",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/de/W25429496"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_002",
+      "title": "St. Bartholomäusplatz: archeologické stopy středověkého Hernalsu",
+      "text": "Archeologický výzkum v historickém jádru Hernalsu odkryl doklady osídlení, pozdně středověké odpadní a sklepní objekty i stopy požáru spojovaného s prvním osmanským obléháním Vídně roku 1529. Zvlášť významný byl výzkum někdejšího hřbitova u Kalvarienbergkirche, který sloužil od pozdního středověku do roku 1786. Při úpravách St.-Bartholomäus-Platz v roce 2009 se pod povrchem objevily hroby; následné výzkumy odkryly více než 300 raně novověkých pohřbů. Nálezy oděvních součástí a pohřebních předmětů pomohly poznat tehdejší pohřební zvyklosti i každodenní život obyvatel.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "s4",
+        "s5"
+      ],
+      "location": {
+        "name": "St.-Bartholomäus-Platz – orientační poloha archeologických nálezů",
+        "lat": 48.21765,
+        "lon": 16.3315,
+        "type": "archaeological_site",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/archaeologie/publikationen/wa-hernals-inhalt.html"
+      },
+      "map_category": "archaeological_site"
+    },
+    {
+      "id": "fact_003",
+      "title": "Hernalser Friedhof: hřbitov s významnými lékaři i Schrammely",
+      "text": "Dnešní Hernalser Friedhof byl otevřen 1. listopadu 1872 na terasovitém svahu Schafbergu. Vznikl podle plánů městského stavitele Johanna Pflauma z let 1870–1872. Vstupní areál tvoří pozoruhodný novogotický soubor s kaplí, správní budovou a arkádami rodinných hrobek. Na ploše přes 16 hektarů se nachází přibližně 21 800 hrobových míst. Mezi čestně pohřbenými jsou lékaři Carl von Rokitansky, Franz Skoda a Theodor Escherich, hudebníci Johann a Josef Schrammel i fotbalista a trenér Ernst Happel. Hřbitov tak propojuje dějiny vídeňské medicíny, hudby a sportu.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "s6",
+        "s7"
+      ],
+      "location": {
+        "name": "Hernalser Friedhof",
+        "lat": 48.22708,
+        "lon": 16.31768,
+        "type": "cemetery",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/de/W8674159"
+      },
+      "map_category": "historical_monument"
+    },
+    {
+      "id": "fact_004",
+      "title": "Manner v Hernalsu: od malé výroby v roce 1890 k ikonické vídeňské značce",
+      "text": "Příběh cukrářské firmy Manner začal roku 1890, kdy Josef Manner I. zahájil vlastní výrobu cukrovinek. Z Margareten se podnik brzy přestěhoval do Hernalsu, kde výrobu rozvíjel v domě v Kulmgasse 14. Ještě před první světovou válkou se zdejší závod rozrostl do velkého továrního areálu; přibližně v roce 1914 už měl podobu rozsáhlého průmyslového podniku. Hernals se tak stal dlouhodobým centrem výroby známých oplatků a dalších sladkostí. Manner je významným příkladem potravinářského průmyslu, který formoval hospodářskou a pracovní historii vídeňských předměstí.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "location": {
+        "name": "Manner Werksshop, Wilhelminenstraße 6 – orientační bod areálu",
+        "lat": 48.2162,
+        "lon": 16.32208,
+        "type": "historic_industrial_site",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/de/N5303104460"
+      },
+      "map_category": "technical_heritage"
+    },
+    {
+      "id": "fact_005",
+      "title": "Schrammelové a Alszauberbrunnen: hudební identita starého Hernalsu",
+      "text": "Hernals je úzce spojen s Johannem a Josefem Schrammelovými, jejichž hudba dala jméno vídeňskému Schrammelquartettu a stala se součástí městské lidové kultury. Jejich odkaz připomíná mimo jiné Alszauberbrunnen na Elterleinplatz, jehož bronzové postavy představují Schrammelovo kvarteto. Kašna byla zřízena roku 1981. Hudební tradice se v Hernalsu rozvíjela v prostředí předměstských hostinců, vináren a výletních podniků, které navazovaly na někdejší místní vinařství. Nejde tedy jen o památník dvou hudebníků, ale o připomínku širší společenské kultury někdejšího předměstí.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "s11",
+        "s12",
+        "s13"
+      ],
+      "location": {
+        "name": "Alszauberbrunnen, Elterleinplatz",
+        "lat": 48.21837,
+        "lon": 16.33129,
+        "type": "fountain",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/de/N365873207"
+      },
+      "map_category": "local_culture"
+    },
+    {
+      "id": "fact_006",
+      "title": "Schwarzenbergpark a Neuwaldegg: první rakouský krajinářský park",
+      "text": "Schwarzenbergpark v Neuwaldeggu vznikl jako součást rozsáhlého panství irského polního maršála Franze Moritze von Lacy. Je považován za první krajinářský park v Rakousku. Později přešel do majetku rodu Schwarzenbergů a od roku 1956 je ve vlastnictví města Vídně. Dnešní rekreační území má přibližně 80 hektarů a plynule navazuje na Vídeňský les. Zachovalo si historické části parku, Schwarzenbergallee, rybníky i lokalitu Hameau, někdejší Holländerdörfl se skupinou 17 dřevěných domků. V parku se nachází také Lacyho hrobka. Místo ukazuje, jak se někdejší šlechtická krajina proměnila ve veřejné zázemí města.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "s14",
+        "s15"
+      ],
+      "location": {
+        "name": "Schwarzenbergpark – reprezentativní bod parku",
+        "lat": 48.2444,
+        "lon": 16.27444,
+        "type": "historic_park",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/de/17547676"
+      },
+      "map_category": "park_garden"
+    },
+    {
+      "id": "fact_007",
+      "title": "Sport-Club-Platz v Dornbachu: fotbalová historie od roku 1904",
+      "text": "Sport-Club-Platz v Dornbachu patří k nejstarším dosud využívaným fotbalovým stadionům v Evropě. Wiener Sport-Club získal pozemek u Alszeile od kláštera sv. Petra a první utkání se zde hrálo 16. října 1904 proti klubu F. K. Soproni; domácí tehdy zvítězili 7:3. Stadion se v průběhu desetiletí měnil, ale dlouho si uchovával blízký kontakt diváků s hřištěm a charakter tradičního předměstského fotbalového areálu. V letech 2024–2026 prošel rozsáhlou přestavbou, při níž byly nahrazeny hlavní i hřbitovní tribuna a zbytek stadionu renovován. Místo zůstává důležitou součástí sportovní identity Dornbachu.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "s16",
+        "s17"
+      ],
+      "location": {
+        "name": "Wiener Sport-Club-Platz, Alszeile 19",
+        "lat": 48.2319,
+        "lon": 16.2967,
+        "type": "stadium",
+        "accuracy": "approximate",
+        "source": "https://wienersportclub.com/verein/kontakt/"
+      },
+      "map_category": "sports_venue"
+    },
+    {
+      "id": "fact_008",
+      "title": "Jörgerbad: první městská krytá plovárna ve Vídni",
+      "text": "Jörgerbad bylo otevřeno v roce 1914 jako první krytá plovárna vybudovaná městem Vídní. Vzniklo v době rychlé industrializace, kdy rostoucí počet obyvatel a špatné hygienické podmínky dělnických čtvrtí vedly město k rozvoji veřejných lázní. Původně neslo název Kaiser-Franz-Joseph-Bad a postupně se rozšířilo a modernizovalo. Jeho interiér si zachoval historickou atmosféru a výzdobu, včetně nástěnných maleb Oskara Laskeho z let 1949–1950. Jörgerbad je významným dokladem vídeňské komunální sociální politiky a veřejné infrastruktury počátku 20. století.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "s18",
+        "s19"
+      ],
+      "location": {
+        "name": "Jörgerbad, Jörgerstraße 42–44",
+        "lat": 48.21828,
+        "lon": 16.33517,
+        "type": "swimming_pool",
+        "accuracy": "exact",
+        "source": "https://www.wien.gv.at/freizeit/joergerbad"
+      },
+      "map_category": "architecture"
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post: offizieller Filial-Webdruck vom 22.03.2022 führt die Filiale 1170 na Wattgasse 56–60; aktuální přehled Postfilialnetz potvrzuje existenci Filiale 1170. Amtlicher EDM-Auszug ordnet PLZ 1170 Wien,Hernals zu; keine exakte PLZ-Polygonabgrenzung wird behauptet.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post",
+    "postcode_source_dataset": "Österreichische Post Filialen mit Post-Webdruck; EDM Österreichische Postleitzahlen",
+    "postcode_source_release": "Post-Webdruck 22.03.2022; EDM-Auszug abgerufen 30.11.2026",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Österreichische Post führt die Filiale 1170 an Wattgasse 56–60 (Webdruck 22.03.2022); die Filiale 1172 an Elterleinplatz 12 ist separat ausgewiesen. Der aktuelle Filialnetz-Auftritt bestätigt weiterhin eine Filiale 1170, die aktuelle Anschrift wurde hier jedoch nicht unabhängig über den Filialfinder bestätigt.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Stadt Wien und amtlicher EDM-PLZ-Auszug ordnen 1170 Wien dem Gemeindebezirk Hernals zu. Die geografische Beziehung wird auf dieser Ebene beschrieben; ein offizielles PLZ-Polygon wird nicht behauptet."
+  },
+  "sources": [
+    {
+      "title": "Pfarre Hernals – Geschichte der Pfarrkirche und Kalvarienbergkirche",
+      "url": "https://www.erzdioezese-wien.at/Wien-Hernals",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Die Kalvarienbergkirche jubiliert",
+      "url": "https://presse.wien.gv.at/presse/2009/05/15/bezirksmuseum-17-die-kalvarienbergkirche-jubiliert",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta – Kalvarienbergkirche (Kartografie / Lage)",
+      "url": "https://mapcarta.com/de/W25429496",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Neues Buch der Stadtarchäologie Wien über Ausgrabungen in Hernals",
+      "url": "https://presse.wien.gv.at/2016/06/15/neues-buch-der-stadtarchaeologie-wien-ueber-ausgrabungen-in-hernals",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Neue Ausstellung über jahrhundertealte Grabstätten in Hernals",
+      "url": "https://presse.wien.gv.at/kategoriennavigation/-/asset_publisher/zraFORwNk9Zp/content/2016-10-10-neue-ausstellung-ueber-jahrhunderte-alte-grabstaetten-in-hernals",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Restaurierte Aufbahrungshalle am Friedhof Hernals",
+      "url": "https://presse.wien.gv.at/2006/10/30/rieder-eroeffnet-restaurierte-aufbahrungshalle-am-friedhof-hernals",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta – Hernalser Friedhof (Kartografie / Lage)",
+      "url": "https://mapcarta.com/de/W8674159",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Dokumentation einer süßen Firmen-Historie in Hernals",
+      "url": "https://presse.wien.gv.at/presse/2011/01/07/dokumentation-einer-suessen-firmen-historie-in-hernals",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Startschuss für Umbau von Manner-Werk",
+      "url": "https://presse.wien.gv.at/2012/08/09/hernals-startschuss-fuer-umbau-von-manner-werk",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta – Manner Werksshop / Wilhelminenstraße (Kartografie / Lage)",
+      "url": "https://mapcarta.com/de/N5303104460",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Bezirke in Zahlen 17: Geschichte des 17. Bezirks",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-17-2024.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Bezirksmuseen – Bezirksmuseum Hernals",
+      "url": "https://www.bezirksmuseum.at/museum/hernals/",
+      "type": "museum"
+    },
+    {
+      "title": "Mapcarta – Alszauberbrunnen (Kartografie / Lage)",
+      "url": "https://mapcarta.com/de/N365873207",
+      "type": "other"
+    },
+    {
+      "title": "Stadt Wien – Erholungsgebiet Schwarzenbergpark",
+      "url": "https://www.wien.gv.at/freizeit/naherholungsgebiet-schwarzenbergpark",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta – Schwarzenbergpark (Kartografie / Lage)",
+      "url": "https://mapcarta.com/de/17547676",
+      "type": "other"
+    },
+    {
+      "title": "Wiener Sport-Club – Vereinskontakt und Stadionadresse",
+      "url": "https://wienersportclub.com/verein/kontakt/",
+      "type": "official"
+    },
+    {
+      "title": "Wiener Sport-Club – Sport-Club-Platz: 114 Jahre Fußballgeschichte",
+      "url": "https://wienersportclub.s3.us-east-1.amazonaws.com/saison_18_19/ALZ_07_2018_web.pdf",
+      "type": "primary"
+    },
+    {
+      "title": "Stadt Wien – 100 Jahre Jörgerbad",
+      "url": "https://presse.wien.gv.at/2014/05/22/100-jahre-joergerbad",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Jörgerbad: aktueller Standort und Betriebshinweis",
+      "url": "https://www.wien.gv.at/freizeit/joergerbad",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Filialen mit Post-Webdruck, 22.03.2022",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Filialnetz (aktueller offizieller Überblick)",
+      "url": "https://karriere.post.at/go/Filialnetz/3516001/?q=&sortColumn=sort_location&sortDirection=desc",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Österreichische Postleitzahlen (aktueller amtlicher Verzeichnis-Auszug)",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?d-49520-p=1&lsCode=n9cyaxdhk9digd&seqCode=598c5vaxpkprtj&ubastyle_lang=de&ubastyle_nav=false",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta – Jörgerbad (Kartografie / Lage)",
+      "url": "https://mapcarta.com/de/W28766842",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Elterleinplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kalvarienbergkirche: poutní místo a svědek náboženských proměn Hernalsu",
+          "text": "Hernalská Kalvarienbergkirche je spojena s mimořádně výraznou náboženskou historií vídeňského předměstí. Starý kostel sv. Bartoloměje je písemně doložen roku 1301; při prvním osmanském obléhání Vídně v roce 1529 byl zničen a později obnoven. V 16. století sloužil také evangelickým věřícím, kteří sem přicházeli z Vídně na bohoslužby. Procesí od sv. Štěpána do Hernalsu se konalo od roku 1639. Základní kámen kalvárského areálu byl položen roku 1709 a dnešní větší kostel byl dokončen roku 1769. Při náletu 22. března 1945 byl těžce poškozen; bohoslužby se po obnově vrátily o Velikonocích 1948."
+        },
+        {
+          "id": "fact_002",
+          "title": "St. Bartholomäusplatz: archeologické stopy středověkého Hernalsu",
+          "text": "Archeologický výzkum v historickém jádru Hernalsu odkryl doklady osídlení, pozdně středověké odpadní a sklepní objekty i stopy požáru spojovaného s prvním osmanským obléháním Vídně roku 1529. Zvlášť významný byl výzkum někdejšího hřbitova u Kalvarienbergkirche, který sloužil od pozdního středověku do roku 1786. Při úpravách St.-Bartholomäus-Platz v roce 2009 se pod povrchem objevily hroby; následné výzkumy odkryly více než 300 raně novověkých pohřbů. Nálezy oděvních součástí a pohřebních předmětů pomohly poznat tehdejší pohřební zvyklosti i každodenní život obyvatel."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hernalser Friedhof: hřbitov s významnými lékaři i Schrammely",
+          "text": "Dnešní Hernalser Friedhof byl otevřen 1. listopadu 1872 na terasovitém svahu Schafbergu. Vznikl podle plánů městského stavitele Johanna Pflauma z let 1870–1872. Vstupní areál tvoří pozoruhodný novogotický soubor s kaplí, správní budovou a arkádami rodinných hrobek. Na ploše přes 16 hektarů se nachází přibližně 21 800 hrobových míst. Mezi čestně pohřbenými jsou lékaři Carl von Rokitansky, Franz Skoda a Theodor Escherich, hudebníci Johann a Josef Schrammel i fotbalista a trenér Ernst Happel. Hřbitov tak propojuje dějiny vídeňské medicíny, hudby a sportu."
+        },
+        {
+          "id": "fact_004",
+          "title": "Manner v Hernalsu: od malé výroby v roce 1890 k ikonické vídeňské značce",
+          "text": "Příběh cukrářské firmy Manner začal roku 1890, kdy Josef Manner I. zahájil vlastní výrobu cukrovinek. Z Margareten se podnik brzy přestěhoval do Hernalsu, kde výrobu rozvíjel v domě v Kulmgasse 14. Ještě před první světovou válkou se zdejší závod rozrostl do velkého továrního areálu; přibližně v roce 1914 už měl podobu rozsáhlého průmyslového podniku. Hernals se tak stal dlouhodobým centrem výroby známých oplatků a dalších sladkostí. Manner je významným příkladem potravinářského průmyslu, který formoval hospodářskou a pracovní historii vídeňských předměstí."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schrammelové a Alszauberbrunnen: hudební identita starého Hernalsu",
+          "text": "Hernals je úzce spojen s Johannem a Josefem Schrammelovými, jejichž hudba dala jméno vídeňskému Schrammelquartettu a stala se součástí městské lidové kultury. Jejich odkaz připomíná mimo jiné Alszauberbrunnen na Elterleinplatz, jehož bronzové postavy představují Schrammelovo kvarteto. Kašna byla zřízena roku 1981. Hudební tradice se v Hernalsu rozvíjela v prostředí předměstských hostinců, vináren a výletních podniků, které navazovaly na někdejší místní vinařství. Nejde tedy jen o památník dvou hudebníků, ale o připomínku širší společenské kultury někdejšího předměstí."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schwarzenbergpark a Neuwaldegg: první rakouský krajinářský park",
+          "text": "Schwarzenbergpark v Neuwaldeggu vznikl jako součást rozsáhlého panství irského polního maršála Franze Moritze von Lacy. Je považován za první krajinářský park v Rakousku. Později přešel do majetku rodu Schwarzenbergů a od roku 1956 je ve vlastnictví města Vídně. Dnešní rekreační území má přibližně 80 hektarů a plynule navazuje na Vídeňský les. Zachovalo si historické části parku, Schwarzenbergallee, rybníky i lokalitu Hameau, někdejší Holländerdörfl se skupinou 17 dřevěných domků. V parku se nachází také Lacyho hrobka. Místo ukazuje, jak se někdejší šlechtická krajina proměnila ve veřejné zázemí města."
+        },
+        {
+          "id": "fact_007",
+          "title": "Sport-Club-Platz v Dornbachu: fotbalová historie od roku 1904",
+          "text": "Sport-Club-Platz v Dornbachu patří k nejstarším dosud využívaným fotbalovým stadionům v Evropě. Wiener Sport-Club získal pozemek u Alszeile od kláštera sv. Petra a první utkání se zde hrálo 16. října 1904 proti klubu F. K. Soproni; domácí tehdy zvítězili 7:3. Stadion se v průběhu desetiletí měnil, ale dlouho si uchovával blízký kontakt diváků s hřištěm a charakter tradičního předměstského fotbalového areálu. V letech 2024–2026 prošel rozsáhlou přestavbou, při níž byly nahrazeny hlavní i hřbitovní tribuna a zbytek stadionu renovován. Místo zůstává důležitou součástí sportovní identity Dornbachu."
+        },
+        {
+          "id": "fact_008",
+          "title": "Jörgerbad: první městská krytá plovárna ve Vídni",
+          "text": "Jörgerbad bylo otevřeno v roce 1914 jako první krytá plovárna vybudovaná městem Vídní. Vzniklo v době rychlé industrializace, kdy rostoucí počet obyvatel a špatné hygienické podmínky dělnických čtvrtí vedly město k rozvoji veřejných lázní. Původně neslo název Kaiser-Franz-Joseph-Bad a postupně se rozšířilo a modernizovalo. Jeho interiér si zachoval historickou atmosféru a výzdobu, včetně nástěnných maleb Oskara Laskeho z let 1949–1950. Jörgerbad je významným dokladem vídeňské komunální sociální politiky a veřejné infrastruktury počátku 20. století."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Elterleinplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kalvarienbergkirche: a pilgrimage site and witness to Hernals’s religious change",
+          "text": "The Hernals Kalvarienbergkirche is closely tied to the suburb’s distinctive religious history. The old St Bartholomew’s church is documented in 1301; it was destroyed during the first Ottoman siege of Vienna in 1529 and later rebuilt. In the 16th century it also served Protestant worshippers who travelled here from Vienna. A procession from St Stephen’s Cathedral to Hernals took place from 1639. The foundation stone of the Calvary complex was laid in 1709, and the larger church was completed in 1769. It was severely damaged in an air raid on 22 March 1945; services resumed after reconstruction at Easter 1948."
+        },
+        {
+          "id": "fact_002",
+          "title": "St Bartholomew’s Square: archaeological traces of medieval Hernals",
+          "text": "Archaeological research in historic Hernals uncovered evidence of settlement, late-medieval pits and cellars, and traces of a fire associated with the first Ottoman siege of Vienna in 1529. Particularly important was the excavation of the former cemetery beside the Kalvarienbergkirche, used from the late Middle Ages until 1786. During redevelopment of St Bartholomew’s Square in 2009, graves were found beneath the surface; subsequent excavations uncovered more than 300 early-modern burials. Clothing fragments and grave goods have helped researchers understand burial customs and everyday life at the time."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hernalser Cemetery: the resting place of leading doctors and the Schrammel brothers",
+          "text": "Today’s Hernalser Cemetery opened on 1 November 1872 on the terraced slope of the Schafberg. It was laid out according to plans by municipal master builder Johann Pflaum from 1870 to 1872. The entrance features a notable Neo-Gothic ensemble with a chapel, administration building and family-vault arcades. The cemetery covers more than 16 hectares and contains around 21,800 graves. Honoured burials include doctors Carl von Rokitansky, Franz Skoda and Theodor Escherich, musicians Johann and Josef Schrammel, and footballer and coach Ernst Happel. The cemetery connects Vienna’s medical, musical and sporting histories."
+        },
+        {
+          "id": "fact_004",
+          "title": "Manner in Hernals: from a small 1890 workshop to an iconic Viennese brand",
+          "text": "The confectionery company Manner began in 1890, when Josef Manner I started making sweets independently. The business soon moved from Margareten to Hernals, where production expanded in a house at Kulmgasse 14. Before the First World War, the local works had grown into a large factory complex; by about 1914 it had reached substantial industrial scale. Hernals thus became a long-standing centre for the production of the famous wafers and other sweets. Manner is an important example of the food industry that shaped the economic and working history of Vienna’s suburbs."
+        },
+        {
+          "id": "fact_005",
+          "title": "The Schrammel brothers and Alszauberbrunnen: Hernals’s musical identity",
+          "text": "Hernals is closely associated with Johann and Josef Schrammel, whose music gave its name to the Viennese Schrammel Quartet and became part of the city’s popular culture. Their legacy is commemorated, among other places, by the Alszauberbrunnen on Elterleinplatz, whose bronze figures depict the quartet. The fountain was installed in 1981. Hernals’s musical tradition developed in suburban inns, wine taverns and excursion venues, rooted in the area’s former wine-growing economy. The fountain is therefore not merely a memorial to two musicians, but a reminder of the wider social culture of the former suburb."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schwarzenberg Park and Neuwaldegg: Austria’s first landscape garden",
+          "text": "Schwarzenberg Park in Neuwaldegg originated as part of the extensive estate of the Irish field marshal Franz Moritz von Lacy. It is regarded as Austria’s first landscape garden. It later passed to the Schwarzenberg family and has been owned by the City of Vienna since 1956. Today the recreational area covers about 80 hectares and merges into the Vienna Woods. Historic sections, Schwarzenbergallee, ponds and the Hameau area remain; the latter was once the Holländerdörfl, a group of 17 wooden cottages. Lacy’s tomb is also located in the park. The site shows how an aristocratic landscape became a public urban amenity."
+        },
+        {
+          "id": "fact_007",
+          "title": "Sport-Club-Platz in Dornbach: football history since 1904",
+          "text": "Sport-Club-Platz in Dornbach is among Europe’s oldest football grounds still in use. Wiener Sport-Club acquired the site beside the Alszeile from the Abbey of St Peter, and the first match was played here on 16 October 1904 against F. K. Soproni; the home team won 7–3. The stadium changed over the decades but long retained its close spectator-to-pitch relationship and traditional suburban character. It underwent a major reconstruction from 2024 to 2026, when the main and cemetery stands were replaced and the rest of the ground renovated. The venue remains an important part of Dornbach’s sporting identity."
+        },
+        {
+          "id": "fact_008",
+          "title": "Jörgerbad: Vienna’s first municipal indoor swimming pool",
+          "text": "Jörgerbad opened in 1914 as the first indoor swimming pool built by the City of Vienna. It emerged during rapid industrialisation, when population growth and poor sanitary conditions in working-class districts prompted the city to expand public baths. It was originally called Kaiser-Franz-Joseph-Bad and was gradually enlarged and modernised. Its interior retains a historic atmosphere and decoration, including Oskar Laske’s wall paintings from 1949–1950. Jörgerbad is an important example of Vienna’s municipal social policy and public infrastructure in the early 20th century."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Elterleinplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kalvarienbergkirche: Wallfahrtsort und Zeugin des religiösen Wandels in Hernals",
+          "text": "Die Hernalser Kalvarienbergkirche ist eng mit der besonderen Religionsgeschichte des Vorortes verbunden. Die alte Kirche St. Bartholomäus ist 1301 urkundlich belegt; während der ersten osmanischen Belagerung Wiens 1529 wurde sie zerstört und später wiederaufgebaut. Im 16. Jahrhundert diente sie auch evangelischen Gläubigen, die aus Wien hierherkamen. Eine Prozession vom Stephansdom nach Hernals fand ab 1639 statt. Der Grundstein der Kalvarienberganlage wurde 1709 gelegt, die größere Kirche 1769 fertiggestellt. Bei einem Luftangriff am 22. März 1945 wurde sie schwer beschädigt; zu Ostern 1948 fanden nach dem Wiederaufbau wieder Gottesdienste statt."
+        },
+        {
+          "id": "fact_002",
+          "title": "St.-Bartholomäus-Platz: archäologische Spuren des mittelalterlichen Hernals",
+          "text": "Archäologische Forschungen im historischen Hernals brachten Siedlungsspuren, spätmittelalterliche Gruben und Keller sowie Hinweise auf einen Brand im Zusammenhang mit der ersten osmanischen Belagerung Wiens 1529 zutage. Besonders bedeutend war die Untersuchung des ehemaligen Friedhofs bei der Kalvarienbergkirche, der vom späten Mittelalter bis 1786 genutzt wurde. Bei der Neugestaltung des St.-Bartholomäus-Platzes wurden 2009 Gräber unter dem Straßenbelag entdeckt; spätere Ausgrabungen legten mehr als 300 frühneuzeitliche Bestattungen frei. Kleidungsreste und Grabbeigaben geben Einblick in damalige Bestattungsbräuche und den Alltag."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hernalser Friedhof: letzte Ruhe für bedeutende Ärzte und die Schrammels",
+          "text": "Der heutige Hernalser Friedhof wurde am 1. November 1872 am terrassierten Südhang des Schafbergs eröffnet. Er entstand nach Plänen des Stadtbaumeisters Johann Pflaum aus den Jahren 1870 bis 1872. Am Eingang steht ein bemerkenswertes neugotisches Ensemble mit Kapelle, Verwaltungsgebäude und Gruftarkaden. Der Friedhof umfasst mehr als 16 Hektar und rund 21.800 Grabstellen. Zu den ehrenhalber gewidmeten Gräbern zählen jene der Ärzte Carl von Rokitansky, Franz Skoda und Theodor Escherich, der Musiker Johann und Josef Schrammel sowie des Fußballers und Trainers Ernst Happel. Der Friedhof verbindet die Wiener Medizin-, Musik- und Sportgeschichte."
+        },
+        {
+          "id": "fact_004",
+          "title": "Manner in Hernals: von der kleinen Produktion 1890 zur Wiener Kultmarke",
+          "text": "Die Süßwarenfirma Manner begann 1890, als Josef Manner I. eine eigene Süßwarenproduktion aufnahm. Das Unternehmen übersiedelte bald aus Margareten nach Hernals, wo die Produktion in einem Haus in der Kulmgasse 14 ausgebaut wurde. Noch vor dem Ersten Weltkrieg entwickelte sich der Standort zu einem großen Fabrikkomplex; um 1914 hatte er bereits eine beträchtliche industrielle Größe erreicht. Hernals wurde damit langfristig zu einem Zentrum der Herstellung der bekannten Schnitten und weiterer Süßwaren. Manner ist ein wichtiges Beispiel für die Lebensmittelindustrie, die die Wirtschafts- und Arbeitsgeschichte der Wiener Vororte prägte."
+        },
+        {
+          "id": "fact_005",
+          "title": "Die Schrammels und der Alszauberbrunnen: Hernals’ musikalische Identität",
+          "text": "Hernals ist eng mit Johann und Josef Schrammel verbunden, deren Musik dem Wiener Schrammelquartett den Namen gab und Teil der Wiener Volkskultur wurde. Ihr Erbe erinnert unter anderem der Alszauberbrunnen am Elterleinplatz, dessen Bronzefiguren das Quartett darstellen. Der Brunnen wurde 1981 errichtet. Die musikalische Tradition entwickelte sich in den Vorstadtgasthäusern, Heurigen und Ausflugslokalen, die an den früheren Weinbau des Gebiets anknüpften. Der Brunnen ist daher nicht nur ein Denkmal für zwei Musiker, sondern erinnert an die breitere Alltags- und Unterhaltungskultur des ehemaligen Vorortes."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schwarzenbergpark und Neuwaldegg: der erste Landschaftsgarten Österreichs",
+          "text": "Der Schwarzenbergpark in Neuwaldegg entstand als Teil des weitläufigen Besitzes des irischen Feldmarschalls Franz Moritz von Lacy. Er gilt als erster Landschaftsgarten Österreichs. Später ging er in den Besitz der Familie Schwarzenberg über; seit 1956 gehört er der Stadt Wien. Das heutige Erholungsgebiet umfasst rund 80 Hektar und geht unmittelbar in den Wienerwald über. Erhalten sind historische Parkbereiche, die Schwarzenbergallee, Teiche und das Hameau, das frühere Holländerdörfl mit einst 17 Holzhäusern. Auch das Grabmal von Lacy befindet sich im Park. Das Areal zeigt, wie eine adelige Landschaft zu einem öffentlichen Erholungsraum der Stadt wurde."
+        },
+        {
+          "id": "fact_007",
+          "title": "Sport-Club-Platz in Dornbach: Fußballgeschichte seit 1904",
+          "text": "Der Sport-Club-Platz in Dornbach zählt zu den ältesten noch bespielten Fußballplätzen Europas. Der Wiener Sport-Club erwarb das Gelände an der Alszeile vom Stift St. Peter; das erste Spiel fand am 16. Oktober 1904 gegen den F. K. Soproni statt und endete 7:3 für die Gastgeber. Das Stadion wurde im Laufe der Jahrzehnte mehrfach verändert, bewahrte aber lange die Nähe zwischen Publikum und Spielfeld sowie den Charakter eines traditionellen Vorstadtplatzes. Von 2024 bis 2026 wurde es umfassend umgebaut: Haupt- und Friedhofstribüne wurden erneuert, der übrige Platz saniert. Der Sport-Club-Platz bleibt ein wichtiger Teil der Sportidentität Dornbachs."
+        },
+        {
+          "id": "fact_008",
+          "title": "Jörgerbad: Wiens erstes städtisches Hallenbad",
+          "text": "Das Jörgerbad wurde 1914 als erstes von der Stadt Wien errichtetes Hallenbad eröffnet. Es entstand in einer Zeit rascher Industrialisierung, als Bevölkerungswachstum und schlechte hygienische Verhältnisse in den Arbeiterbezirken den Ausbau öffentlicher Badeanstalten erforderlich machten. Ursprünglich hieß es Kaiser-Franz-Joseph-Bad und wurde später erweitert und modernisiert. Sein Inneres bewahrt eine historische Atmosphäre und Ausstattung, darunter Wandgemälde von Oskar Laske aus den Jahren 1949–1950. Das Jörgerbad ist ein bedeutendes Beispiel der kommunalen Sozialpolitik und öffentlichen Infrastruktur Wiens zu Beginn des 20. Jahrhunderts."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Elterleinplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kalvarienbergkirche: lugar de peregrinación y testigo de los cambios religiosos de Hernals",
+          "text": "La Kalvarienbergkirche de Hernals está estrechamente vinculada a la singular historia religiosa del antiguo suburbio. La antigua iglesia de San Bartolomé aparece documentada en 1301; fue destruida durante el primer asedio otomano de Viena en 1529 y reconstruida posteriormente. En el siglo XVI también acogió a fieles protestantes que llegaban desde Viena. Desde 1639 se celebraba una procesión desde la catedral de San Esteban hasta Hernals. La primera piedra del conjunto del Calvario se colocó en 1709 y la iglesia mayor se terminó en 1769. Sufrió graves daños durante un bombardeo aéreo el 22 de marzo de 1945; los oficios se reanudaron tras la reconstrucción en la Pascua de 1948."
+        },
+        {
+          "id": "fact_002",
+          "title": "Plaza de San Bartolomé: huellas arqueológicas del Hernals medieval",
+          "text": "Las investigaciones arqueológicas en el centro histórico de Hernals descubrieron restos de asentamientos, pozos y sótanos bajomedievales, así como indicios de un incendio relacionado con el primer asedio otomano de Viena en 1529. Fue especialmente importante la excavación del antiguo cementerio junto a la Kalvarienbergkirche, utilizado desde finales de la Edad Media hasta 1786. Durante la remodelación de la plaza de San Bartolomé en 2009 aparecieron tumbas bajo el pavimento; las excavaciones posteriores sacaron a la luz más de 300 enterramientos de la Edad Moderna temprana. Los restos de ropa y los objetos funerarios permiten conocer las costumbres funerarias y la vida cotidiana de aquella época."
+        },
+        {
+          "id": "fact_003",
+          "title": "Cementerio de Hernals: lugar de descanso de médicos destacados y los hermanos Schrammel",
+          "text": "El actual cementerio de Hernals abrió el 1 de noviembre de 1872 en la ladera aterrazada del Schafberg. Se construyó según los planos del maestro de obras municipal Johann Pflaum, elaborados entre 1870 y 1872. La entrada presenta un notable conjunto neogótico con capilla, edificio administrativo y arcadas de panteones familiares. El cementerio ocupa más de 16 hectáreas y alberga unas 21.800 sepulturas. Entre las tumbas de honor se encuentran las de los médicos Carl von Rokitansky, Franz Skoda y Theodor Escherich, los músicos Johann y Josef Schrammel y el futbolista y entrenador Ernst Happel. El lugar conecta la historia médica, musical y deportiva de Viena."
+        },
+        {
+          "id": "fact_004",
+          "title": "Manner en Hernals: de una pequeña producción en 1890 a una marca emblemática de Viena",
+          "text": "La empresa de confitería Manner nació en 1890, cuando Josef Manner I comenzó a fabricar dulces por cuenta propia. El negocio se trasladó pronto desde Margareten a Hernals, donde amplió la producción en una casa de Kulmgasse 14. Antes de la Primera Guerra Mundial, la fábrica local ya se había convertido en un gran complejo industrial; hacia 1914 había alcanzado una dimensión considerable. Hernals pasó así a ser un centro duradero de producción de las famosas obleas y otros dulces. Manner es un ejemplo importante de la industria alimentaria que marcó la historia económica y laboral de los suburbios vieneses."
+        },
+        {
+          "id": "fact_005",
+          "title": "Los hermanos Schrammel y Alszauberbrunnen: la identidad musical de Hernals",
+          "text": "Hernals está estrechamente relacionado con Johann y Josef Schrammel, cuya música dio nombre al cuarteto vienés Schrammel y pasó a formar parte de la cultura popular de la ciudad. Su legado se recuerda, entre otros lugares, en la fuente Alszauberbrunnen de Elterleinplatz, cuyas figuras de bronce representan al cuarteto. La fuente se instaló en 1981. La tradición musical de Hernals se desarrolló en posadas suburbanas, tabernas de vino y locales de excursión vinculados a la antigua viticultura de la zona. Por eso, la fuente no es solo un monumento a dos músicos, sino también un recuerdo de la cultura social del antiguo suburbio."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schwarzenbergpark y Neuwaldegg: el primer jardín paisajístico de Austria",
+          "text": "Schwarzenbergpark, en Neuwaldegg, nació como parte de la extensa propiedad del mariscal de campo irlandés Franz Moritz von Lacy. Está considerado el primer jardín paisajístico de Austria. Más tarde pasó a manos de la familia Schwarzenberg y desde 1956 pertenece a la ciudad de Viena. Hoy el área recreativa abarca unas 80 hectáreas y enlaza directamente con el Bosque de Viena. Conserva sectores históricos, la avenida Schwarzenbergallee, estanques y la zona de Hameau, el antiguo Holländerdörfl, que llegó a tener 17 casas de madera. En el parque también se encuentra la tumba de Lacy. El lugar muestra cómo un paisaje aristocrático se convirtió en un espacio público de ocio."
+        },
+        {
+          "id": "fact_007",
+          "title": "Sport-Club-Platz en Dornbach: historia del fútbol desde 1904",
+          "text": "Sport-Club-Platz, en Dornbach, es uno de los campos de fútbol más antiguos de Europa que siguen en uso. El Wiener Sport-Club adquirió el terreno junto a Alszeile a la abadía de San Pedro; el primer partido se disputó el 16 de octubre de 1904 contra el F. K. Soproni y terminó con una victoria local por 7-3. El estadio cambió varias veces a lo largo de las décadas, pero durante mucho tiempo conservó la cercanía entre el público y el terreno de juego y el carácter de un campo tradicional de suburbio. Entre 2024 y 2026 fue objeto de una amplia reconstrucción: se renovaron las tribunas principal y del cementerio y se rehabilitó el resto del estadio. Sigue siendo parte importante de la identidad deportiva de Dornbach."
+        },
+        {
+          "id": "fact_008",
+          "title": "Jörgerbad: la primera piscina cubierta municipal de Viena",
+          "text": "Jörgerbad abrió en 1914 como la primera piscina cubierta construida por la ciudad de Viena. Surgió durante una rápida industrialización, cuando el crecimiento de la población y las malas condiciones higiénicas de los barrios obreros llevaron a ampliar los baños públicos. Originalmente se llamó Kaiser-Franz-Joseph-Bad y posteriormente fue ampliado y modernizado. Su interior conserva un ambiente histórico y elementos decorativos, entre ellos murales de Oskar Laske de 1949–1950. Jörgerbad es un ejemplo importante de la política social municipal y de las infraestructuras públicas de Viena a comienzos del siglo XX."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Elterleinplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kalvarienbergkirche : lieu de pèlerinage et témoin des transformations religieuses de Hernals",
+          "text": "L’église du Calvaire de Hernals est étroitement liée à l’histoire religieuse particulière de l’ancien faubourg. L’ancienne église Saint-Barthélemy est attestée en 1301 ; elle fut détruite lors du premier siège ottoman de Vienne en 1529, puis reconstruite. Au XVIe siècle, elle accueillit aussi des fidèles protestants venus de Vienne. Une procession de la cathédrale Saint-Étienne à Hernals eut lieu à partir de 1639. La première pierre du site du Calvaire fut posée en 1709 et la grande église achevée en 1769. Elle fut gravement endommagée lors d’un raid aérien le 22 mars 1945 ; les offices reprirent après la reconstruction à Pâques 1948."
+        },
+        {
+          "id": "fact_002",
+          "title": "Place Saint-Barthélemy : traces archéologiques du Hernals médiéval",
+          "text": "Les recherches archéologiques dans le centre historique de Hernals ont révélé des traces d’habitat, des fosses et caves de la fin du Moyen Âge, ainsi que des indices d’un incendie lié au premier siège ottoman de Vienne en 1529. Les fouilles de l’ancien cimetière près de la Kalvarienbergkirche, utilisé de la fin du Moyen Âge jusqu’en 1786, ont été particulièrement importantes. Lors du réaménagement de la place Saint-Barthélemy en 2009, des tombes ont été découvertes sous le revêtement ; les fouilles ultérieures ont mis au jour plus de 300 sépultures du début de l’époque moderne. Des fragments de vêtements et des objets funéraires éclairent les rites funéraires et la vie quotidienne de l’époque."
+        },
+        {
+          "id": "fact_003",
+          "title": "Cimetière de Hernals : dernière demeure de médecins célèbres et des frères Schrammel",
+          "text": "Le cimetière actuel de Hernals a ouvert le 1er novembre 1872 sur le versant en terrasses du Schafberg. Il fut aménagé selon les plans du maître d’œuvre municipal Johann Pflaum, établis entre 1870 et 1872. L’entrée présente un remarquable ensemble néogothique comprenant une chapelle, un bâtiment administratif et des arcades de caveaux familiaux. Le cimetière couvre plus de 16 hectares et compte environ 21 800 sépultures. Parmi les tombes d’honneur figurent celles des médecins Carl von Rokitansky, Franz Skoda et Theodor Escherich, des musiciens Johann et Josef Schrammel, ainsi que du footballeur et entraîneur Ernst Happel. Le site relie l’histoire médicale, musicale et sportive de Vienne."
+        },
+        {
+          "id": "fact_004",
+          "title": "Manner à Hernals : d’une petite production en 1890 à une marque emblématique de Vienne",
+          "text": "L’entreprise de confiserie Manner a commencé en 1890, lorsque Josef Manner I. lança sa propre fabrication de sucreries. L’entreprise quitta rapidement Margareten pour Hernals, où la production se développa dans une maison de la Kulmgasse 14. Avant la Première Guerre mondiale, le site était devenu un vaste complexe industriel ; vers 1914, il avait déjà pris une grande ampleur. Hernals devint ainsi un centre durable de fabrication des célèbres gaufrettes et d’autres confiseries. Manner illustre l’importance de l’industrie alimentaire dans l’histoire économique et ouvrière des faubourgs viennois."
+        },
+        {
+          "id": "fact_005",
+          "title": "Les frères Schrammel et l’Alszauberbrunnen : l’identité musicale de Hernals",
+          "text": "Hernals est étroitement associé à Johann et Josef Schrammel, dont la musique a donné son nom au quatuor viennois Schrammel et est devenue partie intégrante de la culture populaire de la ville. Leur héritage est notamment évoqué par l’Alszauberbrunnen, sur l’Elterleinplatz, dont les figures de bronze représentent le quatuor. La fontaine a été installée en 1981. La tradition musicale de Hernals s’est développée dans les auberges de faubourg, les tavernes à vin et les lieux d’excursion liés à l’ancienne viticulture locale. La fontaine rappelle donc non seulement deux musiciens, mais aussi la culture sociale de l’ancien faubourg."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schwarzenbergpark et Neuwaldegg : le premier jardin paysager d’Autriche",
+          "text": "Le Schwarzenbergpark, à Neuwaldegg, faisait partie du vaste domaine du maréchal irlandais Franz Moritz von Lacy. Il est considéré comme le premier jardin paysager d’Autriche. Il passa ensuite à la famille Schwarzenberg et appartient à la ville de Vienne depuis 1956. Aujourd’hui, cet espace de loisirs couvre environ 80 hectares et se prolonge directement dans le Wienerwald. Il conserve des parties historiques, la Schwarzenbergallee, des étangs et le Hameau, ancien Holländerdörfl qui comptait autrefois 17 maisons en bois. Le tombeau de Lacy se trouve également dans le parc. Le site montre comment un paysage aristocratique est devenu un espace public de loisirs."
+        },
+        {
+          "id": "fact_007",
+          "title": "Sport-Club-Platz à Dornbach : une histoire du football depuis 1904",
+          "text": "Le Sport-Club-Platz de Dornbach est l’un des plus anciens terrains de football d’Europe encore en activité. Le Wiener Sport-Club acquit le terrain près de l’Alszeile auprès de l’abbaye Saint-Pierre ; le premier match s’y déroula le 16 octobre 1904 contre le F. K. Soproni et se termina par une victoire locale 7 à 3. Le stade a été transformé à plusieurs reprises, mais a longtemps conservé la proximité entre le public et le terrain ainsi que le caractère d’un stade traditionnel de faubourg. De 2024 à 2026, il a fait l’objet d’une importante reconstruction : les tribunes principale et du cimetière ont été remplacées et le reste du stade rénové. Il demeure un élément important de l’identité sportive de Dornbach."
+        },
+        {
+          "id": "fact_008",
+          "title": "Jörgerbad : la première piscine couverte municipale de Vienne",
+          "text": "Le Jörgerbad a ouvert en 1914 comme première piscine couverte construite par la ville de Vienne. Il est né dans une période d’industrialisation rapide, lorsque la croissance démographique et les mauvaises conditions sanitaires des quartiers ouvriers ont conduit la ville à développer les bains publics. Il s’appelait à l’origine Kaiser-Franz-Joseph-Bad et a ensuite été agrandi et modernisé. Son intérieur conserve une atmosphère historique et des éléments décoratifs, notamment des peintures murales d’Oskar Laske datant de 1949–1950. Le Jörgerbad illustre la politique sociale municipale et les infrastructures publiques viennoises du début du XXe siècle."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Elterleinplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kalvarienbergkirche: luogo di pellegrinaggio e testimone dei cambiamenti religiosi di Hernals",
+          "text": "La Kalvarienbergkirche di Hernals è strettamente legata alla particolare storia religiosa dell’antico sobborgo. La vecchia chiesa di San Bartolomeo è documentata nel 1301; fu distrutta durante il primo assedio ottomano di Vienna del 1529 e successivamente ricostruita. Nel XVI secolo accolse anche fedeli protestanti provenienti da Vienna. Dal 1639 si svolgeva una processione dal Duomo di Santo Stefano a Hernals. La prima pietra del complesso del Calvario fu posata nel 1709 e la chiesa più grande fu completata nel 1769. Fu gravemente danneggiata da un attacco aereo il 22 marzo 1945; le funzioni ripresero dopo la ricostruzione a Pasqua del 1948."
+        },
+        {
+          "id": "fact_002",
+          "title": "Piazza San Bartolomeo: tracce archeologiche della Hernals medievale",
+          "text": "Le ricerche archeologiche nel centro storico di Hernals hanno portato alla luce tracce di insediamenti, fosse e cantine del tardo Medioevo e indizi di un incendio collegato al primo assedio ottomano di Vienna del 1529. Particolarmente importante è stato lo scavo dell’antico cimitero presso la Kalvarienbergkirche, utilizzato dal tardo Medioevo fino al 1786. Durante la riqualificazione di St.-Bartholomäus-Platz nel 2009 sono emerse tombe sotto la pavimentazione; gli scavi successivi hanno portato alla luce oltre 300 sepolture della prima età moderna. Frammenti di abiti e corredi funerari aiutano a comprendere le pratiche di sepoltura e la vita quotidiana dell’epoca."
+        },
+        {
+          "id": "fact_003",
+          "title": "Cimitero di Hernals: luogo di sepoltura di medici illustri e dei fratelli Schrammel",
+          "text": "L’attuale cimitero di Hernals fu inaugurato il 1º novembre 1872 sul pendio terrazzato dello Schafberg. Fu realizzato secondo i progetti del capomastro comunale Johann Pflaum, elaborati tra il 1870 e il 1872. L’ingresso presenta un notevole complesso neogotico con cappella, edificio amministrativo e arcate di tombe di famiglia. Il cimitero si estende per oltre 16 ettari e conta circa 21.800 sepolture. Tra le tombe d’onore figurano quelle dei medici Carl von Rokitansky, Franz Skoda e Theodor Escherich, dei musicisti Johann e Josef Schrammel e del calciatore e allenatore Ernst Happel. Il luogo collega la storia medica, musicale e sportiva di Vienna."
+        },
+        {
+          "id": "fact_004",
+          "title": "Manner a Hernals: da una piccola produzione nel 1890 a un marchio iconico viennese",
+          "text": "L’azienda dolciaria Manner nacque nel 1890, quando Josef Manner I. avviò una propria produzione di dolci. L’attività si trasferì presto da Margareten a Hernals, dove la produzione si sviluppò in una casa in Kulmgasse 14. Prima della Prima guerra mondiale, lo stabilimento locale era già diventato un grande complesso industriale; intorno al 1914 aveva raggiunto dimensioni considerevoli. Hernals divenne così un centro duraturo per la produzione delle famose cialde e di altri dolci. Manner è un esempio importante dell’industria alimentare che ha plasmato la storia economica e del lavoro dei sobborghi viennesi."
+        },
+        {
+          "id": "fact_005",
+          "title": "I fratelli Schrammel e l’Alszauberbrunnen: l’identità musicale di Hernals",
+          "text": "Hernals è strettamente legata a Johann e Josef Schrammel, la cui musica ha dato il nome al quartetto viennese Schrammel ed è entrata a far parte della cultura popolare della città. La loro eredità è ricordata, tra l’altro, dall’Alszauberbrunnen in Elterleinplatz, le cui figure in bronzo rappresentano il quartetto. La fontana fu realizzata nel 1981. La tradizione musicale di Hernals si sviluppò nelle osterie di periferia, nelle taverne del vino e nei locali di escursione legati alla precedente viticoltura della zona. La fontana ricorda quindi non solo due musicisti, ma anche la più ampia cultura sociale dell’antico sobborgo."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schwarzenbergpark e Neuwaldegg: il primo giardino paesaggistico d’Austria",
+          "text": "Lo Schwarzenbergpark a Neuwaldegg nacque come parte della vasta tenuta del feldmaresciallo irlandese Franz Moritz von Lacy. È considerato il primo giardino paesaggistico d’Austria. In seguito passò alla famiglia Schwarzenberg e dal 1956 appartiene alla città di Vienna. Oggi l’area ricreativa si estende per circa 80 ettari e si collega direttamente al Bosco Viennese. Conserva settori storici, la Schwarzenbergallee, stagni e la zona dell’Hameau, l’antico Holländerdörfl che un tempo comprendeva 17 casette di legno. Nel parco si trova anche la tomba di Lacy. Il luogo mostra come un paesaggio aristocratico sia diventato uno spazio pubblico per il tempo libero."
+        },
+        {
+          "id": "fact_007",
+          "title": "Sport-Club-Platz a Dornbach: storia del calcio dal 1904",
+          "text": "Lo Sport-Club-Platz di Dornbach è uno dei più antichi campi da calcio d’Europa ancora in uso. Il Wiener Sport-Club acquistò il terreno vicino all’Alszeile dall’abbazia di San Pietro; la prima partita si disputò il 16 ottobre 1904 contro l’F. K. Soproni e terminò con una vittoria dei padroni di casa per 7-3. Nel corso dei decenni lo stadio è stato più volte modificato, ma ha conservato a lungo la vicinanza tra pubblico e campo e il carattere di un tradizionale impianto di periferia. Tra il 2024 e il 2026 è stato sottoposto a una grande ricostruzione: le tribune principale e del cimitero sono state sostituite e il resto dello stadio rinnovato. Rimane una parte importante dell’identità sportiva di Dornbach."
+        },
+        {
+          "id": "fact_008",
+          "title": "Jörgerbad: la prima piscina coperta comunale di Vienna",
+          "text": "Il Jörgerbad fu inaugurato nel 1914 come prima piscina coperta costruita dalla città di Vienna. Nacque durante una rapida industrializzazione, quando la crescita della popolazione e le cattive condizioni igieniche dei quartieri operai spinsero la città a sviluppare i bagni pubblici. In origine si chiamava Kaiser-Franz-Joseph-Bad e in seguito fu ampliato e modernizzato. Gli interni conservano un’atmosfera storica e decorazioni, tra cui murali di Oskar Laske del 1949–1950. Il Jörgerbad è un importante esempio della politica sociale municipale e delle infrastrutture pubbliche viennesi all’inizio del XX secolo."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Elterleinplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kalvarienbergkirche: bedevaartsoord en getuige van de religieuze veranderingen in Hernals",
+          "text": "De Kalvarienbergkirche in Hernals is nauw verbonden met de bijzondere religieuze geschiedenis van de voormalige voorstad. De oude Sint-Bartholomeüskerk wordt al in 1301 vermeld; tijdens het eerste Ottomaanse beleg van Wenen in 1529 werd zij verwoest en later herbouwd. In de 16e eeuw kwamen hier ook protestantse gelovigen uit Wenen bijeen. Vanaf 1639 vond een processie plaats van de Stephansdom naar Hernals. De eerste steen van het Calvariecomplex werd in 1709 gelegd en de grotere kerk werd in 1769 voltooid. Op 22 maart 1945 raakte zij zwaar beschadigd door een luchtaanval; na de wederopbouw werden met Pasen 1948 de diensten hervat."
+        },
+        {
+          "id": "fact_002",
+          "title": "Sint-Bartholomeü plein: archeologische sporen van middeleeuws Hernals",
+          "text": "Archeologisch onderzoek in het historische centrum van Hernals bracht bewoningssporen, laatmiddeleeuwse kuilen en kelders en aanwijzingen voor een brand in verband met het eerste Ottomaanse beleg van Wenen in 1529 aan het licht. Bijzonder belangrijk was het onderzoek van de voormalige begraafplaats bij de Kalvarienbergkirche, die van de late middeleeuwen tot 1786 in gebruik was. Tijdens de herinrichting van het St.-Bartholomäus-Platz kwamen in 2009 graven onder het wegdek tevoorschijn; vervolgopgravingen legden meer dan 300 vroegmoderne graven bloot. Kledingresten en grafgiften geven inzicht in de toenmalige begrafenisrituelen en het dagelijks leven."
+        },
+        {
+          "id": "fact_003",
+          "title": "Begraafplaats Hernals: laatste rustplaats van vooraanstaande artsen en de gebroeders Schrammel",
+          "text": "De huidige begraafplaats Hernals werd op 1 november 1872 geopend op de terrasvormige helling van de Schafberg. Zij werd aangelegd volgens de plannen van gemeentelijk bouwmeester Johann Pflaum uit 1870–1872. Bij de ingang staat een opvallend neogotisch ensemble met kapel, administratiegebouw en arcaden met familiegrafkelders. De begraafplaats beslaat meer dan 16 hectare en telt ongeveer 21.800 graven. Onder de eregraven bevinden zich die van artsen Carl von Rokitansky, Franz Skoda en Theodor Escherich, musici Johann en Josef Schrammel en voetballer en trainer Ernst Happel. De plek verbindt de medische, muzikale en sportgeschiedenis van Wenen."
+        },
+        {
+          "id": "fact_004",
+          "title": "Manner in Hernals: van kleine productie in 1890 tot iconisch Weens merk",
+          "text": "De zoetwarenfabrikant Manner begon in 1890, toen Josef Manner I. voor zichzelf snoepgoed ging produceren. Het bedrijf verhuisde al snel van Margareten naar Hernals, waar de productie werd uitgebreid in een huis aan de Kulmgasse 14. Nog vóór de Eerste Wereldoorlog groeide de locatie uit tot een groot fabriekscomplex; rond 1914 had zij al een aanzienlijke industriële omvang. Hernals werd zo een langdurig centrum voor de productie van de bekende wafels en ander snoepgoed. Manner is een belangrijk voorbeeld van de voedingsmiddelenindustrie die de economische en arbeidersgeschiedenis van de Weense voorsteden vormde."
+        },
+        {
+          "id": "fact_005",
+          "title": "De gebroeders Schrammel en de Alszauberbrunnen: de muzikale identiteit van Hernals",
+          "text": "Hernals is nauw verbonden met Johann en Josef Schrammel, wier muziek de naam gaf aan het Weense Schrammelkwartet en deel werd van de populaire stadscultuur. Hun nalatenschap wordt onder meer herdacht bij de Alszauberbrunnen op het Elterleinplatz, waarvan de bronzen figuren het kwartet voorstellen. De fontein werd in 1981 geplaatst. De muzikale traditie van Hernals ontwikkelde zich in voorstedelijke herbergen, wijnlokalen en uitgaansgelegenheden die voortbouwden op de vroegere wijnbouw in het gebied. De fontein is daarom niet alleen een monument voor twee musici, maar ook een herinnering aan de bredere sociale cultuur van de voormalige voorstad."
+        },
+        {
+          "id": "fact_006",
+          "title": "Schwarzenbergpark en Neuwaldegg: de eerste landschapstuin van Oostenrijk",
+          "text": "Het Schwarzenbergpark in Neuwaldegg ontstond als onderdeel van het uitgestrekte landgoed van de Ierse veldmaarschalk Franz Moritz von Lacy. Het geldt als de eerste landschapstuin van Oostenrijk. Later kwam het in handen van de familie Schwarzenberg; sinds 1956 is het eigendom van de stad Wenen. Het huidige recreatiegebied is ongeveer 80 hectare groot en loopt direct over in het Wienerwald. Historische parkdelen, de Schwarzenbergallee, vijvers en het Hameau zijn bewaard gebleven; dit voormalige Holländerdörfl bestond ooit uit 17 houten huisjes. Ook het grafmonument van Lacy staat in het park. De plek laat zien hoe een adellijk landschap veranderde in een openbare recreatieruimte."
+        },
+        {
+          "id": "fact_007",
+          "title": "Sport-Club-Platz in Dornbach: voetbalgeschiedenis sinds 1904",
+          "text": "Sport-Club-Platz in Dornbach is een van de oudste nog gebruikte voetbalterreinen van Europa. Wiener Sport-Club kocht het terrein aan de Alszeile van de abdij van Sint-Pieter; de eerste wedstrijd werd er op 16 oktober 1904 gespeeld tegen F. K. Soproni en eindigde in 7–3 voor de thuisploeg. Het stadion werd in de loop der decennia herhaaldelijk aangepast, maar behield lange tijd de korte afstand tussen publiek en veld en het karakter van een traditioneel voorstedelijk voetbalterrein. Van 2024 tot 2026 onderging het een grondige verbouwing: de hoofdtribune en de begraafplaatstribune werden vervangen en de rest van het stadion gerenoveerd. Het blijft een belangrijk onderdeel van de sportidentiteit van Dornbach."
+        },
+        {
+          "id": "fact_008",
+          "title": "Jörgerbad: het eerste gemeentelijke overdekte zwembad van Wenen",
+          "text": "Het Jörgerbad opende in 1914 als het eerste overdekte zwembad dat door de stad Wenen werd gebouwd. Het ontstond tijdens een snelle industrialisatie, toen bevolkingsgroei en slechte hygiënische omstandigheden in arbeiderswijken de stad ertoe brachten openbare baden uit te breiden. Oorspronkelijk heette het Kaiser-Franz-Joseph-Bad; later werd het vergroot en gemoderniseerd. Het interieur heeft een historische sfeer en decoratie behouden, waaronder muurschilderingen van Oskar Laske uit 1949–1950. Het Jörgerbad is een belangrijk voorbeeld van het Weense gemeentelijke sociale beleid en de openbare infrastructuur aan het begin van de 20e eeuw."
+        }
+      ]
+    }
+  }
 }
