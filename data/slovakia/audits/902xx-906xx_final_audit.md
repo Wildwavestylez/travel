@@ -67,7 +67,7 @@ Původních 27 JSON záznamů mělo při zahájení `status=validated`. V rámci
 
 ### Další významné osobnosti a události
 - Samuel Jurkovič, Ján Repta, M. R. Štefánik, J. M. Hurban a události roku 1848 byly zkontrolovány napříč dotčenými PSČ. Opakování jména nebo historického období odpovídá odlišným místním příběhům (např. rodiště, památník, konkrétní místní událost), nikoli zjevné duplicitě téhož faktu.
-- Nebyla nalezena další jasná zásadní památka, událost nebo osobnost, která by vyžadovala nový fakt. Plavecký hrad zůstává pouze v 90636.
+- Při následné hlubší kontrole Senice byla zjištěna další zásadní mezera: popravy čtyř účastníků slovenského povstání v říjnu 1848 a související památníky. Nový `fact_010` byl doplněn do 90501 a zarovnán do všech sedmi jazyků. Plavecký hrad zůstává pouze v 90636.
 
 ## Provedené opravy
 
@@ -181,3 +181,16 @@ Nezměněné záznamy: 90301, 90603, 90604, 90634, 90635 a 90645.
 3. Poté zopakovat závěrečný inventář a cross-postcode kontrolu.
 4. Zachovat `validated` až do samostatného výslovného pokynu V5 + published.
 5. Neon synchronizaci a Dropbox backup provést pouze po odpovídající autorizaci.
+
+## Dodatečná obsahová kontrola — 30. 11. 2026
+
+Při nezávislé následné rešerši oficiálních materiálů města Senica byl potvrzen zásadní opomenutý příběh: popravy Martina Bartoňa, Vojtecha Bemerta, Pavla Svatíka a Františka Kapitána během slovenského povstání v říjnu 1848. Město eviduje dvě pamětní místa — památník na místě popravy v Horných Surovinách a společný hrob na senickém hřbitově. Téma je významné pro regionální dějiny povstání a propojuje Senici s působením Jozefa Miloslava Hurbana v Hlbokém.
+
+- Doplněn `90501/fact_010` v českém masteru a všech sedmi jazycích.
+- Nový fakt má čtyři zdrojové odkazy v registru a samostatnou mapovou polohu památníku v Horných Surovinách (48.6585092, 17.3752052).
+- GitHub commit: `0a788c8cb11b44f40fac34e4a216b1e18c573aff`.
+- Read-back blob SHA: `ed6028d7ee478e4625341cd215c0be1c4d16fda2`.
+- Read-back ověřil 10 faktů v masteru a po 10 ve všech jazycích, shodné ID/pořadí, český překlad přesně odpovídající masteru, zdrojový registr, povolené enum hodnoty a zachovaný `status=validated`; `data_version` zůstává nepřítomné.
+- Celkový počet faktů v rozsahu se zvyšuje z 208 na 209. Nový fakt je jediná změna obsahu v této dodatečné kontrole.
+
+Zdroje: https://senica.sk/www/clanok/pomnik-popravenych-1848-na-h-surovinach-uz-opraveny ; https://senica.sk/data/component_file/100/4620/f1064.pdf ; https://senica.sk/www/data/module/journal/f85-1.pdf ; https://www.phpmyadmin.pam.epocha.sk/pamatniky-zahorie/okres-senica/hrob-martyrov-slovenskeho-povstania-senica .
