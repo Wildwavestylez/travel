@@ -253,3 +253,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Bez nutnosti opravy.** Všech 48 překladů zachovává podstatné informace, letopočty, počty, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 340** (1 292 + 48). Kumulativní počet cíleně opravených překladových textů zůstává **191**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68738 (Nedakonice)
+
+- **68738:** porovnáno všech 54 cizojazyčných položek (9 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány husitský Nový Tábor, klášterní mlýny, kostel sv. Floriána, archeologické dějiny od neolitu, přírodní rezervace Kolébky a evropsky významná lokalita Nedakonický les, zdymadlo Baťova kanálu, osvobození Nedakonic, železnice a elektrifikace a památky ve veřejném prostoru.
+- **fact_002:** ve všech šesti jazycích doplněno, že podle historického soupisu šlo o největší mlýny na Moravě; zachovány počty mlecích stolic (6 a 5), další provozy (krupárna, výroba kaše, olejna a pila) i konec provozu roku 1872.
+- **fact_009:** ve všech šesti jazycích doplněny materiál podstavce sochy sv. Jana Nepomuckého (pískovec) a oděv světce (kanovnické roucho); zachováno datování sochy do roku 1740.
+- Ostatní kontrolované překlady zachovávají důležité údaje včetně nejisté přesné polohy Nového Tábora, počtu a velikosti mlýnských provozů, data vysvěcení kostela sv. Floriána (21. října 1934), rozloh chráněných území (95,86 ha a přibližně 1 525 ha), rozměrů plavební komory (67,8 × 5,3 m), osvobození 28. dubna 1945, počtů obětí a data odhalení památníku 5. května 1946.
+- Cíleně opraveno **12 překladových textů** (fact_002 a fact_009, vždy šest jazyků). **Read-back PASS:** všech 12 položek načteno zpět; nejkratší má 407 znaků, nejdelší 619 znaků. Český master i české překladové pole zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 394** (1 340 + 54). Kumulativní počet cíleně opravených překladových textů nyní činí **203** (191 + 12).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
