@@ -96,3 +96,11 @@ Hlavní regionální pilíře jsou v datech zastoupeny: Velká Morava (Staré M�
 ## Checkpoint
 
 Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny top-level city u 68601, 68704, 68706 a 68774 podle oficiálních sídel pošt a content.district u 68732 na null. Všechny změny mají read-back. U 68755 ručně zkontrolováno 36/36 cizojazyčných překladů a opraveno 9 významových/terminologických polí (4 texty fact_003 v EN/ES/IT/NL, 5 titulků fact_005 v DE/EN/ES/FR/IT); další oprava NL Sint-Annakapel read-back potvrzena. U 68724/fact_001–003 a fact_006, fact_007, fact_009 bylo navíc zkontrolováno 36 překladů bez další opravy; spolu s 68755 a vzorkem 68724/fact_005, 68737/fact_011 a 68601/fact_011 je ručně prověřeno 90 cizojazyčných položek. Přesná kontrola českých titulků i úplných textů napříč 388 fakty našla 0 duplicit. Lifecycle 68755 zůstává REVIEW REQUIRED: obsah je kompletní na úrovni 6 faktů a sedmi jazyků, ale status je placeholder a nebyl automaticky změněn. Další krok: pokračovat systematickou sémantickou kontrolou ostatních překladů, ověřením zbývajících pošt a širší kontrolou geografického přiřazení/duplicit.
+
+
+## Pokračování sémantické revize — 68763
+
+- U 68763/fact_004 byla zjištěna významová chyba ve čtyřech cizojazyčných verzích: česká „boží muka“ byla přeložena jako kamenný kříž. Opraveny title i texty v ES (pequeño santuario de piedra), FR (oratoire en pierre), IT (edicola votiva in pietra) a NL (stenen wegkapelletje). DE (Bildstöckl) a EN (wayside shrine) byly správné.
+- Všech 8 změněných polí (4 titulky + 4 texty) bylo po zápisu ověřeno read-backem; český master ani ostatní jazyky nebyly měněny.
+- U 68763/fact_008 a fact_009 bylo ručně porovnáno všech 14 cizojazyčných položek (2 fakta × 7 jazyků) s českým masterem; nebyla nalezena další významová chyba vyžadující opravu.
+- Tento běh tedy přidal 22 ručně prověřených jazykových položek v 68763 (8 opravených + 14 bez nutnosti opravy). Dosavadní kumulativní součet ručně kontrolovaných nebo nově přeložených cizojazyčných položek se zvyšuje z 478 na **500**. Délkový screening nadále nepovažovat za náhradu plné sémantické kontroly.
