@@ -396,3 +396,14 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraven **1 překladový text** (ES/fact_005). **Read-back PASS:** text načten zpět; ověřeno „campanario de madera“ a nepřítomnost chybného „campana de madera“. Český master i ostatní překlady zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 862** (1 802 + 60). Kumulativní počet cíleně opravených překladových textů nyní činí **238** (237 + 1).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68603 (Staré Město)
+
+- **68603:** porovnáno všech 48 cizojazyčných položek (8 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány velkomoravské sídliště a Veligrad, Památník Velké Moravy a Cyrilometodějské centrum, lokalita Na Špitálkách, kostel sv. Michaela a hřbitovní kaple sv. Jana Křtitele, současný kostel sv. Ducha, KOVOZOO, přístaviště na Baťově kanálu a michalské hody Dolňácka.
+- **fact_006 (KOVOZOO):** ve španělštině, francouzštině, italštině a nizozemštině doplněno, že součástí areálu je také muzeum veteránů / historických vozidel a kovářská expozice. Původní překlady tyto dvě samostatné součásti areálu zobecňovaly nebo vynechávaly. Německá a anglická verze již obsahovaly Oldtimermuseum / vintage vehicle museum a Schmiedeausstellung / blacksmithing exhibition.
+- Ostatní překlady zachovávají nejistotu přesného ztotožnění Veligradu s dnešním sídlem, téměř 200 hrobů v nekropoli Na Valách, 158 hrobů na Špitálkách (56 v předsíni a okolí), chronologii kostela sv. Michaela, symboliku kostela sv. Ducha a věž 42 m, založení cukrovaru Mayů 1867, konec výroby 1998, otevření KOVOZOO 21. dubna 2012 a více než 500 kovových skulptur, technické parametry přístaviště i termín michalských hodů.
+- Cíleně opraveny **4 překladové texty** (ES/FR/IT/NL, fact_006). Zápis do jediného řádku 68603 a následné načtení zpět potvrdily všechny čtyři aktualizované texty; český master ani ostatní jazyky nebyly změněny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 910** (1 862 + 48). Kumulativní počet cíleně opravených překladových textů nyní činí **242** (238 + 4).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
