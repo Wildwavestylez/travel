@@ -1,4 +1,505 @@
 {
   "postcode": "91961",
-  "status": "placeholder"
+  "city": "Ružindol",
+  "district": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "representative_place": "Kostel sv. Bartoloměje v Ružindole",
+  "representative_point": {
+    "lat": 48.369686,
+    "lon": 17.492926
+  },
+  "access_point": {
+    "lat": 48.369686,
+    "lon": 17.492926
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Ružindol – středověké sídlo s několika historickými jmény",
+      "text": "Ružindol se v historických listinách objevuje pod podobami Razna, Vallis Rosarum, Rosenthal, Rossindol či Rošindol. Obecní web klade první zmínku do roku 1215, zatímco státní portál UPVS uvádí rok 1352; bezpečné je proto chápat rok 1215 jako místní tradici, nikoli bezvýhradně potvrzené datum. Na konci 14. století daroval král Zikmund obec Trnavě a v 16. století se zde usadili chorvatští osadníci. V 19. století měli obec v pronájmu Brunswickové z Dolní Krupej. Úrodná půda a poloha na cestě mezi Trnavou a Bratislavou podporovaly zemědělství a obchod.",
+      "category": "history",
+      "priority": "B",
+      "map_category": "historic_city",
+      "sources": [
+        "https://www.ruzindol.sk/obec-1/historia-2/",
+        "https://www.ruzindol.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-5-38-sk_9.pdf&original=FINAL+-+PRO+Ru%C5%BEindol+2023+-+2028.pdf",
+        "https://www.regiontrnava.sk/produkt/obec-ruzindol",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2335fb72-2a0d-4847-9585-0c48b3e86c06"
+      ],
+      "location": {
+        "name": "Obecní úřad Ružindol – orientační bod historického sídla",
+        "lat": 48.3728433427,
+        "lon": 17.4909258219,
+        "type": "historic_settlement",
+        "accuracy": "historical_approximate",
+        "source": "https://poi.oma.sk/w59011639"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Ružindolské čarodějnické procesy roku 1744",
+      "text": "Ružindol je v regionální paměti spojen s čarodějnickými procesy v Trnavě. Dne 28. února 1744 byly v Trnavě popraveny Anna Chlebová a Magdaléna Gőrőgová, obě pocházející z Ružindola. Historické prameny a výzkum etnoložky Kataríny Nádaské ukazují, že obvinění souvisela s představami o škodlivém čarování, zejména s údajnou újmou na dobytku a úrodě. Ženy byly nejprve sťaty a jejich těla poté spálena. Místní tradice a dnešní kulturní připomínka „Ružindolská bosorka“ proto vycházejí ze skutečných soudních případů, nikoli pouze z pozdější pověsti.",
+      "category": "local_story",
+      "priority": "A",
+      "map_category": "local_culture",
+      "sources": [
+        "https://www.regiontrnava.sk/produkt/obec-ruzindol",
+        "https://trnavske.radio/2024/10/26/etnologicka-nadaska-nam-priblizila-dejiny-carodejnictva-v-kraji/",
+        "https://www.minv.sk/swift_data/source/verejna_sprava/saba_psa/publikacie/Archivum_Sala_2_SK.pdf",
+        "https://www.ruzindol.sk/obec-1/historia-2/"
+      ],
+      "location": {
+        "name": "Ružindol – centrum obce, orientační bod původu obviněných žen",
+        "lat": 48.3728433427,
+        "lon": 17.4909258219,
+        "type": "historic_settlement",
+        "accuracy": "historical_approximate",
+        "source": "https://poi.oma.sk/w59011639"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Kostel sv. Bartoloměje – gotické jádro přestavěné v 19. století",
+      "text": "Kostel sv. Bartoloměje patří k nejstarším památkám Ružindola. Místní tradice spojuje jeho vznik s rokem 1215 a uherským králem Ondřejem II., odborný architektonický výzkum z roku 2014 však toto datování nepotvrdil: původní tehlové jednolodí s věží vzniklo pravděpodobně až mezi počátkem a druhou třetinou 14. století. Původní patrocinium bylo sv. Kateřině; vizitace z roku 1634 už uvádí sv. Bartoloměje. Před rokem 1621 byl kostel zničen, později obnoven a v roce 1890 zásadně přestavěn: stará loď se změnila v presbytář a nová loď obrátila orientaci stavby. Kostel je národní kulturní památkou od roku 1963.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "religious_site",
+      "sources": [
+        "https://www.ruzindol.sk/obcan/farnost/",
+        "https://www.pamiatkynaslovensku.sk/ruzindol-kostol-sv-bartolomeja-apostola",
+        "https://vvvw.apsida.sk/c/13395/ruzindol",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2335fb72-2a0d-4847-9585-0c48b3e86c06"
+      ],
+      "location": {
+        "name": "Kostel sv. Bartoloměje v Ružindole",
+        "lat": 48.369686,
+        "lon": 17.492926,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/ruzindol-kostol-sv-bartolomeja-apostola"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Rošindolské víno – někdejší základ místní prosperity",
+      "text": "Vinohradnictví patřilo po staletí k hlavním zdrojům obživy Ružindola. V 17. století zabíraly vinice podle regionálního přehledu téměř třetinu katastru a obchod s vínem významně přispíval do obecní pokladny. Víno se prodávalo v Trnavě i širším okolí a obec se stala jednou z důležitých poddanských obcí zásobujících město. Na konci 19. století zasáhly vinice choroby révy, které obnovu vinohradů výrazně zpomalily. Tradice přesto nezanikla: současné místní vinařství navazuje na dlouhou historii pěstování hroznů a obec leží na trase Malokarpatské vinné cesty.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "map_category": "local_culture",
+      "sources": [
+        "https://www.regiontrnava.sk/produkt/obec-ruzindol",
+        "https://www.ruzindol.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-5-38-sk_9.pdf&original=FINAL+-+PRO+Ru%C5%BEindol+2023+-+2028.pdf",
+        "https://www.ruzindol.sk/obec-1/historia-2/"
+      ],
+      "location": null
+    },
+    {
+      "id": "fact_005",
+      "title": "Borová – od pravěkých nálezů k osadě Joachimsthall",
+      "text": "Katastr Borové uchovává doklady osídlení od paleolitu. V poloze Horné pažitie byly nalezeny kamenné nástroje z křemene, radiolaritu a rohovce; keramika z lužické kultury pochází ze svahu u kaple sv. Urbana a na okraji obce bylo zjištěno sídliště lengyelské kultury ze 4. tisíciletí př. n. l. Přímé doklady osídlení pak na dlouhou dobu mizí. Novodobá obec vznikla roku 1589, kdy ji Mikuláš Pálffy založil na dosud neosídlené půdě severně od Budmeríc jako Joachimsthall. Patřila k panství Červený Kameň; od roku 1770 se prosazuje název Borová. V roce 1828 zde stálo 47 domů a žilo 338 obyvatel, převážně zemědělců a vinařů.",
+      "category": "history",
+      "priority": "B",
+      "map_category": "archaeological_site",
+      "sources": [
+        "https://borova.sk/obec/historia-obce/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2335fb72-2a0d-4847-9585-0c48b3e86c06",
+        "https://borova.sk/kontakt/"
+      ],
+      "location": {
+        "name": "Centrum obce Borová – orientační bod historického sídla",
+        "lat": 48.3874652324,
+        "lon": 17.4355814811,
+        "type": "historic_settlement",
+        "accuracy": "historical_approximate",
+        "source": "https://borova.oma.sk/"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Kostel sv. Štefana v Borové – raně barokní stavba s dramatickou minulostí",
+      "text": "Kostel sv. Štefana v Borové byl postaven kolem roku 1670 až 1675 na mírně vyvýšeném místě. Stavbu vedl italský mistr Giovanni Battista Rava a tesařské práce trnavský mistr Štefan Schlemer; výstavbu podporoval čanádský biskup Ferdinand Pálffy. Předcházela mu starší sakrální stavba zasvěcená sv. Joachimovi, dokončovaná na počátku 17. století. Během povstání Gabriela Bethlena ji vypálily turecké oddíly jeho vojska a zničily také školu. Nový kostel nebyl ještě roku 1694 plně vybaven; mezi cenné dochované prvky patří zvon z roku 1687 od bratislavského zvonaře G. Wolfa. Kostel má jednolodní půdorys, polygonální závěr a věž v ose průčelí.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "map_category": "religious_site",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/borova-kostol-sv-stefana-krala",
+        "https://borova.sk/obec/historia-obce/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2335fb72-2a0d-4847-9585-0c48b3e86c06"
+      ],
+      "location": {
+        "name": "Kostel sv. Štefana kráľa v Borovej",
+        "lat": 48.388337,
+        "lon": 17.441803,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/borova-kostol-sv-stefana-krala"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Obec Ružindol – História",
+      "url": "https://www.ruzindol.sk/obec-1/historia-2/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Ružindol – Farnosť",
+      "url": "https://www.ruzindol.sk/obcan/farnost/",
+      "type": "official"
+    },
+    {
+      "title": "Program rozvoja obce Ružindol 2023–2028",
+      "url": "https://www.ruzindol.sk/e_download.php?file=data%2Fmultipage%2Feditor%2Feditor-5-38-sk_9.pdf&original=FINAL+-+PRO+Ru%C5%BEindol+2023+-+2028.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Región Trnava – Ružindol",
+      "url": "https://www.regiontrnava.sk/produkt/obec-ruzindol",
+      "type": "regional"
+    },
+    {
+      "title": "Trnavské rádio – Dejiny čarodejníctva v kraji",
+      "url": "https://trnavske.radio/2024/10/26/etnologicka-nadaska-nam-priblizila-dejiny-carodejnictva-v-kraji/",
+      "type": "news"
+    },
+    {
+      "title": "Archívum Šala – Čarodejnícke a bosorácke procesy",
+      "url": "https://www.minv.sk/swift_data/source/verejna_sprava/saba_psa/publikacie/Archivum_Sala_2_SK.pdf",
+      "type": "archive"
+    },
+    {
+      "title": "Kostol sv. Bartolomeja – Pamiatky na Slovensku",
+      "url": "https://www.pamiatkynaslovensku.sk/ruzindol-kostol-sv-bartolomeja-apostola",
+      "type": "specialist"
+    },
+    {
+      "title": "Ružindol – Apsida, architektonický výskum kostola",
+      "url": "https://vvvw.apsida.sk/c/13395/ruzindol",
+      "type": "specialist"
+    },
+    {
+      "title": "Obecný úrad Ružindol – OMA / OpenStreetMap",
+      "url": "https://poi.oma.sk/w59011639",
+      "type": "other"
+    },
+    {
+      "title": "Borová – História obce",
+      "url": "https://borova.sk/obec/historia-obce/",
+      "type": "official"
+    },
+    {
+      "title": "Borová – Kontakt",
+      "url": "https://borova.sk/kontakt/",
+      "type": "official"
+    },
+    {
+      "title": "Borová – Kostol sv. Štefana kráľa – Pamiatky na Slovensku",
+      "url": "https://www.pamiatkynaslovensku.sk/borova-kostol-sv-stefana-krala",
+      "type": "specialist"
+    },
+    {
+      "title": "UPVS – Informácie o obci Borová",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2335fb72-2a0d-4847-9585-0c48b3e86c06",
+      "type": "official"
+    },
+    {
+      "title": "Borová – OMA / OpenStreetMap",
+      "url": "https://borova.oma.sk/",
+      "type": "other"
+    },
+    {
+      "title": "Kostol sv. Štefana kráľa, Borová – Moja farnosť",
+      "url": "https://mojafarnost.sk/kostoly/kostol-borova-sv-stefana-krala",
+      "type": "other"
+    },
+    {
+      "title": "Slovenská pošta – zoznam vybraných pôšt k 15. 4. 2023",
+      "url": "https://www.posta.sk/subory/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Slovenská pošta – vyhľadávanie PSČ",
+      "url": "https://www.posta.sk/psc",
+      "type": "official"
+    },
+    {
+      "title": "PSČ 91961 – SITA",
+      "url": "https://sita.sk/hladat-psc-postove-smerove-cislo/91961",
+      "type": "news"
+    },
+    {
+      "title": "PSČ 91961 – AllSlovakia",
+      "url": "https://allslovakia.info/psc/91961",
+      "type": "other"
+    },
+    {
+      "title": "Mesto Trnava – Územný plán zóny Medziháj",
+      "url": "https://www.trnava.sk/content/files/Strategickedokumenty/ourak_UPN-Medzihaj_2026_Text.pdf",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "centrum obce Ružindol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ružindol – středověké sídlo s několika historickými jmény",
+          "text": "Ružindol se v historických listinách objevuje pod podobami Razna, Vallis Rosarum, Rosenthal, Rossindol či Rošindol. Obecní web klade první zmínku do roku 1215, zatímco státní portál UPVS uvádí rok 1352; bezpečné je proto chápat rok 1215 jako místní tradici, nikoli bezvýhradně potvrzené datum. Na konci 14. století daroval král Zikmund obec Trnavě a v 16. století se zde usadili chorvatští osadníci. V 19. století měli obec v pronájmu Brunswickové z Dolní Krupej. Úrodná půda a poloha na cestě mezi Trnavou a Bratislavou podporovaly zemědělství a obchod."
+        },
+        {
+          "id": "fact_002",
+          "title": "Ružindolské čarodějnické procesy roku 1744",
+          "text": "Ružindol je v regionální paměti spojen s čarodějnickými procesy v Trnavě. Dne 28. února 1744 byly v Trnavě popraveny Anna Chlebová a Magdaléna Gőrőgová, obě pocházející z Ružindola. Historické prameny a výzkum etnoložky Kataríny Nádaské ukazují, že obvinění souvisela s představami o škodlivém čarování, zejména s údajnou újmou na dobytku a úrodě. Ženy byly nejprve sťaty a jejich těla poté spálena. Místní tradice a dnešní kulturní připomínka „Ružindolská bosorka“ proto vycházejí ze skutečných soudních případů, nikoli pouze z pozdější pověsti."
+        },
+        {
+          "id": "fact_003",
+          "title": "Kostel sv. Bartoloměje – gotické jádro přestavěné v 19. století",
+          "text": "Kostel sv. Bartoloměje patří k nejstarším památkám Ružindola. Místní tradice spojuje jeho vznik s rokem 1215 a uherským králem Ondřejem II., odborný architektonický výzkum z roku 2014 však toto datování nepotvrdil: původní tehlové jednolodí s věží vzniklo pravděpodobně až mezi počátkem a druhou třetinou 14. století. Původní patrocinium bylo sv. Kateřině; vizitace z roku 1634 už uvádí sv. Bartoloměje. Před rokem 1621 byl kostel zničen, později obnoven a v roce 1890 zásadně přestavěn: stará loď se změnila v presbytář a nová loď obrátila orientaci stavby. Kostel je národní kulturní památkou od roku 1963."
+        },
+        {
+          "id": "fact_004",
+          "title": "Rošindolské víno – někdejší základ místní prosperity",
+          "text": "Vinohradnictví patřilo po staletí k hlavním zdrojům obživy Ružindola. V 17. století zabíraly vinice podle regionálního přehledu téměř třetinu katastru a obchod s vínem významně přispíval do obecní pokladny. Víno se prodávalo v Trnavě i širším okolí a obec se stala jednou z důležitých poddanských obcí zásobujících město. Na konci 19. století zasáhly vinice choroby révy, které obnovu vinohradů výrazně zpomalily. Tradice přesto nezanikla: současné místní vinařství navazuje na dlouhou historii pěstování hroznů a obec leží na trase Malokarpatské vinné cesty."
+        },
+        {
+          "id": "fact_005",
+          "title": "Borová – od pravěkých nálezů k osadě Joachimsthall",
+          "text": "Katastr Borové uchovává doklady osídlení od paleolitu. V poloze Horné pažitie byly nalezeny kamenné nástroje z křemene, radiolaritu a rohovce; keramika z lužické kultury pochází ze svahu u kaple sv. Urbana a na okraji obce bylo zjištěno sídliště lengyelské kultury ze 4. tisíciletí př. n. l. Přímé doklady osídlení pak na dlouhou dobu mizí. Novodobá obec vznikla roku 1589, kdy ji Mikuláš Pálffy založil na dosud neosídlené půdě severně od Budmeríc jako Joachimsthall. Patřila k panství Červený Kameň; od roku 1770 se prosazuje název Borová. V roce 1828 zde stálo 47 domů a žilo 338 obyvatel, převážně zemědělců a vinařů."
+        },
+        {
+          "id": "fact_006",
+          "title": "Kostel sv. Štefana v Borové – raně barokní stavba s dramatickou minulostí",
+          "text": "Kostel sv. Štefana v Borové byl postaven kolem roku 1670 až 1675 na mírně vyvýšeném místě. Stavbu vedl italský mistr Giovanni Battista Rava a tesařské práce trnavský mistr Štefan Schlemer; výstavbu podporoval čanádský biskup Ferdinand Pálffy. Předcházela mu starší sakrální stavba zasvěcená sv. Joachimovi, dokončovaná na počátku 17. století. Během povstání Gabriela Bethlena ji vypálily turecké oddíly jeho vojska a zničily také školu. Nový kostel nebyl ještě roku 1694 plně vybaven; mezi cenné dochované prvky patří zvon z roku 1687 od bratislavského zvonaře G. Wolfa. Kostel má jednolodní půdorys, polygonální závěr a věž v ose průčelí."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Ortszentrum von Ružindol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ružindol – ein mittelalterlicher Ort mit mehreren historischen Namen",
+          "text": "Ružindol erscheint in historischen Urkunden unter Namen wie Razna, Vallis Rosarum, Rosenthal, Rossindol und Rošindol. Die Gemeindeseite nennt 1215 als erste Erwähnung, während das staatliche Portal UPVS 1352 angibt; 1215 sollte daher als örtliche Überlieferung und nicht als zweifelsfrei bestätigtes Datum verstanden werden. Ende des 14. Jahrhunderts schenkte König Sigismund den Ort der Stadt Trnava, im 16. Jahrhundert siedelten sich kroatische Familien an. Im 19. Jahrhundert pachteten die Brunswick aus Dolná Krupá das Dorf. Fruchtbarer Boden und die Lage an der Straße zwischen Trnava und Bratislava begünstigten Landwirtschaft und Handel."
+        },
+        {
+          "id": "fact_002",
+          "title": "Die Hexenprozesse von Ružindol im Jahr 1744",
+          "text": "Ružindol ist in der regionalen Erinnerung mit den Hexenprozessen in Trnava verbunden. Am 28. Februar 1744 wurden in Trnava Anna Chlebová und Magdaléna Gőrőgová hingerichtet; beide stammten aus Ružindol. Historische Quellen und die Forschung der Ethnologin Katarína Nádaská zeigen, dass sich die Anschuldigungen auf Vorstellungen schädlicher Zauberei bezogen, besonders auf angebliche Schäden an Vieh und Ernte. Die Frauen wurden zunächst enthauptet und ihre Körper anschließend verbrannt. Die örtliche Tradition und die heutige Kulturveranstaltung „Ružindolská bosorka“ beruhen somit auf tatsächlichen Gerichtsverfahren und nicht nur auf späteren Legenden."
+        },
+        {
+          "id": "fact_003",
+          "title": "Die Kirche des heiligen Bartholomäus – gotischer Kern, Umbau im 19. Jahrhundert",
+          "text": "Die Kirche des heiligen Bartholomäus gehört zu den ältesten Denkmälern von Ružindol. Die örtliche Überlieferung verbindet ihre Entstehung mit 1215 und König Andreas II.; eine architekturhistorische Untersuchung von 2014 bestätigte diese Datierung jedoch nicht. Das ursprüngliche Backsteineinschiff mit Turm entstand wahrscheinlich erst zwischen dem frühen und dem zweiten Drittel des 14. Jahrhunderts. Ursprünglich war die Kirche der heiligen Katharina geweiht; 1634 wird bereits der heilige Bartholomäus genannt. Vor 1621 wurde das Gotteshaus zerstört, später wiederhergestellt und 1890 grundlegend umgebaut: Das alte Schiff wurde zum Chor, das neue Schiff kehrte die Ausrichtung um. Seit 1963 ist die Kirche ein nationales Kulturdenkmal."
+        },
+        {
+          "id": "fact_004",
+          "title": "Rošindoler Wein – einst Grundlage des örtlichen Wohlstands",
+          "text": "Weinbau gehörte jahrhundertelang zu den wichtigsten Lebensgrundlagen von Ružindol. Im 17. Jahrhundert bedeckten die Weinberge laut regionaler Darstellung fast ein Drittel des Gemeindegebiets, und der Weinhandel trug wesentlich zur Gemeindekasse bei. Wein wurde in Trnava und der weiteren Umgebung verkauft; der Ort gehörte zu den bedeutenden untertänigen Dörfern, die die Stadt versorgten. Gegen Ende des 19. Jahrhunderts schädigten bis dahin unbekannte Rebenkrankheiten die Weinberge und erschwerten ihre Wiederherstellung. Die Tradition verschwand dennoch nicht: Der heutige Weinbau knüpft an die lange Geschichte des Weinbaus an, und Ružindol liegt an der Kleinkarpatischen Weinstraße."
+        },
+        {
+          "id": "fact_005",
+          "title": "Borová – von prähistorischen Funden zur Siedlung Joachimsthall",
+          "text": "Im Gemeindegebiet von Borová gibt es Siedlungsspuren seit dem Paläolithikum. Bei Horné pažitie wurden Werkzeuge aus Feuerstein, Radiolarit und Hornstein gefunden; Keramik der Lausitzer Kultur stammt vom Hang bei der Kapelle des heiligen Urban, und am Ortsrand wurde eine Siedlung der Lengyel-Kultur aus dem 4. Jahrtausend v. Chr. festgestellt. Danach fehlen lange Zeit direkte Siedlungsnachweise. Das heutige Dorf entstand 1589, als Mikuláš Pálffy auf zuvor unbesiedeltem Land nördlich von Budmerice Joachimsthall gründete. Es gehörte zur Herrschaft Červený Kameň; ab 1770 setzte sich der Name Borová durch. 1828 zählte der Ort 47 Häuser und 338 Einwohner, vor allem Bauern und Winzer."
+        },
+        {
+          "id": "fact_006",
+          "title": "Die Stephanskirche in Borová – ein frühbarocker Bau mit bewegter Geschichte",
+          "text": "Die Stephanskirche in Borová wurde um 1670 bis 1675 auf einer leichten Anhöhe errichtet. Die Bauarbeiten leitete der italienische Meister Giovanni Battista Rava, die Zimmermannsarbeiten der Trnavaer Meister Štefan Schlemer; gefördert wurde der Bau von Bischof Ferdinand Pálffy. Zuvor stand hier eine ältere, dem heiligen Joachim geweihte Kirche, die Anfang des 17. Jahrhunderts fertiggestellt worden war. Während des Aufstands von Gabriel Bethlen brannten türkische Truppen seines Heeres sie nieder und zerstörten auch die Schule. Die neue Kirche war 1694 noch nicht vollständig ausgestattet. Zu den bemerkenswerten erhaltenen Elementen gehört eine Glocke von 1687 des Bratislavaer Glockengießers G. Wolf."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "the village centre of Ružindol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ružindol – a medieval settlement with several historical names",
+          "text": "Historical records refer to Ružindol by names including Razna, Vallis Rosarum, Rosenthal, Rossindol and Rošindol. The municipal website gives 1215 as the first mention, while the state portal UPVS gives 1352; 1215 should therefore be treated as local tradition rather than an unequivocally confirmed date. At the end of the 14th century King Sigismund granted the village to the town of Trnava, and Croatian settlers arrived in the 16th century. In the 19th century the Brunswick family from Dolná Krupá leased the village. Fertile land and its position on the road between Trnava and Bratislava supported farming and trade."
+        },
+        {
+          "id": "fact_002",
+          "title": "The 1744 witch trials associated with Ružindol",
+          "text": "Ružindol is remembered in the region in connection with the witch trials held in Trnava. On 28 February 1744, Anna Chlebová and Magdaléna Gőrőgová were executed in Trnava; both came from Ružindol. Historical sources and the research of ethnologist Katarína Nádaská show that the accusations drew on beliefs about harmful magic, especially alleged damage to livestock and crops. The women were beheaded before their bodies were burned. The local tradition and today’s cultural event, Ružindolská bosorka, therefore refer to real court cases rather than only to later folklore."
+        },
+        {
+          "id": "fact_003",
+          "title": "The Church of St Bartholomew – a Gothic core remodelled in the 19th century",
+          "text": "The Church of St Bartholomew is among Ružindol’s oldest monuments. Local tradition links its foundation to 1215 and King Andrew II, but an architectural study in 2014 did not confirm that date. The original brick single-nave church with a tower was probably built between the early and the second third of the 14th century. It was first dedicated to St Catherine; a 1634 visitation already records St Bartholomew. The church was destroyed before 1621, later restored, and substantially rebuilt in 1890: the old nave became the chancel and a new nave reversed the building’s orientation. It has been a national cultural monument since 1963."
+        },
+        {
+          "id": "fact_004",
+          "title": "Rošindol wine – once the foundation of local prosperity",
+          "text": "Viticulture was one of Ružindol’s main sources of livelihood for centuries. In the 17th century, vineyards reportedly covered almost one third of the municipality’s land, and wine trading contributed significantly to the village treasury. Wine was sold in Trnava and the surrounding region, making Ružindol one of the important dependent villages supplying the town. At the end of the 19th century, previously unfamiliar vine diseases damaged the vineyards and made their restoration difficult. The tradition nevertheless survived: present-day winemaking continues a long local history, and Ružindol lies on the Little Carpathian Wine Route."
+        },
+        {
+          "id": "fact_005",
+          "title": "Borová – from prehistoric finds to the settlement of Joachimsthall",
+          "text": "Borová’s territory preserves evidence of settlement dating back to the Palaeolithic. Stone tools made of flint, radiolarite and chert were found at Horné pažitie; pottery of the Lusatian culture was found near the Chapel of St Urban, and a Lengyel culture settlement from the fourth millennium BC was identified at the edge of the village. Direct evidence then disappears for a long period. The modern village was founded in 1589, when Mikuláš Pálffy established Joachimsthall on previously uninhabited land north of Budmerice. It belonged to the Červený Kameň estate; the name Borová became established from 1770. In 1828 it had 47 houses and 338 inhabitants, mainly farmers and winegrowers."
+        },
+        {
+          "id": "fact_006",
+          "title": "The Church of St Stephen in Borová – an early Baroque building with a turbulent past",
+          "text": "The Church of St Stephen in Borová was built around 1670–1675 on slightly raised ground. The work was led by the Italian builder Giovanni Battista Rava, with carpentry by the Trnava master Štefan Schlemer; Bishop Ferdinand Pálffy supported the project. An older church dedicated to St Joachim had stood here and was completed in the early 17th century. During Gabriel Bethlen’s uprising, Turkish troops serving in his army burned it down and destroyed the school. The replacement church was still incompletely furnished in 1694. A notable surviving feature is a bell cast in 1687 by Bratislava bell-founder G. Wolf."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "centro del pueblo de Ružindol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ružindol: una población medieval con varios nombres históricos",
+          "text": "Los documentos históricos mencionan Ružindol con nombres como Razna, Vallis Rosarum, Rosenthal, Rossindol y Rošindol. La web municipal señala 1215 como primera mención, mientras que el portal estatal UPVS indica 1352; por ello, 1215 debe entenderse como tradición local y no como fecha confirmada sin reservas. A finales del siglo XIV el rey Segismundo entregó la localidad a la ciudad de Trnava y en el siglo XVI llegaron colonos croatas. En el siglo XIX la familia Brunswick, de Dolná Krupá, arrendó la aldea. La fertilidad del suelo y su situación en la ruta entre Trnava y Bratislava favorecieron la agricultura y el comercio."
+        },
+        {
+          "id": "fact_002",
+          "title": "Los procesos por brujería de Ružindol de 1744",
+          "text": "Ružindol permanece en la memoria regional por los procesos de brujería celebrados en Trnava. El 28 de febrero de 1744 fueron ejecutadas en Trnava Anna Chlebová y Magdaléna Gőrőgová, ambas originarias de Ružindol. Las fuentes históricas y la investigación de la etnóloga Katarína Nádaská muestran que las acusaciones se basaban en creencias sobre la magia dañina, especialmente supuestos perjuicios al ganado y las cosechas. Las mujeres fueron decapitadas y después sus cuerpos fueron quemados. La tradición local y el actual acto cultural Ružindolská bosorka se refieren, por tanto, a procesos judiciales reales y no solo a leyendas posteriores."
+        },
+        {
+          "id": "fact_003",
+          "title": "Iglesia de San Bartolomé: núcleo gótico remodelado en el siglo XIX",
+          "text": "La iglesia de San Bartolomé es uno de los monumentos más antiguos de Ružindol. La tradición local relaciona su fundación con 1215 y el rey Andrés II, pero un estudio arquitectónico de 2014 no confirmó esa fecha. El edificio original de ladrillo, de una sola nave y con torre, se construyó probablemente entre comienzos y el segundo tercio del siglo XIV. Su primera advocación fue Santa Catalina; una visita pastoral de 1634 ya menciona a San Bartolomé. Destruida antes de 1621, fue restaurada y reconstruida profundamente en 1890: la antigua nave pasó a ser presbiterio y la nueva nave invirtió la orientación del edificio. Es monumento cultural nacional desde 1963."
+        },
+        {
+          "id": "fact_004",
+          "title": "El vino de Rošindol: antigua base de la prosperidad local",
+          "text": "La viticultura fue durante siglos una de las principales fuentes de sustento de Ružindol. En el siglo XVII los viñedos ocupaban, según la fuente regional, casi un tercio del término municipal, y el comercio del vino contribuía de forma importante a las arcas de la localidad. El vino se vendía en Trnava y sus alrededores, y Ružindol era una de las aldeas dependientes que abastecían a la ciudad. A finales del siglo XIX, enfermedades de la vid hasta entonces desconocidas dañaron los viñedos y dificultaron su recuperación. La tradición no desapareció: la producción actual continúa una larga historia local y el pueblo se encuentra en la Ruta del Vino de los Pequeños Cárpatos."
+        },
+        {
+          "id": "fact_005",
+          "title": "Borová: de los hallazgos prehistóricos al asentamiento de Joachimsthall",
+          "text": "El término municipal de Borová conserva indicios de ocupación desde el Paleolítico. En Horné pažitie aparecieron herramientas de sílex, radiolarita y pedernal; cerca de la capilla de San Urbano se encontró cerámica de la cultura lusaciana y en el borde del pueblo se identificó un asentamiento de la cultura de Lengyel del cuarto milenio a. C. Después existe un largo vacío de pruebas directas. La aldea moderna se fundó en 1589, cuando Mikuláš Pálffy estableció Joachimsthall en tierras hasta entonces deshabitadas al norte de Budmerice. Perteneció al señorío de Červený Kameň; desde 1770 se impuso el nombre Borová. En 1828 tenía 47 casas y 338 habitantes, principalmente agricultores y viticultores."
+        },
+        {
+          "id": "fact_006",
+          "title": "Iglesia de San Esteban en Borová: edificio barroco temprano con un pasado agitado",
+          "text": "La iglesia de San Esteban de Borová se construyó hacia 1670–1675 en un terreno ligeramente elevado. Dirigió las obras el maestro italiano Giovanni Battista Rava y los trabajos de carpintería el maestro de Trnava Štefan Schlemer; el obispo Ferdinand Pálffy apoyó la construcción. Antes existía allí una iglesia más antigua dedicada a San Joaquín, terminada a comienzos del siglo XVII. Durante la sublevación de Gabriel Bethlen, las tropas turcas de su ejército la incendiaron y destruyeron también la escuela. En 1694 el nuevo templo aún no estaba completamente equipado. Entre sus elementos conservados destaca una campana de 1687, obra del fundidor de Bratislava G. Wolf."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "centre du village de Ružindol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ružindol, un village médiéval aux multiples noms historiques",
+          "text": "Les documents anciens désignent Ružindol sous plusieurs noms : Razna, Vallis Rosarum, Rosenthal, Rossindol ou Rošindol. Le site communal indique 1215 comme première mention, tandis que le portail public UPVS donne 1352 ; 1215 doit donc être considéré comme une tradition locale et non comme une date incontestablement établie. À la fin du XIVe siècle, le roi Sigismond donna le village à la ville de Trnava et des colons croates s’y installèrent au XVIe siècle. Au XIXe siècle, la famille Brunswick de Dolná Krupá prit le village en fermage. La fertilité des terres et sa situation sur la route entre Trnava et Bratislava favorisèrent l’agriculture et le commerce."
+        },
+        {
+          "id": "fact_002",
+          "title": "Les procès de sorcellerie associés à Ružindol en 1744",
+          "text": "Ružindol est associé dans la mémoire régionale aux procès de sorcellerie de Trnava. Le 28 février 1744, Anna Chlebová et Magdaléna Gőrőgová furent exécutées à Trnava ; toutes deux étaient originaires de Ružindol. Les sources historiques et les recherches de l’ethnologue Katarína Nádaská montrent que les accusations reposaient sur des croyances relatives à la magie nuisible, notamment aux dommages supposés causés au bétail et aux récoltes. Les femmes furent décapitées, puis leurs corps brûlés. La tradition locale et la manifestation culturelle actuelle « Ružindolská bosorka » renvoient donc à de véritables affaires judiciaires, et non à de simples légendes tardives."
+        },
+        {
+          "id": "fact_003",
+          "title": "L’église Saint-Barthélemy, un noyau gothique remanié au XIXe siècle",
+          "text": "L’église Saint-Barthélemy est l’un des monuments les plus anciens de Ružindol. La tradition locale rattache sa fondation à 1215 et au roi André II, mais une étude architecturale de 2014 n’a pas confirmé cette datation. L’édifice roman en brique, à nef unique et tour occidentale, fut probablement construit entre le début et le deuxième tiers du XIVe siècle. Il était d’abord dédié à sainte Catherine ; une visite pastorale de 1634 mentionne déjà saint Barthélemy. Détruite avant 1621, l’église fut restaurée puis profondément remaniée en 1890 : l’ancienne nef devint le chœur et une nouvelle nef inversa l’orientation du bâtiment. Elle est monument culturel national depuis 1963."
+        },
+        {
+          "id": "fact_004",
+          "title": "Le vin de Rošindol, ancienne source de prospérité locale",
+          "text": "La viticulture fut pendant des siècles l’une des principales ressources de Ružindol. Au XVIIe siècle, les vignes couvraient, selon la source régionale, près d’un tiers du territoire communal et le commerce du vin alimentait largement les finances du village. Le vin était vendu à Trnava et dans les environs ; Ružindol comptait parmi les villages dépendants qui approvisionnaient la ville. À la fin du XIXe siècle, des maladies de la vigne jusque-là inconnues endommagèrent les vignobles et rendirent leur reconstitution difficile. La tradition ne disparut pourtant pas : la viticulture actuelle prolonge une longue histoire locale et le village se trouve sur la route des vins des Petites Carpates."
+        },
+        {
+          "id": "fact_005",
+          "title": "Borová, des vestiges préhistoriques au village de Joachimsthall",
+          "text": "Le territoire de Borová conserve des traces d’occupation depuis le Paléolithique. Des outils en silex, radiolarite et pierre siliceuse ont été découverts à Horné pažitie ; de la céramique de la culture lusacienne a été trouvée près de la chapelle Saint-Urbain, et un habitat de la culture de Lengyel du IVe millénaire av. J.-C. a été repéré à la périphérie du village. Les preuves directes disparaissent ensuite pendant une longue période. Le village actuel fut fondé en 1589, lorsque Mikuláš Pálffy établit Joachimsthall sur des terres jusque-là inhabitées au nord de Budmerice. Il dépendait du domaine de Červený Kameň ; le nom Borová s’imposa à partir de 1770. En 1828, on y comptait 47 maisons et 338 habitants, surtout agriculteurs et viticulteurs."
+        },
+        {
+          "id": "fact_006",
+          "title": "L’église Saint-Étienne de Borová, édifice baroque ancien à l’histoire mouvementée",
+          "text": "L’église Saint-Étienne de Borová fut construite vers 1670–1675 sur un léger relief. Les travaux furent dirigés par le maître italien Giovanni Battista Rava et la charpenterie par le maître de Trnava Štefan Schlemer ; l’évêque Ferdinand Pálffy soutint le projet. Un édifice plus ancien dédié à saint Joachim se trouvait auparavant à cet endroit et fut achevé au début du XVIIe siècle. Pendant le soulèvement de Gabriel Bethlen, les troupes turques de son armée le brûlèrent et détruisirent également l’école. En 1694, la nouvelle église n’était pas encore entièrement équipée. Une cloche de 1687, fondue par G. Wolf à Bratislava, compte parmi ses éléments remarquables."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "centro del villaggio di Ružindol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ružindol, insediamento medievale dai molti nomi storici",
+          "text": "Nei documenti storici Ružindol compare con nomi diversi, tra cui Razna, Vallis Rosarum, Rosenthal, Rossindol e Rošindol. Il sito comunale indica il 1215 come prima menzione, mentre il portale statale UPVS riporta il 1352; il 1215 va quindi considerato una tradizione locale, non una data definitivamente accertata. Alla fine del XIV secolo il re Sigismondo donò il villaggio alla città di Trnava e nel XVI secolo vi si stabilirono coloni croati. Nel XIX secolo la famiglia Brunswick di Dolná Krupá prese in affitto il villaggio. La fertilità del terreno e la posizione sulla strada tra Trnava e Bratislava favorirono agricoltura e commercio."
+        },
+        {
+          "id": "fact_002",
+          "title": "I processi per stregoneria legati a Ružindol nel 1744",
+          "text": "Ružindol è ricordato nella memoria regionale per i processi alle streghe celebrati a Trnava. Il 28 febbraio 1744 furono giustiziate a Trnava Anna Chlebová e Magdaléna Gőrőgová, entrambe originarie di Ružindol. Le fonti storiche e le ricerche dell’etnologa Katarína Nádaská mostrano che le accuse si basavano su credenze relative alla magia nociva, soprattutto presunti danni al bestiame e ai raccolti. Le donne furono decapitate e i loro corpi vennero poi bruciati. La tradizione locale e l’odierna manifestazione culturale «Ružindolská bosorka» si riferiscono dunque a veri procedimenti giudiziari, non soltanto a leggende successive."
+        },
+        {
+          "id": "fact_003",
+          "title": "La chiesa di San Bartolomeo, nucleo gotico rimaneggiato nel XIX secolo",
+          "text": "La chiesa di San Bartolomeo è uno dei monumenti più antichi di Ružindol. La tradizione locale collega la sua fondazione al 1215 e al re Andrea II, ma uno studio architettonico del 2014 non ha confermato tale datazione. L’originaria chiesa in mattoni a navata unica e con torre fu probabilmente costruita tra l’inizio e il secondo terzo del XIV secolo. In origine era dedicata a Santa Caterina; una visita pastorale del 1634 cita già San Bartolomeo. Distrutta prima del 1621, fu poi restaurata e profondamente ricostruita nel 1890: la vecchia navata divenne presbiterio e una nuova navata invertì l’orientamento dell’edificio. Dal 1963 è monumento culturale nazionale."
+        },
+        {
+          "id": "fact_004",
+          "title": "Il vino di Rošindol, antica base della prosperità locale",
+          "text": "La viticoltura fu per secoli una delle principali fonti di sostentamento di Ružindol. Nel XVII secolo i vigneti coprivano, secondo la fonte regionale, quasi un terzo del territorio comunale e il commercio del vino contribuiva notevolmente alle entrate del villaggio. Il vino veniva venduto a Trnava e nei dintorni; Ružindol era uno dei villaggi soggetti che rifornivano la città. Alla fine del XIX secolo malattie della vite fino ad allora sconosciute danneggiarono i vigneti e ne resero difficile il ripristino. La tradizione tuttavia non scomparve: la viticoltura odierna prosegue una lunga storia locale e il villaggio si trova lungo la Strada del vino dei Piccoli Carpazi."
+        },
+        {
+          "id": "fact_005",
+          "title": "Borová, dai reperti preistorici all’insediamento di Joachimsthall",
+          "text": "Il territorio di Borová conserva tracce di insediamento fin dal Paleolitico. A Horné pažitie sono stati trovati strumenti di selce, radiolarite e pietra focaia; vicino alla cappella di Sant’Urbano è emersa ceramica della cultura lusaziana e ai margini del villaggio è stato individuato un insediamento della cultura di Lengyel del IV millennio a.C. In seguito le prove dirette di insediamento scompaiono per un lungo periodo. Il villaggio moderno nacque nel 1589, quando Mikuláš Pálffy fondò Joachimsthall su terre allora disabitate a nord di Budmerice. Appartenne alla signoria di Červený Kameň; dal 1770 si affermò il nome Borová. Nel 1828 contava 47 case e 338 abitanti, soprattutto agricoltori e viticoltori."
+        },
+        {
+          "id": "fact_006",
+          "title": "La chiesa di Santo Stefano a Borová, edificio protobarocco dalla storia movimentata",
+          "text": "La chiesa di Santo Stefano a Borová fu costruita intorno al 1670–1675 su un lieve rialzo del terreno. I lavori furono diretti dal maestro italiano Giovanni Battista Rava e quelli di carpenteria dal maestro di Trnava Štefan Schlemer; il vescovo Ferdinand Pálffy sostenne la costruzione. In precedenza sorgeva qui una chiesa più antica dedicata a San Gioacchino, completata all’inizio del XVII secolo. Durante la rivolta di Gabriel Bethlen, le truppe turche del suo esercito la incendiarono e distrussero anche la scuola. Nel 1694 la nuova chiesa non era ancora completamente arredata. Tra gli elementi conservati più significativi figura una campana del 1687, fusa a Bratislava da G. Wolf."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "dorpscentrum van Ružindol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ružindol – een middeleeuwse nederzetting met verschillende historische namen",
+          "text": "In historische documenten komt Ružindol voor onder namen als Razna, Vallis Rosarum, Rosenthal, Rossindol en Rošindol. De gemeentelijke website noemt 1215 als eerste vermelding, terwijl het staatsportaal UPVS 1352 vermeldt; 1215 moet daarom als lokale overlevering worden beschouwd en niet als onbetwist vastgestelde datum. Aan het einde van de 14e eeuw schonk koning Sigismund het dorp aan de stad Trnava en in de 16e eeuw vestigden zich er Kroatische kolonisten. In de 19e eeuw pachtte de familie Brunswick uit Dolná Krupá het dorp. De vruchtbare grond en de ligging aan de weg tussen Trnava en Bratislava bevorderden landbouw en handel."
+        },
+        {
+          "id": "fact_002",
+          "title": "De heksenprocessen van 1744 die met Ružindol verbonden zijn",
+          "text": "Ružindol leeft in de regionale herinnering voort door de heksenprocessen in Trnava. Op 28 februari 1744 werden Anna Chlebová en Magdaléna Gőrőgová in Trnava geëxecuteerd; beiden kwamen uit Ružindol. Historische bronnen en het onderzoek van etnologe Katarína Nádaská laten zien dat de beschuldigingen voortkwamen uit opvattingen over schadelijke magie, vooral vermeende schade aan vee en oogsten. De vrouwen werden onthoofd en hun lichamen werden daarna verbrand. De lokale traditie en het huidige culturele evenement ‘Ružindolská bosorka’ verwijzen dus naar echte rechtszaken en niet alleen naar latere volksverhalen."
+        },
+        {
+          "id": "fact_003",
+          "title": "De Sint-Bartholomeüskerk – een gotische kern, verbouwd in de 19e eeuw",
+          "text": "De Sint-Bartholomeüskerk behoort tot de oudste monumenten van Ružindol. Volgens de lokale traditie werd zij in 1215 gesticht door koning Andreas II, maar een architectuurhistorisch onderzoek uit 2014 bevestigde die datering niet. De oorspronkelijke bakstenen eenbeukige kerk met toren werd waarschijnlijk gebouwd tussen het begin en het tweede derde deel van de 14e eeuw. Aanvankelijk was zij gewijd aan Sint-Catharina; een visitatie uit 1634 noemt al Sint-Bartholomeüs. De kerk werd vóór 1621 verwoest, later hersteld en in 1890 ingrijpend verbouwd: het oude schip werd het priesterkoor en een nieuw schip keerde de oriëntatie van het gebouw om. Sinds 1963 is de kerk een nationaal cultuurmonument."
+        },
+        {
+          "id": "fact_004",
+          "title": "Rošindolwijn – ooit de basis van de plaatselijke welvaart",
+          "text": "Wijnbouw was eeuwenlang een van de belangrijkste bestaansmiddelen van Ružindol. In de 17e eeuw besloegen de wijngaarden volgens een regionale bron bijna een derde van het gemeentelijke grondgebied en leverde de wijnhandel een belangrijke bijdrage aan de dorpskas. Wijn werd verkocht in Trnava en de omliggende streek; Ružindol was een van de afhankelijke dorpen die de stad bevoorraadden. Aan het einde van de 19e eeuw beschadigden tot dan toe onbekende wijnstokziekten de wijngaarden en maakten herstel moeilijk. De traditie verdween echter niet: de huidige wijnbouw zet een lange lokale geschiedenis voort en het dorp ligt aan de Kleine-Karpatenwijnroute."
+        },
+        {
+          "id": "fact_005",
+          "title": "Borová – van prehistorische vondsten tot de nederzetting Joachimsthall",
+          "text": "Het grondgebied van Borová bevat sporen van bewoning vanaf het paleolithicum. Bij Horné pažitie zijn werktuigen van vuursteen, radiolariet en hoornsteen gevonden; bij de kapel van Sint-Urban werd aardewerk van de Lausitzcultuur aangetroffen en aan de rand van het dorp is een nederzetting van de Lengyelcultuur uit het vierde millennium v.Chr. vastgesteld. Daarna ontbreken lange tijd directe bewoningssporen. Het huidige dorp werd in 1589 gesticht, toen Mikuláš Pálffy Joachimsthall aanlegde op voordien onbewoond land ten noorden van Budmerice. Het behoorde tot het landgoed Červený Kameň; vanaf 1770 raakte de naam Borová ingeburgerd. In 1828 telde het dorp 47 huizen en 338 inwoners, vooral boeren en wijnbouwers."
+        },
+        {
+          "id": "fact_006",
+          "title": "De Sint-Stefanuskerk in Borová – een vroegbarok gebouw met een bewogen verleden",
+          "text": "De Sint-Stefanuskerk in Borová werd rond 1670–1675 op een lichte verhoging gebouwd. De bouw stond onder leiding van de Italiaanse meester Giovanni Battista Rava; het timmerwerk werd uitgevoerd door de meester uit Trnava, Štefan Schlemer. Bisschop Ferdinand Pálffy steunde het project financieel. Eerder stond hier een oudere kerk die aan Sint-Joachim was gewijd en aan het begin van de 17e eeuw werd voltooid. Tijdens de opstand van Gabriel Bethlen staken Turkse troepen uit zijn leger de kerk in brand en verwoestten ook de school. In 1694 was de nieuwe kerk nog niet volledig ingericht. Een bijzondere bewaarde bijzonderheid is een klok uit 1687 van de klokkengieter G. Wolf uit Bratislava."
+        }
+      ]
+    }
+  },
+  "photo": null,
+  "verification": {
+    "plz_source": "Slovenská pošta – oficiální seznam vybraných poboček k 15. 4. 2023 uvádí poštu Ružindol s PSČ 91961. Oficiální obecní adresy Ružindolu i Borové uvádějí 91961; SITA potvrzuje obě obce. Přímý výsledek aktuálního vyhledávače Slovenské pošty se nepodařilo načíst.",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Zoznam vybraných pôšt na predaj eKolkov k 15.04.2023",
+    "postcode_source_release": "2023-04-15",
+    "postcode_source_checked_at": "2026-12-01",
+    "postcode_conflict": true,
+    "postcode_conflict_note": "Sekundární seznam SITA a AllSlovakia uvádí vedle Ružindolu a Borové také lokalitu Medziháj/Trnava. Oficiální územní plán města Trnava umisťuje Medziháj do katastru Trnavy při hranici s Ružindolem, ale nedokládá jeho poštovní přiřazení k 91961; v nových městských podkladech se objevují i adresy s PSČ 91701. Proto Medziháj není v tomto záznamu považován za potvrzenou třetí obec/část poštovní oblasti a není mu přiřazen žádný fakt. Tuto hraniční otázku je nutné ponechat pro finální audit.",
+    "delivery_office_note": "Pošta Ružindol je vedena v oficiálním seznamu Slovenské pošty s PSČ 91961; obec Borová potvrzuje stejné PSČ pro své adresy.",
+    "postcode_override_reason": null,
+    "geographic_authority": "ŠÚ SR a oficiální územní evidence pro okres Trnava a Trnavský kraj; obecní a OSM mapové zdroje pro geografickou identifikaci a souřadnice."
+  },
+  "status": "validated"
 }
