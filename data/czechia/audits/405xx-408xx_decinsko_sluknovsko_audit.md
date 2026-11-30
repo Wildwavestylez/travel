@@ -103,3 +103,50 @@ Jeden přesně filtrovaný souhrnný dotaz na jedno PSČ; žádná celotabulkov�
 ## 9. Další krok
 
 Pokračovat úplnou kontrolou jednotlivých záznamů a jejich obsahu podle pořadí sequence. Přednostně prověřit tři krátké české master texty (40747 a 40760), null polohy podle pravidla G, správní údaje pošt a případné doplnění Miroslava Tyrše do 40502. Poté dokončit věcnou a překladovou kontrolu všech 39 záznamů. Žádná publikace, záloha, read-only lock ani Neon import.
+
+
+## 10. Aktualizace po obsahových a technických opravách — 2026-12-01
+
+**Tato část je aktuálním stavem; starší pracovní baseline v oddílech 3 a 7 je historický stav před opravami.**
+
+### Obsahové doplnění a délky
+
+- **40502:** přidán `fact_009` — Miroslav Tyrš, narození na děčínském zámku, spoluzaložení Sokola a Tyršova světnička. 626 znaků; kategorie `people`, priorita A, map_category `personality`; doloženo oficiálním zdrojem zámku. Přidána přesná poloha v zámeckém areálu. Všech 7 jazyků doplněno; CS master = translations.cs; 9/9 faktů v každém jazyce; read-back PASS.
+- **40747:** `fact_002` rozšířen na 465 znaků o vznik Missy solemnis (1819–1823) a dedikaci arcivévodovi Rudolfovi Janovi. Všech 7 jazyků aktualizováno; přidán oficiální zdroj města Varnsdorf; read-back PASS.
+- **40760:** `fact_001` a `fact_002` rozšířeny na 444 a 453 znaků o doložené archeologické osídlení okolí a podrobnosti areálu Křížového vrchu. Všech 7 jazyků aktualizováno; CS master = translations.cs; 7/7 faktů ve všech jazycích; žádné prázdné překlady; read-back PASS.
+- Aktuální počet faktů: **242** (původní baseline 241 + nový fakt Tyrš).
+
+### Opravené technické a redakční vady
+
+- **40747:** top-level city/district opraveny na Varnsdorf/null; read-back PASS.
+- **40761:** šest zastaralých českých překladů bylo nahrazeno přesnou kopií odpovídajících českých master textů; ID a pořadí zachovány; následná kontrola CS/master mismatch = 0.
+- **Neplatné `location.type`:** opraveno 9 hodnot v PSČ 40502 (3), 40711 (1), 40714 (1), 40744 (1), 40746 (3). Použity odpovídající povolené hodnoty aktuálního schématu. Následný cílený read-back: invalid_location_type = 0 u všech pěti PSČ.
+- **Chybějící vazby faktových zdrojů do root `content.sources`:** doplněny pro 40756 (1), 40779 (3), 40780 (1), 40781 (7). Následný cílený read-back: source_orphans = 0 u všech čtyř PSČ.
+- Kategorie a map_category: v 39/39 záznamech bez neplatných hodnot.
+- Duplicitní fact ID: 0 v 39/39 záznamech.
+
+### Jediný otevřený strukturální/obsahový rozpor
+
+- **40717 / fact_008 — Hřensko za druhé světové války:** český master uvádí připojení Hřenska k Říši v roce 1939, zatímco česká překladová varianta uvádí 1938. Ostatní jazykové verze odpovídají roku 1939. Oficiální stránka obce Hřensko uvádí rok 1939, jiný místní historický přehled uvádí 1938; obecné dějiny záboru Sudet kladou připojení pohraničí k Říši na podzim 1938. Jde o možný rozdíl mezi záborem území a pozdější správní integrací, nikoli bezpečnou mechanickou chybu. **REVIEW REQUIRED** — ponechat beze změny do přesnějšího ověření, nepřepisovat automaticky.
+- Zbývající strukturální kontrola CS/master: 1 mismatch pouze tento případ; ostatních 38 PSČ bez mismatch.
+
+### Aktuální agregovaný stav 39/39
+
+- 39/39 přesných PSČ načteno a nalezeno.
+- **242 faktů**.
+- Všech 7 jazyků má odpovídající počet faktů v každém záznamu; žádné prázdné title/text položky.
+- Krátké české master texty pod 350 znaků: **0** (původně 3, všechny doplněny).
+- Duplicitní ID: 0.
+- Neplatné category/map_category/location.type/location.accuracy: 0.
+- Chybějící root zdroje pro fact.sources: 0.
+- CS/master mismatch: 1 otevřený případ 40717/fact_008.
+- Null faktové polohy: 42; všechny zůstávají individuálně otevřené podle pravidla G. Nejsou automaticky chybou a nesmějí být doplňovány odhadem.
+- Všechny řádky zůstávají `status='validated'`, `data_version=1`; žádná publikace V5 ani změna životního cyklu.
+
+### Provozní poznámka
+
+Jeden sekvenční update pro dvě fakta v 40760 měl 8 987 znaků SQL a překročil cílový limit 8 KB z `QUERY_LIMITS.md`; nástroj jej přijal a následný read-back potvrdil kompletní změnu. Další zápisy musí být při podobné velikosti rozděleny na menší operace. Žádné paralelní zápisy nebyly provedeny.
+
+### Další krok
+
+Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null poloh, uzavřít nebo ponechat jako REVIEW REQUIRED historický rozpor 40717/fact_008 a poté provést finální kontrolu celého bloku. Bez výslovného pokynu nepublikovat, nezálohovat, nezamykat a neimportovat do Neon.
