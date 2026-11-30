@@ -521,7 +521,7 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - U **fact_004** (židovské hřbitovy a paměť židovské a romské komunity) byly do pěti jazyků doplněny údaje, které zkrácené verze vynechávaly: nejstarší doložený náhrobek z roku 1662, zrušení starého pohřebiště v roce 1955 a přesné připomenutí bývalé romské osady i deportací do Osvětimi a Březinky roku 1943.
 - U **fact_008** (klasicistní kaplička v Kvačicích) bylo do pěti jazyků doplněno místní poutní spojení s Mariazell a příběh poutníka, který se po návratu rozhodl postavit kapli ve své obci; zachována je obnova 2025 a ocenění Lidová stavba roku 2026.
 - Španělské verze obou faktů byly již dříve opraveny a zkontrolovány; nebyly znovu započítány. **Read-back PASS:** všech 10 nově upravených textů načteno zpět; délky 415–465 znaků. Český master zůstal beze změny.
-- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 316** (2 306 + 10). Kumulativní počet cíleně opravených překladových textů nyní činí **354** (344 + 10).
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 316** (2 306 + 10). Kumulativní počet cíleně opravených překladových textů nyní činí **379** (369 + 10).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
 
 
@@ -531,6 +531,6 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - U fact_006 překlady správně zachovávají vynášení Mařeny na smrtnou neděli, vítání Nového léta, dívčí průvod královniček o svatodušní neděli, berana při hodech, masopust i tříkrálové koledování.
 - U fact_007 překlady zachovávají rozlohu a nadmořskou výšku rezervace Rovná hora, rok vyhlášení 1998, ohrožené motýly a další vzácný hmyz i návaznost lokalit Vrchové–Chrástě a Terasy–Vinohradné u Drslavic.
 - **Bez nutnosti opravy.** Všech 12 textů významově odpovídá českým masterům; v tomto průchodu nebyla měněna data v Supabase. Dřívější opravy českých překladových titulků fact_006 a fact_007 zůstávají zachovány.
-- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 328 / 2 328**. Kumulativní počet cíleně opravených překladových textů zůstává **354**.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 328 / 2 328**. Kumulativní počet cíleně opravených překladových textů zůstává **379**.
 - **Sémantická kontrola cizojazyčných překladů je dokončena pro celý blok 68601–68801.** To samo o sobě neuzavírá zbývající auditní oblasti: geografickou přiměřenost lokací, podobné příběhy a sdílené zdroje, lifecycle 68755 a závěrečné rozhodnutí o stavu bloku. Stav zůstává REVIEW REQUIRED.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
