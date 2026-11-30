@@ -469,3 +469,20 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveno **30 překladových textů** (fact_001, fact_002, fact_005, fact_007 a fact_008, vždy šest jazyků). **Read-back PASS:** všech 30 změn načteno zpět; nejkratší text má 446 znaků a nejdelší 652 znaků. Český master i české překladové pole zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 126** (2 048 + 78). Kumulativní počet cíleně opravených překladových textů nyní činí **302** (272 + 30).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68737 (Polešovice, Vážany, Ořechov, Tučapy)
+
+- **68737:** dokončena sémantická kontrola všech 14 faktů × 6 jazyků. V tomto průchodu nově porovnáno 78 položek (13 faktů × 6 jazyků); fact_011 byl již dříve zkontrolován ve všech šesti cizích jazycích jako součást předchozího vzorku.
+- Zkontrolovány zámek Ořechov, kostel sv. Petra a Pavla v Polešovicích, šlechtitelská stanice a vinařské tradice, bronzový poklad a Záblacany, krojové hody, kaple ve Vážanech, rozhledna Doubí, dějiny Ořechova, rolnická parní mlékárna, vinařská pečeť Vážan, již dříve prověřený památník obětí obou světových válek, přírodní rezervace Kolébky a hudební osobnosti Polešovic.
+- **fact_002:** doplněna mimořádně hodnotná barokní výzdoba interiéru kostela sv. Petra a Pavla vedle účasti Baldasara Fontany na hlavním oltáři.
+- **fact_003:** doplněny všechny tři vinařské události: Zarážání hory v srpnu, košt vína a Žehnání vína 27. prosince; u žehnání výslovně doplněna mše za místní vinaře a vinohradníky.
+- **fact_004:** rozšířen výčet přibližně 800 bronzových fragmentů o náramky a jehlice a doplněna souvislost první písemné zmínky roku 1220 s příslušností obce k nově založenému cisterciáckému klášteru na Velehradě.
+- **fact_005:** zpřesněno, že srpnové Zarážání hory je obřadem uzavírání vinohradu; doplněna mše při Žehnání vína.
+- **fact_006:** doplněna společná pamětní funkce obou kaplí ve Vážanech – připomínka náboženského života a válečných ztrát – a výrazná obnova interiéru kaple sv. Josefa v letech 2000–2002.
+- **fact_007:** doplněno slavnostní otevření původní dřevěné rozhledny v září 2006 a výhled na Dolnomoravský úval; zachován její uzávěr v roce 2023 a náhrada kovovou konstrukcí roku 2024.
+- **fact_008:** doplněno, že z právovárečné krčmy založené roku 1398 se později vyvinul pivovar, a opatrná informace, že požáry v letech 1706 a 1708 patrně poškodily také zámek.
+- **fact_001, fact_009, fact_010, fact_012–014:** kontrolovány datace, osobnosti, technické parametry a historická míra jistoty. Překlady zachovávají soukromé vlastnictví zámku, archeologické datace, parní mlékárnu (15 zaměstnanců a 5 970 hl mléka roku 1928), vinařskou pečeť s hroznem a dvěma noži, rozlohu rezervace Kolébky 95,86 ha a tři rodiště hudebních osobností. Bez dalších nutných oprav.
+- Cíleně opraveno **42 překladových textů** (fact_002–008, vždy šest jazyků). **Read-back PASS:** všech 42 změn načteno zpět; nejkratší text má 452 znaků a nejdelší 730 znaků. Český master i české překladové pole zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 204** (2 126 + 78). Kumulativní počet cíleně opravených překladových textů nyní činí **344** (302 + 42).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
