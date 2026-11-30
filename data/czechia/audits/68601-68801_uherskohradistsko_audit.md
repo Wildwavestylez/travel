@@ -265,3 +265,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveno **12 překladových textů** (fact_002 a fact_009, vždy šest jazyků). **Read-back PASS:** všech 12 položek načteno zpět; nejkratší má 407 znaků, nejdelší 619 znaků. Český master i české překladové pole zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 394** (1 340 + 54). Kumulativní počet cíleně opravených překladových textů nyní činí **203** (191 + 12).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68710 (Zlechov)
+
+- **68710:** porovnáno všech 48 cizojazyčných položek (8 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány archeologické lokality Valy a Padělky, slovanská polozemnice Za Branou, nejstarší paleolitické a neolitické nálezy, hospodářské dějiny vinohradnictví a lesních práv, památky Memento mori a smírčí kříž, kostel sv. Anny, památná lípa a boje při osvobození Zlechova.
+- Překlady zachovávají počty a datace (198 sídlištních objektů, výzkum 1964–1969, mince Hadriana, 57 měřic vinic, smlouva z 6. července 1555 a konec dávek 1707), stejně jako rozlišení Valů a Padělků a nejistotu u nejstarší písemné zmínky, která pochází z falza ze 13. století.
+- U památek zůstává správně uvedeno datování Božích muk (1674), sochy sv. Jana Nepomuckého (1733), smírčího kříže (17. století; originál ve Slováckém muzeu, kopie na místě od 2018), kostela sv. Anny (slavnostní vysvěcení 16. října 1994; základní kámen požehnal Jan Pavel II. 22. dubna 1990) i lípy (přibližně 23 m, obvod 270 cm; pravděpodobná výsadba kolem 1907).
+- Překlady zachovávají také osvobození 30. dubna 1945, 14 padlých rumunských vojáků, 11 místních obětí okupace a 7 židovských obyvatel zavražděných v koncentračních táborech.
+- **Bez nutnosti opravy.** Všech 48 překladů zachovává podstatné informace, důležitá čísla, názvy i míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 442** (1 394 + 48). Kumulativní počet cíleně opravených překladových textů zůstává **203**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
