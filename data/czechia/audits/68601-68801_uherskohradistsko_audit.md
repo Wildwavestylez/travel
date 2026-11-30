@@ -21,11 +21,17 @@
 - **68724/fact_001–003, 005–007, 009:** všech sedm dříve krátkých master textů bylo rozšířeno z ověřených podkladů a všech šest cizojazyčných překladů u každého záznamu synchronizováno. Read-back všech 9 faktů potvrdil délky 388–790 znaků; žádný master text v 68724 již není pod hranicí 350 znaků. U fact_003 byly vypuštěny rozporné počty domů židovské čtvrti (různé prameny uváděly 35/26 versus 36/27) a nahrazeny lépe doloženým vývojem synagogy a polohou čtvrti.
 - **68724/fact_005:** opraven významný rozpor v rozměrech mostu. Původní text uváděl 206 m délky a šířku 15,5 m; Památkový katalog NPÚ a odborný článek Stavebnictví uvádějí délku samotné nosné konstrukce 52,8 m a šířku mezi zábradlími 10,2 m. Český master text byl rozšířen na 701 znaků a synchronizováno všech šest cizojazyčných překladů.
 - **68724/fact_007:** doplněny výsledky odborně publikovaného záchranného výzkumu z roku 2023: 48 sídlištních objektů, dvě kostrová pohřebiště, zemnice s keramikou pražského typu a inventář ženského hrobu. Původní příliš zúžené datování „9.–10. století“ bylo nahrazeno přesnějším popisem raně středověkého a středohradištního osídlení.
-- **68724/fact_009:** doplněny parametry zvonu Ondřej, jeho původ, převoz do zvonice roku 1881, sgrafitová výzdoba Jano Köhlera a restaurátorská obnova z roku 2010.
+- **68724/fact_009:** doplněny parametry zvonu Ondřej, jeho původ, převoz do zvonice roku 1881, sgrafitová výzdoba Jana Köhlera a restaurátorská obnova z roku 2010.
 - **68737/fact_011:** český master text rozšířen z 342 na 585 znaků doplněním doloženého kontextu pruského vpádu roku 1866; všech šest cizojazyčných překladů aktualizováno. Read-back: 14 faktů ve všech sedmi jazykových polích.
 - **Krátké texty:** všech 8 původně identifikovaných master textů pod 350 znaky je nyní vyřešeno; následné read-backy potvrdily, že dotčené řádky splňují hranici.
-- Stále 48 faktů má pole `location` chybějící nebo null. Stávající neprázdné souřadnice nebyly plošně kontrolovány ani měněny. Je nutné prověřit kandidáty podle hierarchie zdrojů; nedoložitelné body ponechat bez polohy a zdůvodnit.
-- **68724/fact_008:** poloha zůstává null. Rešerše potvrdila, že klasicistní kaplička z roku 1834 stojí při výjezdu z Kvačic na pravé straně Hradišťské ulice, ale zatím nebyl bezpečně určen konkrétní mapový bod; neodhadovat.
+- **Lokace — průběžný stav:** původně 48 faktů s chybějící/null `location`; po doložených doplněních zbývá **42**. Zatím byly vyřešeny tyto cíle:
+  - 68710/fact_001–003: veřejný orientační bod Obecní úřad Zlechov (přesné souřadnice adresy z Czech POINT; `accuracy=approximate`, protože nejde o přesné archeologické naleziště).
+  - 68711/fact_006: Kostel Neposkvrněného početí Panny Marie v Topolné jako orientační bod záchranného nálezu, který odborný zdroj popisuje jako nález poblíž kostela (`accuracy=approximate`).
+  - 68713/fact_005: Obecní úřad Březolupy jako veřejný orientační bod pro historický cholerový hřbitov v trati Buchlov, jehož přesná poloha je podle obce nedoložená (`accuracy=approximate`).
+  - 68713/fact_007: lokalita Lapač jako reprezentativní bod archeologického prostoru mezi Březolupy a Šarovy (`accuracy=area_representative`).
+  - Všechny čtyři cílené zápisy byly ověřeny read-backem. U již existujících neprázdných souřadnic nebyla provedena žádná změna.
+- **68711/fact_007 — Mokřad pod Padělky:** null zatím ponechán pouze dočasně, nikoli uzavřen jako neřešitelný. Oficiální obecní prameny lokalizují mokřad na západním okraji Topolné pod hrází v trati Padělky, u Studénky; další krok je určit obhajitelný reprezentativní bod v samotném mokřadu podle mapového podkladu.
+- **68724/fact_008:** poloha zůstává null. Rešerše potvrdila, že klasicistní kaplička z roku 1834 stojí při výjezdu z Kvačic na pravé straně Hradišťské ulice, ale zatím nebyl bezpečně určen konkrétní mapový bod; je nutné pokračovat v dohledání, null není považován za finální.
 - **68801:** Muzeum Jana Amose Komenského je již obsaženo v `fact_002`; nový duplicitní fakt se nepřidává.
 - Zatím nebyla provedena publikace, změna `data_version` ani `status`, záloha, read-only lock ani Neon import.
 
@@ -39,7 +45,7 @@ Hlavní regionální pilíře jsou v datech zastoupeny: Velká Morava (Staré M�
 
 ## Otevřené auditní oblasti
 
-1. Prověřit a doplnit (jen pokud je obhajitelná) polohu u 48 faktů s chybějícím/null `location`; nikdy neodhadovat přesný bod. U každého nullu postupovat podle hierarchie v `prompt_rework.md`; nepřepisovat již neprázdné polohy.
+1. Pokračovat v řešení 42 chybějících/null poloh podle hierarchie v `prompt_audit.md`: nejprve objekt, pak konkrétní lokalita nebo oblastní reprezentant, poté veřejný orientační bod; null až po vyčerpání těchto možností. U každého cíle uvádět pravdivou úroveň přesnosti a zdroj polohy. Nepřepisovat již neprázdné lokace.
 2. Dokončit sémantickou kontrolu cizojazyčných překladů; dosavadní automatická kontrola potvrzuje pouze přítomnost, počty, neprázdnost a českou synchronizaci. U nově upravených záznamů je třeba ještě nezávisle zkontrolovat jazykovou kvalitu a význam.
 3. Prověřit administrativní údaje (sídlo obslužné pošty, okres, kraj) proti autoritám stanoveným Content Standardem.
 4. Dokončit kontrolu zjevných duplicit faktů/názvů/URL napříč blokem a kontrolu přiřazení faktů k PSČ.
@@ -48,6 +54,4 @@ Hlavní regionální pilíře jsou v datech zastoupeny: Velká Morava (Staré M�
 
 ## Checkpoint
 
-Dokončeno v tomto běhu: potvrzení a doplnění Slováckých slavností v 68601; ověření, že Komenského muzeum je již pokryté v 68801; oprava rozměrů mostu a rozšíření dalších šesti krátkých textů v 68724 v masteru a všech šesti překladech; rozšíření 68737/fact_011 v masteru a šesti překladech. Zápisy byly ověřeny cílenými read-backy. V 68724 již není žádný text pod 350 znaky.
-
-Další krok: začít systematické řešení 48 null/missing poloh, po jednom PSČ na DB operaci podle Query Limits; následně sémantika překladů, správní metadata, duplicity a lifecycle.
+Dokončeno v tomto běhu: znovu prostudována pravidla pro null polohy v `prompt_audit.md` a související hierarchie; vyřešeno 6 původně chybějících/null lokací v PSČ 68710, 68711 a 68713 s read-backem. U 68711/fact_007 se pokračuje v mapovém dohledání mokřadu Pod Padělky; null zatím není považován za konečný. Další krok: dokončit 68711/fact_007 a 68724/fact_008, pak pokračovat zbylými cílovými PSČ po jednom DB řádku podle Query Limits.
