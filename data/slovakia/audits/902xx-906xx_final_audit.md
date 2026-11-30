@@ -6,7 +6,7 @@
 - Auditní výsledek: **CONTENT AUDIT PASS — READY FOR PUBLICATION**
 - Po dodatečné kontrole duplicity zajímavostí mezi 90641/90605 a 90645/90877 nebyla zjištěna žádná duplicitní zajímavost. Uživatel výslovně rozhodl, že poštovní/geografické konflikty těchto dvojic se dále neřeší; jejich stávající metadata `postcode_conflict=true` zůstávají pouze informativní.
 - GitHub archiv: opravy zapsány; přesné soubory byly po zápisu znovu načteny a ověřeny.
-- Neon: bez změn; obsahový audit je uzavřen a rozsah je připraven k publikaci. Samotná synchronizace V5 + published dosud neproběhla.
+- Neon: celý rozsah byl publikován jako V5 + `published` do `Europe Explorer / production / neondb.public.slovakia_cap_records`; všech 28 JSON záznamů bylo porovnáno s GitHub archivem a shoda je 28/28.
 - Dropbox: záloha neprovedena; čeká na samostatný výslovný pokyn.
 
 ## Inventář a stav
@@ -44,7 +44,7 @@ Původních 27 JSON záznamů mělo při zahájení `status=validated`. V rámci
 | 90641 | 2 | 0 | new | validated | absent / absent |
 | 90645 | 5 | 2 | validated | validated | absent / absent |
 
-**Souhrn:** 28 záznamů, 209 faktů, 7 jazykových větví, 167 faktů s mapovou lokalitou a 42 záměrně ponechaných `location=null`. Všech 28 záznamů je validated; 0 published; 0 placeholder.
+**Souhrn po publikaci:** 28 záznamů, 209 faktů, 7 jazykových větví, 167 faktů s mapovou lokalitou a 42 záměrně ponechaných `location=null`. Všech 28 záznamů má `data_version=5` a `status=published`; 0 placeholder.
 
 ## Zásadní obsahová rešerše a doplnění
 
@@ -178,8 +178,8 @@ Nezměněné záznamy: 90301, 90603, 90604, 90634, 90635 a 90645.
 
 - Cross-postcode kontrola duplicity zajímavostí pro dvojice 90641/90605 a 90645/90877 je dokončena; nebyly nalezeny duplicity.
 - Poštovní konflikty 90641/90605 a 90645/90877 se na výslovný pokyn uživatele dále neprověřují. Nejsou blokátorem obsahového auditu.
-- **Audit je uzavřen jako READY FOR PUBLICATION.** Všech 28 záznamů zůstává ve stavu `validated`; žádný nebyl předčasně označen jako `published`.
-- Při následném pokynu k publikaci provést synchronizaci V5 + `published` do Neonu. Dropbox backup zůstává samostatným krokem a nebyl proveden.
+- Audit i publikace jsou dokončeny. Všech 28 záznamů je ve V5 a stavu `published`.
+- Neon byl ověřen proti GitHubu: přesná JSON shoda 28/28. Dropbox backup zůstává samostatným krokem a nebyl proveden.
 
 ## Dodatečná obsahová kontrola — 30. 11. 2026
 
@@ -203,3 +203,15 @@ Na výslovný pokyn uživatele byly porovnány pouze zajímavosti a historické 
 - **90645 Štefanov × 90877 Borský Mikuláš:** bez duplicit. Štefanov pokrývá kostel sv. Kateřiny, kapli Sedmibolestné Panny Marie, ropnou těžbu v Sobotských horách, historické mlýny/domácí práci pro šaštínskou kartounku a dějiny obce. Borský Mikuláš pokrývá Jána Hollého, poutní kapli sv. Máří Magdalény, kostel sv. Petra a Pavla, dvě historická sídla s habánskou tradicí a Ságelskou studničku. Žádný totožný objekt, událost ani osobnost se neopakuje.
 - Rozhodnutí uživatele: pokud nejsou duplicity zajímavostí, neřešit dále poštovní konflikty. Proto se nepokračuje v ověřování adresních hranic 90641/90605 ani 90645/90877. Existující `verification.postcode_conflict=true` u 90641 a 90645 se nemění; není to obsahový blokátor.
 - Porovnány aktuální GitHub záznamy `90641.json`, `90605.json`, `90645.json` a `90877.json`; nebyl měněn žádný z těchto čtyř JSON záznamů.
+
+
+## Publikace V5 a synchronizace Neonu — 30. 11. 2026
+
+- Na výslovný pokyn uživatele bylo všech 28 auditovaných záznamů v rozsahu 902xx–906xx převedeno na `data_version=5` a `status=published` v GitHub archivu.
+- Všech 28 záznamů bylo zapsáno do `Europe Explorer`, projekt `dry-rain-69965329`, větev `production`, databáze `neondb`, tabulka `public.slovakia_cap_records`; `workflow_status=published`.
+- Každá položka byla ověřena dotazem na Neon. Následné porovnání kompletního JSON GitHub vs. Neon po normalizaci pořadí klíčů potvrdilo přesnou shodu **28/28**.
+- Ověřeno: 28/28 řádků existuje, `workflow_status=published`, JSON `status=published`, `data_version=5`; 209 faktů celkem.
+- GitHub `data/slovakia/database_index.json` byl aktualizován pro stejných 28 PSČ; pole `city` odpovídají Neon záznamům a `status=published`. Soubor byl načten zpět a ověřen.
+- Před zápisem byla v Neonu vytvořena rollback větev `pre-slovakia-902xx-906xx-publish-20261130` (ID `br-twilight-surf-bgkt097w`).
+- Neon je nyní produkčním zdrojem publikovaných slovenských záznamů pro Europe Explorer. GitHub zůstává archivním zdrojem a verzovací historií.
+- Dropbox backup nebyl proveden.
