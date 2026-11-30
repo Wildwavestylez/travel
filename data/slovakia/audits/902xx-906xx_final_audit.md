@@ -2,16 +2,16 @@
 
 - Datum auditu: 2026-11-30
 - Rozsah zadaný uživatelem: 902xx až 906xx
-- Inventář podle aktuálního `data/slovakia/sequence.json`: 27 záznamů v rozsahu
+- Inventář podle aktuálního `data/slovakia/sequence.json`: 28 záznamů v rozsahu
 - Auditní výsledek: **REVIEW REQUIRED**
-- Otevřené důvody: (1) 90641 je v požadovaném číselném rozsahu, ale chybí v sekvenci i adresáři záznamů; (2) u 90645 zůstává neuzavřené adresní přiřazení osady U Hríchú.
+- Otevřené důvody: (1) u 90641 zůstává neuzavřená přesná hranice mezi adresami 90641 a 90605 v obci Podbranč; (2) u 90645 zůstává neuzavřené adresní přiřazení osady U Hríchú.
 - GitHub archiv: opravy zapsány; přesné soubory byly po zápisu znovu načteny a ověřeny.
 - Neon: bez změn; nebyla udělena výslovná autorizace V5 + published.
 - Dropbox: záloha neprovedena; čeká na samostatný výslovný pokyn.
 
 ## Inventář a stav
 
-Všech 27 existujících JSON záznamů mělo při zahájení `status=validated`. Po auditu zůstává všech 27 ve stavu `validated`. U všech 27 záznamů bylo `data_version` nepřítomné a zůstalo nepřítomné. Žádný záznam nebyl publikován.
+Původních 27 JSON záznamů mělo při zahájení `status=validated`. V rámci následného výslovného pokynu byl nově vytvořen záznam 90641 ve stavu `validated`; aktuálně je v rozsahu 28 záznamů a všech 28 má `status=validated`. U všech 28 záznamů je `data_version` nepřítomné. Žádný záznam nebyl publikován.
 
 | PSČ | Fakta po auditu | Lokace null | Počáteční stav | Konečný stav | data_version před/po |
 |---|---:|---:|---|---|---|
@@ -41,9 +41,10 @@ Všech 27 existujících JSON záznamů mělo při zahájení `status=validated`
 | 90636 | 7 | 0 | validated | validated | absent / absent |
 | 90637 | 8 | 1 | validated | validated | absent / absent |
 | 90638 | 8 | 1 | validated | validated | absent / absent |
+| 90641 | 2 | 0 | new | validated | absent / absent |
 | 90645 | 5 | 2 | validated | validated | absent / absent |
 
-**Souhrn:** 27 záznamů, 206 faktů, 7 jazykových větví, 164 faktů s mapovou lokalitou a 42 záměrně ponechaných `location=null`. Všech 27 záznamů zůstává validated; 0 published; 0 placeholder.
+**Souhrn:** 28 záznamů, 208 faktů, 7 jazykových větví, 166 faktů s mapovou lokalitou a 42 záměrně ponechaných `location=null`. Všech 28 záznamů je validated; 0 published; 0 placeholder.
 
 ## Zásadní obsahová rešerše a doplnění
 
@@ -74,7 +75,7 @@ Všech 27 existujících JSON záznamů mělo při zahájení `status=validated`
 - **90201:** český master byl opraven z chybně slovenského textu do češtiny; `translations.cs` byl zarovnán přesně na český master.
 - **90203:** stejná oprava českého masteru a `translations.cs`.
 - Kontrola ostatních českých masterů nezjistila další jasné slovenské věty ani běžnou slovenskou gramatiku omylem ponechanou v češtině.
-- U všech 27 záznamů zůstává sedm jazykových větví `cs,de,en,es,fr,it,nl`; počty, ID a pořadí faktů souhlasí. `translations.cs` přesně odpovídá masteru. Nové fakty 90605 byly přeloženy do všech sedmi jazyků.
+- U všech 28 záznamů zůstává sedm jazykových větví `cs,de,en,es,fr,it,nl`; počty, ID a pořadí faktů souhlasí. `translations.cs` přesně odpovídá masteru. Nové fakty 90605 a 90641 byly přeloženy do všech sedmi jazyků.
 
 ### Zdrojové registry a schéma
 - Opraveny duplicitní položky URL ve zdrojových registrech záznamů **90602, 90623 a 90636**.
@@ -112,11 +113,14 @@ Všech 27 existujících JSON záznamů mělo při zahájení `status=validated`
 
 ## Geografické a poštovní otevřené body
 
-### 90641 — chybějící záznam v inventáři
-- Číselný rozsah zadaný uživatelem zahrnuje také 90641, ale `sequence.json` ani adresář `data/slovakia/records/` neobsahují `90641.json`.
-- Platnost kódu je potvrzena samostatným oficiálním seznamem Slovenské pošty: Podbranč — 906 41 (`https://tandt.posta.sk/en/files/1305/list-of-non-automated-post-offices.pdf`). Tím je potvrzeno, že nejde o neplatné nebo smyšlené PSČ; stále však chybí jeho databázový záznam a položka v sekvenci.
-- Oficiální a turistické adresní podklady používají 90641 pro některé adresy v obci Podbranč, zatímco obecní dokumenty dokládají adresy v Podzámku pod 90605. Jde o adresní rozdělení v jedné rozsáhlé obci, nikoli o důvod přesouvat Hrad Branč bez ověření.
-- Nový záznam 90641 nebyl vytvořen a sekvence nebyla měněna, protože jde o audit existujících JSONů, nikoli o nové vytvoření sekvence. Před uzavřením celého rozsahu je třeba rozhodnout, zda má být 90641 samostatným geografickým záznamem.
+### 90641 — nově vytvořený záznam a otevřená poštovní hranice
+- Na výslovný pokyn uživatele byl vytvořen a kompletně reworkován `data/slovakia/records/90641.json`; záznam byl přidán do `sequence.json` a `database_index.json` mezi 90638 a 90645. Oba indexy mají po zápisu 1 414 položek a byly načteny zpět k ověření.
+- Geografický základ: rozhodnutí Úřadu pro reguláciu elektronických komunikácií a poštových služieb z 9. 11. 2016 potvrzuje poštu Podbranč 219 s PSČ 906 41 a uvádí, že její služby využívali obyvatelé území o rozloze přibližně 6 km. Oficiální seznam Slovenské pošty uvádí Podbranč 906 41; veřejný registr partnerů veřejného sektora uvádí Lom Podbranč 290, 90641.
+- Zároveň existuje reálný konflikt: současný oficiální web obce a její program rozvoje používají 906 05, stejně jako některé mapové adresní body pro Podbranč 219 a 290; některé oficiální registry a regionální profily používají u těchto adres 906 41. Proto je `verification.postcode_conflict=true`. Potvrzena je existence geografické obslužné oblasti 90641 v Podbranči, nikoli přesná hranice jednotlivých adres mezi 90641 a 90605. Záznam netvrdí, že všech 37 osad obce patří pod 90641.
+- Obsah nového záznamu: `fact_001` popisuje historii Podbranče a kopaničiářskou strukturu 37 rozptýlených osad; `fact_002` dokumentuje lom Podbranč–Majeričky a geologický profil bradlového pásma. Hrad Branč ani příběh vězněných evangelických duchovních se neopakují — zůstávají v 90605.
+- Obě fakta mají doložené mapové body; 7 jazykových větví `cs,de,en,es,fr,it,nl`; `translations.cs` přesně odpovídá českému masteru. Stav `validated`, `data_version` nepřítomné.
+- Zdroje geografického a poštovního ověření: `https://www.teleoff.gov.sk/files/urad/odbory-oddelenia/odbor-regulacie-postovych-sluzieb/vybavene-peticie/vybavene-peticie-za-rok-2016/peticia-c-03_2016--oznamenie-vybaveni.pdf`; `https://tandt.posta.sk/en/files/1305/list-of-non-automated-post-offices.pdf`; `https://rpvs.gov.sk/rpvs/Partner/Partner/DetailPdf/12544`.
+- Hrad Branč zůstává v 90605 podle doložených adres v Podzámku; do 90641 nebyl přesunut ani duplikován.
 
 ### 90645 — U Hríchú
 - U Hríchú je administrativně osadou Štefanova. OSM-odvozené adresní a polygonové přehledy jej spojují s oblastí 90645 i se sousední oblastí 90877; bez konkrétního adresního bodu a potvrzení Slovenské pošty nelze určit, zda jde o dvě rozdílné adresní skupiny, nebo o nepřesnost prostorového modelu.
@@ -129,15 +133,15 @@ Všech 27 existujících JSON záznamů mělo při zahájení `status=validated`
 
 ## Technická kontrola
 
-- Všech 27 JSON souborů se parsuje a odpovídá aktuálnímu slovenskému schématu.
+- Všech 28 JSON souborů se parsuje a odpovídá aktuálnímu slovenskému schématu.
 - Unikátní ID faktů; žádné nepovolené položky; všechny povinné hodnoty přítomny.
-- Všech sedm jazykových větví u všech 27 záznamů má shodný počet, ID a pořadí.
+- Všech sedm jazykových větví u všech 28 záznamů má shodný počet, ID a pořadí.
 - `translations.cs` přesně odpovídá českému masteru.
 - Zdrojové reference jsou přímé URL a každá odpovídá právě jedné položce registru; URL registrů jsou jedinečné.
 - Všechny existující mapové lokality mají platné WGS84 souřadnice, povolený typ/přesnost a přímý URL zdroj polohy.
-- Kontrola zdrojů je strukturální a cílená: nové významné fakty a klíčové geografické spory byly ověřeny konkrétními zdroji; netvrdí se, že byl ručně znovu otevřen každý historický externí odkaz u všech 206 faktů.
-- `database_index.json` nebyl měněn, protože reprezentativní města ani statusy nebyly změněny.
-- `sequence.json` nebyl měněn; chybějící 90641 je uvedeno jako otevřená inventární položka.
+- Kontrola zdrojů je strukturální a cílená: nové významné fakty a klíčové geografické spory byly ověřeny konkrétními zdroji; netvrdí se, že byl ručně znovu otevřen každý historický externí odkaz u všech 208 faktů.
+- `database_index.json` byl aktualizován o záznam 90641 (`city=Podbranč`, `status=validated`); po read-back má 1 414 položek.
+- `sequence.json` byl aktualizován o 90641 mezi 90638 a 90645; po read-back má 1 414 položek.
 
 ## Záznamy změněné v GitHub archivu — read-back blob SHA
 
@@ -166,12 +170,13 @@ Po každém zápisu byl načten přesný soubor zpět a ověřen JSON, status, p
 | 90636 | a016d809f4861744d4484e203e74e088fece19f3 |
 | 90637 | 1381da16b3d7a91ac3c24ae73b5761e838bba05c |
 | 90638 | 8b7b5abc576e0173ffd1e44dfbabef8a860003f5 |
+| 90641 | d880e19a5ab517db5052062acf0baaf5a4283f5d |
 
 Nezměněné záznamy: 90301, 90603, 90604, 90634, 90635 a 90645.
 
 ## Další krok
 
-1. Rozhodnout, zda se má chybějící 90641 doplnit jako samostatný geografický záznam a zařadit do sekvence.
+1. Získat adresní potvrzení Slovenské pošty pro přesné rozdělení adres Podbranče mezi 90641 a 90605; dosavadní oficiální podklady potvrzují obslužnou oblast 90641, nikoli přesný adresní polygon.
 2. Získat adresní potvrzení Slovenské pošty pro U Hríchú a uzavřít geografický konflikt 90645.
 3. Poté zopakovat závěrečný inventář a cross-postcode kontrolu.
 4. Zachovat `validated` až do samostatného výslovného pokynu V5 + published.
