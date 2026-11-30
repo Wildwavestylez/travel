@@ -1,4 +1,626 @@
 {
   "postcode": "1180",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Wien",
+  "district": "Währing",
+  "county": "Wien (Stadt)",
+  "state": "Wien",
+  "district_type": "municipal_district",
+  "representative_place": "Gertrudplatz",
+  "representative_point": {
+    "lat": 48.227,
+    "lon": 16.3406
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Universitätssternwarte Wien: astronomická dominanta otevřená roku 1883",
+      "text": "Nová vídeňská univerzitní hvězdárna v Türkenschanzstraße byla postavena v letech 1873–1878 podle projektu Fellner & Helmer. První pozorování začala roku 1880 a slavnostní otevření se uskutečnilo roku 1883. V době vzniku měla největší čočkový dalekohled na světě, Velký refraktor. Budova patří k nejvýznamnějším historickým astronomickým pracovištím Evropy a dodnes v ní působí astronomové Vídeňské univerzity. Mezinárodní astronomická unie ji uznala jako mimořádné astronomické dědictví.",
+      "category": "science_and_education",
+      "priority": "A",
+      "sources": [
+        "https://astro.univie.ac.at/ueber-uns/geschichte/",
+        "https://geschichte.univie.ac.at/en/gebauede/sternwarte-inst-f-astronomie-ab-2003-auch-das-inst-f-risikoforschung"
+      ],
+      "map_category": "science_site",
+      "location": {
+        "name": "Universitätssternwarte Wien",
+        "lat": 48.2306254,
+        "lon": 16.3357663,
+        "type": "observatory",
+        "accuracy": "exact",
+        "source": "https://geschichte.univie.ac.at/en/gebauede/sternwarte-inst-f-astronomie-ab-2003-auch-das-inst-f-risikoforschung"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Türkenschanzpark: od osmanského opevnění k veřejnému parku",
+      "text": "Vyvýšenina dnešního Türkenschanzparku hrála vojenskou roli při druhém osmanském obléhání Vídně roku 1683, kdy zde osmanské jednotky vybudovaly opevněné postavení. Park vznikl později z iniciativy a s finanční podporou místních obyvatel; veřejnosti byl otevřen roku 1888. V letech 1908–1910 jej město rozšířilo do dnešní podoby. Na ploše přibližně 15 hektarů se střídají rybníky, potoky, vodopády, vzácné dřeviny a památníky. Výraznou dominantou je vyhlídková věž Paulinenwarte. Park propojuje vojenskou historii, městskou krajinářskou tvorbu a přírodní odpočinek.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/tuerkenschanzpark",
+        "https://www.wien.gv.at/freizeit/parknamen-bedeutung",
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-18-2024.pdf"
+      ],
+      "map_category": "park_garden",
+      "location": {
+        "name": "Türkenschanzpark – centrální část",
+        "lat": 48.24705,
+        "lon": 16.33535,
+        "type": "park",
+        "accuracy": "area_representative",
+        "source": "https://www.wien.gv.at/freizeit/tuerkenschanzpark"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Geymüllerschlössel a Pötzleinsdorfer Schlosspark: biedermeier a anglický park",
+      "text": "V Pötzleinsdorfu vznikl na počátku 19. století soubor letního sídla a krajinářského parku spojený s rodinou Geymüllerů. Johann Jakob Geymüller nechal po roce 1808 postavit Geymüllerschlössel jako letní dům. Dnes v něm MAK představuje nábytek a interiérové umění empíru a biedermeieru, včetně vídeňských hodin ze sbírky Franze Sobka. Nedaleký Pötzleinsdorfer Schlosspark začal kolem roku 1800 upravovat Konrad Rosenthal pro bankéře Johanna Heinricha Geymüllera jako soukromý krajinářský park v anglickém stylu. Městu byl odkázán roku 1934 a dnes nabízí historické zahradní stavby, sochy a rozsáhlou zeleň.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.mak.at/jart/prj3/mak-resp/main.jart?content-id=1655819320101&rel=de&reserve-mode=active",
+        "https://www.wien.gv.at/freizeit/poetzleinsdorf-schlosspark",
+        "https://www.wien.gv.at/freizeit/parknamen-bedeutung"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Geymüllerschlössel",
+        "lat": 48.24173,
+        "lon": 16.28648,
+        "type": "historic_villa",
+        "accuracy": "approximate",
+        "source": "https://www.mak.at/jart/prj3/mak-resp/main.jart?content-id=1655819320101&rel=de&reserve-mode=active"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Schubertpark: poslední stopa starého Währingerského hřbitova",
+      "text": "Na místě dnešního Schubertparku se od roku 1769 rozkládal Währingerský obecní hřbitov. Pohřbívali se zde obyvatelé Währingu, Gersthofu, Pötzleinsdorfu a Weinhausu; mezi známými zesnulými byli Ludwig van Beethoven, Franz Schubert, Franz Grillparzer a Johann Nestroy. Hřbitov byl uzavřen roku 1873. Po převodu pozemku na město v roce 1912 se plocha proměnila v park, dokončený v letech 1924–1925. Většina ostatků byla přenesena jinam, ale zachoval se zděný hřbitovní háj s přibližně čtyřiceti biedermeierovskými náhrobky a původními náhrobními místy Beethovena a Schuberta. Jejich ostatky byly přeneseny na Zentralfriedhof roku 1888.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/waehring-schubertpark",
+        "https://presse.wien.gv.at/presse/2014/03/18/waehringer-schubertpark-kulturgeschichte-aus-der-vorstadt"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Schubertpark – historický hřbitovní háj",
+        "lat": 48.23242,
+        "lon": 16.34245,
+        "type": "historic_cemetery",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/freizeit/waehring-schubertpark"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Währinger Cottage: zahradní čtvrť podle anglického vzoru",
+      "text": "Währingerská část vídeňského Cottage vznikala od roku 1872 z iniciativy Wiener Cottage Verein, založeného mimo jiné architektem Heinrichem von Ferstelem. Cílem bylo nabídnout měšťanským rodinám alternativu k přeplněným činžovním domům: samostatné domy s vlastní zahradou, jako zdravější a klidnější formu městského bydlení. Architekt Carl von Borkowski vytvořil pro první etapu typové plány a do roku 1895 působil jako hlavní architekt a stavební ředitel spolku. V prvních dvou desetiletích vznikl charakteristický celek vil a zahrad. Historické Cottage zasahuje do Währingu i Döblingu; tento záznam se týká pouze jeho währingské části.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "https://magazin.wienmuseum.at/150-jahre-wiener-cottage-verein",
+        "https://magazin.wienmuseum.at/ein-aquarellierter-bauplan-des-cottage-viertels",
+        "https://larchiv.at/werke/cottage/"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Währinger Cottage – orientační bod ve vilové čtvrti",
+        "lat": 48.23315,
+        "lon": 16.34525,
+        "type": "architectural_ensemble",
+        "accuracy": "area_representative",
+        "source": "https://magazin.wienmuseum.at/150-jahre-wiener-cottage-verein"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Währinger Tempel: zničená synagoga a paměť židovské komunity",
+      "text": "Židovská obec ve Währingu si na konci 19. století vybudovala vlastní náboženské a společenské centrum. Synagoga v Schopenhauerstraße 39 vznikla v letech 1888–1889 podle návrhu architekta Jakoba Moderna a sloužila také židovským spolkům a dobročinným organizacím. Během listopadového pogromu 9. a 10. listopadu 1938 byla zapálena a zničena; hasičský záznam zachytil zásah, při němž byly okolní domy chráněny, zatímco synagoga hořela. Zbytky stavby byly odstraněny do roku 1940. Na místě dnes stojí připomínková stéla a pamětní deska. Příběh připomíná násilné přerušení života židovské komunity ve Währingu.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.oeaw.ac.at/ikw/shoah-in-waehring/juedische-institutionen",
+        "https://www.oeaw.ac.at/ikw/shoah-in-waehring/juedische-institutionen/synagoge",
+        "https://www.oeaw.ac.at/ikw/shoah-in-waehring/juedische-institutionen/synagoge/novemberpogrom",
+        "https://gams.uni-graz.at/archive/objects/o%3Aderla.vie512/methods/sdef%3ATEI/get?locale=de&mode="
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Bývalý Währinger Tempel, Schopenhauerstraße 39",
+        "lat": 48.22865,
+        "lon": 16.3379,
+        "type": "memorial_site",
+        "accuracy": "approximate",
+        "source": "https://gams.uni-graz.at/archive/objects/o%3Aderla.vie512/methods/sdef%3ATEI/get?locale=de&mode="
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Währing a jeho bývalé vesnice: od vinařského předměstí k městskému obvodu",
+      "text": "Dnešní osmnáctý vídeňský obvod vznikl sloučením několika někdejších samostatných obcí a předměstí. Währing je písemně doložen jako „Warich“ roku 1170, Pötzleinsdorf roku 1112 a Weinhaus roku 1266. K historickým sídlům patřily také Gersthof a části někdejších obcí Neustift am Walde a Salmannsdorf; ty byly roku 1938 připojeny k Döblingu. Währing byl v 16. století významným centrem vídeňského protestantismu a později vinařským a výletním předměstím. V 19. století zde vedle řemeslníků a dělníků vznikala vilová zástavba. Obvod byl vytvořen roku 1850 a k Vídni připojen roku 1892; dnešní hranice byly ustaveny roku 1938.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-18-2024.pdf",
+        "https://www.bezirksmuseum.at/museum/waehring/"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Gertrudplatz – historické jádro Währingu",
+        "lat": 48.227,
+        "lon": 16.3406,
+        "type": "historic_district",
+        "accuracy": "area_representative",
+        "source": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-18-2024.pdf"
+      }
+    },
+    {
+      "id": "fact_008",
+      "title": "Schafbergbad: velké letní koupaliště na svahu Schafbergu",
+      "text": "Na svahu Schafbergu vzniklo v letech 1926–1928 soukromé letní koupaliště, které se stalo oblíbeným výletním cílem obyvatel západní Vídně. Původní areál byl v roce 1969 zbořen a nahrazen novým koupalištěm, otevřeným roku 1974 pod názvem Schafbergbad. Městský areál dnes zabírá přibližně 70 000 metrů čtverečních a patří k největším vídeňským letním koupalištím. Nabízí několik bazénů, skokanskou věž, vodní skluzavku i rozsáhlé plochy pro odpočinek a sport. Jeho historie odráží proměnu městské rekreační infrastruktury od meziválečného soukromého koupání k veřejnému městskému zařízení.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "https://www.wien.gv.at/freizeit/schafbergbad",
+        "https://www.wien.gv.at/pdf/ma53/medien/wa-2024-04.pdf"
+      ],
+      "map_category": "visitor_attraction",
+      "location": {
+        "name": "Schafbergbad",
+        "lat": 48.23345,
+        "lon": 16.2912,
+        "type": "swimming_pool",
+        "accuracy": "exact",
+        "source": "https://www.wien.gv.at/freizeit/schafbergbad"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post – offizieller Filialen-Webdruck vom 22.03.2022 führt Filiale 1180 an Martinstraße 61, 1180 Wien; der aktuelle EDM-Verzeichnisauszug führt 1180 als Wien,Währing. Dies belegt postalische Zuordnung und administrative Ortsbeziehung, nicht eine exakte PLZ-Polygon-Grenze.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post",
+    "postcode_source_dataset": "Österreichische Post Filialen mit Post-Webdruck; EDM Österreichische Postleitzahlen",
+    "postcode_source_release": "Post-Webdruck 22.03.2022; aktueller EDM-Auszug abgerufen 30.11.2026",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Der Post-Webdruck vom 22.03.2022 ordnet die Filiale 1180 der Martinstraße 61 in Wien zu. Die physische Gemeinde ist Wien; der Standort liegt im 18. Gemeindebezirk Währing. Der historische Filialnachweis belegt die Zuordnung und damalige Anschrift, nicht den heutigen Betriebsstatus.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Der aktuelle EDM-PLZ-Verzeichnisauszug ordnet 1180 Wien,Währing zu. Das historische Cottage erstreckt sich über Währing und Döbling; der Datensatz berücksichtigt nur den belegten Währinger Teil. Eine exakte PLZ-Polygonabgrenzung wird nicht behauptet."
+  },
+  "sources": [
+    {
+      "title": "Stadt Wien – Geschichte des 18. Bezirks",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-18-2024.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Filialen mit Post-Webdruck 22.03.2022",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Österreichische Postleitzahlen, aktueller Verzeichnis-Auszug",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?d-49520-p=1&display=plain&seqCode=598c5vaxpkprtj",
+      "type": "official"
+    },
+    {
+      "title": "Universität Wien – Historisches zur Sternwarte",
+      "url": "https://astro.univie.ac.at/ueber-uns/geschichte/",
+      "type": "university"
+    },
+    {
+      "title": "Universität Wien – Sternwarte: Baugeschichte und Lage",
+      "url": "https://geschichte.univie.ac.at/en/gebauede/sternwarte-inst-f-astronomie-ab-2003-auch-das-inst-f-risikoforschung",
+      "type": "university"
+    },
+    {
+      "title": "Stadt Wien – 125 Jahre Universitätssternwarte",
+      "url": "https://presse.wien.gv.at/presse/2008/09/02/waehring-neue-schau-125-jahre-universitaetssternwarte",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Türkenschanzpark",
+      "url": "https://www.wien.gv.at/freizeit/tuerkenschanzpark",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Namen von Wiener Parks",
+      "url": "https://www.wien.gv.at/freizeit/parknamen-bedeutung",
+      "type": "official"
+    },
+    {
+      "title": "MAK – Geymüllerschlössel",
+      "url": "https://www.mak.at/jart/prj3/mak-resp/main.jart?content-id=1655819320101&rel=de&reserve-mode=active",
+      "type": "museum"
+    },
+    {
+      "title": "Stadt Wien – Pötzleinsdorfer Schloßpark",
+      "url": "https://www.wien.gv.at/freizeit/poetzleinsdorf-schlosspark",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Schubertpark",
+      "url": "https://www.wien.gv.at/freizeit/waehring-schubertpark",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Währinger Schubertpark: Kulturgeschichte",
+      "url": "https://presse.wien.gv.at/presse/2014/03/18/waehringer-schubertpark-kulturgeschichte-aus-der-vorstadt",
+      "type": "official"
+    },
+    {
+      "title": "Wien Museum – 150 Jahre Wiener Cottage Verein",
+      "url": "https://magazin.wienmuseum.at/150-jahre-wiener-cottage-verein",
+      "type": "museum"
+    },
+    {
+      "title": "Wien Museum – Bauplan des Cottage-Viertels",
+      "url": "https://magazin.wienmuseum.at/ein-aquarellierter-bauplan-des-cottage-viertels",
+      "type": "museum"
+    },
+    {
+      "title": "LArchiv – Cottage",
+      "url": "https://larchiv.at/werke/cottage/",
+      "type": "specialist"
+    },
+    {
+      "title": "ÖAW – Jüdische Institutionen in Währing",
+      "url": "https://www.oeaw.ac.at/ikw/shoah-in-waehring/juedische-institutionen",
+      "type": "university"
+    },
+    {
+      "title": "ÖAW – Synagoge Währing",
+      "url": "https://www.oeaw.ac.at/ikw/shoah-in-waehring/juedische-institutionen/synagoge",
+      "type": "university"
+    },
+    {
+      "title": "ÖAW – Novemberpogrom in Währing",
+      "url": "https://www.oeaw.ac.at/ikw/shoah-in-waehring/juedische-institutionen/synagoge/novemberpogrom",
+      "type": "university"
+    },
+    {
+      "title": "DERLA – Gedenktafel ehemalige Synagoge Schopenhauerstraße",
+      "url": "https://gams.uni-graz.at/archive/objects/o%3Aderla.vie512/methods/sdef%3ATEI/get?locale=de&mode=",
+      "type": "university"
+    },
+    {
+      "title": "Bezirksmuseum Währing – Bezirksgeschichte",
+      "url": "https://www.bezirksmuseum.at/museum/waehring/",
+      "type": "museum"
+    },
+    {
+      "title": "Stadt Wien – Schafbergbad",
+      "url": "https://www.wien.gv.at/freizeit/schafbergbad",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Schafbergbad: historische Entwicklung",
+      "url": "https://www.wien.gv.at/pdf/ma53/medien/wa-2024-04.pdf",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Gertrudplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Universitätssternwarte Wien: astronomická dominanta otevřená roku 1883",
+          "text": "Nová vídeňská univerzitní hvězdárna v Türkenschanzstraße byla postavena v letech 1873–1878 podle projektu Fellner & Helmer. První pozorování začala roku 1880 a slavnostní otevření se uskutečnilo roku 1883. V době vzniku měla největší čočkový dalekohled na světě, Velký refraktor. Budova patří k nejvýznamnějším historickým astronomickým pracovištím Evropy a dodnes v ní působí astronomové Vídeňské univerzity. Mezinárodní astronomická unie ji uznala jako mimořádné astronomické dědictví."
+        },
+        {
+          "id": "fact_002",
+          "title": "Türkenschanzpark: od osmanského opevnění k veřejnému parku",
+          "text": "Vyvýšenina dnešního Türkenschanzparku hrála vojenskou roli při druhém osmanském obléhání Vídně roku 1683, kdy zde osmanské jednotky vybudovaly opevněné postavení. Park vznikl později z iniciativy a s finanční podporou místních obyvatel; veřejnosti byl otevřen roku 1888. V letech 1908–1910 jej město rozšířilo do dnešní podoby. Na ploše přibližně 15 hektarů se střídají rybníky, potoky, vodopády, vzácné dřeviny a památníky. Výraznou dominantou je vyhlídková věž Paulinenwarte. Park propojuje vojenskou historii, městskou krajinářskou tvorbu a přírodní odpočinek."
+        },
+        {
+          "id": "fact_003",
+          "title": "Geymüllerschlössel a Pötzleinsdorfer Schlosspark: biedermeier a anglický park",
+          "text": "V Pötzleinsdorfu vznikl na počátku 19. století soubor letního sídla a krajinářského parku spojený s rodinou Geymüllerů. Johann Jakob Geymüller nechal po roce 1808 postavit Geymüllerschlössel jako letní dům. Dnes v něm MAK představuje nábytek a interiérové umění empíru a biedermeieru, včetně vídeňských hodin ze sbírky Franze Sobka. Nedaleký Pötzleinsdorfer Schlosspark začal kolem roku 1800 upravovat Konrad Rosenthal pro bankéře Johanna Heinricha Geymüllera jako soukromý krajinářský park v anglickém stylu. Městu byl odkázán roku 1934 a dnes nabízí historické zahradní stavby, sochy a rozsáhlou zeleň."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schubertpark: poslední stopa starého Währingerského hřbitova",
+          "text": "Na místě dnešního Schubertparku se od roku 1769 rozkládal Währingerský obecní hřbitov. Pohřbívali se zde obyvatelé Währingu, Gersthofu, Pötzleinsdorfu a Weinhausu; mezi známými zesnulými byli Ludwig van Beethoven, Franz Schubert, Franz Grillparzer a Johann Nestroy. Hřbitov byl uzavřen roku 1873. Po převodu pozemku na město v roce 1912 se plocha proměnila v park, dokončený v letech 1924–1925. Většina ostatků byla přenesena jinam, ale zachoval se zděný hřbitovní háj s přibližně čtyřiceti biedermeierovskými náhrobky a původními náhrobními místy Beethovena a Schuberta. Jejich ostatky byly přeneseny na Zentralfriedhof roku 1888."
+        },
+        {
+          "id": "fact_005",
+          "title": "Währinger Cottage: zahradní čtvrť podle anglického vzoru",
+          "text": "Währingerská část vídeňského Cottage vznikala od roku 1872 z iniciativy Wiener Cottage Verein, založeného mimo jiné architektem Heinrichem von Ferstelem. Cílem bylo nabídnout měšťanským rodinám alternativu k přeplněným činžovním domům: samostatné domy s vlastní zahradou, jako zdravější a klidnější formu městského bydlení. Architekt Carl von Borkowski vytvořil pro první etapu typové plány a do roku 1895 působil jako hlavní architekt a stavební ředitel spolku. V prvních dvou desetiletích vznikl charakteristický celek vil a zahrad. Historické Cottage zasahuje do Währingu i Döblingu; tento záznam se týká pouze jeho währingské části."
+        },
+        {
+          "id": "fact_006",
+          "title": "Währinger Tempel: zničená synagoga a paměť židovské komunity",
+          "text": "Židovská obec ve Währingu si na konci 19. století vybudovala vlastní náboženské a společenské centrum. Synagoga v Schopenhauerstraße 39 vznikla v letech 1888–1889 podle návrhu architekta Jakoba Moderna a sloužila také židovským spolkům a dobročinným organizacím. Během listopadového pogromu 9. a 10. listopadu 1938 byla zapálena a zničena; hasičský záznam zachytil zásah, při němž byly okolní domy chráněny, zatímco synagoga hořela. Zbytky stavby byly odstraněny do roku 1940. Na místě dnes stojí připomínková stéla a pamětní deska. Příběh připomíná násilné přerušení života židovské komunity ve Währingu."
+        },
+        {
+          "id": "fact_007",
+          "title": "Währing a jeho bývalé vesnice: od vinařského předměstí k městskému obvodu",
+          "text": "Dnešní osmnáctý vídeňský obvod vznikl sloučením několika někdejších samostatných obcí a předměstí. Währing je písemně doložen jako „Warich“ roku 1170, Pötzleinsdorf roku 1112 a Weinhaus roku 1266. K historickým sídlům patřily také Gersthof a části někdejších obcí Neustift am Walde a Salmannsdorf; ty byly roku 1938 připojeny k Döblingu. Währing byl v 16. století významným centrem vídeňského protestantismu a později vinařským a výletním předměstím. V 19. století zde vedle řemeslníků a dělníků vznikala vilová zástavba. Obvod byl vytvořen roku 1850 a k Vídni připojen roku 1892; dnešní hranice byly ustaveny roku 1938."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schafbergbad: velké letní koupaliště na svahu Schafbergu",
+          "text": "Na svahu Schafbergu vzniklo v letech 1926–1928 soukromé letní koupaliště, které se stalo oblíbeným výletním cílem obyvatel západní Vídně. Původní areál byl v roce 1969 zbořen a nahrazen novým koupalištěm, otevřeným roku 1974 pod názvem Schafbergbad. Městský areál dnes zabírá přibližně 70 000 metrů čtverečních a patří k největším vídeňským letním koupalištím. Nabízí několik bazénů, skokanskou věž, vodní skluzavku i rozsáhlé plochy pro odpočinek a sport. Jeho historie odráží proměnu městské rekreační infrastruktury od meziválečného soukromého koupání k veřejnému městskému zařízení."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Gertrudplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Vienna University Observatory: an astronomical landmark opened in 1883",
+          "text": "The new Vienna University Observatory on Türkenschanzstraße was built between 1873 and 1878 to designs by Fellner & Helmer. Observations began in 1880 and the official opening took place in 1883. At the time, it housed the world’s largest refracting telescope, the Great Refractor. The building is one of Europe’s major historic astronomical research sites, and astronomers at the University of Vienna still work there. The International Astronomical Union has recognised it as outstanding astronomical heritage."
+        },
+        {
+          "id": "fact_002",
+          "title": "Türkenschanz Park: from Ottoman fortification to public park",
+          "text": "The elevated ground of today’s Türkenschanz Park played a military role during the second Ottoman siege of Vienna in 1683, when Ottoman troops built a fortified position here. The park itself came later, created at the initiative and with financial support of local residents; it opened in 1888. The City of Vienna expanded it between 1908 and 1910. Covering about 15 hectares, it contains ponds, streams, waterfalls, rare trees and memorials. Its best-known landmark is the Paulinenwarte observation tower. The park combines military history, urban landscape design and outdoor recreation."
+        },
+        {
+          "id": "fact_003",
+          "title": "Geymüllerschlössel and Pötzleinsdorf Palace Park: Biedermeier and the English garden",
+          "text": "In Pötzleinsdorf, a summer residence and landscape park developed around 1800 under the Geymüller banking family. Johann Jakob Geymüller commissioned the Geymüllerschlössel after 1808 as a summer house. Today, the MAK presents Empire and Biedermeier furniture and interior arts there, including Viennese clocks from the Franz Sobek collection. Nearby Pötzleinsdorf Palace Park was laid out around 1800 by Konrad Rosenthal for banker Johann Heinrich Geymüller as a private English-style landscape garden. It was bequeathed to the city in 1934 and now offers historic garden structures, statues and extensive green space."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schubert Park: the last trace of the old Währing cemetery",
+          "text": "The site of today’s Schubert Park was occupied from 1769 by the Währing local cemetery. Residents of Währing, Gersthof, Pötzleinsdorf and Weinhaus were buried here; famous names included Ludwig van Beethoven, Franz Schubert, Franz Grillparzer and Johann Nestroy. The cemetery closed in 1873. After the land passed to the city in 1912, it was converted into a park, completed in 1924–1925. Most remains were transferred elsewhere, but a walled cemetery enclosure with about forty Biedermeier tombs survives, along with the original grave sites of Beethoven and Schubert. Their remains were moved to Vienna’s Zentralfriedhof in 1888."
+        },
+        {
+          "id": "fact_005",
+          "title": "Währing Cottage: a garden suburb inspired by England",
+          "text": "The Währing section of Vienna’s Cottage district began in 1872 through the Wiener Cottage Verein, founded with the involvement of architect Heinrich von Ferstel. Its aim was to offer middle-class families an alternative to overcrowded tenements: detached houses with private gardens, designed as a healthier and quieter form of urban living. Architect Carl von Borkowski created standard plans for the first phase and served as the association’s chief architect until 1895. A distinctive ensemble of villas and gardens emerged. The historic Cottage district crosses the boundary between Währing and Döbling; this record concerns its Währing section."
+        },
+        {
+          "id": "fact_006",
+          "title": "Währing Temple: a destroyed synagogue and the memory of Jewish community life",
+          "text": "At the end of the 19th century, Währing’s Jewish community built its own religious and social centre. The synagogue at Schopenhauerstraße 39 was constructed in 1888–1889 to designs by architect Jakob Modern and also served Jewish associations and charities. During the November pogrom of 9–10 November 1938, it was set alight and destroyed; the fire brigade’s log recorded that neighbouring houses were protected while the synagogue was left to burn. The remains were removed by 1940. A memorial stele and plaque now commemorate the site. Its story recalls the violent rupture of Jewish community life in Währing."
+        },
+        {
+          "id": "fact_007",
+          "title": "Währing and its former villages: from wine-growing suburb to urban district",
+          "text": "Today’s 18th district of Vienna was formed by merging several former independent villages and suburbs. Währing is documented as ‘Warich’ in 1170, Pötzleinsdorf in 1112 and Weinhaus in 1266. Other historic settlements included Gersthof and parts of Neustift am Walde and Salmannsdorf; the latter two were transferred to Döbling in 1938. In the 16th century Währing was an important centre of Protestantism and later became a wine-growing and excursion suburb. Villas developed alongside workshops and workers’ housing in the 19th century. The district was established in 1850 and incorporated into Vienna in 1892; its present boundaries were set in 1938."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schafbergbad: a large outdoor swimming complex on the Schafberg slope",
+          "text": "A private summer swimming pool was built on the Schafberg slope between 1926 and 1928 and became a popular destination for western Vienna. The original complex was demolished in 1969 and replaced by a new pool, which opened in 1974 as Schafbergbad. Today the municipal facility covers about 70,000 square metres and is one of Vienna’s largest outdoor pools. It offers several pools, a diving tower, a water slide and extensive areas for relaxation and sport. Its history reflects the shift from interwar private bathing to a public municipal facility."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Gertrudplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Universitätssternwarte Wien: astronomisches Wahrzeichen seit 1883",
+          "text": "Die neue Wiener Universitätssternwarte in der Türkenschanzstraße wurde 1873 bis 1878 nach Plänen von Fellner & Helmer errichtet. Der Beobachtungsbetrieb begann 1880, die offizielle Eröffnung erfolgte 1883. Zur damaligen Ausstattung gehörte das größte Linsenfernrohr der Welt, der Große Refraktor. Das Gebäude zählt zu Europas bedeutenden historischen astronomischen Forschungsstätten; bis heute arbeiten dort Astronomen der Universität Wien. Die Internationale Astronomische Union hat die Sternwarte als herausragendes astronomisches Kulturerbe anerkannt."
+        },
+        {
+          "id": "fact_002",
+          "title": "Türkenschanzpark: von der osmanischen Schanze zur öffentlichen Parkanlage",
+          "text": "Die Anhöhe des heutigen Türkenschanzparks spielte während der zweiten osmanischen Belagerung Wiens 1683 eine militärische Rolle: Osmanische Truppen errichteten hier eine befestigte Stellung. Der Park entstand später auf Initiative und mit finanzieller Unterstützung der Anrainer und wurde 1888 eröffnet. Zwischen 1908 und 1910 erweiterte ihn die Stadt Wien. Auf rund 15 Hektar finden sich Teiche, Bäche, Wasserfälle, seltene Gehölze und Denkmäler. Zu den bekanntesten Wahrzeichen zählt die Paulinenwarte. Der Park verbindet Militärgeschichte, Gartenkunst und Naherholung."
+        },
+        {
+          "id": "fact_003",
+          "title": "Geymüllerschlössel und Pötzleinsdorfer Schlosspark: Biedermeier und englischer Landschaftsgarten",
+          "text": "In Pötzleinsdorf entstand um 1800 ein Ensemble aus Sommerhaus und Landschaftspark im Umfeld der Bankiersfamilie Geymüller. Johann Jakob Geymüller ließ das Geymüllerschlössel nach 1808 als Sommergebäude errichten. Heute zeigt das MAK dort Möbel und Innenraumkunst des Empire und Biedermeier, darunter Wiener Uhren aus der Sammlung Franz Sobek. Der nahe Pötzleinsdorfer Schlosspark wurde um 1800 von Konrad Rosenthal für Johann Heinrich Geymüller als privater englischer Landschaftsgarten gestaltet. 1934 wurde er der Stadt vermacht; heute bietet er historische Gartenbauten, Statuen und Grünflächen."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schubertpark: die letzte Spur des alten Währinger Ortsfriedhofs",
+          "text": "Auf dem Gelände des heutigen Schubertparks befand sich ab 1769 der Währinger Ortsfriedhof. Hier wurden Einwohner von Währing, Gersthof, Pötzleinsdorf und Weinhaus bestattet; zu den berühmten Namen zählten Beethoven, Schubert, Grillparzer und Nestroy. Der Friedhof wurde 1873 geschlossen. Nachdem das Gelände 1912 in den Besitz der Stadt gelangt war, entstand daraus ein Park, der 1924–1925 fertiggestellt wurde. Die meisten sterblichen Überreste wurden überführt, doch ein ummauerter Gräberhain mit rund vierzig Biedermeier-Grabmälern blieb erhalten. Beethovens und Schuberts Gebeine waren bereits 1888 auf den Zentralfriedhof überführt worden."
+        },
+        {
+          "id": "fact_005",
+          "title": "Währinger Cottage: eine Gartenstadt nach englischem Vorbild",
+          "text": "Der Währinger Teil des Wiener Cottage-Viertels entstand ab 1872 auf Initiative des Wiener Cottage Vereins, an dessen Gründung Architekt Heinrich von Ferstel beteiligt war. Ziel war eine Alternative zu überfüllten Zinshäusern: freistehende Häuser mit eigenen Gärten als gesündere und ruhigere Wohnform. Carl von Borkowski entwickelte die ersten Normalpläne und war bis 1895 Chefarchitekt des Vereins. So entstand ein charakteristisches Ensemble aus Villen und Gärten. Das historische Cottage reicht über die Bezirksgrenze von Währing und Döbling; dieser Eintrag behandelt nur den Währinger Teil."
+        },
+        {
+          "id": "fact_006",
+          "title": "Währinger Tempel: zerstörte Synagoge und Erinnerung an jüdisches Gemeindeleben",
+          "text": "Ende des 19. Jahrhunderts errichtete die jüdische Gemeinde in Währing ein eigenes religiöses und gesellschaftliches Zentrum. Die Synagoge in der Schopenhauerstraße 39 wurde 1888–1889 nach Plänen von Jakob Modern gebaut und diente auch jüdischen Vereinen und Wohltätigkeitsorganisationen. Während des Novemberpogroms am 9. und 10. November 1938 wurde sie in Brand gesetzt und zerstört. Das Feuerwehr-Brandbuch dokumentiert, dass die umliegenden Häuser geschützt wurden, während die Synagoge brennen gelassen wurde. Die Reste wurden bis 1940 abgetragen. Heute erinnern eine Gedenkstele und eine Gedenktafel an den Standort."
+        },
+        {
+          "id": "fact_007",
+          "title": "Währing und seine ehemaligen Dörfer: vom Weinbauvorort zum Stadtbezirk",
+          "text": "Der heutige 18. Wiener Gemeindebezirk entstand durch den Zusammenschluss mehrerer ehemals selbstständiger Gemeinden und Vororte. Währing ist 1170 als „Warich“, Pötzleinsdorf 1112 und Weinhaus 1266 urkundlich belegt. Dazu gehörten Gersthof sowie Teile von Neustift am Walde und Salmannsdorf; diese kamen 1938 zu Döbling. Im 16. Jahrhundert war Währing ein Zentrum des Wiener Protestantismus und später ein Weinbau- und Ausflugsvorort. Im 19. Jahrhundert entstanden Villen neben Handwerksbetrieben und Arbeiterquartieren. Der Bezirk wurde 1850 geschaffen und 1892 nach Wien eingemeindet; seine heutigen Grenzen wurden 1938 festgelegt."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schafbergbad: großes Sommerbad am Hang des Schafbergs",
+          "text": "Am Hang des Schafbergs entstand zwischen 1926 und 1928 ein privates Sommerbad. Die ursprüngliche Anlage wurde 1969 abgetragen und durch ein neues Bad ersetzt, das 1974 unter dem Namen Schafbergbad eröffnet wurde. Die städtische Anlage umfasst heute rund 70.000 Quadratmeter und zählt zu den größten Sommerbädern Wiens. Sie bietet mehrere Becken, einen Sprungturm, eine Wasserrutsche und große Erholungsflächen. Die Geschichte zeigt den Wandel vom privaten Bad der Zwischenkriegszeit zur öffentlichen kommunalen Einrichtung."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Gertrudplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Observatorio Universitario de Viena: referente astronómico inaugurado en 1883",
+          "text": "El nuevo Observatorio Universitario de Viena, en Türkenschanzstraße, se construyó entre 1873 y 1878 según los planos de Fellner & Helmer. Las observaciones comenzaron en 1880 y la inauguración oficial tuvo lugar en 1883. Albergaba entonces el mayor telescopio refractor del mundo, el Gran Refractor. El edificio es uno de los centros históricos de investigación astronómica más importantes de Europa y todavía trabajan allí astrónomos de la Universidad de Viena. La Unión Astronómica Internacional lo reconoce como patrimonio astronómico destacado."
+        },
+        {
+          "id": "fact_002",
+          "title": "Parque Türkenschanz: de fortificación otomana a parque público",
+          "text": "La elevación donde hoy se encuentra el parque Türkenschanz desempeñó un papel militar durante el segundo asedio otomano de Viena en 1683, cuando se construyó aquí una posición fortificada. El parque nació mucho después, por iniciativa y con financiación de los vecinos, y abrió en 1888. La ciudad lo amplió entre 1908 y 1910. En unas 15 hectáreas reúne estanques, arroyos, cascadas, árboles poco comunes y monumentos. Uno de sus elementos más conocidos es la torre Paulinenwarte. Combina historia militar, diseño paisajístico y ocio al aire libre."
+        },
+        {
+          "id": "fact_003",
+          "title": "Geymüllerschlössel y parque de Pötzleinsdorf: Biedermeier y jardín inglés",
+          "text": "En Pötzleinsdorf se desarrolló hacia 1800 un conjunto de residencia de verano y parque vinculado a la familia Geymüller. Johann Jakob Geymüller encargó el Geymüllerschlössel después de 1808 como casa de verano. Hoy el MAK presenta allí muebles y artes decorativas del Imperio y del Biedermeier, incluidos relojes vieneses de la colección Franz Sobek. El parque cercano fue diseñado hacia 1800 por Konrad Rosenthal para Johann Heinrich Geymüller como jardín paisajístico inglés. Fue legado a la ciudad en 1934 y hoy ofrece construcciones históricas, esculturas y zonas verdes."
+        },
+        {
+          "id": "fact_004",
+          "title": "Parque Schubert: el último vestigio del antiguo cementerio de Währing",
+          "text": "Desde 1769, el terreno del actual parque Schubert estuvo ocupado por el cementerio local de Währing. Allí fueron enterrados vecinos de Währing, Gersthof, Pötzleinsdorf y Weinhaus; entre los nombres célebres estaban Beethoven, Schubert, Grillparzer y Nestroy. El cementerio cerró en 1873. Tras pasar el terreno a la ciudad en 1912, se transformó en parque, terminado en 1924–1925. La mayoría de los restos fueron trasladados, pero se conservó un recinto amurallado con unas cuarenta tumbas Biedermeier. Los restos de Beethoven y Schubert habían sido trasladados al Zentralfriedhof en 1888."
+        },
+        {
+          "id": "fact_005",
+          "title": "Cottage de Währing: un barrio jardín inspirado en Inglaterra",
+          "text": "La parte de Währing del barrio Cottage comenzó a desarrollarse en 1872 por iniciativa del Wiener Cottage Verein, fundado con la participación del arquitecto Heinrich von Ferstel. Su objetivo era ofrecer una alternativa a los bloques de alquiler superpoblados: casas independientes con jardines propios. Carl von Borkowski creó planos tipo para la primera etapa y dirigió la arquitectura del proyecto hasta 1895. Surgió así un conjunto característico de villas y jardines. El Cottage histórico atraviesa el límite entre Währing y Döbling; este registro se refiere solo a su parte de Währing."
+        },
+        {
+          "id": "fact_006",
+          "title": "Templo de Währing: una sinagoga destruida y la memoria de la comunidad judía",
+          "text": "A finales del siglo XIX, la comunidad judía de Währing construyó su propio centro religioso y social. La sinagoga de Schopenhauerstraße 39 se levantó en 1888–1889 según el proyecto de Jakob Modern y también acogió asociaciones y organizaciones benéficas. Durante el pogromo del 9 y 10 de noviembre de 1938 fue incendiada y destruida. El registro de los bomberos documentó que se protegieron las casas vecinas mientras se dejaba arder la sinagoga. Los restos fueron retirados antes de 1940. Hoy una estela y una placa conmemorativas recuerdan el lugar."
+        },
+        {
+          "id": "fact_007",
+          "title": "Währing y sus antiguos pueblos: de suburbio vitícola a distrito urbano",
+          "text": "El actual distrito 18 de Viena se formó mediante la unión de varias localidades antes independientes. Währing aparece documentado como «Warich» en 1170, Pötzleinsdorf en 1112 y Weinhaus en 1266. También estaban Gersthof y partes de Neustift am Walde y Salmannsdorf, incorporadas a Döbling en 1938. En el siglo XVI Währing fue un centro del protestantismo vienés y más tarde un suburbio vitícola y de excursiones. En el siglo XIX surgieron villas junto a talleres y barrios obreros. El distrito se creó en 1850 y se incorporó a Viena en 1892; sus límites actuales se establecieron en 1938."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schafbergbad: una gran piscina de verano en la ladera del Schafberg",
+          "text": "Entre 1926 y 1928 se construyó en la ladera del Schafberg una piscina privada de verano. El complejo original fue demolido en 1969 y sustituido por una nueva piscina, inaugurada en 1974 como Schafbergbad. Hoy la instalación municipal ocupa unos 70.000 metros cuadrados y es una de las mayores piscinas al aire libre de Viena. Cuenta con varias piscinas, trampolín, tobogán acuático y zonas de descanso y deporte. Su historia refleja el paso del baño privado de entreguerras a un servicio público municipal."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Gertrudplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Observatoire universitaire de Vienne : haut lieu de l’astronomie ouvert en 1883",
+          "text": "Le nouvel observatoire universitaire de Vienne, dans la Türkenschanzstraße, fut construit entre 1873 et 1878 sur les plans de Fellner & Helmer. Les observations commencèrent en 1880 et l’inauguration officielle eut lieu en 1883. Il abritait alors la plus grande lunette astronomique du monde, le Grand Réfracteur. Le bâtiment compte parmi les principaux sites historiques de recherche astronomique d’Europe et des astronomes de l’Université de Vienne y travaillent encore. L’Union astronomique internationale l’a reconnu comme patrimoine astronomique exceptionnel."
+        },
+        {
+          "id": "fact_002",
+          "title": "Türkenschanzpark : d’une fortification ottomane à un parc public",
+          "text": "La hauteur où se trouve aujourd’hui le Türkenschanzpark joua un rôle militaire lors du second siège ottoman de Vienne en 1683, lorsque les troupes y établirent une position fortifiée. Le parc fut créé plus tard à l’initiative des habitants et grâce à leur soutien financier ; il ouvrit en 1888. La ville l’agrandit entre 1908 et 1910. Sur environ 15 hectares se succèdent étangs, ruisseaux, cascades, arbres rares et monuments. La tour panoramique Paulinenwarte en est l’un des repères connus. Le parc associe histoire militaire, art paysager et loisirs."
+        },
+        {
+          "id": "fact_003",
+          "title": "Geymüllerschlössel et parc de Pötzleinsdorf : Biedermeier et jardin anglais",
+          "text": "À Pötzleinsdorf, un ensemble de résidence d’été et de parc paysager se développa autour de 1800 dans l’entourage de la famille Geymüller. Johann Jakob Geymüller fit construire le Geymüllerschlössel après 1808. Le MAK y présente aujourd’hui des meubles et arts d’intérieur de l’Empire et du Biedermeier, notamment des horloges viennoises de la collection Franz Sobek. Le parc voisin fut aménagé vers 1800 par Konrad Rosenthal pour Johann Heinrich Geymüller comme jardin anglais. Légué à la ville en 1934, il offre des constructions historiques, des statues et de vastes espaces verts."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schubertpark : dernier vestige de l’ancien cimetière de Währing",
+          "text": "À partir de 1769, le site de l’actuel Schubertpark accueillit le cimetière de Währing. Les habitants de Währing, Gersthof, Pötzleinsdorf et Weinhaus y furent enterrés ; parmi les noms célèbres figuraient Beethoven, Schubert, Grillparzer et Nestroy. Le cimetière ferma en 1873. Après le transfert du terrain à la ville en 1912, il fut transformé en parc, achevé en 1924–1925. La plupart des dépouilles furent transférées, mais un enclos funéraire avec une quarantaine de tombes Biedermeier fut conservé. Les restes de Beethoven et Schubert avaient été transférés au Zentralfriedhof en 1888."
+        },
+        {
+          "id": "fact_005",
+          "title": "Cottage de Währing : un quartier-jardin inspiré de l’Angleterre",
+          "text": "La partie de Währing du quartier viennois du Cottage commença à se développer en 1872 à l’initiative du Wiener Cottage Verein, fondé notamment avec l’architecte Heinrich von Ferstel. Son objectif était d’offrir une alternative aux immeubles locatifs surpeuplés : des maisons individuelles avec jardin. Carl von Borkowski conçut les plans types de la première phase et dirigea l’architecture du projet jusqu’en 1895. Un ensemble caractéristique de villas et de jardins vit ainsi le jour. Le Cottage historique franchit la limite entre Währing et Döbling ; cette notice concerne sa partie de Währing."
+        },
+        {
+          "id": "fact_006",
+          "title": "Temple de Währing : une synagogue détruite et la mémoire de la communauté juive",
+          "text": "À la fin du XIXe siècle, la communauté juive de Währing construisit son propre centre religieux et social. La synagogue du 39 Schopenhauerstraße fut édifiée en 1888–1889 sur les plans de Jakob Modern et accueillait aussi des associations juives. Lors du pogrom des 9 et 10 novembre 1938, elle fut incendiée et détruite. Le registre des pompiers indique que les maisons voisines furent protégées tandis que la synagogue était laissée aux flammes. Les vestiges furent enlevés avant 1940. Une stèle et une plaque commémoratives rappellent aujourd’hui le site."
+        },
+        {
+          "id": "fact_007",
+          "title": "Währing et ses anciens villages : d’un faubourg viticole à un quartier urbain",
+          "text": "Le 18e arrondissement actuel de Vienne fut constitué par la réunion de plusieurs villages autrefois indépendants. Währing est attesté sous le nom de « Warich » en 1170, Pötzleinsdorf en 1112 et Weinhaus en 1266. Il comprenait aussi Gersthof et des parties de Neustift am Walde et Salmannsdorf, rattachées à Döbling en 1938. Au XVIe siècle, Währing fut un centre du protestantisme viennois, puis un faubourg viticole et de promenade. Au XIXe siècle, des villas se développèrent à côté des ateliers et quartiers ouvriers. L’arrondissement fut créé en 1850 et intégré à Vienne en 1892 ; ses limites actuelles furent fixées en 1938."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schafbergbad : grande piscine d’été sur le versant du Schafberg",
+          "text": "Une piscine d’été privée fut aménagée sur le versant du Schafberg entre 1926 et 1928. L’installation d’origine fut démolie en 1969 et remplacée par une nouvelle piscine, ouverte en 1974 sous le nom de Schafbergbad. Aujourd’hui, cet équipement municipal couvre environ 70 000 mètres carrés et compte parmi les plus grandes piscines de plein air de Vienne. Il comprend plusieurs bassins, un plongeoir, un toboggan et de vastes espaces de détente et de sport. Son histoire illustre le passage des bains privés de l’entre-deux-guerres à un équipement public municipal."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Gertrudplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Osservatorio universitario di Vienna: punto di riferimento astronomico inaugurato nel 1883",
+          "text": "Il nuovo osservatorio universitario di Vienna, in Türkenschanzstraße, fu costruito tra il 1873 e il 1878 su progetto di Fellner & Helmer. Le osservazioni iniziarono nel 1880 e l’inaugurazione ufficiale ebbe luogo nel 1883. All’epoca ospitava il più grande telescopio rifrattore del mondo, il Grande Riffrattore. L’edificio è uno dei principali siti storici di ricerca astronomica in Europa e vi lavorano ancora gli astronomi dell’Università di Vienna. L’Unione Astronomica Internazionale lo ha riconosciuto come patrimonio astronomico eccezionale."
+        },
+        {
+          "id": "fact_002",
+          "title": "Türkenschanzpark: da fortificazione ottomana a parco pubblico",
+          "text": "L’altura dell’attuale Türkenschanzpark ebbe un ruolo militare durante il secondo assedio ottomano di Vienna del 1683, quando vi fu costruita una posizione fortificata. Il parco nacque più tardi su iniziativa e con il sostegno finanziario degli abitanti e fu aperto nel 1888. Tra il 1908 e il 1910 la città lo ampliò. Su circa 15 ettari si alternano stagni, ruscelli, cascate, alberi rari e monumenti. Uno dei punti di riferimento è la torre panoramica Paulinenwarte. Il parco unisce storia militare, arte dei giardini e svago."
+        },
+        {
+          "id": "fact_003",
+          "title": "Geymüllerschlössel e parco di Pötzleinsdorf: Biedermeier e giardino inglese",
+          "text": "A Pötzleinsdorf, intorno al 1800, si sviluppò un complesso di residenza estiva e parco paesaggistico legato alla famiglia Geymüller. Johann Jakob Geymüller fece costruire il Geymüllerschlössel dopo il 1808. Oggi il MAK vi espone mobili e arti decorative dell’Impero e del Biedermeier, compresi orologi viennesi della collezione Franz Sobek. Il vicino parco fu progettato intorno al 1800 da Konrad Rosenthal per Johann Heinrich Geymüller come giardino inglese. Donato alla città nel 1934, offre strutture storiche, statue e aree verdi."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schubertpark: l’ultima traccia del vecchio cimitero di Währing",
+          "text": "Dal 1769 il terreno dell’attuale Schubertpark ospitò il cimitero locale di Währing. Qui venivano sepolti gli abitanti di Währing, Gersthof, Pötzleinsdorf e Weinhaus; tra i nomi noti figuravano Beethoven, Schubert, Grillparzer e Nestroy. Il cimitero fu chiuso nel 1873. Dopo il passaggio del terreno alla città nel 1912, l’area fu trasformata in parco, completato nel 1924–1925. La maggior parte dei resti fu trasferita, ma è rimasto un recinto murato con circa quaranta tombe Biedermeier. Le spoglie di Beethoven e Schubert erano già state trasferite al Zentralfriedhof nel 1888."
+        },
+        {
+          "id": "fact_005",
+          "title": "Cottage di Währing: quartiere-giardino ispirato all’Inghilterra",
+          "text": "La parte di Währing del quartiere viennese Cottage iniziò a svilupparsi dal 1872 su iniziativa del Wiener Cottage Verein, fondato anche con la partecipazione dell’architetto Heinrich von Ferstel. L’obiettivo era offrire un’alternativa ai palazzi d’affitto sovraffollati: case indipendenti con giardino. Carl von Borkowski elaborò i progetti standard della prima fase e diresse l’architettura del progetto fino al 1895. Nacque così un insieme caratteristico di ville e giardini. Il Cottage storico attraversa il confine tra Währing e Döbling; questa scheda riguarda solo la parte di Währing."
+        },
+        {
+          "id": "fact_006",
+          "title": "Tempio di Währing: una sinagoga distrutta e la memoria della comunità ebraica",
+          "text": "Alla fine del XIX secolo la comunità ebraica di Währing costruì un proprio centro religioso e sociale. La sinagoga in Schopenhauerstraße 39 fu realizzata nel 1888–1889 su progetto di Jakob Modern e ospitava anche associazioni ebraiche. Durante il pogrom del 9 e 10 novembre 1938 fu incendiata e distrutta. Il registro dei vigili del fuoco documentò che furono protette le case vicine mentre la sinagoga veniva lasciata bruciare. I resti furono rimossi entro il 1940. Oggi una stele e una targa commemorativa ricordano il luogo."
+        },
+        {
+          "id": "fact_007",
+          "title": "Währing e i suoi antichi villaggi: da sobborgo viticolo a quartiere urbano",
+          "text": "L’attuale 18º distretto di Vienna nacque dall’unione di diversi villaggi un tempo autonomi. Währing è attestata come «Warich» nel 1170, Pötzleinsdorf nel 1112 e Weinhaus nel 1266. Vi erano anche Gersthof e parti di Neustift am Walde e Salmannsdorf, assegnate a Döbling nel 1938. Nel XVI secolo Währing fu un centro del protestantesimo viennese e in seguito un sobborgo viticolo e meta di escursioni. Nel XIX secolo sorsero ville accanto a laboratori e quartieri operai. Il distretto fu istituito nel 1850 e incorporato a Vienna nel 1892; gli attuali confini furono definiti nel 1938."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schafbergbad: grande piscina estiva sul pendio dello Schafberg",
+          "text": "Tra il 1926 e il 1928 sul pendio dello Schafberg fu costruita una piscina estiva privata. L’impianto originario fu demolito nel 1969 e sostituito da una nuova piscina, inaugurata nel 1974 con il nome di Schafbergbad. Oggi la struttura comunale occupa circa 70.000 metri quadrati ed è una delle più grandi piscine all’aperto di Vienna. Offre diverse vasche, una torre per i tuffi, uno scivolo e ampie aree per il riposo e lo sport. La sua storia riflette il passaggio dai bagni privati del periodo tra le due guerre a un servizio pubblico."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Gertrudplatz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Universiteitssterrenwacht Wenen: astronomisch herkenningspunt geopend in 1883",
+          "text": "De nieuwe Universiteitssterrenwacht van Wenen aan de Türkenschanzstraße werd tussen 1873 en 1878 gebouwd naar een ontwerp van Fellner & Helmer. De waarnemingen begonnen in 1880 en de officiële opening vond plaats in 1883. Destijds stond hier de grootste lenzentelescoop ter wereld, de Grote Refractor. Het gebouw is een belangrijke historische astronomische onderzoeksplek in Europa; astronomen van de Universiteit van Wenen werken er nog steeds. De Internationale Astronomische Unie heeft de sterrenwacht erkend als bijzonder astronomisch erfgoed."
+        },
+        {
+          "id": "fact_002",
+          "title": "Türkenschanzpark: van Ottomaanse versterking tot openbaar park",
+          "text": "De verhoging waar tegenwoordig het Türkenschanzpark ligt, speelde een militaire rol tijdens het tweede Ottomaanse beleg van Wenen in 1683. Er werd toen een versterkte positie aangelegd. Het park ontstond later op initiatief en met financiële steun van buurtbewoners en werd in 1888 geopend. Tussen 1908 en 1910 breidde de stad het uit. Op ongeveer 15 hectare liggen vijvers, beekjes, watervallen, bijzondere bomen en monumenten. Een bekend herkenningspunt is de uitkijktoren Paulinenwarte. Het park verbindt militaire geschiedenis met landschapsarchitectuur en recreatie."
+        },
+        {
+          "id": "fact_003",
+          "title": "Geymüllerschlössel en het park van Pötzleinsdorf: Biedermeier en Engelse landschapstuin",
+          "text": "In Pötzleinsdorf ontstond rond 1800 een ensemble van zomerverblijf en landschapspark rond de bankiersfamilie Geymüller. Johann Jakob Geymüller liet het Geymüllerschlössel na 1808 als zomerhuis bouwen. Tegenwoordig toont het MAK er meubels en interieurkunst uit de Empire- en Biedermeierperiode, waaronder Weense klokken uit de collectie Franz Sobek. Het nabijgelegen park werd rond 1800 door Konrad Rosenthal voor Johann Heinrich Geymüller aangelegd als Engelse landschapstuin. Het werd in 1934 aan de stad nagelaten en biedt nu historische tuingebouwen, beelden en groen."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schubertpark: het laatste spoor van de oude begraafplaats van Währing",
+          "text": "Op de plek van het huidige Schubertpark lag vanaf 1769 de plaatselijke begraafplaats van Währing. Hier werden inwoners van Währing, Gersthof, Pötzleinsdorf en Weinhaus begraven; bekende namen waren Beethoven, Schubert, Grillparzer en Nestroy. De begraafplaats sloot in 1873. Nadat het terrein in 1912 eigendom van de stad was geworden, werd het omgevormd tot een park dat in 1924–1925 werd voltooid. De meeste resten werden elders herbegraven, maar een ommuurde grafhof met ongeveer veertig Biedermeier-grafmonumenten bleef behouden. De resten van Beethoven en Schubert waren al in 1888 naar het Zentralfriedhof overgebracht."
+        },
+        {
+          "id": "fact_005",
+          "title": "Währinger Cottage: een tuindistrict naar Engels voorbeeld",
+          "text": "Het Währingse deel van het Weense Cottage-district kreeg vanaf 1872 vorm op initiatief van de Wiener Cottage Verein, mede opgericht door architect Heinrich von Ferstel. Het doel was een alternatief te bieden voor overvolle huurkazernes: vrijstaande huizen met eigen tuinen. Carl von Borkowski maakte standaardontwerpen voor de eerste bouwfase en leidde de architectuur van het project tot 1895. Zo ontstond een herkenbaar ensemble van villa’s en tuinen. Het historische Cottage-district loopt over de grens tussen Währing en Döbling; dit record behandelt alleen het deel in Währing."
+        },
+        {
+          "id": "fact_006",
+          "title": "Währinger Tempel: een verwoeste synagoge en de herinnering aan het Joodse gemeenschapsleven",
+          "text": "Aan het einde van de 19e eeuw bouwde de Joodse gemeenschap van Währing een eigen religieus en sociaal centrum. De synagoge aan de Schopenhauerstraße 39 werd in 1888–1889 gebouwd naar ontwerp van Jakob Modern en bood ook onderdak aan Joodse verenigingen. Tijdens de Novemberpogrom van 9 en 10 november 1938 werd zij in brand gestoken en verwoest. Het brandweerlogboek vermeldde dat de omliggende huizen werden beschermd terwijl de synagoge mocht uitbranden. De resten werden vóór 1940 verwijderd. Tegenwoordig herinneren een gedenkzuil en een plaquette aan de plek."
+        },
+        {
+          "id": "fact_007",
+          "title": "Währing en zijn voormalige dorpen: van wijnbouwvoorstad tot stadsdistrict",
+          "text": "Het huidige 18e district van Wenen ontstond door de samenvoeging van voormalige zelfstandige dorpen en voorsteden. Währing wordt in 1170 vermeld als ‘Warich’, Pötzleinsdorf in 1112 en Weinhaus in 1266. Ook Gersthof en delen van Neustift am Walde en Salmannsdorf hoorden erbij; die laatste gebieden werden in 1938 bij Döbling gevoegd. In de 16e eeuw was Währing een belangrijk centrum van het protestantisme in Wenen en later een wijnbouw- en recreatievoorstad. In de 19e eeuw ontstonden villa’s naast werkplaatsen en arbeiderswijken. Het district werd in 1850 gevormd en in 1892 bij Wenen gevoegd; de huidige grenzen werden in 1938 vastgelegd."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schafbergbad: een groot openluchtzwembad op de helling van de Schafberg",
+          "text": "Tussen 1926 en 1928 werd op de helling van de Schafberg een particulier zomerzwembad gebouwd. Het oorspronkelijke complex werd in 1969 afgebroken en vervangen door een nieuw zwembad, dat in 1974 als Schafbergbad openging. De gemeentelijke voorziening beslaat ongeveer 70.000 vierkante meter en is een van de grootste openluchtzwembaden van Wenen. Er zijn meerdere baden, een duiktoren, een waterglijbaan en ruime plekken om te ontspannen en te sporten. De geschiedenis weerspiegelt de overgang van particuliere baden in het interbellum naar een openbare gemeentelijke voorziening."
+        }
+      ]
+    }
+  }
 }
