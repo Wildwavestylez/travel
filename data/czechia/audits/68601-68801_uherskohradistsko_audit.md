@@ -432,3 +432,14 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveno **6 překladových textů** (fact_002, všech šest jazyků). **Read-back PASS:** všech šest položek obsahuje Eriogaster catax; český master i ostatní fakta zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 000** (1 964 + 36). Kumulativní počet cíleně opravených překladových textů nyní činí **272** (266 + 6).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68606 (Štěpnice)
+
+- **68606:** porovnáno všech 18 cizojazyčných položek (3 fakta × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány původní měšťanské ovocné štěpnice založené roku 1729 a následná výstavba sídlišť Mojmír a Mojmír II, životní příběh malíře a operního zpěváka Bedřicha Jana Loydolta a veřejná socha Chlapec s kohoutem od Jana Habarty a Arnošta Kubečky.
+- Překlady zachovávají rozdělení pozemků mezi měšťanské domy, proměnu sadů a luk v obytnou čtvrť, chronologii Mojmíru II (1973–1978), zatčení Loydolta gestapem v listopadu 1939 kvůli karikaturám nacistického Německa a jeho přibližně dvacetiletý pobyt v zahradním domku ve Štěpnicích.
+- U sochy zůstává správně uvedena životní velikost, kamenný podstavec, kohout držený oběma rukama, rok 1982, spolupráce architekta Arnošta Kubečky a titul národní umělec udělený Janu Habartovi roku 1985.
+- **Bez nutnosti opravy.** Všech 18 překladů zachovává podstatné informace, důležitá data, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 018** (2 000 + 18). Kumulativní počet cíleně opravených překladových textů zůstává **272**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
