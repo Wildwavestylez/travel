@@ -301,3 +301,16 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Bez nutnosti opravy.** Všech 42 překladů zachovává podstatné informace, důležitá čísla, názvy i míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 532** (1 490 + 42). Kumulativní počet cíleně opravených překladových textů zůstává **215**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68712 (Bílovice, Mistřice, Kněžpole, Částkov, Javorovec)
+
+- **68712:** porovnáno všech 48 cizojazyčných položek (8 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány zámek Bílovice a rod Logothettiů, kostel Narození sv. Jana Křtitele, pravěké a velkomoravské nálezy v Kněžpoli, tvrz Val/Hrádek v Mistřicích, javorovská kaple a příběh Františka Josefa Bulína, Částkovské komory a sušárna ovoce, přírodní park Prakšická vrchovina a poslední samostatná komora ve Zlámanci.
+- **fact_001:** do všech šesti jazyků doplněn park jako součást zámeckého areálu; zachována pozdně barokní podoba, empírová úprava v první čtvrtině 19. století a kulturní role Logothettiů.
+- **fact_002:** do všech šesti jazyků doplněno, že písemný doklad z roku 1366 souvisí s majetkovou dohodou náležející k faře; zachována stavební chronologie, obrazy Ignáce Viktorina Raaba a nástěnná malba datovaná 1738.
+- **fact_007:** do všech šesti jazyků doplněn pravý břeh Olšavy a význam území pro teplomilné druhy živočichů, které český master uvádí vedle mozaiky stanovišť.
+- Ostatní překlady zachovávají důležité údaje: velkomoravský hrob v Kněžpoli a jeho výbavu, vpády Bočkajovců 1604–1605 a Švédů 1643, příběh Bulína a kaple, komoru a sušárnu v Částkově, i konstrukci poslední samostatné komory ve Zlámanci. Bez dalších nutných oprav.
+- Cíleně opraveno **18 překladových textů** (fact_001, fact_002 a fact_007, vždy šest jazyků). **Read-back PASS:** všech 18 položek načteno zpět; nejkratší má 516 znaků a nejdelší 598 znaků. Český master i české překladové pole zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 580** (1 532 + 48). Kumulativní počet cíleně opravených překladových textů nyní činí **233** (215 + 18).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
