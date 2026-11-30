@@ -523,3 +523,14 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Španělské verze obou faktů byly již dříve opraveny a zkontrolovány; nebyly znovu započítány. **Read-back PASS:** všech 10 nově upravených textů načteno zpět; délky 415–465 znaků. Český master zůstal beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 316** (2 306 + 10). Kumulativní počet cíleně opravených překladových textů nyní činí **354** (344 + 10).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Závěrečné doplnění sémantické kontroly — 68733/fact_006 a fact_007
+
+- V rámci závěrečného dopočtu byly porovnány všechny cizojazyčné texty u **68733/fact_006 (Veletinské lidové obyčeje)** a **68733/fact_007 (Rovná hora, Vrchové a Terasy)**: 2 fakta × 6 jazyků = **12 položek**.
+- U fact_006 překlady správně zachovávají vynášení Mařeny na smrtnou neděli, vítání Nového léta, dívčí průvod královniček o svatodušní neděli, berana při hodech, masopust i tříkrálové koledování.
+- U fact_007 překlady zachovávají rozlohu a nadmořskou výšku rezervace Rovná hora, rok vyhlášení 1998, ohrožené motýly a další vzácný hmyz i návaznost lokalit Vrchové–Chrástě a Terasy–Vinohradné u Drslavic.
+- **Bez nutnosti opravy.** Všech 12 textů významově odpovídá českým masterům; v tomto průchodu nebyla měněna data v Supabase. Dřívější opravy českých překladových titulků fact_006 a fact_007 zůstávají zachovány.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 328 / 2 328**. Kumulativní počet cíleně opravených překladových textů zůstává **354**.
+- **Sémantická kontrola cizojazyčných překladů je dokončena pro celý blok 68601–68801.** To samo o sobě neuzavírá zbývající auditní oblasti: geografickou přiměřenost lokací, podobné příběhy a sdílené zdroje, lifecycle 68755 a závěrečné rozhodnutí o stavu bloku. Stav zůstává REVIEW REQUIRED.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
