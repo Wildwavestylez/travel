@@ -1,4 +1,621 @@
 {
   "postcode": "91942",
-  "status": "placeholder"
+  "city": "Voderady",
+  "district": null,
+  "county": "Trnava",
+  "state": "Trnavský kraj",
+  "representative_place": "Kaštieľ Voderady",
+  "representative_point": {
+    "lat": 48.276895,
+    "lon": 17.557932
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Voderady: sídlo na nivě Gidry od středověku",
+      "text": "Voderady leží na široké nivě potoka Gidra, na úrodné Trnavské pahorkatině. Název obce se podle místního výkladu vztahuje k lidem, kteří se starali o vodní toky a hráze. První písemná zmínka pochází z roku 1241, kdy se sídlo uvádí jako Wederet; v dalších stoletích se objevovaly podoby Wedered, Wedred, Vedrid či Wogeradj. Vlastnictví se střídalo mezi královskými držiteli a šlechtickými rody. Výrazný vliv získali Baranyayové a od počátku 18. století Zichyové, jejichž panství zásadně proměnilo podobu obce.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.voderady.sk/obec/info-o-obci/historia-poloha-rozloha-a-okolie/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_cda533de-88a1-459f-b0c8-00455e759743"
+      ],
+      "location": null,
+      "map_category": "historic_city"
+    },
+    {
+      "id": "fact_002",
+      "title": "Pravěké a raně historické osídlení mezi Gidrou a Ronavou",
+      "text": "Krajina kolem Voderad byla osídlena dávno před vznikem středověké vsi. Obecní historický přehled uvádí nálezy na březích Ronavy z mladší doby kamenné, přibližně sedm tisíc let staré, a zmiňuje také keltské, římské a slovanské zemědělce. Ústřední portál veřejné správy potvrzuje nálezy sídliště z laténského a římského období. Úrodné černozemě na sprašovém podloží a blízkost vodních toků vytvářely příznivé podmínky pro dlouhodobé osídlení i zemědělství. Jde o příběh širší krajiny, nikoli jediné archeologické lokality s přesně určeným návštěvním bodem.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "https://www.voderady.sk/obec/info-o-obci/historia-poloha-rozloha-a-okolie/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_cda533de-88a1-459f-b0c8-00455e759743"
+      ],
+      "location": null,
+      "map_category": "archaeological_site"
+    },
+    {
+      "id": "fact_003",
+      "title": "Zichyovský kaštieľ: šlechtické sídlo s několika stavebními vrstvami",
+      "text": "Kaštieľ ve Voderadech vznikal v několika etapách. Archeologicko-historický výzkum klade nejstarší barokní fázi do druhé poloviny 17. století; obecní prameny připomínají jednopatrovou stavbu s kaplí z roku 1692. V 18. století se sídlo stalo centrem panství Zichyů a později získalo reprezentativní podobu s trojkřídlou dispozicí kolem čestného nádvoří. V letech 1860–1870 bylo rozšířeno a upraveno v novoempírovém duchu. Po poválečném poškození a dlouhém období školního využití prošlo v letech 2017–2023 komplexní obnovou, která vrátila fasádám štukovou výzdobu a obnovila historické interiéry.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "https://www.pamiatky.sk/fileadmin/documents/2024/01/Pamiatky_Trnavy_25_zbornik.pdf.pdf",
+        "https://www.voderady.sk/obec/info-o-obci/historia-poloha-rozloha-a-okolie/",
+        "https://www.ozivenepamiatky.sk/projekty/voderady-kastiel/"
+      ],
+      "location": {
+        "name": "Kaštieľ Voderady",
+        "address": "Zichyho námestie 250/2, Voderady, Slovensko",
+        "lat": 48.276895,
+        "lon": 17.557932,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.ozivenepamiatky.sk/projekty/voderady-kastiel/"
+      },
+      "map_category": "castle"
+    },
+    {
+      "id": "fact_004",
+      "title": "Sentimentální park Bernharda Petriho – první svého druhu na Slovensku",
+      "text": "V roce 1794 pozval hrabě František Zichy německého agronoma a znalce anglické krajinářské tvorby Bernharda Petriho, aby přetvořil původní francouzskou zahradu. Výsledkem byl první přírodní sentimentální park na území dnešního Slovenska, který se proslavil i ve střední Evropě. Kompozici tvořilo jezírko, grotta, romantická zřícenina, loggie, poustevna, obelisk a další drobná architektura; součástí scenérií byla dokonce pasoucí se stáda. Park byl v 19. století doplněn sochařskými díly a později utrpěl zanedbáním. Obnova areálu znovu zpřístupnila část jeho romantické struktury a připomněla význam místa pro dějiny zahradního umění.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "https://www.pamiatky.sk/fileadmin/documents/2024/01/Pamiatky_Trnavy_25_zbornik.pdf.pdf",
+        "https://www.pamiatky.sk/fileadmin/documents/ARCHIV/MR_2017-2.pdf",
+        "https://www.pamiatkynaslovensku.sk/voderady-park-pri-kastieli",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_cda533de-88a1-459f-b0c8-00455e759743",
+        "https://www.voderady.sk/modules/file_storage/download.php?file=e35098d4%7C838"
+      ],
+      "location": {
+        "name": "Park pri kaštieli Voderady – orientační bod parku",
+        "address": null,
+        "lat": 48.27748,
+        "lon": 17.556853,
+        "type": "park",
+        "accuracy": "area_representative",
+        "source": "https://www.pamiatkynaslovensku.sk/voderady-park-pri-kastieli"
+      },
+      "map_category": "park_garden"
+    },
+    {
+      "id": "fact_005",
+      "title": "Kostel sv. Ondřeje a barokní Kalvárie",
+      "text": "Farní kostel sv. Ondřeje stojí pravděpodobně na místě staršího kostela ze 14. století. Současná barokní stavba vznikla koncem 17. století nákladem patrona Tomáše Baranyaye; hrabě Štefan Zichy ji roku 1744 rozšířil o věž. Jednolodní prostor má polygonální presbytář a valenou klenbu s lunetami, z původního barokního vybavení se zachovala kazatelna a dřevěná Kalvárie. U jižní stěny věže stojí samostatné pískovcové sousoší malé Kalvárie: čtyři postavy doplňuje reliéf sv. Rozálie, ochránkyně před morem. Datace na podstavci uvádí rok 1772 a celek je výrazným pozdně barokním dílem.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/voderady-kostol-sv-ondreja-apostola",
+        "https://www.pamiatkynaslovensku.sk/voderady-kalvaria",
+        "https://www.voderady.sk/modules/file_storage/download.php?file=e35098d4%7C838",
+        "https://www.voderady.sk/obec/info-o-obci/historia-poloha-rozloha-a-okolie/"
+      ],
+      "location": {
+        "name": "Kostel sv. Ondřeje apoštola",
+        "address": "Zichyho námestie 1, Voderady, Slovensko",
+        "lat": 48.276889,
+        "lon": 17.558696,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/voderady-kostol-sv-ondreja-apostola"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_006",
+      "title": "Voderadský rodák Ján Koniarek – zakladatel moderního slovenského sochařství",
+      "text": "Ve Voderadech se 30. ledna 1878 narodil Ján Koniarek, později považovaný za zakladatele moderního slovenského sochařství. Vyrůstal v rodině venkovského učitele a varhaníka Františka Koniarka. Umělecké vzdělání získával v Budapešti, Římě a Mnichově; od roku 1906 působil v Srbsku, kde vyučoval a tvořil. Po první světové válce se vrátil do rodných Voderad, kde měl zpočátku také ateliér, a roku 1924 se usadil v Trnavě. Jeho díla, od komorních plastik po monumentální pomníky, ovlivnila podobu slovenského sochařství 20. století. Jeho jméno nese galerie v Trnavě.",
+      "category": "people",
+      "priority": "A",
+      "sources": [
+        "https://www.gjk.sk/touch/moments",
+        "https://www.voderady.sk/obec/info-o-obci/osobnosti/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_cda533de-88a1-459f-b0c8-00455e759743"
+      ],
+      "location": null,
+      "map_category": "personality"
+    },
+    {
+      "id": "fact_007",
+      "title": "Pavlice: středověká obec klarisek a renesančně-barokní kostel",
+      "text": "Pavlice, dnes samostatná obec sdílející PSČ 919 42 s Voderady a Slovenskou Novou Vsí, jsou písemně doloženy od roku 1266 pod názvem terra Pauli. Od 16. století patřily trnavským klariskám a byly součástí panství Boleráz; později se jejich vlastníky staly další šlechtické rody. Dominantou obce je kostel sv. Mikuláše biskupa, renesančně-barokní stavba z roku 1643. Nad vstupem je druhotně osazena latinská pamětní deska připomínající jeho obnovu za abatyše Kláry Szent Királyi. V interiéru se dochovaly barokní sochy sv. Anny a Immaculaty a historické obrazy; kostel prošel výraznou obnovou v letech 1998–1999.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "https://www.pavlice.sk/obec-2/o-obci/historia-obce/",
+        "https://www.pavlice.sk/obec-2/o-obci/zakladne-informacie/",
+        "https://www.pamiatkynaslovensku.sk/pavlice-kostol-sv-mikulasa-biskupa",
+        "https://www.pavlice.sk/obec-2/farnost/"
+      ],
+      "location": {
+        "name": "Kostel sv. Mikuláša biskupa",
+        "address": null,
+        "lat": 48.259227,
+        "lon": 17.572005,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/pavlice-kostol-sv-mikulasa-biskupa"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_008",
+      "title": "Slovenská Nová Ves a Krtvelíš: dvě středověké vsi spojené v jednu obec",
+      "text": "Na území dnešní Slovenské Nové Vsi se ve středověku vyvinuly dvě samostatné vsi: starší Krtvelíš, doložený roku 1243, a mladší Slovenská Nová Ves. U její první údajné zmínky z roku 1245 obecní historici upozorňují, že listina byla pravděpodobně zfalšována až na počátku 15. století; bezpečná písemná zmínka mladší vsi je proto pozdější. Obě sídla měla rozdílné vrchnosti a jejich majetky se postupně propojily. Po komasaci byly roku 1857 sloučeny pod dnešním názvem. Místní kostel sv. Josefa vznikl z iniciativy obyvatel: dohodu o stavbě kaple uzavřeli roku 1795 a vysvěcen byl v listopadu 1796.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.slovenskanovaves.sk/historia-obce.html",
+        "https://www.slovenskanovaves.sk/kostol-sv-jozefa.html",
+        "https://www.pamiatkynaslovensku.sk/slovenska-nova-ves-kostol-sv-jozefa",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_0f92bddc-f43b-4c7f-9f75-6c674117b62f"
+      ],
+      "location": {
+        "name": "Kostel sv. Jozefa",
+        "address": "Slovenská Nová Ves 1, Slovensko",
+        "lat": 48.294528,
+        "lon": 17.527667,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/slovenska-nova-ves-kostol-sv-jozefa"
+      },
+      "map_category": "historic_city"
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Oficiální web pošty Voderady uvádí adresu pošty s PSČ 919 42; oficiální kontaktní stránky obcí Voderady, Pavlice a Slovenská Nová Ves uvádějí stejné PSČ pro své úřední adresy. OMA/OSM a nezávislý přehled PSČ potvrzují, že 919 42 zahrnuje geografické lokality Voderady, Pavlice a Slovenská Nová Ves a je spojeno s poštou Voderady pri Trnave. Přímý výsledek vyhledávače Slovenské pošty se nepodařilo načíst; existence geografického PSČ je proto doložena oficiálními obecními a poštovními adresami a sekundárním mapovým soupisem, nikoli tvrzením o přímém výstupu Slovenské pošty.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": "Oficiální obecní adresy a mapová evidence adresních bodů OMA/OSM; sekundární soupis PSČ pscpsc.eu",
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "PSČ 919 42 je společné pro Voderady, Pavlice a Slovenskou Novou Ves; místní dodávací pošta se nachází ve Voderadech. Poštovní úřad zde není používán jako automatický geografický representative point.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Oficiální obecní kontakty a Ústřední portál veřejné správy dokládají administrativní příslušnost jednotlivých obcí; adresní a poštovní rozsah 919 42 byl křížově ověřen v OMA/OSM (adresní zdroj minvskaddress) a v soupisu PSČ. Voderady jsou zvoleny jako reprezentativní obec, protože zde sídlí pošta obsluhující společné PSČ a jde o hlavní lokalitu oblasti. Plný geografický rozsah obsahu zahrnuje také Pavlice a Slovenskou Novou Ves."
+  },
+  "sources": [
+    {
+      "title": "Obec Voderady – História, poloha, rozloha a okolie",
+      "url": "https://www.voderady.sk/obec/info-o-obci/historia-poloha-rozloha-a-okolie/",
+      "type": "official"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – Voderady",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_cda533de-88a1-459f-b0c8-00455e759743",
+      "type": "official"
+    },
+    {
+      "title": "Obec Voderady – Kontakty a adresa",
+      "url": "https://www.voderady.sk/kontakty/kontakt/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Voderady – Pošta",
+      "url": "https://www.voderady.sk/obec/sluzby-obcanom/posta/",
+      "type": "official"
+    },
+    {
+      "title": "OMA – PSČ 919 42 a jeho lokality",
+      "url": "https://www.oma.sk/?s=91942",
+      "type": "other"
+    },
+    {
+      "title": "OMA – Kaštieľ Voderady, adresný bod",
+      "url": "https://poi.oma.sk/w224287926",
+      "type": "other"
+    },
+    {
+      "title": "Pamiatky Trnavy a Trnavského kraja 25 – Pamiatková obnova kaštieľa a parku vo Voderadoch",
+      "url": "https://www.pamiatky.sk/fileadmin/documents/2024/01/Pamiatky_Trnavy_25_zbornik.pdf.pdf",
+      "type": "specialist"
+    },
+    {
+      "title": "Oživené pamiatky – Voderady, kaštieľ",
+      "url": "https://www.ozivenepamiatky.sk/projekty/voderady-kastiel/",
+      "type": "specialist"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Park pri kaštieli Voderady",
+      "url": "https://www.pamiatkynaslovensku.sk/voderady-park-pri-kastieli",
+      "type": "specialist"
+    },
+    {
+      "title": "Monument revue – Historický park vo Voderadoch",
+      "url": "https://www.pamiatky.sk/fileadmin/documents/ARCHIV/MR_2017-2.pdf",
+      "type": "specialist"
+    },
+    {
+      "title": "Územný plán obce Voderady – kultúrne hodnoty a pamiatky",
+      "url": "https://www.voderady.sk/modules/file_storage/download.php?file=e35098d4%7C838",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Kostol sv. Ondreja apoštola",
+      "url": "https://www.pamiatkynaslovensku.sk/voderady-kostol-sv-ondreja-apostola",
+      "type": "specialist"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Kalvária vo Voderadoch",
+      "url": "https://www.pamiatkynaslovensku.sk/voderady-kalvaria",
+      "type": "specialist"
+    },
+    {
+      "title": "Galéria Jána Koniarka – Životopis",
+      "url": "https://www.gjk.sk/touch/moments",
+      "type": "museum"
+    },
+    {
+      "title": "Obec Voderady – Osobnosti",
+      "url": "https://www.voderady.sk/obec/info-o-obci/osobnosti/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Pavlice – História obce",
+      "url": "https://www.pavlice.sk/obec-2/o-obci/historia-obce/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Pavlice – Základné informácie",
+      "url": "https://www.pavlice.sk/obec-2/o-obci/zakladne-informacie/",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Kostol sv. Mikuláša biskupa v Pavliciach",
+      "url": "https://www.pamiatkynaslovensku.sk/pavlice-kostol-sv-mikulasa-biskupa",
+      "type": "specialist"
+    },
+    {
+      "title": "Obec Pavlice – Farnosť a kostol",
+      "url": "https://www.pavlice.sk/obec-2/farnost/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Slovenská Nová Ves – História obce",
+      "url": "https://www.slovenskanovaves.sk/historia-obce.html",
+      "type": "official"
+    },
+    {
+      "title": "Obec Slovenská Nová Ves – Kostol sv. Jozefa",
+      "url": "https://www.slovenskanovaves.sk/kostol-sv-jozefa.html",
+      "type": "official"
+    },
+    {
+      "title": "Pamiatky na Slovensku – Kostol sv. Jozefa v Slovenskej Novej Vsi",
+      "url": "https://www.pamiatkynaslovensku.sk/slovenska-nova-ves-kostol-sv-jozefa",
+      "type": "specialist"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – Slovenská Nová Ves",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_0f92bddc-f43b-4c7f-9f75-6c674117b62f",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Kaštieľ Voderady",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Voderady: sídlo na nivě Gidry od středověku",
+          "text": "Voderady leží na široké nivě potoka Gidra, na úrodné Trnavské pahorkatině. Název obce se podle místního výkladu vztahuje k lidem, kteří se starali o vodní toky a hráze. První písemná zmínka pochází z roku 1241, kdy se sídlo uvádí jako Wederet; v dalších stoletích se objevovaly podoby Wedered, Wedred, Vedrid či Wogeradj. Vlastnictví se střídalo mezi královskými držiteli a šlechtickými rody. Výrazný vliv získali Baranyayové a od počátku 18. století Zichyové, jejichž panství zásadně proměnilo podobu obce."
+        },
+        {
+          "id": "fact_002",
+          "title": "Pravěké a raně historické osídlení mezi Gidrou a Ronavou",
+          "text": "Krajina kolem Voderad byla osídlena dávno před vznikem středověké vsi. Obecní historický přehled uvádí nálezy na březích Ronavy z mladší doby kamenné, přibližně sedm tisíc let staré, a zmiňuje také keltské, římské a slovanské zemědělce. Ústřední portál veřejné správy potvrzuje nálezy sídliště z laténského a římského období. Úrodné černozemě na sprašovém podloží a blízkost vodních toků vytvářely příznivé podmínky pro dlouhodobé osídlení i zemědělství. Jde o příběh širší krajiny, nikoli jediné archeologické lokality s přesně určeným návštěvním bodem."
+        },
+        {
+          "id": "fact_003",
+          "title": "Zichyovský kaštieľ: šlechtické sídlo s několika stavebními vrstvami",
+          "text": "Kaštieľ ve Voderadech vznikal v několika etapách. Archeologicko-historický výzkum klade nejstarší barokní fázi do druhé poloviny 17. století; obecní prameny připomínají jednopatrovou stavbu s kaplí z roku 1692. V 18. století se sídlo stalo centrem panství Zichyů a později získalo reprezentativní podobu s trojkřídlou dispozicí kolem čestného nádvoří. V letech 1860–1870 bylo rozšířeno a upraveno v novoempírovém duchu. Po poválečném poškození a dlouhém období školního využití prošlo v letech 2017–2023 komplexní obnovou, která vrátila fasádám štukovou výzdobu a obnovila historické interiéry."
+        },
+        {
+          "id": "fact_004",
+          "title": "Sentimentální park Bernharda Petriho – první svého druhu na Slovensku",
+          "text": "V roce 1794 pozval hrabě František Zichy německého agronoma a znalce anglické krajinářské tvorby Bernharda Petriho, aby přetvořil původní francouzskou zahradu. Výsledkem byl první přírodní sentimentální park na území dnešního Slovenska, který se proslavil i ve střední Evropě. Kompozici tvořilo jezírko, grotta, romantická zřícenina, loggie, poustevna, obelisk a další drobná architektura; součástí scenérií byla dokonce pasoucí se stáda. Park byl v 19. století doplněn sochařskými díly a později utrpěl zanedbáním. Obnova areálu znovu zpřístupnila část jeho romantické struktury a připomněla význam místa pro dějiny zahradního umění."
+        },
+        {
+          "id": "fact_005",
+          "title": "Kostel sv. Ondřeje a barokní Kalvárie",
+          "text": "Farní kostel sv. Ondřeje stojí pravděpodobně na místě staršího kostela ze 14. století. Současná barokní stavba vznikla koncem 17. století nákladem patrona Tomáše Baranyaye; hrabě Štefan Zichy ji roku 1744 rozšířil o věž. Jednolodní prostor má polygonální presbytář a valenou klenbu s lunetami, z původního barokního vybavení se zachovala kazatelna a dřevěná Kalvárie. U jižní stěny věže stojí samostatné pískovcové sousoší malé Kalvárie: čtyři postavy doplňuje reliéf sv. Rozálie, ochránkyně před morem. Datace na podstavci uvádí rok 1772 a celek je výrazným pozdně barokním dílem."
+        },
+        {
+          "id": "fact_006",
+          "title": "Voderadský rodák Ján Koniarek – zakladatel moderního slovenského sochařství",
+          "text": "Ve Voderadech se 30. ledna 1878 narodil Ján Koniarek, později považovaný za zakladatele moderního slovenského sochařství. Vyrůstal v rodině venkovského učitele a varhaníka Františka Koniarka. Umělecké vzdělání získával v Budapešti, Římě a Mnichově; od roku 1906 působil v Srbsku, kde vyučoval a tvořil. Po první světové válce se vrátil do rodných Voderad, kde měl zpočátku také ateliér, a roku 1924 se usadil v Trnavě. Jeho díla, od komorních plastik po monumentální pomníky, ovlivnila podobu slovenského sochařství 20. století. Jeho jméno nese galerie v Trnavě."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pavlice: středověká obec klarisek a renesančně-barokní kostel",
+          "text": "Pavlice, dnes samostatná obec sdílející PSČ 919 42 s Voderady a Slovenskou Novou Vsí, jsou písemně doloženy od roku 1266 pod názvem terra Pauli. Od 16. století patřily trnavským klariskám a byly součástí panství Boleráz; později se jejich vlastníky staly další šlechtické rody. Dominantou obce je kostel sv. Mikuláše biskupa, renesančně-barokní stavba z roku 1643. Nad vstupem je druhotně osazena latinská pamětní deska připomínající jeho obnovu za abatyše Kláry Szent Királyi. V interiéru se dochovaly barokní sochy sv. Anny a Immaculaty a historické obrazy; kostel prošel výraznou obnovou v letech 1998–1999."
+        },
+        {
+          "id": "fact_008",
+          "title": "Slovenská Nová Ves a Krtvelíš: dvě středověké vsi spojené v jednu obec",
+          "text": "Na území dnešní Slovenské Nové Vsi se ve středověku vyvinuly dvě samostatné vsi: starší Krtvelíš, doložený roku 1243, a mladší Slovenská Nová Ves. U její první údajné zmínky z roku 1245 obecní historici upozorňují, že listina byla pravděpodobně zfalšována až na počátku 15. století; bezpečná písemná zmínka mladší vsi je proto pozdější. Obě sídla měla rozdílné vrchnosti a jejich majetky se postupně propojily. Po komasaci byly roku 1857 sloučeny pod dnešním názvem. Místní kostel sv. Josefa vznikl z iniciativy obyvatel: dohodu o stavbě kaple uzavřeli roku 1795 a vysvěcen byl v listopadu 1796."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Schloss Voderady",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Voderady: eine Siedlung an der Gidra seit dem Mittelalter",
+          "text": "Voderady liegt in der breiten Aue des Baches Gidra auf der fruchtbaren Tyrnauer Hügellandschaft. Nach einer lokalen Erklärung bezieht sich der Ortsname auf Menschen, die sich um Wasserläufe und Dämme kümmerten. Die erste schriftliche Erwähnung stammt aus dem Jahr 1241; der Ort erscheint damals als Wederet. Später finden sich Formen wie Wedered, Wedred, Vedrid und Wogeradj. Die Besitzverhältnisse wechselten zwischen königlichen Grundherren und Adelsfamilien. Besonders einflussreich waren die Baranyay und ab dem frühen 18. Jahrhundert die Zichy, deren Herrschaft das Ortsbild nachhaltig prägte."
+        },
+        {
+          "id": "fact_002",
+          "title": "Frühgeschichtliche Besiedlung zwischen Gidra und Ronava",
+          "text": "Die Landschaft um Voderady war lange vor der mittelalterlichen Dorfgründung besiedelt. Der Ortschronik zufolge wurden an den Ufern der Ronava Funde aus der Jungsteinzeit entdeckt, die etwa siebentausend Jahre alt sind; außerdem werden keltische, römische und slawische Bauern erwähnt. Das zentrale staatliche Informationsportal bestätigt Siedlungsfunde aus der Latène- und Römerzeit. Fruchtbare Schwarzerden auf Lössboden und die Nähe der Wasserläufe begünstigten eine langfristige Besiedlung und Landwirtschaft. Es handelt sich um die Geschichte einer ganzen Landschaft, nicht um eine einzelne archäologische Stelle mit genau festgelegtem Besucherpunkt."
+        },
+        {
+          "id": "fact_003",
+          "title": "Das Zichy-Schloss: ein Adelssitz mit mehreren Bauphasen",
+          "text": "Das Schloss in Voderady entstand in mehreren Bauphasen. Die bauhistorische Untersuchung datiert den ältesten Barockabschnitt in die zweite Hälfte des 17. Jahrhunderts; kommunale Quellen erwähnen ein einstöckiges Gebäude mit Kapelle aus dem Jahr 1692. Im 18. Jahrhundert wurde der Sitz zum Zentrum der Zichy-Herrschaft und erhielt später einen repräsentativen dreiflügeligen Grundriss um einen Ehrenhof. Zwischen 1860 und 1870 wurde es erweitert und im Stil des Neuempire umgestaltet. Nach Kriegsschäden und einer langen Nutzung als Schule wurde es 2017–2023 umfassend restauriert; dabei kehrten Stuckfassaden und historische Innenräume zurück."
+        },
+        {
+          "id": "fact_004",
+          "title": "Der sentimentale Landschaftspark von Bernhard Petri – ein slowakisches Novum",
+          "text": "1794 lud Graf Franz Zichy den deutschen Agronomen und Kenner der englischen Landschaftsgärten Bernhard Petri ein, den ursprünglichen französischen Garten umzugestalten. Es entstand der erste Natur- und Sentimentalpark auf dem Gebiet der heutigen Slowakei, der auch in Mitteleuropa bekannt wurde. Zur Anlage gehörten ein Teich, eine Grotte, eine romantische Ruine, eine Loggia, eine Einsiedelei, ein Obelisk und weitere kleine Architekturen; sogar weidende Viehherden wurden in die Parkszenerie einbezogen. Im 19. Jahrhundert kamen Skulpturen hinzu, später verfiel der Park. Die Restaurierung hat Teile seiner romantischen Struktur wieder zugänglich gemacht."
+        },
+        {
+          "id": "fact_005",
+          "title": "St.-Andreas-Kirche und barocker Kalvarienberg",
+          "text": "Die Pfarrkirche St. Andreas steht wahrscheinlich an der Stelle einer älteren Kirche aus dem 14. Jahrhundert. Der heutige Barockbau entstand Ende des 17. Jahrhunderts auf Kosten des Kirchenpatrons Tomáš Baranyay; Graf Štefan Zichy ließ 1744 den Turm anbauen. Der einschiffige Raum besitzt einen polygonalen Chor und ein Tonnengewölbe mit Stichkappen. Von der barocken Ausstattung blieben die Kanzel und eine hölzerne Kalvariengruppe erhalten. An der Südwand des Turms steht eine eigenständige Sandsteingruppe mit vier Figuren und einem Relief der Pestheiligen Rosalia. Die Inschrift am Sockel nennt 1772; das Werk ist ein markantes spätbarockes Kunstwerk."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ján Koniarek aus Voderady – Begründer der modernen slowakischen Bildhauerei",
+          "text": "Am 30. Januar 1878 wurde in Voderady Ján Koniarek geboren, der später als Begründer der modernen slowakischen Bildhauerei galt. Er wuchs in der Familie des Dorfschullehrers und Organisten František Koniarek auf. Seine künstlerische Ausbildung erhielt er in Budapest, Rom und München; ab 1906 lebte und arbeitete er in Serbien, wo er auch unterrichtete. Nach dem Ersten Weltkrieg kehrte er in seinen Geburtsort zurück und hatte dort zunächst ein Atelier. 1924 ließ er sich in Trnava nieder. Seine Werke – von kleinformatigen Plastiken bis zu monumentalen Denkmälern – prägten die slowakische Bildhauerei des 20. Jahrhunderts. Die Galerie in Trnava trägt seinen Namen."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pavlice: ein mittelalterliches Dorf der Klarissen und die Renaissance-Barock-Kirche",
+          "text": "Pavlice, heute eine eigenständige Gemeinde mit derselben Postleitzahl 919 42 wie Voderady und Slovenská Nová Ves, ist seit 1266 unter dem Namen terra Pauli schriftlich belegt. Seit dem 16. Jahrhundert gehörte es den Klarissen von Trnava und zur Herrschaft Boleráz; später wechselten weitere Adelsfamilien als Besitzer. Das Ortsbild prägt die Renaissance-Barock-Kirche St. Nikolaus, die 1643 errichtet wurde. Über dem Eingang befindet sich eine sekundär eingesetzte lateinische Gedenktafel, die an die Renovierung unter Äbtissin Klára Szent Királyi erinnert. Im Inneren blieben barocke Statuen der heiligen Anna und der Immaculata sowie historische Gemälde erhalten. 1998–1999 wurde die Kirche umfassend erneuert."
+        },
+        {
+          "id": "fact_008",
+          "title": "Slovenská Nová Ves und Krtvelíš: zwei mittelalterliche Dörfer werden eins",
+          "text": "Auf dem Gebiet des heutigen Slovenská Nová Ves entwickelten sich im Mittelalter zwei getrennte Dörfer: das ältere Krtvelíš, erstmals 1243 erwähnt, und das jüngere Slovenská Nová Ves. Die angebliche erste Erwähnung des jüngeren Dorfes aus dem Jahr 1245 steht in einer Urkunde, die nach Einschätzung der Gemeindehistoriker wahrscheinlich erst Anfang des 15. Jahrhunderts gefälscht wurde; ein sicherer schriftlicher Beleg ist daher jünger. Beide Siedlungen hatten unterschiedliche Grundherren, deren Besitz später teilweise zusammengeführt wurde. Nach einer Flurbereinigung wurden die Dörfer 1857 unter dem Namen Slovenská Nová Ves vereinigt. Die Einwohner vereinbarten 1795 den Bau einer Kapelle zu Ehren des heiligen Josef; sie wurde im November 1796 geweiht."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Voderady Manor House",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Voderady: a settlement on the Gidra since the Middle Ages",
+          "text": "Voderady lies on the broad floodplain of the Gidra stream, in the fertile Trnava Hills. According to a local explanation, the name refers to people who cared for waterways and embankments. The first written reference dates to 1241, when the settlement was recorded as Wederet. Later forms included Wedered, Wedred, Vedrid and Wogeradj. Ownership passed between royal holders and noble families. The Baranyay family became influential, followed by the Zichys from the early 18th century; their estate substantially shaped the village."
+        },
+        {
+          "id": "fact_002",
+          "title": "Early settlement between the Gidra and Ronava streams",
+          "text": "The landscape around Voderady was inhabited long before the medieval village emerged. The municipal history records Neolithic finds on the banks of the Ronava, around seven thousand years old, and also mentions Celtic, Roman-period and Slavic farmers. Slovakia’s central public administration portal confirms settlement finds from the La Tène and Roman periods. Fertile black soils over loess and the proximity of watercourses favoured long-term settlement and agriculture. This is the story of a wider landscape rather than a single archaeological site with a precisely established visitor location."
+        },
+        {
+          "id": "fact_003",
+          "title": "The Zichy manor house: an aristocratic residence with several building phases",
+          "text": "Voderady Manor House developed through several building phases. Architectural and historical research dates its earliest Baroque phase to the second half of the 17th century; municipal sources mention a single-storey building with a chapel from 1692. In the 18th century it became the centre of the Zichy estate and later acquired a representative three-wing layout around a courtyard of honour. Between 1860 and 1870 it was enlarged and remodelled in the Neo-Empire style. After wartime damage and decades of school use, it underwent comprehensive restoration in 2017–2023, bringing back stucco façades and historic interiors."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bernhard Petri’s sentimental landscape park – the first of its kind in Slovakia",
+          "text": "In 1794 Count František Zichy invited German agronomist and English garden specialist Bernhard Petri to transform the original French garden. The result was the first natural sentimental landscape park in the territory of present-day Slovakia, later renowned across Central Europe. Its design included a pond, grotto, romantic ruin, loggia, hermitage, obelisk and other small architectural features; even grazing cattle were incorporated into the park scenery. Sculptural works were added in the 19th century, but the park later suffered neglect. Restoration has made parts of its romantic layout accessible again and revived its importance in garden history."
+        },
+        {
+          "id": "fact_005",
+          "title": "St Andrew’s Church and the Baroque Calvary",
+          "text": "The parish Church of St Andrew probably stands on the site of an earlier 14th-century church. The present Baroque building was erected in the late 17th century at the expense of its patron Tomáš Baranyay; Count Štefan Zichy added the tower in 1744. The single-nave interior has a polygonal chancel and a barrel vault with lunettes. The surviving Baroque furnishings include the pulpit and a wooden Calvary group. Beside the south wall of the tower stands a separate sandstone group of four figures, with a relief of St Rosalia, protector against plague. The pedestal inscription gives the date 1772; the work is a notable example of late Baroque sculpture."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ján Koniarek of Voderady – a founder of modern Slovak sculpture",
+          "text": "Ján Koniarek, later regarded as a founder of modern Slovak sculpture, was born in Voderady on 30 January 1878. He grew up in the family of village teacher and organist František Koniarek. He studied art in Budapest, Rome and Munich; from 1906 he worked in Serbia, where he also taught. After the First World War he returned to his birthplace and initially had a studio there. In 1924 he settled in Trnava. His work, ranging from intimate sculpture to monumental memorials, helped shape 20th-century Slovak sculpture. The gallery in Trnava bears his name."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pavlice: a medieval village of the Poor Clares and a Renaissance-Baroque church",
+          "text": "Pavlice, now an independent municipality sharing postcode 919 42 with Voderady and Slovenská Nová Ves, is documented from 1266 under the name terra Pauli. From the 16th century it belonged to the Poor Clares of Trnava and the Boleráz estate; later it passed through the hands of other noble families. The village is dominated by the Renaissance-Baroque Church of St Nicholas, built in 1643. A Latin memorial plaque set above the entrance recalls its renovation under Abbess Klára Szent Királyi. The interior preserves Baroque statues of St Anne and the Immaculate Conception as well as historic paintings. Major restoration work took place in 1998–1999."
+        },
+        {
+          "id": "fact_008",
+          "title": "Slovenská Nová Ves and Krtvelíš: two medieval villages joined into one",
+          "text": "Two separate villages developed in the Middle Ages on the territory of today’s Slovenská Nová Ves: the older Krtvelíš, first recorded in 1243, and the younger Slovenská Nová Ves. The latter’s alleged first mention in a document dated 1245 is treated cautiously by local historians, who believe the charter was probably forged in the early 15th century; its first secure written evidence is later. The settlements had different landlords, whose estates gradually became linked. Following land consolidation, the two villages were united under the name Slovenská Nová Ves in 1857. Residents agreed in 1795 to build a chapel dedicated to St Joseph; it was consecrated in November 1796."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Casa señorial de Voderady",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Voderady: un asentamiento junto al arroyo Gidra desde la Edad Media",
+          "text": "Voderady se encuentra en la amplia llanura aluvial del arroyo Gidra, en las fértiles colinas de Trnava. Según una explicación local, el nombre alude a las personas que cuidaban los cursos de agua y los diques. La primera mención escrita data de 1241, cuando el lugar aparece como Wederet. En siglos posteriores se documentan formas como Wedered, Wedred, Vedrid y Wogeradj. La propiedad pasó por manos de titulares reales y familias nobles. Los Baranyay tuvieron una influencia importante y, desde comienzos del siglo XVIII, los Zichy, cuyo señorío transformó profundamente el aspecto del pueblo."
+        },
+        {
+          "id": "fact_002",
+          "title": "Poblamiento antiguo entre los arroyos Gidra y Ronava",
+          "text": "El paisaje de Voderady estuvo habitado mucho antes de la formación de la aldea medieval. La historia municipal recoge hallazgos neolíticos en las orillas del Ronava, de unos siete mil años de antigüedad, y menciona también agricultores celtas, romanos y eslavos. El portal central de la administración pública eslovaca confirma restos de asentamientos de los periodos de La Tène y romano. Los fértiles suelos negros sobre depósitos de loess y la proximidad de los cursos de agua favorecieron el poblamiento y la agricultura durante milenios. Se trata de la historia de un paisaje amplio, no de un único yacimiento con un punto de visita exacto."
+        },
+        {
+          "id": "fact_003",
+          "title": "La casa señorial de los Zichy: una residencia aristocrática de varias etapas",
+          "text": "La casa señorial de Voderady se desarrolló en varias fases constructivas. La investigación histórico-arquitectónica sitúa la fase barroca más antigua en la segunda mitad del siglo XVII; las fuentes municipales mencionan un edificio de una planta con capilla de 1692. En el siglo XVIII se convirtió en el centro del señorío de los Zichy y más tarde adquirió una planta representativa de tres alas alrededor de un patio de honor. Entre 1860 y 1870 fue ampliada y reformada en estilo neoimperio. Tras los daños de la posguerra y décadas de uso escolar, fue objeto de una restauración integral entre 2017 y 2023, que recuperó la decoración de estuco y los interiores históricos."
+        },
+        {
+          "id": "fact_004",
+          "title": "El parque sentimental de Bernhard Petri, el primero de su tipo en Eslovaquia",
+          "text": "En 1794 el conde František Zichy invitó al agrónomo alemán y especialista en jardines ingleses Bernhard Petri para transformar el jardín francés original. El resultado fue el primer parque natural sentimental del territorio de la actual Eslovaquia, que llegó a ser conocido en toda Europa central. El diseño incluía un estanque, una gruta, una ruina romántica, una logia, una ermita, un obelisco y otras pequeñas construcciones; incluso se integraron rebaños de ganado en las escenas del parque. En el siglo XIX se añadieron esculturas, pero más tarde el recinto sufrió abandono. La restauración ha recuperado parte de su estructura romántica y su importancia en la historia de los jardines."
+        },
+        {
+          "id": "fact_005",
+          "title": "La iglesia de San Andrés y el Calvario barroco",
+          "text": "La iglesia parroquial de San Andrés probablemente ocupa el lugar de un templo anterior del siglo XIV. El edificio barroco actual se construyó a finales del siglo XVII a expensas de su patrono Tomáš Baranyay; el conde Štefan Zichy añadió la torre en 1744. La nave única tiene un presbiterio poligonal y bóveda de cañón con lunetos. Entre el mobiliario barroco conservado destacan el púlpito y un Calvario de madera. Junto al muro sur de la torre se encuentra un grupo escultórico independiente de arenisca con cuatro figuras y un relieve de santa Rosalía, protectora contra la peste. La inscripción del pedestal indica 1772; es una obra destacada del barroco tardío."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ján Koniarek, nacido en Voderady, fundador de la escultura moderna eslovaca",
+          "text": "Ján Koniarek, considerado posteriormente uno de los fundadores de la escultura moderna eslovaca, nació en Voderady el 30 de enero de 1878. Creció en la familia del maestro y organista rural František Koniarek. Estudió arte en Budapest, Roma y Múnich; desde 1906 trabajó en Serbia, donde también enseñó. Tras la Primera Guerra Mundial regresó a su pueblo natal y al principio tuvo allí su taller. En 1924 se estableció en Trnava. Su obra, desde pequeñas esculturas hasta monumentos públicos, influyó en la escultura eslovaca del siglo XX. La galería de Trnava lleva su nombre."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pavlice: pueblo medieval de las clarisas y una iglesia renacentista-barroca",
+          "text": "Pavlice, hoy municipio independiente que comparte el código postal 919 42 con Voderady y Slovenská Nová Ves, está documentado desde 1266 con el nombre terra Pauli. Desde el siglo XVI perteneció a las clarisas de Trnava y al señorío de Boleráz; posteriormente pasó por manos de otras familias nobles. El edificio más destacado del pueblo es la iglesia renacentista-barroca de San Nicolás, construida en 1643. Sobre la entrada hay una placa latina colocada en una segunda ubicación que recuerda su renovación durante la época de la abadesa Klára Szent Királyi. El interior conserva esculturas barrocas de santa Ana y la Inmaculada, además de pinturas históricas. La iglesia fue restaurada ampliamente en 1998–1999."
+        },
+        {
+          "id": "fact_008",
+          "title": "Slovenská Nová Ves y Krtvelíš: dos aldeas medievales reunidas en una sola",
+          "text": "En el territorio de la actual Slovenská Nová Ves surgieron en la Edad Media dos aldeas distintas: la más antigua Krtvelíš, documentada por primera vez en 1243, y la más joven Slovenská Nová Ves. Los historiadores locales advierten que la supuesta mención de esta última en un documento fechado en 1245 probablemente procede de una falsificación de comienzos del siglo XV; su primera referencia escrita segura es posterior. Ambos asentamientos tuvieron distintos señores y sus propiedades se fueron vinculando con el tiempo. Tras una reorganización de tierras, en 1857 se unieron bajo el nombre de Slovenská Nová Ves. Los vecinos acordaron construir una capilla dedicada a san José en 1795 y fue consagrada en noviembre de 1796."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Manoir de Voderady",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Voderady : un village sur la Gidra depuis le Moyen Âge",
+          "text": "Voderady se trouve dans la large plaine alluviale du ruisseau Gidra, sur les collines fertiles de Trnava. Selon une explication locale, le nom désigne des habitants chargés de surveiller les cours d’eau et les digues. La première mention écrite date de 1241, sous la forme Wederet. Au fil des siècles apparaissent aussi les formes Wedered, Wedred, Vedrid et Wogeradj. Les terres passent entre détenteurs royaux et familles nobles. Les Baranyay jouent un rôle important, puis les Zichy à partir du début du XVIIIe siècle ; leur domaine transforme profondément le village."
+        },
+        {
+          "id": "fact_002",
+          "title": "Un peuplement ancien entre les ruisseaux Gidra et Ronava",
+          "text": "Le paysage de Voderady était habité bien avant la formation du village médiéval. L’histoire communale signale des découvertes néolithiques sur les rives de la Ronava, vieilles d’environ sept mille ans, et mentionne également des agriculteurs celtes, romains et slaves. Le portail central de l’administration publique slovaque confirme des vestiges d’habitat de La Tène et de l’époque romaine. Les terres noires fertiles sur les dépôts de loess et la proximité des cours d’eau ont favorisé l’occupation et l’agriculture sur la longue durée. Il s’agit de l’histoire d’un paysage étendu, et non d’un seul site archéologique doté d’un point de visite précis."
+        },
+        {
+          "id": "fact_003",
+          "title": "Le manoir des Zichy : une résidence aristocratique aux plusieurs phases",
+          "text": "Le manoir de Voderady s’est développé en plusieurs phases de construction. L’étude architecturale et historique situe la plus ancienne phase baroque dans la seconde moitié du XVIIe siècle ; les sources communales mentionnent un bâtiment à un étage avec chapelle en 1692. Au XVIIIe siècle, il devient le centre du domaine des Zichy et reçoit ensuite un plan représentatif à trois ailes autour d’une cour d’honneur. Entre 1860 et 1870, il est agrandi et remanié dans le style néo-Empire. Après les dégâts de guerre et des décennies d’utilisation scolaire, il fait l’objet d’une restauration complète entre 2017 et 2023, qui restitue les décors en stuc et les intérieurs historiques."
+        },
+        {
+          "id": "fact_004",
+          "title": "Le parc sentimental de Bernhard Petri, premier du genre en Slovaquie",
+          "text": "En 1794, le comte František Zichy invite l’agronome allemand et spécialiste des jardins anglais Bernhard Petri à transformer le jardin français d’origine. Il en résulte le premier parc paysager naturel sentimental du territoire de l’actuelle Slovaquie, bientôt connu dans toute l’Europe centrale. Le projet comprend un étang, une grotte, une ruine romantique, une loggia, un ermitage, un obélisque et d’autres petites architectures ; même des troupeaux au pâturage sont intégrés aux scènes du parc. Des sculptures sont ajoutées au XIXe siècle, puis le domaine souffre de négligence. La restauration a rendu accessibles certaines parties de sa composition romantique et rappelé son importance dans l’histoire des jardins."
+        },
+        {
+          "id": "fact_005",
+          "title": "L’église Saint-André et le Calvaire baroque",
+          "text": "L’église paroissiale Saint-André se trouve probablement à l’emplacement d’un édifice plus ancien du XIVe siècle. Le bâtiment baroque actuel est construit à la fin du XVIIe siècle aux frais du patron Tomáš Baranyay ; le comte Štefan Zichy fait ajouter la tour en 1744. La nef unique possède un chœur polygonal et une voûte en berceau à lunettes. Parmi le mobilier baroque conservé figurent la chaire et un Calvaire en bois. Contre le mur sud de la tour se trouve un groupe indépendant en grès de quatre personnages, accompagné d’un relief de sainte Rosalie, protectrice contre la peste. L’inscription du socle indique 1772 ; l’ensemble est une œuvre remarquable du baroque tardif."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ján Koniarek, né à Voderady, fondateur de la sculpture slovaque moderne",
+          "text": "Ján Koniarek, considéré par la suite comme l’un des fondateurs de la sculpture slovaque moderne, naît à Voderady le 30 janvier 1878. Il grandit dans la famille de František Koniarek, instituteur et organiste du village. Il étudie l’art à Budapest, Rome et Munich ; à partir de 1906, il travaille en Serbie, où il enseigne également. Après la Première Guerre mondiale, il revient dans son village natal et y installe d’abord son atelier. En 1924, il s’établit à Trnava. Son œuvre, des petites sculptures aux monuments publics, marque la sculpture slovaque du XXe siècle. La galerie de Trnava porte son nom."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pavlice : un village médiéval des Clarisses et une église Renaissance-baroque",
+          "text": "Pavlice, aujourd’hui commune indépendante partageant le code postal 919 42 avec Voderady et Slovenská Nová Ves, est attesté depuis 1266 sous le nom de terra Pauli. À partir du XVIe siècle, le village appartient aux Clarisses de Trnava et au domaine de Boleráz ; d’autres familles nobles en deviennent ensuite propriétaires. Le monument principal est l’église Renaissance-baroque Saint-Nicolas, construite en 1643. Une plaque latine remployée au-dessus de l’entrée rappelle sa rénovation sous l’abbesse Klára Szent Királyi. L’intérieur conserve des statues baroques de sainte Anne et de l’Immaculée ainsi que des peintures anciennes. L’église fait l’objet d’une importante restauration en 1998–1999."
+        },
+        {
+          "id": "fact_008",
+          "title": "Slovenská Nová Ves et Krtvelíš : deux villages médiévaux réunis",
+          "text": "Deux villages distincts se développent au Moyen Âge sur le territoire de l’actuelle Slovenská Nová Ves : le plus ancien Krtvelíš, attesté pour la première fois en 1243, et le plus récent Slovenská Nová Ves. Les historiens locaux précisent que la prétendue première mention de ce dernier dans un document daté de 1245 provient probablement d’un faux du début du XVe siècle ; son premier témoignage écrit sûr est donc plus tardif. Les deux villages ont des seigneurs différents, dont les propriétés se rapprochent progressivement. Après un remembrement, ils sont réunis en 1857 sous le nom de Slovenská Nová Ves. Les habitants conviennent en 1795 de construire une chapelle dédiée à saint Joseph, consacrée en novembre 1796."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Castello di Voderady",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Voderady: un insediamento sulla Gidra fin dal Medioevo",
+          "text": "Voderady sorge sull’ampia pianura alluvionale del torrente Gidra, nelle fertili colline di Trnava. Secondo una spiegazione locale, il nome si riferisce alle persone che si occupavano dei corsi d’acqua e degli argini. La prima menzione scritta risale al 1241, quando il luogo compare come Wederet. Nei secoli successivi si trovano anche forme come Wedered, Wedred, Vedrid e Wogeradj. La proprietà passò tra titolari regi e famiglie nobili. Ebbero particolare influenza i Baranyay e, dall’inizio del XVIII secolo, gli Zichy, il cui dominio trasformò profondamente il paese."
+        },
+        {
+          "id": "fact_002",
+          "title": "Antico popolamento tra i torrenti Gidra e Ronava",
+          "text": "Il paesaggio intorno a Voderady era abitato molto prima della nascita del villaggio medievale. La storia comunale segnala reperti neolitici sulle rive della Ronava, risalenti a circa settemila anni fa, e cita anche agricoltori celtici, romani e slavi. Il portale centrale dell’amministrazione pubblica slovacca conferma ritrovamenti di insediamenti del periodo di La Tène e dell’epoca romana. I fertili suoli neri su depositi di loess e la vicinanza dei corsi d’acqua favorirono il popolamento e l’agricoltura nel corso dei millenni. È la storia di un paesaggio ampio, non di un singolo sito archeologico con un punto di visita preciso."
+        },
+        {
+          "id": "fact_003",
+          "title": "Il castello degli Zichy: una residenza nobiliare in più fasi",
+          "text": "Il castello di Voderady si è sviluppato attraverso diverse fasi costruttive. Lo studio storico-architettonico colloca la prima fase barocca nella seconda metà del XVII secolo; le fonti comunali ricordano un edificio a un piano con cappella del 1692. Nel XVIII secolo divenne il centro della tenuta degli Zichy e in seguito assunse una pianta rappresentativa a tre ali intorno a un cortile d’onore. Tra il 1860 e il 1870 fu ampliato e rinnovato in stile neo-impero. Dopo i danni del dopoguerra e decenni di uso scolastico, tra il 2017 e il 2023 è stato sottoposto a un restauro completo, che ha restituito le decorazioni in stucco e gli interni storici."
+        },
+        {
+          "id": "fact_004",
+          "title": "Il parco sentimentale di Bernhard Petri, il primo del suo genere in Slovacchia",
+          "text": "Nel 1794 il conte František Zichy invitò l’agronomo tedesco e conoscitore dei giardini inglesi Bernhard Petri a trasformare l’originario giardino francese. Nacque così il primo parco naturale sentimentale nel territorio dell’attuale Slovacchia, divenuto noto in tutta l’Europa centrale. Il progetto comprendeva uno stagno, una grotta, una rovina romantica, una loggia, un eremo, un obelisco e altre piccole architetture; persino mandrie al pascolo erano inserite nelle scenografie del parco. Nel XIX secolo furono aggiunte opere scultoree, ma in seguito il complesso subì un periodo di abbandono. Il restauro ha reso nuovamente accessibili alcune parti della sua struttura romantica e ne ha recuperato il valore nella storia dei giardini."
+        },
+        {
+          "id": "fact_005",
+          "title": "La chiesa di Sant’Andrea e il Calvario barocco",
+          "text": "La chiesa parrocchiale di Sant’Andrea sorge probabilmente sul luogo di un edificio più antico del XIV secolo. L’attuale costruzione barocca fu realizzata alla fine del XVII secolo a spese del patrono Tomáš Baranyay; il conte Štefan Zichy fece aggiungere la torre nel 1744. L’interno a navata unica presenta un presbiterio poligonale e una volta a botte con lunette. Tra gli arredi barocchi conservati figurano il pulpito e un Calvario ligneo. Accanto alla parete meridionale della torre si trova un gruppo indipendente in arenaria con quattro figure e un rilievo di santa Rosalia, protettrice contro la peste. L’iscrizione sul piedistallo indica il 1772; l’opera è un notevole esempio di scultura tardo-barocca."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ján Koniarek, nato a Voderady, fondatore della scultura slovacca moderna",
+          "text": "Ján Koniarek, in seguito considerato uno dei fondatori della scultura slovacca moderna, nacque a Voderady il 30 gennaio 1878. Crebbe nella famiglia dell’insegnante e organista del villaggio František Koniarek. Studiò arte a Budapest, Roma e Monaco; dal 1906 lavorò in Serbia, dove insegnò anche. Dopo la Prima guerra mondiale tornò nel paese natale e inizialmente vi ebbe il proprio studio. Nel 1924 si stabilì a Trnava. La sua opera, dalle piccole sculture ai monumenti pubblici, contribuì a definire la scultura slovacca del XX secolo. La galleria di Trnava porta il suo nome."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pavlice: villaggio medievale delle Clarisse e chiesa rinascimentale-barocca",
+          "text": "Pavlice, oggi comune indipendente che condivide il codice postale 919 42 con Voderady e Slovenská Nová Ves, è documentato dal 1266 con il nome terra Pauli. Dal XVI secolo appartenne alle Clarisse di Trnava e alla signoria di Boleráz; in seguito passò ad altre famiglie nobili. Il monumento principale del paese è la chiesa rinascimentale-barocca di San Nicola, costruita nel 1643. Sopra l’ingresso si trova una lapide latina riutilizzata che ricorda il restauro sotto l’abbadessa Klára Szent Királyi. All’interno si conservano statue barocche di sant’Anna e dell’Immacolata, oltre a dipinti storici. La chiesa fu sottoposta a un importante restauro nel 1998–1999."
+        },
+        {
+          "id": "fact_008",
+          "title": "Slovenská Nová Ves e Krtvelíš: due villaggi medievali riuniti",
+          "text": "Nel territorio dell’attuale Slovenská Nová Ves si svilupparono nel Medioevo due villaggi distinti: il più antico Krtvelíš, attestato per la prima volta nel 1243, e il più recente Slovenská Nová Ves. Gli storici locali precisano che la presunta prima menzione di quest’ultimo in un documento del 1245 proviene probabilmente da un falso dell’inizio del XV secolo; la sua prima attestazione scritta certa è quindi successiva. I due insediamenti ebbero proprietari diversi, le cui terre si collegarono gradualmente. Dopo una ricomposizione fondiaria, nel 1857 furono uniti sotto il nome di Slovenská Nová Ves. Gli abitanti concordarono nel 1795 la costruzione di una cappella dedicata a san Giuseppe, consacrata nel novembre 1796."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Landhuis Voderady",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Voderady: een nederzetting aan de Gidra sinds de middeleeuwen",
+          "text": "Voderady ligt op de brede uiterwaard van de beek Gidra, in de vruchtbare heuvels van Trnava. Volgens een lokale verklaring verwijst de plaatsnaam naar mensen die waterlopen en dijken beheerden. De eerste schriftelijke vermelding dateert uit 1241, toen de plaats als Wederet werd genoemd. In latere eeuwen kwamen vormen voor als Wedered, Wedred, Vedrid en Wogeradj. Het bezit wisselde tussen koninklijke houders en adellijke families. De Baranyay-familie was invloedrijk en vanaf het begin van de 18e eeuw de Zichy's, wier landgoed het dorp ingrijpend veranderde."
+        },
+        {
+          "id": "fact_002",
+          "title": "Vroege bewoning tussen de beken Gidra en Ronava",
+          "text": "Het landschap rond Voderady was al bewoond lang voordat het middeleeuwse dorp ontstond. De gemeentelijke geschiedenis vermeldt neolithische vondsten aan de oevers van de Ronava, ongeveer zevenduizend jaar oud, en noemt ook Keltische, Romeinse en Slavische landbouwers. Het centrale Slowaakse overheidsportaal bevestigt nederzettingsvondsten uit de La Tène-periode en de Romeinse tijd. Vruchtbare zwarte aarde op lössbodem en de nabijheid van waterlopen bevorderden langdurige bewoning en landbouw. Dit is het verhaal van een groter landschap, niet van één archeologische vindplaats met een exact bezoekerspunt."
+        },
+        {
+          "id": "fact_003",
+          "title": "Het Zichy-landhuis: een adellijke residentie met meerdere bouwfasen",
+          "text": "Het landhuis in Voderady ontwikkelde zich in verschillende bouwfasen. Bouwkundig-historisch onderzoek dateert de oudste barokke fase in de tweede helft van de 17e eeuw; gemeentelijke bronnen vermelden een gebouw van één verdieping met kapel uit 1692. In de 18e eeuw werd het het centrum van het Zichy-landgoed en kreeg het later een representatieve indeling met drie vleugels rond een erehof. Tussen 1860 en 1870 werd het uitgebreid en in neo-empirestijl verbouwd. Na oorlogsschade en tientallen jaren als school werd het tussen 2017 en 2023 grondig gerestaureerd, waarbij stucgevels en historische interieurs terugkeerden."
+        },
+        {
+          "id": "fact_004",
+          "title": "Het sentimentele landschapspark van Bernhard Petri – het eerste in Slowakije",
+          "text": "In 1794 nodigde graaf František Zichy de Duitse landbouwkundige en kenner van Engelse landschapstuinen Bernhard Petri uit om de oorspronkelijke Franse tuin om te vormen. Zo ontstond het eerste natuurlijke sentimentele park op het grondgebied van het huidige Slowakije, dat later in heel Centraal-Europa bekend werd. Het ontwerp omvatte een vijver, grot, romantische ruïne, loggia, kluizenaarsverblijf, obelisk en andere kleine bouwwerken; zelfs grazende kuddes werden in de parktaferelen opgenomen. In de 19e eeuw kwamen er sculpturen bij, maar later raakte het terrein in verval. De restauratie heeft delen van de romantische structuur weer toegankelijk gemaakt en de betekenis ervan voor de tuingeschiedenis hersteld."
+        },
+        {
+          "id": "fact_005",
+          "title": "De Sint-Andreaskerk en de barokke Calvarieberg",
+          "text": "De parochiekerk van Sint-Andreas staat waarschijnlijk op de plaats van een oudere kerk uit de 14e eeuw. Het huidige barokke gebouw werd aan het einde van de 17e eeuw gebouwd op kosten van beschermheer Tomáš Baranyay; graaf Štefan Zichy liet in 1744 de toren toevoegen. Het eenbeukige interieur heeft een veelhoekig koor en een tongewelf met lunetten. Van het barokke interieur bleven de preekstoel en een houten Calvariegroep bewaard. Tegen de zuidelijke torenmuur staat een afzonderlijke zandstenen groep met vier figuren en een reliëf van de pestheilige Rosalia. De inscriptie op de sokkel vermeldt 1772; het is een opvallend laatbarok beeldhouwwerk."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ján Koniarek uit Voderady – grondlegger van de moderne Slowaakse beeldhouwkunst",
+          "text": "Ján Koniarek, later beschouwd als een van de grondleggers van de moderne Slowaakse beeldhouwkunst, werd op 30 januari 1878 in Voderady geboren. Hij groeide op in het gezin van dorpsonderwijzer en organist František Koniarek. Hij studeerde kunst in Boedapest, Rome en München; vanaf 1906 werkte hij in Servië, waar hij ook lesgaf. Na de Eerste Wereldoorlog keerde hij terug naar zijn geboortedorp en had daar aanvankelijk zijn atelier. In 1924 vestigde hij zich in Trnava. Zijn werk, van kleine sculpturen tot monumentale gedenktekens, beïnvloedde de Slowaakse beeldhouwkunst van de 20e eeuw. De galerie in Trnava draagt zijn naam."
+        },
+        {
+          "id": "fact_007",
+          "title": "Pavlice: een middeleeuws dorp van de Clarissen en een renaissance-barokkerk",
+          "text": "Pavlice, tegenwoordig een zelfstandige gemeente die postcode 919 42 deelt met Voderady en Slovenská Nová Ves, is sinds 1266 bekend onder de naam terra Pauli. Vanaf de 16e eeuw behoorde het aan de Clarissen van Trnava en het landgoed Boleráz; later wisselden andere adellijke families als eigenaar. Het dorp wordt gedomineerd door de renaissance-barokke Sint-Nicolaaskerk, gebouwd in 1643. Boven de ingang is een hergebruikte Latijnse gedenkplaat aangebracht die herinnert aan de renovatie onder abdis Klára Szent Királyi. Binnen bleven barokke beelden van Sint-Anna en de Onbevlekte Ontvangenis en historische schilderijen bewaard. De kerk werd in 1998–1999 grondig gerestaureerd."
+        },
+        {
+          "id": "fact_008",
+          "title": "Slovenská Nová Ves en Krtvelíš: twee middeleeuwse dorpen samengevoegd",
+          "text": "Op het grondgebied van het huidige Slovenská Nová Ves ontstonden in de middeleeuwen twee afzonderlijke dorpen: het oudere Krtvelíš, voor het eerst vermeld in 1243, en het jongere Slovenská Nová Ves. Lokale historici waarschuwen dat de vermeende eerste vermelding van het jongere dorp in een document uit 1245 waarschijnlijk afkomstig is uit een vervalsing uit het begin van de 15e eeuw; de eerste zekere schriftelijke vermelding is dus later. De twee nederzettingen hadden verschillende landheren, wier bezittingen geleidelijk met elkaar verbonden raakten. Na een herverkaveling werden ze in 1857 samengevoegd onder de naam Slovenská Nová Ves. De inwoners kwamen in 1795 overeen een kapel voor Sint-Jozef te bouwen; deze werd in november 1796 ingewijd."
+        }
+      ]
+    }
+  },
+  "district_type": null,
+  "status": "validated"
 }
