@@ -1,4 +1,484 @@
 {
   "postcode": "1220",
-  "status": "placeholder"
+  "city": "Wien",
+  "district": "Donaustadt",
+  "county": "Statutarstadt Wien",
+  "state": "Wien",
+  "representative_place": "Kagraner Platz",
+  "representative_point": {
+    "lat": 48.24867,
+    "lon": 16.45183
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Lobau – lužní krajina na okraji Vídně",
+      "text": "Lobau je rozsáhlý lužní les a mokřadní území na východě Donaustadtu, které patří k nejzachovalejším částem evropské dunajské nivy. Vídeňská část má přibližně 2 300 hektarů a představuje asi 24 procent rozlohy Národního parku Donau-Auen. Dolní Lobau je zároveň ramsarským mokřadem a celé území je součástí evropské soustavy Natura 2000. Národní park zde chrání dynamické vodní a lesní biotopy a zároveň usměrňuje rekreační využití; návštěvnickým zázemím je Nationalparkhaus wien-lobAU na Dechantweg 8.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "map_category": "nature",
+      "sources": [
+        "Stadt Wien – Lobau: Wiens Beitrag zum Nationalpark",
+        "Stadt Wien – Erholungsgebiet Donau-Auen (Lobau)"
+      ],
+      "location": {
+        "name": "Nationalparkhaus wien-lobAU, Dechantweg 8",
+        "address": "Dechantweg 8, 1220 Wien, Österreich",
+        "lat": 48.19411,
+        "lon": 16.46869,
+        "type": "building",
+        "accuracy": "exact",
+        "source": "https://www.wien.gv.at/freizeit/nationalparkhaus-wienlobau"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Aspern a Essling – Napoleonova porážka v roce 1809",
+      "text": "Ve dnech 21. a 22. května 1809 se u Aspernu a Esslingu odehrála bitva, v níž rakouská armáda vedená arcivévodou Karlem zasadila Napoleonovi první velkou porážku. Boje zasáhly také území dnešní Lobau, které tehdy tvořilo důležitý přechod přes Dunaj. Šest takzvaných Napoleonových kamenů dodnes označuje strategická místa, například Napoleonovo velitelství nebo někdejší přechod do Marchfeldu. Muzeum Aspern 1809 v bývalé kapli sv. Šebestiána vystavuje zbraně, uniformy a další nálezy spojené s bitvou; historický špýchar v Esslingu připomíná využití budovy během bojů.",
+      "category": "history",
+      "priority": "A",
+      "map_category": "museum",
+      "sources": [
+        "Stadt Wien – Napoleon in der Lobau",
+        "Bundesdenkmalamt – Denkmalliste Wien 2022, Museum Aspern 1809"
+      ],
+      "location": {
+        "name": "Museum Aspern 1809, ehemalige Sebastianskapelle",
+        "address": "Asperner Heldenplatz 9, 1220 Wien, Österreich",
+        "lat": 48.21804,
+        "lon": 16.48301,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://www.bda.gv.at/dam/jcr%3A8169a67a-9ffd-493d-a7b3-1cd25797e285/_Wien_DML_2022.pdf"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Donauinsel – ostrov vybudovaný jako součást ochrany před povodněmi",
+      "text": "Donauinsel vznikl při druhé regulaci Dunaje v letech 1972–1988 současně s vyhloubením Nového Dunaje. Uměle vytvořený ostrov je dlouhý přibližně 21 kilometrů a široký zhruba 70 až 210 metrů; jeho hlavním účelem je spolu s Novým Dunajem odvádět část průtoku při povodních a chránit Vídeň. Mimo povodňové situace slouží vodní rameno jako klidnější rekreační prostor a ostrov nabízí přibližně 80 kilometrů cest. Donauinsel se táhne přes několik vídeňských obvodů, přičemž jeho úsek u Donaustadtu tvoří důležitou součást místní říční krajiny.",
+      "category": "geography_and_context",
+      "priority": "A",
+      "map_category": "technical_heritage",
+      "sources": [
+        "Stadt Wien – Technische Daten zum Donau-Hochwasserschutz",
+        "Stadt Wien – Die Donaustadt in Zahlen 2024"
+      ],
+      "location": {
+        "name": "Donauinsel bei Kaisermühlen",
+        "address": null,
+        "lat": 48.231,
+        "lon": 16.424,
+        "type": "island",
+        "accuracy": "area_representative",
+        "source": "https://www.wien.gv.at/umwelt/donau-hochwasserschutz-daten"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Donaupark a Donauturm – dědictví zahradní výstavy WIG 1964",
+      "text": "Donaupark byl vytvořen pro Mezinárodní zahradnickou výstavu Wiener Internationale Gartenschau 1964 na místě, které předtím zahrnovalo skládku, bývalé cvičiště a zbytky lužního lesa. Park o rozloze přibližně 633 tisíc metrů čtverečních se po skončení výstavy proměnil v jednu z velkých vídeňských zelených ploch. Jeho dominantou je Donauturm, otevřený v roce 1964: s výškou 252 metrů zůstává nejvyšší stavbou Rakouska. Věž nabízí vyhlídkovou plošinu ve výšce 150 metrů a otočnou restauraci; areál parku dodnes zachovává část původního výstavního konceptu.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "viewpoint_landscape",
+      "sources": [
+        "Stadt Wien – Donaupark",
+        "Stadt Wien – Die Donaustadt in Zahlen 2024"
+      ],
+      "location": {
+        "name": "Donauturm, Donaupark",
+        "address": "Donauturmstraße 4, 1220 Wien, Österreich",
+        "lat": 48.24023,
+        "lon": 16.41008,
+        "type": "lookout_tower",
+        "accuracy": "exact",
+        "source": "https://www.wien.gv.at/freizeit/donaupark"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Seestadt Aspern – nové město na bývalém letišti",
+      "text": "Seestadt Aspern patří k největším evropským projektům rozvoje nové městské čtvrti: vzniká na ploše přibližně 240 hektarů bývalého letiště Aspern. Letiště, založené roku 1912 a kdysi považované za jedno z nejmodernějších v Evropě, bylo po druhé světové válce obnoveno, ale letecký provoz zde skončil 1. května 1977. Nová městská čtvrť se začala uskutečňovat podle schváleného masterplanu; prodloužená linka metra U2 sem dorazila v září 2013 a první obyvatelé se nastěhovali v roce 2014. Projekt počítá s bydlením pro více než 25 000 lidí a s více než 20 000 pracovními a studijními místy. Jeho centrální Seepark propojuje vodní plochu, promenádu a obytné čtvrti.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "architecture",
+      "sources": [
+        "Stadt Wien – aspern Die Seestadt Wiens",
+        "Stadt Wien – Erläuterungsbericht zum Plan Nr. 8473 (ehemaliges Flugfeld Aspern)",
+        "Stadt Wien – Seepark in der Seestadt Aspern"
+      ],
+      "location": {
+        "name": "Seepark, Seestadt Aspern",
+        "address": "Janis-Joplin-Promenade, 1220 Wien, Österreich",
+        "lat": 48.226,
+        "lon": 16.512,
+        "type": "park",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/freizeit/aspern-seepark"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Goethehof – sociální bydlení a zápas o demokracii",
+      "text": "Goethehof v Kaisermühlenu byl postaven v letech 1929–1930 jako součást vídeňské tradice obecního bydlení. Rozsáhlý obytný blok se stal jedním z významných míst odporu během únorových bojů roku 1934, kdy byl hájen proti silám policie a armády. Za nacistické vlády byli z domu v roce 1938 násilně vystěhováváni židovští nájemníci a lidé pronásledovaní kvůli politickému postoji; v roce 2025 jejich osudy připomněla výstava v komunitním muzeu Goethehof. Dům tak spojuje dějiny sociálního bydlení s konkrétními příběhy politického násilí, pronásledování a sousedské paměti.",
+      "category": "history",
+      "priority": "B",
+      "map_category": "architecture",
+      "sources": [
+        "Stadt Wien – Der Goethehof und seine BewohnerInnen im Blickpunkt",
+        "Stadt Wien – Ausstellung „Auch das waren wir“ im Community-Museum Goethehof",
+        "Stadt Wien – Die Donaustadt in Zahlen 2024"
+      ],
+      "location": {
+        "name": "Goethehof, Kaisermühlen",
+        "address": "Schüttaustraße 1–39, 1220 Wien, Österreich",
+        "lat": 48.2356,
+        "lon": 16.418,
+        "type": "building",
+        "accuracy": "approximate",
+        "source": "https://presse.wien.gv.at/2014/12/03/ludwig-nevrivy-der-goethehof-und-seine-bewohnerinnen-im-blickpunkt"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post PLZ-/Filialverzeichnisse; EDM aktuelle Adressierungs-PLZ-Liste (1220 = Wien,Donaustadt); Stadt Wien Bezirksstatistik; BEV Adressregister als amtliche Adress- und Gemeindegrundlage.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; RTR als unabhängiger Inventar-Kontrollbestand.",
+    "postcode_source_dataset": "EDM – Österreichische Postleitzahlen, aktuelle Liste; Österreichische Post Filialen mit PWD.",
+    "postcode_source_release": "EDM aktuelle Liste online abgerufen am 30.11.2026; Postfilialen mit PWD Stand 22.03.2022; Postfilialen mit Parkschein-Verkauf Stand April 2020.",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Österreichische Post führt die Postfiliale 1220 unter Am Bahnhof 4, 1220 Wien (PWD-Verzeichnis, Stand 22.03.2022); ein weiteres offizielles Post-Verzeichnis führt dieselbe Filiale/Adresse. Die aktuelle EDM-Adressierungs-PLZ-Liste ordnet 1220 ausschließlich Wien,Donaustadt zu. Stadt Wien ist eine politische Gemeinde und zugleich Statutarstadt; Donaustadt ist der 22. Gemeindebezirk.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV Adressregister; Statistik Austria; EDM – PLZ-Ortschaftszuordnung; Stadt Wien."
+  },
+  "sources": [
+    {
+      "title": "EDM – Aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?lsCode=jmbc7s5j57jrqc&seqCode=598c5vaxpkprtj&ubastyle_nav=false",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit PWD (Stand 22.03.2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Postfilialen mit Parkschein-Verkauf (Stand April 2020)",
+      "url": "https://www.post.at/p/c/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen_mit_Parkscheinen.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Die Donaustadt in Zahlen 2024",
+      "url": "https://www.wien.gv.at/statistik/bezirk-donaustadt",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Technische Daten zum Donau-Hochwasserschutz",
+      "url": "https://www.wien.gv.at/umwelt/donau-hochwasserschutz-daten",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Lobau: Wiens Beitrag zum Nationalpark",
+      "url": "https://www.wien.gv.at/freizeit/nationalpark-lobau",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Erholungsgebiet Donau-Auen (Lobau)",
+      "url": "https://www.wien.gv.at/freizeit/nationalpark-donau-auen-lobau",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Napoleon in der Lobau",
+      "url": "https://www.wien.gv.at/freizeit/napoleon-rundwanderweg-lobau",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalliste Wien 2022, Museum Aspern 1809",
+      "url": "https://www.bda.gv.at/dam/jcr%3A8169a67a-9ffd-493d-a7b3-1cd25797e285/_Wien_DML_2022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Donaupark",
+      "url": "https://www.wien.gv.at/freizeit/donaupark",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – aspern Die Seestadt Wiens",
+      "url": "https://www.wien.gv.at/stadtplanung/aspern-seestadt",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Erläuterungsbericht zum Plan Nr. 8473 (ehemaliges Flugfeld Aspern)",
+      "url": "https://www.wien.gv.at/pdf/ma21/flaechenwidmung/8473-erlaeuterungsbericht.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Seepark in der Seestadt Aspern",
+      "url": "https://www.wien.gv.at/freizeit/aspern-seepark",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Der Goethehof und seine BewohnerInnen im Blickpunkt",
+      "url": "https://presse.wien.gv.at/2014/12/03/ludwig-nevrivy-der-goethehof-und-seine-bewohnerinnen-im-blickpunkt",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Ausstellung „Auch das waren wir“ im Community-Museum Goethehof",
+      "url": "https://presse.wien.gv.at/presse/2025/10/23/der-gemeindebau-in-der-ns-zeit-ausstellung-auch-das-waren-wir-im-community-museum-goethehof",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Kagraner Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Lobau – lužní krajina na okraji Vídně",
+          "text": "Lobau je rozsáhlý lužní les a mokřadní území na východě Donaustadtu, které patří k nejzachovalejším částem evropské dunajské nivy. Vídeňská část má přibližně 2 300 hektarů a představuje asi 24 procent rozlohy Národního parku Donau-Auen. Dolní Lobau je zároveň ramsarským mokřadem a celé území je součástí evropské soustavy Natura 2000. Národní park zde chrání dynamické vodní a lesní biotopy a zároveň usměrňuje rekreační využití; návštěvnickým zázemím je Nationalparkhaus wien-lobAU na Dechantweg 8."
+        },
+        {
+          "id": "fact_002",
+          "title": "Aspern a Essling – Napoleonova porážka v roce 1809",
+          "text": "Ve dnech 21. a 22. května 1809 se u Aspernu a Esslingu odehrála bitva, v níž rakouská armáda vedená arcivévodou Karlem zasadila Napoleonovi první velkou porážku. Boje zasáhly také území dnešní Lobau, které tehdy tvořilo důležitý přechod přes Dunaj. Šest takzvaných Napoleonových kamenů dodnes označuje strategická místa, například Napoleonovo velitelství nebo někdejší přechod do Marchfeldu. Muzeum Aspern 1809 v bývalé kapli sv. Šebestiána vystavuje zbraně, uniformy a další nálezy spojené s bitvou; historický špýchar v Esslingu připomíná využití budovy během bojů."
+        },
+        {
+          "id": "fact_003",
+          "title": "Donauinsel – ostrov vybudovaný jako součást ochrany před povodněmi",
+          "text": "Donauinsel vznikl při druhé regulaci Dunaje v letech 1972–1988 současně s vyhloubením Nového Dunaje. Uměle vytvořený ostrov je dlouhý přibližně 21 kilometrů a široký zhruba 70 až 210 metrů; jeho hlavním účelem je spolu s Novým Dunajem odvádět část průtoku při povodních a chránit Vídeň. Mimo povodňové situace slouží vodní rameno jako klidnější rekreační prostor a ostrov nabízí přibližně 80 kilometrů cest. Donauinsel se táhne přes několik vídeňských obvodů, přičemž jeho úsek u Donaustadtu tvoří důležitou součást místní říční krajiny."
+        },
+        {
+          "id": "fact_004",
+          "title": "Donaupark a Donauturm – dědictví zahradní výstavy WIG 1964",
+          "text": "Donaupark byl vytvořen pro Mezinárodní zahradnickou výstavu Wiener Internationale Gartenschau 1964 na místě, které předtím zahrnovalo skládku, bývalé cvičiště a zbytky lužního lesa. Park o rozloze přibližně 633 tisíc metrů čtverečních se po skončení výstavy proměnil v jednu z velkých vídeňských zelených ploch. Jeho dominantou je Donauturm, otevřený v roce 1964: s výškou 252 metrů zůstává nejvyšší stavbou Rakouska. Věž nabízí vyhlídkovou plošinu ve výšce 150 metrů a otočnou restauraci; areál parku dodnes zachovává část původního výstavního konceptu."
+        },
+        {
+          "id": "fact_005",
+          "title": "Seestadt Aspern – nové město na bývalém letišti",
+          "text": "Seestadt Aspern patří k největším evropským projektům rozvoje nové městské čtvrti: vzniká na ploše přibližně 240 hektarů bývalého letiště Aspern. Letiště, založené roku 1912 a kdysi považované za jedno z nejmodernějších v Evropě, bylo po druhé světové válce obnoveno, ale letecký provoz zde skončil 1. května 1977. Nová městská čtvrť se začala uskutečňovat podle schváleného masterplanu; prodloužená linka metra U2 sem dorazila v září 2013 a první obyvatelé se nastěhovali v roce 2014. Projekt počítá s bydlením pro více než 25 000 lidí a s více než 20 000 pracovními a studijními místy. Jeho centrální Seepark propojuje vodní plochu, promenádu a obytné čtvrti."
+        },
+        {
+          "id": "fact_006",
+          "title": "Goethehof – sociální bydlení a zápas o demokracii",
+          "text": "Goethehof v Kaisermühlenu byl postaven v letech 1929–1930 jako součást vídeňské tradice obecního bydlení. Rozsáhlý obytný blok se stal jedním z významných míst odporu během únorových bojů roku 1934, kdy byl hájen proti silám policie a armády. Za nacistické vlády byli z domu v roce 1938 násilně vystěhováváni židovští nájemníci a lidé pronásledovaní kvůli politickému postoji; v roce 2025 jejich osudy připomněla výstava v komunitním muzeu Goethehof. Dům tak spojuje dějiny sociálního bydlení s konkrétními příběhy politického násilí, pronásledování a sousedské paměti."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Kagraner Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Lobau – Auenlandschaft am Rand Wiens",
+          "text": "Die Lobau ist ein ausgedehnter Auwald- und Feuchtgebietsraum im Osten der Donaustadt und zählt zu den am besten erhaltenen Teilen der europäischen Donauauen. Der Wiener Anteil umfasst rund 2.300 Hektar und macht etwa 24 Prozent der Fläche des Nationalparks Donau-Auen aus. Die Untere Lobau ist ein Ramsar-Feuchtgebiet; die gesamte Lobau gehört zum Natura-2000-Netz. Der Nationalpark schützt die dynamischen Wasser- und Waldlebensräume und lenkt zugleich die Erholungsnutzung. Das Besucherzentrum Nationalparkhaus wien-lobAU befindet sich am Dechantweg 8."
+        },
+        {
+          "id": "fact_002",
+          "title": "Aspern und Essling – Napoleons Niederlage von 1809",
+          "text": "Am 21. und 22. Mai 1809 fügte die österreichische Armee unter Erzherzog Karl Napoleon bei Aspern und Essling seine erste große Niederlage zu. Die Kämpfe erfassten auch die heutige Lobau, damals ein wichtiger Donauübergang. Sechs Napoleonsteine markieren strategische Orte, darunter Napoleons Hauptquartier und einen ehemaligen Übergang ins Marchfeld. Das Museum Aspern 1809 in der ehemaligen Sebastianskapelle zeigt Waffen, Uniformen und Fundstücke; der historische Schüttkasten in Essling erinnert an seine Nutzung während der Kämpfe."
+        },
+        {
+          "id": "fact_003",
+          "title": "Donauinsel – eine Insel als Teil des Hochwasserschutzes",
+          "text": "Die Donauinsel entstand bei der zweiten Donauregulierung von 1972 bis 1988 gleichzeitig mit dem Aushub der Neuen Donau. Die künstliche Insel ist rund 21 Kilometer lang und 70 bis 210 Meter breit. Gemeinsam mit der Neuen Donau soll sie bei Hochwasser einen Teil des Abflusses aufnehmen und Wien schützen. Außerhalb von Hochwasserlagen dient das Gewässer als Erholungsraum; auf der Insel gibt es rund 80 Kilometer Wege. Sie verläuft durch mehrere Wiener Gemeindebezirke; ihr Abschnitt bei der Donaustadt prägt die örtliche Flusslandschaft."
+        },
+        {
+          "id": "fact_004",
+          "title": "Donaupark und Donauturm – das Erbe der WIG 1964",
+          "text": "Der Donaupark wurde für die Internationale Gartenschau 1964 auf einem Gelände mit ehemaliger Mülldeponie, Exerzierplatz und Auwaldresten angelegt. Nach der Ausstellung wurde das rund 633.000 Quadratmeter große Areal zu einer großen Grünfläche Wiens. Wahrzeichen ist der 1964 eröffnete Donauturm: Mit 252 Metern ist er weiterhin Österreichs höchstes Bauwerk. Er bietet eine Aussichtsterrasse in 150 Metern Höhe und ein Drehrestaurant; der Park bewahrt Teile des ursprünglichen Ausstellungskonzepts."
+        },
+        {
+          "id": "fact_005",
+          "title": "Seestadt Aspern – eine neue Stadt auf dem ehemaligen Flugfeld",
+          "text": "Die Seestadt Aspern zählt zu Europas größten Stadtentwicklungsprojekten und entsteht auf rund 240 Hektar des ehemaligen Flugfelds Aspern. Der 1912 eröffnete Flugplatz galt einst als einer der modernsten Europas. Nach dem Zweiten Weltkrieg wurde er wiederhergestellt, der Flugbetrieb endete jedoch am 1. Mai 1977. Die neue Stadt wird nach einem Masterplan entwickelt; die verlängerte U2 nahm im September 2013 den Betrieb auf, die ersten Bewohner*innen zogen 2014 ein. Geplant sind Wohnungen für mehr als 25.000 Menschen und über 20.000 Arbeits- und Ausbildungsplätze. Der Seepark verbindet Wasserfläche, Promenade und Wohnquartiere."
+        },
+        {
+          "id": "fact_006",
+          "title": "Goethehof – sozialer Wohnbau und Kampf um Demokratie",
+          "text": "Der Goethehof in Kaisermühlen wurde 1929–1930 als Teil der Wiener Gemeindebautradition errichtet. Die große Wohnanlage wurde während der Februarkämpfe 1934 zu einem wichtigen Ort des Widerstands und gegen Polizei und Armee verteidigt. Während der NS-Herrschaft wurden 1938 jüdische Mieter*innen und politisch Verfolgte gewaltsam vertrieben. Eine Ausstellung im Community-Museum Goethehof erinnerte 2025 an ihre Schicksale. Der Bau verbindet die Geschichte des sozialen Wohnens mit Geschichten politischer Gewalt, Verfolgung und nachbarschaftlicher Erinnerung."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Kagraner Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Lobau – a floodplain landscape on Vienna’s edge",
+          "text": "Lobau is an extensive floodplain forest and wetland area in eastern Donaustadt and one of the best-preserved parts of the European Danube floodplain. Vienna’s share covers about 2,300 hectares, roughly 24 percent of Donau-Auen National Park. The Lower Lobau is a Ramsar wetland and the wider area forms part of the Natura 2000 network. The park protects its dynamic aquatic and woodland habitats while guiding recreation. The visitor centre, Nationalparkhaus wien-lobAU, is at Dechantweg 8."
+        },
+        {
+          "id": "fact_002",
+          "title": "Aspern and Essling – Napoleon’s defeat in 1809",
+          "text": "On 21 and 22 May 1809, the Austrian army under Archduke Charles inflicted Napoleon’s first major defeat near Aspern and Essling. Fighting also reached today’s Lobau, then an important Danube crossing. Six Napoleon Stones still mark strategic locations, including Napoleon’s headquarters and a former crossing into the Marchfeld. The Aspern 1809 Museum, in the former St Sebastian’s Chapel, displays weapons, uniforms and finds; the historic granary at Essling recalls its use during the battle."
+        },
+        {
+          "id": "fact_003",
+          "title": "Danube Island – an island built as part of flood protection",
+          "text": "Danube Island was created during the second regulation of the Danube between 1972 and 1988, alongside excavation of the New Danube. The artificial island is about 21 kilometres long and 70 to 210 metres wide. Together with the New Danube, it is designed to carry part of the river flow during floods and protect Vienna. Outside flood conditions, the waterway serves recreation and the island has around 80 kilometres of paths. It crosses several Vienna districts, with its Donaustadt section forming part of the local river landscape."
+        },
+        {
+          "id": "fact_004",
+          "title": "Danube Park and Danube Tower – the legacy of WIG 1964",
+          "text": "Danube Park was created for the 1964 International Garden Festival on land that included a former rubbish dump, parade ground and remnants of floodplain woodland. After the exhibition, the approximately 633,000-square-metre site became one of Vienna’s major green spaces. Its landmark is the Danube Tower, opened in 1964: at 252 metres, it remains Austria’s tallest structure. It has an observation deck 150 metres above ground and a revolving restaurant; the park preserves parts of the original exhibition concept."
+        },
+        {
+          "id": "fact_005",
+          "title": "Seestadt Aspern – a new urban district on a former airfield",
+          "text": "Seestadt Aspern is one of Europe’s largest urban development projects, taking shape across around 240 hectares of the former Aspern airfield. Opened in 1912, the airfield was once among Europe’s most modern. It was restored after the Second World War, but aviation operations ended on 1 May 1977. The new district follows an approved master plan; the extended U2 began operating in September 2013 and the first residents moved in during 2014. Plans provide homes for over 25,000 people and more than 20,000 jobs and education places. The central Seepark links the lake, promenade and residential quarters."
+        },
+        {
+          "id": "fact_006",
+          "title": "Goethehof – social housing and the struggle for democracy",
+          "text": "The Goethehof in Kaisermühlen was built in 1929–1930 as part of Vienna’s municipal-housing tradition. The large complex became an important site of resistance during the February fighting of 1934 and was defended against police and army forces. Under Nazi rule in 1938, Jewish tenants and people persecuted for political reasons were forcibly evicted. An exhibition at the Goethehof Community Museum commemorated their stories in 2025. The complex connects social-housing history with stories of political violence, persecution and neighbourhood memory."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Kagraner Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Lobau: un paisaje de llanura aluvial en las afueras de Viena",
+          "text": "Lobau es una extensa zona de bosque aluvial y humedales al este de Donaustadt, entre las partes mejor conservadas de la llanura aluvial europea del Danubio. La parte vienesa abarca unas 2.300 hectáreas, cerca del 24 % del Parque Nacional Donau-Auen. La Lobau inferior es un humedal Ramsar y el conjunto forma parte de Natura 2000. El parque protege sus hábitats acuáticos y forestales y regula el uso recreativo. El centro de visitantes Nationalparkhaus wien-lobAU está en Dechantweg 8."
+        },
+        {
+          "id": "fact_002",
+          "title": "Aspern y Essling: la derrota de Napoleón en 1809",
+          "text": "Los días 21 y 22 de mayo de 1809, el ejército austríaco dirigido por el archiduque Carlos infligió a Napoleón su primera gran derrota cerca de Aspern y Essling. Los combates llegaron también a la actual Lobau, entonces un importante paso sobre el Danubio. Seis piedras de Napoleón aún señalan lugares estratégicos, entre ellos su cuartel general y un antiguo paso hacia Marchfeld. El Museo Aspern 1809, en la antigua capilla de San Sebastián, expone armas, uniformes y hallazgos; el granero histórico de Essling recuerda su uso durante la batalla."
+        },
+        {
+          "id": "fact_003",
+          "title": "Isla del Danubio: una isla creada como parte de la protección contra inundaciones",
+          "text": "La Isla del Danubio se creó durante la segunda regulación del río, entre 1972 y 1988, junto con la excavación del Nuevo Danubio. La isla artificial mide unos 21 kilómetros de largo y entre 70 y 210 metros de ancho. Junto con el Nuevo Danubio, ayuda a absorber parte del caudal durante las crecidas y proteger Viena. Fuera de las inundaciones, el curso de agua sirve como espacio recreativo y la isla ofrece unos 80 kilómetros de caminos. Atraviesa varios distritos vieneses; su tramo en Donaustadt forma parte del paisaje fluvial local."
+        },
+        {
+          "id": "fact_004",
+          "title": "Parque del Danubio y Torre del Danubio: el legado de WIG 1964",
+          "text": "El Parque del Danubio se creó para la Exposición Internacional de Jardinería de 1964 en un terreno que incluía un vertedero, un antiguo campo de maniobras y restos de bosque aluvial. Tras la exposición, el recinto de unos 633.000 metros cuadrados se convirtió en uno de los grandes espacios verdes de Viena. Su emblema es la Torre del Danubio, inaugurada en 1964: con 252 metros, sigue siendo la estructura más alta de Austria. Tiene una plataforma panorámica a 150 metros y un restaurante giratorio; el parque conserva partes del concepto original de la exposición."
+        },
+        {
+          "id": "fact_005",
+          "title": "Seestadt Aspern: una nueva ciudad en un antiguo aeródromo",
+          "text": "Seestadt Aspern es uno de los mayores proyectos de desarrollo urbano de Europa y se construye en unas 240 hectáreas del antiguo aeródromo de Aspern. Inaugurado en 1912, fue considerado uno de los más modernos de Europa. Se restauró después de la Segunda Guerra Mundial, pero los vuelos cesaron el 1 de mayo de 1977. El nuevo barrio sigue un plan director aprobado; la prolongación de la U2 comenzó a funcionar en septiembre de 2013 y los primeros residentes llegaron en 2014. Se prevén viviendas para más de 25.000 personas y más de 20.000 puestos de trabajo y formación. El Seepark conecta el lago, el paseo y las zonas residenciales."
+        },
+        {
+          "id": "fact_006",
+          "title": "Goethehof: vivienda social y lucha por la democracia",
+          "text": "El Goethehof de Kaisermühlen se construyó entre 1929 y 1930 como parte de la tradición vienesa de vivienda municipal. El gran conjunto residencial fue un lugar importante de resistencia durante los enfrentamientos de febrero de 1934 y se defendió frente a la policía y el ejército. Bajo el régimen nazi, en 1938, los inquilinos judíos y las personas perseguidas por motivos políticos fueron expulsados por la fuerza. Una exposición en el Museo Comunitario Goethehof recordó sus historias en 2025. El conjunto vincula la historia de la vivienda social con relatos de violencia política, persecución y memoria vecinal."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Kagraner Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Lobau – un paysage alluvial aux portes de Vienne",
+          "text": "La Lobau est une vaste zone de forêt alluviale et de zones humides à l’est de Donaustadt, parmi les secteurs les mieux préservés de la plaine inondable européenne du Danube. La partie viennoise couvre environ 2 300 hectares, soit près de 24 % du parc national Donau-Auen. La Basse Lobau est une zone humide Ramsar et l’ensemble fait partie du réseau Natura 2000. Le parc protège ces habitats tout en encadrant les loisirs. Le centre d’accueil Nationalparkhaus wien-lobAU se trouve au Dechantweg 8."
+        },
+        {
+          "id": "fact_002",
+          "title": "Aspern et Essling – la défaite de Napoléon en 1809",
+          "text": "Les 21 et 22 mai 1809, l’armée autrichienne commandée par l’archiduc Charles infligea à Napoléon sa première grande défaite près d’Aspern et d’Essling. Les combats atteignirent aussi la Lobau actuelle, alors un important passage sur le Danube. Six pierres dites de Napoléon signalent encore des lieux stratégiques, dont son quartier général et un ancien passage vers le Marchfeld. Le musée Aspern 1809, dans l’ancienne chapelle Saint-Sébastien, présente armes, uniformes et objets découverts ; le grenier historique d’Essling rappelle son utilisation pendant les combats."
+        },
+        {
+          "id": "fact_003",
+          "title": "Île du Danube – une île créée pour contribuer à la protection contre les crues",
+          "text": "L’île du Danube a été créée lors de la deuxième régularisation du fleuve, entre 1972 et 1988, parallèlement au creusement du Nouveau Danube. Cette île artificielle mesure environ 21 kilomètres de long et 70 à 210 mètres de large. Avec le Nouveau Danube, elle doit absorber une partie du débit lors des crues et protéger Vienne. Hors crue, le bras d’eau sert aux loisirs et l’île offre environ 80 kilomètres de chemins. Elle traverse plusieurs arrondissements viennois ; son tronçon de Donaustadt fait partie du paysage fluvial local."
+        },
+        {
+          "id": "fact_004",
+          "title": "Parc du Danube et tour du Danube – l’héritage de WIG 1964",
+          "text": "Le parc du Danube a été aménagé pour l’Exposition internationale d’horticulture de 1964 sur un terrain comprenant auparavant une décharge, un ancien terrain d’exercice et des vestiges de forêt alluviale. Après l’exposition, le site d’environ 633 000 mètres carrés est devenu l’un des grands espaces verts de Vienne. Son emblème est la tour du Danube, inaugurée en 1964 : avec 252 mètres, elle reste la plus haute construction d’Autriche. Elle possède une terrasse panoramique à 150 mètres et un restaurant tournant ; le parc conserve des éléments du concept initial."
+        },
+        {
+          "id": "fact_005",
+          "title": "Seestadt Aspern – une nouvelle ville sur un ancien aérodrome",
+          "text": "Seestadt Aspern est l’un des plus grands projets d’aménagement urbain d’Europe et se développe sur environ 240 hectares de l’ancien aérodrome d’Aspern. Ouvert en 1912, celui-ci était considéré comme l’un des plus modernes d’Europe. Remis en état après la Seconde Guerre mondiale, il a cessé son activité aérienne le 1er mai 1977. Le nouveau quartier suit un plan directeur approuvé ; le prolongement de la ligne U2 a été mis en service en septembre 2013 et les premiers habitants sont arrivés en 2014. Le projet prévoit des logements pour plus de 25 000 personnes et plus de 20 000 emplois et places de formation. Le Seepark relie le lac, la promenade et les quartiers résidentiels."
+        },
+        {
+          "id": "fact_006",
+          "title": "Goethehof – logement social et lutte pour la démocratie",
+          "text": "Le Goethehof, à Kaisermühlen, a été construit en 1929–1930 dans le cadre de la tradition viennoise du logement municipal. Cet ensemble est devenu un lieu important de résistance pendant les combats de février 1934 et a été défendu contre la police et l’armée. Sous le régime nazi, en 1938, les locataires juifs et les personnes persécutées pour leurs opinions politiques ont été expulsés de force. Une exposition au musée communautaire Goethehof a rappelé leurs histoires en 2025. L’ensemble relie le logement social à des récits de violence politique, de persécution et de mémoire de quartier."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Kagraner Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Lobau – un paesaggio alluvionale ai margini di Vienna",
+          "text": "La Lobau è una vasta area di foresta ripariale e zone umide nella parte orientale di Donaustadt, tra le porzioni meglio conservate della pianura alluvionale europea del Danubio. La parte viennese copre circa 2.300 ettari, pari a circa il 24% del Parco nazionale Donau-Auen. La Bassa Lobau è una zona umida Ramsar e l’intera area fa parte di Natura 2000. Il parco protegge gli habitat acquatici e forestali e regola la fruizione ricreativa. Il centro visitatori Nationalparkhaus wien-lobAU si trova in Dechantweg 8."
+        },
+        {
+          "id": "fact_002",
+          "title": "Aspern ed Essling – la sconfitta di Napoleone nel 1809",
+          "text": "Il 21 e 22 maggio 1809, l’esercito austriaco guidato dall’arciduca Carlo inflisse a Napoleone la sua prima grande sconfitta nei pressi di Aspern ed Essling. I combattimenti raggiunsero anche l’attuale Lobau, allora un importante attraversamento del Danubio. Sei pietre di Napoleone indicano ancora luoghi strategici, tra cui il quartier generale e un antico passaggio verso il Marchfeld. Il museo Aspern 1809, nell’ex cappella di San Sebastiano, espone armi, uniformi e reperti; il granaio storico di Essling ricorda l’uso dell’edificio durante i combattimenti."
+        },
+        {
+          "id": "fact_003",
+          "title": "Isola del Danubio – un’isola realizzata anche per la protezione dalle inondazioni",
+          "text": "L’Isola del Danubio fu creata durante la seconda regolazione del fiume, tra il 1972 e il 1988, insieme allo scavo del Nuovo Danubio. L’isola artificiale è lunga circa 21 chilometri e larga da 70 a 210 metri. Insieme al Nuovo Danubio è progettata per convogliare parte della portata durante le piene e proteggere Vienna. Al di fuori delle piene, il corso d’acqua è uno spazio ricreativo e l’isola offre circa 80 chilometri di percorsi. Attraversa diversi distretti viennesi; il tratto nella Donaustadt è parte del paesaggio fluviale locale."
+        },
+        {
+          "id": "fact_004",
+          "title": "Parco del Danubio e Torre del Danubio – l’eredità della WIG 1964",
+          "text": "Il Parco del Danubio fu creato per l’Esposizione internazionale di giardinaggio del 1964 su un’area che comprendeva una discarica, un ex campo di esercitazione e resti di bosco ripariale. Dopo l’esposizione, il sito di circa 633.000 metri quadrati divenne una delle grandi aree verdi di Vienna. Il simbolo è la Torre del Danubio, inaugurata nel 1964: con 252 metri rimane la struttura più alta dell’Austria. Ha una terrazza panoramica a 150 metri e un ristorante girevole; il parco conserva elementi del progetto originario."
+        },
+        {
+          "id": "fact_005",
+          "title": "Seestadt Aspern – una nuova città su un ex aeroporto",
+          "text": "Seestadt Aspern è uno dei maggiori progetti europei di sviluppo urbano e si realizza su circa 240 ettari dell’ex aeroporto di Aspern. Inaugurato nel 1912, era considerato uno degli aeroporti più moderni d’Europa. Fu ripristinato dopo la Seconda guerra mondiale, ma il traffico aereo terminò il 1º maggio 1977. Il nuovo quartiere segue un masterplan approvato; il prolungamento della U2 entrò in servizio nel settembre 2013 e i primi residenti arrivarono nel 2014. Il progetto prevede case per oltre 25.000 persone e più di 20.000 posti di lavoro e formazione. Il Seepark collega lago, passeggiata e quartieri residenziali."
+        },
+        {
+          "id": "fact_006",
+          "title": "Goethehof – edilizia sociale e lotta per la democrazia",
+          "text": "Il Goethehof a Kaisermühlen fu costruito tra il 1929 e il 1930 come parte della tradizione viennese dell’edilizia comunale. Il grande complesso divenne un importante luogo di resistenza durante gli scontri del febbraio 1934 e fu difeso contro polizia ed esercito. Nel 1938, sotto il nazismo, gli inquilini ebrei e le persone perseguitate per motivi politici furono espulsi con la forza. Nel 2025 una mostra al Community-Museum Goethehof ne ha ricordato le storie. Il complesso collega la storia dell’edilizia sociale a vicende di violenza politica, persecuzione e memoria del quartiere."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Kagraner Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Lobau – een uiterwaardengebied aan de rand van Wenen",
+          "text": "De Lobau is een uitgestrekt ooibos- en moerasgebied in het oosten van Donaustadt en behoort tot de best bewaarde delen van de Europese Donau-uiterwaarden. Het Weense deel beslaat ongeveer 2.300 hectare, circa 24 procent van Nationaal Park Donau-Auen. De Untere Lobau is een Ramsar-watergebied en het hele gebied maakt deel uit van Natura 2000. Het nationale park beschermt de water- en bosbiotopen en stuurt het recreatieve gebruik. Het bezoekerscentrum Nationalparkhaus wien-lobAU ligt aan Dechantweg 8."
+        },
+        {
+          "id": "fact_002",
+          "title": "Aspern en Essling – Napoleons nederlaag in 1809",
+          "text": "Op 21 en 22 mei 1809 bracht het Oostenrijkse leger onder aartshertog Karel Napoleon bij Aspern en Essling zijn eerste grote nederlaag toe. De gevechten bereikten ook het huidige Lobau, toen een belangrijke oversteek over de Donau. Zes Napoleonstenen markeren nog altijd strategische plekken, waaronder Napoleons hoofdkwartier en een voormalige oversteek naar het Marchfeld. Het Museum Aspern 1809 in de voormalige Sebastiaankapel toont wapens, uniformen en vondsten; de historische graanschuur in Essling herinnert aan het gebruik tijdens de gevechten."
+        },
+        {
+          "id": "fact_003",
+          "title": "Donauinsel – een eiland als onderdeel van de bescherming tegen overstromingen",
+          "text": "Het Donauinsel ontstond tijdens de tweede regulering van de Donau tussen 1972 en 1988, tegelijk met het uitgraven van de Neue Donau. Het kunstmatige eiland is ongeveer 21 kilometer lang en 70 tot 210 meter breed. Samen met de Neue Donau moet het bij hoogwater een deel van de waterafvoer opvangen en Wenen beschermen. Buiten hoogwatersituaties is de waterloop een recreatiegebied en ligt er op het eiland ongeveer 80 kilometer aan paden. Het eiland loopt door meerdere Weense districten; het deel bij Donaustadt vormt een belangrijk onderdeel van het plaatselijke rivierlandschap."
+        },
+        {
+          "id": "fact_004",
+          "title": "Donaupark en Donauturm – de erfenis van WIG 1964",
+          "text": "Het Donaupark werd aangelegd voor de Internationale Tuinbouwtentoonstelling van 1964 op een terrein met eerder een vuilstortplaats, een voormalig exercitieterrein en resten van ooibos. Na de tentoonstelling werd het terrein van ongeveer 633.000 vierkante meter een van de grote groene zones van Wenen. Het herkenningspunt is de Donauturm, geopend in 1964: met 252 meter is het nog altijd het hoogste bouwwerk van Oostenrijk. De toren heeft een uitkijkplatform op 150 meter hoogte en een draaiend restaurant; het park bewaart delen van het oorspronkelijke tentoonstellingsconcept."
+        },
+        {
+          "id": "fact_005",
+          "title": "Seestadt Aspern – een nieuwe stadswijk op een voormalig vliegveld",
+          "text": "Seestadt Aspern is een van Europa’s grootste stedelijke ontwikkelingsprojecten en verrijst op ongeveer 240 hectare van het voormalige vliegveld Aspern. Het vliegveld werd in 1912 geopend en gold ooit als een van de modernste van Europa. Na de Tweede Wereldoorlog werd het hersteld, maar op 1 mei 1977 eindigde het vliegverkeer. De nieuwe wijk volgt een goedgekeurd masterplan; de verlengde metrolijn U2 ging in september 2013 rijden en de eerste bewoners trokken in 2014 in. Er komen woningen voor meer dan 25.000 mensen en ruim 20.000 arbeids- en opleidingsplaatsen. Het Seepark verbindt het meer, de promenade en de woonwijken."
+        },
+        {
+          "id": "fact_006",
+          "title": "Goethehof – sociale woningbouw en de strijd voor democratie",
+          "text": "De Goethehof in Kaisermühlen werd in 1929–1930 gebouwd als onderdeel van de Weense traditie van gemeentelijke woningbouw. Het grote wooncomplex werd een belangrijke plek van verzet tijdens de Februarigevechten van 1934 en werd verdedigd tegen politie en leger. Onder het naziregime werden in 1938 Joodse huurders en politiek vervolgden met geweld uit het gebouw gezet. Een tentoonstelling in het Community-Museum Goethehof herdacht hun verhalen in 2025. Het complex verbindt de geschiedenis van sociale woningbouw met verhalen over politiek geweld, vervolging en buurtgeheugen."
+        }
+      ]
+    }
+  },
+  "district_type": "municipal_district",
+  "status": "validated"
 }
