@@ -443,3 +443,14 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Bez nutnosti opravy.** Všech 18 překladů zachovává podstatné informace, důležitá data, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 018** (2 000 + 18). Kumulativní počet cíleně opravených překladových textů zůstává **272**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68609 (Míkovice)
+
+- **68609:** porovnáno všech 30 cizojazyčných položek (5 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány první písemná zmínka o Míkovicích z roku 1258 a darování vesnic městu Přemyslem Otakarem II., Pipalův mlýn na Olšavě a jeho přechod od vodního kola přes Francisovu a Kaplanovu turbínu k dieselovému agregátu, kaple sv. Anny jako tajný sklad partyzánské skupiny Carbon, kaple sv. Anežky České postavená svépomocí obyvatel a památník partyzánů a obětí válečných událostí.
+- Překlady zachovávají přesné datum listiny 23. května 1258, výčet tří vesnic, doklad mlýna 1592, zničení splavu povodní 1920, požár 1930 a demolici hospodářských budov 1956, původní barokní kapli z 18. století a současnou stavbu 1955, základní kámen kaple sv. Anežky 1940 a vysvěcení 21. září 1941, zvony z roku 2004 od Josefa Tkadlece a válečné události 31. ledna a 15. dubna 1945.
+- U partyzánského památníku zůstávají správně rozlišeny osudy sedmi členů skupiny, Karla Slavíka a tří neznámých osob popravených v lese Boří; zachováno je také datum odhalení pomníku 23. září 1945 a oprava v roce 2012.
+- **Bez nutnosti opravy.** Všech 30 překladů zachovává podstatné informace, důležitá data, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 048** (2 018 + 30). Kumulativní počet cíleně opravených překladových textů zůstává **272**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
