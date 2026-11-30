@@ -1,4 +1,566 @@
 {
   "postcode": "92052",
-  "status": "placeholder"
+  "city": "Siladice",
+  "district": null,
+  "county": "Hlohovec",
+  "state": "Trnavský kraj",
+  "representative_place": "Kostel Všech svatých v Siladicích",
+  "representative_point": {
+    "lat": 48.357297,
+    "lon": 17.739436
+  },
+  "access_point": {
+    "lat": 48.357297,
+    "lon": 17.739436
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Siladice – stará osada u brodu, morová rána a velká povodeň",
+      "text": "Siladice se připomínají už v Zoborské listině z roku 1113 pod názvem Saladize; tehdy patřily benediktinskému opatství na Zoboru. V 15. století přešly na rod Sziládiů a od roku 1641 byly součástí majetku Esterházyů. Roku 1663 obec pravděpodobně zpustošily osmanské oddíly při útoku na Hlohovec. Roku 1831 zasáhla Siladice morová a cholerová epidemie, při níž zemřelo 166 obyvatel. Další katastrofou byla povodeň Váhu roku 1886, která zatopila celou obec; v roce 1900 proto začala stavba ochranného náspu. Poloha u říčního brodu a soutoku Váhu s Dudváhem určovala hospodářství i opakované ohrožení sídla.",
+      "category": "history",
+      "priority": "A",
+      "map_category": "historic_city",
+      "sources": [
+        "https://www.siladice.sk/obec-1/historia/?rss=200",
+        "https://www.siladice.sk/e_download.php?file=data%2Feditor%2F130sk_116.pdf&original=phrsr_obce+Siladice_2023_2030.pdf#page=12",
+        "https://www.siladice.sk/obec-1/o-obci/"
+      ],
+      "location": {
+        "name": "Obecný úrad Siladice – orientační bod historického sídla",
+        "lat": 48.3580996,
+        "lon": 17.74258,
+        "type": "historic_settlement",
+        "accuracy": "historical_approximate",
+        "source": "https://poi.oma.sk/n535110695"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Kostel Všech svatých v Siladicích – starší rotunda a stříbrná monstrance",
+      "text": "Římskokatolický kostel Všech svatých v Siladicích je původně barokní stavba z roku 1749, upravená na počátku 19. století v empírovém slohu a prodloužená roku 1928. Místní církevní tradice spojuje dnešní chrám se dvěma staršími stavebními částmi: rotundou, která tvoří svatyni, a mladší lodí. Kostel byl vysvěcen roku 1740 podle farního vyprávění; přesné datování staršího jádra zůstává otevřené. V interiéru se zachoval boční oltář Sedmibolestné Panny Marie z konce 18. století, varhany z téhož období a zvon z roku 1711. Mimořádnou památkou je stříbrná monstrance z roku 1740, prohlášená roku 2013 za národní kulturní památku.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "religious_site",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/siladice-kostol-vsetkych-svatych",
+        "https://www.siladice.sk/obcan/cirkev/rimskokatolicka-cirkev/z-historie-katolikov-v-obci-siladice/",
+        "https://www.siladice.sk/e_download.php?file=data%2Feditor%2F130sk_154.pdf&original=material_%C4%8D_5_Individu%C3%A1lna+v%C3%BDro%C4%8Dn%C3%A1+spr%C3%A1va+za+rok+2023.pdf#page=9"
+      ],
+      "location": {
+        "name": "Kostol Všetkých svätých v Siladiciach",
+        "lat": 48.357297,
+        "lon": 17.739436,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/siladice-kostol-vsetkych-svatych"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Horné Zelenice – středověké Zelenice a desetileté spojení obcí",
+      "text": "Horné Zelenice se poprvé písemně připomínají roku 1244 jako Zela. Obec leží na nivě mezi Váhem a Dudváhem a její dějiny jsou úzce spojené s okolními panstvími. Nejprve patřila rodu Hunt-Poznanovců, od roku 1400 hlohovskému panství a později rodinám Sipeky, Rudnay, Zay, Ocskay a Brunswick. Obyvatelé se živili především zemědělstvím. V letech 1980–1990 byly Horné Zelenice spojeny s Dolnými Zelenicemi do obce Zelenice; po obnovení samostatnosti si obě obce zachovaly vlastní správu. Historická obec je dnes součástí zemědělské krajiny na levobřežní nivě Váhu a Dudváhu.",
+      "category": "history",
+      "priority": "B",
+      "map_category": "historic_city",
+      "sources": [
+        "https://horne.zelenice.sk/obec-2/historia/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_71787b8a-3eb6-499f-8fac-f057dd5924e7",
+        "https://horne.zelenice.sk/kontakt-1/obec/"
+      ],
+      "location": {
+        "name": "Kostol sv. Martina – orientační bod historického centra Horných Zeleníc",
+        "lat": 48.385330592,
+        "lon": 17.763789062,
+        "type": "historic_settlement",
+        "accuracy": "historical_approximate",
+        "source": "https://www.oma.sk/w107835994?s=poi"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Horné Zelenice – románské jádro kostela a evangelický chrám z roku 1792",
+      "text": "Horné Zelenice mají neobvyklou sakrální skladbu dvou historických kostelů. Římskokatolický kostel sv. Martina má románské jádro z poloviny 13. století, které odborníci řadí k pozoruhodným příkladům venkovské sakrální architektury ovlivněné stavební dílnou při klášteře v Diakovcích. Stavba byla později upravována v 18. století. Evangelický kostel a. v. byl dokončen a vysvěcen roku 1792; fara a škola vznikly roku 1794, ale povodeň Váhu v roce 1813 je zničila a následující rok byly znovu postaveny. V roce 1856 získal evangelický sbor nový klasicistní organ od trnavského varhanáře Ignáce Fazekaše, který po opravách slouží dodnes.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "map_category": "religious_site",
+      "sources": [
+        "https://vvvw.apsida.sk/c/5216/horne-zelenice",
+        "https://www.pamiatkynaslovensku.sk/horne-zelenice-evanjelicky-kostol",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_71787b8a-3eb6-499f-8fac-f057dd5924e7",
+        "https://horne.zelenice.sk/obec-2/historia/"
+      ],
+      "location": {
+        "name": "Kostol sv. Martina v Horných Zeleniciach",
+        "lat": 48.385285437,
+        "lon": 17.763599753,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://vvvw.apsida.sk/c/5216/horne-zelenice"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Dolné Zelenice – středověká kompa a rozdělení původní osady roku 1360",
+      "text": "Dolné Zelenice vznikly na břehu Váhu jako osada u kompy pod hradem Szolgagyőr na Posádce. První písemná zmínka pochází z roku 1244, kdy se místo nazývalo Zela. Přívoz převážel obchodníky po cestě mezi Trnavou a Nitrou a Váh byl zdrojem příjmů, ale zároveň opakovaným nebezpečím při povodních. Když se obchodní cesta přesunula severněji přes Hlohovec a obyvatelé se chtěli vyhnout záplavám, začali stavět domy dále od řeky. Roku 1360 se původní Zelenice rozdělily na dvě samostatné obce: severní Horné Zelenice a jižní Dolné Zelenice. Největší povodeň roku 1813 zničila téměř celou obec; ochranná hráz byla vybudována až v roce 1961.",
+      "category": "history",
+      "priority": "A",
+      "map_category": "historic_city",
+      "sources": [
+        "https://www.dolnezelenice.sk/sk/obec/historia-obce/",
+        "https://www.dolnezelenice.sk/e_download.php?file=data%2Feditor%2F201sk_2.pdf&original=PHSR+2023-2027+obce+Doln%C3%A9+Zelenice+-+FINAL+%282%29+%281%29.pdf#page=9",
+        "https://www.dolnezelenice.sk/sk/obec/o-obci/"
+      ],
+      "location": {
+        "name": "Obec Dolné Zelenice – orientační bod historického sídla",
+        "lat": 48.3762687,
+        "lon": 17.7476622,
+        "type": "historic_settlement",
+        "accuracy": "historical_approximate",
+        "source": "https://poi.oma.sk/n535141677"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Empírová kúria Szunyoghovcov – dnešní škola v historickém parku",
+      "text": "Rodina Szunyoghovcov vlastnila Dolné Zelenice v 19. století a nechala si zde postavit empírovou kúrii v první polovině tohoto století. Jednopodlažní budova má obdélný půdorys a mírně vystupující trojosý rizalit; původní fasádu členila průběžná rustika a půlkruhově zakončená okna s ozdobnými mřížemi. Před rizalitem bývala vyvýšená terasa se schodištěm a zábradlím. Kúrii obklopoval park, který je dnes z velké části minulostí. Samotná budova byla ve 20. století přestavěna a ztratila část památkových hodnot, ale dodnes slouží jako základní škola. Je tak zachovanou stopou někdejšího šlechtického sídla v obci.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "map_category": "architecture",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/dolne-zelenice",
+        "https://www.dolnezelenice.sk/sk/obec/historia-obce/",
+        "https://www.dolnezelenice.sk/e_download.php?file=data%2Feditor%2F201sk_2.pdf&original=PHSR+2023-2027+obce+Doln%C3%A9+Zelenice+-+FINAL+%282%29+%281%29.pdf#page=9"
+      ],
+      "location": {
+        "name": "Bývalá kúria Szunyoghovcov – Základná škola Dolné Zelenice",
+        "lat": 48.375803,
+        "lon": 17.747156,
+        "type": "historic_estate",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/dolne-zelenice"
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Mauzóleum Szunyoghovcov – kruhová hrobka od bratislavského kamenára",
+      "text": "Novoklasicistní mauzoleum rodiny Szunyoghovcov vzniklo na počátku 20. století na hřbitově v Dolných Zelenicích. Jde o jednopodlažní zděnou stavbu kruhového půdorysu s kamennou výzdobou z umělého kamene. Plastiky a kamenické prvky vyrobila firma italského kamenáře Vittoria Brunissa, která působila v Bratislavě; její jméno i sídlo jsou vytesány na podstavcích sloupů po stranách vstupu. Uvnitř bývaly dva kamenné sarkofágy. Když rodina po druhé světové válce z obce odešla, odvezla své zemřelé a sarkofágy zůstaly prázdné; jejich současné umístění není známo. Mauzoleum dnes slouží jako dům smutku s chladicím zařízením.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "historical_monument",
+      "sources": [
+        "https://www.pamiatkynaslovensku.sk/dolne-zelenice-mauzoleum-szunyoghovcov",
+        "https://www.dolnezelenice.sk/sk/obec/historia-obce/",
+        "https://www.dolnezelenice.sk/e_download.php?file=data%2Feditor%2F201sk_2.pdf&original=PHSR+2023-2027+obce+Doln%C3%A9+Zelenice+-+FINAL+%282%29+%281%29.pdf#page=9"
+      ],
+      "location": {
+        "name": "Mauzóleum Szunyoghovcov v Dolných Zeleniciach",
+        "lat": 48.378747,
+        "lon": 17.755713,
+        "type": "mausoleum",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/dolne-zelenice-mauzoleum-szunyoghovcov"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Obec Siladice – História",
+      "url": "https://www.siladice.sk/obec-1/historia/?rss=200",
+      "type": "official"
+    },
+    {
+      "title": "Obec Siladice – Program rozvoja obce 2023–2030",
+      "url": "https://www.siladice.sk/e_download.php?file=data%2Feditor%2F130sk_116.pdf&original=phrsr_obce+Siladice_2023_2030.pdf#page=12",
+      "type": "official"
+    },
+    {
+      "title": "Kostol Všetkých svätých – Pamiatky na Slovensku",
+      "url": "https://www.pamiatkynaslovensku.sk/siladice-kostol-vsetkych-svatych",
+      "type": "specialist"
+    },
+    {
+      "title": "Siladice – História katolíkov v obci",
+      "url": "https://www.siladice.sk/obcan/cirkev/rimskokatolicka-cirkev/z-historie-katolikov-v-obci-siladice/",
+      "type": "official"
+    },
+    {
+      "title": "Siladice – Výročná správa 2023",
+      "url": "https://www.siladice.sk/e_download.php?file=data%2Feditor%2F130sk_154.pdf&original=material_%C4%8D_5_Individu%C3%A1lna+v%C3%BDro%C4%8Dn%C3%A1+spr%C3%A1va+za+rok+2023.pdf#page=9",
+      "type": "official"
+    },
+    {
+      "title": "Siladice – OMA / OpenStreetMap",
+      "url": "https://poi.oma.sk/n535110695",
+      "type": "other"
+    },
+    {
+      "title": "Obec Siladice – O obci",
+      "url": "https://www.siladice.sk/obec-1/o-obci/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Horné Zelenice – História",
+      "url": "https://horne.zelenice.sk/obec-2/historia/",
+      "type": "official"
+    },
+    {
+      "title": "UPVS – Horné Zelenice",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_71787b8a-3eb6-499f-8fac-f057dd5924e7",
+      "type": "official"
+    },
+    {
+      "title": "Horné Zelenice – Románsky kostol sv. Martina – Apsida",
+      "url": "https://vvvw.apsida.sk/c/5216/horne-zelenice",
+      "type": "specialist"
+    },
+    {
+      "title": "Horné Zelenice – Evanjelický kostol – Pamiatky na Slovensku",
+      "url": "https://www.pamiatkynaslovensku.sk/horne-zelenice-evanjelicky-kostol",
+      "type": "specialist"
+    },
+    {
+      "title": "Kostol sv. Martina – OMA / OpenStreetMap",
+      "url": "https://www.oma.sk/w107835994?s=poi",
+      "type": "other"
+    },
+    {
+      "title": "Obec Horné Zelenice – Kontakt",
+      "url": "https://horne.zelenice.sk/kontakt-1/obec/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Dolné Zelenice – História",
+      "url": "https://www.dolnezelenice.sk/sk/obec/historia-obce/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Dolné Zelenice – Program rozvoja obce 2023–2027",
+      "url": "https://www.dolnezelenice.sk/e_download.php?file=data%2Feditor%2F201sk_2.pdf&original=PHSR+2023-2027+obce+Doln%C3%A9+Zelenice+-+FINAL+%282%29+%281%29.pdf#page=9",
+      "type": "official"
+    },
+    {
+      "title": "Dolné Zelenice – Kúria Szunyoghovcov – Pamiatky na Slovensku",
+      "url": "https://www.pamiatkynaslovensku.sk/dolne-zelenice",
+      "type": "specialist"
+    },
+    {
+      "title": "Dolné Zelenice – Mauzóleum Szunyoghovcov – Pamiatky na Slovensku",
+      "url": "https://www.pamiatkynaslovensku.sk/dolne-zelenice-mauzoleum-szunyoghovcov",
+      "type": "specialist"
+    },
+    {
+      "title": "Obec Dolné Zelenice – O obci a kontakt",
+      "url": "https://www.dolnezelenice.sk/sk/obec/o-obci/",
+      "type": "official"
+    },
+    {
+      "title": "Dolné Zelenice – OMA / OpenStreetMap",
+      "url": "https://poi.oma.sk/n535141677",
+      "type": "other"
+    },
+    {
+      "title": "Slovenská pošta – vyhľadávanie PSČ",
+      "url": "https://www.posta.sk/psc",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Kostel Všech svatých v Siladicích",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Siladice – stará osada u brodu, morová rána a velká povodeň",
+          "text": "Siladice se připomínají už v Zoborské listině z roku 1113 pod názvem Saladize; tehdy patřily benediktinskému opatství na Zoboru. V 15. století přešly na rod Sziládiů a od roku 1641 byly součástí majetku Esterházyů. Roku 1663 obec pravděpodobně zpustošily osmanské oddíly při útoku na Hlohovec. Roku 1831 zasáhla Siladice morová a cholerová epidemie, při níž zemřelo 166 obyvatel. Další katastrofou byla povodeň Váhu roku 1886, která zatopila celou obec; v roce 1900 proto začala stavba ochranného náspu. Poloha u říčního brodu a soutoku Váhu s Dudváhem určovala hospodářství i opakované ohrožení sídla."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kostel Všech svatých v Siladicích – starší rotunda a stříbrná monstrance",
+          "text": "Římskokatolický kostel Všech svatých v Siladicích je původně barokní stavba z roku 1749, upravená na počátku 19. století v empírovém slohu a prodloužená roku 1928. Místní církevní tradice spojuje dnešní chrám se dvěma staršími stavebními částmi: rotundou, která tvoří svatyni, a mladší lodí. Kostel byl vysvěcen roku 1740 podle farního vyprávění; přesné datování staršího jádra zůstává otevřené. V interiéru se zachoval boční oltář Sedmibolestné Panny Marie z konce 18. století, varhany z téhož období a zvon z roku 1711. Mimořádnou památkou je stříbrná monstrance z roku 1740, prohlášená roku 2013 za národní kulturní památku."
+        },
+        {
+          "id": "fact_003",
+          "title": "Horné Zelenice – středověké Zelenice a desetileté spojení obcí",
+          "text": "Horné Zelenice se poprvé písemně připomínají roku 1244 jako Zela. Obec leží na nivě mezi Váhem a Dudváhem a její dějiny jsou úzce spojené s okolními panstvími. Nejprve patřila rodu Hunt-Poznanovců, od roku 1400 hlohovskému panství a později rodinám Sipeky, Rudnay, Zay, Ocskay a Brunswick. Obyvatelé se živili především zemědělstvím. V letech 1980–1990 byly Horné Zelenice spojeny s Dolnými Zelenicemi do obce Zelenice; po obnovení samostatnosti si obě obce zachovaly vlastní správu. Historická obec je dnes součástí zemědělské krajiny na levobřežní nivě Váhu a Dudváhu."
+        },
+        {
+          "id": "fact_004",
+          "title": "Horné Zelenice – románské jádro kostela a evangelický chrám z roku 1792",
+          "text": "Horné Zelenice mají neobvyklou sakrální skladbu dvou historických kostelů. Římskokatolický kostel sv. Martina má románské jádro z poloviny 13. století, které odborníci řadí k pozoruhodným příkladům venkovské sakrální architektury ovlivněné stavební dílnou při klášteře v Diakovcích. Stavba byla později upravována v 18. století. Evangelický kostel a. v. byl dokončen a vysvěcen roku 1792; fara a škola vznikly roku 1794, ale povodeň Váhu v roce 1813 je zničila a následující rok byly znovu postaveny. V roce 1856 získal evangelický sbor nový klasicistní organ od trnavského varhanáře Ignáce Fazekaše, který po opravách slouží dodnes."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dolné Zelenice – středověká kompa a rozdělení původní osady roku 1360",
+          "text": "Dolné Zelenice vznikly na břehu Váhu jako osada u kompy pod hradem Szolgagyőr na Posádce. První písemná zmínka pochází z roku 1244, kdy se místo nazývalo Zela. Přívoz převážel obchodníky po cestě mezi Trnavou a Nitrou a Váh byl zdrojem příjmů, ale zároveň opakovaným nebezpečím při povodních. Když se obchodní cesta přesunula severněji přes Hlohovec a obyvatelé se chtěli vyhnout záplavám, začali stavět domy dále od řeky. Roku 1360 se původní Zelenice rozdělily na dvě samostatné obce: severní Horné Zelenice a jižní Dolné Zelenice. Největší povodeň roku 1813 zničila téměř celou obec; ochranná hráz byla vybudována až v roce 1961."
+        },
+        {
+          "id": "fact_006",
+          "title": "Empírová kúria Szunyoghovcov – dnešní škola v historickém parku",
+          "text": "Rodina Szunyoghovcov vlastnila Dolné Zelenice v 19. století a nechala si zde postavit empírovou kúrii v první polovině tohoto století. Jednopodlažní budova má obdélný půdorys a mírně vystupující trojosý rizalit; původní fasádu členila průběžná rustika a půlkruhově zakončená okna s ozdobnými mřížemi. Před rizalitem bývala vyvýšená terasa se schodištěm a zábradlím. Kúrii obklopoval park, který je dnes z velké části minulostí. Samotná budova byla ve 20. století přestavěna a ztratila část památkových hodnot, ale dodnes slouží jako základní škola. Je tak zachovanou stopou někdejšího šlechtického sídla v obci."
+        },
+        {
+          "id": "fact_007",
+          "title": "Mauzóleum Szunyoghovcov – kruhová hrobka od bratislavského kamenára",
+          "text": "Novoklasicistní mauzoleum rodiny Szunyoghovcov vzniklo na počátku 20. století na hřbitově v Dolných Zelenicích. Jde o jednopodlažní zděnou stavbu kruhového půdorysu s kamennou výzdobou z umělého kamene. Plastiky a kamenické prvky vyrobila firma italského kamenáře Vittoria Brunissa, která působila v Bratislavě; její jméno i sídlo jsou vytesány na podstavcích sloupů po stranách vstupu. Uvnitř bývaly dva kamenné sarkofágy. Když rodina po druhé světové válce z obce odešla, odvezla své zemřelé a sarkofágy zůstaly prázdné; jejich současné umístění není známo. Mauzoleum dnes slouží jako dům smutku s chladicím zařízením."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Allerheiligenkirche in Siladice",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Siladice – alte Siedlung an der Furt, Pest und große Überschwemmung",
+          "text": "Siladice wird bereits in der Zoborer Urkunde von 1113 als Saladize erwähnt und gehörte damals der Benediktinerabtei Zobor. Im 15. Jahrhundert kam der Ort an die Familie Sziládi, ab 1641 gehörte er zum Besitz der Esterházy. 1663 wurde das Dorf vermutlich bei einem osmanischen Angriff auf Hlohovec verwüstet. 1831 starben während einer Pest- und Choleraepidemie 166 Einwohner. Eine weitere Katastrophe war das Hochwasser der Waag von 1886, das das ganze Dorf überschwemmte; 1900 begann deshalb der Bau eines Schutzdamms. Die Lage an einer Flussfurt und am Zusammenfluss von Waag und Dudváh prägte Landwirtschaft und Siedlungsrisiko."
+        },
+        {
+          "id": "fact_002",
+          "title": "Die Allerheiligenkirche in Siladice – ältere Rotunde und silberne Monstranz",
+          "text": "Die römisch-katholische Allerheiligenkirche in Siladice ist ursprünglich ein Barockbau von 1749, der Anfang des 19. Jahrhunderts im Empirestil verändert und 1928 verlängert wurde. Die örtliche kirchliche Überlieferung verbindet den heutigen Bau mit zwei älteren Teilen: einer Rotunde als Heiligtum und einem jüngeren Kirchenschiff. Laut Pfarrüberlieferung wurde die Kirche 1740 geweiht; die genaue Datierung des älteren Kerns bleibt offen. Im Inneren befinden sich ein Seitenaltar der Sieben Schmerzen Mariens vom Ende des 18. Jahrhunderts, eine Orgel aus derselben Zeit und eine Glocke von 1711. Besonders wertvoll ist eine silberne Monstranz von 1740, die 2013 zum nationalen Kulturdenkmal erklärt wurde."
+        },
+        {
+          "id": "fact_003",
+          "title": "Horné Zelenice – das mittelalterliche Zelenice und die Vereinigung der Gemeinden",
+          "text": "Horné Zelenice wird erstmals 1244 als Zela schriftlich erwähnt. Das Dorf liegt in der Aue zwischen Waag und Dudváh und seine Geschichte ist eng mit den umliegenden Herrschaften verbunden. Zunächst gehörte es den Hunt-Poznan, ab 1400 zur Herrschaft Hlohovec und später den Familien Sipeky, Rudnay, Zay, Ocskay und Brunswick. Die Einwohner lebten hauptsächlich von der Landwirtschaft. Von 1980 bis 1990 wurden Horné Zelenice mit Dolné Zelenice zur Gemeinde Zelenice vereinigt; nach der Wiederherstellung der Selbstständigkeit behielten beide Dörfer ihre eigene Verwaltung. Heute liegt der Ort in einer landwirtschaftlich geprägten Landschaft der Waag- und Dudváh-Aue."
+        },
+        {
+          "id": "fact_004",
+          "title": "Horné Zelenice – romanischer Kern der Kirche und evangelischer Bau von 1792",
+          "text": "Horné Zelenice besitzt eine ungewöhnliche sakrale Struktur mit zwei historischen Kirchen. Die römisch-katholische Martinskirche hat einen romanischen Kern aus der Mitte des 13. Jahrhunderts, der zu den bemerkenswerten Beispielen ländlicher Sakralarchitektur gehört, die vermutlich von einer Bauhütte beim Kloster Diakovce beeinflusst wurde. Später wurde das Gebäude im 18. Jahrhundert verändert. Die evangelische Kirche wurde 1792 fertiggestellt und geweiht; Pfarrhaus und Schule entstanden 1794, wurden aber 1813 durch ein Hochwasser der Waag zerstört und im folgenden Jahr wieder aufgebaut. 1856 erhielt die Gemeinde eine neue klassizistische Orgel des Trnavaer Orgelbauers Ignác Fazekaš, die nach Reparaturen bis heute dient."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dolné Zelenice – mittelalterliche Fähre und Teilung der ursprünglichen Siedlung 1360",
+          "text": "Dolné Zelenice entstand am Ufer der Waag als Siedlung bei einer Fähre unterhalb der Burg Szolgagyőr bei Posádka. Die erste schriftliche Erwähnung stammt aus dem Jahr 1244, als der Ort Zela hieß. Die Fähre brachte Händler auf der Straße zwischen Trnava und Nitra über den Fluss; die Waag war eine Einnahmequelle, aber bei Überschwemmungen auch eine Gefahr. Als sich die Handelsstraße nach Norden über Hlohovec verlagerte und die Einwohner den Hochwassern entgehen wollten, bauten sie ihre Häuser weiter vom Fluss entfernt. 1360 wurde das ursprüngliche Zelenice in zwei selbstständige Gemeinden geteilt: das nördliche Horné Zelenice und das südliche Dolné Zelenice. Das große Hochwasser von 1813 zerstörte fast das ganze Dorf; ein Schutzdamm entstand erst 1961."
+        },
+        {
+          "id": "fact_006",
+          "title": "Das Empire-Kurie der Familie Szunyoghy – heute eine Schule im historischen Park",
+          "text": "Die Familie Szunyoghy besaß Dolné Zelenice im 19. Jahrhundert und ließ in der ersten Hälfte dieses Jahrhunderts ein Empire-Kurie errichten. Das eingeschossige Gebäude hat einen rechteckigen Grundriss und einen leicht vorspringenden dreiachsigen Risalit; die ursprüngliche Fassade war durch Rustika und rundbogige Fenster mit Ziergittern gegliedert. Vor dem Risalit lag eine erhöhte Terrasse mit Treppe und Geländer. Das Kurie war von einem Park umgeben, der heute weitgehend verschwunden ist. Das Gebäude wurde im 20. Jahrhundert umgebaut und verlor einen Teil seiner Denkmalwerte, dient aber bis heute als Grundschule. Es ist damit eine erhaltene Spur des ehemaligen Adelssitzes."
+        },
+        {
+          "id": "fact_007",
+          "title": "Das Mausoleum der Familie Szunyoghy – Rundbau eines Bratislavaer Steinmetzes",
+          "text": "Das neoklassizistische Mausoleum der Familie Szunyoghy entstand zu Beginn des 20. Jahrhunderts auf dem Friedhof von Dolné Zelenice. Es ist ein eingeschossiger Ziegelbau mit rundem Grundriss und Kunststeinverzierungen. Die Skulpturen und Steinmetzarbeiten stammen von der Firma des italienischen Steinmetzes Vittorio Brunisso aus Bratislava; Name und Standort der Firma sind in die Sockel der Säulen am Eingang eingemeißelt. Im Inneren befanden sich zwei steinerne Sarkophage. Als die Familie nach dem Zweiten Weltkrieg den Ort verließ, nahm sie ihre Toten mit und die Sarkophage blieben leer; ihr heutiger Standort ist unbekannt. Das Mausoleum dient heute als Leichenhalle mit Kühlanlage."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "the All Saints’ Church in Siladice",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Siladice – an old river-crossing settlement, plague and major flood",
+          "text": "Siladice is recorded in the Zobor charter of 1113 as Saladize and then belonged to the Benedictine Abbey of Zobor. In the 15th century it passed to the Sziládi family and from 1641 formed part of the Esterházy estates. In 1663 the village was probably devastated during an Ottoman attack on Hlohovec. A plague and cholera epidemic killed 166 residents in 1831. Another disaster was the 1886 flood of the Váh, which inundated the entire village; construction of a protective embankment therefore began in 1900. Its position by a river crossing and at the confluence of the Váh and Dudváh shaped both the local economy and the recurring risk of flooding."
+        },
+        {
+          "id": "fact_002",
+          "title": "The All Saints’ Church in Siladice – an older rotunda and a silver monstrance",
+          "text": "The Roman Catholic Church of All Saints in Siladice is originally a Baroque building from 1749, altered in the Empire style in the early 19th century and lengthened in 1928. Local church tradition connects the present building with two older parts: a rotunda forming the sanctuary and a later nave. According to parish tradition, the church was consecrated in 1740; the exact date of the older core remains uncertain. The interior preserves a late-18th-century side altar of Our Lady of Seven Sorrows, an organ from the same period and a bell from 1711. A particularly valuable object is a silver monstrance from 1740, declared a national cultural monument in 2013."
+        },
+        {
+          "id": "fact_003",
+          "title": "Horné Zelenice – medieval Zelenice and the decade-long union of the villages",
+          "text": "Horné Zelenice was first recorded in writing in 1244 as Zela. The village lies in the floodplain between the Váh and Dudváh and its history is closely linked to surrounding estates. It first belonged to the Hunt-Poznan family, from 1400 to the Hlohovec estate, and later to the Sipeky, Rudnay, Zay, Ocskay and Brunswick families. Residents mainly worked in agriculture. From 1980 to 1990 Horné Zelenice and Dolné Zelenice were united as the municipality of Zelenice; after independence was restored, each village retained its own administration. Today the settlement remains part of the agricultural landscape of the Váh and Dudváh floodplain."
+        },
+        {
+          "id": "fact_004",
+          "title": "Horné Zelenice – the Romanesque core of the church and the 1792 Lutheran church",
+          "text": "Horné Zelenice has an unusual religious landscape with two historic churches. The Roman Catholic Church of St Martin has a Romanesque core from the mid-13th century, considered a notable example of rural sacred architecture probably influenced by the building workshop at Diakovce monastery. The building was later altered in the 18th century. The Lutheran church was completed and consecrated in 1792; the parsonage and school were built in 1794 but destroyed by a Váh flood in 1813 and rebuilt the following year. In 1856 the Lutheran congregation acquired a new Neoclassical organ by Ignác Fazekaš of Trnava, which remains in service after repairs."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dolné Zelenice – a medieval ferry and the 1360 division of the original settlement",
+          "text": "Dolné Zelenice began as a settlement on the Váh beside a ferry below Szolgagyőr Castle at Posádka. Its first written mention dates to 1244, when it was called Zela. The ferry carried merchants across the river on the road between Trnava and Nitra; the Váh provided income but also posed a danger during floods. When the trade route shifted north through Hlohovec and residents sought to avoid flooding, they began building homes farther from the river. In 1360 the original Zelenice was divided into two independent villages: northern Horné Zelenice and southern Dolné Zelenice. The major flood of 1813 destroyed almost the entire village; a protective embankment was not built until 1961."
+        },
+        {
+          "id": "fact_006",
+          "title": "The Szunyoghy Empire manor house – now a school in a historic park",
+          "text": "The Szunyoghy family owned Dolné Zelenice in the 19th century and built an Empire-style manor house in the first half of that century. The single-storey building has a rectangular plan and a slightly projecting three-axis risalit; its original façade was articulated with rustication and round-headed windows with decorative grilles. A raised terrace with steps and a railing stood in front of the risalit. The manor was surrounded by a park, now largely lost. The building was altered in the 20th century and lost some of its heritage value, but it still serves as a primary school. It remains a surviving trace of the village’s former aristocratic estate."
+        },
+        {
+          "id": "fact_007",
+          "title": "The Szunyoghy Mausoleum – a circular tomb by a Bratislava stonemason",
+          "text": "The Neoclassical Szunyoghy family mausoleum was built in the early 20th century in the cemetery of Dolné Zelenice. It is a single-storey brick building with a circular plan and artificial-stone decoration. The sculptural and stonework details were made by the Bratislava firm of Italian stonemason Vittorio Brunisso; the company name and address are carved into the column bases beside the entrance. Two stone sarcophagi once stood inside. When the family left the village after the Second World War, they took their dead with them and the sarcophagi were left empty; their present location is unknown. The mausoleum now serves as a funeral building with refrigeration."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "iglesia de Todos los Santos en Siladice",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Siladice: antiguo asentamiento junto al vado, peste y gran inundación",
+          "text": "Siladice aparece en la carta de Zobor de 1113 como Saladize y entonces pertenecía a la abadía benedictina de Zobor. En el siglo XV pasó a la familia Sziládi y desde 1641 formó parte de las propiedades de los Esterházy. En 1663 probablemente fue devastada durante un ataque otomano a Hlohovec. Una epidemia de peste y cólera causó 166 muertes en 1831. Otra catástrofe fue la inundación del Váh de 1886, que anegó todo el pueblo; por ello, en 1900 comenzó la construcción de un dique protector. Su ubicación junto a un vado y en la confluencia del Váh y el Dudváh condicionó tanto la economía local como el riesgo recurrente de inundaciones."
+        },
+        {
+          "id": "fact_002",
+          "title": "Iglesia de Todos los Santos de Siladice: antigua rotonda y custodia de plata",
+          "text": "La iglesia católica romana de Todos los Santos de Siladice es originalmente un edificio barroco de 1749, reformado en estilo imperio a comienzos del siglo XIX y ampliado en 1928. La tradición parroquial relaciona el templo actual con dos partes más antiguas: una rotonda que forma el santuario y una nave posterior. Según la tradición local, la iglesia fue consagrada en 1740; la datación exacta del núcleo antiguo sigue abierta. En el interior se conservan un altar lateral de Nuestra Señora de los Siete Dolores de finales del siglo XVIII, un órgano de la misma época y una campana de 1711. Destaca una custodia de plata de 1740, declarada monumento cultural nacional en 2013."
+        },
+        {
+          "id": "fact_003",
+          "title": "Horné Zelenice: la Zelenice medieval y la unión de las aldeas",
+          "text": "Horné Zelenice aparece por primera vez en documentos en 1244 como Zela. La localidad se encuentra en la llanura aluvial entre el Váh y el Dudváh y su historia está estrechamente vinculada a los señoríos de la zona. Primero perteneció a los Hunt-Poznan, desde 1400 al señorío de Hlohovec y más tarde a las familias Sipeky, Rudnay, Zay, Ocskay y Brunswick. La población se dedicaba sobre todo a la agricultura. Entre 1980 y 1990 Horné Zelenice y Dolné Zelenice formaron el municipio de Zelenice; tras recuperar la autonomía, cada pueblo volvió a tener su propia administración. Hoy sigue integrado en el paisaje agrícola de la llanura del Váh y del Dudváh."
+        },
+        {
+          "id": "fact_004",
+          "title": "Horné Zelenice: núcleo románico de la iglesia y templo evangélico de 1792",
+          "text": "Horné Zelenice posee un conjunto religioso singular con dos iglesias históricas. La iglesia católica de San Martín conserva un núcleo románico de mediados del siglo XIII, considerado un ejemplo notable de arquitectura sacra rural, probablemente influido por el taller de construcción del monasterio de Diakovce. El edificio fue reformado posteriormente en el siglo XVIII. La iglesia evangélica se terminó y consagró en 1792; la rectoría y la escuela se construyeron en 1794, pero fueron destruidas por una inundación del Váh en 1813 y reconstruidas al año siguiente. En 1856 la congregación evangélica adquirió un órgano neoclásico del organero de Trnava Ignác Fazekaš, que sigue en uso tras varias reparaciones."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dolné Zelenice: ferry medieval y división del asentamiento original en 1360",
+          "text": "Dolné Zelenice nació como asentamiento junto al Váh, cerca de un ferry situado bajo el castillo Szolgagyőr de Posádka. Su primera mención escrita data de 1244, cuando se llamaba Zela. El ferry transportaba comerciantes por la ruta entre Trnava y Nitra; el río proporcionaba ingresos, pero también era un peligro durante las crecidas. Cuando la ruta comercial se desplazó hacia el norte por Hlohovec y los habitantes quisieron evitar las inundaciones, comenzaron a construir sus casas más lejos del río. En 1360 la antigua Zelenice se dividió en dos municipios independientes: Horné Zelenice al norte y Dolné Zelenice al sur. La gran inundación de 1813 destruyó casi todo el pueblo; el dique protector no se construyó hasta 1961."
+        },
+        {
+          "id": "fact_006",
+          "title": "Mansión imperio de los Szunyoghy: hoy escuela en un parque histórico",
+          "text": "La familia Szunyoghy fue propietaria de Dolné Zelenice en el siglo XIX y mandó construir una mansión de estilo imperio en la primera mitad de ese siglo. El edificio de una planta tiene planta rectangular y un resalte central de tres ejes; la fachada original estaba articulada con almohadillado y ventanas de arco semicircular con rejas decorativas. Delante había una terraza elevada con escalera y barandilla. La mansión estaba rodeada por un parque, hoy desaparecido en gran parte. El edificio fue reformado en el siglo XX y perdió parte de su valor patrimonial, pero sigue funcionando como escuela primaria. Es un vestigio del antiguo señorío local."
+        },
+        {
+          "id": "fact_007",
+          "title": "Mausoleo de los Szunyoghy: tumba circular de un cantero de Bratislava",
+          "text": "El mausoleo neoclásico de la familia Szunyoghy se construyó a comienzos del siglo XX en el cementerio de Dolné Zelenice. Es un edificio de ladrillo de una planta y planta circular, decorado con piedra artificial. La escultura y los trabajos de cantería fueron realizados por la empresa del cantero italiano Vittorio Brunisso, con sede en Bratislava; el nombre y la dirección de la empresa están grabados en los pedestales de las columnas junto a la entrada. En el interior había dos sarcófagos de piedra. Cuando la familia abandonó el pueblo tras la Segunda Guerra Mundial, se llevó a sus difuntos y los sarcófagos quedaron vacíos; se desconoce dónde están ahora. El mausoleo funciona hoy como tanatorio con cámara frigorífica."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "église de Tous-les-Saints à Siladice",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Siladice, ancien habitat au gué, peste et grande inondation",
+          "text": "Siladice est mentionné dans la charte de Zobor de 1113 sous le nom de Saladize et appartenait alors à l’abbaye bénédictine de Zobor. Au XVe siècle, le village passa à la famille Sziládi et, à partir de 1641, aux domaines des Esterházy. En 1663, il fut probablement dévasté lors d’une attaque ottomane contre Hlohovec. Une épidémie de peste et de choléra fit 166 morts en 1831. Une autre catastrophe fut la crue du Váh en 1886, qui inonda tout le village ; la construction d’une digue commença donc en 1900. Sa position près d’un gué et au confluent du Váh et du Dudváh influença l’économie locale et le risque récurrent d’inondation."
+        },
+        {
+          "id": "fact_002",
+          "title": "L’église de Tous-les-Saints de Siladice, ancienne rotonde et ostensoir d’argent",
+          "text": "L’église catholique romaine de Tous-les-Saints à Siladice est à l’origine un édifice baroque de 1749, remanié dans le style Empire au début du XIXe siècle et agrandi en 1928. La tradition paroissiale associe l’édifice actuel à deux parties plus anciennes : une rotonde formant le sanctuaire et une nef plus récente. Selon cette tradition, l’église fut consacrée en 1740 ; la datation exacte du noyau ancien reste incertaine. L’intérieur conserve un autel latéral de Notre-Dame-des-Sept-Douleurs de la fin du XVIIIe siècle, un orgue de la même époque et une cloche de 1711. Une pièce remarquable est un ostensoir en argent de 1740, déclaré monument culturel national en 2013."
+        },
+        {
+          "id": "fact_003",
+          "title": "Horné Zelenice, le village médiéval de Zelenice et l’union des communes",
+          "text": "Horné Zelenice est mentionné pour la première fois en 1244 sous le nom de Zela. Le village se situe dans la plaine inondable entre le Váh et le Dudváh et son histoire est liée aux domaines seigneuriaux voisins. Il appartint d’abord aux Hunt-Poznan, puis à partir de 1400 au domaine de Hlohovec, et plus tard aux familles Sipeky, Rudnay, Zay, Ocskay et Brunswick. Les habitants vivaient principalement de l’agriculture. De 1980 à 1990, Horné Zelenice et Dolné Zelenice furent réunis dans la commune de Zelenice ; après le rétablissement de leur autonomie, les deux villages retrouvèrent leur propre administration. Le village reste aujourd’hui intégré au paysage agricole de la plaine du Váh et du Dudváh."
+        },
+        {
+          "id": "fact_004",
+          "title": "Horné Zelenice, noyau roman de l’église et temple évangélique de 1792",
+          "text": "Horné Zelenice possède un ensemble religieux inhabituel avec deux églises historiques. L’église catholique Saint-Martin conserve un noyau roman du milieu du XIIIe siècle, considéré comme un exemple remarquable d’architecture religieuse rurale probablement influencé par l’atelier de construction du monastère de Diakovce. L’édifice fut remanié au XVIIIe siècle. L’église évangélique fut achevée et consacrée en 1792 ; le presbytère et l’école furent construits en 1794, mais détruits par une crue du Váh en 1813 puis reconstruits l’année suivante. En 1856, la communauté évangélique acquit un nouvel orgue néoclassique du facteur d’orgues de Trnava Ignác Fazekaš, toujours utilisé après plusieurs réparations."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dolné Zelenice, bac médiéval et division de l’ancien village en 1360",
+          "text": "Dolné Zelenice naquit comme village sur les rives du Váh, près d’un bac situé sous le château de Szolgagyőr à Posádka. Sa première mention écrite date de 1244, sous le nom de Zela. Le bac transportait les marchands sur la route entre Trnava et Nitra ; le fleuve procurait des revenus, mais représentait aussi un danger lors des crues. Lorsque la route commerciale se déplaça vers le nord par Hlohovec et que les habitants voulurent éviter les inondations, ils commencèrent à construire leurs maisons plus loin du fleuve. En 1360, l’ancien Zelenice fut divisé en deux communes indépendantes : Horné Zelenice au nord et Dolné Zelenice au sud. La grande crue de 1813 détruisit presque tout le village ; la digue de protection ne fut construite qu’en 1961."
+        },
+        {
+          "id": "fact_006",
+          "title": "Le manoir Empire des Szunyoghy, aujourd’hui école dans un parc historique",
+          "text": "La famille Szunyoghy possédait Dolné Zelenice au XIXe siècle et y fit construire un manoir de style Empire dans la première moitié de ce siècle. Le bâtiment à un étage possède un plan rectangulaire et un léger avant-corps à trois axes ; la façade d’origine était structurée par un bossage continu et des fenêtres en plein cintre munies de grilles décoratives. Une terrasse surélevée avec escalier et garde-corps se trouvait devant l’avant-corps. Le manoir était entouré d’un parc aujourd’hui presque disparu. Le bâtiment fut remanié au XXe siècle et perdit une partie de sa valeur patrimoniale, mais il sert toujours d’école primaire. Il constitue une trace conservée de l’ancien domaine seigneurial."
+        },
+        {
+          "id": "fact_007",
+          "title": "Le mausolée des Szunyoghy, tombe circulaire d’un tailleur de pierre de Bratislava",
+          "text": "Le mausolée néoclassique de la famille Szunyoghy fut construit au début du XXe siècle dans le cimetière de Dolné Zelenice. C’est un bâtiment en brique à un étage et au plan circulaire, orné de pierre artificielle. Les sculptures et éléments de taille furent réalisés par l’entreprise du tailleur de pierre italien Vittorio Brunisso, installée à Bratislava ; le nom et l’adresse de l’entreprise sont gravés sur les socles des colonnes à l’entrée. Deux sarcophages de pierre se trouvaient autrefois à l’intérieur. Lorsque la famille quitta le village après la Seconde Guerre mondiale, elle emporta ses morts et les sarcophages restèrent vides ; leur emplacement actuel est inconnu. Le mausolée sert aujourd’hui de maison funéraire équipée d’un dispositif réfrigérant."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "chiesa di Ognissanti a Siladice",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Siladice, antico insediamento presso il guado, peste e grande alluvione",
+          "text": "Siladice è menzionata nella carta di Zobor del 1113 con il nome Saladize e allora apparteneva all’abbazia benedettina di Zobor. Nel XV secolo passò alla famiglia Sziládi e dal 1641 fece parte dei possedimenti degli Esterházy. Nel 1663 fu probabilmente devastata durante un attacco ottomano a Hlohovec. Un’epidemia di peste e colera causò 166 morti nel 1831. Un’altra catastrofe fu la piena del Váh del 1886, che allagò l’intero villaggio; per questo nel 1900 iniziò la costruzione di un argine protettivo. La posizione presso un guado e alla confluenza del Váh e del Dudváh influenzò l’economia locale e il rischio ricorrente di alluvioni."
+        },
+        {
+          "id": "fact_002",
+          "title": "La chiesa di Ognissanti a Siladice, antica rotonda e ostensorio d’argento",
+          "text": "La chiesa cattolica romana di Ognissanti a Siladice è originariamente un edificio barocco del 1749, modificato in stile impero all’inizio del XIX secolo e allungato nel 1928. La tradizione ecclesiastica locale collega l’edificio attuale a due parti più antiche: una rotonda che forma il santuario e una navata successiva. Secondo la tradizione parrocchiale, la chiesa fu consacrata nel 1740; la datazione precisa del nucleo più antico resta incerta. All’interno si conservano un altare laterale della Madonna dei Sette Dolori della fine del XVIII secolo, un organo dello stesso periodo e una campana del 1711. Un oggetto particolarmente prezioso è un ostensorio d’argento del 1740, dichiarato monumento culturale nazionale nel 2013."
+        },
+        {
+          "id": "fact_003",
+          "title": "Horné Zelenice, la Zelenice medievale e l’unione dei villaggi",
+          "text": "Horné Zelenice è menzionata per la prima volta nel 1244 con il nome Zela. Il villaggio si trova nella pianura alluvionale tra il Váh e il Dudváh e la sua storia è legata alle signorie circostanti. Appartenne prima agli Hunt-Poznan, dal 1400 alla signoria di Hlohovec e in seguito alle famiglie Sipeky, Rudnay, Zay, Ocskay e Brunswick. Gli abitanti si dedicavano soprattutto all’agricoltura. Dal 1980 al 1990 Horné Zelenice e Dolné Zelenice furono unite nel comune di Zelenice; dopo il ripristino dell’autonomia, entrambi i villaggi riottennero la propria amministrazione. Oggi la località fa ancora parte del paesaggio agricolo della pianura del Váh e del Dudváh."
+        },
+        {
+          "id": "fact_004",
+          "title": "Horné Zelenice, nucleo romanico della chiesa e tempio evangelico del 1792",
+          "text": "Horné Zelenice possiede un insolito complesso religioso con due chiese storiche. La chiesa cattolica di San Martino conserva un nucleo romanico della metà del XIII secolo, considerato un notevole esempio di architettura sacra rurale probabilmente influenzata dalla bottega del monastero di Diakovce. L’edificio fu modificato nel XVIII secolo. La chiesa evangelica fu completata e consacrata nel 1792; la canonica e la scuola furono costruite nel 1794, ma vennero distrutte da una piena del Váh nel 1813 e ricostruite l’anno seguente. Nel 1856 la comunità evangelica acquistò un nuovo organo neoclassico del costruttore di Trnava Ignác Fazekaš, tuttora utilizzato dopo alcuni restauri."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dolné Zelenice, traghetto medievale e divisione dell’antico insediamento nel 1360",
+          "text": "Dolné Zelenice nacque come insediamento sulle rive del Váh, vicino a un traghetto sotto il castello Szolgagyőr presso Posádka. La prima menzione scritta risale al 1244, quando il luogo era chiamato Zela. Il traghetto trasportava i mercanti lungo la strada tra Trnava e Nitra; il fiume era una fonte di reddito ma anche un pericolo durante le piene. Quando la strada commerciale si spostò più a nord passando per Hlohovec e gli abitanti cercarono di evitare le alluvioni, iniziarono a costruire le case più lontano dal fiume. Nel 1360 l’antica Zelenice fu divisa in due comuni indipendenti: Horné Zelenice a nord e Dolné Zelenice a sud. La grande piena del 1813 distrusse quasi tutto il villaggio; l’argine protettivo fu costruito solo nel 1961."
+        },
+        {
+          "id": "fact_006",
+          "title": "La residenza impero degli Szunyoghy, oggi scuola in un parco storico",
+          "text": "La famiglia Szunyoghy possedeva Dolné Zelenice nel XIX secolo e fece costruire un maniero in stile impero nella prima metà del secolo. L’edificio a un piano ha una pianta rettangolare e un leggero avancorpo a tre assi; la facciata originaria era scandita da bugnato continuo e finestre ad arco semicircolare con grate decorative. Davanti all’avancorpo si trovava una terrazza rialzata con scala e ringhiera. Il maniero era circondato da un parco, oggi in gran parte scomparso. L’edificio fu modificato nel XX secolo e perse parte del suo valore storico, ma continua a ospitare la scuola primaria. È una traccia conservata dell’antica residenza signorile."
+        },
+        {
+          "id": "fact_007",
+          "title": "Il mausoleo degli Szunyoghy, tomba circolare di uno scalpellino di Bratislava",
+          "text": "Il mausoleo neoclassico della famiglia Szunyoghy fu costruito all’inizio del XX secolo nel cimitero di Dolné Zelenice. È un edificio in mattoni a un piano e a pianta circolare, decorato con pietra artificiale. Le sculture e le opere di pietra furono realizzate dalla ditta dello scalpellino italiano Vittorio Brunisso, con sede a Bratislava; il nome e l’indirizzo dell’azienda sono incisi sui basamenti delle colonne ai lati dell’ingresso. All’interno si trovavano due sarcofagi di pietra. Quando la famiglia lasciò il villaggio dopo la Seconda guerra mondiale, portò con sé i defunti e i sarcofagi rimasero vuoti; la loro ubicazione attuale è sconosciuta. Oggi il mausoleo funge da casa funeraria con impianto di refrigerazione."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "de Allerheiligenkerk in Siladice",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Siladice – oude nederzetting bij een doorwaadbare plaats, pest en grote overstroming",
+          "text": "Siladice wordt al in de Zobor-oorkonde van 1113 vermeld als Saladize en behoorde toen tot de benedictijnerabdij van Zobor. In de 15e eeuw kwam het dorp in handen van de familie Sziládi en vanaf 1641 maakte het deel uit van de bezittingen van de Esterházy’s. In 1663 werd het dorp waarschijnlijk verwoest tijdens een Ottomaanse aanval op Hlohovec. Een pest- en cholera-epidemie kostte in 1831 het leven aan 166 inwoners. Een andere ramp was de overstroming van de Váh in 1886, die het hele dorp onder water zette; daarom begon in 1900 de aanleg van een beschermende dijk. De ligging bij een rivierdoorwaadbare plaats en de samenvloeiing van de Váh en Dudváh bepaalde de lokale economie en het terugkerende overstromingsrisico."
+        },
+        {
+          "id": "fact_002",
+          "title": "De Allerheiligenkerk in Siladice – oudere rotonde en zilveren monstrans",
+          "text": "De rooms-katholieke Allerheiligenkerk in Siladice is oorspronkelijk een barok gebouw uit 1749, begin 19e eeuw in Empirestijl aangepast en in 1928 verlengd. De plaatselijke kerkelijke overlevering verbindt het huidige gebouw met twee oudere delen: een rotonde die het heiligdom vormt en een later schip. Volgens de parochietraditie werd de kerk in 1740 ingewijd; de precieze datering van de oudere kern blijft onzeker. Binnen zijn een zijaltaar van Onze-Lieve-Vrouw van Zeven Smarten uit het einde van de 18e eeuw, een orgel uit dezelfde periode en een klok uit 1711 bewaard. Een bijzonder waardevol voorwerp is een zilveren monstrans uit 1740, die in 2013 tot nationaal cultuurmonument werd uitgeroepen."
+        },
+        {
+          "id": "fact_003",
+          "title": "Horné Zelenice – het middeleeuwse Zelenice en de vereniging van de dorpen",
+          "text": "Horné Zelenice wordt voor het eerst schriftelijk vermeld in 1244 als Zela. Het dorp ligt in de overstromingsvlakte tussen de Váh en Dudváh en zijn geschiedenis is nauw verbonden met de omliggende landgoederen. Eerst behoorde het aan de familie Hunt-Poznan, vanaf 1400 aan het domein Hlohovec en later aan de families Sipeky, Rudnay, Zay, Ocskay en Brunswick. De inwoners leefden vooral van de landbouw. Van 1980 tot 1990 werden Horné Zelenice en Dolné Zelenice samengevoegd tot de gemeente Zelenice; na herstel van de zelfstandigheid kregen beide dorpen weer een eigen bestuur. Tegenwoordig ligt het dorp nog steeds in het agrarische landschap van de overstromingsvlakte van de Váh en Dudváh."
+        },
+        {
+          "id": "fact_004",
+          "title": "Horné Zelenice – de romaanse kern van de kerk en de lutherse kerk uit 1792",
+          "text": "Horné Zelenice heeft een bijzondere religieuze samenstelling met twee historische kerken. De rooms-katholieke Sint-Martinuskerk heeft een romaanse kern uit het midden van de 13e eeuw, een opmerkelijk voorbeeld van landelijke sacrale architectuur dat waarschijnlijk werd beïnvloed door de bouwschool van het klooster in Diakovce. Het gebouw werd later in de 18e eeuw aangepast. De lutherse kerk werd in 1792 voltooid en ingewijd; de pastorie en school werden in 1794 gebouwd, maar in 1813 door een overstroming van de Váh verwoest en het jaar daarop herbouwd. In 1856 kreeg de lutherse gemeente een nieuw neoklassiek orgel van de orgelbouwer Ignác Fazekaš uit Trnava, dat na reparaties nog steeds wordt gebruikt."
+        },
+        {
+          "id": "fact_005",
+          "title": "Dolné Zelenice – middeleeuwse veerpont en de splitsing van de oude nederzetting in 1360",
+          "text": "Dolné Zelenice ontstond als nederzetting aan de Váh, bij een veerpont onder het kasteel Szolgagyőr bij Posádka. De eerste schriftelijke vermelding dateert uit 1244, toen de plaats Zela heette. De veerpont vervoerde handelaren over de rivier op de route tussen Trnava en Nitra; de Váh leverde inkomsten op, maar vormde bij overstromingen ook een gevaar. Toen de handelsroute noordelijker via Hlohovec liep en de bewoners overstromingen wilden vermijden, begonnen zij hun huizen verder van de rivier te bouwen. In 1360 werd het oorspronkelijke Zelenice verdeeld in twee zelfstandige gemeenten: het noordelijke Horné Zelenice en het zuidelijke Dolné Zelenice. De grote overstroming van 1813 verwoestte bijna het hele dorp; een beschermende dijk werd pas in 1961 aangelegd."
+        },
+        {
+          "id": "fact_006",
+          "title": "Het Empire-landhuis van de familie Szunyoghy – nu een school in een historisch park",
+          "text": "De familie Szunyoghy bezat Dolné Zelenice in de 19e eeuw en liet in de eerste helft van die eeuw een landhuis in Empirestijl bouwen. Het gebouw met één verdieping heeft een rechthoekige plattegrond en een licht vooruitstekende middenrisaliet met drie assen; de oorspronkelijke gevel was versierd met rustica en rondboogvensters met decoratieve tralies. Voor de risaliet lag een verhoogd terras met trap en balustrade. Het landhuis werd omringd door een park dat tegenwoordig grotendeels verdwenen is. Het gebouw werd in de 20e eeuw verbouwd en verloor een deel van zijn erfgoedwaarde, maar doet nog steeds dienst als basisschool. Het is een bewaard spoor van het vroegere adellijke landgoed."
+        },
+        {
+          "id": "fact_007",
+          "title": "Het mausoleum van de familie Szunyoghy – ronde grafkapel van een steenhouwer uit Bratislava",
+          "text": "Het neoklassieke mausoleum van de familie Szunyoghy werd aan het begin van de 20e eeuw gebouwd op de begraafplaats van Dolné Zelenice. Het is een bakstenen gebouw met één verdieping en een ronde plattegrond, versierd met kunststeen. Het beeldhouwwerk en de steenbewerking werden uitgevoerd door het bedrijf van de Italiaanse steenhouwer Vittorio Brunisso uit Bratislava; de naam en het adres van het bedrijf zijn in de sokkels van de zuilen naast de ingang gebeiteld. Binnen stonden vroeger twee stenen sarcofagen. Toen de familie na de Tweede Wereldoorlog het dorp verliet, nam zij haar overledenen mee en bleven de sarcofagen leeg; hun huidige locatie is onbekend. Het mausoleum dient tegenwoordig als rouwkapel met koelinstallatie."
+        }
+      ]
+    }
+  },
+  "photo": null,
+  "verification": {
+    "plz_source": "Oficiální adresy obecních úřadů Siladice (č. 232, 92052), Horné Zelenice (č. 14, 92052) a Dolné Zelenice (č. 107, 92052 Siladice) potvrzují geografické PSČ 92052 pro všechny tři obce. Oficiální web Horných Zeleníc i Dolných Zeleníc uvádí 92052; web Siladic potvrzuje poštu Siladice. Slovenská pošta zůstává primární poštovní autoritou; její aktuální vyhledávač se nepodařilo načíst.",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": null,
+    "postcode_source_release": null,
+    "postcode_source_checked_at": "2026-12-01",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "PSČ 92052 pokrývá Siladice, Horné Zelenice a Dolné Zelenice. Pošta Siladice slouží jako dodací pošta; obecní adresy všech tří obcí potvrzují stejné PSČ.",
+    "postcode_override_reason": null,
+    "geographic_authority": "ŠÚ SR a oficiální územní evidence pro okres Hlohovec a Trnavský kraj; obecní, památkové a OSM mapové zdroje pro geografickou identifikaci a souřadnice."
+  },
+  "status": "validated"
 }
