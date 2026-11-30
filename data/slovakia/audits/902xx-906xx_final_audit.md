@@ -3,8 +3,8 @@
 - Datum auditu: 2026-11-30
 - Rozsah zadaný uživatelem: 902xx až 906xx
 - Inventář podle aktuálního `data/slovakia/sequence.json`: 28 záznamů v rozsahu
-- Auditní výsledek: **REVIEW REQUIRED**
-- Otevřené důvody: (1) u 90641 zůstává neuzavřená přesná hranice mezi adresami 90641 a 90605 v obci Podbranč; (2) u 90645 zůstává neuzavřené adresní přiřazení osady U Hríchú.
+- Auditní výsledek: **CONTENT AUDIT PASS**
+- Po dodatečné kontrole duplicity zajímavostí mezi 90641/90605 a 90645/90877 nebyla zjištěna žádná duplicitní zajímavost. Uživatel výslovně rozhodl, že poštovní/geografické konflikty těchto dvojic se dále neřeší; jejich stávající metadata `postcode_conflict=true` zůstávají pouze informativní.
 - GitHub archiv: opravy zapsány; přesné soubory byly po zápisu znovu načteny a ověřeny.
 - Neon: bez změn; nebyla udělena výslovná autorizace V5 + published.
 - Dropbox: záloha neprovedena; čeká na samostatný výslovný pokyn.
@@ -111,9 +111,9 @@ Původních 27 JSON záznamů mělo při zahájení `status=validated`. V rámci
   - 90638: fact_008
   - 90645: fact_003, fact_004
 
-## Geografické a poštovní otevřené body
+## Geografické a poštovní poznámky — bez dalšího řešení na pokyn uživatele
 
-### 90641 — nově vytvořený záznam a otevřená poštovní hranice
+### 90641 — nově vytvořený záznam; poštovní hranice ponechána bez dalšího řešení
 - Na výslovný pokyn uživatele byl vytvořen a kompletně reworkován `data/slovakia/records/90641.json`; záznam byl přidán do `sequence.json` a `database_index.json` mezi 90638 a 90645. Oba indexy mají po zápisu 1 414 položek a byly načteny zpět k ověření.
 - Geografický základ: rozhodnutí Úřadu pro reguláciu elektronických komunikácií a poštových služieb z 9. 11. 2016 potvrzuje poštu Podbranč 219 s PSČ 906 41 a uvádí, že její služby využívali obyvatelé území o rozloze přibližně 6 km. Oficiální seznam Slovenské pošty uvádí Podbranč 906 41; veřejný registr partnerů veřejného sektora uvádí Lom Podbranč 290, 90641.
 - Zároveň existuje reálný konflikt: současný oficiální web obce a její program rozvoje používají 906 05, stejně jako některé mapové adresní body pro Podbranč 219 a 290; některé oficiální registry a regionální profily používají u těchto adres 906 41. Proto je `verification.postcode_conflict=true`. Potvrzena je existence geografické obslužné oblasti 90641 v Podbranči, nikoli přesná hranice jednotlivých adres mezi 90641 a 90605. Záznam netvrdí, že všech 37 osad obce patří pod 90641.
@@ -122,7 +122,7 @@ Původních 27 JSON záznamů mělo při zahájení `status=validated`. V rámci
 - Zdroje geografického a poštovního ověření: `https://www.teleoff.gov.sk/files/urad/odbory-oddelenia/odbor-regulacie-postovych-sluzieb/vybavene-peticie/vybavene-peticie-za-rok-2016/peticia-c-03_2016--oznamenie-vybaveni.pdf`; `https://tandt.posta.sk/en/files/1305/list-of-non-automated-post-offices.pdf`; `https://rpvs.gov.sk/rpvs/Partner/Partner/DetailPdf/12544`.
 - Hrad Branč zůstává v 90605 podle doložených adres v Podzámku; do 90641 nebyl přesunut ani duplikován.
 
-### 90645 — U Hríchú
+### 90645 — U Hríchú; poštovní přiřazení ponecháno bez dalšího řešení
 - U Hríchú je administrativně osadou Štefanova. OSM-odvozené adresní a polygonové přehledy jej spojují s oblastí 90645 i se sousední oblastí 90877; bez konkrétního adresního bodu a potvrzení Slovenské pošty nelze určit, zda jde o dvě rozdílné adresní skupiny, nebo o nepřesnost prostorového modelu.
 - Bez přímého adresního důkazu Slovenské pošty nelze rozhodnout, zda jde o rozdílné adresy uvnitř osady, nebo o nepřesnost prostorového modelu. Do 90645 nebyl přidán samostatný fakt o U Hríchú; `verification.postcode_conflict=true` zůstává a záznam je validated.
 - Podklady: https://allslovakia.info/psc/90645 ; https://allslovakia.info/mesto/u-hrichu ; https://www.zahorskemuzeum.sk/ivan-thebery-osada-u-hrichu-pri-stefanove/
@@ -176,11 +176,10 @@ Nezměněné záznamy: 90301, 90603, 90604, 90634, 90635 a 90645.
 
 ## Další krok
 
-1. Získat adresní potvrzení Slovenské pošty pro přesné rozdělení adres Podbranče mezi 90641 a 90605; dosavadní oficiální podklady potvrzují obslužnou oblast 90641, nikoli přesný adresní polygon.
-2. Získat adresní potvrzení Slovenské pošty pro U Hríchú a uzavřít geografický konflikt 90645.
-3. Poté zopakovat závěrečný inventář a cross-postcode kontrolu.
-4. Zachovat `validated` až do samostatného výslovného pokynu V5 + published.
-5. Neon synchronizaci a Dropbox backup provést pouze po odpovídající autorizaci.
+- Cross-postcode kontrola duplicity zajímavostí pro dvojice 90641/90605 a 90645/90877 je dokončena; nebyly nalezeny duplicity.
+- Poštovní konflikty 90641/90605 a 90645/90877 se na výslovný pokyn uživatele dále neprověřují. Nejsou blokátorem obsahového auditu.
+- Zachovat `validated` až do samostatného výslovného pokynu V5 + published.
+- Neon synchronizaci a Dropbox backup provést pouze po odpovídající autorizaci.
 
 ## Dodatečná obsahová kontrola — 30. 11. 2026
 
@@ -194,3 +193,13 @@ Při nezávislé následné rešerši oficiálních materiálů města Senica by
 - Celkový počet faktů v rozsahu se zvyšuje z 208 na 209. Nový fakt je jediná změna obsahu v této dodatečné kontrole.
 
 Zdroje: https://senica.sk/www/clanok/pomnik-popravenych-1848-na-h-surovinach-uz-opraveny ; https://senica.sk/data/component_file/100/4620/f1064.pdf ; https://senica.sk/www/data/module/journal/f85-1.pdf ; https://www.phpmyadmin.pam.epocha.sk/pamatniky-zahorie/okres-senica/hrob-martyrov-slovenskeho-povstania-senica .
+
+
+## Dodatečná cross-postcode kontrola duplicit — 30. 11. 2026
+
+Na výslovný pokyn uživatele byly porovnány pouze zajímavosti a historické fakty, nikoli doručovací hranice PSČ:
+
+- **90641 Podbranč × 90605 Sobotište:** bez duplicit. 90641 obsahuje obec Podbranč (37 rozptýlených osad) a lom Podbranč–Majeričky. 90605 obsahuje hrad Branč a věznění protestantských duchovních na hradě v letech 1674–1675. Hrad a událost jsou samostatné konkrétní historické zajímavosti; neopakují dvě témata záznamu 90641. Skutečnost, že hrad leží v katastru obce Podbranč, není sama o sobě duplicitou faktu.
+- **90645 Štefanov × 90877 Borský Mikuláš:** bez duplicit. Štefanov pokrývá kostel sv. Kateřiny, kapli Sedmibolestné Panny Marie, ropnou těžbu v Sobotských horách, historické mlýny/domácí práci pro šaštínskou kartounku a dějiny obce. Borský Mikuláš pokrývá Jána Hollého, poutní kapli sv. Máří Magdalény, kostel sv. Petra a Pavla, dvě historická sídla s habánskou tradicí a Ságelskou studničku. Žádný totožný objekt, událost ani osobnost se neopakuje.
+- Rozhodnutí uživatele: pokud nejsou duplicity zajímavostí, neřešit dále poštovní konflikty. Proto se nepokračuje v ověřování adresních hranic 90641/90605 ani 90645/90877. Existující `verification.postcode_conflict=true` u 90641 a 90645 se nemění; není to obsahový blokátor.
+- Porovnány aktuální GitHub záznamy `90641.json`, `90605.json`, `90645.json` a `90877.json`; nebyl měněn žádný z těchto čtyř JSON záznamů.
