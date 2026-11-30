@@ -498,3 +498,18 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - **Bez nutnosti opravy.** Všech 42 překladů zachovává podstatné informace, důležitá data, počty, názvy i míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 246** (2 204 + 42). Kumulativní počet cíleně opravených překladových textů zůstává **344**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68601 (Uherské Hradiště)
+
+- **68601:** nyní sémanticky prověřeno všech 11 faktů × 6 jazyků. V tomto průchodu nově porovnáno 60 položek (fact_001–010); fact_011 o Slováckých slavnostech vína byl již dříve zkontrolován samostatně ve všech šesti cizích jazycích.
+- Zkontrolovány založení města a opevnění, jezuitská kolej a kostel sv. Františka Xaverského, židovská obec a synagoga, Slovácké muzeum a Smetanovy sady, kaple sv. Rozálie, pivovar Jarošov, most přes Moravu, kostel sv. Floriána, přírodní památka Rochus, tůň a mokřadní vegetace, sklářství Staré Hutě a již dříve prověřené Slovácké slavnosti vína.
+- **fact_001:** doplněna dvě středověká tržiště propojená Prostřední ulicí a rozměry městského opevnění (šířka 1,7 m, výška 10 m, obvod 2 109 m) včetně čtyř bran.
+- **fact_002:** v německém překladu doplněno, že základy jezuitského kostela spočívají vedle dřevěného roštu také na pilotech.
+- **fact_003:** do všech šesti jazyků doplněn současný název knihovny Bedřicha Beneše Buchlovana v budově bývalé synagogy.
+- **fact_007:** zpřesněna konstrukce mostu jako ocelová příhradová konstrukce se systémem zavěšených oblouků; doplněno, že nahradil přívoz a spojil obě části katastrálního území.
+- **fact_008:** doplněny přesné dny svěcení kostela sv. Floriána (16. listopadu 1902) a slavnostní konsekrace po rozšíření na kostel (11. září 1949).
+- **fact_004–006 a fact_009–010:** kontrolovány datace, rozměry, názvy, počty a míra jistoty. Překlady zachovávají dataci muzea a Smetanových sadů, chronologii kaple sv. Rozálie, pivovaru Jarošov, ekologické parametry Rochusu a tůně i historii sklářství ve Starých Hutích. Bez dalších nutných oprav.
+- Cíleně opraveno **25 překladových textů** (fact_001, fact_003, fact_007 a fact_008, vždy šest jazyků, plus DE/fact_002). **Read-back PASS:** všech 25 položek načteno zpět; nejkratší text má 400 znaků a nejdelší 723 znaků. Český master i české překladové pole zůstaly beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 306** (2 246 + 60). Kumulativní počet cíleně opravených překladových textů nyní činí **369** (344 + 25).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
