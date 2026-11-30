@@ -113,3 +113,7 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 
 - Další sémantická kontrola 68764/fact_004–009: porovnáno 36 cizojazyčných položek (6 faktů × 6 jazyků). U fact_008 všech šest překladů vynechávalo přesný obvod kmene památné hrušně (365 cm), který je uveden v českém masteru. Doplněn do DE/EN/ES/FR/IT/NL; všech šest změn potvrzeno read-backem. Ostatní kontrolované položky v tomto rozsahu nevyžadovaly další opravu.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **596** (560 + 36). V 68764 byly opraveny texty fact_002 v šesti jazycích a fact_008 v šesti jazycích.
+
+- Dokončena kontrola zbývajících 2 faktů v 68764 (fact_010–011): všech 12 cizojazyčných položek (2 × 6 jazyků) porovnáno s českým masterem; bez významové vady vyžadující opravu.
+- Dále zkontrolováno 68763/fact_002 ve všech šesti cizích jazycích. Překlady zachovávají nejistotu v identifikaci a překryv názvů/lokalit Hradišťko, Strář–Hradišťko a Žufanova víčka; nedochází k jejich nepodloženému sloučení. Bez opravy.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **614** (596 + 12 + 6). V rámci tohoto průchodu nebyla v těchto 18 položkách nalezena další chyba.
