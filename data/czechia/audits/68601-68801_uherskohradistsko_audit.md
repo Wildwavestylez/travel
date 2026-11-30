@@ -1,6 +1,6 @@
 # Audit PSČ 68601–68801 — Uherskohradišťsko a Uherskobrodsko
 
-**Stav:** PASS — audit dokončen; data nejsou publikována  
+**Stav:** PASS — audit dokončen; 45/45 PSČ publikováno V5; Dropbox záloha čeká na dostupné vyvolání cílené Edge Function  
 **Pravidla:** `prompt_audit.md` V2.1 + `QUERY_LIMITS.md`  
 **Rozsah:** přesně 45 PSČ podle `sequence.json`  
 **RÚIAN reference:** manifest feed updated 2026-11-01; CSV committed inventory  
