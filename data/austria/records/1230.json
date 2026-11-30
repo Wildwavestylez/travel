@@ -1,4 +1,493 @@
 {
   "postcode": "1230",
-  "status": "placeholder"
+  "city": "Wien",
+  "district": "Liesing",
+  "county": "Statutarstadt Wien",
+  "state": "Wien",
+  "representative_place": "Liesinger Platz",
+  "representative_point": {
+    "lat": 48.1366,
+    "lon": 16.2898
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Liesingbach – od středověké vodní osy k obnovované řece",
+      "text": "Liesingbach dal 23. vídeňskému obvodu jméno a v písemných pramenech je doložen už roku 1002. Přibližně třicetikilometrový tok pramení ve Vídeňském lese, protéká 10. a 23. obvodem a v Dolním Rakousku se vlévá do Schwechatu. Kvůli povodním byl v minulosti narovnán a jeho koryto dostalo tvrdé vydlážděné opevnění. Od 90. let město postupně obnovuje přírodnější podobu toku; od roku 2020 probíhá další rozsáhlá etapa, která má do roku 2027 přeměnit 9,2 kilometru dříve technicky upraveného úseku. Cílem je nejen lepší ochrana před povodněmi, ale také čistší voda, nové štěrkové lavice, mělčiny a stanoviště pro vodní živočichy.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Liesing in Zahlen und Bezirksgeschichte 2024",
+        "Stadt Wien – Der Liesingbach",
+        "Stadt Wien – Bachlauf der Geschichte: Die Liesing",
+        "Stadt Wien – Integrativer Hochwasserschutz und Renaturierung Liesingbach"
+      ],
+      "map_category": "nature",
+      "location": {
+        "name": "Liesingbach u Liesinger Platz",
+        "address": "Liesinger Platz, 1230 Wien, Österreich",
+        "lat": 48.1368,
+        "lon": 16.2897,
+        "type": "river",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/umwelt/liesingbach"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Großmarkt Wien – zásobovací srdce města od roku 1972",
+      "text": "Velkoobchodní tržnice Großmarkt Wien v Inzersdorfu byla otevřena v říjnu 1972 jako nové společné místo pro velkoobchod s ovocem, zeleninou a květinami. Přesunula sem provozy, které už v původních městských lokalitách narážely na nedostatek prostoru a rostoucí dopravu; v roce 2007 se do Inzersdorfu přestěhoval také masný trh ze St. Marxu. Areál o rozloze přibližně 30 hektarů hostil podle údajů k 50. výročí kolem 220 nájemců a 1 400 zaměstnanců ze 41 zemí. Nejde tedy jen o tržiště, ale o důležitou logistickou infrastrukturu, která zásobuje vídeňské obchody, gastronomii i další odběratele.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Großmarkt Wien: Ausstellung zum 50-jährigen Jubiläum",
+        "Stadt Wien – Großmarkt Wien feiert 50-jähriges Bestehen",
+        "Stadt Wien – Liesing in Zahlen und Bezirksgeschichte 2024"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Großmarkt Wien, Inzersdorf",
+        "address": "Laxenburger Straße 365, 1230 Wien, Österreich",
+        "lat": 48.1429,
+        "lon": 16.3545,
+        "type": "market",
+        "accuracy": "approximate",
+        "source": "https://presse.wien.gv.at/2022/09/20/grossmarkt-wien-feiert-50-jaehriges-bestehen"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Wohnpark Alt-Erlaa – město ve městě se střešními bazény",
+      "text": "Wohnpark Alt-Erlaa patří k nejvýraznějším příkladům vídeňského velkoplošného bydlení druhé poloviny 20. století. Projekt vznikal od roku 1973 podle návrhu architektonického týmu kolem Harryho Glücka a jeho tři obytné bloky poskytují celkem 3 180 bytů. Součástí koncepce nebyly pouze byty: obyvatelům slouží sportoviště, parky, obchody, kulturní a společenská zařízení a také střešní bazény na jednotlivých blocích. Architekti se snažili vytvořit soběstačné obytné prostředí, v němž mají obyvatelé každodenní služby i volnočasové možnosti přímo v komplexu. Alt-Erlaa se tak stalo jedním z nejznámějších vídeňských příkladů myšlenky „města ve městě“.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – 40 Jahre Wohnpark Alt-Erlaa",
+        "Stadt Wien – Liesing in Zahlen und Bezirksgeschichte 2024"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Wohnpark Alt-Erlaa",
+        "address": "Anton-Baumgartner-Straße 44, 1230 Wien, Österreich",
+        "lat": 48.1402,
+        "lon": 16.3194,
+        "type": "residential_ensemble",
+        "accuracy": "approximate",
+        "source": "https://presse.wien.gv.at/2016/02/04/ludwig-bischof-deutsch-happy-birthday-40-jahre-wohnpark-alt-erlaa"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Wotrubakirche – kostel sestavený z monumentálních betonových bloků",
+      "text": "Kostel Zur Heiligsten Dreifaltigkeit v části Mauer, známý jako Wotrubakirche, patří k nejneobvyklejším sakrálním stavbám Vídně. Sochař Fritz Wotruba navrhl stavbu jako prostorovou kompozici z mohutných, nepravidelně vrstvených betonových bloků, které vytvářejí dojem monumentální abstraktní sochy. Výstavba začala v roce 1974 a kostel byl vysvěcen v roce 1976; Wotruba se dokončení nedožil. Architektura záměrně opouští tradiční podobu kostela s věží a pravidelnou fasádou a pracuje s dramatickým kontrastem hmoty, světla a nepravidelných průhledů. Stavba je výrazným příkladem poválečného propojení výtvarného umění a architektury.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Kirche Zur Heiligsten Dreifaltigkeit (Wotrubakirche), Architektur-Bewertungsmethodik",
+        "Stadt Wien – Kraftvolle Wotruba-Werke: Einweihung der Wotruba-Kirche 1976",
+        "Stadt Wien – Liesing in Zahlen und Bezirksgeschichte 2024"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Wotrubakirche – Kirche Zur Heiligsten Dreifaltigkeit",
+        "address": "Ottillingerplatz 1, 1230 Wien, Österreich",
+        "lat": 48.1509,
+        "lon": 16.2666,
+        "type": "church",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/pdf/ma19/bewertungsmethodik-detail.pdf"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Synagoga v Dirmhirngasse – zničená paměť židovských obcí Atzgersdorfu a Liesingu",
+      "text": "Židovská obec Atzgersdorf a Liesing měla vlastní synagogu v Dirmhirngasse, jejíž vznik inicioval roku 1886 založený spolek Bethausverein Minjan. Modlitebna byla postavena roku 1900 v historizujícím římském stylu; její interiér měl oddělený prostor pro muže a ženy, každý přibližně se 120 místy. V roce 1922 byla budova rozšířena a upravena. Během listopadového pogromu roku 1938 byla synagoga znesvěcena a zcela zničena. Na její historii dnes upozorňuje pamětní deska v Dirmhirngasse 112 a pravidelné pietní připomínky. Místo připomíná nejen zničenou stavbu, ale také násilné přerušení života místní židovské komunity.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Liesing: Gedenktafel für Synagoge",
+        "Stadt Wien – Lichtsignale Synagoge Liesing, Dirmhirngasse 112",
+        "Stadt Wien – Liesing in Zahlen und Bezirksgeschichte 2024"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Památní místo bývalé synagogy v Dirmhirngasse",
+        "address": "Dirmhirngasse 112, 1230 Wien, Österreich",
+        "lat": 48.1374,
+        "lon": 16.2938,
+        "type": "memorial_site",
+        "accuracy": "approximate",
+        "source": "https://www.wien.gv.at/veranstaltungen/lichtsignale-synagoge-liesing"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Osm historických obcí a průmyslový vzestup jižního okraje Vídně",
+      "text": "Dnešní 23. vídeňský obvod vznikl spojením osmi dříve samostatných obcí: Atzgersdorfu, Erlaa, Inzersdorfu, Kalksburgu, Liesingu, Maueru, Rodaunu a Siebenhirtenu. Samotný Liesing byl roku 1905 povýšen na město. Zásadní proměnu oblasti urychlilo otevření jižní železniční tratě v roce 1841, které přivedlo do tehdejších venkovských sídel nové pracovní příležitosti a podpořilo průmysl. Podél Liesingbachu kdysi fungovalo více než třináct mlýnů a v Atzgersdorfu a Inzersdorfu postupně vznikaly továrny a průmyslové provozy. Z někdejších zemědělských a mlýnských sídel se tak během 19. a 20. století stala významná dělnická a průmyslová předměstí Vídně.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "Stadt Wien – Liesing in Zahlen und Bezirksgeschichte 2024",
+        "Stadt Wien – Das kleine 1x23 der Wiener Bezirke: Liesing",
+        "Stadt Wien – Liesinger Industriegeschichte"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Liesinger Platz – historické centrum Liesingu",
+        "address": "Liesinger Platz, 1230 Wien, Österreich",
+        "lat": 48.1366,
+        "lon": 16.2898,
+        "type": "historic_district",
+        "accuracy": "area_representative",
+        "source": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-23-2024.pdf"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post – Geschäftsstellen für Großauflieferungen (PA 1230 Wien, Anton-Baumgartner-Straße 121); EDM aktuelle Liste der Adressierungs-Postleitzahlen: PLZ 1230 mit den Zuordnungen Perchtoldsdorf und Wien,Liesing. Historische EDM-Liste zeigt weitere ältere Gemeindeschlüssel; genaue Postgebietsgrenzen werden aus diesen Zuordnungen nicht abgeleitet.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; RTR als unabhängiger Inventar-Kontrollbestand.",
+    "postcode_source_dataset": "EDM – Aktuelle Liste österreichischer Adressierungs-Postleitzahlen; Österreichische Post – Geschäftsstellen für Großauflieferungen.",
+    "postcode_source_release": "EDM aktuelle Liste online abgerufen am 30.11.2026; Österreichische Post Geschäftsstellenliste Jänner 2026; EDM historische Liste online abgerufen am 30.11.2026.",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": true,
+    "postcode_conflict_note": "Die aktuelle EDM-Liste führt 1230 mit den Zuordnungen Perchtoldsdorf und Wien,Liesing; die historische EDM-Liste weist für denselben Code zusätzlich ältere Zuordnungsschlüssel aus (u. a. Wien,Meidling). Ohne einen amtlich publizierten PLZ-Polygon bzw. vollständige BEV-Adresspunktprüfung werden daraus keine exakten Grenzen abgeleitet. Die Fakten dieses Datensatzes sind bewusst auf klar belegte Orte im Bereich Wien-Liesing beschränkt; der mögliche Perchtoldsdorf-Anteil bleibt als geografischer Prüfhinweis dokumentiert.",
+    "delivery_office_note": "Österreichische Post führt die Großfiliale PA 1230 Wien unter Anton-Baumgartner-Straße 121, PLZ 1230, Ortschaft Wien,Liesing (Geschäftsstellen für Großauflieferungen, Jänner 2026). Die physische Poststelle befindet sich somit in der Gemeinde Wien und im 23. Gemeindebezirk Liesing. Die Postliste belegt den Standort der Großfiliale, nicht die exakte Grenze des gesamten Zustellgebiets.",
+    "postcode_override_reason": null,
+    "geographic_authority": "EDM – aktuelle und historische PLZ-Ortschaftszuordnung; Statistik Austria für Gemeinde- und Bezirksklassifikation; Stadt Wien für die dokumentierten örtlichen Fakten. Eine vollständige BEV-Adresspunkt- oder amtliche Polygonabgrenzung des PLZ-Gebiets 1230 liegt diesem Rework nicht zugrunde."
+  },
+  "sources": [
+    {
+      "title": "EDM – Aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&trigger=true&ubastyle_lang=de",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Historische Liste österreichischer Postleitzahlen",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?lsCode=mggq9qpkedzgav&seqCode=598c5vaxpkprtj",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post – Geschäftsstellen für Großauflieferungen, Jänner 2026",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Geschaeftlich/Versenden/Geschaeftsstellen-fuer-Grossauflieferungen-012026.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Liesing in Zahlen und Bezirksgeschichte 2024",
+      "url": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-23-2024.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Der Liesingbach",
+      "url": "https://www.wien.gv.at/umwelt/liesingbach",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Bachlauf der Geschichte: Die Liesing",
+      "url": "https://www.wien.gv.at/spezial/liesingbach-renaturierung/die-liesing/bachlauf-der-geschichte/",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Integrativer Hochwasserschutz und Renaturierung Liesingbach",
+      "url": "https://www.wien.gv.at/umwelt/liesingbach-renaturierung",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Großmarkt Wien: Ausstellung zum 50-jährigen Jubiläum",
+      "url": "https://presse.wien.gv.at/2022/06/17/grossmarkt-wien-ausstellung-zum-50-jaehrigen-jubilaeum",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Großmarkt Wien feiert 50-jähriges Bestehen",
+      "url": "https://presse.wien.gv.at/2022/09/20/grossmarkt-wien-feiert-50-jaehriges-bestehen",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – 40 Jahre Wohnpark Alt-Erlaa",
+      "url": "https://presse.wien.gv.at/2016/02/04/ludwig-bischof-deutsch-happy-birthday-40-jahre-wohnpark-alt-erlaa",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Kirche Zur Heiligsten Dreifaltigkeit (Wotrubakirche), Architektur-Bewertungsmethodik",
+      "url": "https://www.wien.gv.at/pdf/ma19/bewertungsmethodik-detail.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Kraftvolle Wotruba-Werke: Einweihung der Wotruba-Kirche 1976",
+      "url": "https://presse.wien.gv.at/2012/12/16/kraftvolle-wotruba-werke-im-21er-haus",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Liesing: Gedenktafel für Synagoge",
+      "url": "https://presse.wien.gv.at/2005/03/14/liesing-gedenktafel-fuer-synagoge",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Lichtsignale Synagoge Liesing, Dirmhirngasse 112",
+      "url": "https://www.wien.gv.at/veranstaltungen/lichtsignale-synagoge-liesing",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Das kleine 1x23 der Wiener Bezirke: Liesing",
+      "url": "https://presse.wien.gv.at/kategoriennavigation/-/asset_publisher/zraFORwNk9Zp/content/2015-03-11-das-kleine-1x23-der-wiener-bezirke-liesing",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Liesinger Industriegeschichte",
+      "url": "https://www.wien.gv.at/video/3959/Liesinger-Industriegeschichte",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Liesinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Liesingbach – od středověké vodní osy k obnovované řece",
+          "text": "Liesingbach dal 23. vídeňskému obvodu jméno a v písemných pramenech je doložen už roku 1002. Přibližně třicetikilometrový tok pramení ve Vídeňském lese, protéká 10. a 23. obvodem a v Dolním Rakousku se vlévá do Schwechatu. Kvůli povodním byl v minulosti narovnán a jeho koryto dostalo tvrdé vydlážděné opevnění. Od 90. let město postupně obnovuje přírodnější podobu toku; od roku 2020 probíhá další rozsáhlá etapa, která má do roku 2027 přeměnit 9,2 kilometru dříve technicky upraveného úseku. Cílem je nejen lepší ochrana před povodněmi, ale také čistší voda, nové štěrkové lavice, mělčiny a stanoviště pro vodní živočichy."
+        },
+        {
+          "id": "fact_002",
+          "title": "Großmarkt Wien – zásobovací srdce města od roku 1972",
+          "text": "Velkoobchodní tržnice Großmarkt Wien v Inzersdorfu byla otevřena v říjnu 1972 jako nové společné místo pro velkoobchod s ovocem, zeleninou a květinami. Přesunula sem provozy, které už v původních městských lokalitách narážely na nedostatek prostoru a rostoucí dopravu; v roce 2007 se do Inzersdorfu přestěhoval také masný trh ze St. Marxu. Areál o rozloze přibližně 30 hektarů hostil podle údajů k 50. výročí kolem 220 nájemců a 1 400 zaměstnanců ze 41 zemí. Nejde tedy jen o tržiště, ale o důležitou logistickou infrastrukturu, která zásobuje vídeňské obchody, gastronomii i další odběratele."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wohnpark Alt-Erlaa – město ve městě se střešními bazény",
+          "text": "Wohnpark Alt-Erlaa patří k nejvýraznějším příkladům vídeňského velkoplošného bydlení druhé poloviny 20. století. Projekt vznikal od roku 1973 podle návrhu architektonického týmu kolem Harryho Glücka a jeho tři obytné bloky poskytují celkem 3 180 bytů. Součástí koncepce nebyly pouze byty: obyvatelům slouží sportoviště, parky, obchody, kulturní a společenská zařízení a také střešní bazény na jednotlivých blocích. Architekti se snažili vytvořit soběstačné obytné prostředí, v němž mají obyvatelé každodenní služby i volnočasové možnosti přímo v komplexu. Alt-Erlaa se tak stalo jedním z nejznámějších vídeňských příkladů myšlenky „města ve městě“."
+        },
+        {
+          "id": "fact_004",
+          "title": "Wotrubakirche – kostel sestavený z monumentálních betonových bloků",
+          "text": "Kostel Zur Heiligsten Dreifaltigkeit v části Mauer, známý jako Wotrubakirche, patří k nejneobvyklejším sakrálním stavbám Vídně. Sochař Fritz Wotruba navrhl stavbu jako prostorovou kompozici z mohutných, nepravidelně vrstvených betonových bloků, které vytvářejí dojem monumentální abstraktní sochy. Výstavba začala v roce 1974 a kostel byl vysvěcen v roce 1976; Wotruba se dokončení nedožil. Architektura záměrně opouští tradiční podobu kostela s věží a pravidelnou fasádou a pracuje s dramatickým kontrastem hmoty, světla a nepravidelných průhledů. Stavba je výrazným příkladem poválečného propojení výtvarného umění a architektury."
+        },
+        {
+          "id": "fact_005",
+          "title": "Synagoga v Dirmhirngasse – zničená paměť židovských obcí Atzgersdorfu a Liesingu",
+          "text": "Židovská obec Atzgersdorf a Liesing měla vlastní synagogu v Dirmhirngasse, jejíž vznik inicioval roku 1886 založený spolek Bethausverein Minjan. Modlitebna byla postavena roku 1900 v historizujícím římském stylu; její interiér měl oddělený prostor pro muže a ženy, každý přibližně se 120 místy. V roce 1922 byla budova rozšířena a upravena. Během listopadového pogromu roku 1938 byla synagoga znesvěcena a zcela zničena. Na její historii dnes upozorňuje pamětní deska v Dirmhirngasse 112 a pravidelné pietní připomínky. Místo připomíná nejen zničenou stavbu, ale také násilné přerušení života místní židovské komunity."
+        },
+        {
+          "id": "fact_006",
+          "title": "Osm historických obcí a průmyslový vzestup jižního okraje Vídně",
+          "text": "Dnešní 23. vídeňský obvod vznikl spojením osmi dříve samostatných obcí: Atzgersdorfu, Erlaa, Inzersdorfu, Kalksburgu, Liesingu, Maueru, Rodaunu a Siebenhirtenu. Samotný Liesing byl roku 1905 povýšen na město. Zásadní proměnu oblasti urychlilo otevření jižní železniční tratě v roce 1841, které přivedlo do tehdejších venkovských sídel nové pracovní příležitosti a podpořilo průmysl. Podél Liesingbachu kdysi fungovalo více než třináct mlýnů a v Atzgersdorfu a Inzersdorfu postupně vznikaly továrny a průmyslové provozy. Z někdejších zemědělských a mlýnských sídel se tak během 19. a 20. století stala významná dělnická a průmyslová předměstí Vídně."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Liesinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Liesingbach – von der mittelalterlichen Lebensader zum renaturierten Fluss",
+          "text": "Der Liesingbach gab dem 23. Wiener Gemeindebezirk seinen Namen und ist bereits 1002 urkundlich belegt. Der rund 30 Kilometer lange Bach entspringt im Wienerwald, durchfließt den 10. und 23. Bezirk und mündet in Niederösterreich in die Schwechat. Zum Hochwasserschutz wurde er früher begradigt und mit einem hart verbauten, gepflasterten Bachbett versehen. Seit den 1990er-Jahren gestaltet die Stadt den Bach schrittweise naturnäher um. Seit 2020 läuft eine weitere große Etappe, bei der bis 2027 insgesamt 9,2 Kilometer zuvor technisch verbauter Abschnitte umgestaltet werden sollen. Ziel sind neben besserem Hochwasserschutz saubereres Wasser, Schotterbänke, Flachwasserzonen und neue Lebensräume für Wassertiere."
+        },
+        {
+          "id": "fact_002",
+          "title": "Großmarkt Wien – das Versorgungszentrum der Stadt seit 1972",
+          "text": "Der Großmarkt Wien in Inzersdorf wurde im Oktober 1972 als neuer gemeinsamer Standort für den Großhandel mit Obst, Gemüse und Blumen eröffnet. Hierher übersiedelten Märkte, deren frühere Standorte in der Stadt unter Platzmangel und zunehmendem Verkehr litten; 2007 kam auch der Fleischmarkt aus St. Marx nach Inzersdorf. Das rund 30 Hektar große Areal beherbergte zum 50-jährigen Jubiläum rund 220 Bestandnehmer*innen und 1.400 Beschäftigte aus 41 Ländern. Der Großmarkt ist daher nicht nur ein Markt, sondern eine wichtige Logistikinfrastruktur für Wiener Geschäfte, Gastronomie und weitere Abnehmer."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wohnpark Alt-Erlaa – eine Stadt in der Stadt mit Dachschwimmbädern",
+          "text": "Der Wohnpark Alt-Erlaa zählt zu den markantesten Beispielen des großmaßstäblichen Wiener Wohnbaus in der zweiten Hälfte des 20. Jahrhunderts. Das Projekt begann 1973 nach den Plänen des Architektenteams um Harry Glück; die drei Wohnblöcke bieten insgesamt 3.180 Wohnungen. Zum Konzept gehörten nicht nur Wohnungen: Den Bewohner*innen stehen Sportanlagen, Parks, Geschäfte, Kultur- und Gemeinschaftseinrichtungen sowie Dachschwimmbäder auf den einzelnen Blöcken zur Verfügung. Ziel war ein weitgehend eigenständiges Wohnumfeld, in dem Alltagseinrichtungen und Freizeitangebote direkt im Komplex liegen. Alt-Erlaa wurde so zu einem der bekanntesten Wiener Beispiele der Idee einer „Stadt in der Stadt“."
+        },
+        {
+          "id": "fact_004",
+          "title": "Wotrubakirche – eine Kirche aus monumentalen Betonblöcken",
+          "text": "Die Kirche Zur Heiligsten Dreifaltigkeit in Mauer, bekannt als Wotrubakirche, zählt zu den ungewöhnlichsten Sakralbauten Wiens. Der Bildhauer Fritz Wotruba entwarf sie als räumliche Komposition aus massiven, unregelmäßig geschichteten Betonblöcken, die wie eine monumentale abstrakte Skulptur wirken. Der Bau begann 1974, die Kirche wurde 1976 geweiht; Wotruba erlebte die Fertigstellung nicht mehr. Die Architektur verzichtet bewusst auf die traditionelle Kirchengestalt mit Turm und regelmäßiger Fassade und arbeitet mit dem dramatischen Zusammenspiel von Masse, Licht und unregelmäßigen Durchblicken. Das Gebäude ist ein prägnantes Beispiel für die Verbindung von bildender Kunst und Architektur nach 1945."
+        },
+        {
+          "id": "fact_005",
+          "title": "Synagoge in der Dirmhirngasse – zerstörtes Erbe der jüdischen Gemeinden Atzgersdorf und Liesing",
+          "text": "Die jüdischen Gemeinden Atzgersdorf und Liesing hatten eine eigene Synagoge in der Dirmhirngasse. Ihre Errichtung ging auf den 1886 gegründeten Bethausverein Minjan zurück. Das 1900 errichtete Gebäude war im historisierenden römischen Stil gestaltet; im Inneren waren Männer und Frauen getrennt, mit jeweils rund 120 Plätzen. 1922 wurde die Synagoge erweitert und umgebaut. Während des Novemberpogroms 1938 wurde sie geschändet und vollständig zerstört. Eine Gedenktafel in der Dirmhirngasse 112 und regelmäßige Gedenkveranstaltungen erinnern heute an den Ort. Er steht nicht nur für ein zerstörtes Gebäude, sondern auch für die gewaltsame Auslöschung des Lebens der örtlichen jüdischen Gemeinde."
+        },
+        {
+          "id": "fact_006",
+          "title": "Acht historische Gemeinden und der industrielle Aufstieg am Wiener Stadtrand",
+          "text": "Der heutige 23. Wiener Gemeindebezirk entstand aus acht ehemals selbstständigen Gemeinden: Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun und Siebenhirten. Liesing selbst wurde 1905 zur Stadt erhoben. Die Eröffnung der Südbahnstrecke 1841 beschleunigte den Wandel und brachte neue Arbeitsmöglichkeiten in die damaligen ländlichen Orte. Entlang des Liesingbachs waren einst mehr als dreizehn Mühlen in Betrieb; in Atzgersdorf und Inzersdorf entstanden nach und nach Fabriken und Industriebetriebe. So wurden aus landwirtschaftlich und durch Mühlen geprägten Siedlungen im 19. und 20. Jahrhundert bedeutende Arbeiter- und Industrievororte Wiens."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Liesinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Liesing Brook – from a medieval lifeline to a recovering river",
+          "text": "Liesing Brook gave Vienna’s 23rd district its name and is documented in writing as early as 1002. The roughly 30-kilometre stream rises in the Vienna Woods, flows through the 10th and 23rd districts and joins the Schwechat in Lower Austria. It was straightened and confined in a hard, paved channel in the past to reduce flood risk. Since the 1990s, the city has gradually been restoring a more natural river form. A further major programme began in 2020 and is scheduled to restore 9.2 kilometres of previously engineered sections by 2027. The aims include better flood protection, cleaner water, gravel banks, shallow-water areas and new habitats for aquatic wildlife."
+        },
+        {
+          "id": "fact_002",
+          "title": "Großmarkt Wien – the city’s wholesale supply hub since 1972",
+          "text": "The Großmarkt Wien wholesale market in Inzersdorf opened in October 1972 as a new shared location for wholesale fruit, vegetables and flowers. Markets moved here because their former inner-city locations had become cramped and increasingly affected by traffic; in 2007 the meat market from St Marx also relocated to Inzersdorf. At its 50th anniversary, the approximately 30-hectare site had around 220 tenants and 1,400 employees from 41 countries. It is not simply a market, but a major logistics facility supplying Vienna’s shops, restaurants and other buyers."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wohnpark Alt-Erlaa – a city within a city with rooftop pools",
+          "text": "Wohnpark Alt-Erlaa is one of the most distinctive examples of large-scale Vienna housing in the second half of the 20th century. The project began in 1973 under the architectural team led by Harry Glück; its three residential blocks contain a total of 3,180 apartments. The concept went beyond housing: residents have access to sports facilities, parks, shops, cultural and community facilities, and rooftop swimming pools on the individual blocks. The aim was to create a largely self-contained residential environment with everyday services and leisure opportunities inside the complex. Alt-Erlaa became one of Vienna’s best-known examples of the idea of a “city within a city”."
+        },
+        {
+          "id": "fact_004",
+          "title": "Wotruba Church – a church assembled from monumental concrete blocks",
+          "text": "The Church of the Most Holy Trinity in Mauer, known as Wotruba Church, is one of Vienna’s most unusual religious buildings. Sculptor Fritz Wotruba designed it as a spatial composition of massive, irregularly stacked concrete blocks that resemble a monumental abstract sculpture. Construction began in 1974 and the church was consecrated in 1976; Wotruba did not live to see its completion. The design deliberately rejects the traditional church form with a tower and regular façade, instead using dramatic contrasts of mass, light and irregular openings. It is a striking example of the post-war connection between visual art and architecture."
+        },
+        {
+          "id": "fact_005",
+          "title": "The Dirmhirngasse synagogue – the destroyed heritage of Atzgersdorf and Liesing’s Jewish communities",
+          "text": "The Jewish communities of Atzgersdorf and Liesing had their own synagogue in Dirmhirngasse. Its creation was initiated by the Bethausverein Minjan, founded in 1886. Built in 1900, the building had a historicist Roman-style façade; the interior separated men and women, with around 120 seats for each. The synagogue was extended and partly remodelled in 1922. During the November Pogrom of 1938 it was desecrated and completely destroyed. A memorial plaque at Dirmhirngasse 112 and regular commemorations now recall the site. It represents not only a destroyed building but also the violent interruption of the local Jewish community’s life."
+        },
+        {
+          "id": "fact_006",
+          "title": "Eight historic villages and the industrial rise of Vienna’s southern outskirts",
+          "text": "Today’s 23rd Vienna district was formed from eight formerly independent municipalities: Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun and Siebenhirten. Liesing itself was granted town status in 1905. The opening of the Southern Railway in 1841 accelerated change and brought new jobs to what had been rural settlements. More than thirteen mills once operated along Liesing Brook, while factories and industrial plants gradually appeared in Atzgersdorf and Inzersdorf. During the 19th and 20th centuries, agricultural and mill villages were transformed into important working-class and industrial suburbs of Vienna."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Liesinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Liesingbach: de eje medieval a río en recuperación",
+          "text": "El arroyo Liesingbach dio nombre al distrito 23 de Viena y aparece documentado por escrito ya en 1002. El curso, de unos 30 kilómetros, nace en los Bosques de Viena, atraviesa los distritos 10 y 23 y desemboca en el Schwechat, en Baja Austria. En el pasado fue enderezado y encauzado con un lecho pavimentado para reducir el riesgo de inundaciones. Desde la década de 1990, la ciudad trabaja gradualmente para devolverle un carácter más natural. En 2020 comenzó otra gran fase, que prevé renaturalizar 9,2 kilómetros de tramos anteriormente canalizados hasta 2027. Los objetivos incluyen mejorar la protección contra inundaciones, la calidad del agua y los hábitats acuáticos."
+        },
+        {
+          "id": "fact_002",
+          "title": "Großmarkt Wien: el centro mayorista de abastecimiento de la ciudad desde 1972",
+          "text": "El mercado mayorista Großmarkt Wien, en Inzersdorf, abrió en octubre de 1972 como nueva sede común para el comercio mayorista de frutas, verduras y flores. Los mercados se trasladaron allí porque sus antiguos emplazamientos urbanos sufrían falta de espacio y un tráfico creciente; en 2007 también se trasladó a Inzersdorf el mercado de carne de St. Marx. En su 50.º aniversario, el recinto de unas 30 hectáreas contaba con alrededor de 220 arrendatarios y 1.400 empleados de 41 países. No es solo un mercado, sino una infraestructura logística esencial para abastecer a tiendas, restaurantes y otros compradores de Viena."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wohnpark Alt-Erlaa: una ciudad dentro de la ciudad con piscinas en las azoteas",
+          "text": "Wohnpark Alt-Erlaa es uno de los ejemplos más destacados de vivienda de gran escala en Viena durante la segunda mitad del siglo XX. El proyecto comenzó en 1973 bajo el equipo de arquitectura dirigido por Harry Glück; sus tres bloques residenciales reúnen un total de 3.180 viviendas. El concepto no se limitaba a los apartamentos: los residentes disponen de instalaciones deportivas, parques, comercios, espacios culturales y comunitarios, además de piscinas en las azoteas de los bloques. La idea era crear un entorno residencial casi autosuficiente, con servicios cotidianos y ocio dentro del propio complejo. Alt-Erlaa se convirtió en uno de los ejemplos vieneses más conocidos de la idea de una «ciudad dentro de la ciudad»."
+        },
+        {
+          "id": "fact_004",
+          "title": "Iglesia Wotruba: un templo formado por bloques monumentales de hormigón",
+          "text": "La iglesia Zur Heiligsten Dreifaltigkeit de Mauer, conocida como iglesia Wotruba, es uno de los edificios religiosos más singulares de Viena. El escultor Fritz Wotruba la diseñó como una composición espacial de enormes bloques de hormigón apilados irregularmente, que parecen una escultura abstracta monumental. Las obras comenzaron en 1974 y la iglesia fue consagrada en 1976; Wotruba no llegó a ver su finalización. El diseño abandona deliberadamente la forma tradicional de iglesia con torre y fachada regular y juega con el contraste entre masa, luz y aberturas irregulares. Es un ejemplo destacado de la unión de las artes plásticas y la arquitectura de posguerra."
+        },
+        {
+          "id": "fact_005",
+          "title": "La sinagoga de Dirmhirngasse: el patrimonio destruido de las comunidades judías de Atzgersdorf y Liesing",
+          "text": "Las comunidades judías de Atzgersdorf y Liesing tenían su propia sinagoga en Dirmhirngasse. Su creación fue impulsada por la asociación Bethausverein Minjan, fundada en 1886. El edificio, construido en 1900, tenía una fachada historicista de estilo romano; el interior separaba a hombres y mujeres, con unas 120 plazas para cada grupo. En 1922 fue ampliado y parcialmente reformado. Durante el pogromo de noviembre de 1938 fue profanado y destruido por completo. Una placa conmemorativa en Dirmhirngasse 112 y los actos de recuerdo mantienen viva la memoria del lugar. Recuerda tanto un edificio desaparecido como la destrucción violenta de la vida de la comunidad judía local."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ocho pueblos históricos y el auge industrial del sur de Viena",
+          "text": "El actual distrito 23 de Viena se formó a partir de ocho municipios antes independientes: Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun y Siebenhirten. Liesing obtuvo la categoría de ciudad en 1905. La apertura del ferrocarril del Sur en 1841 aceleró la transformación y llevó nuevas oportunidades laborales a los antiguos pueblos rurales. A lo largo del arroyo Liesingbach funcionaron en otro tiempo más de trece molinos, mientras que en Atzgersdorf e Inzersdorf fueron apareciendo fábricas e instalaciones industriales. Durante los siglos XIX y XX, los pueblos agrícolas y molineros se transformaron en importantes suburbios obreros e industriales de Viena."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Liesinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Liesingbach – d’un axe médiéval à une rivière en restauration",
+          "text": "Le Liesingbach a donné son nom au 23e arrondissement de Vienne et est attesté par écrit dès 1002. Ce cours d’eau d’environ 30 kilomètres prend sa source dans le Wienerwald, traverse les 10e et 23e arrondissements et rejoint la Schwechat en Basse-Autriche. Autrefois, il a été rectifié et enfermé dans un lit pavé pour limiter les risques d’inondation. Depuis les années 1990, la ville lui redonne progressivement un caractère plus naturel. Une nouvelle grande phase a commencé en 2020 et doit restaurer d’ici 2027 quelque 9,2 kilomètres de tronçons auparavant artificialisés. Les objectifs comprennent une meilleure protection contre les crues, une eau plus propre et de nouveaux habitats aquatiques."
+        },
+        {
+          "id": "fact_002",
+          "title": "Großmarkt Wien – le centre d’approvisionnement de gros de la ville depuis 1972",
+          "text": "Le marché de gros Großmarkt Wien, à Inzersdorf, a ouvert en octobre 1972 comme nouveau site commun pour le commerce de gros des fruits, légumes et fleurs. Les marchés y ont été transférés parce que leurs anciens emplacements en ville manquaient d’espace et subissaient une circulation croissante ; en 2007, le marché de la viande de St. Marx a également déménagé à Inzersdorf. À l’occasion de son 50e anniversaire, le site d’environ 30 hectares comptait près de 220 locataires et 1 400 employés originaires de 41 pays. Il s’agit donc d’une infrastructure logistique importante pour les commerces, restaurants et autres acheteurs viennois."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wohnpark Alt-Erlaa – une ville dans la ville avec des piscines sur les toits",
+          "text": "Le Wohnpark Alt-Erlaa est l’un des exemples les plus marquants de l’habitat collectif viennois de la seconde moitié du XXe siècle. Le projet a commencé en 1973 avec l’équipe d’architectes dirigée par Harry Glück ; ses trois blocs résidentiels totalisent 3 180 logements. Le concept ne se limitait pas aux appartements : les habitants disposent d’installations sportives, de parcs, de commerces, d’équipements culturels et collectifs ainsi que de piscines sur les toits des différents blocs. L’objectif était de créer un environnement résidentiel largement autonome, réunissant services quotidiens et loisirs dans le même ensemble. Alt-Erlaa est ainsi devenu l’un des exemples viennois les plus connus de l’idée de « ville dans la ville »."
+        },
+        {
+          "id": "fact_004",
+          "title": "Église Wotruba – un édifice religieux composé de blocs de béton monumentaux",
+          "text": "L’église Zur Heiligsten Dreifaltigkeit, à Mauer, connue sous le nom d’église Wotruba, est l’un des édifices religieux les plus singuliers de Vienne. Le sculpteur Fritz Wotruba l’a conçue comme une composition spatiale de blocs massifs de béton empilés de manière irrégulière, évoquant une sculpture abstraite monumentale. Les travaux ont commencé en 1974 et l’église a été consacrée en 1976 ; Wotruba n’a pas vécu jusqu’à son achèvement. Le projet abandonne délibérément la forme traditionnelle de l’église avec clocher et façade régulière et joue sur le contraste entre masse, lumière et ouvertures irrégulières. C’est un exemple marquant du rapprochement entre arts plastiques et architecture après-guerre."
+        },
+        {
+          "id": "fact_005",
+          "title": "La synagogue de la Dirmhirngasse – le patrimoine détruit des communautés juives d’Atzgersdorf et de Liesing",
+          "text": "Les communautés juives d’Atzgersdorf et de Liesing possédaient leur propre synagogue dans la Dirmhirngasse. Sa création fut lancée par l’association Bethausverein Minjan, fondée en 1886. Construite en 1900, elle présentait une façade historiciste de style romain ; l’intérieur séparait les hommes et les femmes, avec environ 120 places pour chaque groupe. Le bâtiment fut agrandi et partiellement remanié en 1922. Pendant le pogrom de novembre 1938, la synagogue fut profanée puis entièrement détruite. Une plaque commémorative au 112 Dirmhirngasse et des cérémonies régulières rappellent aujourd’hui le lieu. Il évoque à la fois un bâtiment disparu et la destruction violente de la vie de la communauté juive locale."
+        },
+        {
+          "id": "fact_006",
+          "title": "Huit communes historiques et l’essor industriel au sud de Vienne",
+          "text": "Le 23e arrondissement actuel de Vienne est issu de huit communes autrefois indépendantes : Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun et Siebenhirten. Liesing a elle-même obtenu le statut de ville en 1905. L’ouverture de la ligne du chemin de fer du Sud en 1841 a accéléré la transformation et apporté de nouveaux emplois aux anciens villages ruraux. Plus de treize moulins fonctionnaient autrefois le long du Liesingbach, tandis que des usines et des sites industriels se développaient à Atzgersdorf et Inzersdorf. Aux XIXe et XXe siècles, ces villages agricoles et meuniers sont ainsi devenus d’importantes banlieues ouvrières et industrielles de Vienne."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Liesinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Liesingbach – da asse medievale a fiume in fase di rinaturalizzazione",
+          "text": "Il Liesingbach ha dato il nome al 23º distretto di Vienna ed è documentato per la prima volta nel 1002. Il corso d’acqua, lungo circa 30 chilometri, nasce nel Wienerwald, attraversa il 10º e il 23º distretto e confluisce nella Schwechat in Bassa Austria. In passato fu rettificato e racchiuso in un alveo pavimentato per ridurre il rischio di alluvioni. Dagli anni Novanta la città sta gradualmente restituendogli un aspetto più naturale. Nel 2020 è iniziata un’ulteriore grande fase, che entro il 2027 dovrebbe rinaturalizzare 9,2 chilometri di tratti precedentemente artificializzati. Gli obiettivi comprendono una migliore protezione dalle piene, acqua più pulita e nuovi habitat per la fauna acquatica."
+        },
+        {
+          "id": "fact_002",
+          "title": "Großmarkt Wien – il centro di approvvigionamento all’ingrosso della città dal 1972",
+          "text": "Il mercato all’ingrosso Großmarkt Wien a Inzersdorf fu inaugurato nell’ottobre 1972 come nuova sede comune per il commercio all’ingrosso di frutta, verdura e fiori. I mercati furono trasferiti qui perché le precedenti sedi cittadine soffrivano di carenza di spazio e traffico crescente; nel 2007 si trasferì a Inzersdorf anche il mercato della carne di St. Marx. In occasione del 50º anniversario, l’area di circa 30 ettari ospitava circa 220 operatori e 1.400 dipendenti provenienti da 41 paesi. Non è soltanto un mercato, ma un’importante infrastruttura logistica per negozi, ristoranti e altri acquirenti viennesi."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wohnpark Alt-Erlaa – una città nella città con piscine sui tetti",
+          "text": "Il Wohnpark Alt-Erlaa è uno degli esempi più significativi di edilizia residenziale su larga scala a Vienna nella seconda metà del XX secolo. Il progetto iniziò nel 1973 con il gruppo di architetti guidato da Harry Glück; i tre blocchi residenziali comprendono complessivamente 3.180 appartamenti. Il progetto non prevedeva soltanto abitazioni: i residenti hanno a disposizione impianti sportivi, parchi, negozi, strutture culturali e comunitarie e piscine sui tetti dei singoli blocchi. L’obiettivo era creare un ambiente residenziale quasi autosufficiente, con servizi quotidiani e possibilità di svago all’interno del complesso. Alt-Erlaa è diventato così uno degli esempi viennesi più noti dell’idea di «città nella città»."
+        },
+        {
+          "id": "fact_004",
+          "title": "Chiesa Wotruba – un edificio sacro composto da blocchi monumentali di cemento",
+          "text": "La chiesa Zur Heiligsten Dreifaltigkeit a Mauer, nota come chiesa Wotruba, è uno degli edifici religiosi più insoliti di Vienna. Lo scultore Fritz Wotruba la progettò come una composizione spaziale di enormi blocchi di cemento sovrapposti in modo irregolare, simili a una scultura astratta monumentale. I lavori iniziarono nel 1974 e la chiesa fu consacrata nel 1976; Wotruba non visse abbastanza per vederla completata. Il progetto abbandona volutamente la forma tradizionale della chiesa con torre e facciata regolare e gioca sul contrasto tra massa, luce e aperture irregolari. È un notevole esempio del legame tra arti visive e architettura del dopoguerra."
+        },
+        {
+          "id": "fact_005",
+          "title": "La sinagoga di Dirmhirngasse – il patrimonio distrutto delle comunità ebraiche di Atzgersdorf e Liesing",
+          "text": "Le comunità ebraiche di Atzgersdorf e Liesing avevano una propria sinagoga in Dirmhirngasse. La sua realizzazione fu promossa dall’associazione Bethausverein Minjan, fondata nel 1886. L’edificio, costruito nel 1900, aveva una facciata storicista in stile romano; all’interno uomini e donne erano separati, con circa 120 posti per ciascun gruppo. Nel 1922 la sinagoga fu ampliata e parzialmente ristrutturata. Durante il pogrom di novembre del 1938 fu profanata e completamente distrutta. Una targa commemorativa al civico 112 di Dirmhirngasse e le commemorazioni periodiche ricordano oggi il luogo. La memoria riguarda sia l’edificio scomparso sia la violenta distruzione della vita della comunità ebraica locale."
+        },
+        {
+          "id": "fact_006",
+          "title": "Otto comuni storici e l’ascesa industriale della periferia meridionale di Vienna",
+          "text": "L’attuale 23º distretto di Vienna nacque dall’unione di otto comuni un tempo indipendenti: Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun e Siebenhirten. Liesing ottenne lo status di città nel 1905. L’apertura della ferrovia meridionale nel 1841 accelerò la trasformazione e portò nuove opportunità di lavoro negli antichi insediamenti rurali. Lungo il Liesingbach erano attivi un tempo più di tredici mulini, mentre ad Atzgersdorf e Inzersdorf sorsero gradualmente fabbriche e impianti industriali. Nel XIX e XX secolo, i villaggi agricoli e molitori si trasformarono così in importanti sobborghi operai e industriali di Vienna."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Liesinger Platz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Liesingbach – van middeleeuwse levensader tot herstellende rivier",
+          "text": "De Liesingbach gaf het 23e Weense district zijn naam en wordt al in 1002 schriftelijk vermeld. De ongeveer 30 kilometer lange beek ontspringt in het Wienerwald, stroomt door het 10e en 23e district en mondt in Neder-Oostenrijk uit in de Schwechat. In het verleden werd de beek rechtgetrokken en in een hard, bestraat kanaal gelegd om overstromingen te beperken. Sinds de jaren negentig werkt de stad stapsgewijs aan een natuurlijker verloop. In 2020 begon een nieuwe grote fase, waarin tot 2027 in totaal 9,2 kilometer eerder technisch vastgelegde oevers en rivierdelen worden hersteld. De doelen zijn betere bescherming tegen hoogwater, schoner water en nieuwe leefgebieden voor waterdieren."
+        },
+        {
+          "id": "fact_002",
+          "title": "Großmarkt Wien – het groothandelscentrum van de stad sinds 1972",
+          "text": "De groothandelsmarkt Großmarkt Wien in Inzersdorf werd in oktober 1972 geopend als nieuwe gezamenlijke locatie voor de groothandel in fruit, groenten en bloemen. Markten verhuisden hierheen omdat hun oude locaties in de stad te weinig ruimte hadden en met toenemende verkeersdruk te maken kregen; in 2007 verhuisde ook de vleesmarkt uit St. Marx naar Inzersdorf. Bij het 50-jarig jubileum telde het terrein van ongeveer 30 hectare circa 220 huurders en 1.400 werknemers uit 41 landen. Het is niet alleen een markt, maar ook een belangrijke logistieke voorziening voor Weense winkels, restaurants en andere afnemers."
+        },
+        {
+          "id": "fact_003",
+          "title": "Wohnpark Alt-Erlaa – een stad in de stad met zwembaden op de daken",
+          "text": "Wohnpark Alt-Erlaa is een van de opvallendste voorbeelden van grootschalige Weense woningbouw uit de tweede helft van de twintigste eeuw. Het project begon in 1973 onder leiding van het architectenteam rond Harry Glück; de drie woonblokken bevatten samen 3.180 woningen. Het concept omvatte meer dan appartementen: bewoners beschikken over sportvoorzieningen, parken, winkels, culturele en gemeenschappelijke voorzieningen en zwembaden op de daken van de afzonderlijke blokken. Het doel was een grotendeels zelfstandige woonomgeving te creëren met dagelijkse voorzieningen en recreatie binnen het complex. Alt-Erlaa werd zo een van de bekendste Weense voorbeelden van het idee van een ‘stad in de stad’."
+        },
+        {
+          "id": "fact_004",
+          "title": "Wotrubakerk – een kerk opgebouwd uit monumentale betonblokken",
+          "text": "De kerk Zur Heiligsten Dreifaltigkeit in Mauer, bekend als de Wotrubakerk, is een van de meest ongewone religieuze gebouwen van Wenen. Beeldhouwer Fritz Wotruba ontwierp het gebouw als een ruimtelijke compositie van massieve, onregelmatig gestapelde betonblokken die op een monumentaal abstract beeldhouwwerk lijken. De bouw begon in 1974 en de kerk werd in 1976 ingewijd; Wotruba maakte de voltooiing niet meer mee. Het ontwerp laat de traditionele kerkvorm met toren en regelmatige gevel bewust los en speelt met contrasten tussen massa, licht en onregelmatige openingen. Het is een opvallend voorbeeld van de verbinding tussen beeldende kunst en naoorlogse architectuur."
+        },
+        {
+          "id": "fact_005",
+          "title": "De synagoge in de Dirmhirngasse – verwoest erfgoed van de Joodse gemeenschappen van Atzgersdorf en Liesing",
+          "text": "De Joodse gemeenschappen van Atzgersdorf en Liesing hadden een eigen synagoge in de Dirmhirngasse. Het initiatief kwam van de Bethausverein Minjan, opgericht in 1886. Het gebouw werd in 1900 opgetrokken met een historiserende Romeinse gevel; binnen waren mannen en vrouwen gescheiden, met ongeveer 120 plaatsen voor elke groep. In 1922 werd de synagoge uitgebreid en gedeeltelijk verbouwd. Tijdens de Novemberpogrom van 1938 werd zij geschonden en volledig verwoest. Een gedenkplaat op Dirmhirngasse 112 en regelmatige herdenkingen herinneren nu aan de plek. Het verhaal gaat niet alleen over een verdwenen gebouw, maar ook over de gewelddadige vernietiging van het leven van de plaatselijke Joodse gemeenschap."
+        },
+        {
+          "id": "fact_006",
+          "title": "Acht historische gemeenten en de industriële opkomst van zuidelijk Wenen",
+          "text": "Het huidige 23e Weense district ontstond uit acht vroeger zelfstandige gemeenten: Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun en Siebenhirten. Liesing zelf kreeg in 1905 stadsrechten. De opening van de Südbahn in 1841 versnelde de verandering en bracht nieuwe werkgelegenheid naar de toenmalige landelijke dorpen. Langs de Liesingbach waren ooit meer dan dertien molens actief; in Atzgersdorf en Inzersdorf verschenen geleidelijk fabrieken en industriële bedrijven. In de negentiende en twintigste eeuw veranderden landbouw- en molendorpen zo in belangrijke arbeiders- en industrievoorsteden van Wenen."
+        }
+      ]
+    }
+  },
+  "district_type": "municipal_district",
+  "status": "validated"
 }
