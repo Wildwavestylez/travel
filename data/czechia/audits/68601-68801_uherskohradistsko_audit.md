@@ -513,3 +513,13 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveno **25 překladových textů** (fact_001, fact_003, fact_007 a fact_008, vždy šest jazyků, plus DE/fact_002). **Read-back PASS:** všech 25 položek načteno zpět; nejkratší text má 400 znaků a nejdelší 723 znaků. Český master i české překladové pole zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 306** (2 246 + 60). Kumulativní počet cíleně opravených překladových textů nyní činí **369** (344 + 25).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Dokončení zbývajících jazyků — 68724/fact_004 a fact_008
+
+- V návaznosti na dřívější opravy španělských verzí byly nyní s českými mastery porovnány zbývající německé, anglické, francouzské, italské a nizozemské texty u **68724/fact_004 a fact_008**: celkem **10 nových položek**.
+- U **fact_004** (židovské hřbitovy a paměť židovské a romské komunity) byly do pěti jazyků doplněny údaje, které zkrácené verze vynechávaly: nejstarší doložený náhrobek z roku 1662, zrušení starého pohřebiště v roce 1955 a přesné připomenutí bývalé romské osady i deportací do Osvětimi a Březinky roku 1943.
+- U **fact_008** (klasicistní kaplička v Kvačicích) bylo do pěti jazyků doplněno místní poutní spojení s Mariazell a příběh poutníka, který se po návratu rozhodl postavit kapli ve své obci; zachována je obnova 2025 a ocenění Lidová stavba roku 2026.
+- Španělské verze obou faktů byly již dříve opraveny a zkontrolovány; nebyly znovu započítány. **Read-back PASS:** všech 10 nově upravených textů načteno zpět; délky 415–465 znaků. Český master zůstal beze změny.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **2 316** (2 306 + 10). Kumulativní počet cíleně opravených překladových textů nyní činí **354** (344 + 10).
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
