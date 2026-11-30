@@ -314,3 +314,15 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Cíleně opraveno **18 překladových textů** (fact_001, fact_002 a fact_007, vždy šest jazyků). **Read-back PASS:** všech 18 položek načteno zpět; nejkratší má 516 znaků a nejdelší 598 znaků. Český master i české překladové pole zůstaly beze změny.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 580** (1 532 + 48). Kumulativní počet cíleně opravených překladových textů nyní činí **233** (215 + 18).
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
+
+
+## Pokračování sémantické revize — 68703 (Babice a okolí)
+
+- **68703:** porovnáno všech 48 cizojazyčných položek (8 faktů × 6 jazyků DE/EN/ES/FR/IT/NL) s českými master texty.
+- Zkontrolovány Baťův kanál v Babicích (přístaviště, akvadukt Kudlovského potoka a plavební komora Uhliska), muzeum na Mýtince, kostel sv. Anny v Huštěnovicích, Kateřinské hody s právem, kudlovické vinohrady a sklepy, kaple sv. Jana Křtitele se sousoším Křtu Krista, morová kaplička v Kudlovicích a dům Strmenských.
+- Překlady zachovávají technické detaily kanálu, vybavení přístaviště a propojení mostu s plavební komorou; u kostela sv. Anny zůstávají správné roky 1873–1877, výška věže 39,82 m a zavěšení tří zvonů 8. dubna 1877.
+- U Kateřinských hodů je zachována chronologie 1921/1923, přivezení hodového práva z Kostelan a datum svátku 25. listopadu; u vinařství první doklad 1466 a výměra 31 ha v Paňhájích roku 1657.
+- U kaple sv. Jana Křtitele zůstává opatrně formulované autorství Ondřeje Zahnera, odkaz Jana Tomaštíka i místní tradice o nalezeném pokladu. U morové kapličky je zachována nejistota přesného roku výstavby (po 1663) a zápis mezi památky 17. května 1999. U domu Strmenských je zachován dar obci roku 1986 a prohlášení kulturní památkou 10. září 1998.
+- **Bez nutnosti opravy.** Všech 48 překladů zachovává podstatné informace, důležitá čísla, názvy a míru jistoty; v tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 628** (1 580 + 48). Kumulativní počet cíleně opravených překladových textů zůstává **233**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu. Stav bloku zůstává REVIEW REQUIRED.
