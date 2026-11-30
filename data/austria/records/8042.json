@@ -1,4 +1,471 @@
 {
   "postcode": "8042",
-  "status": "placeholder"
+  "city": "Graz",
+  "district": "Sankt Peter",
+  "county": "Statutarstadt Graz",
+  "state": "Steiermark",
+  "representative_place": "Sankt Peter a přilehlá východní část Grazu",
+  "representative_point": {
+    "lat": 47.0582,
+    "lon": 15.4825
+  },
+  "access_point": {
+    "name": "Postfiliale Graz-St. Peter",
+    "address": "St.-Peter-Hauptstraße 54, 8042 Graz, Österreich",
+    "lat": 47.0551338,
+    "lon": 15.4732552,
+    "source": "https://stadtbibliothek.graz.at/Angebote/Postservice/Annahme-Abgabestellen"
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "ORF-Landesstudio Steiermark – hlas a obraz Štýrska",
+      "text": "Na adrese Marburger Straße 20 sídlí zemské studio rakouského veřejnoprávního rozhlasu a televize ORF pro Štýrsko. Připravuje regionální rozhlasové, televizní i internetové zpravodajství a pořady pro celou spolkovou zemi. Studio tak propojuje místní dění v Grazu s publikem v celém Štýrsku a je jedním z hlavních regionálních mediálních center Rakouska.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "ORF Steiermark – ORF-Landesstudio Steiermark"
+      ],
+      "map_category": "cultural_site",
+      "location": {
+        "name": "ORF-Landesstudio Steiermark, Marburger Straße 20",
+        "address": "Marburger Straße 20, 8042 Graz, Österreich",
+        "lat": 47.0567,
+        "lon": 15.4733,
+        "type": "building",
+        "accuracy": "approximate",
+        "source": "https://der.orf.at/unternehmen/standorte/landesstudios/steiermark/index.html"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Funkhausgalerie – výstavní prostor uvnitř rozhlasového studia",
+      "text": "Součástí štýrského zemského studia ORF je také Funkhausgalerie, galerie současného umění přímo v budově na Marburger Straße 20. ORF zde představuje tvorbu štýrských umělců i dalších autorů; výstavy bývají ve všední dny přístupné veřejnosti bez vstupného. Neobvyklé spojení redakčního pracoviště a výstavního prostoru přináší současné umění do každodenního života regionální veřejnoprávní instituce.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "ORF Steiermark – Die Funkhausgalerie im ORF-Landesstudio"
+      ],
+      "map_category": "cultural_site",
+      "location": {
+        "name": "Funkhausgalerie, ORF-Landesstudio Steiermark",
+        "address": "Marburger Straße 20, 8042 Graz, Österreich",
+        "lat": 47.0567,
+        "lon": 15.4733,
+        "type": "gallery",
+        "accuracy": "approximate",
+        "source": "https://steiermark.orf.at/studio/stories/3292775/"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Schloss Lustbühel – venkovské sídlo na východním okraji Grazu",
+      "text": "Zámek Lustbühel stojí na vyvýšenině nad východní částí Grazu a jeho historie sahá do počátku 17. století. Jednotliví majitelé zámecký areál postupně rozšiřovali; historické budovy jsou dnes památkově chráněné. Okolní louky, sady a lesy tvoří přibližně 35hektarovou městskou rekreační oblast. Areál tak zachovává historickou venkovskou krajinu uvnitř rozrůstajícího se města.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "GBG Graz – Landwirtschaft Lustbühel",
+        "GBG Graz – Naherholung: Lustbühel"
+      ],
+      "map_category": "castle",
+      "location": {
+        "name": "Schloss Lustbühel",
+        "address": "Lustbühelstraße 32, 8042 Graz, Österreich",
+        "lat": 47.0678,
+        "lon": 15.4904,
+        "type": "castle",
+        "accuracy": "approximate",
+        "source": "https://www.gbg.at/cms/ziel/14629456/"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Lustbühel – malá přírodní rezervace uprostřed městské krajiny",
+      "text": "Část areálu Lustbühel byla 8. března 1989 vyhlášena přírodní rezervací NSG c 62. Chráněné území o rozloze přibližně 2,75 hektaru zahrnuje části katastrálních území Waltendorf a Sankt Peter a bylo zřízeno kvůli ochraně stanovišť ohrožených druhů rostlin. Ve vlhkých loukách se vyskytují mimo jiné vzácná lilie psí zub a chráněná tráva bezkolenec; ochrana omezuje zásahy, které by citlivé louky poškodily.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "Stadt Graz – Naturschutzgebiet Lustbühel NSG c 62",
+        "Stadt Graz – Lustbühel"
+      ],
+      "map_category": "nature",
+      "location": {
+        "name": "Naturschutzgebiet Lustbühel NSG c 62 – orientační bod",
+        "address": "Lustbühel, 8042 Graz, Österreich",
+        "lat": 47.0685,
+        "lon": 15.4915,
+        "type": "nature_reserve",
+        "accuracy": "area_representative",
+        "source": "https://www.graz.at/cms/beitrag/10320965/10226196/Naturschutzgebiet_Lustbuehel_NSG_c.html"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Grazer Urwald – bývalá školka proměněná v městskou divočinu",
+      "text": "Na Messendorfbergu se zachoval přibližně tříhektarový pozemek bývalé císařsko-královské školky dřevin, který nebyl po mnoho desetiletí pravidelně obhospodařován. Díky tomu zde vyrostla neobvyklá směs domácích i cizokrajných stromů, včetně mohutných sekvojí a dalších vzácných druhů. O přírodní areál pečuje štýrská organizace Naturschutzjugend; od roku 1993 zde pořádá ekologické vzdělávání, prohlídky a praktické aktivity.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "Graz Tourismus – Grazer Urwald",
+        "Stadt Graz – Messendorfberg"
+      ],
+      "map_category": "nature",
+      "location": {
+        "name": "Grazer Urwald, Messendorfberg 61",
+        "address": "Messendorfberg 61, 8042 Graz, Österreich",
+        "lat": 47.0558,
+        "lon": 15.4931,
+        "type": "woodland",
+        "accuracy": "approximate",
+        "source": "https://www.graz.at/cms/beitrag/10161945/7776290/Messendorfberg.html"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Pfarrkirche St. Peter – středověké kořeny a barokní přestavba",
+      "text": "Farní kostel svatého Petra patří k historickému jádru někdejší samostatné obce St. Peter, dnes městské části Grazu. Počátky kostela sahají do raného 12. století; ve 14. století byla k románské jednolodní stavbě přistavěna raně gotická chórová část. V 17. století byl kostel barokně rozšířen a ve druhé polovině 18. století dále upraven. Jeho stavební vývoj tak odráží několik staletí náboženských a sídelních dějin východního Grazu.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "Katholische Kirche Steiermark – Pfarre Graz-St. Peter",
+        "Bundesdenkmalamt – Denkmalliste Steiermark 2024"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Pfarrkirche St. Peter, Gruber-Mohr-Weg 9",
+        "address": "Gruber-Mohr-Weg 9, 8042 Graz, Österreich",
+        "lat": 47.0555,
+        "lon": 15.4751,
+        "type": "church",
+        "accuracy": "approximate",
+        "source": "https://www.katholische-kirche-steiermark.at/goto/instvisitenkarte/1567/Pfarre_Graz_St__Peter"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "EDM Portal přiřazuje geografické PSČ 8042 k městským obvodům Liebenau, Jakomini, Sankt Peter a Waltendorf. Oficiální seznam městských poštovních servisních míst uvádí Postfiliale St.-Peter-Hauptstraße 54, 8042 Graz. ORF, GBG, město Graz, Graz Tourismus, církevní správa a Bundesdenkmalamt dokládají konkrétní adresy a objekty 8042 v Sankt Peter a Waltendorfu. Územní rozsah je doložen na úrovni adresních a místopisných vazeb, nikoli přesným polygonem.",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Österreichische Post; RTR jako nezávislý inventární kontrolní zdroj.",
+    "postcode_source_dataset": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen; Stadtbibliothek Graz – oficiální seznam poštovních servisních míst; oficiální institucionální adresy 8042",
+    "postcode_source_release": "EDM aktuální seznam načten 2026-11-30; městský seznam poštovních servisních míst a institucionální zdroje načteny 2026-11-30",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": "PSČ 8042 je geografické a EDM je přiřazuje k částem čtyř městských obvodů Grazu: Liebenau, Jakomini, Sankt Peter a Waltendorf. Přesná hranice PSČ není doložena polygonem; záznam proto neztotožňuje celý žádný z těchto obvodů s PSČ 8042. Fyzická Postfiliale 8042 je na St.-Peter-Hauptstraße 54 v městském obvodu Sankt Peter, proto header city zůstává Graz a district Sankt Peter.",
+    "delivery_office_note": "Oficiální seznam Stadtbibliothek Graz – Annahme-/Abgabestellen uvádí Postfiliale St.-Peter-Hauptstraße 54, 8042 Graz. Adresa pobočky leží v městském obvodu Sankt Peter; proto city = Graz a district = Sankt Peter.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV Adressregister a Statistik Austria pro adresní a administrativní vztahy; EDM pro přiřazení PSČ k městským obvodům; Österreichische Post pro poštovní přiřazení."
+  },
+  "sources": [
+    {
+      "title": "EDM Portal – Aktuelle Liste österreichischer Postleitzahlen",
+      "url": "https://www.edm.gv.at/edm_portal/redaList.do?d-49520-o=1&d-49520-p=1&d-49520-s=1&seqCode=598c5vaxpkprtj&ubastyle_lang=de&ubastyle_nav=true",
+      "type": "official"
+    },
+    {
+      "title": "Stadtbibliothek Graz – Annahme-/Abgabestellen (Postfilialen)",
+      "url": "https://stadtbibliothek.graz.at/Angebote/Postservice/Annahme-Abgabestellen",
+      "type": "official"
+    },
+    {
+      "title": "ORF Steiermark – ORF-Landesstudio Steiermark",
+      "url": "https://der.orf.at/unternehmen/standorte/landesstudios/steiermark/index.html",
+      "type": "primary"
+    },
+    {
+      "title": "ORF Steiermark – Die Funkhausgalerie im ORF-Landesstudio",
+      "url": "https://steiermark.orf.at/studio/stories/3292775/",
+      "type": "primary"
+    },
+    {
+      "title": "GBG Graz – Landwirtschaft Lustbühel",
+      "url": "https://www.gbg.at/cms/ziel/14629456/",
+      "type": "official"
+    },
+    {
+      "title": "GBG Graz – Naherholung: Lustbühel",
+      "url": "https://www.gbg.graz.at/cms/beitrag/10441484/9344104/Naherholung.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Graz – Naturschutzgebiet Lustbühel NSG c 62",
+      "url": "https://www.graz.at/cms/beitrag/10320965/10226196/Naturschutzgebiet_Lustbuehel_NSG_c.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Graz – Lustbühel",
+      "url": "https://www.graz.at/cms/beitrag/10161944/7776290/",
+      "type": "official"
+    },
+    {
+      "title": "Graz Tourismus – Grazer Urwald",
+      "url": "https://www.graztourismus.at/de/sightseeing-kultur/sehenswuerdigkeiten/grazer-urwald_shg_5699",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Graz – Messendorfberg",
+      "url": "https://www.graz.at/cms/beitrag/10161945/7776290/Messendorfberg.html",
+      "type": "official"
+    },
+    {
+      "title": "Katholische Kirche Steiermark – Pfarre Graz-St. Peter",
+      "url": "https://www.katholische-kirche-steiermark.at/goto/instvisitenkarte/1567/Pfarre_Graz_St__Peter",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Denkmalliste Steiermark 2024",
+      "url": "https://www.bda.gv.at/dam/jcr%3A0ab1dc9a-a59e-454c-a397-2c68b91ceeb5/Stmk._2024_5059POS_formatiert.pdf",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Sankt Peter a přilehlá východní část Grazu",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "ORF-Landesstudio Steiermark – hlas a obraz Štýrska",
+          "text": "Na adrese Marburger Straße 20 sídlí zemské studio rakouského veřejnoprávního rozhlasu a televize ORF pro Štýrsko. Připravuje regionální rozhlasové, televizní i internetové zpravodajství a pořady pro celou spolkovou zemi. Studio tak propojuje místní dění v Grazu s publikem v celém Štýrsku a je jedním z hlavních regionálních mediálních center Rakouska."
+        },
+        {
+          "id": "fact_002",
+          "title": "Funkhausgalerie – výstavní prostor uvnitř rozhlasového studia",
+          "text": "Součástí štýrského zemského studia ORF je také Funkhausgalerie, galerie současného umění přímo v budově na Marburger Straße 20. ORF zde představuje tvorbu štýrských umělců i dalších autorů; výstavy bývají ve všední dny přístupné veřejnosti bez vstupného. Neobvyklé spojení redakčního pracoviště a výstavního prostoru přináší současné umění do každodenního života regionální veřejnoprávní instituce."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Lustbühel – venkovské sídlo na východním okraji Grazu",
+          "text": "Zámek Lustbühel stojí na vyvýšenině nad východní částí Grazu a jeho historie sahá do počátku 17. století. Jednotliví majitelé zámecký areál postupně rozšiřovali; historické budovy jsou dnes památkově chráněné. Okolní louky, sady a lesy tvoří přibližně 35hektarovou městskou rekreační oblast. Areál tak zachovává historickou venkovskou krajinu uvnitř rozrůstajícího se města."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lustbühel – malá přírodní rezervace uprostřed městské krajiny",
+          "text": "Část areálu Lustbühel byla 8. března 1989 vyhlášena přírodní rezervací NSG c 62. Chráněné území o rozloze přibližně 2,75 hektaru zahrnuje části katastrálních území Waltendorf a Sankt Peter a bylo zřízeno kvůli ochraně stanovišť ohrožených druhů rostlin. Ve vlhkých loukách se vyskytují mimo jiné vzácná lilie psí zub a chráněná tráva bezkolenec; ochrana omezuje zásahy, které by citlivé louky poškodily."
+        },
+        {
+          "id": "fact_005",
+          "title": "Grazer Urwald – bývalá školka proměněná v městskou divočinu",
+          "text": "Na Messendorfbergu se zachoval přibližně tříhektarový pozemek bývalé císařsko-královské školky dřevin, který nebyl po mnoho desetiletí pravidelně obhospodařován. Díky tomu zde vyrostla neobvyklá směs domácích i cizokrajných stromů, včetně mohutných sekvojí a dalších vzácných druhů. O přírodní areál pečuje štýrská organizace Naturschutzjugend; od roku 1993 zde pořádá ekologické vzdělávání, prohlídky a praktické aktivity."
+        },
+        {
+          "id": "fact_006",
+          "title": "Pfarrkirche St. Peter – středověké kořeny a barokní přestavba",
+          "text": "Farní kostel svatého Petra patří k historickému jádru někdejší samostatné obce St. Peter, dnes městské části Grazu. Počátky kostela sahají do raného 12. století; ve 14. století byla k románské jednolodní stavbě přistavěna raně gotická chórová část. V 17. století byl kostel barokně rozšířen a ve druhé polovině 18. století dále upraven. Jeho stavební vývoj tak odráží několik staletí náboženských a sídelních dějin východního Grazu."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Sankt Peter und der östliche Stadtrand von Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "ORF-Landesstudio Steiermark – Stimme und Bild der Steiermark",
+          "text": "An der Marburger Straße 20 befindet sich das Landesstudio des österreichischen öffentlich-rechtlichen Rundfunks und Fernsehens ORF für die Steiermark. Es produziert regionale Radio-, Fernseh- und Onlineberichte sowie Sendungen für das gesamte Bundesland. Damit verbindet das Studio das lokale Geschehen in Graz mit dem Publikum in der ganzen Steiermark und zählt zu den wichtigen regionalen Medienzentren Österreichs."
+        },
+        {
+          "id": "fact_002",
+          "title": "Funkhausgalerie – Ausstellungsraum im Rundfunkstudio",
+          "text": "Zum ORF-Landesstudio Steiermark gehört auch die Funkhausgalerie, eine Galerie für zeitgenössische Kunst im Gebäude an der Marburger Straße 20. Der ORF präsentiert hier Werke steirischer Künstlerinnen und Künstler sowie weiterer Kunstschaffender; Ausstellungen sind werktags üblicherweise bei freiem Eintritt zugänglich. Die Verbindung von Redaktionsstandort und Ausstellungsraum bringt Gegenwartskunst in den Alltag einer öffentlich-rechtlichen Regionalinstitution."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Lustbühel – historischer Landsitz am Ostrand von Graz",
+          "text": "Schloss Lustbühel liegt auf einer Anhöhe über dem östlichen Graz; seine Geschichte reicht bis ins frühe 17. Jahrhundert zurück. Verschiedene Eigentümer erweiterten die Anlage im Laufe der Zeit, heute stehen die historischen Gebäude unter Denkmalschutz. Die umliegenden Wiesen, Obstgärten und Wälder bilden ein rund 35 Hektar großes städtisches Naherholungsgebiet. So bewahrt die Anlage eine historische Kulturlandschaft innerhalb der wachsenden Stadt."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lustbühel – kleines Naturschutzgebiet in der Stadtlandschaft",
+          "text": "Ein Teil des Lustbühels wurde am 8. März 1989 zum Naturschutzgebiet NSG c 62 erklärt. Das rund 2,75 Hektar große Schutzgebiet umfasst Teile der Katastralgemeinden Waltendorf und Sankt Peter und dient dem Erhalt von Lebensräumen gefährdeter Pflanzenarten. In den feuchten Wiesen wachsen unter anderem die seltene Hundszahn-Lilie und geschütztes Wollgras. Der Schutzstatus begrenzt Eingriffe, die diese empfindlichen Wiesen beeinträchtigen könnten."
+        },
+        {
+          "id": "fact_005",
+          "title": "Grazer Urwald – eine ehemalige Baumschule wird zur Stadtwildnis",
+          "text": "Am Messendorfberg blieb ein rund drei Hektar großes Grundstück einer ehemaligen k. u. k. Baumschule über viele Jahrzehnte weitgehend unbewirtschaftet. Dadurch entwickelte sich eine ungewöhnliche Mischung heimischer und fremdländischer Bäume, darunter mächtige Mammutbäume und weitere seltene Arten. Die Steirische Naturschutzjugend betreut das Gelände und bietet dort seit 1993 Umweltbildung, Führungen und Mitmachangebote an."
+        },
+        {
+          "id": "fact_006",
+          "title": "Pfarrkirche St. Peter – mittelalterliche Wurzeln und barocker Umbau",
+          "text": "Die Pfarrkirche St. Peter gehört zum historischen Kern der ehemals selbstständigen Gemeinde St. Peter, heute ein Stadtbezirk von Graz. Ihre Ursprünge reichen in das frühe 12. Jahrhundert zurück; im 14. Jahrhundert erhielt der romanische Saalbau einen frühgotischen Chor. Im 17. Jahrhundert wurde die Kirche barock erweitert und in der zweiten Hälfte des 18. Jahrhunderts weiter umgestaltet. Ihre Baugeschichte spiegelt damit mehrere Jahrhunderte der religiösen und örtlichen Entwicklung im Osten von Graz wider."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Sankt Peter and the adjoining eastern part of Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "ORF Landesstudio Steiermark – the voice and image of Styria",
+          "text": "The Styrian regional studio of Austria’s public-service broadcaster ORF is located at Marburger Straße 20. It produces regional radio, television and online news and programmes for the entire federal state. The studio connects local events in Graz with audiences across Styria and is one of Austria’s important regional media centres."
+        },
+        {
+          "id": "fact_002",
+          "title": "Funkhausgalerie – an exhibition space inside a broadcasting studio",
+          "text": "The ORF regional studio also houses the Funkhausgalerie, a contemporary-art gallery in the building at Marburger Straße 20. ORF presents works by Styrian artists and other creators here; exhibitions are generally open to the public on weekdays free of charge. This unusual combination of a newsroom and an exhibition space brings contemporary art into the everyday life of a regional public broadcaster."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Lustbühel – a historic country estate on Graz’s eastern edge",
+          "text": "Schloss Lustbühel stands on a rise above eastern Graz and has a history reaching back to the early 17th century. Successive owners expanded the estate, and its historic buildings are now protected monuments. The surrounding meadows, orchards and woodland form an urban recreational area of about 35 hectares, preserving a historic cultural landscape within the growing city."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lustbühel – a small nature reserve within the city",
+          "text": "Part of the Lustbühel estate was designated nature reserve NSG c 62 on 8 March 1989. Covering about 2.75 hectares, it includes land in the cadastral districts of Waltendorf and Sankt Peter and protects habitats for threatened plant species. The wet meadows are home, among other plants, to the rare dog’s-tooth violet and protected cotton-grass. The designation restricts interventions that could damage these sensitive meadows."
+        },
+        {
+          "id": "fact_005",
+          "title": "Grazer Urwald – a former tree nursery turned urban wilderness",
+          "text": "At Messendorfberg, a roughly three-hectare site of a former Austro-Hungarian tree nursery remained largely unmanaged for many decades. This allowed an unusual mix of native and exotic trees to develop, including impressive sequoias and other rare species. The Styrian Nature Conservation Youth organisation cares for the site and has provided environmental education, guided visits and hands-on activities there since 1993."
+        },
+        {
+          "id": "fact_006",
+          "title": "Parish Church of St Peter – medieval origins and a Baroque remodelling",
+          "text": "The parish church of St Peter belongs to the historic centre of the once independent settlement of St Peter, now a district of Graz. Its origins date to the early 12th century; in the 14th century an Early Gothic choir was added to the Romanesque single-nave church. The building was enlarged in the Baroque style in the 17th century and altered further in the second half of the 18th century. Its architecture reflects several centuries of religious and settlement history in eastern Graz."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Sankt Peter y la zona oriental contigua de Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Estudio regional de ORF Estiria: la voz y la imagen de Estiria",
+          "text": "En Marburger Straße 20 se encuentra el estudio regional de la radiotelevisión pública austriaca ORF para Estiria. Produce noticias y programas regionales de radio, televisión e internet para todo el estado federado. El estudio conecta la actualidad local de Graz con el público de toda Estiria y es uno de los principales centros regionales de medios de Austria."
+        },
+        {
+          "id": "fact_002",
+          "title": "Funkhausgalerie: una sala de exposiciones dentro del estudio de radio",
+          "text": "El estudio regional de ORF alberga también la Funkhausgalerie, una galería de arte contemporáneo situada en el edificio de Marburger Straße 20. ORF presenta aquí obras de artistas de Estiria y de otros creadores; las exposiciones suelen estar abiertas al público entre semana y con entrada gratuita. Esta combinación poco habitual de redacción y espacio expositivo acerca el arte contemporáneo a la vida cotidiana de una institución pública regional."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Lustbühel: residencia histórica en el este de Graz",
+          "text": "El castillo de Lustbühel se alza sobre una elevación al este de Graz y su historia se remonta a comienzos del siglo XVII. Sus sucesivos propietarios ampliaron el conjunto, cuyos edificios históricos están hoy protegidos como monumentos. Los prados, huertos y bosques circundantes forman un espacio recreativo municipal de unas 35 hectáreas que conserva un paisaje cultural histórico dentro de una ciudad en expansión."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lustbühel: una pequeña reserva natural dentro de la ciudad",
+          "text": "Una parte de Lustbühel fue declarada reserva natural NSG c 62 el 8 de marzo de 1989. El espacio protegido, de unas 2,75 hectáreas, abarca partes de los distritos catastrales de Waltendorf y Sankt Peter y conserva hábitats de especies vegetales amenazadas. En sus praderas húmedas crecen, entre otras plantas, la rara violeta diente de perro y una hierba algodonera protegida. La protección limita las intervenciones que podrían dañar estos prados sensibles."
+        },
+        {
+          "id": "fact_005",
+          "title": "Grazer Urwald: un antiguo vivero convertido en bosque urbano",
+          "text": "En Messendorfberg se conserva un terreno de unas tres hectáreas perteneciente a un antiguo vivero imperial y real que permaneció sin explotación regular durante muchas décadas. Así se desarrolló una mezcla singular de árboles autóctonos y exóticos, entre ellos grandes secuoyas y otras especies raras. La organización juvenil de protección de la naturaleza de Estiria cuida el lugar y ofrece allí educación ambiental, visitas guiadas y actividades prácticas desde 1993."
+        },
+        {
+          "id": "fact_006",
+          "title": "Iglesia parroquial de San Pedro: raíces medievales y reforma barroca",
+          "text": "La iglesia parroquial de San Pedro forma parte del núcleo histórico de la antigua localidad independiente de St. Peter, hoy un distrito de Graz. Sus orígenes se remontan a comienzos del siglo XII; en el siglo XIV se añadió un coro gótico temprano a la nave románica. En el siglo XVII la iglesia se amplió en estilo barroco y volvió a modificarse en la segunda mitad del siglo XVIII. Su evolución arquitectónica refleja varios siglos de historia religiosa y de asentamiento en el este de Graz."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Sankt Peter et la partie orientale voisine de Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Studio régional ORF de Styrie – la voix et l’image de la Styrie",
+          "text": "Le studio régional de la radio-télévision publique autrichienne ORF pour la Styrie se trouve au 20, Marburger Straße. Il produit des informations et des émissions régionales pour la radio, la télévision et internet, destinées à l’ensemble du Land. Il relie ainsi l’actualité locale de Graz au public de toute la Styrie et constitue l’un des principaux centres médiatiques régionaux d’Autriche."
+        },
+        {
+          "id": "fact_002",
+          "title": "Funkhausgalerie – un espace d’exposition dans un studio de radio",
+          "text": "Le studio régional de l’ORF abrite également la Funkhausgalerie, une galerie d’art contemporain installée dans le bâtiment du 20, Marburger Straße. L’ORF y présente des œuvres d’artistes styrien·nes et d’autres créateurs ; les expositions sont généralement accessibles gratuitement en semaine. Cette association peu commune entre rédaction et lieu d’exposition fait entrer l’art contemporain dans le quotidien d’une institution publique régionale."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Lustbühel – une résidence historique à l’est de Graz",
+          "text": "Le château de Lustbühel se dresse sur une hauteur à l’est de Graz et son histoire remonte au début du XVIIe siècle. Ses différents propriétaires ont agrandi le domaine au fil du temps ; ses bâtiments historiques sont aujourd’hui protégés au titre du patrimoine. Les prairies, vergers et bois environnants forment un espace de loisirs municipal d’environ 35 hectares, qui préserve un paysage culturel ancien au sein d’une ville en expansion."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lustbühel – une petite réserve naturelle dans le paysage urbain",
+          "text": "Une partie du domaine de Lustbühel a été classée réserve naturelle NSG c 62 le 8 mars 1989. Cette zone protégée d’environ 2,75 hectares comprend des parcelles des cadastres de Waltendorf et de Sankt Peter et préserve des habitats d’espèces végétales menacées. Les prairies humides abritent notamment la rare érythrone dent-de-chien et une linaigrette protégée. Le classement limite les interventions susceptibles d’endommager ces milieux sensibles."
+        },
+        {
+          "id": "fact_005",
+          "title": "Grazer Urwald – une ancienne pépinière devenue forêt urbaine",
+          "text": "À Messendorfberg, un terrain d’environ trois hectares appartenant à une ancienne pépinière impériale et royale est resté largement sans entretien pendant plusieurs décennies. Il s’y est développé un mélange inhabituel d’arbres indigènes et exotiques, dont de grands séquoias et d’autres espèces rares. L’organisation de jeunesse pour la protection de la nature de Styrie entretient le site et y propose depuis 1993 des activités d’éducation à l’environnement, des visites guidées et des ateliers."
+        },
+        {
+          "id": "fact_006",
+          "title": "Église paroissiale Saint-Pierre – origines médiévales et remaniement baroque",
+          "text": "L’église paroissiale Saint-Pierre appartient au centre historique de l’ancienne commune indépendante de St. Peter, aujourd’hui quartier de Graz. Ses origines remontent au début du XIIe siècle ; au XIVe siècle, un chœur gothique primitif a été ajouté à la nef romane. L’église a été agrandie dans le style baroque au XVIIe siècle, puis remaniée dans la seconde moitié du XVIIIe siècle. Son évolution architecturale témoigne de plusieurs siècles d’histoire religieuse et de peuplement dans l’est de Graz."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Sankt Peter e la vicina parte orientale di Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Studio regionale ORF della Stiria – la voce e l’immagine della Stiria",
+          "text": "In Marburger Straße 20 si trova lo studio regionale della radiotelevisione pubblica austriaca ORF per la Stiria. Produce notizie e programmi regionali per radio, televisione e internet destinati all’intero Land. Lo studio collega gli avvenimenti locali di Graz al pubblico di tutta la Stiria ed è uno dei principali centri regionali dei media in Austria."
+        },
+        {
+          "id": "fact_002",
+          "title": "Funkhausgalerie – uno spazio espositivo all’interno dello studio radiofonico",
+          "text": "Lo studio regionale ORF ospita anche la Funkhausgalerie, una galleria d’arte contemporanea situata nell’edificio di Marburger Straße 20. ORF vi presenta opere di artisti stiriani e di altri autori; le mostre sono generalmente aperte al pubblico gratuitamente nei giorni feriali. Questa insolita combinazione di redazione e spazio espositivo porta l’arte contemporanea nella vita quotidiana di un’istituzione pubblica regionale."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Lustbühel – residenza storica nella parte orientale di Graz",
+          "text": "Il castello di Lustbühel sorge su un’altura a est di Graz e la sua storia risale agli inizi del XVII secolo. I diversi proprietari ampliarono progressivamente il complesso, i cui edifici storici sono oggi tutelati come monumenti. I prati, i frutteti e i boschi circostanti formano un’area ricreativa comunale di circa 35 ettari, che conserva un paesaggio culturale storico all’interno della città in crescita."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lustbühel – una piccola riserva naturale nel paesaggio urbano",
+          "text": "Una parte dell’area di Lustbühel è stata dichiarata riserva naturale NSG c 62 l’8 marzo 1989. La zona protetta, di circa 2,75 ettari, comprende porzioni dei territori catastali di Waltendorf e Sankt Peter e tutela habitat di specie vegetali minacciate. Nei prati umidi crescono, tra le altre, la rara eritronio e una cotonaria protetta. Il vincolo limita gli interventi che potrebbero danneggiare questi prati delicati."
+        },
+        {
+          "id": "fact_005",
+          "title": "Grazer Urwald – un ex vivaio trasformato in foresta urbana",
+          "text": "Sul Messendorfberg è rimasto per molti decenni quasi incolto un terreno di circa tre ettari appartenuto a un antico vivaio imperiale e regio. Si è così sviluppata una combinazione insolita di alberi autoctoni ed esotici, tra cui grandi sequoie e altre specie rare. L’organizzazione giovanile stiriana per la tutela della natura cura l’area e dal 1993 vi propone educazione ambientale, visite guidate e attività pratiche."
+        },
+        {
+          "id": "fact_006",
+          "title": "Chiesa parrocchiale di San Pietro – origini medievali e ristrutturazione barocca",
+          "text": "La chiesa parrocchiale di San Pietro appartiene al nucleo storico dell’antico comune autonomo di St. Peter, oggi quartiere di Graz. Le sue origini risalgono all’inizio del XII secolo; nel XIV secolo alla navata romanica fu aggiunto un coro gotico. Nel XVII secolo la chiesa venne ampliata in stile barocco e subì ulteriori modifiche nella seconda metà del XVIII secolo. La sua architettura riflette diversi secoli di storia religiosa e insediativa nella parte orientale di Graz."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Sankt Peter en het aangrenzende oostelijke deel van Graz",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "ORF Landesstudio Steiermark – de stem en het beeld van Stiermarken",
+          "text": "Aan de Marburger Straße 20 bevindt zich de regionale studio van de Oostenrijkse publieke omroep ORF voor Stiermarken. De studio maakt regionale radio-, televisie- en onlineverslaggeving en programma’s voor de hele deelstaat. Zo verbindt hij het lokale nieuws uit Graz met het publiek in heel Stiermarken en vormt hij een belangrijk regionaal mediacentrum in Oostenrijk."
+        },
+        {
+          "id": "fact_002",
+          "title": "Funkhausgalerie – een tentoonstellingsruimte in een omroepstudio",
+          "text": "In de regionale ORF-studio bevindt zich ook de Funkhausgalerie, een galerie voor hedendaagse kunst in het gebouw aan de Marburger Straße 20. ORF toont er werk van kunstenaars uit Stiermarken en andere makers; tentoonstellingen zijn doorgaans op werkdagen gratis toegankelijk. Deze bijzondere combinatie van redactieruimte en expositieruimte brengt hedendaagse kunst in het dagelijks leven van een regionale publieke instelling."
+        },
+        {
+          "id": "fact_003",
+          "title": "Schloss Lustbühel – een historisch landgoed aan de oostkant van Graz",
+          "text": "Schloss Lustbühel staat op een heuvel aan de oostkant van Graz en heeft een geschiedenis die teruggaat tot het begin van de zeventiende eeuw. Opeenvolgende eigenaars breidden het complex uit; de historische gebouwen zijn tegenwoordig beschermd erfgoed. De omliggende weiden, boomgaarden en bossen vormen een stedelijk recreatiegebied van ongeveer 35 hectare en bewaren een historisch cultuurlandschap binnen de groeiende stad."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lustbühel – een klein natuurreservaat in de stad",
+          "text": "Een deel van het landgoed Lustbühel werd op 8 maart 1989 uitgeroepen tot natuurreservaat NSG c 62. Het beschermde gebied beslaat ongeveer 2,75 hectare in de kadastrale gebieden Waltendorf en Sankt Peter en beschermt leefgebieden van bedreigde plantensoorten. Op de vochtige graslanden groeien onder meer de zeldzame hondstand en beschermd wollegras. De beschermingsstatus beperkt ingrepen die deze kwetsbare graslanden kunnen aantasten."
+        },
+        {
+          "id": "fact_005",
+          "title": "Grazer Urwald – een voormalige boomkwekerij wordt stadswildernis",
+          "text": "Op de Messendorfberg bleef een terrein van ongeveer drie hectare van een voormalige keizerlijk-koninklijke boomkwekerij vele tientallen jaren grotendeels onbeheerd. Daardoor ontwikkelde zich een bijzondere mix van inheemse en uitheemse bomen, waaronder grote mammoetbomen en andere zeldzame soorten. De Stiermarkse natuurbeschermingsjeugd beheert het terrein en organiseert er sinds 1993 natuureducatie, rondleidingen en praktische activiteiten."
+        },
+        {
+          "id": "fact_006",
+          "title": "Parochiekerk St. Peter – middeleeuwse oorsprong en barokke verbouwing",
+          "text": "De parochiekerk van St. Peter maakt deel uit van de historische kern van de vroegere zelfstandige plaats St. Peter, tegenwoordig een stadsdistrict van Graz. De oorsprong van de kerk gaat terug tot het begin van de twaalfde eeuw; in de veertiende eeuw werd aan het romaanse eenbeukige gebouw een vroeggotisch koor toegevoegd. In de zeventiende eeuw werd de kerk in barokstijl uitgebreid en in de tweede helft van de achttiende eeuw verder aangepast. De bouwgeschiedenis weerspiegelt meerdere eeuwen religieuze en lokale geschiedenis in oostelijk Graz."
+        }
+      ]
+    }
+  },
+  "district_type": "municipal_district",
+  "status": "validated"
 }
