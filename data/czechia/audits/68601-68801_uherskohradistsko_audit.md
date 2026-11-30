@@ -166,3 +166,12 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Všechny čtyři opravené texty byly načteny zpět a ověřeny. Ostatní kontrolované překlady zachovávají význam a důležitou míru nejistoty; bez dalších nutných zásahů.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **986** (926 + 60). Průběžný součet cíleně opravených překladových textů v řádcích 68766, 68771, 68756, 68761 a 68762 činí **71**.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
+
+
+## Pokračování sémantické revize — 68767 (Březová a Lopeník)
+
+- **68767:** porovnáno všech 48 cizojazyčných položek (8 faktů × 6 jazyků) s českými master texty.
+- Zkontrolovány Janáčkovy zápisky z Březové a studie Březovská píseň, tradiční výroba čaganů a její technologie i obchodní dosah, stavební chronologie kostela sv. Cyrila a Metoděje, záchrana Domečku č. p. 115, osmnáctidenní boje a evakuace v dubnu 1945, přesný druh hlístníku Loeselova (Liparis loeselii), rozptýlená sídelní struktura Moravských Kopanic a parametry rozhledny na Velkém Lopeníku.
+- Všechny překlady zachovávají důležité letopočty, názvy, počty, druhové určení i historickou míru jistoty. U fact_005 je ve všech jazycích zachováno datum evakuace 16. dubna, osmnáctidenní trvání bojů a příjezd osvobozovacích jednotek 26. dubna. U fact_008 zůstává výška vrcholu 911 m odlišena od výšky rozhledny 21,9 m a zachováno je 101 schodů i válečná paměť vrcholu.
+- **Bez nutnosti opravy.** V tomto průchodu nebyla měněna data v Supabase.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **1 034** (986 + 48). Stav zůstává REVIEW REQUIRED; bez změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
