@@ -143,3 +143,16 @@ Dokončeno v tomto běhu: administrativní porovnání 45/45 záznamů; opraveny
 - Všech 24 opravených cizojazyčných textů (4 fakta × 6 jazyků) bylo načteno zpět; české master texty beze změny. Zbývajících 54 cizojazyčných položek v tomto řádku bylo zkontrolováno bez nutnosti další opravy.
 - Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **842** (764 + 78). Celkem je v průběžném soupisu 48 opravených překladových textů v dotčených řádcích 68766, 68771 a 68756; stav řádku 68774 bez oprav.
 - Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
+
+
+
+## Pokračování sémantické revize — 68761 (Vlčnov)
+
+- **68761:** porovnáno všech 84 cizojazyčných položek (14 faktů × 6 jazyků) s českými master texty.
+- U fact_001 doplněna v německém překladu chybějící závěrečná informace, že středověké dějiny Vlčnova dokládá konkrétní listina z poloviny 13. století.
+- U fact_007 byly v šesti jazycích zpřesněny půdorysné části Slovácké jizby č. p. 739: sýpka je umístěna v polopatře / na půlúrovni nad hlavními místnostmi, nikoli obecně v podkroví.
+- U fact_008 bylo v šesti jazycích doplněno, že druhová pestrost rezervace Kovářův žleb výrazně kontrastuje s okolní intenzivně obdělávanou zemědělskou krajinou.
+- U fact_011 bylo v šesti jazycích opraveno označení „búda“: jde o nadzemní vinařský lisovní a skladovací objekt v souboru Vlčnovských búd, nikoli o běžný vinný sklep či podzemní vinnou jeskyni. Zachován výbuch granátu, zničení objektu, poškození sousedních staveb a úmrtí Dmitrije Kuriněnka.
+- Všech 19 upravených cizojazyčných textů bylo po zápisu načteno zpět; české master texty beze změny. Ostatních 65 cizojazyčných položek v tomto řádku bylo zkontrolováno bez nutnosti další opravy.
+- Kumulativní počet ručně prověřených nebo nově přeložených cizojazyčných položek v bloku nyní činí **926** (842 + 84). Průběžný součet cíleně opravených překladových textů v řádcích 68766, 68771, 68756 a 68761 činí **67**.
+- Beze změny statusu, data_version, publikace, zálohy, read-only locku a Neon importu.
