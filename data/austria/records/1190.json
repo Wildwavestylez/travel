@@ -1,4 +1,446 @@
 {
   "postcode": "1190",
-  "status": "placeholder"
+  "city": "Wien",
+  "district": "Döbling",
+  "county": "Wien (Statutarstadt)",
+  "state": "Wien",
+  "representative_place": "Döbling – Kahlenberg und Leopoldsberg",
+  "representative_point": {
+    "lat": 48.2585,
+    "lon": 16.3545
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Leopoldsberg: hrad nad Dunajem",
+      "text": "Na vrcholu Leopoldsbergu stával středověký hrad. Jeho rané dějiny nejsou zcela objasněny; dochované stavební prvky jsou podle stylového rozboru datovány do druhé čtvrtiny 13. století. Hrad byl zničen během prvního osmanského obléhání Vídně. V roce 1679 položil císař Leopold I. základní kámen dnešního kostela a v roce 1683 získal vrch jméno Leopoldsberg.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Wien Geschichte Wiki: Burg Leopoldsberg"
+      ],
+      "map_category": "castle",
+      "location": {
+        "name": "Leopoldsberg – Burgstelle",
+        "address": null,
+        "lat": 48.279,
+        "lon": 16.351,
+        "type": "ruin",
+        "accuracy": "approximate",
+        "source": "Stadt Wien – Wien Geschichte Wiki: Burg Leopoldsberg; geografický bod vrcholu je orientační."
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Kahlenberg a panorama Vídně",
+      "text": "Kahlenberg dosahuje výšky 484 metrů a patří k nejznámějším vyhlídkovým místům na severním okraji Vídně. Městská turistická trasa Stadtwanderweg 1 vede přes vinice a lesní úseky k vrcholu a k vyhlídce Stephaniewarte.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Stadtwanderweg 1",
+        "Stadt Wien – Aussichtspunkte in Wien"
+      ],
+      "map_category": "viewpoint_landscape",
+      "location": {
+        "name": "Kahlenberg",
+        "address": null,
+        "lat": 48.276,
+        "lon": 16.333,
+        "type": "viewpoint",
+        "accuracy": "approximate",
+        "source": "Stadt Wien – Stadtwanderweg 1; souřadnice orientačního bodu vrcholu."
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Leopoldsberg a Vídeňská brána",
+      "text": "Leopoldsberg tvoří výraznou vyhlídkovou hranu nad Dunajem. Údolní průlom mezi Leopoldsbergem a Bisambergem je známý jako Vídeňská brána (Wiener Pforte); její podobu utvářela dlouhodobá erozní činnost Dunaje.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Stadtwanderweg 1a"
+      ],
+      "map_category": "viewpoint_landscape",
+      "location": {
+        "name": "Leopoldsberg – vyhlídková oblast",
+        "address": null,
+        "lat": 48.279,
+        "lon": 16.351,
+        "type": "viewpoint",
+        "accuracy": "area_representative",
+        "source": "Stadt Wien – Stadtwanderweg 1a; reprezentativní bod vyhlídkové oblasti."
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Karl-Marx-Hof: symbol obecního bydlení",
+      "text": "Karl-Marx-Hof v Döblingu patří k nejznámějším vídeňským obytným komplexům meziválečného období. Dokončen byl v roce 1930 a stal se výrazným příkladem rozsáhlé městské bytové výstavby takzvané Červené Vídně.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "Stadt Wien – Bezirksgeschichte Döbling"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Karl-Marx-Hof",
+        "address": "Heiligenstädter Straße 82, 1190 Wien",
+        "lat": 48.249,
+        "lon": 16.366,
+        "type": "residential_ensemble",
+        "accuracy": "approximate",
+        "source": "Stadt Wien – Bezirksgeschichte Döbling; poloha areálu orientační."
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Wertheimsteinpark a veřejný odkaz rodiny Wertheimsteinů",
+      "text": "Park vznikl roku 1835 jako soukromá zahrada průmyslníka Friedricha von Arthabera. Roku 1867 jej s vilou získal Leopold von Wertheimstein. Jeho dcera Franziska odkázala areál v roce 1908 městu Vídni s podmínkou, že park zůstane veřejnou zelenou plochou. Ve vile dnes sídlí Döblingské okresní muzeum a připojené Muzeum vína.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "Stadt Wien – Wertheimsteinpark"
+      ],
+      "map_category": "park_garden",
+      "location": {
+        "name": "Wertheimsteinpark",
+        "address": "Döblinger Hauptstraße 96, 1190 Wien",
+        "lat": 48.257,
+        "lon": 16.366,
+        "type": "park",
+        "accuracy": "approximate",
+        "source": "Stadt Wien – Wertheimsteinpark; orientační bod parku."
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "První rakouská zahrada pro nevidomé",
+      "text": "Dne 3. října 1959 vznikla v zahradě Wertheimsteinovy vily první rakouská zahrada určená nevidomým. Byla koncipována pro poznávání rostlin hmatem a doplněna prvky umožňujícími orientaci a čtení informací v Braillově písmu.",
+      "category": "local_story",
+      "priority": "B",
+      "sources": [
+        "Stadt Wien – Wiener Stadt- und Landesarchiv: první rakouská zahrada pro nevidomé ve Wertheimsteinově vile"
+      ],
+      "map_category": "park_garden",
+      "location": {
+        "name": "Wertheimsteinvilla – zahrada",
+        "address": "Döblinger Hauptstraße 96, 1190 Wien",
+        "lat": 48.257,
+        "lon": 16.366,
+        "type": "garden",
+        "accuracy": "approximate",
+        "source": "Stadt Wien – Wiener Stadt- und Landesarchiv; poloha v rámci zahrady orientační."
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post, PLZ-Verzeichnis/PLZ-Bestimmungsort (Postlexikon); Statistik Austria, Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Wien (Ausgabe 10.08.2026); BEV Adressregister.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; RTR als unabhängiges Kontrollinventar.",
+    "postcode_source_dataset": "Österreichische Post PLZ-Verzeichnis; Statistik Austria Wien PLZ-Verzeichnis 2026",
+    "postcode_source_release": "Statistik Austria, Wien, 10.08.2026",
+    "postcode_source_checked_at": "2026-11-30",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Würthgasse 7–9, 1190 Wien ist im offiziellen Österreichische-Post-Verzeichnis „Postfilialen mit Post-Webdruck“ (Stand 22.03.2022) als Standort mit PLZ 1190 geführt. Derzeitiger Filialstatus nicht separat bestätigt; die Gemeinde Wien ist durch die offizielle Standortadresse belegt.",
+    "postcode_override_reason": null,
+    "geographic_authority": "BEV Adressregister für Adress-/Gemeindezuordnung; Statistik Austria für Gemeinden, Bezirke und Bundesländer."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Postfilialen mit Post-Webdruck (Stand 22.03.2022)",
+      "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Wien (2026)",
+      "url": "https://www.statistik.at/",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Adressregister",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Burg Leopoldsberg (Wien Geschichte Wiki)",
+      "url": "https://www.geschichtewiki.wien.gv.at/Burg_Leopoldsberg",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Stadtwanderweg 1",
+      "url": "https://www.wien.gv.at/umwelt/wald/freizeit/wandern/wege/wanderweg1.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Stadtwanderweg 1a",
+      "url": "https://www.wien.gv.at/umwelt/wald/freizeit/wandern/wege/wanderweg1a.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Bezirksgeschichte Döbling",
+      "url": "https://www.wien.gv.at/bezirke/doebling/geschichte-kultur/bezirksgeschichte.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Wertheimsteinpark",
+      "url": "https://www.wien.gv.at/umwelt/parks/anlagen/wertheimstein.html",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Wien – Wiener Stadt- und Landesarchiv: erster österreichischer Blindengarten",
+      "url": "https://www.wien.gv.at/kultur/archiv/geschichte/chronik/blindengarten.html",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Döbling a severní vídeňské výšiny",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Leopoldsberg: hrad nad Dunajem",
+          "text": "Na vrcholu Leopoldsbergu stával středověký hrad. Jeho rané dějiny nejsou zcela objasněny; dochované stavební prvky jsou podle stylového rozboru datovány do druhé čtvrtiny 13. století. Hrad byl zničen během prvního osmanského obléhání Vídně. V roce 1679 položil císař Leopold I. základní kámen dnešního kostela a v roce 1683 získal vrch jméno Leopoldsberg."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kahlenberg a panorama Vídně",
+          "text": "Kahlenberg dosahuje výšky 484 metrů a patří k nejznámějším vyhlídkovým místům na severním okraji Vídně. Městská turistická trasa Stadtwanderweg 1 vede přes vinice a lesní úseky k vrcholu a k vyhlídce Stephaniewarte."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopoldsberg a Vídeňská brána",
+          "text": "Leopoldsberg tvoří výraznou vyhlídkovou hranu nad Dunajem. Údolní průlom mezi Leopoldsbergem a Bisambergem je známý jako Vídeňská brána (Wiener Pforte); její podobu utvářela dlouhodobá erozní činnost Dunaje."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karl-Marx-Hof: symbol obecního bydlení",
+          "text": "Karl-Marx-Hof v Döblingu patří k nejznámějším vídeňským obytným komplexům meziválečného období. Dokončen byl v roce 1930 a stal se výrazným příkladem rozsáhlé městské bytové výstavby takzvané Červené Vídně."
+        },
+        {
+          "id": "fact_005",
+          "title": "Wertheimsteinpark a veřejný odkaz rodiny Wertheimsteinů",
+          "text": "Park vznikl roku 1835 jako soukromá zahrada průmyslníka Friedricha von Arthabera. Roku 1867 jej s vilou získal Leopold von Wertheimstein. Jeho dcera Franziska odkázala areál v roce 1908 městu Vídni s podmínkou, že park zůstane veřejnou zelenou plochou. Ve vile dnes sídlí Döblingské okresní muzeum a připojené Muzeum vína."
+        },
+        {
+          "id": "fact_006",
+          "title": "První rakouská zahrada pro nevidomé",
+          "text": "Dne 3. října 1959 vznikla v zahradě Wertheimsteinovy vily první rakouská zahrada určená nevidomým. Byla koncipována pro poznávání rostlin hmatem a doplněna prvky umožňujícími orientaci a čtení informací v Braillově písmu."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Döbling und die nördlichen Wiener Höhen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Leopoldsberg: Burg über der Donau",
+          "text": "Auf dem Leopoldsberg stand eine mittelalterliche Burg. Ihre frühe Geschichte ist nicht vollständig geklärt; erhaltene Bauteile werden stilistisch in das zweite Viertel des 13. Jahrhunderts datiert. Die Burg wurde während der ersten osmanischen Belagerung Wiens zerstört. 1679 legte Kaiser Leopold I. den Grundstein der heutigen Kirche; 1683 erhielt der Berg den Namen Leopoldsberg."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kahlenberg und das Wiener Panorama",
+          "text": "Der Kahlenberg ist 484 Meter hoch und zählt zu den bekanntesten Aussichtspunkten am nördlichen Stadtrand Wiens. Der Stadtwanderweg 1 führt durch Weinberge und Waldabschnitte zum Gipfel und zur Stephaniewarte."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopoldsberg und Wiener Pforte",
+          "text": "Der Leopoldsberg bildet einen markanten Aussichtspunkt über der Donau. Der Durchbruch zwischen Leopoldsberg und Bisamberg ist als Wiener Pforte bekannt; die Donau hat seine Landschaft über lange Zeit durch Erosion geformt."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karl-Marx-Hof: Symbol des Gemeindebaus",
+          "text": "Der Karl-Marx-Hof in Döbling zählt zu den bekanntesten Wiener Wohnanlagen der Zwischenkriegszeit. Er wurde 1930 fertiggestellt und ist ein prägnantes Beispiel des groß angelegten kommunalen Wohnbaus des Roten Wien."
+        },
+        {
+          "id": "fact_005",
+          "title": "Wertheimsteinpark und das öffentliche Vermächtnis",
+          "text": "Der Park entstand 1835 als Privatgarten des Industriellen Friedrich von Arthaber. 1867 erwarb Leopold von Wertheimstein den Park samt Villa. Seine Tochter Franziska vermachte die Anlage 1908 der Stadt Wien unter der Bedingung, dass der Park öffentlich zugänglich bleibt. In der Villa befinden sich heute das Bezirksmuseum Döbling und das angeschlossene Weinbaumuseum."
+        },
+        {
+          "id": "fact_006",
+          "title": "Österreichs erster Blindengarten",
+          "text": "Am 3. Oktober 1959 wurde im Garten der Wertheimsteinvilla Österreichs erster Blindengarten eingerichtet. Er ermöglichte die taktile Erkundung von Pflanzen und verfügte über Orientierungselemente sowie Informationen in Brailleschrift."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Döbling and Vienna’s northern heights",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Leopoldsberg: a castle above the Danube",
+          "text": "A medieval castle once stood on Leopoldsberg. Its early history is not fully established; surviving architectural elements are stylistically dated to the second quarter of the 13th century. The castle was destroyed during the first Ottoman siege of Vienna. In 1679 Emperor Leopold I laid the foundation stone of the present church, and in 1683 the hill received the name Leopoldsberg."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kahlenberg and the Vienna panorama",
+          "text": "Kahlenberg rises to 484 metres and is one of the best-known viewpoints on Vienna’s northern edge. The city’s Stadtwanderweg 1 trail crosses vineyards and woodland on its way to the summit and the Stephaniewarte lookout."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopoldsberg and the Vienna Gate",
+          "text": "Leopoldsberg forms a prominent viewpoint above the Danube. The river passage between Leopoldsberg and Bisamberg is known as the Vienna Gate (Wiener Pforte); long-term erosion by the Danube shaped this landscape."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karl-Marx-Hof: an icon of municipal housing",
+          "text": "Karl-Marx-Hof in Döbling is one of Vienna’s best-known residential complexes from the interwar period. Completed in 1930, it became a landmark example of large-scale municipal housing built during Red Vienna."
+        },
+        {
+          "id": "fact_005",
+          "title": "Wertheimsteinpark and a public legacy",
+          "text": "The park began in 1835 as the private garden of industrialist Friedrich von Arthaber. Leopold von Wertheimstein acquired it with the villa in 1867. In 1908 his daughter Franziska bequeathed the estate to the City of Vienna on condition that the park remain open to the public. The villa now houses the Döbling District Museum and an adjoining Wine Museum."
+        },
+        {
+          "id": "fact_006",
+          "title": "Austria’s first garden for blind visitors",
+          "text": "On 3 October 1959, Austria’s first garden designed for blind visitors was established in the garden of Wertheimstein Villa. It offered tactile plant beds and orientation features, with information provided in Braille."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Döbling y las colinas del norte de Viena",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Leopoldsberg: un castillo sobre el Danubio",
+          "text": "En la cima de Leopoldsberg hubo un castillo medieval. Sus primeros siglos no están documentados por completo; los elementos arquitectónicos conservados se datan estilísticamente en el segundo cuarto del siglo XIII. El castillo fue destruido durante el primer asedio otomano de Viena. En 1679 el emperador Leopoldo I colocó la primera piedra de la iglesia actual y en 1683 la colina recibió el nombre de Leopoldsberg."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kahlenberg y la panorámica de Viena",
+          "text": "Kahlenberg alcanza los 484 metros y es uno de los miradores más conocidos del norte de Viena. La ruta urbana Stadtwanderweg 1 atraviesa viñedos y zonas boscosas hasta la cima y la torre panorámica Stephaniewarte."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopoldsberg y la Puerta de Viena",
+          "text": "Leopoldsberg ofrece un destacado mirador sobre el Danubio. El paso fluvial entre Leopoldsberg y Bisamberg se conoce como Wiener Pforte o Puerta de Viena; la erosión del Danubio modeló este paisaje durante largos periodos."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karl-Marx-Hof: símbolo de la vivienda municipal",
+          "text": "Karl-Marx-Hof, en Döbling, es uno de los complejos residenciales más conocidos de Viena del periodo de entreguerras. Se terminó en 1930 y constituye un ejemplo destacado de la construcción municipal de viviendas de la Viena Roja."
+        },
+        {
+          "id": "fact_005",
+          "title": "Wertheimsteinpark y su legado público",
+          "text": "El parque nació en 1835 como jardín privado del industrial Friedrich von Arthaber. Leopold von Wertheimstein lo adquirió junto con la villa en 1867. En 1908 su hija Franziska legó el conjunto a la ciudad de Viena con la condición de que el parque siguiera siendo público. La villa alberga hoy el Museo del Distrito de Döbling y un Museo del Vino anexo."
+        },
+        {
+          "id": "fact_006",
+          "title": "El primer jardín para personas ciegas de Austria",
+          "text": "El 3 de octubre de 1959 se creó en el jardín de la villa Wertheimstein el primer jardín de Austria concebido para personas ciegas. Permitía explorar plantas mediante el tacto e incluía elementos de orientación e información en braille."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Döbling et les hauteurs du nord de Vienne",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Leopoldsberg : un château au-dessus du Danube",
+          "text": "Un château médiéval se dressait autrefois au sommet du Leopoldsberg. Ses débuts restent en partie incertains ; les éléments architecturaux conservés sont datés stylistiquement du deuxième quart du XIIIe siècle. Le château fut détruit lors du premier siège ottoman de Vienne. En 1679, l’empereur Léopold Ier posa la première pierre de l’église actuelle et, en 1683, la colline prit le nom de Leopoldsberg."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kahlenberg et le panorama de Vienne",
+          "text": "Le Kahlenberg culmine à 484 mètres et compte parmi les belvédères les plus connus du nord de Vienne. Le sentier urbain Stadtwanderweg 1 traverse vignobles et bois avant d’atteindre le sommet et la tour panoramique Stephaniewarte."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopoldsberg et la porte de Vienne",
+          "text": "Le Leopoldsberg forme un belvédère remarquable au-dessus du Danube. Le passage entre le Leopoldsberg et le Bisamberg est appelé Wiener Pforte, ou porte de Vienne ; l’érosion du Danube a façonné ce paysage au fil du temps."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karl-Marx-Hof : symbole du logement municipal",
+          "text": "Le Karl-Marx-Hof, à Döbling, est l’un des ensembles résidentiels les plus connus de Vienne datant de l’entre-deux-guerres. Achevé en 1930, il illustre l’ambitieux programme de logements municipaux de la Vienne rouge."
+        },
+        {
+          "id": "fact_005",
+          "title": "Wertheimsteinpark et son legs public",
+          "text": "Le parc fut créé en 1835 comme jardin privé de l’industriel Friedrich von Arthaber. Leopold von Wertheimstein l’acquit avec la villa en 1867. En 1908, sa fille Franziska légua l’ensemble à la ville de Vienne à condition que le parc reste ouvert au public. La villa abrite aujourd’hui le musée du district de Döbling et un musée du vin."
+        },
+        {
+          "id": "fact_006",
+          "title": "Le premier jardin autrichien destiné aux personnes aveugles",
+          "text": "Le 3 octobre 1959, le premier jardin autrichien conçu pour les personnes aveugles fut aménagé dans le jardin de la villa Wertheimstein. Il permettait de découvrir les plantes par le toucher et comportait des dispositifs d’orientation ainsi que des informations en braille."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Döbling e le alture settentrionali di Vienna",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Leopoldsberg: un castello sopra il Danubio",
+          "text": "Sulla cima del Leopoldsberg sorgeva un castello medievale. Le sue origini non sono del tutto chiarite; gli elementi architettonici conservati sono datati stilisticamente al secondo quarto del XIII secolo. Il castello fu distrutto durante il primo assedio ottomano di Vienna. Nel 1679 l’imperatore Leopoldo I pose la prima pietra della chiesa attuale e nel 1683 la collina prese il nome di Leopoldsberg."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kahlenberg e il panorama di Vienna",
+          "text": "Il Kahlenberg raggiunge i 484 metri ed è uno dei punti panoramici più noti a nord di Vienna. Il percorso urbano Stadtwanderweg 1 attraversa vigneti e boschi fino alla cima e alla torre panoramica Stephaniewarte."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopoldsberg e la Porta di Vienna",
+          "text": "Il Leopoldsberg offre un notevole punto panoramico sul Danubio. Il passaggio fluviale tra Leopoldsberg e Bisamberg è noto come Wiener Pforte, la Porta di Vienna; l’erosione del Danubio ha modellato questo paesaggio nel corso del tempo."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karl-Marx-Hof: simbolo dell’edilizia comunale",
+          "text": "Il Karl-Marx-Hof a Döbling è uno dei complessi residenziali viennesi più noti del periodo tra le due guerre. Completato nel 1930, è un esempio emblematico dell’edilizia abitativa comunale della Vienna Rossa."
+        },
+        {
+          "id": "fact_005",
+          "title": "Wertheimsteinpark e il lascito pubblico",
+          "text": "Il parco nacque nel 1835 come giardino privato dell’industriale Friedrich von Arthaber. Leopold von Wertheimstein lo acquistò insieme alla villa nel 1867. Nel 1908 sua figlia Franziska lasciò il complesso alla città di Vienna a condizione che il parco restasse aperto al pubblico. La villa ospita oggi il Museo distrettuale di Döbling e un Museo del vino."
+        },
+        {
+          "id": "fact_006",
+          "title": "Il primo giardino austriaco per persone non vedenti",
+          "text": "Il 3 ottobre 1959 fu creato nel giardino della villa Wertheimstein il primo giardino austriaco progettato per persone non vedenti. Consentiva di esplorare le piante attraverso il tatto e offriva strumenti di orientamento e informazioni in braille."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Döbling en de noordelijke heuvels van Wenen",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Leopoldsberg: een kasteel boven de Donau",
+          "text": "Op de top van de Leopoldsberg stond ooit een middeleeuws kasteel. De vroege geschiedenis is niet volledig opgehelderd; bewaarde bouwdelen worden stilistisch in het tweede kwart van de 13e eeuw gedateerd. Het kasteel werd verwoest tijdens het eerste Ottomaanse beleg van Wenen. In 1679 legde keizer Leopold I de eerste steen van de huidige kerk en in 1683 kreeg de heuvel de naam Leopoldsberg."
+        },
+        {
+          "id": "fact_002",
+          "title": "Kahlenberg en het panorama van Wenen",
+          "text": "De Kahlenberg is 484 meter hoog en behoort tot de bekendste uitzichtpunten aan de noordrand van Wenen. De stadswandelroute Stadtwanderweg 1 loopt door wijngaarden en bosgebieden naar de top en de uitkijktoren Stephaniewarte."
+        },
+        {
+          "id": "fact_003",
+          "title": "Leopoldsberg en de Weense Poort",
+          "text": "De Leopoldsberg vormt een markant uitzichtpunt boven de Donau. De rivierdoorgang tussen Leopoldsberg en Bisamberg staat bekend als de Wiener Pforte, de Weense Poort; langdurige erosie door de Donau heeft dit landschap gevormd."
+        },
+        {
+          "id": "fact_004",
+          "title": "Karl-Marx-Hof: symbool van gemeentelijke woningbouw",
+          "text": "De Karl-Marx-Hof in Döbling is een van de bekendste Weense wooncomplexen uit het interbellum. Het complex werd in 1930 voltooid en geldt als een opvallend voorbeeld van grootschalige gemeentelijke woningbouw in het Rode Wenen."
+        },
+        {
+          "id": "fact_005",
+          "title": "Wertheimsteinpark en een openbaar legaat",
+          "text": "Het park werd in 1835 aangelegd als privétuin van industrieel Friedrich von Arthaber. Leopold von Wertheimstein kocht het park met de villa in 1867. Zijn dochter Franziska schonk het geheel in 1908 aan de stad Wenen op voorwaarde dat het park openbaar toegankelijk bleef. In de villa zijn nu het Bezirksmuseum Döbling en een aangrenzend Wijnmuseum gevestigd."
+        },
+        {
+          "id": "fact_006",
+          "title": "Oostenrijks eerste tuin voor blinde bezoekers",
+          "text": "Op 3 oktober 1959 werd in de tuin van de Wertheimsteinvilla de eerste Oostenrijkse tuin voor blinde bezoekers aangelegd. Bezoekers konden planten op de tast ontdekken; er waren ook oriëntatievoorzieningen en informatie in braille."
+        }
+      ]
+    }
+  },
+  "status": "validated"
 }
