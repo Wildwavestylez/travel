@@ -55,3 +55,51 @@ Další prověřované významné příběhy již nalezené v 40502: Edmundova s
 ## 5. Další krok
 
 Pokračovat přesným jednorázovým načtením 40502 dle `QUERY_LIMITS.md`, dokončit jeho audit včetně sedmi jazyků a teprve poté přejít na 40505 a další PSČ v pořadí.
+
+## 6. Aktualizace po prvním porovnání kandidátů a databáze
+
+### Kandidáti již pokrytí v existujících záznamech
+
+- **40801:** existují samostatné fakty pro Loretu Rumburk (fact_001), Rumburskou vzpouru 1918 (fact_003), Křížovou horu (fact_004) a Tolštejn (fact_006). Tyto kandidáty tedy nepřidávat znovu.
+- **40747:** existují Varnsdorf: textilní centrum (fact_001) a kostel sv. Petra a Pavla s Beethovenovou Missa solemnis (fact_002). Varnsdorfské téma proto není obsahovou mezerou.
+- **40752:** pokrývá Studánku a Světliny 1. díl, nikoli vlastní městské jádro Varnsdorfu; jeho čtyři fakty jsou zaměřeny na Studánku/Světliny.
+- **40760:** existuje Křížová cesta na Křížovém vrchu (fact_002), ale nejde o náhradu za Křížovou horu v 40801.
+
+### Potvrzená tematická mezera k dalšímu posouzení
+
+- **Miroslav Tyrš:** oficiální stránka děčínského zámku potvrzuje narození 17. 9. 1832 přímo na děčínském zámku a jeho vazbu na Sokol. V osmi faktech záznamu 40502 tato osobnost není. Je to silný kandidát na doplnění do 40502; před zápisem ještě dokončit kontrolu, zda není zpracován v jiném záznamu rozsahu, a připravit sedm jazyků i zdroje. Zdroj: https://www.zamekdecin.cz/info/o-zamku/tyrsuv-dum
+
+### Oprava skutečné správní chyby — 40747
+
+- Před opravou: Supabase top-level `city='Dolní Poustevna'`, `district='Dlouhý Důl'`; vnitřní JSON však správně uváděl `city='Varnsdorf'`, `district=null`.
+- Oficiální Česká pošta potvrzuje pobočku PSČ 40747 jako Varnsdorf, T. G. Masaryka 1587. Zdroj: https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/40747
+- Bezpečná oprava v Supabase, přesně `country_code='CZ'`, `postal_code='40747'`, `id=9507`: top-level `city='Varnsdorf'`, `district=null`. Ostatní pole, JSON obsah, ID, status a verze zachovány.
+- Cílený read-back potvrdil: `city='Varnsdorf'`, `district=null`, `content.city='Varnsdorf'`, `content.district=null`, `status='validated'`, `data_version=1`. **Oprava PASS.**
+
+## 7. Databázový strukturální baseline — 39/39
+
+Jeden přesně filtrovaný souhrnný dotaz na jedno PSČ; žádná celotabulková inventura.
+
+- 39/39 očekávaných PSČ má odpovídající český řádek v Supabase.
+- Všechny řádky jsou `status='validated'`, `data_version=1`.
+- Všech 39 řádků má jazykové klíče cs/de/en/es/fr/it/nl a shodný počet faktů ve všech sedmi jazykových řadách.
+- Celkem **241 faktů**.
+- 0 prázdných českých master title/text položek v souhrnném screeningu.
+- **3 české master texty kratší než 350 znaků:** 40747 (1), 40760 (2). Nutno otevřít konkrétní fakta a rozhodnout podle pravidla E2.
+- **42 faktů s location=null** v baseline; jde o otevřený geografický úkol podle pravidla G, nikoli automaticky o 42 chyb. Je třeba individuálně posoudit, zda lze doložit polohu.
+- 40502: 8 faktů, 0 krátkých master textů, 3 null polohy.
+- 40747: 11 faktů, 1 krátký master text, 1 null poloha; top-level správní chyba opravena a ověřena.
+- 40760: 7 faktů, 2 krátké master texty, 2 null polohy.
+- 40801: 9 faktů, 0 krátkých master textů, 0 null poloh.
+
+## 8. Sekvence a groups
+
+- `sequence.json`: 39 kódů v rozsahu.
+- `groups[].postcodes[]`: 39 kódů.
+- Rozdíly: 0 chybějících, 0 nadbytečných.
+- Duplicity: 0 v sequence, 0 v groups.
+- `sequence.json` nebyl změněn.
+
+## 9. Další krok
+
+Pokračovat úplnou kontrolou jednotlivých záznamů a jejich obsahu podle pořadí sequence. Přednostně prověřit tři krátké české master texty (40747 a 40760), null polohy podle pravidla G, správní údaje pošt a případné doplnění Miroslava Tyrše do 40502. Poté dokončit věcnou a překladovou kontrolu všech 39 záznamů. Žádná publikace, záloha, read-only lock ani Neon import.
