@@ -412,6 +412,34 @@
         }
       ],
       "note": "No new authoritative point evidence was found. No coordinates were guessed and no record JSON was changed."
+    },
+    "rageo_authority_review": {
+      "result": "SOURCE_PATH_CONFIRMED_DATA_EXTRACTION_PENDING",
+      "checked_at": "2026-12-01",
+      "sources": [
+        {
+          "title": "Register adries SR — official Ministry of Interior service",
+          "url": "https://rageo.minv.sk/",
+          "finding": "The service provides address-point visualisation, WMS/WFS map services, an OpenAPI interface, geocoding and an initial-data download service."
+        },
+        {
+          "title": "Register adries SR — application help",
+          "url": "https://rageo.minv.sk/ra/assets/help",
+          "finding": "The official client supports address searches, coordinate-radius searches and batch file searches using TXT/CSV input, with export of matched address identifiers and addresses."
+        },
+        {
+          "title": "Register adries — Ministry of Interior information page",
+          "url": "https://pes.minv.sk/wps/wcm/connect/sk/site/top/uvod/06-register-adries",
+          "finding": "The register contains addresses and address points across Slovakia; municipality/part datasets can be requested as structured XML through the eID-enabled electronic service."
+        },
+        {
+          "title": "OpenData Register adries API documentation",
+          "url": "https://rageo.minv.sk/openapi/docs/",
+          "finding": "The published OpenAPI catalogue exposes address, street, building and administrative-unit endpoints."
+        }
+      ],
+      "limitation": "The browser-accessible documentation confirms the service and its capabilities but does not expose a static postal-code dataset or the full query parameter schema in readable page text. No API extraction or bulk address dataset was obtained in this audit step.",
+      "next_action": "Use the official RAGEO client/API or an authorized municipal address-point dataset to test actual addresses carrying the audited PSČ. Do not mark geographic_test_data true from the existence of a post office or a single municipal contact address."
     }
   },
   "corrections": {
