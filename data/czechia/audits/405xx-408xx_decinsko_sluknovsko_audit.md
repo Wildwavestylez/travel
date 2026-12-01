@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755, 40756 a 40757 obsahově a správně uzavřeny PASS; 40760, 40761, 40777 a 40778 byly dokončeny PASS dne 2026-12-01; pokračovat od 40779. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755, 40756 a 40757 obsahově a správně uzavřeny PASS; 40760, 40761, 40777, 40778 a 40779 byly dokončeny PASS dne 2026-12-01; pokračovat od 40780. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -1105,3 +1105,18 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Žádné zápisy do záznamu nebyly potřeba.
 
 **40778 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40779**.
+
+
+## 48. Obsahový a sémantický audit PSČ 40779 — 2026-12-01
+
+**40779 / Supabase ID 9518 — PASS.** Zkontrolováno všech 8 faktů a všech sedm jazykových verzí. Překlady významově odpovídají českým master textům; nebyla zjištěna nutnost obsahových oprav.
+
+### Závěrečný read-back 40779
+- 8 faktů; všech 7 jazyků má 8/8 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje: Mikulášovice, district Mikulášovice, Ústecký kraj; status validated, data_version 1, ID 9518 zachováno.
+- Žádné zápisy do záznamu nebyly potřeba.
+
+**40779 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40780**.
