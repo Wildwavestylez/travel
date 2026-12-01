@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714 a 40715 obsahově a správně uzavřeny PASS; pokračovat od 40716. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715 a 40716 obsahově a správně uzavřeny PASS; pokračovat od 40717. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -472,5 +472,34 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 zmínek o požáru v názvech a textech faktů; 0 výskytů sporného „pádu z deseti kilometrů“ v titulcích.
 - status='validated', data_version=1, ID 9493 zachováno.
 - **40715 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40716**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 22. Obsahový a správní audit PSČ 40716 — 2026-12-01
+
+**40716 / Supabase ID 9494 je uzavřeno jako PASS.** Záznam obsahuje 7 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Pošta Partner Jetřichovice sídlí na adrese č.p. 24.
+- RÚIAN vymezuje obec Jetřichovice se čtyřmi místními částmi: Jetřichovice, Rynartice, Všemily a Vysoká Lípa.
+- Protože pošta fyzicky sídlí v místní části Jetřichovice, byl content.district sjednocen s top-level district na Jetřichovice a district_type nastaven na municipal_part.
+- Reprezentativní bod zůstává centrem obce; přesná poloha vstupních dveří pošty nebyla nezávisle ověřena, access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_004 — historie Jetřichovic:** map_category změněna z historic_city na local_culture, protože jde o historii obce a její místní identity, nikoli o souvislé historické městské centrum. Doplněny regionální zdroje k obchodní cestě, lázním a událostem roku 1778.
+- **fact_006 — dětská ozdravovna:** zpřesněno, že podnět vzešel od místních německých sociálních demokratů, ale stavbu v letech 1926–1927 zajistilo děčínské okresní zastupitelstvo. Masaryk se zúčastnil otevření, nebyl však zakladatelem ani přímým investorem. Doplněno současné využití areálu pro kempování a ubytování podle aktuálního webu provozovatele.
+- **fact_007 — kříž Johanky Michelové:** titulek zjemněn na památku rodinné tragédie z roku 1819; priorita snížena z B na D jako drobná lokální památka s historickým příběhem. Doplněn oficiální zdroj města Děčín.
+- Zdroje fact_004, fact_006 a fact_007 byly rozšířeny; zachovány dřívější relevantní zdroje. Root source URL deduplikovány.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40716
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9494 zachováno.
+- **40716 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40717**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
