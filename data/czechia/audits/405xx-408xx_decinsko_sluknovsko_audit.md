@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747 a 40751 obsahově a správně uzavřeny PASS; pokračovat od 40752. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751 a 40752 obsahově a správně uzavřeny PASS; pokračovat od 40753. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -890,5 +890,31 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9508 zachováno.
 - **40751 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40752**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 37. Obsahový a poštovní audit PSČ 40752 — 2026-12-01
+
+**40752 / Supabase ID 9509 je uzavřeno jako PASS.** Záznam obsahuje 4 fakta a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- PSČ pokrývá dvě části Varnsdorfu: Studánku a Světliny 1.díl. Proto district i content.district zůstávají null a district_type null.
+- Původní pobočka Varnsdorf 3 na adrese Studánka 347 byla trvale zrušena 1. 7. 2023. Aktuální poštovní obsluhu zajišťuje Varnsdorf 1 na adrese T. G. Masaryka 1587.
+- **Opraven access_point:** souřadnice byly přesunuty z bývalé pobočky ve Studánce na ověřený adresní bod současné pobočky Varnsdorf 1. representative_point zůstává u kostela sv. Františka ve Studánce jako geografický reprezentant poštovního území.
+
+### Obsahová revize
+- Věcný obsah všech čtyř faktů a jejich sedmi jazykových verzí byl zkontrolován; fakta zůstala beze změny.
+- Location.source všech čtyř faktů je propojeno v příslušném fact.sources i root content.sources.
+- Žádné souřadnice faktů nebyly měněny.
+
+### Závěrečný read-back 40752
+- 4 fakta; všech 7 jazyků má 4/4 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- access_point_verified=true; status='validated', data_version=1, ID 9509 zachováno.
+- **40752 PASS — obsah, překlady, správní údaje i aktuální poštovní přístupový bod uzavřeny.** Další PSČ dle sequence: **40753**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
