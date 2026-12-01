@@ -197,3 +197,19 @@
 - Kanonické poštovní údaje: Klapý, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9533 zachováno.
 
 **41116 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41117**.
+
+
+### 41117 — Libochovice — PASS
+
+**Supabase ID 9534.** Zkontrolováno všech 9 faktů a všech sedm jazykových verzí: raně barokní zámek, Jan Evangelista Purkyně, zámecká zahrada, historie města a udělení městských práv, kostel Všech svatých, židovský hřbitov a zaniklá synagoga, barokní sochařská galerie pod zámkem, sklárna a archeologická lokalita Myslivna v katastru Poplze. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Oprava správních údajů:** top-level `district` opakovalo název celé obce Libochovice, zatímco kanonický JSON správně uvádí `district=null`. Top-level district opraveno na null; souřadnice již odpovídaly `content.representative_point` (50.40635, 14.04246), ponechány beze změny.
+
+**Závěrečný read-back:**
+- 9 faktů; všech 7 jazyků má 9/9 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Libochovice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9534 zachováno.
+
+**41117 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41118**.
