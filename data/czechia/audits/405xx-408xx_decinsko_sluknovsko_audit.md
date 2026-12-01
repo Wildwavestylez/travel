@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702 a 40703 obsahově a správně uzavřeny PASS; pokračovat od 40711. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703 a 40711 obsahově a správně uzavřeny PASS; pokračovat od 40713. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -359,5 +359,33 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9489 zachováno.
 - **40703 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40711**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 18. Obsahový a správní audit PSČ 40711 — 2026-12-01
+
+**40711 / Supabase ID 9490 je uzavřeno jako PASS.** Záznam obsahuje 3 fakta a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Oficiální detail České pošty potvrzuje aktivní poštu Děčín 9 na adrese Studniční 414, Děčín XXXII-Boletice nad Labem.
+- Top-level district byl již Děčín XXXII-Boletice nad Labem; content.district byl synchronizován na stejnou místní část a district_type nastaven na municipal_part.
+- Reprezentativní bod odpovídá adrese pobočky; přesné souřadnice vstupního bodu nebyly nezávisle ověřeny, access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_001 — historie Boletic:** priorita snížena z A na B jako významný lokální příběh průmyslového rozvoje.
+- **fact_002 — Haardtova vila:** upřesněno, že od října 1947 zde nejprve sídlil Domov mladých pro učně z nebočadské přádelny vlny; teprve později se objekt stal součástí školského a výchovného zařízení. Všech 7 jazyků aktualizováno podle oficiální historie Výchovného ústavu Boletice.
+- **fact_003 — boletické komíny:** odstraněn nedokončený název „Hermann Eh…“; druhý komín je popsán jako bývalý komín chemické továrny, zkrácený na 26 metrů a přestavěný na funkční vodojem. Doplněny přesné zdroje KODA a aktuálního sortimentu Chemotexu. Všech 7 jazyků aktualizováno.
+- Priority všech tří faktů sníženy z A na B. Souřadnice a ID faktů zůstaly beze změny.
+
+### Závěrečný read-back 40711
+- 3 fakta; všech 7 jazyků má 3/3 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- 0 výskytů nedokončeného názvu „Hermann Eh…“ v překladech; všech 7 překladů fact_002 zachovává rok 1947 a všech 7 překladů fact_003 údaj o 26m vodojemu.
+- status='validated', data_version=1, ID 9490 zachováno.
+- **40711 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40713**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
