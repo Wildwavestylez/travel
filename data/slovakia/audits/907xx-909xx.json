@@ -78,7 +78,7 @@
       "postcode": "90843",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
@@ -162,7 +162,7 @@
       "postcode": "90865",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 2,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
@@ -190,7 +190,7 @@
       "postcode": "90874",
       "status": "validated",
       "facts": 7,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": true
     },
     {
@@ -232,14 +232,14 @@
       "postcode": "90880",
       "status": "validated",
       "facts": 8,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": true
     },
     {
       "postcode": "90885",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": true
     },
     {
@@ -261,7 +261,10 @@
       "notes": [
         "Area-wide major-topic review completed.",
         "Added five nationally significant Skalica facts in 90901: provisional Slovak government in 1918, František Víťazoslav Sasinek, Pavel Blaho, Daniel Gabriel Lichard and the first Slovak Sokol unit.",
-        "Juraj Paulín Bajan was already represented in 90849 and was not duplicated."
+        "Juraj Paulín Bajan was already represented in 90849 and was not duplicated.",
+        "Independent area-wide research reconfirmed the principal subjects already represented: Myjava/first Slovak National Council (1848), Skalica and the 1918 provisional Slovak government, Kopčany/Great Moravian heritage, Holíč's Habsburg complex, and Šaštín's national pilgrimage site.",
+        "Dušan Samuel Jurkovič is represented in 90703 fact_005; corrected his birth date from 11 August to 23 August 1868 in the Czech master and all six translations, and added the Register of Modern Architecture and Záhorské Museum as direct supporting sources. No duplicate fact was created.",
+        "No additional nationally or internationally significant missing landmark, event or personality was identified in the requested 30-record block."
       ]
     },
     "geographic_postcode_and_administration": {
@@ -320,7 +323,8 @@
       "result": "REVIEW REQUIRED",
       "notes": [
         "This was a focused audit, not a second full rework or exhaustive re-verification of every historical claim.",
-        "No confirmed commercial/promotional content defect was identified in the checked material."
+        "No confirmed commercial/promotional content defect was identified in the checked material.",
+        "During the final area-wide review, a material birth-date error was confirmed in 90703 fact_005 (Dušan Jurkovič: 11 August 1868); corrected to 23 August 1868 and strengthened with two institutional/specialist sources. GitHub read-back verified the Czech master and all six non-Czech translations."
       ]
     },
     "postal_authority_followup": {
@@ -661,5 +665,19 @@
       "90880 fact_003: principal Germanic cemetery mapped at the named Za humnami locality; the separate Borová early-Slavic burial site remains described as a distinct site in the text.",
       "90885 fact_003: historic ford's exact location unresolved; resolved with named public orientation point at Námestie SNP in Brodské, historical_approximate."
     ]
-  }
+  },
+  "last_updated": "2026-12-01",
+  "latest_corrections": [
+    {
+      "postcode": "90703",
+      "fact_id": "fact_005",
+      "severity": "MEDIUM",
+      "finding": "Incorrect birth date for architect Dušan Samuel Jurkovič in Czech master and all six translations.",
+      "correction": "Changed 11 August 1868 to 23 August 1868; added Register modernej architektúry and Záhorské múzeum sources.",
+      "github_commit": "f2d3dc83e6605f74ac128785ee3271ddc12f5fd9",
+      "readback_blob_sha": "d29b4d2e7057726ba384767207a8f96c4cafd88c",
+      "final_status": "validated",
+      "data_version_unchanged": true
+    }
+  ]
 }
