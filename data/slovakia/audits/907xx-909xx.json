@@ -538,14 +538,14 @@
   "publication": {
     "authorized": true,
     "github_status_unchanged": false,
-    "data_version_changed": false,
-    "neon_written": false,
+    "data_version_changed": true,
+    "neon_written": true,
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "GitHub publication completed for all 30 audited records: status=published. The GitHub JSON schema has no data_version field; data_version=5 is a Neon database metadata step and remains pending.",
-    "Await/perform the separate Neon synchronization to set data_version=5 and verify production read-back.",
-    "Dropbox backup remains a separate final step and has not been performed."
+    "GitHub publication completed and read back for all 30 records: status=published.",
+    "Neon production synchronization completed: all 30 rows in public.slovakia_cap_records have workflow_status=published, record.status=published and record.data_version=5. Read-back confirmed postcode consistency and no missing records.",
+    "Dropbox backup remains the final separate step and has not been performed."
   ],
   "null_location_resolution": {
     "resolved_total": 91,
