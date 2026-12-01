@@ -160,3 +160,45 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - V Supabase byl u **40717 / ID 9495 / fact_008** opraven český master text a šest překladů (de, en, es, fr, it, nl) z roku 1939 na 1938. Česká překladová verze již uváděla 1938 a zůstala beze změny. Read-back potvrdil shodu roku **1938 ve všech 7 jazycích i v českém masteru**.
 - Status validated a data_version 1, ID faktu, pořadí faktů a ostatní obsah zůstaly zachovány. Žádná publikace, změna verze, záloha, read-only lock ani Neon import nebyly provedeny.
 - Původní poznámka v oddílu 10 o otevřeném mismatch je historický stav před opravou; aktuální stav je **0 CS/master mismatch** pro tento případ. Tento historický rozpor již není důvodem pro REVIEW REQUIRED.
+
+
+## 12. Geografické doplnění původních 42 null poloh — 2026-12-01
+
+### Výsledek
+
+- Z původních **42 faktů s `location=null`** bylo doplněno **41 poloh** v 18 záznamech. Aktuálně zůstává **1 null poloha**: `40713 / fact_004` — Sluneční brána.
+- Všech 41 nově doplněných poloh má vyplněné `name`, souřadnice, povolený `location.type`, povolené `accuracy` a `location.source`; zdrojové URL byly zapsány také do root `content.sources`.
+- Přesnost je rozlišena podle povahy bodu: `exact` pro konkrétní objekt/adresní bod, `area_representative` pro veřejný orientační bod obce či rozlehlé lokality, `approximate` pro blízký doložený orientační bod a `historical_approximate` pro místo zaniklého objektu.
+- Nejsou používány souřadnice odhadnuté pouze podle názvu PSČ. U historických a plošných témat byly vybrány dohledatelné veřejné orientační body; u zaniklého kostela sv. Martina v Brtníkách je doloženo skutečné historické místo.
+
+### Doplněné polohy podle PSČ a faktu
+
+- **40502:** fact_006 Mariina vyhlídka jako reprezentativní bod Jetřichovických vyhlídek; fact_007 Dolský mlýn; fact_008 rozhledna Děčínský Sněžník.
+- **40505:** fact_002 zámek Bynov jako historické jádro Bynova a orientační bod příběhu Bynova/Nové Vsi.
+- **40701:** fact_003 železniční stanice Jílové u Děčína; fact_004 pamětní kámen Josefa Prokopa jako přibližný bod dvojice místních památníků.
+- **40702:** fact_001 železniční zastávka Modrá u Děčína jako reprezentativní bod místní části Modrá.
+- **40703:** fact_001 veřejný bod Dobkovic u obecního úřadu; fact_002 kostel sv. Prokopa v Javorech; fact_003 reprezentativní bod Choratic.
+- **40711:** fact_001 reprezentativní bod Boletic nad Labem; fact_002 Haardtova vila ve Vítězství 70.
+- **40713:** fact_001 historické jádro Ludvíkovic / orientační bod tvrziště; fact_003 reprezentativní bod osady Kámen. Fact_004 zůstává otevřený.
+- **40714:** fact_001 kostel Nanebevzetí Panny Marie; fact_004 přibližná poloha sochy Panny Marie Assumpty na návsi; fact_005 podstávkový dům čp. 31.
+- **40715:** fact_002 kostel sv. Václava v Srbské Kamenici; fact_003 skalní reliéf Korunování Panny Marie; fact_005 výchozí bod naučné stezky opevněním u zastávky Ferdinandova soutěska.
+- **40742:** fact_005 kamenný most přes Bystrou u Červeného dvora v Markvarticích — označeno jako přibližná poloha.
+- **40746:** fact_001 Křinické náměstí jako reprezentativní bod historického centra Krásné Lípy.
+- **40747:** fact_001 veřejný orientační bod u náměstí E. Beneše ve Varnsdorfu pro téma textilního průmyslu.
+- **40752:** fact_004 reprezentativní bod přírodní rezervace Světlík.
+- **40757:** fact_001 veřejný střed Horního Podluží; fact_002 reprezentativní bod historie textilní výroby; fact_005 podstávkový dům čp. 40 jako reprezentativní příklad; fact_006 orientační bod souboru barokních soch; fact_007 orientační bod zvoničky.
+- **40760:** fact_003 reprezentativní bod tradiční podstávkové zástavby Brtníků; fact_004 skutečné místo zaniklého kostela sv. Martina.
+- **40761:** fact_001 veřejný střed Starých Křečan; fact_004 reprezentativní bod historie sparterie; fact_005 usedlost čp. 265.
+- **40777:** fact_001 reprezentativní bod místní části Císařský; fact_004 náměstí Míru ve Šluknově; fact_008 budova dnešní lesnické školy, původně tkalcovské školy.
+- **40778:** fact_001 místo bývalé manské tvrze u čp. 133; fact_004 orientační bod u kostela sv. Bartoloměje pro sousoší a pomník Raněný; fact_005 reprezentativní bod Leopoldky; fact_007 veřejný střed Velkého Šenova jako orientační bod pro rodáky.
+
+### Jediná ponechaná null poloha
+
+- **40713 / fact_004 — Sluneční brána:** oficiální web obce Kámen potvrzuje, že útvar leží západně od obce při zeleně značené turistické cestě (https://www.kamen-obec.cz/obec/turistika/), ale dostupný oficiální podklad neuvádí přesný bod ani souřadnice. Bez spolehlivého mapového bodu nelze určit přesnou polohu pouze z popisu „západně od obce“. `location=null` je proto ponecháno záměrně; nesmí se nahradit souřadnicemi obecního úřadu ani definičním bodem PSČ. K uzavření je potřeba nezávislý mapový bod/terénní zaměření.
+
+### Read-back a technická kontrola
+
+- Cílené read-backy všech 18 dotčených PSČ potvrdily: **41 vyplněných poloh, 1 zbývající null**.
+- Pro všechna kontrolovaná nová umístění: **0 neplatných `location.type`, 0 neplatných `accuracy`, 0 chybějících vazeb `location.source` do root `content.sources`**.
+- Při doplňující kontrole byly zároveň doplněny chybějící root zdroje pro již existující location.source v 40725, 40729, 40741, 40760, 40779 a 40781; jejich existující souřadnice se neměnily.
+- Status všech řádků zůstává `validated`, `data_version=1`. Nebyla provedena publikace, záloha, read-only lock ani Neon import.
