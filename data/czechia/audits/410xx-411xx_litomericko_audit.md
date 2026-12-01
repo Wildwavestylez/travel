@@ -57,3 +57,19 @@
 - Kanonické poštovní údaje: Žalhostice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9525 zachováno.
 
 **Další PSČ dle sequence.json: 41103.**
+
+
+### 41103 — Libochovany — PASS
+
+**Supabase ID 9526.** Zkontrolováno všech 5 faktů a všech sedm jazykových verzí: zámek Libochovany, kostel Narození Panny Marie, pravěké hradiště Hrádek a Tříkřížový vrch, přírodní rezervace Kalvárie a kaple Navštívení Panny Marie na Hrádku. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Oprava správních údajů:** top-level `district` chybně opakovalo název celé obce Libochovany, zatímco kanonický JSON správně uvádí `district=null`. Top-level district opraveno na null; souřadnice top-level sjednoceny s `content.representative_point` (50.5673094607195, 14.044508420875157). `city` a `municipality` Libochovany ponechány. Read-back potvrzen.
+
+**Závěrečný read-back:**
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Kanonické poštovní údaje: Libochovany, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9526 zachováno.
+
+**41103 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41108**.
