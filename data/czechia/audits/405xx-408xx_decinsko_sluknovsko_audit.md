@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502 a 40505 obsahově a správně uzavřeny PASS; pokračovat od 40701. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505 a 40701 obsahově a správně uzavřeny PASS; pokračovat od 40702. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -275,5 +275,35 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh.
 - status='validated', data_version=1, ID 9486 zachováno.
 - **40505 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40701**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 15. Obsahový a správní audit PSČ 40701 — 2026-12-01
+
+**40701 / Supabase ID 9487 je uzavřeno jako PASS.** Záznam obsahuje 4 fakta a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Aktuální oficiální detail České pošty potvrzuje aktivní pobočku Jílové u Děčína, 40701, na adrese Mírové náměstí 295, Jílové: https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/40701
+- RÚIAN inventář uvádí 838 adresních míst v místních částech Jílové a Kamenná. Pobočka je v místní části Jílové.
+- Sjednocen content.district s top-level district na Jílové a district_type nastaven na municipal_part. Okres Děčín a Ústecký kraj jsou správné.
+- Reprezentativní bod Mírové náměstí 280 zůstává centrálním orientačním bodem (radnice), nikoli adresou pošty. Přesné souřadnice vchodu pobočky nebyly nezávisle ověřeny, proto access_point zůstává null.
+
+### Obsahové a překladové opravy
+- **fact_001 — zámek Jílové:** upřesněna nejistota vztahu vodního hradu z roku 1370 ke starší tvrzi; opraven konec pobytu Thunů v Jílovém na jaro 1946 (ne 1945); odstraněno nepodložené tvrzení o poškození nálety a doplněna doložená poválečná konfiskace a využití objektu jako dětského domova a zemědělského učiliště. Všech 7 jazyků aktualizováno.
+- **fact_002 — kostel Nejsvětější Trojice:** odstraněna zmínka o požáru z názvu i textu v souladu s obsahovým přáním uživatele; zachována doložená přestavba z roku 1859 a její architektonický výsledek. Všech 7 jazyků aktualizováno.
+- **fact_003 — Kozí dráha:** opraveno „slavnostní otevření“ na zahájení provozu 2. 10. 1871; upřesněn současný turistický provoz: návrat Děčín–Telnice v roce 2022, prodloužení linky T11 do Krupky města na podzim 2024, Jílové leží na současné trase a úsek za Krupkou směrem k Jeníkovu-Oldřichovu zůstává mimo provoz. Všech 7 jazyků aktualizováno podle dopravce a Ústeckého kraje.
+- **fact_004 — Jahnstein a doktor Prokop:** zpřesněn název a popis obou pomníků, obnova Jahnsteinu v roce 2015 a návrat původní dedikace kamene Dr. Prokopa v roce 2016. Doplněny primární městské zdroje a všech 7 jazyků sémanticky aktualizováno.
+- Žádné nové fakty ani souřadnice nebyly přidány nebo změněny; existující přibližná lokalizace fact_004 zůstala zachována.
+
+### Závěrečný read-back 40701
+- 4 fakta; všech 7 jazyků má 4/4 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh.
+- 0 duplicitních root source URL; 0 zmínek o požáru v obsahu faktů.
+- status='validated', data_version=1, ID 9487 zachováno.
+- **40701 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40702**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
