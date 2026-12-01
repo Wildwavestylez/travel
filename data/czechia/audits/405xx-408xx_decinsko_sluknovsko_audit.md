@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741 a 40742 obsahově a správně uzavřeny PASS; pokračovat od 40744. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742 a 40744 obsahově a správně uzavřeny PASS; pokračovat od 40745. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -755,5 +755,31 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9503 zachováno.
 - **40742 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40744**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 32. Obsahový a správní audit PSČ 40744 — 2026-12-01
+
+**40744 / Supabase ID 9504 je uzavřeno jako PASS.** Záznam obsahuje 7 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Česká pošta eviduje pobočku Chřibská 40744 na adrese Chřibská č.p. 178.
+- RÚIAN inventář uvádí 737 adresních míst v obci a čtyřech částech: Chřibská, Dolní Chřibská, Horní Chřibská a Krásné Pole.
+- Pobočka i reprezentativní bod kostela sv. Jiří leží v části Chřibská; top-level district i content.district byly nastaveny na Chřibská a district_type na municipal_part. access_point zůstává null.
+
+### Obsahová revize
+- Věcný obsah sedmi faktů a všech sedmi jazyků byl zkontrolován. Zvlášť ověřena opatrná formulace data založení sklárny v Horní Chřibské: rok 1414 není prezentován jako jistota, protože odborná studie z roku 2025 upozorňuje, že přesné datum není doloženo.
+- U faktů o kostele sv. Jiří, Haenkem, akvaduktu, Marschnerově louce a lidové architektuře byly zkontrolovány zdroje poloh; všech sedm location.source je současně uvedeno v příslušném fact.sources i root content.sources.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40744
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9504 zachováno.
+- **40744 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40745**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
