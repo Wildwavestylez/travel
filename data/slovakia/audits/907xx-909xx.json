@@ -270,9 +270,10 @@
     "geographic_postcode_and_administration": {
       "result": "REVIEW REQUIRED",
       "notes": [
-        "Administrative hierarchy checked against the Slovak Country Profile; 90851 district incorrectly contained the separate municipality Trnovec and was corrected to district=null and district_type=null.",
-        "20 records have geographic_test_data=false and therefore lack the recorded geographic address-data test; their postcode coverage must not be described as fully verified.",
-        "10 records have geographic_test_data=true; their full postal coverage still requires authoritative cross-check where the source only establishes an address or delivery office."
+        "Audit interpretation clarified by the project owner: geographic verification is intended to prevent gross map-placement errors (wrong town, district, region or country) and misleading fact pins, not to prove every street/address-to-PSČ assignment.",
+        "Do not block this audit on row-level address coverage, house numbers, full postal-delivery polygons or an exhaustive RAGEO address-point match.",
+        "The remaining geographic pass must compare each record's representative municipality/area and existing fact map points at an appropriate map scale, catching obvious out-of-region, wrong-town, wrong-country or clearly unrelated coordinates.",
+        "Do not move an existing point merely to improve building-level precision; only correct a concrete, material map-placement defect."
       ]
     },
     "cross_postcode_duplicates": {
@@ -328,49 +329,11 @@
       ]
     },
     "postal_authority_followup": {
-      "result": "PARTIAL_EVIDENCE_REVIEW_REQUIRED",
+      "result": "OUT_OF_SCOPE_AS_A_BLOCKER",
       "checked_at": "2026-12-01",
-      "sources": [
-        {
-          "title": "Slovenská pošta — Zoznam vybraných pôšt na predaj eKolkov k 15.04.2023",
-          "url": "https://www.posta.sk/subory/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
-          "codes": [
-            "90701",
-            "90841",
-            "90844",
-            "90845",
-            "90847",
-            "90848",
-            "90849",
-            "90861",
-            "90863",
-            "90871",
-            "90873",
-            "90880",
-            "90885",
-            "90901"
-          ],
-          "finding": "The postal operator's official list associates these codes with named physical delivery post offices/municipalities. This independently corroborates code-to-locality associations, but does not establish full delivery-area coverage or every served address."
-        },
-        {
-          "title": "Slovenská pošta — List of non-automated post offices",
-          "url": "https://tandt.posta.sk/en/files/1305/list-of-non-automated-post-offices.pdf",
-          "codes": [
-            "90874"
-          ],
-          "finding": "The official postal list associates 90874 with Malé Leváre. It establishes a physical post-office/locality association, not complete geographic coverage."
-        },
-        {
-          "title": "Slovenská pošta — PSČ search",
-          "url": "https://www.posta.sk/psc",
-          "codes": [
-            "all_scope"
-          ],
-          "finding": "The official interactive PSČ search is the primary postal lookup. The page itself does not expose a static downloadable address-to-PSČ dataset in the retrieved page text."
-        }
-      ],
-      "limitation": "A post-office listing or one municipal contact address is not proof of the complete geographic delivery area. The audit therefore does not change geographic_test_data flags, city assignments, statuses or data_version on this evidence alone.",
-      "next_action": "Obtain and check authoritative address-to-PSČ evidence (Slovenská pošta lookup and/or RAGEO address records) for the 20 records whose geographic_test_data=false; for the ten already true, verify multi-locality/full-area claims where applicable."
+      "finding": "The earlier demand for exhaustive address-to-PSČ evidence was too strict for the project's map objective and is not a publication blocker for this audit.",
+      "limitation": "This does not waive the need to catch grossly incorrect postcode/municipality assignments or fact coordinates.",
+      "next_action": "Use map-scale geographic sanity checks for locality/region/country and obvious fact-pin placement only; do not pursue individual building/address coverage."
     },
     "null_location_followup": {
       "result": "PASS_ALL_NULL_LOCATIONS_RESOLVED",
@@ -477,47 +440,10 @@
       "note": "All six formerly null locations now contain schema-valid, explicitly named map points. Specific and approximate sites were used where supported; otherwise the required public orientation fallback was used. The fortification is represented by a central point derived from multiple official object coordinates, never by a random single bunker. No coordinates were invented."
     },
     "rageo_authority_review": {
-      "result": "OFFICIAL_ADDRESS_DATA_PATH_IDENTIFIED_EXTRACTION_PENDING",
+      "result": "NOT_REQUIRED_FOR_THIS_AUDIT_SCOPE",
       "checked_at": "2026-12-01",
-      "sources": [
-        {
-          "title": "Register adries SR — official Ministry of Interior service",
-          "url": "https://rageo.minv.sk/",
-          "finding": "The service provides address-point visualisation, WMS/WFS map services, an OpenAPI interface, geocoding and an initial-data download service."
-        },
-        {
-          "title": "Register adries SR — application help",
-          "url": "https://rageo.minv.sk/ra/assets/help",
-          "finding": "The official client supports address searches, coordinate-radius searches and batch file searches using TXT/CSV input, with export of matched address identifiers and addresses."
-        },
-        {
-          "title": "Register adries — Ministry of Interior information page",
-          "url": "https://pes.minv.sk/wps/wcm/connect/sk/site/top/uvod/06-register-adries",
-          "finding": "The register contains addresses and address points across Slovakia; municipality/part datasets can be requested as structured XML through the eID-enabled electronic service."
-        },
-        {
-          "title": "OpenData Register adries API documentation",
-          "url": "https://rageo.minv.sk/openapi/docs/",
-          "finding": "The published OpenAPI catalogue exposes address, street, building and administrative-unit endpoints."
-        },
-        {
-          "title": "National Open Data Catalogue — resolved Register of Addresses availability issue",
-          "url": "https://data.slovensko.sk/podnet/c9c0ebb8-6a31-4cda-83fd-8215adfc2ad7",
-          "finding": "The catalogue issue is marked resolved on 8 June 2026. The Ministry of Interior created a local open-data catalogue; datasets are labelled regional and named Adresy v obci..., Adresy v okrese..., Adresy v kraji..., Budovy v obci... and Ulice v obci.... The catalogue states these data are updated every 24 hours."
-        },
-        {
-          "title": "National Open Data Catalogue — SPARQL endpoint instructions",
-          "url": "https://slovak-egov.atlassian.net/wiki/spaces/opendata/pages/20054419",
-          "finding": "The official methodology confirms machine-readable metadata queries through https://data.slovensko.sk/api/sparql?query={SPARQLQuery}, using DCAT-AP-SK 3.0 metadata."
-        },
-        {
-          "title": "Slovenská pošta — official postcode search",
-          "url": "https://www.posta.sk/psc",
-          "finding": "The current official lookup is an interactive search by street and municipality; its static page does not expose query results or a downloadable complete address-to-PSČ table in readable page content."
-        }
-      ],
-      "limitation": "The official data path is now identified more precisely, but no actual regional address dataset or RAGEO API response was extracted in this session. The SPARQL endpoint is documented but its query URL was not readable through the current web retrieval interface. Therefore no geographic_test_data flag, city assignment or postcode coverage conclusion is changed on this evidence alone.",
-      "next_action": "Query the official SPARQL catalogue for the Ministry of Interior regional address datasets, retrieve the relevant municipality/area datasets or use the RAGEO address API, then match actual address records and their PSČ to each of the 30 postcode records. Keep any postcode without sufficient address evidence REVIEW REQUIRED."
+      "finding": "No row-level RAGEO extraction is required to establish whether a record or map point is grossly misplaced.",
+      "next_action": "Only consult an authoritative geographic source when a concrete map-placement conflict cannot be resolved from reliable locality-level evidence."
     },
     "null_location_rule_reassessment": {
       "result": "REWORK_REQUIRED",
@@ -679,5 +605,11 @@
       "final_status": "validated",
       "data_version_unchanged": true
     }
-  ]
+  ],
+  "methodology_clarification": {
+    "date": "2026-12-01",
+    "owner_instruction": "Prioritize useful map points and prevent gross geographic misplacement; do not spend audit effort proving individual building/address-to-PSČ coverage.",
+    "applied_rule": "Check country, region, representative municipality/locality and whether fact coordinates correspond to the described place at map scale. Do not demand street-level precision or full postcode polygons.",
+    "non_goal": "No exhaustive address registry reconciliation, house-by-house PSČ verification or building-footprint precision."
+  }
 }
