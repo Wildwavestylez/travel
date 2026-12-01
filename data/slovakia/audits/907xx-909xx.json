@@ -577,6 +577,20 @@
         "90885:fact_003"
       ],
       "finding": "All six newly assigned location objects were read back from GitHub and checked against the current Slovak fact_location required fields, permitted type and accuracy enums, WGS84 numeric coordinate fields, and nullable address field. All six pass. Record status remains validated; no publication or Neon write occurred."
+    },
+    "address_dataset_discovery": {
+      "result": "OFFICIAL_REGIONAL_ADDRESS_CSV_IDENTIFIED_EXTRACTION_PENDING",
+      "checked_at": "2026-12-01",
+      "source": {
+        "title": "Ministerstvo vnútra SR — Adresy podľa krajov (csv)",
+        "url": "https://data.slovensko.sk/datasety/b27f57f1-7e76-45e0-8968-631f9176b2e9",
+        "dataset_uri": "https://data.gov.sk/set/b27f57f1-7e76-45e0-8968-631f9176b2e9",
+        "finding": "The official national open-data catalogue identifies a Ministry of Interior dataset with nine CSV distributions, including Trnavský kraj. Its documented columns include address identifier, region, district, municipality, municipality part, street, descriptive number, orientation number, PSČ and address-point coordinates. The metadata reports last modification 21 August 2026 and temporal validity through 20 August 2026; this snapshot must be checked for freshness before it is treated as current evidence.",
+        "licence": "CC0 1.0",
+        "refresh_frequency": "every 3 months"
+      },
+      "limitation": "The catalogue page is client-rendered and the retrieval interface exposes metadata but not the CSV distribution URLs or file contents. No address rows have yet been downloaded or matched. The dataset's declared temporal validity ends 20 August 2026, so it cannot by itself prove December 2026 coverage.",
+      "next_action": "Obtain the Trnavský kraj CSV distribution or a newer RAGEO/OpenData export, inspect its date and schema, then match actual address rows and PSČ against the 30 audited records. Keep geographic_test_data unchanged until row-level evidence is checked."
     }
   },
   "corrections": {
@@ -597,7 +611,7 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "Extract the Ministry of Interior's daily regional address datasets through the National Open Data Catalogue/SPARQL endpoint or RAGEO API and verify address-to-PSČ matches for all 30 records.",
+    "Obtain and inspect the Ministry of Interior Trnavský kraj address CSV distribution (or a newer official RAGEO export), including its data date; match actual address-point rows and PSČ to the 30 audited records.",
     "For the 20 records with geographic_test_data=false, establish address-point evidence; for the ten already true, verify multi-locality/full-area claims where applicable.",
     "Finish remaining material cross-postcode checks and final record-level PASS decisions.",
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
