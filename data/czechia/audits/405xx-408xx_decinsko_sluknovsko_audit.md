@@ -1349,21 +1349,3 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
 
 **40801 PASS — obsah, překlady i technická konzistence uzavřeny.** Tím je dokončena aktuální sekvence rozsahu 405xx–408xx. Následující práce se řídí dalším rozsahem v sequence.json.
-
-
-## 54. Obsahový a sémantický audit PSČ 41002 — 2026-12-01
-
-**41002 / Supabase ID 9524 — PASS.** Zkontrolováno všech 11 faktů a všech sedm jazykových verzí napříč obcemi a místními částmi poštovního obvodu: Lovosice a labský přístav, Lovoš, Borečský vrch, hrad Oparno, zámek Libochovice, přívoz Malé Žernoseky, Křesín a Levousy, Chotiměř a Dobkovičky, Slatina, Želechovice a Kletečná. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
-
-### Provedené opravy správních a zdrojových údajů
-- Top-level sloupce byly v rozporu s kanonickým JSON a doloženým sídlem obslužné pošty: `city`/`municipality` chybně uváděly Chotiměř a `district` Boreč, zatímco `content.city` uváděl Lovosice. Podle pravidla sídla pošty a ověření poštovní jednotky Lovosice 2 byly opraveny na `city='Lovosice'`, `municipality='Lovosice'`, `district=null`; top-level souřadnice byly sjednoceny s `content.representative_point` (50.515039, 14.05103). Potvrzeno read-backem.
-- Ve fact_006 chyběla jedna použitá URL v root `content.sources`. Doplněna položka Kurzy.cz pro PSČ 41002 v části Chotiměř; read-back potvrdil vazbu ve faktu i v root zdrojích.
-
-### Závěrečný read-back 41002
-- 11 faktů; všech 7 jazyků má 11/11 odpovídajících faktů.
-- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
-- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
-- 0 chybějících vazeb fact.sources / location.source do root content.sources.
-- Kanonické poštovní údaje: Lovosice, okres Litoměřice, Ústecký kraj; district null. Status validated a data_version 1, ID 9524 zachováno.
-
-**41002 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41101**.
