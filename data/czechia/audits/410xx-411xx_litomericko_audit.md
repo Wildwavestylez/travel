@@ -1,0 +1,59 @@
+# Audit PSČ 410xx–411xx — Litoměřicko a přilehlé oblasti
+
+**Kanonické ID:** CZ-LITOMERICKO-410XX-411XX  
+**Rozsah:** průběžně podle přesného pořadí `data/czechia/sequence.json`; zpracovávají se pouze existující záznamy v tomto pořadí.  
+**Datum zahájení:** 2026-12-01  
+**Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
+**Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
+**Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'`  
+**Stav:** práce pokračuje; 2 PSČ uzavřena PASS (41002, 41101).  
+**Publikace/záloha:** neprovedeny; čekají na výslovný pokyn uživatele.
+
+## 1. Průběžný inventář
+
+| PSČ | Supabase ID | Fakta | Stav |
+|---|---:|---:|---|
+| 41002 | 9524 | 11 | PASS |
+| 41101 | 9525 | 5 | PASS |
+
+## 2. Závazné podklady a provoz
+
+- Používají se `prompt_audit.md`, `prompt_rework.md`, `schema.json`, `CONTENT_STANDARD.md`, `QUERY_LIMITS.md` a `sequence.json`.
+- Supabase je zdroj pravdy pro auditní zápisy. Jeden přesně filtrovaný postcode na databázovou operaci; malé dotazy, malé zápisy, cílený read-back po každé změně.
+- Neprovádí se AJV, změny schématu, publikace, V5, zálohy, read-only lock ani import do Neon.
+- Existující neprázdné faktové polohy se plošně nepřeměřují; opravují se pouze konkrétně prokázané vady a chybějící údaje.
+- Všech sedm jazyků: cs, de, en, es, fr, it, nl.
+
+## 3. Uzavřené záznamy
+
+### 41002 — Lovosice / poštovní obvod Lovosice 2 — PASS
+
+**Supabase ID 9524.** Zkontrolováno všech 11 faktů a všech sedm jazykových verzí napříč obcemi a místními částmi poštovního obvodu: Lovosice a labský přístav, Lovoš, Borečský vrch, hrad Oparno, zámek Libochovice, přívoz Malé Žernoseky, Křesín a Levousy, Chotiměř a Dobkovičky, Slatina, Želechovice a Kletečná. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Opravy správních a zdrojových údajů:**
+- Top-level sloupce chybně uváděly Chotiměř/Boreč, zatímco kanonický JSON a doložené sídlo obslužné pošty uváděly Lovosice. Opraveno `city='Lovosice'`, `municipality='Lovosice'`, `district=null`; top-level souřadnice sjednoceny s `content.representative_point` (50.515039, 14.05103). Potvrzeno read-backem.
+- Ve fact_006 chyběla jedna použitá URL v root `content.sources`. Doplněna položka Kurzy.cz pro PSČ 41002 v části Chotiměř; read-back potvrdil vazbu ve faktu i v root zdrojích.
+
+**Závěrečný read-back:**
+- 11 faktů; všech 7 jazyků má 11/11 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Kanonické poštovní údaje: Lovosice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9524 zachováno.
+
+### 41101 — Žalhostice — PASS
+
+**Supabase ID 9525.** Zkontrolováno všech 5 faktů a všech sedm jazykových verzí: historické Píšťany, Píšťanské jezero, zaniklá kaple sv. Mikuláše a vinohrady pod Radobýlem, školní dějiny Žalhostic a přírodní památka Radobýl s příběhem K. H. Máchy. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Opravy správních a obsahových údajů:**
+- Top-level sloupce chybně uváděly Píšťany, zatímco `content.city` a oficiální detail České pošty potvrzují sídlo pošty 41101 v Žalhosticích, č.p. 88. Opraveno `city='Žalhostice'`, `municipality='Žalhostice'`, `district=null`; top-level souřadnice sjednoceny s `content.representative_point` (50.5243147, 14.0967436). Potvrzeno read-backem.
+- fact_002 měl český master text dlouhý 342 znaků. Doplněna věta o proměně bývalé těžební lokality v rekreační krajinu; český překlad synchronizován s masterem a cíleně ověřen. Výsledná délka master textu 443 znaků.
+
+**Závěrečný read-back:**
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Kanonické poštovní údaje: Žalhostice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9525 zachováno.
+
+**Další PSČ dle sequence.json: 41103.**
