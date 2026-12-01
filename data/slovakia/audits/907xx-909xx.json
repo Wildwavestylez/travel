@@ -218,14 +218,14 @@
       "postcode": "90878",
       "status": "validated",
       "facts": 8,
-      "null_fact_locations": 2,
+      "null_fact_locations": 0,
       "geographic_test_data": true
     },
     {
       "postcode": "90879",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": true
     },
     {
@@ -308,9 +308,9 @@
     "coordinates": {
       "result": "REVIEW REQUIRED",
       "notes": [
-        "Eight location-resolution batches have completed. Fifty-four null locations were resolved with named physical or representative points and direct location-source URLs; the latest batch resolved the Starý rybník wetland point, the Studienka church and an orientation point for the Lakšárska Nová Ves–Tomky trail.",
-        "Still open in reviewed postcodes: 90701 fact_004/fact_008; 90801 fact_005; 90842 fact_001/fact_003/fact_004/fact_005; 90843 fact_003; 90847 fact_004; 90848 fact_006; 90861 fact_007; 90862 fact_006; 90865 fact_003/fact_005/fact_006; 90871 fact_007; 90874 fact_006 (13 bunkers have no single verified representative bunker point); 90875 fact_002 (multiple archaeological contexts without one defensible pin); 90876 fact_002 (chapel point not yet verified).",
-        "37 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
+        "Nine location-resolution batches have completed. Fifty-six null locations were resolved with named physical or representative points and direct location-source URLs; 90877 had no nulls, and the latest batch resolved both remaining facts in 90878 and the landscape fact in 90879.",
+        "Still open in reviewed postcodes: 90701 fact_004/fact_008; 90801 fact_005; 90842 fact_001/fact_003/fact_004/fact_005; 90843 fact_003; 90847 fact_004; 90848 fact_006; 90861 fact_007; 90862 fact_006; 90865 fact_003/fact_005/fact_006; 90871 fact_007; 90874 fact_006; 90875 fact_002; 90876 fact_002.",
+        "35 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
       ]
     },
     "factual_and_source_review": {
@@ -345,9 +345,9 @@
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
-    "resolved_total": 54,
+    "resolved_total": 56,
     "resolved_in_last_batch": 3,
-    "remaining_null_locations": 37,
+    "remaining_null_locations": 35,
     "completed_postcodes": [
       "90701",
       "90703",
@@ -362,7 +362,10 @@
       "90863",
       "90864",
       "90872",
-      "90873"
+      "90873",
+      "90877",
+      "90878",
+      "90879"
     ],
     "remaining_in_reviewed_postcodes": {
       "90701": [
