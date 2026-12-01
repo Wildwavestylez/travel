@@ -40,7 +40,9 @@
       "priority": "A",
       "sources": [
         "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Eintrag Festung Hohensalzburg",
-        "Tourismus Salzburg — Top 10 Sehenswürdigkeiten"
+        "Tourismus Salzburg — Top 10 Sehenswürdigkeiten",
+        "Festung Hohensalzburg — Die Geschichte der Festung",
+        "Tourismus Salzburg — Festung Hohensalzburg"
       ],
       "map_category": "castle",
       "location": {
@@ -62,7 +64,8 @@
       "sources": [
         "Erzabtei St. Peter — Geschichte des Stifts",
         "Erzabtei St. Peter — Stiftsarchiv",
-        "Österreichische UNESCO-Kommission — Verbrüderungsbuch von St. Peter in Salzburg, Hs. A1"
+        "Österreichische UNESCO-Kommission — Verbrüderungsbuch von St. Peter in Salzburg, Hs. A1",
+        "Tourismus Salzburg — Stift St. Peter – Erzabtei Salzburg"
       ],
       "map_category": "religious_site",
       "location": {
@@ -317,7 +320,8 @@
       "priority": "B",
       "sources": [
         "Stadt Salzburg — Almkanal und Stiftsarmstollen – ein Kulturgut",
-        "Tourismus Salzburg — Almkanal: Historischer Wasserweg"
+        "Tourismus Salzburg — Almkanal: Historischer Wasserweg",
+        "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Almkanal"
       ],
       "map_category": "technical_heritage",
       "location": {
@@ -501,15 +505,15 @@
     "plz_source": "Österreichische Post, aktuální PLZ-Verzeichnis (DEZ26) a Postlexikon; geografické adresní vazby ověřeny v Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Statistik Austria, část Salzburg, 10.08.2026.",
     "geographic_test_data": true,
     "access_point_verified": false,
-    "postcode_authority": "Österreichische Post — Postlexikon a PLZ-Verzeichnis DEZ26; nezávislá geografická kontrola přes Statistik Austria a EDM Liste 3899. Aktuální měsíční tabulku RTR Open Data a její legendu se nepodařilo načíst z dynamického portálu; tento povinný kontrolní krok zůstává otevřený.",
+    "postcode_authority": "Österreichische Post Postlexikon und aktuelles PLZ-Verzeichnis DEZ26 einschließlich Legende wurden aufgerufen. Das XLSX ist im Browserwerkzeug nicht zeilenweise auslesbar; daher konnten die Felder NamePLZTyp, intern_extern, Adressierbar und Postfach für Zeile 5020 nicht unmittelbar bestätigt werden. Die Einstufung als geografische PLZ wird unabhängig durch die aktuelle EDM-Liste 3899 und das Statistik-Austria-Straßen-/PLZ-Verzeichnis gestützt. RTR-Monatsdaten wurden angefordert, der API-Endpunkt lieferte in dieser Umgebung keinen auswertbaren Datensatz.",
     "postcode_source_dataset": "Österreichische Post PLZ-Verzeichnis (XLSX, DEZ26); EDM Liste 3899; Statistik Austria Straßen-/PLZ-Verzeichnis Salzburg",
     "postcode_source_release": "Post PLZ-Verzeichnis Dezember 2026; Statistik Austria 10.08.2026; EDM aktuelle Liste 3899",
     "postcode_source_checked_at": "2026-12-01",
     "postcode_conflict": false,
-    "postcode_conflict_note": "V dostupných úředních zdrojích nebyl nalezen rozpor. Měsíční dataset RTR a jeho legenda nebyly dostupné pro kontrolu; křížová kontrola RTR tedy zůstává otevřená.",
-    "delivery_office_note": "Postfiliale 5020 Salzburg: Südtiroler Platz 1, 5020 Salzburg. Die physische Postfiliale am Hauptbahnhof ist ausdrücklich in einem amtlichen Beschluss der Stadt Salzburg vom 26.03.2026 mit dieser Adresse genannt. Das aktuelle Post-Verzeichnis der Geschäftsstellen für Großauflieferungen (Jänner 2026) führt an derselben Adresse PA 5020; ein aktueller Post-Karriereeintrag bestätigt die fortbestehende Filiale 5020. Statistik Austria bestätigt die Gemeinde Salzburg und die PLZ-Zuordnung der Straße. Ein PLZ-Polygon wird nicht behauptet.",
+    "postcode_conflict_note": "In den lesbaren amtlichen Quellen besteht kein Widerspruch: EDM ordnet 5020 der Ortschaft Salzburg zu; Statistik Austria weist zahlreiche konkrete Straßenadressen in Salzburg mit 5020 aus. Der Zeilenabgleich mit dem Post-XLSX und der unabhängige RTR-Monatsabgleich bleiben offen, weil beide Datenquellen in dieser Umgebung nicht auslesbar waren.",
+    "delivery_office_note": "Postfiliale 5020 Salzburg: Südtiroler Platz 1, 5020 Salzburg. Ein amtlicher Beschluss der Stadt Salzburg vom 26.03.2026 nennt ausdrücklich die Postfiliale am Hauptbahnhof unter dieser Adresse. Das aktuelle Post-Verzeichnis der Geschäftsstellen für Großauflieferungen (Jänner 2026) führt an derselben Adresse PA 5020; ein aktueller Post-Karriereeintrag bestätigt die fortbestehende Filiale 5020. Die offizielle Post-Filialsuche wurde aufgerufen, lieferte wegen der dynamischen Oberfläche jedoch keine auslesbaren Filialdaten.",
     "postcode_override_reason": null,
-    "geographic_authority": "Statistik Austria — Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Salzburg (10.08.2026) a Gemeindeliste 2026; EDM — aktuální Liste 3899 přiřazuje PSČ 5020 k Ortschaft Salzburg v Gemeinde Salzburg. BEV Adressregister bylo prověřeno jako autoritativní reference, živý přístup nebyl dostupný; polygon nebyl odvozován."
+    "geographic_authority": "Statistik Austria — Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Salzburg (10.08.2026) sowie Gemeindeliste 2026; EDM — aktuelle Liste 3899 ordnet 5020 der Ortschaft Salzburg in der Gemeinde Salzburg zu. Die Stadt Salzburg ist eine Statutarstadt. BEV Adressregister wurde als zusätzliche Referenz aufgerufen, aber die Live-Oberfläche war nicht auswertbar; daher wurde kein PLZ-Polygon abgeleitet."
   },
   "sources": [
     {
@@ -793,11 +797,6 @@
       "type": "official"
     },
     {
-      "title": "EDM — Aktuelle Liste 3899: Österreichische Postleitzahlen",
-      "url": "https://edm.gv.at/edm_portal/redaList.do?event=defaultList&seqCode=4y2r5k4f8z&search=PLZ",
-      "type": "official"
-    },
-    {
       "title": "Österreichische Post — Postfiliale 5020 Salzburg, aktueller Filialnetz-Eintrag",
       "url": "https://karriere.post.at/job/Salzburg-Verkaufsexpertin-%28wmd%29-Filiale-5020-Salzburg-Salz-5020/1457675333/",
       "type": "official"
@@ -901,6 +900,26 @@
       "title": "Bierakademie Bayern — Bierroute Salzburger Land, Augustiner Bräu Mülln",
       "url": "https://www.bierakademie.bayern/wp-content/uploads/2021/07/BIERROUTE-SALZBURGER-LAND.pdf#page=4",
       "type": "other"
+    },
+    {
+      "title": "Österreichische Post — PLZ-Verzeichnis DEZ26 (XLSX)",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Geschaeftlich/Werben/PLZ_Verzeichnis_DEZ26.xlsx?rev=f14485bb-4084-4a60-8242-6039e4a2e6c4",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post — Filialfinder",
+      "url": "https://www.post.at/sf/filialfinder/",
+      "type": "official"
+    },
+    {
+      "title": "RTR — PLZ-Open-Data-Tabelle, Abfrage 5020",
+      "url": "https://data.rtr.at/api/v1/tables/plz.json?plz=5020",
+      "type": "official"
+    },
+    {
+      "title": "RTR — PLZ-Open-Data-Beschreibung",
+      "url": "https://data.rtr.at/api/v1/tables/plz/description.json",
+      "type": "official"
     }
   ],
   "translations": {
