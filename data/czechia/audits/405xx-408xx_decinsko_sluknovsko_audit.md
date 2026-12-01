@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716 a 40717 obsahově a správně uzavřeny PASS; pokračovat od 40721. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717 a 40721 obsahově a správně uzavřeny PASS; pokračovat od 40722. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -533,5 +533,35 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 zmínek o požáru v názvech a textech faktů.
 - status='validated', data_version=1, ID 9495 zachováno.
 - **40717 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40721**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 24. Obsahový a správní audit PSČ 40721 — 2026-12-01
+
+**40721 / Supabase ID 9496 je uzavřeno jako PASS.** Záznam obsahuje 10 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Oficiální detail České pošty potvrzuje Balíkovnu Česká Kamenice na adrese Kostelní 138.
+- ČSÚ iRSO pro adresní místo Kostelní 138 potvrzuje místní část Česká Kamenice, nikoli Dolní Kamenice. Top-level district byl proto opraven z Dolní Kamenice na Česká Kamenice; content.district je synchronizován a district_type nastaven na municipal_part.
+- RÚIAN inventář uvádí 1 061 adresních míst v částech Česká Kamenice, Dolní Kamenice a Horní Kamenice. Reprezentativní bod Městského úřadu zůstává v části Česká Kamenice; přesný vstupní bod pošty nebyl nezávisle ověřen, access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_002 — zámek:** opraven chybný titulek, který uváděl Salhauseny; nově správně vyzdvihuje Vartenberky a Kinské a vazbu Viléma Kinského na Valdštejna. Všech 7 jazyků aktualizováno.
+- **fact_003 — kostel sv. Jakuba:** odstraněna zmínka o požáru; text zachovává středověké počátky, obrannou funkci věže a krytou chodbu k zámku. Priorita snížena z A na B.
+- **fact_005 — náměstí a radnice:** titulek i text přepracovány na historické jádro města, bez požáru jako tématu; zachovány středověké kořeny, přestavba radnice v roce 1591 a ocenění Historické město roku 2005.
+- **fact_006 — Preidlova přádelna:** odstraněna zmínka o požáru; zachována historie mlýna, brusírny skla, přádelny od roku 1863 a Preidlovo mecenášství. Priorita snížena z A na B.
+- **fact_008 — laténská spona:** priorita snížena z A na B jako významný regionální archeologický nález, nikoli samostatný celostátní highlight.
+- Ostatní fakta a jejich souřadnice zůstaly beze změny. Všech sedm jazyků bylo kontrolováno; požáry nejsou tématem žádného faktu.
+
+### Závěrečný read-back 40721
+- 10 faktů; všech 7 jazyků má 10/10 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- 0 zmínek o požáru v názvech a textech všech jazyků.
+- status='validated', data_version=1, ID 9496 zachováno.
+- **40721 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40722**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
