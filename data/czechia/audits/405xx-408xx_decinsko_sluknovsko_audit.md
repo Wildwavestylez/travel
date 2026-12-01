@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755 a 40756 obsahově a správně uzavřeny PASS; pokračovat od 40757. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755, 40756 a 40757 obsahově a správně uzavřeny PASS; pokračovat od 40760. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -992,5 +992,32 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9512 zachováno.
 - **40756 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40757**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 41. Obsahový a správní audit PSČ 40757 — 2026-12-01
+
+**40757 / Supabase ID 9513 je uzavřeno jako PASS.** Záznam obsahuje 7 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Pošta 40757 sídlí na adrese Žofín 2, Horní Podluží; řídící poštou je Varnsdorf 40747.
+- RÚIAN snapshot 2026-10-31 uvádí 338 adresních míst ve čtyřech částech obce: Horní Podluží, Ladečka, Světlík a Žofín.
+- Fyzická pobočka leží v části Žofín; top-level district i content.district byly sjednoceny na Žofín a district_type nastaven na municipal_part. access_point zůstává null, protože přesný vstupní bod nebyl nezávisle ověřen.
+
+### Obsahová a zdrojová revize
+- **fact_001 — historie Horního Podluží:** odstraněna zmínka o vypálených domech po třicetileté válce; zachována informace o zpustošení a opuštěných usedlostech. map_category změněna z historic_city na local_culture, protože jde o lánovou ves.
+- Location.source u historie obce, textilní výroby, podstávkového domu, barokních soch a zvoničky převeden na zdroje, které jsou zároveň uvedeny v příslušném fact.sources: obecní historie, ÚAP Varnsdorf a NPÚ.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40757
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- Jazykově specifická kontrola výslovných výrazů pro požár/vypálení: 0 nálezů ve všech sedmi jazycích.
+- status='validated', data_version=1, ID 9513 zachováno.
+- **40757 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40760**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
