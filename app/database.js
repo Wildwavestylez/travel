@@ -92,6 +92,8 @@ async function loadAustriaList(requestId, requestedCountry){
     }
     total=filtered.length;
     const page=filtered.slice(offset,offset+PAGE_SIZE);
+    await Promise.all(page.map(async pc=>{try{await getAustriaRecord(pc);}catch(error){console.warn('Nepodařilo se načíst rakouský záznam '+pc,error);}}));
+    if(requestId!==listRequestId||requestedCountry!==country)return;
     rows=page.map(pc=>{const record=austriaRecordCache.get(pc);return {postal_code:pc,city:record?.city||'',status:record?.status||''};});
     renderList();
     const current=selectedPostcode();
