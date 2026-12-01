@@ -43,7 +43,7 @@
       "postcode": "90701",
       "status": "validated",
       "facts": 8,
-      "null_fact_locations": 2,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
@@ -78,7 +78,7 @@
       "postcode": "90843",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 2,
+      "null_fact_locations": 1,
       "geographic_test_data": false
     },
     {
@@ -106,14 +106,14 @@
       "postcode": "90847",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
       "postcode": "90848",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
@@ -134,14 +134,14 @@
       "postcode": "90861",
       "status": "validated",
       "facts": 7,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
       "postcode": "90862",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
@@ -162,7 +162,7 @@
       "postcode": "90865",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 3,
+      "null_fact_locations": 2,
       "geographic_test_data": false
     },
     {
@@ -308,8 +308,8 @@
     "coordinates": {
       "result": "REVIEW REQUIRED",
       "notes": [
-        "Ten location-resolution batches have completed. Seventy-three of the original 91 null fact locations have now been resolved (80.2%). The latest batch resolved all four remaining facts in 90842 using the church, Marian column, chapel-area orientation point and parish memorial point.",
-        "18 facts still have location=null. The exact unresolved IDs are listed in null_location_resolution.remaining_in_reviewed_postcodes; these are intentional holds where the physical subject, a principal point among several sites, or a defensible representative point still needs verification.",
+        "Ten location-resolution batches plus follow-up corrections have resolved 81 of the original 91 null fact locations (89.0%). The latest work resolved the Brestovec tunnel and Myjavské kopanice regional point, the Radimov fire-brigade orientation point, Cunín farmstead locality, the Popudinské Močidľany agricultural landscape point, the Chvojnica river point in Dubovce and the Mokrý Háj fire-brigade orientation point.",
+        "10 facts still have location=null. The exact unresolved IDs are listed in null_location_resolution.remaining_in_reviewed_postcodes; these are intentional holds where the physical subject, a principal point among several sites, or a defensible representative point still needs verification.",
         "No unresolved null was filled with an arbitrary municipality centroid. Representative points are explicitly named and use area_representative or approximate accuracy; historical birthplaces use a clearly labelled public orientation point rather than claiming the exact house."
       ]
     },
@@ -339,24 +339,29 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "Continue the remaining 18 location cases in small batches, prioritizing direct evidence for named archaeological sites, historic infrastructure and natural protected areas.",
+    "Resolve the remaining ten location cases only where direct evidence or a defensible representative point exists; retain null when the subject cannot be located responsibly.",
     "Complete authoritative postal/geographic address evidence for the 20 records with geographic_test_data=false and verify full coverage for the remaining ten.",
     "Finish remaining material cross-postcode checks and final record-level PASS decisions.",
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
-    "resolved_total": 73,
-    "resolved_in_last_batch": 4,
-    "remaining_null_locations": 18,
+    "resolved_total": 81,
+    "resolved_in_last_batch": 8,
+    "remaining_null_locations": 10,
     "completed_postcodes": [
+      "90701",
       "90703",
       "90841",
       "90842",
       "90844",
       "90845",
       "90846",
+      "90847",
+      "90848",
       "90849",
       "90851",
+      "90861",
+      "90862",
       "90863",
       "90864",
       "90872",
@@ -367,32 +372,14 @@
       "90901"
     ],
     "remaining_in_reviewed_postcodes": {
-      "90701": [
-        "fact_004",
-        "fact_008"
-      ],
       "90801": [
         "fact_005"
       ],
       "90843": [
-        "fact_003",
-        "fact_006"
-      ],
-      "90847": [
-        "fact_004"
-      ],
-      "90848": [
-        "fact_006"
-      ],
-      "90861": [
-        "fact_007"
-      ],
-      "90862": [
         "fact_006"
       ],
       "90865": [
         "fact_003",
-        "fact_005",
         "fact_006"
       ],
       "90871": [
@@ -415,15 +402,9 @@
       ]
     },
     "notes": [
-      "90701 fact_004: verify the Brestovec tunnel portal/memorial point separately; do not assume the tunnel's mapped feature point is the memorial.",
-      "90701 fact_008: identify a defensible representative point for the Myjavské kopanice regional landscape/emigration story; avoid an unrelated town-centre default.",
       "90801 fact_005: confirm the physical position of Kaniža/Hribov/Dedina before assigning a point; the bus-stop label 'Kamiža' is not sufficient proof that it is the historic Kaniža.",
-      "90843 fact_003: locate the named Vinohrádky landscape feature; fact_006: the historical mill/paper-mill story has no verified surviving physical point yet.",
-      "90847 fact_004: the 1970 fire station is documented, but its exact mapped building point has not been established.",
-      "90848 fact_006: the Cunín farmstead is confirmed south of Kopčany, but its physical point is not yet verified.",
-      "90861 fact_007: the historical hemp/flax soaking site is not identified.",
-      "90862 fact_006: verify whether Zámčisko is a separate archaeological locality or an inaccurate geographical claim; the local development plan places the Zámčisko nature area in cadastral territories of Unín, Radimov and Vieska, not Dubovce.",
-      "90865 fact_003: the official description places U sv. Marka opposite the agricultural cooperative toward Radošovce, but a precise point is not yet confirmed; fact_005: DHZO is listed at house no. 2, but the building point is not confirmed; fact_006: locate the historic Katolický kruh hall.",
+      "90843 fact_006: the historical mill/paper-mill story has no verified surviving physical point yet.",
+      "90865 fact_003: U sv. Marka is described as opposite the agricultural cooperative toward Radošovce, but a precise point is not confirmed; fact_006: locate the historic Katolický kruh hall before assigning a coordinate.",
       "90871 fact_007: the nature reserve Čeker–Čertova studňa is confirmed near the municipality, but the precise reserve point/boundary is not yet verified.",
       "90874 fact_006: 13 bunkers are spread across two lines; no single bunker has been selected as a verified representative point.",
       "90875 fact_002: the fact combines a Celtic settlement and a copper axe find in the Holbičky floodplain; do not force one pin until the primary archaeological point is established.",
