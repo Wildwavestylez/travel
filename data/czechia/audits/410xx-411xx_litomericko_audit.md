@@ -229,3 +229,19 @@
 - Kanonické poštovní údaje: Budyně nad Ohří, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9535 zachováno.
 
 **41118 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41119**.
+
+
+### 41119 — Mšené-lázně — PASS
+
+**Supabase ID 9536.** Zkontrolováno všech 11 faktů a všech sedm jazykových verzí: lázeňská tradice Mšeného, kostel sv. Martina, barokní zámek a Kinský rod, lázeňské prameny a park, historie Martiněvsi, zaniklá kaple v Solanech, Vrbice, Podbradec, Pohořice a historická formanská cesta, Radešín a jeho kaple se zvonem z roku 1722. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Oprava správních údajů:** top-level sloupce chybně uváděly Martiněves, zatímco kanonický JSON a ověření obslužné pošty potvrzují sídlo pošty 41119 v Mšeném-lázních. Opraveno `city='Mšené-lázně'`, `municipality='Mšené-lázně'`, `district=null`; top-level souřadnice sjednoceny s `content.representative_point` (50.362070555556, 14.127209722222). Read-back potvrzen.
+
+**Závěrečný read-back:**
+- 11 faktů; všech 7 jazyků má 11/11 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Mšené-lázně, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9536 zachováno.
+
+**41119 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41120**.
