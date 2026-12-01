@@ -106,21 +106,21 @@
       "postcode": "90847",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 5,
+      "null_fact_locations": 1,
       "geographic_test_data": false
     },
     {
       "postcode": "90848",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 2,
+      "null_fact_locations": 1,
       "geographic_test_data": false
     },
     {
       "postcode": "90849",
       "status": "validated",
       "facts": 7,
-      "null_fact_locations": 5,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
@@ -308,9 +308,9 @@
     "coordinates": {
       "result": "REVIEW REQUIRED",
       "notes": [
-        "Three location-resolution batches have completed. Seventeen null locations were resolved with named physical or representative points and direct location-source URLs: 90701 fact_005/fact_007; 90703 fact_001/fact_005; 90801 fact_001; 90841 fact_002/fact_004/fact_006; 90843 fact_001/fact_004/fact_005; 90844 fact_001/fact_004/fact_007; 90845 fact_001; 90846 fact_002/fact_006.",
-        "Still open in reviewed postcodes: 90701 fact_004 and fact_008; 90801 fact_005; 90842 fact_001/fact_003/fact_004/fact_005; 90843 fact_003. These remain null until a defensible subject point or clearly named orientation point is established.",
-        "74 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
+        "Four location-resolution batches have completed. Twenty-six null locations were resolved with named physical or representative points and direct location-source URLs: 90701 fact_005/fact_007; 90703 fact_001/fact_005; 90801 fact_001; 90841 fact_002/fact_004/fact_006; 90843 fact_001/fact_004/fact_005; 90844 fact_001/fact_004/fact_007; 90845 fact_001; 90846 fact_002/fact_006; 90847 fact_001/fact_003/fact_006; 90848 fact_002; 90849 fact_001/fact_002/fact_003/fact_005/fact_007.",
+        "Still open in reviewed postcodes: 90701 fact_004 and fact_008; 90801 fact_005; 90842 fact_001/fact_003/fact_004/fact_005; 90843 fact_003; 90847 fact_004 (fire-station building not yet geolocated); 90848 fact_006 (Cunín farmstead point not yet verified). These remain null until a defensible subject point or clearly named orientation point is established.",
+        "65 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
       ]
     },
     "factual_and_source_review": {
@@ -345,9 +345,9 @@
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
-    "resolved_total": 17,
-    "resolved_in_last_batch": 6,
-    "remaining_null_locations": 74,
+    "resolved_total": 26,
+    "resolved_in_last_batch": 9,
+    "remaining_null_locations": 65,
     "completed_postcodes": [
       "90701",
       "90703",
@@ -356,7 +356,8 @@
       "90843",
       "90844",
       "90845",
-      "90846"
+      "90846",
+      "90849"
     ],
     "remaining_in_reviewed_postcodes": {
       "90701": [
@@ -374,16 +375,22 @@
       ],
       "90843": [
         "fact_003"
+      ],
+      "90847": [
+        "fact_004"
+      ],
+      "90848": [
+        "fact_006"
       ]
     },
     "notes": [
       "90701 fact_004: verify the Brestovec tunnel portal/memorial point separately; do not assume the tunnel's mapped feature point is the memorial.",
       "90701 fact_008: identify a defensible representative point for the Myjavské kopanice regional landscape/emigration story; avoid an unrelated town-centre default.",
       "90801 fact_005: confirm the physical position of Kaniža/Hribov/Dedina before assigning a point; the bus-stop label 'Kamiža' is not sufficient proof that it is the historic Kaniža.",
-      "90842 fact_003: identify the actual position of the 1678 Marian column, not just the nearby church.",
-      "90842 fact_004: two chapels and a procession are described; choose the principal chapel only if its actual point can be supported.",
-      "90842 fact_005: use a verified Milkin grave or memorial plaque location; do not substitute the church point as though it were the grave.",
-      "90843 fact_003: locate the named Vinohrádky landscape feature; do not substitute the church or settlement centroid."
+      "90842 fact_001: identify the historic settlement's public orientation point; fact_003: identify the actual position of the 1678 Marian column; fact_004: identify the principal chapel in the procession; fact_005: verify the Milkin grave or memorial plaque location.",
+      "90843 fact_003: locate the named Vinohrádky landscape feature; do not substitute the church or settlement centroid.",
+      "90847 fact_004: the 1970 fire station is documented, but its exact mapped building point has not been established.",
+      "90848 fact_006: the Cunín farmstead is confirmed south of Kopčany, but its physical point is not yet verified."
     ]
   }
 }
