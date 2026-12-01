@@ -263,3 +263,19 @@
 - Kanonické poštovní údaje: Mšené-lázně, část Ředhošť, okres Litoměřice, Ústecký kraj. Status `validated`, `data_version=1`, ID 9537 zachováno.
 
 **41120 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41121**.
+
+
+### 41121 — Vrbičany — PASS
+
+**Supabase ID 9538.** Zkontrolováno všech 7 faktů a všech sedm jazykových verzí: historie a podstávkové domy Vrbičan, barokní kostel sv. Floriána, lidová architektura a hospodářská minulost, starší dějiny vsi, místní rodáci a kulturní tradice, krajinné souvislosti a drobné sakrální památky. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Oprava správních údajů:** top-level souřadnice se lišily od kanonického `content.representative_point`; sjednoceny na 50.4642497, 14.0912778. `city` a `municipality` Vrbičany, `district=null` byly správné a zůstaly beze změny.
+
+**Závěrečný read-back:**
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Vrbičany, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9538 zachováno.
+
+**41121 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41131**.
