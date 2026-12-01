@@ -190,21 +190,21 @@
       "postcode": "90874",
       "status": "validated",
       "facts": 7,
-      "null_fact_locations": 2,
+      "null_fact_locations": 1,
       "geographic_test_data": true
     },
     {
       "postcode": "90875",
       "status": "validated",
       "facts": 4,
-      "null_fact_locations": 2,
+      "null_fact_locations": 1,
       "geographic_test_data": true
     },
     {
       "postcode": "90876",
       "status": "validated",
       "facts": 5,
-      "null_fact_locations": 2,
+      "null_fact_locations": 1,
       "geographic_test_data": true
     },
     {
@@ -308,9 +308,9 @@
     "coordinates": {
       "result": "REVIEW REQUIRED",
       "notes": [
-        "Seven location-resolution batches have completed. Fifty-one null locations were resolved with named physical or representative points and direct location-source URLs; the latest batch resolved three facts in 90871, all three in 90872 and the ferry site in 90873.",
-        "Still open in reviewed postcodes: 90701 fact_004/fact_008; 90801 fact_005; 90842 fact_001/fact_003/fact_004/fact_005; 90843 fact_003; 90847 fact_004; 90848 fact_006; 90861 fact_007; 90862 fact_006; 90865 fact_003/fact_005/fact_006; 90871 fact_007 (the reserve's exact boundary/representative point remains unverified).",
-        "40 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
+        "Eight location-resolution batches have completed. Fifty-four null locations were resolved with named physical or representative points and direct location-source URLs; the latest batch resolved the Starý rybník wetland point, the Studienka church and an orientation point for the Lakšárska Nová Ves–Tomky trail.",
+        "Still open in reviewed postcodes: 90701 fact_004/fact_008; 90801 fact_005; 90842 fact_001/fact_003/fact_004/fact_005; 90843 fact_003; 90847 fact_004; 90848 fact_006; 90861 fact_007; 90862 fact_006; 90865 fact_003/fact_005/fact_006; 90871 fact_007; 90874 fact_006 (13 bunkers have no single verified representative bunker point); 90875 fact_002 (multiple archaeological contexts without one defensible pin); 90876 fact_002 (chapel point not yet verified).",
+        "37 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
       ]
     },
     "factual_and_source_review": {
@@ -345,9 +345,9 @@
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
-    "resolved_total": 51,
-    "resolved_in_last_batch": 7,
-    "remaining_null_locations": 40,
+    "resolved_total": 54,
+    "resolved_in_last_batch": 3,
+    "remaining_null_locations": 37,
     "completed_postcodes": [
       "90701",
       "90703",
@@ -400,6 +400,15 @@
       ],
       "90871": [
         "fact_007"
+      ],
+      "90874": [
+        "fact_006"
+      ],
+      "90875": [
+        "fact_002"
+      ],
+      "90876": [
+        "fact_002"
       ]
     },
     "notes": [
@@ -413,7 +422,10 @@
       "90861 fact_007: the historical hemp/flax soaking site is not identified.",
       "90862 fact_006: verify whether Zámčisko is a separate archaeological locality or an inaccurate geographical claim; the local development plan places the Zámčisko nature area in cadastral territories of Unín, Radimov and Vieska, not Dubovce.",
       "90865 fact_003: the official description places U sv. Marka opposite the agricultural cooperative toward Radošovce, but a precise point is not yet confirmed; fact_005: DHZO is listed at house no. 2, but the building point is not confirmed; fact_006: locate the historic Katolický kruh hall.",
-      "90871 fact_007: the nature reserve Čeker–Čertova studňa is confirmed near the municipality, but the precise reserve point/boundary is not yet verified."
+      "90871 fact_007: the nature reserve Čeker–Čertova studňa is confirmed near the municipality, but the precise reserve point/boundary is not yet verified.",
+      "90874 fact_006: 13 bunkers are spread across two lines; no single bunker has been selected as a verified representative point.",
+      "90875 fact_002: the fact combines a Celtic settlement and a copper axe find in the Holbičky floodplain; do not force one pin until the primary archaeological point is established.",
+      "90876 fact_002: the chapel is documented in the centre of the village, but its exact mapped point is not yet confirmed."
     ]
   }
 }
