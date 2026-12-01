@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724 a 40725 obsahově a správně uzavřeny PASS; pokračovat od 40729. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725 a 40729 obsahově a správně uzavřeny PASS; pokračovat od 40741. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -674,5 +674,33 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Jazykově specifická kontrola výslovných výrazů pro požár/vypálení: 0 nálezů ve všech sedmi jazycích.
 - status='validated', data_version=1, ID 9500 zachováno.
 - **40725 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40729**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 29. Obsahový a správní audit PSČ 40729 — 2026-12-01
+
+**40729 / Supabase ID 9501 je uzavřeno jako PASS.** Záznam obsahuje 5 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Pošta Partner Velká Bukovina sídlí na adrese Velká Bukovina 178.
+- RÚIAN inventář uvádí 258 adresních míst v částech Karlovka, Malá Bukovina a Velká Bukovina; adresa pošty je vedena v místní části Velká Bukovina.
+- Top-level district i content.district byly nastaveny na Velká Bukovina a district_type na municipal_part. Reprezentativní bod zůstává centrem obce; access_point zůstává null.
+
+### Obsahová a geografická revize
+- Priority **fact_001 — tvrz**, **fact_002 — kostel sv. Václava** a **fact_003 — Karlovské rybníky** sníženy z A na B jako významné lokální památky a místa, nikoli hlavní celostátní highlighty.
+- **fact_001:** location.source změněn z geotagované fotografie na odborný katalog Archmap.
+- **fact_005 — Dub u Franců:** location.source změněn na oficiální obecní územní plán; přesnost polohy snížena z exact na approximate, protože oficiální dokument potvrzuje chráněný strom a parcelu, nikoli přesný bod souřadnic.
+- Root sources byly doplněny o územní profil RISY a adresní záznam pro poštu; odstraněn nepoužívaný odkaz na fotografii tvrze. Duplicitní root URL odstraněny.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40729
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9501 zachováno.
+- **40729 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40741**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
