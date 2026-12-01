@@ -313,3 +313,19 @@
 - Kanonické poštovní údaje: Velemín, část Milešov, okres Litoměřice, Ústecký kraj. ID 9540 a `data_version=1` zachovány. Původní `status='placeholder'` ponechán beze změny; auditní PASS neznamená změnu lifecycle statusu.
 
 **41132 PASS — obsah, překlady, polohy a správní údaje uzavřeny; lifecycle status zachován.** Další PSČ dle sequence.json: **41133**.
+
+
+### 41133 — Prackovice nad Labem — PASS
+
+**Supabase ID 9541.** Zkontrolováno všech 6 faktů a všech sedm jazykových verzí: kostel sv. Matouše, historické a průmyslové dějiny obce, kostelní věž s hodinami, rodák Josef Zítek, přívoz přes Labe a vrch Debus s archeologickými nálezy a pozůstatky kamenolomu. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Správní údaje:** top-level city/municipality Prackovice nad Labem, district null a souřadnice odpovídají kanonickému JSON; bez změn.
+
+**Závěrečný read-back:**
+- 6 faktů; všech 7 jazyků má 6/6 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Prackovice nad Labem, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9541 zachováno.
+
+**41133 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41141**.
