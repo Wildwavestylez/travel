@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711 a 40713 obsahově a správně uzavřeny PASS; pokračovat od 40714. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713 a 40714 obsahově a správně uzavřeny PASS; pokračovat od 40715. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -416,5 +416,32 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9491 zachováno.
 - **40713 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40714**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 20. Obsahový a správní audit PSČ 40714 — 2026-12-01
+
+**40714 / Supabase ID 9492 je uzavřeno jako PASS.** Záznam obsahuje 5 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Oficiální detail České pošty potvrzuje pobočku Arnoltice u Děčína na adrese Arnoltice 34.
+- RÚIAN inventář uvádí jedinou obec Arnoltice a jedinou místní část Arnoltice. District proto zůstává null; nejde o samostatnou městskou část uvnitř větší obce.
+- Top-level a content údaje jsou nyní konzistentní; district_type zůstává null. Přesná poloha vstupních dveří nebyla nezávisle ověřena, access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_001 — kostel Nanebevzetí Panny Marie:** název i text byly zaměřeny na barokní areál a křížovou cestu; událost požáru byla odstraněna z názvu i textu v souladu s přáním uživatele. Zachovány stavební roky 1757–1758, čtrnáct zastavení, znovuotevření 1907 a obnova 1959. Všech 7 jazyků aktualizováno.
+- Priority faktů fact_001, fact_002, fact_003 a fact_005 sníženy z A na B; jde o významné místní památky, nikoli celostátní highlighty. Fact_004 již měl prioritu B.
+- Žádný fakt nebyl přidán ani odstraněn; mapové kategorie a souřadnice zůstaly zachovány.
+
+### Závěrečný read-back 40714
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- 0 zmínek o požáru v názvech a textech faktů.
+- status='validated', data_version=1, ID 9492 zachováno.
+- **40714 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40715**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
