@@ -361,3 +361,19 @@
 - Kanonické poštovní údaje: Ploskovice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9543 zachováno.
 
 **41142 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41145**.
+
+
+### 41145 — Úštěk — PASS
+
+**Supabase ID 9544.** Zkontrolováno všech 11 faktů a všech sedm jazykových verzí: historické jádro Úštěka, synagoga, hrad Helfenburk, Kalvárie v Ostrém, zámek Konojedy, geologická lokalita Konojedské bochníky, levínská keramika, evangelický kostel v Chotiněvsi, lovečkovická lokálka, kaple sv. Václava v Prachové a Horní Řepčice. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Správní údaje:** top-level city/municipality Úštěk, district Úštěk-České Předměstí a souřadnice odpovídají kanonickému JSON; bez změn.
+
+**Závěrečný read-back:**
+- 11 faktů; všech 7 jazyků má 11/11 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Úštěk, okres Litoměřice, Ústecký kraj; district Úštěk-České Předměstí. Status `validated`, `data_version=1`, ID 9544 zachováno.
+
+**41145 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41146**.
