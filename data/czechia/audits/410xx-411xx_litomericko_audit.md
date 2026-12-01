@@ -159,3 +159,23 @@
 - Kanonické poštovní údaje: Vlastislav, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9531 zachováno.
 
 **41114 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41115**.
+
+
+### 41115 — Třebívlice a široký poštovní obvod — PASS
+
+**Supabase ID 9532.** Zkontrolováno všech 15 faktů a všech sedm jazykových verzí napříč obcemi a místními částmi obvodu: hrad Oltářík, hradiště u Děkovky, kostel a zámek Třebívlice, Ulrika von Levetzow a Goethe, synagoga, granátová těžba a broušení, zámek Dlažkovice, zaniklé obce a další lokality včetně Lkáně, Luckého mlýna, Šepetel a Švestkové dráhy.
+
+**Provedené opravy:**
+- Top-level sloupce chybně uváděly Chodovlice/Blešno; kanonický JSON a ověření obslužné pošty určují Třebívlice. Opraveno `city='Třebívlice'`, `municipality='Třebívlice'`, `district=null`; top-level souřadnice sjednoceny s `content.representative_point` (50.4575082, 13.8993174). Read-back potvrzen.
+- Zjištěno 7 rozdílů mezi českým masterem a `translations.cs` (u fact_001 a dalších). České překladové položky byly znovu synchronizovány s autoritativními master texty pro všech 15 faktů. Read-back potvrdil 0 rozdílů.
+- fact_006 — České granáty: původně chyběla poloha. Doložena bývalá brusírna granátů v Podsedicích čp. 77, založená kolem roku 1770; doplněna přesná poloha 50.472588055556, 13.951599444444, typ `historic_workshop`, přesná adresa a zdroj NPÚ včetně root source. Zápis ověřen.
+- fact_009 — zaniklý kostel sv. Martina v Solanech: chyběl odkaz použitého zdroje v root `content.sources`. Doplněn zdroj Zaniklé kostely; read-back ověřen.
+
+**Závěrečný read-back:**
+- 15 faktů; všech 7 jazyků má 15/15 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Třebívlice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9532 zachováno.
+
+**41115 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41116**.
