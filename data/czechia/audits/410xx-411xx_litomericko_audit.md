@@ -143,3 +143,19 @@
 - Kanonické poštovní údaje: Třebenice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9530 zachováno.
 
 **41113 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41114**.
+
+
+### 41114 — Vlastislav — PASS
+
+**Supabase ID 9531.** Zkontrolována všechna 3 fakta a všech sedm jazykových verzí: hrad a zámek Skalka, raně středověké hradiště Na Šancích a osobnost Christopha Schönborna. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Oprava správních údajů:** top-level `district` opakovalo název celé obce Vlastislav, zatímco kanonický JSON správně uvádí `district=null`. Top-level district opraveno na null; souřadnice sjednoceny s `content.representative_point` (50.49811, 13.96072). Read-back potvrzen.
+
+**Závěrečný read-back:**
+- 3 fakta; všech 7 jazyků má 3/3 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources; 13 root zdrojových záznamů zachováno.
+- Kanonické poštovní údaje: Vlastislav, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9531 zachováno.
+
+**41114 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41115**.
