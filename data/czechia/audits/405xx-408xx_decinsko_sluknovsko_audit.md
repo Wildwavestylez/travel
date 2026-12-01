@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725 a 40729 obsahově a správně uzavřeny PASS; pokračovat od 40741. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729 a 40741 obsahově a správně uzavřeny PASS; pokračovat od 40742. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -702,5 +702,32 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9501 zachováno.
 - **40729 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40741**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 30. Obsahový a správní audit PSČ 40741 — 2026-12-01
+
+**40741 / Supabase ID 9502 je uzavřeno jako PASS.** Záznam obsahuje 5 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Pošta Partner Dobrná sídlí na adrese Dobrná 26.
+- RÚIAN inventář uvádí 173 adresních míst v místních částech Dobrná a Brložec; pobočka na adrese Dobrná 26 leží v části Dobrná.
+- Top-level district i content.district byly nastaveny na Dobrná a district_type na municipal_part. Reprezentativní bod zůstává centrem obce; access_point zůstává null.
+
+### Obsahová a geografická revize
+- **fact_003 — historie Dobrné:** map_category změněna z historic_city na local_culture, protože jde o historii venkovské obce, nikoli historického městského centra.
+- **fact_001 — kaple sv. Jana Nepomuckého:** location.source je v root sources i v seznamu zdrojů faktu; doplněna přímá vazba na specializovaný zdroj polohy.
+- **fact_005 — venkovské usedlosti:** doplněn location.source do seznamu zdrojů faktu, aby zdroj polohy byl propojen na úrovni faktu i root content.sources.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40741
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9502 zachováno.
+- **40741 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40742**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
