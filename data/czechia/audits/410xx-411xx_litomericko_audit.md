@@ -245,3 +245,21 @@
 - Kanonické poštovní údaje: Mšené-lázně, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9536 zachováno.
 
 **41119 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41120**.
+
+
+### 41120 — Ředhošť — PASS
+
+**Supabase ID 9537.** Zkontrolováno všech 6 faktů a všech sedm jazykových verzí: tradiční nedělní trhy, kostel sv. Jiljí s románskými a gotickými prvky, raně středověké šlechtické sídlo a zaniklá tvrz, usedlost čp. 42–43 s hostinskou minulostí, barokní socha sv. Prokopa a výklenkové kapličky v krajině kolem Ředhoště.
+
+**Provedené opravy:**
+- Top-level `district` chybně chybělo; kanonický JSON i RÚIAN potvrzují, že poštovní obvod 41120 náleží k části obce Ředhošť. Doplněno `district='Ředhošť'`; top-level souřadnice sjednoceny s `content.representative_point` (50.3528672, 14.0706147). `city` a `municipality` Mšené-lázně ponechány. Read-back potvrzen.
+- fact_003 — historická tvrz: český překlad nepřesně tvrdil, že další Bořita hrad roku 1318 skutečně držel; master správně uvádí, že to August Sedláček pouze připouští. Český překlad opraven na přesné znění masteru a ověřen read-backem.
+
+**Závěrečný read-back:**
+- 6 faktů; všech 7 jazyků má 6/6 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Mšené-lázně, část Ředhošť, okres Litoměřice, Ústecký kraj. Status `validated`, `data_version=1`, ID 9537 zachováno.
+
+**41120 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41121**.
