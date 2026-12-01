@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502 obsahově a správně uzavřeno PASS; pokračovat od 40505. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502 a 40505 obsahově a správně uzavřeny PASS; pokračovat od 40701. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -246,5 +246,34 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh.
 - status='validated', data_version=1, ID 9485 zachováno.
 - **40502 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40505**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 14. Obsahový a správní audit PSČ 40505 — 2026-12-01
+
+**40505 / Supabase ID 9486 je uzavřeno jako PASS.** Záznam obsahuje 3 fakta a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Archivovaný oficiální seznam České pošty potvrzuje, že pobočka Děčín 5 (40505) sídlila na adrese Lesní cesta 291, Děčín IX-Bynov: https://www.ceskaposta.cz/oteviraci-doby-provozoven-2020/#page=3
+- Děčínský deník dne 30. 6. 2023 potvrdil zrušení pobočky Děčín 5 k 1. 7. 2023: https://decinsky.denik.cz/zpravy_region/zrusene-pobocky-posty-na-decinsku-v-zelenicich-vilsnici-a-v-bynove.html
+- Top-level district byl již Děčín IX-Bynov; chybějící content.district byl synchronizován na Děčín IX-Bynov a district_type nastaven na municipal_part. city Děčín, okres Děčín a kraj Ústecký kraj jsou správné. Neexistující přepážka ani access_point nebyly doplňovány; access_point zůstává null.
+- RÚIAN inventář pro přesné PSČ 40505 uvádí 437 adresních míst v částech Děčín IX-Bynov a Děčín XX-Nová Ves; všechna tři fakta se vztahují k těmto dvěma ověřeným částem.
+
+### Obsahové a překladové opravy
+- **fact_003 — kostel Jména Panny Marie:** zpřesněna chronologie. Projektování začalo v květnu 1932, základní kámen byl položen 1. 8. 1932 a kostel byl dokončen a vysvěcen 30. 7. 1933. Původní formulace mohla nesprávně vyvolat dojem, že celý vznik stavby spadá až do roku 1933. Opraven český master a všech šest cizojazyčných překladů podle oficiální farní stránky.
+- **fact_001:** v překladech doplněna důležitá návaznost po roce 1628 — odchod protestantských Bünauů a přechod panství k rodu Thunů.
+- **fact_002:** v překladech doplněno správní období 1850–1909, kdy Bynov náležel k obci Bělá; následovala samostatnost od roku 1909 a integrace do Děčína v roce 1950. Český master zůstal beze změny.
+- Žádný nový fakt nebyl přidán; ID, pořadí faktů a lokace zůstaly zachovány.
+
+### Závěrečný read-back 40505
+- 3 fakta; všech 7 jazyků má 3/3 odpovídajících faktů.
+- 0 null položek v překladových polích; 0 prázdných title/text; 0 duplicitních ID.
+- 0 chybějících nebo nadbytečných překladových ID; 0 rozdílů facts vs translations.cs.
+- 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh.
+- status='validated', data_version=1, ID 9486 zachováno.
+- **40505 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40701**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
