@@ -31,6 +31,7 @@ jobs:
         run: python scripts/build_austria_database_index.py
       - name: Commit index if changed
         run: |
+          git pull --rebase origin main
           git add data/austria/database_index.json
           if git diff --cached --quiet -- data/austria/database_index.json; then
             echo "Austrian database index is already up to date."
