@@ -6,7 +6,7 @@ const COUNTRY_CONFIG={
   DE:{name:'Německo',from:'01067',backend:'supabase'},
   CZ:{name:'Česko',from:'10000',backend:'supabase'},
   SK:{name:'Slovensko',from:'01001',backend:'github',sequencePath:'data/slovakia/sequence.json',indexPath:'data/slovakia/database_index.json',recordsPath:'data/slovakia/records/'},
-  AT:{name:'Rakousko',from:'1010',backend:'github',sequencePath:'data/austria/sequence.json',recordsPath:'data/austria/records/'},
+  AT:{name:'Rakousko',from:'1010',backend:'github',sequencePath:'data/austria/sequence.json',indexPath:'data/austria/database_index.json',recordsPath:'data/austria/records/'},
   IT:{name:'Itálie',from:'00010',backend:'neon',table:'public.italy_cap_records'}
 };
 // Přímé čtení z Neonu. Účet travel_reader má pouze SELECT oprávnění.
@@ -20,7 +20,7 @@ async function getItalySql(){
 }
 const statusLabel={placeholder:'Čeká na rework',validated:'Čeká na audit',published:'Publikováno'};
 let offset=0, total=null, rows=[], selected=null, language='cs', searchTimer=null, country='DE';
-let slovakiaSequencePromise=null, slovakiaIndexPromise=null, austriaSequencePromise=null;
+let slovakiaSequencePromise=null, slovakiaIndexPromise=null, austriaSequencePromise=null, austriaIndexPromise=null;
 let listRequestId=0, selectionRequestId=0;
 const slovakiaRecordCache=new Map();
 const austriaRecordCache=new Map();
@@ -70,6 +70,19 @@ async function getAustriaSequence(){
   }).catch(error=>{austriaSequencePromise=null;throw error;});
   return austriaSequencePromise;
 }
+async function getAustriaIndex(){
+  if(!austriaIndexPromise)austriaIndexPromise=githubJson(COUNTRY_CONFIG.AT.indexPath).then(data=>{
+    if(!Array.isArray(data.records)||data.count!==data.records.length)throw Error('Rakouský database_index.json má neplatný počet záznamů.');
+    const map=new Map();
+    for(const item of data.records){
+      if(!item||typeof item.postcode!=='string'||!/^\\d{4}$/.test(item.postcode)||map.has(item.postcode))throw Error('Rakouský database_index.json obsahuje neplatné nebo duplicitní PSČ.');
+      if(!['placeholder','validated','published'].includes(item.status))throw Error('Rakouský database_index.json obsahuje neplatný stav záznamu.');
+      map.set(item.postcode,item);
+    }
+    return map;
+  }).catch(error=>{austriaIndexPromise=null;throw error;});
+  return austriaIndexPromise;
+}
 async function getAustriaRecord(pc){
   if(austriaRecordCache.has(pc))return austriaRecordCache.get(pc);
   const record=await githubJson(COUNTRY_CONFIG.AT.recordsPath+encodeURIComponent(pc)+'.json');
@@ -79,22 +92,23 @@ async function getAustriaRecord(pc){
   return record;
 }
 async function loadAustriaList(requestId, requestedCountry){
-  $('#list').innerHTML='<div class="loading">Načítám rakouskou sequence z GitHubu…</div>';
+  $('#list').innerHTML='<div class="loading">Načítám rakouský index z GitHubu…</div>';
   try{
-    const sequence=await getAustriaSequence();
+    const [sequence,index]=await Promise.all([getAustriaSequence(),getAustriaIndex()]);
     if(requestId!==listRequestId||requestedCountry!==country)return;
+    if(index.size!==sequence.length||sequence.some(pc=>!index.has(pc)))throw Error('Rakouský database_index.json neodpovídá canonical sequence.json.');
     const q=$('#search').value.trim().toLocaleLowerCase('cs');
     let filtered=sequence;
     if(q){
       const numeric=q.replace(/\s/g,'');
-      if(/^\d{1,4}$/.test(numeric))filtered=sequence.filter(pc=>pc.startsWith(numeric));
-      else filtered=sequence.filter(pc=>(austriaRecordCache.get(pc)?.city||'').toLocaleLowerCase('cs').includes(q));
+      filtered=sequence.filter(pc=>{
+        const item=index.get(pc);
+        return pc.startsWith(numeric)||(item?.city||'').toLocaleLowerCase('cs').includes(q);
+      });
     }
     total=filtered.length;
     const page=filtered.slice(offset,offset+PAGE_SIZE);
-    await Promise.all(page.map(async pc=>{try{await getAustriaRecord(pc);}catch(error){console.warn('Nepodařilo se načíst rakouský záznam '+pc,error);}}));
-    if(requestId!==listRequestId||requestedCountry!==country)return;
-    rows=page.map(pc=>{const record=austriaRecordCache.get(pc);return {postal_code:pc,city:record?.city||'',status:record?.status||''};});
+    rows=page.map(pc=>{const item=index.get(pc);return {postal_code:pc,city:item?.city||'',status:item?.status||'placeholder'};});
     renderList();
     const current=selectedPostcode();
     if(!current||!page.includes(current)){if(page[0])select(page[0],false);else renderDetail(null);}
