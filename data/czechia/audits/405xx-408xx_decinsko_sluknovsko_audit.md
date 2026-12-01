@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722 a 40723 obsahově a správně uzavřeny PASS; pokračovat od 40724. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723 a 40724 obsahově a správně uzavřeny PASS; pokračovat od 40725. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -619,5 +619,31 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Jazykově specifická kontrola výslovných výrazů pro požár/vypálení: 0 nálezů ve všech sedmi jazycích.
 - status='validated', data_version=1, ID 9498 zachováno.
 - **40723 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40724**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 27. Obsahový a správní audit PSČ 40724 — 2026-12-01
+
+**40724 / Supabase ID 9499 je uzavřeno jako PASS.** Záznam obsahuje 6 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Pošta Partner Valkeřice sídlí na adrese Valkeřice 207; řídící poštou je Ústí nad Labem 1.
+- RÚIAN inventář uvádí 236 adresních míst v místní části Valkeřice. Sluková je samostatná část obce přiřazená k PSČ 40502 a do 40724 nepatří.
+- content.district byl sjednocen s top-level district na Valkeřice a district_type nastaven na municipal_part. Reprezentativní bod zůstává historickým jádrem Valkeřic; access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_002 — ztracený obraz sv. Barbory:** priorita snížena z A na B; jde o významný regionální příběh záchrany a znovuobjevení uměleckého díla, nikoli o samostatně přístupnou hlavní atrakci.
+- Ostatních pět faktů obsahově zachováno; nebyl přidán ani odstraněn žádný fakt a žádné souřadnice nebyly měněny.
+- Záznam neobsahuje samostatné téma požáru; jazykově specifická kontrola výslovných výrazů pro požár/vypálení má 0 nálezů ve všech sedmi jazycích.
+
+### Závěrečný read-back 40724
+- 6 faktů; všech 7 jazyků má 6/6 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9499 zachováno.
+- **40724 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40725**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
