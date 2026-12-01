@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715 a 40716 obsahově a správně uzavřeny PASS; pokračovat od 40717. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716 a 40717 obsahově a správně uzavřeny PASS; pokračovat od 40721. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -501,5 +501,37 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9494 zachováno.
 - **40716 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40717**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 23. Obsahový a správní audit PSČ 40717 — 2026-12-01
+
+**40717 / Supabase ID 9495 je uzavřeno jako PASS.** Záznam obsahuje 8 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Česká pošta eviduje pobočku Hřensko na adrese Hřensko 71, PSČ 40717.
+- RÚIAN inventář uvádí 114 adresních míst v místní části Hřensko; druhá místní část obce, Mezná, patří do jiného poštovního rozsahu.
+- content.district byl sjednocen s top-level district na Hřensko a district_type nastaven na municipal_part.
+- Přesná poloha vstupních dveří pobočky nebyla nezávisle ověřena, access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_003 — Edmundova soutěska:** doplněno, že plavba byla znovu obnovena v červnu 2026 a provoz je sezonní; všech 7 jazyků aktualizováno. Text neuvádí požár jako samostatné téma.
+- **fact_004 — historie Hřenska:** priorita snížena z A na B a map_category změněna z historic_city na local_culture; jde o historii obce a její říční a obchodní identitu, nikoli historické městské centrum.
+- **fact_005 — kostel sv. Jana Nepomuckého:** priorita snížena z A na B jako významná místní sakrální památka.
+- **fact_006 — Clarova hrobka a Hiebelova kaple:** titulek a text přepracovány tak, aby hlavními tématy byly dvě konkrétní památky, nikoli běžný hřbitov. map_category nastavena na historical_monument a location.type na historic_monument.
+- **fact_007 — acetylénová plynárna:** titulek nově zdůrazňuje technickou památku před elektrifikací; místní pověst zůstává v textu výslovně označena jako legenda, nikoli ověřený historický záznam.
+- **fact_008 — válečná výroba:** opraven rok přeměny textilní továrny na pobočný provoz letecké výroby na 1939; map_category změněna na local_culture, protože jde o lokální historický příběh bez přesně identifikovaného dochovaného objektu.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40717
+- 8 faktů; všech 7 jazyků má 8/8 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- 0 zmínek o požáru v názvech a textech faktů.
+- status='validated', data_version=1, ID 9495 zachováno.
+- **40717 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40721**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
