@@ -366,6 +366,52 @@
       ],
       "limitation": "A post-office listing or one municipal contact address is not proof of the complete geographic delivery area. The audit therefore does not change geographic_test_data flags, city assignments, statuses or data_version on this evidence alone.",
       "next_action": "Obtain and check authoritative address-to-PSČ evidence (Slovenská pošta lookup and/or RAGEO address records) for the 20 records whose geographic_test_data=false; for the ten already true, verify multi-locality/full-area claims where applicable."
+    },
+    "null_location_followup": {
+      "result": "PASS_WITH_DOCUMENTED_NULLS",
+      "checked_at": "2026-12-01",
+      "reviewed": [
+        {
+          "postcode": "90843",
+          "fact_id": "fact_006",
+          "finding": "Municipal annual report supports the historic mill and paper mill story but does not identify a surviving, verifiable physical site. Null retained.",
+          "source": "https://cary.sk/wp-content/uploads/dokumenty/vyrocne-spravy/konsolidovana-vyrocna-sprava-2024-7qtp9g.pdf"
+        },
+        {
+          "postcode": "90865",
+          "fact_id": "fact_003",
+          "finding": "Municipal page supports the St Mark column and local legend, but the reviewed material does not establish a reliable coordinate. The descriptive direction east of the village is insufficient for a pin. Null retained.",
+          "source": "https://mokryhaj.sk/obec/zaujimavosti-v-obci/"
+        },
+        {
+          "postcode": "90865",
+          "fact_id": "fact_006",
+          "finding": "Municipal history and regional museum reference support the Katolický kruh story, but no defensible building point for the historic hall was established. Null retained.",
+          "source": "https://mokryhaj.sk/obec/historia-obce/"
+        },
+        {
+          "postcode": "90874",
+          "fact_id": "fact_006",
+          "finding": "Municipal source confirms 13 light fortifications arranged in two lines across the cadastral area; no single bunker is identified as the subject's representative location. Null retained.",
+          "source": "https://www.malelevare.sk/obec-2/naucny-chodnik/male-levare-hranicna-obec/?lang=sk&mapa-webu=1"
+        },
+        {
+          "postcode": "90880",
+          "fact_id": "fact_003",
+          "finding": "SNM research places the Germanic cemetery east of the village and the municipal chronicle places the Slavic cemetery at the Borová dune near Morava, but the reviewed sources do not provide defensible georeferenced points for both distinct sites. Null retained.",
+          "sources": [
+            "https://www.snm.sk/swift_data/source/archeologicke_muzeum/zborniky/z29/18%2C%20Rajtar%20at%20al.pdf?5e8efb3e72591=",
+            "https://obecsekule.sk/obec/historiakronika/"
+          ]
+        },
+        {
+          "postcode": "90885",
+          "fact_id": "fact_003",
+          "finding": "Official municipality profile and regional archaeological literature support the historic crossing context, but do not distinguish the historical ford's exact location from later crossings or modern bridges. Null retained.",
+          "source": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2120d979-b1ab-402a-9c40-34b7e4b3e848"
+        }
+      ],
+      "note": "No new authoritative point evidence was found. No coordinates were guessed and no record JSON was changed."
     }
   },
   "corrections": {
