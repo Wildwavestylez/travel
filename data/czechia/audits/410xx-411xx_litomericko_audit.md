@@ -295,3 +295,21 @@
 - Kanonické poštovní údaje: Velemín, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9539 zachováno.
 
 **41131 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41132**.
+
+
+### 41132 — Milešov — PASS (lifecycle status preserved)
+
+**Supabase ID 9540.** Zkontrolováno všech 5 faktů a všech sedm jazykových verzí: zámek Milešov, role Kašpara Zdeňka Kaplíře při obraně Vídně, kostel sv. Antonína Paduánského s rodovou kryptou, zahradní kasino v zámeckém parku a barokní Kalvárie s relikvií svatého Kříže. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Provedené opravy:**
+- Top-level souřadnice již odpovídaly kanonickému `content.representative_point`; ponechány beze změny. Správní údaje `city/municipality=Velemín`, `district=Milešov` a `district_type=municipal_part` jsou správné.
+- fact_002: český překlad zachovával starší, příliš kategorické tvrzení o roli Kaplíře při obraně Vídně. Byl synchronizován s opatrnějším a přesnějším českým masterem: Kaplíř předsedal tajnému kolegiu pěti deputovaných odpovědnému za civilní správu, zatímco vojenské velení měl Ernst Rüdiger Starhemberg. Read-back potvrdil 0 CS/master mismatch.
+
+**Závěrečný read-back:**
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Velemín, část Milešov, okres Litoměřice, Ústecký kraj. ID 9540 a `data_version=1` zachovány. Původní `status='placeholder'` ponechán beze změny; auditní PASS neznamená změnu lifecycle statusu.
+
+**41132 PASS — obsah, překlady, polohy a správní údaje uzavřeny; lifecycle status zachován.** Další PSČ dle sequence.json: **41133**.
