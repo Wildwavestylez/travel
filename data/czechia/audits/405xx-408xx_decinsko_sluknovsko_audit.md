@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723 a 40724 obsahově a správně uzavřeny PASS; pokračovat od 40725. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724 a 40725 obsahově a správně uzavřeny PASS; pokračovat od 40729. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -645,5 +645,34 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9499 zachováno.
 - **40724 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40725**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 28. Obsahový a správní audit PSČ 40725 — 2026-12-01
+
+**40725 / Supabase ID 9500 je uzavřeno jako PASS.** Záznam obsahuje 6 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Česká pošta eviduje pobočku Verneřice na adrese Českolipská 294.
+- ČSÚ iRSO potvrzuje, že Českolipská 294 leží v místní části Verneřice; RÚIAN inventář uvádí 236 adresních míst v této části. Ostatní části obce jsou přiřazeny k jiným PSČ.
+- content.district byl sjednocen s top-level district na Verneřice a district_type nastaven na municipal_part. Reprezentativní bod Mírového náměstí zůstává; access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_001 — kostel sv. Anny:** odstraněny zmínky o požárech z 18. století; zachovány středověké počátky, goticko-renesanční přestavba, věž a přenesené vybavení z okolních zbořených kostelů.
+- **fact_004 — Mírové náměstí:** odstraněna zmínka o ochraně před požáry; zachován popis kašny sv. Floriána a empírové terasy. Opravena poloha: adresa nyní odpovídá Mírovému náměstí ve Verneřicích a location.source vede na oficiální katalog NPÚ ke kašně; chybný odkaz na faru ve Valkeřicích byl odstraněn z root sources.
+- Doplněn oficiální ČSÚ iRSO zdroj pro adresní místo pošty Českolipská 294.
+- **fact_002 — poutní kostel na Božím vrchu:** priorita snížena z A na B jako významné, ale zaniklé lokální poutní místo.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40725
+- 6 faktů; všech 7 jazyků má 6/6 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- Jazykově specifická kontrola výslovných výrazů pro požár/vypálení: 0 nálezů ve všech sedmi jazycích.
+- status='validated', data_version=1, ID 9500 zachováno.
+- **40725 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40729**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
