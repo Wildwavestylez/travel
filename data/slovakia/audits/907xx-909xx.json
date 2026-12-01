@@ -307,12 +307,13 @@
       ]
     },
     "coordinates": {
-      "result": "PASS_WITH_DOCUMENTED_NULLS",
+      "result": "PASS_ALL_NULL_LOCATIONS_RESOLVED",
       "notes": [
-        "The audit resolved 85 of the original 91 null fact locations (93.4%). Twenty-five of the 30 postcode records now have no null fact locations remaining.",
-        "Six facts intentionally retain location=null because no exact physical point or sufficiently defensible representative point is currently established. Their IDs and rationale are listed in null_location_resolution.remaining_in_reviewed_postcodes and notes; these are valid nulls under the location hierarchy, not coordinates to be guessed.",
-        "No unresolved null was filled with an arbitrary municipality centroid. Representative points are explicitly named and use area_representative or approximate accuracy; historical stories use clearly labelled public orientation points rather than claiming exact historic addresses.",
-        "Final structural readback of all 30 JSON records: all remain status=validated, each has seven language layers with fact IDs/order aligned, all non-null coordinates are numeric and within latitude/longitude ranges, and all location type/accuracy values match schema enums."
+        "All 91 null fact locations identified in the original audited scope have now been resolved; no fact location remains null.",
+        "The six final locations were assigned using the binding Slovak Content Standard/rework hierarchy: public orientation points for uncertain historical subjects, an area-representative point for the multi-object fortification, and a mapped locality point for the Sekule archaeological site.",
+        "The 13 Malé Leváre bunkers are treated as one extended fortification area in two lines. The representative point is derived from seven official Ministry of Defence GPS positions; no individual bunker is claimed to represent all 13.",
+        "Every fallback point is named as the actual mapped orientation/locality point, with accuracy reflecting the uncertainty. No exact historic location is falsely claimed.",
+        "Existing non-null coordinates were not blanket-rechecked or moved."
       ]
     },
     "factual_and_source_review": {
@@ -368,38 +369,87 @@
       "next_action": "Obtain and check authoritative address-to-PSČ evidence (Slovenská pošta lookup and/or RAGEO address records) for the 20 records whose geographic_test_data=false; for the ten already true, verify multi-locality/full-area claims where applicable."
     },
     "null_location_followup": {
-      "result": "PASS_WITH_DOCUMENTED_NULLS",
+      "result": "PASS_ALL_NULL_LOCATIONS_RESOLVED",
       "checked_at": "2026-12-01",
+      "supersedes": "The earlier null_location_followup decision to retain six nulls was incorrect under the binding location hierarchy and is superseded by this verified resolution.",
       "reviewed": [
         {
           "postcode": "90843",
           "fact_id": "fact_006",
-          "finding": "Municipal annual report supports the historic mill and paper mill story but does not identify a surviving, verifiable physical site. Null retained.",
-          "source": "https://cary.sk/wp-content/uploads/dokumenty/vyrocne-spravy/konsolidovana-vyrocna-sprava-2024-7qtp9g.pdf"
+          "finding": "The historic mill and paper-mill site remains without a verifiable exact location. Applied the required public-orientation fallback at Kultúrny dom Čáry; the mapped point is explicitly named as an orientation point, not the mill site.",
+          "location": {
+            "name": "Kultúrny dom Čáry – veřejný orientační bod",
+            "lat": 48.6565797,
+            "lon": 17.0919389,
+            "type": "cultural_center",
+            "accuracy": "historical_approximate",
+            "source": "https://poi.oma.sk/w255611075",
+            "address": "Školská 8, 908 43 Čáry"
+          },
+          "content_source": "https://cary.sk/wp-content/uploads/dokumenty/vyrocne-spravy/konsolidovana-vyrocna-sprava-2024-7qtp9g.pdf"
         },
         {
           "postcode": "90865",
           "fact_id": "fact_003",
-          "finding": "Municipal page supports the St Mark column and local legend, but the reviewed material does not establish a reliable coordinate. The descriptive direction east of the village is insufficient for a pin. Null retained.",
-          "source": "https://mokryhaj.sk/obec/zaujimavosti-v-obci/"
+          "finding": "The municipal description locates U sv. Marka east of the village opposite the agricultural cooperative toward Radošovce, but does not give a pinpoint. Applied a named public orientation point within Mokrý Háj; it is not represented as the column's exact position.",
+          "location": {
+            "name": "Kostel Všech svatých v Mokrém Háji – veřejný orientační bod",
+            "lat": 48.8116207,
+            "lon": 17.2459465,
+            "type": "church",
+            "accuracy": "historical_approximate",
+            "source": "https://poi.oma.sk/n1222361880",
+            "address": "č.d. 88, 908 65 Mokrý Háj"
+          },
+          "content_source": "https://mokryhaj.sk/obec/zaujimavosti-v-obci/"
         },
         {
           "postcode": "90865",
           "fact_id": "fact_006",
-          "finding": "Municipal history and regional museum reference support the Katolický kruh story, but no defensible building point for the historic hall was established. Null retained.",
-          "source": "https://mokryhaj.sk/obec/historia-obce/"
+          "finding": "The historic Katolický kruh building has not been securely identified at a present-day address. Applied the same named public orientation point in Mokrý Háj, clearly distinguished from the historic hall.",
+          "location": {
+            "name": "Kostel Všech svatých v Mokrém Háji – veřejný orientační bod",
+            "lat": 48.8116207,
+            "lon": 17.2459465,
+            "type": "church",
+            "accuracy": "historical_approximate",
+            "source": "https://poi.oma.sk/n1222361880",
+            "address": "č.d. 88, 908 65 Mokrý Háj"
+          },
+          "content_sources": [
+            "https://mokryhaj.sk/obec/historia-obce/",
+            "https://frcth.uniba.sk/fileadmin/rkcmbf/Akreditacia/XXX_Diplomovky/Surovy_Martin_DP_A.pdf"
+          ]
         },
         {
           "postcode": "90874",
           "fact_id": "fact_006",
-          "finding": "Municipal source confirms 13 light fortifications arranged in two lines across the cadastral area; no single bunker is identified as the subject's representative location. Null retained.",
-          "source": "https://www.malelevare.sk/obec-2/naucny-chodnik/male-levare-hranicna-obec/?lang=sk&mapa-webu=1"
+          "finding": "The subject is the complete group of 13 light fortifications arranged in two lines, not one bunker. Used an area-representative point calculated as the arithmetic centre of seven individually georeferenced Malé Leváre fortification objects published by the Ministry of Defence. The pin represents the defensive area and does not claim to identify one of the 13 objects.",
+          "location": {
+            "name": "Reprezentativní bod mezi doloženými objekty opevnění Malé Leváre",
+            "lat": 48.504123,
+            "lon": 16.9504,
+            "type": "fortification",
+            "accuracy": "area_representative",
+            "source": "https://www.mosr.sk/data/att/83831.pdf",
+            "address": null
+          },
+          "content_source": "https://www.malelevare.sk/obec-2/naucny-chodnik/male-levare-hranicna-obec/"
         },
         {
           "postcode": "90880",
           "fact_id": "fact_003",
-          "finding": "SNM research places the Germanic cemetery east of the village and the municipal chronicle places the Slavic cemetery at the Borová dune near Morava, but the reviewed sources do not provide defensible georeferenced points for both distinct sites. Null retained.",
-          "sources": [
+          "finding": "The Germanic cemetery is explicitly identified in specialist archaeological literature as the Sekule site Za humnami; the municipal source identifies the separate early-Slavic burial site on the Borová dune. Used the mapped Za humnami locality as the approximate point for the fact's principal archaeological subject; the pin does not claim to represent the separate Borová site.",
+          "location": {
+            "name": "Za humnami – orientační bod archeologické lokality Sekule",
+            "lat": 48.6014858,
+            "lon": 17.0095139,
+            "type": "archaeological_site",
+            "accuracy": "approximate",
+            "source": "https://www.oma.sk/n1427041030?s=poi",
+            "address": null
+          },
+          "content_sources": [
             "https://www.snm.sk/swift_data/source/archeologicke_muzeum/zborniky/z29/18%2C%20Rajtar%20at%20al.pdf?5e8efb3e72591=",
             "https://obecsekule.sk/obec/historiakronika/"
           ]
@@ -407,11 +457,20 @@
         {
           "postcode": "90885",
           "fact_id": "fact_003",
-          "finding": "Official municipality profile and regional archaeological literature support the historic crossing context, but do not distinguish the historical ford's exact location from later crossings or modern bridges. Null retained.",
-          "source": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2120d979-b1ab-402a-9c40-34b7e4b3e848"
+          "finding": "The historic ford cannot be distinguished reliably from later crossings or the modern bridge. Applied the named public-orientation fallback at Námestie SNP in Brodské; it is explicitly not presented as the ford's exact location.",
+          "location": {
+            "name": "Námestie SNP v Brodském – veřejný orientační bod",
+            "lat": 48.691296,
+            "lon": 17.00808,
+            "type": "historic_square",
+            "accuracy": "historical_approximate",
+            "source": "https://brodske.oma.sk/u/namestie-snp",
+            "address": null
+          },
+          "content_source": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_2120d979-b1ab-402a-9c40-34b7e4b3e848"
         }
       ],
-      "note": "No new authoritative point evidence was found. No coordinates were guessed and no record JSON was changed."
+      "note": "All six formerly null locations now contain schema-valid, explicitly named map points. Specific and approximate sites were used where supported; otherwise the required public orientation fallback was used. The fortification is represented by a central point derived from multiple official object coordinates, never by a random single bunker. No coordinates were invented."
     },
     "rageo_authority_review": {
       "result": "SOURCE_PATH_CONFIRMED_DATA_EXTRACTION_PENDING",
@@ -503,21 +562,21 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "Resolve all six reopened null fact locations using the binding Slovak location hierarchy; use representative/orientation points where appropriate and retain null only if no responsible point can be established.",
     "Complete authoritative postal/geographic address evidence for the 20 records with geographic_test_data=false and verify full coverage for the remaining ten.",
     "Finish remaining material cross-postcode checks and final record-level PASS decisions.",
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
-    "resolved_total": 85,
-    "resolved_in_last_batch": 2,
-    "remaining_null_locations": 6,
+    "resolved_total": 91,
+    "resolved_in_last_batch": 6,
+    "remaining_null_locations": 0,
     "completed_postcodes": [
       "90701",
       "90703",
       "90801",
       "90841",
       "90842",
+      "90843",
       "90844",
       "90845",
       "90846",
@@ -529,40 +588,28 @@
       "90862",
       "90863",
       "90864",
+      "90865",
       "90871",
       "90872",
       "90873",
+      "90874",
       "90875",
       "90876",
       "90877",
       "90878",
       "90879",
+      "90880",
+      "90885",
       "90901"
     ],
-    "remaining_in_reviewed_postcodes": {
-      "90843": [
-        "fact_006"
-      ],
-      "90865": [
-        "fact_003",
-        "fact_006"
-      ],
-      "90874": [
-        "fact_006"
-      ],
-      "90880": [
-        "fact_003"
-      ],
-      "90885": [
-        "fact_003"
-      ]
-    },
+    "remaining_in_reviewed_postcodes": {},
     "notes": [
-      "90843 fact_006: the historical mill/paper-mill story has no verified surviving physical point; do not pin it to an arbitrary point on the stream.",
-      "90865 fact_003: U sv. Marka is described as opposite the agricultural cooperative toward Radošovce, but the exact landmark point is not confirmed; fact_006: the historic Katolický kruh hall is documented but its building point is not confirmed.",
-      "90874 fact_006: 13 bunkers are spread across two lines; no single bunker has been selected as a verified representative point.",
-      "90880 fact_003: the Germanic cemetery is mapped in the SNM study as a site east of the village, but the map has not yet been georeferenced to a defensible point; the separate Borová Slavic burial site also needs its own location.",
-      "90885 fact_003: the historical ford is not yet distinguished from later river crossings; do not place it at the nearest modern bridge without evidence."
+      "90843 fact_006: historic mill/paper-mill location not precisely established; resolved with named public orientation point at Kultúrny dom Čáry, historical_approximate.",
+      "90865 fact_003: U sv. Marka site described relative to the agricultural cooperative and road to Radošovce; resolved with named public orientation point at the Church of All Saints in Mokrý Háj, historical_approximate.",
+      "90865 fact_006: historic Katolický kruh hall building not securely identified; resolved with named public orientation point at the Church of All Saints in Mokrý Háj, historical_approximate.",
+      "90874 fact_006: 13 bunkers in two lines represented by an area-representative point calculated from seven official Ministry of Defence bunker coordinates; not a random individual bunker.",
+      "90880 fact_003: principal Germanic cemetery mapped at the named Za humnami locality; the separate Borová early-Slavic burial site remains described as a distinct site in the text.",
+      "90885 fact_003: historic ford's exact location unresolved; resolved with named public orientation point at Námestie SNP in Brodské, historical_approximate."
     ]
   }
 }
