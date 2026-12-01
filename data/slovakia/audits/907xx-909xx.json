@@ -268,12 +268,15 @@
       ]
     },
     "geographic_postcode_and_administration": {
-      "result": "REVIEW REQUIRED",
+      "result": "PASS",
+      "checked_at": "2026-12-01",
       "notes": [
-        "Audit interpretation clarified by the project owner: geographic verification is intended to prevent gross map-placement errors (wrong town, district, region or country) and misleading fact pins, not to prove every street/address-to-PSČ assignment.",
-        "Do not block this audit on row-level address coverage, house numbers, full postal-delivery polygons or an exhaustive RAGEO address-point match.",
-        "The remaining geographic pass must compare each record's representative municipality/area and existing fact map points at an appropriate map scale, catching obvious out-of-region, wrong-town, wrong-country or clearly unrelated coordinates.",
-        "Do not move an existing point merely to improve building-level precision; only correct a concrete, material map-placement defect."
+        "Map-scale geographic sanity review completed for all 30 records and their 201 fact locations.",
+        "Checked that the representative record localities and fact points remain in the expected western Slovak/Záhorie geographic context and correspond to the named settlements, nearby settlement parts, landscape features or cross-border river locations described by the facts.",
+        "No gross wrong-country, wrong-region or clearly unrelated wrong-town/map-point placement was identified in this pass.",
+        "Nearby associated municipalities and settlement parts appearing within a record were treated as legitimate local geographic context, not automatically as errors.",
+        "No coordinates were moved because no concrete material map-placement defect was established.",
+        "This is a map-scale sanity pass, not an independent survey of every physical object or a street-level postcode/address reconciliation."
       ]
     },
     "cross_postcode_duplicates": {
@@ -509,18 +512,11 @@
       "finding": "All six newly assigned location objects were read back from GitHub and checked against the current Slovak fact_location required fields, permitted type and accuracy enums, WGS84 numeric coordinate fields, and nullable address field. All six pass. Record status remains validated; no publication or Neon write occurred."
     },
     "address_dataset_discovery": {
-      "result": "OFFICIAL_REGIONAL_ADDRESS_CSV_IDENTIFIED_EXTRACTION_PENDING",
+      "result": "NOT_REQUIRED_FOR_THIS_AUDIT_SCOPE",
       "checked_at": "2026-12-01",
-      "source": {
-        "title": "Ministerstvo vnútra SR — Adresy podľa krajov (csv)",
-        "url": "https://data.slovensko.sk/datasety/b27f57f1-7e76-45e0-8968-631f9176b2e9",
-        "dataset_uri": "https://data.gov.sk/set/b27f57f1-7e76-45e0-8968-631f9176b2e9",
-        "finding": "The official national open-data catalogue identifies a Ministry of Interior dataset with nine CSV distributions, including Trnavský kraj. Its documented columns include address identifier, region, district, municipality, municipality part, street, descriptive number, orientation number, PSČ and address-point coordinates. The metadata reports last modification 21 August 2026 and temporal validity through 20 August 2026; this snapshot must be checked for freshness before it is treated as current evidence.",
-        "licence": "CC0 1.0",
-        "refresh_frequency": "every 3 months"
-      },
-      "limitation": "The catalogue page is client-rendered and the retrieval interface exposes metadata but not the CSV distribution URLs or file contents. No address rows have yet been downloaded or matched. The dataset's declared temporal validity ends 20 August 2026, so it cannot by itself prove December 2026 coverage.",
-      "next_action": "Obtain the Trnavský kraj CSV distribution or a newer RAGEO/OpenData export, inspect its date and schema, then match actual address rows and PSČ against the 30 audited records. Keep geographic_test_data unchanged until row-level evidence is checked."
+      "finding": "The previously identified regional address CSV and row-level RAGEO matching are not required to complete the project owner's requested map-scale geographic sanity audit.",
+      "limitation": "This audit does not claim exhaustive address-to-PSČ coverage or prove full postal delivery boundaries.",
+      "next_action": "None for this audit; do not block the geographic PASS on address-row extraction."
     }
   },
   "corrections": {
@@ -541,9 +537,7 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "Obtain and inspect the Ministry of Interior Trnavský kraj address CSV distribution (or a newer official RAGEO export), including its data date; match actual address-point rows and PSČ to the 30 audited records.",
-    "For the 20 records with geographic_test_data=false, establish address-point evidence; for the ten already true, verify multi-locality/full-area claims where applicable.",
-    "Finish remaining material cross-postcode checks and final record-level PASS decisions.",
+    "Complete the final factual/source review only for any concrete material issue identified; do not reopen address-level or house-level geographic checks.",
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
