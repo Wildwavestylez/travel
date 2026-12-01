@@ -1,4 +1,762 @@
 {
   "postcode": "5020",
-  "status": "placeholder"
+  "city": "Salzburg",
+  "district": null,
+  "county": "Statutarstadt Salzburg",
+  "state": "Salzburg",
+  "representative_place": "Südtiroler Platz a hlavní nádraží Salzburg",
+  "representative_point": {
+    "lat": 47.813056,
+    "lon": 13.046667
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Historické centrum Salcburku – město knížecích arcibiskupů",
+      "text": "Salcburské historické centrum je od roku 1996 zapsáno na seznamu světového dědictví UNESCO. Je výjimečně dochovaným příkladem církevního městského státu Svaté říše římské: vedle sebe zde stojí monumentální sídla knížecích arcibiskupů, katedrála a kláštery i úzké ulice měšťanského města. Barokní podobu výrazně utvářeli italští architekti Vincenzo Scamozzi a Santino Solari; chráněné území zahrnuje historickou městskou strukturu, nikoli jedinou izolovanou památku.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "UNESCO World Heritage Centre — Historic Centre of the City of Salzburg",
+        "Stadt Salzburg — Welterbe Salzburger Altstadt"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Residenzplatz – orientační bod historického centra",
+        "address": "Residenzplatz, 5020 Salzburg, Austria",
+        "lat": 47.798757,
+        "lon": 13.046962,
+        "type": "square",
+        "accuracy": "area_representative",
+        "source": "https://www.coe.int/de/web/cultural-routes/-/domquartier-salzburg"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Pevnost Hohensalzburg – mocenská dominanta města",
+      "text": "Pevnost Hohensalzburg vyrůstá nad starým městem na Festungsbergu a patří k nejlépe zachovaným velkým hradním komplexům střední Evropy. Její počátky sahají do roku 1077, kdy salcburský arcibiskup Gebhard zahájil výstavbu opevnění v době sporu o investituru. V dalších staletích byla pevnost rozšiřována a sloužila jako obranné i reprezentační sídlo knížecích arcibiskupů. Její dnešní silueta je jedním z hlavních znaků salcburského panoramatu.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Eintrag Festung Hohensalzburg",
+        "Tourismus Salzburg — Top 10 Sehenswürdigkeiten"
+      ],
+      "map_category": "castle",
+      "location": {
+        "name": "Festung Hohensalzburg",
+        "address": "Mönchsberg 34, 5020 Salzburg, Austria",
+        "lat": 47.794956,
+        "lon": 13.04766,
+        "type": "fortress",
+        "accuracy": "exact",
+        "source": "https://www.piesendorf.at/pdf/SO_Info_DE_WEB.pdf"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Erzabtei St. Peter – klášter s nepřerušenou tradicí od roku 696",
+      "text": "Benediktinské opatství sv. Petra založil roku 696 Rupert, biskup z Wormsu, a patří k nejstarším klášterům německy mluvící Evropy s nepřerušenou řeholní tradicí. Dnešní klášterní kostel vznikl ve 12. století a v průběhu času spojil románské, gotické, renesanční, barokní i rokokové prvky. Klášter byl také významným střediskem vzdělanosti: jeho středověká písařská škola vytvořila mimo jiné proslulý Antifonář sv. Petra z doby kolem roku 1160.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "Erzabtei St. Peter — Geschichte des Stifts",
+        "Tourismus Salzburg — Stift St. Peter – Erzabtei Salzburg"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Erzabtei St. Peter",
+        "address": "St. Peter-Bezirk 1, 5020 Salzburg, Austria",
+        "lat": 47.797128,
+        "lon": 13.044956,
+        "type": "monastery",
+        "accuracy": "approximate",
+        "source": "https://www.outdooractive.com/de/poi/salzburg-und-umgebungsorte/erzabtei-st.-peter-mit-friedhof-katakomben/23757233/"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Mozartovo rodiště – dům v Getreidegasse 9",
+      "text": "Wolfgang Amadé Mozart se narodil 27. ledna 1756 v domě č. 9 v ulici Getreidegasse. Rodina zde obývala byt o rozloze přibližně 130 m² ve třetím patře a zůstala v něm až do roku 1773, kdy se přestěhovala do Mozartova domu na dnešním Makartplatz. Mezinárodní nadace Mozarteum zde roku 1880 otevřela muzeum; jeho expozice představuje rodinný život i dochované předměty spojené s Mozartovým dětstvím, včetně jeho dětských houslí.",
+      "category": "people",
+      "priority": "A",
+      "sources": [
+        "Internationale Stiftung Mozarteum — Mozarts Geburtshaus",
+        "Tourismusverband Piesendorf Niedernsill — Ausflugsziele, GPS-Standorte Salzburg"
+      ],
+      "map_category": "personality",
+      "location": {
+        "name": "Mozarts Geburtshaus",
+        "address": "Getreidegasse 9, 5020 Salzburg, Austria",
+        "lat": 47.800023,
+        "lon": 13.043559,
+        "type": "building",
+        "accuracy": "exact",
+        "source": "https://www.piesendorf.at/pdf/SO_Info_DE_WEB.pdf"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Zámek Mirabell a zahrada – barokní reprezentace i veřejný prostor",
+      "text": "Zámek Mirabell nechal roku 1606 vystavět salcburský knížecí arcibiskup Wolf Dietrich von Raitenau pro Salome Alt. V 18. století získal přestavbou výraznější barokní podobu a jeho slavnostní Mramorový sál se stal reprezentativním prostorem města. Zahrada s pravidelnou kompozicí, sochami, kašnami a průhledy na pevnost patří k nejznámějším salcburským veřejným prostorům. Její Zahrada trpaslíků původně obsahovala 28 mramorových postav; 17 z nich se dochovalo v originálu.",
+      "category": "architecture_and_urbanism",
+      "priority": "A",
+      "sources": [
+        "Tourismus Salzburg — Schloss Mirabell & Mirabellgarten",
+        "Tourismusverband Piesendorf Niedernsill — Ausflugsziele, GPS-Standorte Salzburg"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Schloss Mirabell und Mirabellgarten",
+        "address": "Mirabellplatz 4, 5020 Salzburg, Austria",
+        "lat": 47.803732,
+        "lon": 13.042795,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.piesendorf.at/pdf/SO_Info_DE_WEB.pdf"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Getreidegasse – středověká obchodní tepna a měšťanské domy",
+      "text": "Getreidegasse je doložena v listinách už od poloviny 12. století, tehdy pod staršími podobami jména Tra-, Trab- či Trabe-gasse. Ve vrcholném středověku patřila k obchodním a dopravním centrům města; roku 1407 zde vznikla radnice, která po staletí sloužila jako důležité veřejné centrum měšťanů. Charakter ulice dodnes určují úzké parcely, průchozí domy propojující dvě ulice a kované či malované cechovní vývěsní štíty. Její název tedy původně neodkazoval na obilný trh.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "Stadtarchiv Salzburg — Die Getreidegasse: Häuser, Geschäfte und Menschen",
+        "Tourismus Salzburg — Getreidegasse",
+        "Statistik Austria — Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Salzburg"
+      ],
+      "map_category": "historic_city",
+      "location": {
+        "name": "Getreidegasse – reprezentativní úsek",
+        "address": "Getreidegasse, 5020 Salzburg, Austria",
+        "lat": 47.80004,
+        "lon": 13.04222,
+        "type": "historic_street",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/de/26258922"
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Salzburger Festspiele – zrod festivalu na Domplatz roku 1920",
+      "text": "První Salzburger Festspiele byly zahájeny 22. srpna 1920 představením dramatu Jedermann od Huga von Hofmannsthala v režii Maxe Reinhardta na salcburském Domplatz. Původně se počítalo s jiným dílem a představením ve Felsenreitschule, ale poválečný nedostatek stavebního materiálu znemožnil postavit plánovanou tribunu. Festival tak začal před katedrálou a postupně se proměnil v jednu z nejvýznamnějších evropských přehlídek opery, divadla a koncertní hudby.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "Salzburger Festspiele — 1920er-Jahre",
+        "Salzburger Festspiele — Geschichte"
+      ],
+      "map_category": "cultural_site",
+      "location": {
+        "name": "Domplatz – místo prvního představení Jedermann",
+        "address": "Domplatz, 5020 Salzburg, Austria",
+        "lat": 47.797896,
+        "lon": 13.046664,
+        "type": "square",
+        "accuracy": "approximate",
+        "source": "https://www.salzburgerfestspiele.at/geschichte/1920er-jahre"
+      }
+    },
+    {
+      "id": "fact_008",
+      "title": "Hellbrunn – letní zámek s mechanickými vodními hříčkami",
+      "text": "Knížecí arcibiskup Markus Sittikus nechal Hellbrunn vybudovat jako letní zábavní sídlo podle italského vzoru villa suburbana. Stavba podle návrhu Santina Solariho začala v červnu 1613 a hlavní zámecká budova byla dokončena v dubnu 1615. Rozsáhlý, přibližně šedesátihektarový areál spojil pozdně renesanční architekturu s parkem, grottami a vodními automaty, které překvapovaly hosty nečekanými proudy vody. Tato technická a zahradní atrakce funguje jako mimořádně zachovaný příklad raně novověké dvorské zábavy.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "Schlossverwaltung Hellbrunn — History of the Historical Park",
+        "Schlossverwaltung Hellbrunn — Official site and address",
+        "Tourismusverband Piesendorf Niedernsill — Ausflugsziele, GPS-Standorte Salzburg"
+      ],
+      "map_category": "castle",
+      "location": {
+        "name": "Schloss Hellbrunn – Hauptgebäude",
+        "address": "Fürstenweg 37, 5020 Salzburg, Austria",
+        "lat": 47.762722,
+        "lon": 13.061067,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.piesendorf.at/pdf/SO_Info_DE_WEB.pdf"
+      }
+    },
+    {
+      "id": "fact_009",
+      "title": "Haus der Natur – přírodovědné muzeum s komplikovanou minulostí",
+      "text": "Haus der Natur vzniklo roku 1924 z iniciativy přírodovědce Eduarda Paula Tratze jako Nové přírodovědné muzeum; od roku 1936 nese dnešní název. Po připojení Rakouska k nacistické Třetí říši bylo v letech 1938–1945 začleněno do výzkumné organizace SS Ahnenerbe a Tratz se podílel na jejích ideologicky zatížených výzkumných cílech. Po válce muzeum pokračovalo, roku 1959 se přestěhovalo do bývalého uršulinského kláštera a dnes spojuje přírodovědné sbírky, akvárium, terarijní expozice a interaktivní Science Center.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "Haus der Natur — History",
+        "Haus der Natur — Mission and collections",
+        "Tourismusverband Piesendorf Niedernsill — Ausflugsziele, GPS-Standorte Salzburg"
+      ],
+      "map_category": "science_site",
+      "location": {
+        "name": "Haus der Natur",
+        "address": "Museumsplatz 5, 5020 Salzburg, Austria",
+        "lat": 47.801645,
+        "lon": 13.039215,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://www.piesendorf.at/pdf/SO_Info_DE_WEB.pdf"
+      }
+    },
+    {
+      "id": "fact_010",
+      "title": "Stiftsarchiv St. Peter – prameny salcburských dějin od raného středověku",
+      "text": "Archiv benediktinského opatství sv. Petra patří k nejstarším rakouským archivům a uchovává písemnosti od 8. do 20. století. Mezi jeho mimořádné památky patří Salcburská kniha bratrstev, raně středověký rukopis zapsaný roku 2014 do rakouského národního registru UNESCO Paměť světa. Nejstarší originální listina v archivu pochází z počátku 11. století. Fondy zachycují nejen duchovní život kláštera, ale také správu majetku, místní osobnosti a dějiny širšího Salcburska.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "Erzabtei St. Peter — Stiftsarchiv",
+        "Erzabtei St. Peter — Geschichte des Stifts"
+      ],
+      "map_category": "local_culture",
+      "location": {
+        "name": "Stiftsarchiv St. Peter – orientační bod v klášterním areálu",
+        "address": "St. Peter-Bezirk 1, 5020 Salzburg, Austria",
+        "lat": 47.797128,
+        "lon": 13.044956,
+        "type": "archive",
+        "accuracy": "approximate",
+        "source": "https://www.erzabtei.at/de/kultur/index.asp?dat=Stiftsarchiv"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post, aktuální PLZ-Verzeichnis (DEZ26) a Postlexikon; geografické adresní vazby ověřeny v Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Statistik Austria, část Salzburg, 10.08.2026.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post — Postlexikon a aktuální PLZ-Verzeichnis; RTR jako inventární křížová kontrola.",
+    "postcode_source_dataset": "Österreichische Post PLZ-Verzeichnis (XLSX, DEZ26)",
+    "postcode_source_release": "Dezember 2026",
+    "postcode_source_checked_at": "2026-12-01",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Österreichische Post uvádí PA / Filiale 5020 Salzburg na adrese Südtiroler Platz 1, 5020 Salzburg (oficiální seznam Geschäftsstellen für Großauflieferungen, leden 2026; shodná adresa je uvedena také v oficiálním seznamu Filialen mit Post-Webdruck). Fyzická obec Salzburg je potvrzena Statistik Austria. BEV Adressregister bylo použito jako kompetenční reference, nikoli jako zdroj ověřeného polygonu.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria — Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Teil Salzburg (10.08.2026), a Gemeindeliste Gebietsstand 2026; BEV Adressregister jako autoritativní evidence adres."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post — Postlexikon a aktuální PLZ-Verzeichnis",
+      "url": "https://www.post.at/g/c/postlexikon",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post — Geschäftsstellen für Großauflieferungen, Stand Jänner 2026",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Geschaeftlich/Versenden/Geschaeftsstellen-fuer-Grossauflieferungen-012026.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria — Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Teil Salzburg, 10.08.2026",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_5.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria — Gemeindeliste sortiert nach Gemeindekennziffer, Gebietsstand 2026",
+      "url": "https://www.statistik.at/verzeichnis/reglisten/gemliste_knz.pdf",
+      "type": "official"
+    },
+    {
+      "title": "BEV — Österreichisches Adressregister",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "UNESCO World Heritage Centre — Historic Centre of the City of Salzburg",
+      "url": "https://whc.unesco.org/en/list/784",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Salzburg — Welterbe Salzburger Altstadt",
+      "url": "https://www.stadt-salzburg.at/welterbe-salzburger-altstadt",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Stand 30.06.2025",
+      "url": "https://www.bda.gv.at/dam/jcr%3Ac6dd612e-a5b8-44e0-b6a4-87012ba0488f/Sbg._2024_2228POS_formatiert.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Internationale Stiftung Mozarteum — Mozarts Geburtshaus",
+      "url": "https://mozarteum.at/mozart-museen/mozarts-geburtshaus",
+      "type": "museum"
+    },
+    {
+      "title": "Tourismus Salzburg — Top 10 Sehenswürdigkeiten",
+      "url": "https://www.salzburg.info/de/sehenswertes/top10",
+      "type": "regional"
+    },
+    {
+      "title": "Tourismusverband Piesendorf Niedernsill — Ausflugsziele, GPS-Standorte Salzburg",
+      "url": "https://www.piesendorf.at/pdf/SO_Info_DE_WEB.pdf",
+      "type": "regional"
+    },
+    {
+      "title": "Tourismus Salzburg — Schloss Mirabell & Mirabellgarten",
+      "url": "https://www.salzburg.info/de/reiseinfos/salzburg-a-z/schloss-mirabell-mirabellgarten_az_11350",
+      "type": "regional"
+    },
+    {
+      "title": "Stadtarchiv Salzburg — Die Getreidegasse: Häuser, Geschäfte und Menschen",
+      "url": "https://www.stadt-salzburg.at/publikationen/schriftenreihe-des-archivs-der-stadt-salzburg/bd-30-die-getreidegasse-salzburgs-beruehmteste-strasse-ihre-haeuser-geschaefte-und-menschen",
+      "type": "archive"
+    },
+    {
+      "title": "Tourismus Salzburg — Getreidegasse",
+      "url": "https://www.salzburg.info/en/travel-info/infos/getreidegasse_az_6208",
+      "type": "regional"
+    },
+    {
+      "title": "Salzburger Festspiele — 1920er-Jahre",
+      "url": "https://www.salzburgerfestspiele.at/geschichte/1920er-jahre",
+      "type": "primary"
+    },
+    {
+      "title": "Salzburger Festspiele — Geschichte",
+      "url": "https://www.salzburgerfestspiele.at/geschichte-uebersicht",
+      "type": "primary"
+    },
+    {
+      "title": "Schlossverwaltung Hellbrunn — History of the Historical Park",
+      "url": "https://www.hellbrunn.at/en/historisches/mehr-ueber-den-historischen-park-hellbrunn",
+      "type": "official"
+    },
+    {
+      "title": "Schlossverwaltung Hellbrunn — Official site and address",
+      "url": "https://www.hellbrunn.at/en",
+      "type": "official"
+    },
+    {
+      "title": "Haus der Natur — History",
+      "url": "https://www.hausdernatur.at/en/history.html",
+      "type": "museum"
+    },
+    {
+      "title": "Haus der Natur — Mission and collections",
+      "url": "https://www.hausdernatur.at/en/mission.html",
+      "type": "museum"
+    },
+    {
+      "title": "Erzabtei St. Peter — Geschichte des Stifts",
+      "url": "https://www.erzabtei.at/de/kloster/index.asp?dat=Geschichte",
+      "type": "official"
+    },
+    {
+      "title": "Erzabtei St. Peter — Stiftsarchiv",
+      "url": "https://www.erzabtei.at/de/kultur/index.asp?dat=Stiftsarchiv",
+      "type": "archive"
+    },
+    {
+      "title": "Erzabtei St. Peter — Kontakt und Anschrift",
+      "url": "https://www.erzabtei.at/de/kontakt/index.asp?dat=Impressum&framed=true",
+      "type": "official"
+    },
+    {
+      "title": "Council of Europe — DomQuartier Salzburg, GPS location",
+      "url": "https://www.coe.int/de/web/cultural-routes/-/domquartier-salzburg",
+      "type": "official"
+    },
+    {
+      "title": "Outdooractive / Piesendorf Niedernsill — Erzabtei St. Peter, GPS location",
+      "url": "https://www.outdooractive.com/de/poi/salzburg-und-umgebungsorte/erzabtei-st.-peter-mit-friedhof-katakomben/23757233/",
+      "type": "regional"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap — Getreidegasse location",
+      "url": "https://mapcarta.com/de/26258922",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Südtiroler Platz a hlavní nádraží Salzburg",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Historické centrum Salcburku",
+          "text": "Salcburské historické centrum je od roku 1996 zapsáno na seznamu světového dědictví UNESCO. Je výjimečně dochovaným příkladem církevního městského státu Svaté říše římské: vedle sebe zde stojí monumentální sídla knížecích arcibiskupů, katedrála a kláštery i úzké ulice měšťanského města. Barokní podobu výrazně utvářeli italští architekti Vincenzo Scamozzi a Santino Solari."
+        },
+        {
+          "id": "fact_002",
+          "title": "Pevnost Hohensalzburg",
+          "text": "Pevnost Hohensalzburg vyrůstá nad starým městem na Festungsbergu a patří k nejlépe zachovaným velkým hradním komplexům střední Evropy. Její počátky sahají do roku 1077, kdy salcburský arcibiskup Gebhard zahájil výstavbu opevnění v době sporu o investituru. V dalších staletích byla pevnost rozšiřována a sloužila jako obranné i reprezentační sídlo knížecích arcibiskupů."
+        },
+        {
+          "id": "fact_003",
+          "title": "Erzabtei St. Peter",
+          "text": "Benediktinské opatství sv. Petra založil roku 696 Rupert, biskup z Wormsu, a patří k nejstarším klášterům německy mluvící Evropy s nepřerušenou řeholní tradicí. Dnešní klášterní kostel vznikl ve 12. století a v průběhu času spojil románské, gotické, renesanční, barokní i rokokové prvky. Klášter byl také významným střediskem vzdělanosti: jeho středověká písařská škola vytvořila mimo jiné proslulý Antifonář sv. Petra z doby kolem roku 1160."
+        },
+        {
+          "id": "fact_004",
+          "title": "Mozartovo rodiště",
+          "text": "Wolfgang Amadé Mozart se narodil 27. ledna 1756 v domě č. 9 v ulici Getreidegasse. Rodina zde obývala byt o rozloze přibližně 130 m² ve třetím patře a zůstala v něm až do roku 1773, kdy se přestěhovala do Mozartova domu na dnešním Makartplatz. Mezinárodní nadace Mozarteum zde roku 1880 otevřela muzeum; expozice představuje rodinný život i předměty spojené s Mozartovým dětstvím."
+        },
+        {
+          "id": "fact_005",
+          "title": "Zámek Mirabell a zahrada",
+          "text": "Zámek Mirabell nechal roku 1606 vystavět salcburský knížecí arcibiskup Wolf Dietrich von Raitenau pro Salome Alt. V 18. století získal přestavbou výraznější barokní podobu a jeho slavnostní Mramorový sál se stal reprezentativním prostorem města. Zahrada s pravidelnou kompozicí, sochami, kašnami a průhledy na pevnost patří k nejznámějším salcburským veřejným prostorům."
+        },
+        {
+          "id": "fact_006",
+          "title": "Getreidegasse",
+          "text": "Getreidegasse je doložena v listinách už od poloviny 12. století, tehdy pod staršími podobami jména Tra-, Trab- či Trabe-gasse. Ve vrcholném středověku patřila k obchodním a dopravním centrům města; roku 1407 zde vznikla radnice, která po staletí sloužila jako důležité veřejné centrum měšťanů. Charakter ulice dodnes určují úzké parcely, průchozí domy a cechovní vývěsní štíty."
+        },
+        {
+          "id": "fact_007",
+          "title": "Salzburger Festspiele",
+          "text": "První Salzburger Festspiele byly zahájeny 22. srpna 1920 představením dramatu Jedermann od Huga von Hofmannsthala v režii Maxe Reinhardta na salcburském Domplatz. Původně se počítalo s jiným dílem a představením ve Felsenreitschule, ale poválečný nedostatek stavebního materiálu znemožnil postavit plánovanou tribunu. Festival tak začal před katedrálou a postupně se proměnil v jednu z nejvýznamnějších evropských přehlídek opery, divadla a koncertní hudby."
+        },
+        {
+          "id": "fact_008",
+          "title": "Hellbrunn",
+          "text": "Knížecí arcibiskup Markus Sittikus nechal Hellbrunn vybudovat jako letní zábavní sídlo podle italského vzoru villa suburbana. Stavba podle návrhu Santina Solariho začala v červnu 1613 a hlavní zámecká budova byla dokončena v dubnu 1615. Rozsáhlý areál spojil pozdně renesanční architekturu s parkem, grottami a vodními automaty, které překvapovaly hosty nečekanými proudy vody."
+        },
+        {
+          "id": "fact_009",
+          "title": "Haus der Natur",
+          "text": "Haus der Natur vzniklo roku 1924 z iniciativy přírodovědce Eduarda Paula Tratze jako Nové přírodovědné muzeum; od roku 1936 nese dnešní název. Po připojení Rakouska k nacistické Třetí říši bylo v letech 1938–1945 začleněno do výzkumné organizace SS Ahnenerbe a Tratz se podílel na jejích ideologicky zatížených výzkumných cílech. Po válce muzeum pokračovalo, roku 1959 se přestěhovalo do bývalého uršulinského kláštera a dnes spojuje přírodovědné sbírky a interaktivní Science Center."
+        },
+        {
+          "id": "fact_010",
+          "title": "Stiftsarchiv St. Peter",
+          "text": "Archiv benediktinského opatství sv. Petra patří k nejstarším rakouským archivům a uchovává písemnosti od 8. do 20. století. Mezi jeho mimořádné památky patří Salcburská kniha bratrstev, raně středověký rukopis zapsaný roku 2014 do rakouského národního registru UNESCO Paměť světa. Nejstarší originální listina v archivu pochází z počátku 11. století. Fondy zachycují duchovní život kláštera, správu majetku i dějiny Salcburska."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Südtiroler Platz und Salzburger Hauptbahnhof",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Historisches Zentrum von Salzburg",
+          "text": "Das historische Zentrum Salzburgs gehört seit 1996 zum UNESCO-Welterbe. Es ist ein außergewöhnlich gut erhaltenes Beispiel eines geistlichen Stadtstaates des Heiligen Römischen Reiches: Monumentale Residenzen der Fürsterzbischöfe, Dom und Klöster stehen neben den engen Gassen der Bürgerstadt. Sein barockes Erscheinungsbild wurde wesentlich von den italienischen Architekten Vincenzo Scamozzi und Santino Solari geprägt."
+        },
+        {
+          "id": "fact_002",
+          "title": "Festung Hohensalzburg",
+          "text": "Die Festung Hohensalzburg erhebt sich über der Altstadt auf dem Festungsberg und zählt zu den am besten erhaltenen großen Burganlagen Mitteleuropas. Ihre Anfänge reichen bis 1077 zurück, als Erzbischof Gebhard während des Investiturstreits mit dem Bau der Befestigung begann. In den folgenden Jahrhunderten wurde die Anlage erweitert und diente den Fürsterzbischöfen sowohl als Verteidigungsanlage als auch als repräsentativer Herrschaftssitz."
+        },
+        {
+          "id": "fact_003",
+          "title": "Erzabtei St. Peter",
+          "text": "Die Benediktinerabtei St. Peter wurde 696 von Rupert, Bischof von Worms, gegründet und zählt zu den ältesten Klöstern im deutschen Sprachraum mit ununterbrochener klösterlicher Tradition. Die heutige Stiftskirche entstand im 12. Jahrhundert und vereint romanische, gotische, Renaissance-, Barock- und Rokokoelemente. Das Kloster war auch ein bedeutendes Bildungszentrum: Seine mittelalterliche Schreibschule schuf unter anderem das berühmte Antiphonar von St. Peter aus der Zeit um 1160."
+        },
+        {
+          "id": "fact_004",
+          "title": "Mozarts Geburtshaus",
+          "text": "Wolfgang Amadé Mozart wurde am 27. Januar 1756 im Haus Getreidegasse 9 geboren. Seine Familie bewohnte dort eine rund 130 m² große Wohnung im dritten Stock und blieb bis 1773, als sie in Mozarts Wohnhaus am heutigen Makartplatz zog. Die Internationale Stiftung Mozarteum eröffnete hier 1880 ein Museum. Es zeigt das Familienleben und Gegenstände aus Mozarts Kindheit, darunter seine Kindergeige."
+        },
+        {
+          "id": "fact_005",
+          "title": "Schloss Mirabell und Mirabellgarten",
+          "text": "Fürsterzbischof Wolf Dietrich von Raitenau ließ Schloss Mirabell 1606 für Salome Alt errichten. Im 18. Jahrhundert erhielt es durch Umbauten sein ausgeprägtes barockes Erscheinungsbild; der festliche Marmorsaal wurde zu einem repräsentativen Raum der Stadt. Der Garten mit seiner regelmäßigen Anlage, Skulpturen, Brunnen und Blickachsen zur Festung zählt zu Salzburgs bekanntesten öffentlichen Grünanlagen."
+        },
+        {
+          "id": "fact_006",
+          "title": "Getreidegasse",
+          "text": "Die Getreidegasse ist seit der Mitte des 12. Jahrhunderts urkundlich belegt, damals unter älteren Namensformen wie Tra-, Trab- oder Trabe-gasse. Im Hochmittelalter war sie ein Handels- und Verkehrszentrum der Stadt; 1407 entstand hier das Rathaus, das über Jahrhunderte ein wichtiges öffentliches Zentrum der Bürgerschaft bildete. Bis heute prägen schmale Grundstücke, Durchhäuser und kunstvolle Zunftzeichen das Straßenbild."
+        },
+        {
+          "id": "fact_007",
+          "title": "Salzburger Festspiele",
+          "text": "Die ersten Salzburger Festspiele wurden am 22. August 1920 mit Hugo von Hofmannsthals Schauspiel Jedermann in der Regie von Max Reinhardt auf dem Domplatz eröffnet. Ursprünglich war ein anderes Werk und eine Aufführung in der Felsenreitschule geplant, doch nach dem Krieg fehlte das Bauholz für die vorgesehene Tribüne. So begann das Festival vor dem Dom und entwickelte sich zu einem der bedeutendsten europäischen Ereignisse für Oper, Schauspiel und Konzert."
+        },
+        {
+          "id": "fact_008",
+          "title": "Hellbrunn",
+          "text": "Fürsterzbischof Markus Sittikus ließ Hellbrunn als sommerlichen Lustsitz nach dem italienischen Vorbild einer Villa suburbana errichten. Der Bau nach Plänen von Santino Solari begann im Juni 1613; das Schloss war bereits im April 1615 fertiggestellt. Die weitläufige Anlage verbindet spätrenaissancezeitliche Architektur mit Park, Grotten und mechanischen Wasserspielen, die Gäste mit überraschenden Wasserstößen unterhielten."
+        },
+        {
+          "id": "fact_009",
+          "title": "Haus der Natur",
+          "text": "Das Haus der Natur wurde 1924 auf Initiative des Naturforschers Eduard Paul Tratz als Neues Naturkundemuseum gegründet und erhielt 1936 seinen heutigen Namen. Nach dem „Anschluss“ Österreichs an das nationalsozialistische Deutschland wurde es 1938–1945 in die SS-Forschungsorganisation Ahnenerbe eingegliedert; Tratz wirkte an deren ideologisch geprägten Forschungszielen mit. Nach dem Krieg setzte das Museum seine Arbeit fort, übersiedelte 1959 in das ehemalige Ursulinenkloster und verbindet heute naturwissenschaftliche Sammlungen mit einem Science Center."
+        },
+        {
+          "id": "fact_010",
+          "title": "Stiftsarchiv St. Peter",
+          "text": "Das Archiv der Benediktinerabtei St. Peter zählt zu den ältesten Archiven Österreichs und bewahrt Schriftstücke aus dem 8. bis 20. Jahrhundert. Zu seinen herausragenden Beständen gehört das Salzburger Verbrüderungsbuch, eine frühmittelalterliche Handschrift, die 2014 in das österreichische nationale UNESCO-Register „Memory of the World“ aufgenommen wurde. Die älteste Originalurkunde des Archivs stammt aus dem frühen 11. Jahrhundert. Die Bestände dokumentieren Klosterleben, Grundherrschaft und die Geschichte des Salzburger Landes."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Südtiroler Platz and Salzburg Main Station",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Historic Centre of Salzburg",
+          "text": "Salzburg’s historic centre has been on the UNESCO World Heritage List since 1996. It is an exceptionally well-preserved example of an ecclesiastical city-state of the Holy Roman Empire: the monumental residences of the prince-archbishops, the cathedral and monasteries stand alongside the narrow streets of the burgher town. Italian architects Vincenzo Scamozzi and Santino Solari played a major role in shaping its Baroque appearance."
+        },
+        {
+          "id": "fact_002",
+          "title": "Hohensalzburg Fortress",
+          "text": "Hohensalzburg Fortress rises above the old town on the Festungsberg and is one of Central Europe’s best-preserved large castle complexes. Its origins date to 1077, when Archbishop Gebhard began building the fortifications during the Investiture Controversy. The complex was expanded over subsequent centuries and served the prince-archbishops both as a defensive stronghold and as a representative seat of power."
+        },
+        {
+          "id": "fact_003",
+          "title": "St Peter’s Archabbey",
+          "text": "The Benedictine abbey of St Peter was founded in 696 by Rupert, Bishop of Worms, and is among the oldest monasteries in the German-speaking world with an unbroken monastic tradition. The present abbey church dates from the 12th century and combines Romanesque, Gothic, Renaissance, Baroque and Rococo elements. The monastery was also a centre of learning: its medieval scriptorium produced, among other works, the celebrated Antiphonary of St Peter, dating from around 1160."
+        },
+        {
+          "id": "fact_004",
+          "title": "Mozart’s Birthplace",
+          "text": "Wolfgang Amadé Mozart was born on 27 January 1756 at Getreidegasse 9. His family lived in an apartment of about 130 m² on the building’s third floor until 1773, when they moved to Mozart’s Residence at today’s Makartplatz. The International Mozarteum Foundation opened a museum here in 1880. It presents the family’s domestic life and objects associated with Mozart’s childhood, including his childhood violin."
+        },
+        {
+          "id": "fact_005",
+          "title": "Mirabell Palace and Gardens",
+          "text": "Prince-Archbishop Wolf Dietrich von Raitenau had Mirabell Palace built for Salome Alt in 1606. Alterations in the 18th century gave it a more distinctly Baroque appearance, and its ceremonial Marble Hall became a representative venue for the city. The garden, with its formal layout, sculptures, fountains and views towards the fortress, is one of Salzburg’s best-known public spaces."
+        },
+        {
+          "id": "fact_006",
+          "title": "Getreidegasse",
+          "text": "Getreidegasse is documented in records from the mid-12th century, under earlier forms of its name such as Tra-, Trab- or Trabe-gasse. In the High Middle Ages it was a centre of trade and movement; the town hall was established here in 1407 and served for centuries as an important civic building. Narrow plots, through-houses connecting parallel streets and ornate guild signs still define the street’s character."
+        },
+        {
+          "id": "fact_007",
+          "title": "Salzburg Festival",
+          "text": "The first Salzburg Festival opened on 22 August 1920 with Hugo von Hofmannsthal’s play Jedermann, directed by Max Reinhardt, on Domplatz. The original plan called for a different work and a performance in the Felsenreitschule, but post-war shortages made it impossible to obtain the timber for the planned seating stand. The festival therefore began in front of the cathedral and gradually became one of Europe’s leading events for opera, theatre and concerts."
+        },
+        {
+          "id": "fact_008",
+          "title": "Hellbrunn Palace and Trick Fountains",
+          "text": "Prince-Archbishop Markus Sittikus commissioned Hellbrunn as a summer pleasure palace inspired by the Italian villa suburbana. Construction to designs by Santino Solari began in June 1613, and the main palace building was completed in April 1615. The extensive estate combines late-Renaissance architecture with gardens, grottoes and mechanical water features that surprised guests with unexpected jets of water."
+        },
+        {
+          "id": "fact_009",
+          "title": "Haus der Natur",
+          "text": "Haus der Natur was founded in 1924 by naturalist Eduard Paul Tratz as the New Natural History Museum; it adopted its present name in 1936. After Austria’s annexation by Nazi Germany, the museum was incorporated into the SS research organisation Ahnenerbe from 1938 to 1945, and Tratz contributed to its ideologically driven research aims. The museum continued after the war, moved to the former Ursuline convent in 1959 and today combines natural-science collections with an interactive Science Center."
+        },
+        {
+          "id": "fact_010",
+          "title": "St Peter’s Abbey Archive",
+          "text": "The archive of the Benedictine abbey of St Peter is among Austria’s oldest archives and preserves written records from the 8th to the 20th centuries. One of its outstanding treasures is the Salzburg Book of Fraternities, an early-medieval manuscript added to Austria’s national UNESCO Memory of the World Register in 2014. The archive’s oldest original charter dates from the early 11th century. Its holdings document monastic life, estate administration and the history of the Salzburg region."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Südtiroler Platz y estación central de Salzburgo",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Centro histórico de Salzburgo",
+          "text": "El centro histórico de Salzburgo forma parte del Patrimonio Mundial de la UNESCO desde 1996. Es un ejemplo excepcionalmente bien conservado de ciudad-estado eclesiástica del Sacro Imperio Romano Germánico: las residencias monumentales de los príncipes-arzobispos, la catedral y los monasterios conviven con las calles estrechas de la ciudad burguesa. Los arquitectos italianos Vincenzo Scamozzi y Santino Solari contribuyeron decisivamente a su aspecto barroco."
+        },
+        {
+          "id": "fact_002",
+          "title": "Fortaleza de Hohensalzburg",
+          "text": "La fortaleza de Hohensalzburg se alza sobre el casco antiguo, en el Festungsberg, y es uno de los grandes complejos fortificados mejor conservados de Europa central. Sus orígenes se remontan a 1077, cuando el arzobispo Gebhard inició la construcción de las fortificaciones durante la Querella de las Investiduras. El recinto se amplió en los siglos siguientes y sirvió a los príncipes-arzobispos como defensa y residencia representativa."
+        },
+        {
+          "id": "fact_003",
+          "title": "Abadía de San Pedro",
+          "text": "La abadía benedictina de San Pedro fue fundada en 696 por Ruperto, obispo de Worms, y figura entre los monasterios más antiguos del ámbito germanófono con continuidad monástica ininterrumpida. La iglesia abacial actual data del siglo XII y reúne elementos románicos, góticos, renacentistas, barrocos y rococó. El monasterio fue también un centro de aprendizaje: su scriptorium medieval produjo, entre otras obras, el célebre Antifonario de San Pedro, de alrededor de 1160."
+        },
+        {
+          "id": "fact_004",
+          "title": "Casa natal de Mozart",
+          "text": "Wolfgang Amadé Mozart nació el 27 de enero de 1756 en el número 9 de Getreidegasse. Su familia vivió allí, en un apartamento de unos 130 m² en la tercera planta, hasta 1773, cuando se trasladó a la residencia de Mozart en la actual Makartplatz. La Fundación Internacional Mozarteum abrió un museo en la casa en 1880, con objetos de la vida familiar y de la infancia del compositor, entre ellos su violín infantil."
+        },
+        {
+          "id": "fact_005",
+          "title": "Palacio y jardines de Mirabell",
+          "text": "El príncipe-arzobispo Wolf Dietrich von Raitenau mandó construir el palacio de Mirabell en 1606 para Salome Alt. Las reformas del siglo XVIII le dieron un marcado aspecto barroco y su Sala de Mármol se convirtió en un espacio ceremonial de la ciudad. El jardín, con su trazado geométrico, esculturas, fuentes y vistas hacia la fortaleza, es uno de los espacios públicos más conocidos de Salzburgo."
+        },
+        {
+          "id": "fact_006",
+          "title": "Getreidegasse",
+          "text": "Getreidegasse aparece en documentos desde mediados del siglo XII, bajo formas antiguas como Tra-, Trab- o Trabe-gasse. En la Alta Edad Media fue un centro comercial y de tránsito; en 1407 se estableció allí el ayuntamiento, que durante siglos fue un importante edificio cívico. Las parcelas estrechas, las casas pasantes que conectan calles paralelas y los elaborados rótulos gremiales siguen definiendo su carácter."
+        },
+        {
+          "id": "fact_007",
+          "title": "Festival de Salzburgo",
+          "text": "El primer Festival de Salzburgo se inauguró el 22 de agosto de 1920 con la obra Jedermann, de Hugo von Hofmannsthal, dirigida por Max Reinhardt, en la Domplatz. El plan inicial contemplaba otra obra y una representación en la Felsenreitschule, pero la escasez de madera tras la guerra impidió construir la tribuna prevista. Así, el festival comenzó frente a la catedral y acabó convirtiéndose en uno de los grandes acontecimientos europeos de ópera, teatro y conciertos."
+        },
+        {
+          "id": "fact_008",
+          "title": "Palacio de Hellbrunn y sus fuentes sorpresa",
+          "text": "El príncipe-arzobispo Markus Sittikus encargó Hellbrunn como residencia estival de recreo inspirada en la villa suburbana italiana. Las obras, diseñadas por Santino Solari, comenzaron en junio de 1613 y el edificio principal quedó terminado en abril de 1615. El amplio conjunto combina arquitectura renacentista tardía, jardines, grutas y mecanismos hidráulicos que sorprendían a los invitados con chorros de agua inesperados."
+        },
+        {
+          "id": "fact_009",
+          "title": "Haus der Natur",
+          "text": "Haus der Natur fue fundado en 1924 por el naturalista Eduard Paul Tratz como Nuevo Museo de Historia Natural y adoptó su nombre actual en 1936. Tras la anexión de Austria a la Alemania nazi, entre 1938 y 1945 quedó integrado en la organización de investigación de las SS Ahnenerbe, y Tratz participó en sus objetivos científicos de carácter ideológico. Tras la guerra continuó su actividad, se trasladó en 1959 al antiguo convento de las ursulinas y hoy combina colecciones científicas con un centro interactivo de ciencia."
+        },
+        {
+          "id": "fact_010",
+          "title": "Archivo de la abadía de San Pedro",
+          "text": "El archivo de la abadía benedictina de San Pedro es uno de los más antiguos de Austria y conserva documentos de los siglos VIII al XX. Entre sus piezas destacadas figura el Libro de hermandades de Salzburgo, un manuscrito altomedieval incorporado en 2014 al registro nacional austríaco de la UNESCO Memoria del Mundo. El documento original más antiguo del archivo data de comienzos del siglo XI. Sus fondos documentan la vida monástica, la administración de propiedades y la historia regional."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Südtiroler Platz et gare centrale de Salzbourg",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Centre historique de Salzbourg",
+          "text": "Le centre historique de Salzbourg est inscrit au patrimoine mondial de l’UNESCO depuis 1996. Il constitue un exemple exceptionnellement bien conservé de cité-État ecclésiastique du Saint-Empire romain germanique : les résidences monumentales des princes-archevêques, la cathédrale et les monastères côtoient les ruelles étroites de la ville bourgeoise. Les architectes italiens Vincenzo Scamozzi et Santino Solari ont largement façonné son visage baroque."
+        },
+        {
+          "id": "fact_002",
+          "title": "Forteresse de Hohensalzburg",
+          "text": "La forteresse de Hohensalzburg domine la vieille ville depuis le Festungsberg et compte parmi les grands ensembles fortifiés les mieux conservés d’Europe centrale. Ses origines remontent à 1077, lorsque l’archevêque Gebhard entreprit la construction des fortifications pendant la querelle des Investitures. Agrandi au fil des siècles, le site servit aux princes-archevêques à la fois de défense et de résidence de représentation."
+        },
+        {
+          "id": "fact_003",
+          "title": "Abbaye Saint-Pierre",
+          "text": "L’abbaye bénédictine Saint-Pierre fut fondée en 696 par Rupert, évêque de Worms, et figure parmi les plus anciens monastères de l’espace germanophone à avoir conservé une continuité monastique ininterrompue. L’église abbatiale actuelle date du XIIe siècle et associe des éléments romans, gothiques, Renaissance, baroques et rococo. Le monastère fut aussi un centre de savoir : son scriptorium médiéval produisit notamment le célèbre Antiphonaire de Saint-Pierre, vers 1160."
+        },
+        {
+          "id": "fact_004",
+          "title": "Maison natale de Mozart",
+          "text": "Wolfgang Amadé Mozart est né le 27 janvier 1756 au numéro 9 de la Getreidegasse. Sa famille occupait au troisième étage un appartement d’environ 130 m² et y demeura jusqu’en 1773, avant de déménager dans la résidence de Mozart, sur l’actuelle Makartplatz. La Fondation internationale Mozarteum y ouvrit un musée en 1880, présentant la vie familiale et des objets liés à l’enfance du compositeur, dont son violon d’enfant."
+        },
+        {
+          "id": "fact_005",
+          "title": "Palais et jardins de Mirabell",
+          "text": "Le prince-archevêque Wolf Dietrich von Raitenau fit construire le palais de Mirabell en 1606 pour Salome Alt. Les transformations du XVIIIe siècle lui donnèrent une apparence baroque plus affirmée et sa salle de marbre devint un espace de représentation de la ville. Le jardin, avec son tracé régulier, ses sculptures, ses fontaines et ses perspectives sur la forteresse, est l’un des espaces publics les plus connus de Salzbourg."
+        },
+        {
+          "id": "fact_006",
+          "title": "Getreidegasse",
+          "text": "La Getreidegasse est attestée dans les documents dès le milieu du XIIe siècle, sous des formes anciennes telles que Tra-, Trab- ou Trabe-gasse. Au haut Moyen Âge, elle constituait un centre de commerce et de circulation ; l’hôtel de ville y fut établi en 1407 et resta pendant des siècles un bâtiment civique majeur. Les parcelles étroites, les maisons traversantes reliant deux rues et les enseignes ouvragées des corporations définissent encore son caractère."
+        },
+        {
+          "id": "fact_007",
+          "title": "Festival de Salzbourg",
+          "text": "Le premier Festival de Salzbourg s’ouvrit le 22 août 1920 sur la Domplatz avec Jedermann, pièce de Hugo von Hofmannsthal mise en scène par Max Reinhardt. Le projet initial prévoyait une autre œuvre et une représentation à la Felsenreitschule, mais le manque de bois après la guerre empêcha la construction des gradins prévus. Le festival commença donc devant la cathédrale avant de devenir l’un des grands rendez-vous européens de l’opéra, du théâtre et du concert."
+        },
+        {
+          "id": "fact_008",
+          "title": "Château de Hellbrunn et jeux d’eau",
+          "text": "Le prince-archevêque Markus Sittikus fit construire Hellbrunn comme résidence estivale de plaisance, inspirée de la villa suburbana italienne. Les travaux, conçus par Santino Solari, commencèrent en juin 1613 et le bâtiment principal fut achevé en avril 1615. Le vaste domaine associe architecture de la fin de la Renaissance, jardins, grottes et jeux d’eau mécaniques qui surprenaient les invités par des jets inattendus."
+        },
+        {
+          "id": "fact_009",
+          "title": "Haus der Natur",
+          "text": "Le Haus der Natur fut fondé en 1924 par le naturaliste Eduard Paul Tratz sous le nom de Nouveau musée d’histoire naturelle ; il prit son nom actuel en 1936. Après l’annexion de l’Autriche à l’Allemagne nazie, il fut intégré de 1938 à 1945 à l’organisation de recherche SS Ahnenerbe, et Tratz participa à ses objectifs de recherche idéologiquement orientés. Après la guerre, le musée poursuivit ses activités, s’installa en 1959 dans l’ancien couvent des Ursulines et associe aujourd’hui collections scientifiques et centre interactif de sciences."
+        },
+        {
+          "id": "fact_010",
+          "title": "Archives de l’abbaye Saint-Pierre",
+          "text": "Les archives de l’abbaye bénédictine Saint-Pierre comptent parmi les plus anciennes d’Autriche et conservent des documents du VIIIe au XXe siècle. Elles possèdent notamment le Livre des confraternités de Salzbourg, manuscrit du haut Moyen Âge inscrit en 2014 au registre national autrichien Mémoire du monde de l’UNESCO. Le plus ancien acte original conservé date du début du XIe siècle. Les fonds documentent la vie monastique, la gestion des domaines et l’histoire de la région de Salzbourg."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Südtiroler Platz e stazione centrale di Salisburgo",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Centro storico di Salisburgo",
+          "text": "Il centro storico di Salisburgo è iscritto nella Lista del Patrimonio mondiale UNESCO dal 1996. È un esempio eccezionalmente ben conservato di città-stato ecclesiastica del Sacro Romano Impero: le residenze monumentali dei principi-arcivescovi, la cattedrale e i monasteri convivono con le strette vie della città borghese. Gli architetti italiani Vincenzo Scamozzi e Santino Solari contribuirono in modo decisivo al suo aspetto barocco."
+        },
+        {
+          "id": "fact_002",
+          "title": "Fortezza di Hohensalzburg",
+          "text": "La fortezza di Hohensalzburg domina il centro storico dal Festungsberg ed è uno dei grandi complessi fortificati meglio conservati dell’Europa centrale. Le sue origini risalgono al 1077, quando l’arcivescovo Gebhard avviò la costruzione delle fortificazioni durante la lotta per le investiture. Nei secoli successivi il complesso fu ampliato e servì ai principi-arcivescovi sia come difesa sia come residenza rappresentativa."
+        },
+        {
+          "id": "fact_003",
+          "title": "Abbazia di San Pietro",
+          "text": "L’abbazia benedettina di San Pietro fu fondata nel 696 da Ruperto, vescovo di Worms, ed è tra i monasteri più antichi dell’area germanofona con una continuità monastica ininterrotta. L’attuale chiesa abbaziale risale al XII secolo e riunisce elementi romanici, gotici, rinascimentali, barocchi e rococò. Il monastero fu anche un centro di cultura: il suo scriptorium medievale produsse, tra le altre opere, il celebre Antifonario di San Pietro, databile intorno al 1160."
+        },
+        {
+          "id": "fact_004",
+          "title": "Casa natale di Mozart",
+          "text": "Wolfgang Amadé Mozart nacque il 27 gennaio 1756 al numero 9 della Getreidegasse. La famiglia abitò fino al 1773 in un appartamento di circa 130 m² al terzo piano, prima di trasferirsi nella residenza di Mozart nell’attuale Makartplatz. La Fondazione Internazionale Mozarteum aprì qui un museo nel 1880, con testimonianze della vita familiare e oggetti legati all’infanzia del compositore, tra cui il suo violino da bambino."
+        },
+        {
+          "id": "fact_005",
+          "title": "Palazzo e giardini Mirabell",
+          "text": "Il principe-arcivescovo Wolf Dietrich von Raitenau fece costruire il palazzo Mirabell nel 1606 per Salome Alt. Le trasformazioni del XVIII secolo gli conferirono un marcato aspetto barocco e la Sala dei Marmi divenne uno spazio rappresentativo della città. Il giardino, con la sua disposizione geometrica, le sculture, le fontane e le prospettive verso la fortezza, è uno degli spazi pubblici più noti di Salisburgo."
+        },
+        {
+          "id": "fact_006",
+          "title": "Getreidegasse",
+          "text": "La Getreidegasse è attestata nei documenti dalla metà del XII secolo, con forme più antiche del nome come Tra-, Trab- o Trabe-gasse. Nell’Alto Medioevo fu un centro commerciale e di transito; nel 1407 vi fu istituito il municipio, per secoli importante edificio civico. Ancora oggi la via è caratterizzata da lotti stretti, case passanti che collegano strade parallele e insegne artistiche delle corporazioni."
+        },
+        {
+          "id": "fact_007",
+          "title": "Festival di Salisburgo",
+          "text": "Il primo Festival di Salisburgo fu inaugurato il 22 agosto 1920 con Jedermann di Hugo von Hofmannsthal, diretto da Max Reinhardt, sulla Domplatz. Il progetto iniziale prevedeva un’altra opera e una rappresentazione nella Felsenreitschule, ma la carenza di legname nel dopoguerra impedì di costruire la tribuna prevista. Il festival iniziò così davanti alla cattedrale e divenne progressivamente uno dei maggiori appuntamenti europei di opera, teatro e concerti."
+        },
+        {
+          "id": "fact_008",
+          "title": "Palazzo di Hellbrunn e giochi d’acqua",
+          "text": "Il principe-arcivescovo Markus Sittikus fece costruire Hellbrunn come residenza estiva di piacere ispirata alla villa suburbana italiana. I lavori, su progetto di Santino Solari, iniziarono nel giugno 1613 e il corpo principale del palazzo fu completato nell’aprile 1615. L’ampio complesso unisce architettura tardo-rinascimentale, giardini, grotte e giochi d’acqua meccanici che sorprendevano gli ospiti con getti d’acqua improvvisi."
+        },
+        {
+          "id": "fact_009",
+          "title": "Haus der Natur",
+          "text": "Haus der Natur fu fondato nel 1924 dal naturalista Eduard Paul Tratz come Nuovo Museo di Storia Naturale e assunse il nome attuale nel 1936. Dopo l’annessione dell’Austria alla Germania nazista, dal 1938 al 1945 fu integrato nell’organizzazione di ricerca delle SS Ahnenerbe e Tratz partecipò ai suoi obiettivi scientifici ideologicamente orientati. Dopo la guerra il museo proseguì l’attività, si trasferì nel 1959 nell’ex convento delle Orsoline e oggi unisce collezioni scientifiche e un centro interattivo di scienze."
+        },
+        {
+          "id": "fact_010",
+          "title": "Archivio dell’abbazia di San Pietro",
+          "text": "L’archivio dell’abbazia benedettina di San Pietro è tra i più antichi dell’Austria e conserva documenti dall’VIII al XX secolo. Tra i suoi tesori figura il Libro delle confraternite di Salisburgo, manoscritto altomedievale inserito nel 2014 nel registro nazionale austriaco UNESCO Memoria del mondo. Il più antico documento originale conservato risale all’inizio dell’XI secolo. I fondi raccontano la vita monastica, l’amministrazione dei possedimenti e la storia della regione."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Südtiroler Platz en het centraal station van Salzburg",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Historisch centrum van Salzburg",
+          "text": "Het historische centrum van Salzburg staat sinds 1996 op de Werelderfgoedlijst van UNESCO. Het is een uitzonderlijk goed bewaard voorbeeld van een kerkelijke stadstaat binnen het Heilige Roomse Rijk: de monumentale residenties van de prins-aartsbisschoppen, de kathedraal en kloosters staan naast de smalle straten van de burgerstad. De Italiaanse architecten Vincenzo Scamozzi en Santino Solari bepaalden in belangrijke mate het barokke stadsbeeld."
+        },
+        {
+          "id": "fact_002",
+          "title": "Festung Hohensalzburg",
+          "text": "De vesting Hohensalzburg torent boven de oude stad uit vanaf de Festungsberg en is een van de best bewaarde grote burchtcomplexen van Centraal-Europa. De oorsprong gaat terug tot 1077, toen aartsbisschop Gebhard tijdens de Investituurstrijd met de bouw van de verdedigingswerken begon. In de eeuwen daarna werd het complex uitgebreid en diende het de prins-aartsbisschoppen als verdedigingswerk en representatieve residentie."
+        },
+        {
+          "id": "fact_003",
+          "title": "Aartsabdij Sint-Pieter",
+          "text": "De benedictijnerabdij Sint-Pieter werd in 696 gesticht door Rupert, bisschop van Worms, en behoort tot de oudste kloosters in het Duitstalige gebied met een ononderbroken kloostertraditie. De huidige abdijkerk dateert uit de twaalfde eeuw en verenigt romaanse, gotische, renaissance-, barok- en rococo-elementen. Het klooster was ook een centrum van geleerdheid: het middeleeuwse scriptorium vervaardigde onder meer het beroemde Antifonarium van Sint-Pieter, van omstreeks 1160."
+        },
+        {
+          "id": "fact_004",
+          "title": "Geboortehuis van Mozart",
+          "text": "Wolfgang Amadé Mozart werd op 27 januari 1756 geboren in Getreidegasse 9. Zijn familie woonde tot 1773 in een appartement van ongeveer 130 m² op de derde verdieping; daarna verhuisde zij naar Mozarts woning aan het huidige Makartplatz. De Internationale Mozarteumstichting opende hier in 1880 een museum. Het toont het gezinsleven en voorwerpen uit Mozarts jeugd, waaronder zijn kinderviool."
+        },
+        {
+          "id": "fact_005",
+          "title": "Slot Mirabell en de tuinen",
+          "text": "Prins-aartsbisschop Wolf Dietrich von Raitenau liet Slot Mirabell in 1606 bouwen voor Salome Alt. Door verbouwingen in de achttiende eeuw kreeg het zijn uitgesproken barokke uitstraling; de feestelijke Marmeren Zaal werd een representatieve ruimte van de stad. De tuin met zijn symmetrische aanleg, beelden, fonteinen en zichtlijnen naar de vesting is een van de bekendste openbare plekken van Salzburg."
+        },
+        {
+          "id": "fact_006",
+          "title": "Getreidegasse",
+          "text": "De Getreidegasse wordt vanaf het midden van de twaalfde eeuw in documenten genoemd, aanvankelijk onder oudere naamvormen als Tra-, Trab- of Trabe-gasse. In de hoge middeleeuwen was het een centrum van handel en verkeer; in 1407 werd hier het stadhuis gevestigd, eeuwenlang een belangrijk openbaar gebouw voor de burgerij. Smalle percelen, doorgangshuizen die twee straten verbinden en sierlijke gildeborden bepalen nog altijd het straatbeeld."
+        },
+        {
+          "id": "fact_007",
+          "title": "Salzburger Festspiele",
+          "text": "De eerste Salzburger Festspiele begonnen op 22 augustus 1920 met Jedermann van Hugo von Hofmannsthal, geregisseerd door Max Reinhardt, op de Domplatz. Oorspronkelijk waren een ander werk en een uitvoering in de Felsenreitschule gepland, maar door het naoorlogse tekort aan hout kon de voorziene tribune niet worden gebouwd. Zo begon het festival voor de kathedraal; later groeide het uit tot een van Europa’s belangrijkste evenementen voor opera, toneel en concerten."
+        },
+        {
+          "id": "fact_008",
+          "title": "Slot Hellbrunn en de waterspelen",
+          "text": "Prins-aartsbisschop Markus Sittikus liet Hellbrunn bouwen als zomerverblijf voor ontspanning, naar het voorbeeld van de Italiaanse villa suburbana. De bouw naar ontwerp van Santino Solari begon in juni 1613; het hoofdgebouw was al in april 1615 voltooid. Het uitgestrekte domein combineert laat-renaissancearchitectuur met tuinen, grotten en mechanische waterspelen die gasten verrasten met onverwachte waterstralen."
+        },
+        {
+          "id": "fact_009",
+          "title": "Haus der Natur",
+          "text": "Haus der Natur werd in 1924 op initiatief van natuuronderzoeker Eduard Paul Tratz opgericht als het Nieuwe Natuurhistorische Museum; sinds 1936 draagt het de huidige naam. Na de annexatie van Oostenrijk door nazi-Duitsland werd het museum van 1938 tot 1945 opgenomen in de SS-onderzoeksorganisatie Ahnenerbe; Tratz werkte mee aan de ideologisch gekleurde onderzoeksdoelen daarvan. Na de oorlog zette het museum zijn werk voort, verhuisde in 1959 naar het voormalige Ursulinenklooster en combineert tegenwoordig natuurwetenschappelijke collecties met een interactief Science Center."
+        },
+        {
+          "id": "fact_010",
+          "title": "Archief van de abdij Sint-Pieter",
+          "text": "Het archief van de benedictijnerabdij Sint-Pieter behoort tot de oudste archieven van Oostenrijk en bewaart documenten uit de achtste tot en met de twintigste eeuw. Een bijzonder bezit is het Salzburger Verbrüderungsbuch, een vroegmiddeleeuws handschrift dat in 2014 werd opgenomen in het Oostenrijkse nationale UNESCO-register Memory of the World. De oudste originele oorkonde in het archief dateert uit het begin van de elfde eeuw. De collecties documenteren het kloosterleven, het beheer van landgoederen en de geschiedenis van de regio Salzburg."
+        }
+      ]
+    }
+  }
 }
