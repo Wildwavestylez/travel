@@ -279,3 +279,19 @@
 - Kanonické poštovní údaje: Vrbičany, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9538 zachováno.
 
 **41121 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41131**.
+
+
+### 41131 — Velemín — PASS
+
+**Supabase ID 9539.** Zkontrolováno všech 5 faktů a všech sedm jazykových verzí: kostel sv. Martina s hrobkou Zdeňka Kašpara Kaplíře, tvrz v Bílém Újezdě, zaniklá tvrz Velemín a Chlumecká cesta, Mannsteinův kámen připomínající událost sedmileté války a Šimrova lípa. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Oprava správních údajů:** top-level souřadnice se lišily od kanonického `content.representative_point`; sjednoceny na 50.537585, 13.9783606. `city` a `municipality` Velemín, `district=null` byly správné a zůstaly beze změny.
+
+**Závěrečný read-back:**
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Velemín, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9539 zachováno.
+
+**41131 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41132**.
