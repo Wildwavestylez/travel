@@ -377,3 +377,19 @@
 - Kanonické poštovní údaje: Úštěk, okres Litoměřice, Ústecký kraj; district Úštěk-České Předměstí. Status `validated`, `data_version=1`, ID 9544 zachováno.
 
 **41145 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41146**.
+
+
+### 41146 — Liběšice — PASS
+
+**Supabase ID 9545.** Zkontrolováno všech 5 faktů a všech sedm jazykových verzí: jezuitská rezidence a pobyt Bohuslava Balbína, kostel Nanebevzetí Panny Marie, hřbitovní kaple sv. Františka Xaverského, starší tvrz a renesanční zámek a zámecký park s barokními plastikami a secesním skleníkem. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Správní údaje:** top-level city/municipality Liběšice, district null a souřadnice odpovídají kanonickému JSON; bez změn. Identifikace Balíkovny 41146 na adrese Liběšice čp. 125 a geografické pokrytí 206 adresních míst v jedné obci a části obce jsou doloženy v ověření.
+
+**Závěrečný read-back:**
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Liběšice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9545 zachováno.
+
+**41146 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41147**.
