@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746 a 40747 obsahově a správně uzavřeny PASS; pokračovat od 40751. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747 a 40751 obsahově a správně uzavřeny PASS; pokračovat od 40752. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -864,5 +864,31 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9507 zachováno.
 - **40747 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40751**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 36. Obsahový a správní audit PSČ 40751 — 2026-12-01
+
+**40751 / Supabase ID 9508 je uzavřeno jako PASS.** Záznam obsahuje 4 fakta a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Pošta 40751 je v Rybništi na adrese Rybniště 230; řídící pobočkou je Varnsdorf 40747.
+- Obec má také samostatnou část Nová Chřibská, která do PSČ 40751 nepatří. RÚIAN snapshot eviduje 273 adresních míst pouze v části Rybniště.
+- Top-level district i content.district byly sjednoceny na Rybniště a district_type nastaven na municipal_part. Ověřený access_point zůstal beze změny.
+
+### Obsahová a zdrojová revize
+- **fact_002 — železniční stanice Rybniště:** location.source změněn z obecného wiki záznamu na specializovanou železniční databázi Stellwerke; zdroj byl propojen také v fact.sources.
+- Ostatní tři fakty a jejich polohy zůstaly beze změny.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40751
+- 4 fakta; všech 7 jazyků má 4/4 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9508 zachováno.
+- **40751 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40752**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
