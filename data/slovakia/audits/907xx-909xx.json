@@ -71,7 +71,7 @@
       "postcode": "90842",
       "status": "validated",
       "facts": 5,
-      "null_fact_locations": 4,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
@@ -232,21 +232,21 @@
       "postcode": "90880",
       "status": "validated",
       "facts": 8,
-      "null_fact_locations": 4,
+      "null_fact_locations": 1,
       "geographic_test_data": true
     },
     {
       "postcode": "90885",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 4,
+      "null_fact_locations": 1,
       "geographic_test_data": true
     },
     {
       "postcode": "90901",
       "status": "validated",
       "facts": 12,
-      "null_fact_locations": 4,
+      "null_fact_locations": 0,
       "geographic_test_data": true
     }
   ],
@@ -308,9 +308,9 @@
     "coordinates": {
       "result": "REVIEW REQUIRED",
       "notes": [
-        "Nine location-resolution batches have completed. Fifty-six null locations were resolved with named physical or representative points and direct location-source URLs; 90877 had no nulls, and the latest batch resolved both remaining facts in 90878 and the landscape fact in 90879.",
-        "Still open in reviewed postcodes: 90701 fact_004/fact_008; 90801 fact_005; 90842 fact_001/fact_003/fact_004/fact_005; 90843 fact_003; 90847 fact_004; 90848 fact_006; 90861 fact_007; 90862 fact_006; 90865 fact_003/fact_005/fact_006; 90871 fact_007; 90874 fact_006; 90875 fact_002; 90876 fact_002.",
-        "35 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
+        "Ten location-resolution batches have completed. Seventy-three of the original 91 null fact locations have now been resolved (80.2%). The latest batch resolved all four remaining facts in 90842 using the church, Marian column, chapel-area orientation point and parish memorial point.",
+        "18 facts still have location=null. The exact unresolved IDs are listed in null_location_resolution.remaining_in_reviewed_postcodes; these are intentional holds where the physical subject, a principal point among several sites, or a defensible representative point still needs verification.",
+        "No unresolved null was filled with an arbitrary municipality centroid. Representative points are explicitly named and use area_representative or approximate accuracy; historical birthplaces use a clearly labelled public orientation point rather than claiming the exact house."
       ]
     },
     "factual_and_source_review": {
@@ -339,21 +339,19 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "Continue resolving null fact locations in small postcode batches, prioritizing specific physical objects and verified public orientation points; leave null only when no responsible point can be established.",
+    "Continue the remaining 18 location cases in small batches, prioritizing direct evidence for named archaeological sites, historic infrastructure and natural protected areas.",
     "Complete authoritative postal/geographic address evidence for the 20 records with geographic_test_data=false and verify full coverage for the remaining ten.",
     "Finish remaining material cross-postcode checks and final record-level PASS decisions.",
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
-    "resolved_total": 56,
-    "resolved_in_last_batch": 3,
-    "remaining_null_locations": 35,
+    "resolved_total": 73,
+    "resolved_in_last_batch": 4,
+    "remaining_null_locations": 18,
     "completed_postcodes": [
-      "90701",
       "90703",
-      "90801",
       "90841",
-      "90843",
+      "90842",
       "90844",
       "90845",
       "90846",
@@ -365,7 +363,8 @@
       "90873",
       "90877",
       "90878",
-      "90879"
+      "90879",
+      "90901"
     ],
     "remaining_in_reviewed_postcodes": {
       "90701": [
@@ -375,14 +374,9 @@
       "90801": [
         "fact_005"
       ],
-      "90842": [
-        "fact_001",
-        "fact_003",
-        "fact_004",
-        "fact_005"
-      ],
       "90843": [
-        "fact_003"
+        "fact_003",
+        "fact_006"
       ],
       "90847": [
         "fact_004"
@@ -412,14 +406,19 @@
       ],
       "90876": [
         "fact_002"
+      ],
+      "90880": [
+        "fact_003"
+      ],
+      "90885": [
+        "fact_003"
       ]
     },
     "notes": [
       "90701 fact_004: verify the Brestovec tunnel portal/memorial point separately; do not assume the tunnel's mapped feature point is the memorial.",
       "90701 fact_008: identify a defensible representative point for the Myjavské kopanice regional landscape/emigration story; avoid an unrelated town-centre default.",
       "90801 fact_005: confirm the physical position of Kaniža/Hribov/Dedina before assigning a point; the bus-stop label 'Kamiža' is not sufficient proof that it is the historic Kaniža.",
-      "90842 fact_001: identify the historic settlement's public orientation point; fact_003: identify the actual position of the 1678 Marian column; fact_004: identify the principal chapel in the procession; fact_005: verify the Milkin grave or memorial plaque location.",
-      "90843 fact_003: locate the named Vinohrádky landscape feature; do not substitute the church or settlement centroid.",
+      "90843 fact_003: locate the named Vinohrádky landscape feature; fact_006: the historical mill/paper-mill story has no verified surviving physical point yet.",
       "90847 fact_004: the 1970 fire station is documented, but its exact mapped building point has not been established.",
       "90848 fact_006: the Cunín farmstead is confirmed south of Kopčany, but its physical point is not yet verified.",
       "90861 fact_007: the historical hemp/flax soaking site is not identified.",
@@ -428,7 +427,9 @@
       "90871 fact_007: the nature reserve Čeker–Čertova studňa is confirmed near the municipality, but the precise reserve point/boundary is not yet verified.",
       "90874 fact_006: 13 bunkers are spread across two lines; no single bunker has been selected as a verified representative point.",
       "90875 fact_002: the fact combines a Celtic settlement and a copper axe find in the Holbičky floodplain; do not force one pin until the primary archaeological point is established.",
-      "90876 fact_002: the chapel is documented in the centre of the village, but its exact mapped point is not yet confirmed."
+      "90876 fact_002: the chapel is documented in the centre of the village, but its exact mapped point is not yet confirmed.",
+      "90880 fact_003: the Germanic cemetery is mapped in the SNM study as a site east of the village, but the map has not yet been georeferenced to a defensible point; the separate Borová Slavic burial site also needs its own location.",
+      "90885 fact_003: the historical ford is not yet distinguished from later river crossings; do not place it at the nearest modern monitoring station without evidence."
     ]
   }
 }
