@@ -557,6 +557,26 @@
         }
       ],
       "status_effect": "Keep records validated until each location has a verified point and schema-valid object. Do not change data_version, publish, or write to Neon."
+    },
+    "null_location_schema_validation": {
+      "result": "PASS",
+      "checked_at": "2026-12-01",
+      "records": [
+        "90843",
+        "90865",
+        "90874",
+        "90880",
+        "90885"
+      ],
+      "facts": [
+        "90843:fact_006",
+        "90865:fact_003",
+        "90865:fact_006",
+        "90874:fact_006",
+        "90880:fact_003",
+        "90885:fact_003"
+      ],
+      "finding": "All six newly assigned location objects were read back from GitHub and checked against the current Slovak fact_location required fields, permitted type and accuracy enums, WGS84 numeric coordinate fields, and nullable address field. All six pass. Record status remains validated; no publication or Neon write occurred."
     }
   },
   "corrections": {
