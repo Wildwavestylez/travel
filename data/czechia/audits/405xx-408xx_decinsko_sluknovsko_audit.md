@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721 a 40722 obsahově a správně uzavřeny PASS; pokračovat od 40723. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722 a 40723 obsahově a správně uzavřeny PASS; pokračovat od 40724. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -591,5 +591,33 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 zmínek o požáru v názvech a textech všech jazyků.
 - status='validated', data_version=1, ID 9497 zachováno.
 - **40722 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40723**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 26. Obsahový a správní audit PSČ 40723 — 2026-12-01
+
+**40723 / Supabase ID 9498 je uzavřeno jako PASS.** Záznam obsahuje 4 fakta a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Pošta Partner Františkov nad Ploučnicí sídlí na adrese č.p. 79.
+- RÚIAN inventář uvádí 129 adresních míst v místní části Františkov nad Ploučnicí; Oldřichov je zde vedeno jako ZSJ. Mlatce je samostatná část obce přiřazená k PSČ 40502 a do 40723 nepatří.
+- content.district byl sjednocen s top-level district na Františkov nad Ploučnicí a district_type nastaven na municipal_part. Reprezentativní bod obecního úřadu odpovídá adrese č.p. 79; access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_001 — hrad Ostrý:** titulek i text přepracovány na královskou pevnost a sídlo Vartenberků; odstraněna zmínka o vypálení hradu. Zachovány první zmínka 1268, královský majetek, obléhání roku 1445 a stav pustého hradu roku 1515.
+- **fact_002 — Terezínské údolí:** priorita snížena z A na B jako významné lokální průmyslové dědictví.
+- **fact_004 — poplužní dvůr Ostrý:** titulek i text přepracovány na panský dvůr a pozdější výletní hostinec; odstraněna zmínka o požáru. Zachovány vznik roku 1589, přestavba stáje na hostinec roku 1929 a zánik po roce 1945.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40723
+- 4 fakta; všech 7 jazyků má 4/4 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- Jazykově specifická kontrola výslovných výrazů pro požár/vypálení: 0 nálezů ve všech sedmi jazycích.
+- status='validated', data_version=1, ID 9498 zachováno.
+- **40723 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40724**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
