@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505 a 40701 obsahově a správně uzavřeny PASS; pokračovat od 40702. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701 a 40702 obsahově a správně uzavřeny PASS; pokračovat od 40703. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -290,7 +290,7 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Reprezentativní bod Mírové náměstí 280 zůstává centrálním orientačním bodem (radnice), nikoli adresou pošty. Přesné souřadnice vchodu pobočky nebyly nezávisle ověřeny, proto access_point zůstává null.
 
 ### Obsahové a překladové opravy
-- **fact_001 — zámek Jílové:** upřesněna nejistota vztahu vodního hradu z roku 1370 ke starší tvrzi; opraven konec pobytu Thunů v Jílovém na jaro 1946 (ne 1945); odstraněno nepodložené tvrzení o poškození nálety a doplněna doložená poválečná konfiskace a využití objektu jako dětského domova a zemědělského učiliště. Všech 7 jazyků aktualizováno.
+- **fact_001 — zámek Jílové:** upřesněna nejistota vztahu vodního hradu z roku 1370 ke starší tvrzi; opraven konec pobytu Thunů v Jílovém na jaro 1946 (ne 1945); zpřesněno poškození zámku leteckým bombardováním 19. 4. 1945, jehož cílem bylo nádraží; doplněna doložená poválečná konfiskace a využití objektu jako dětského domova a zemědělského učiliště. Všech 7 jazyků aktualizováno.
 - **fact_002 — kostel Nejsvětější Trojice:** odstraněna zmínka o požáru z názvu i textu v souladu s obsahovým přáním uživatele; zachována doložená přestavba z roku 1859 a její architektonický výsledek. Všech 7 jazyků aktualizováno.
 - **fact_003 — Kozí dráha:** opraveno „slavnostní otevření“ na zahájení provozu 2. 10. 1871; upřesněn současný turistický provoz: návrat Děčín–Telnice v roce 2022, prodloužení linky T11 do Krupky města na podzim 2024, Jílové leží na současné trase a úsek za Krupkou směrem k Jeníkovu-Oldřichovu zůstává mimo provoz. Všech 7 jazyků aktualizováno podle dopravce a Ústeckého kraje.
 - **fact_004 — Jahnstein a doktor Prokop:** zpřesněn název a popis obou pomníků, obnova Jahnsteinu v roce 2015 a návrat původní dedikace kamene Dr. Prokopa v roce 2016. Doplněny primární městské zdroje a všech 7 jazyků sémanticky aktualizováno.
@@ -305,5 +305,31 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 duplicitních root source URL; 0 zmínek o požáru v obsahu faktů.
 - status='validated', data_version=1, ID 9487 zachováno.
 - **40701 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40702**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 16. Obsahový a správní audit PSČ 40702 — 2026-12-01
+
+**40702 / Supabase ID 9488 je uzavřeno jako PASS.** Po obsahové revizi zůstává jeden relevantní fakt v sedmi jazycích.
+
+### Správní a poštovní údaje
+- Oficiální detail České pošty potvrzuje, že aktivní doručovací pobočka pro Jílové u Děčína sídlí na Mírovém náměstí 295 v místní části Jílové: https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/40701
+- RÚIAN inventář pro 40702 uvádí 157 adresních míst v částech Modrá a Kamenec. Samostatná pobočka v Modré není doložena.
+- Protože doručovací pošta fyzicky sídlí v místní části Jílové, byl top-level district opraven z Modré na Jílové a content.district synchronizován na Jílové; district_type='municipal_part'. Reprezentativní bod Modrá zůstává zachován jako orientační bod obsluhovaného území. access_point zůstává null.
+
+### Obsahová revize
+- **fact_001 — Modrá a Kamenec:** lokální historie obou sídel zůstala zachována. Priorita byla snížena z A na D, protože jde o lokální historický příběh, nikoli o hlavní turistickou atrakci; map_category byla změněna z historic_city na local_culture.
+- **fact_002 — zanikající hřbitov v Modré:** odstraněn ze všech sedmi jazyků. Šlo o opuštěný běžný hřbitov bez doložené mimořádné památkové hodnoty, významných hrobů nebo návštěvnického využití; jeho zařazení proto odporovalo CONTENT_STANDARD.md. Odstraněna i jeho nepoužívaná zdrojová vazba z root content.sources.
+- Žádné souřadnice nebyly měněny. Reprezentativní poloha Modré zůstává označena jako area_representative.
+
+### Závěrečný read-back 40702
+- 1 fakt; všech 7 jazyků má 1/1 odpovídající fakt.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních ID; 0 chybějících překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9488 zachováno.
+- **40702 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40703**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
