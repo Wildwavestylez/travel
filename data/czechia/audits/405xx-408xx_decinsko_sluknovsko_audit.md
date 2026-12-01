@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701 a 40702 obsahově a správně uzavřeny PASS; pokračovat od 40703. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702 a 40703 obsahově a správně uzavřeny PASS; pokračovat od 40711. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -331,5 +331,33 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9488 zachováno.
 - **40702 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40703**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 17. Obsahový a správní audit PSČ 40703 — 2026-12-01
+
+**40703 / Supabase ID 9489 je uzavřeno jako PASS.** Záznam obsahuje 3 fakta a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Oficiální detail České pošty potvrzuje Poštu Partner Balíkovna 40703 na adrese Dobkovice 123, Dobkovice: https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/40703
+- RÚIAN inventář uvádí 193 adresních míst v obcích Dobkovice a Malšovice a místních částech Choratice, Dobkovice a Malšovice.
+- Opraven top-level district z Choratice na Dobkovice a synchronizován content.district; district_type='municipal_part'. Místní část Choratice zůstává součástí obsahového rozsahu a faktu fact_003, ale není sídlem pošty.
+- Reprezentativní bod Dobkovice 123 odpovídá lokalizaci pobočky; přesný vstupní bod nebyl nezávisle ověřen, access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_001 — průmyslová historie Dobkovic:** priorita snížena z A na D; jde o významný lokální příběh průmyslového rozvoje, nikoli mimořádnou turistickou atrakci. Mapová kategorie technical_heritage zůstala.
+- **fact_002 — kostel sv. Prokopa:** opraveno místní určení v názvu i všech jazycích — kostel stojí v Javorech, místní části Malšovic, nikoli přímo v centru Malšovic. Priorita snížena z A na B; lokalizace a zdroje zůstaly zachovány.
+- **fact_003 — Choratice:** priorita snížena z B na D jako lokální správně-historický příběh; map_category změněna z historic_city na local_culture, protože nejde o historické městské centrum.
+- Žádný fakt nebyl přidán ani odstraněn; souřadnice nebyly měněny.
+
+### Závěrečný read-back 40703
+- 3 fakta; všech 7 jazyků má 3/3 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9489 zachováno.
+- **40703 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40711**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
