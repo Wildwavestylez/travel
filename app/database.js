@@ -6,6 +6,7 @@ const COUNTRY_CONFIG={
   DE:{name:'Německo',from:'01067',backend:'supabase'},
   CZ:{name:'Česko',from:'10000',backend:'supabase'},
   SK:{name:'Slovensko',from:'01001',backend:'github',sequencePath:'data/slovakia/sequence.json',indexPath:'data/slovakia/database_index.json',recordsPath:'data/slovakia/records/'},
+  AT:{name:'Rakousko',from:'1010',backend:'github',sequencePath:'data/austria/sequence.json',recordsPath:'data/austria/records/'},
   IT:{name:'Itálie',from:'00010',backend:'neon',table:'public.italy_cap_records'}
 };
 // Přímé čtení z Neonu. Účet travel_reader má pouze SELECT oprávnění.
@@ -19,9 +20,10 @@ async function getItalySql(){
 }
 const statusLabel={placeholder:'Čeká na rework',validated:'Čeká na audit',published:'Publikováno'};
 let offset=0, total=null, rows=[], selected=null, language='cs', searchTimer=null, country='DE';
-let slovakiaSequencePromise=null, slovakiaIndexPromise=null;
+let slovakiaSequencePromise=null, slovakiaIndexPromise=null, austriaSequencePromise=null;
 let listRequestId=0, selectionRequestId=0;
 const slovakiaRecordCache=new Map();
+const austriaRecordCache=new Map();
 const GITHUB_RAW='https://raw.githubusercontent.com/Wildwavestylez/travel/main/';
 const selectedPostcode=()=>typeof selected==='string'?selected:(selected?.postcode??null);
 async function githubJson(path){
@@ -60,6 +62,44 @@ async function getSlovakiaRecord(pc){
   if(item){item.city=record.city||null;item.status=record.status;}
   return record;
 }
+async function getAustriaSequence(){
+  if(!austriaSequencePromise)austriaSequencePromise=githubJson(COUNTRY_CONFIG.AT.sequencePath).then(data=>{
+    if(!Array.isArray(data.sequence)||data.count!==data.sequence.length)throw Error('Rakouská sequence.json má neplatný počet PSČ.');
+    if(new Set(data.sequence).size!==data.sequence.length||data.sequence.some(pc=>typeof pc!=='string'||!/^\\d{4}$/.test(pc)))throw Error('Rakouská sequence.json obsahuje duplicitní nebo neplatná PSČ.');
+    return data.sequence;
+  }).catch(error=>{austriaSequencePromise=null;throw error;});
+  return austriaSequencePromise;
+}
+async function getAustriaRecord(pc){
+  if(austriaRecordCache.has(pc))return austriaRecordCache.get(pc);
+  const record=await githubJson(COUNTRY_CONFIG.AT.recordsPath+encodeURIComponent(pc)+'.json');
+  if(record.postcode!==pc)throw Error('GitHub vrátil jiný postcode než '+pc+'.');
+  if(!['placeholder','validated','published'].includes(record.status))throw Error('Neplatný status rakouského záznamu '+pc+'.');
+  austriaRecordCache.set(pc,record);
+  return record;
+}
+async function loadAustriaList(requestId, requestedCountry){
+  $('#list').innerHTML='<div class="loading">Načítám rakouskou sequence z GitHubu…</div>';
+  try{
+    const sequence=await getAustriaSequence();
+    if(requestId!==listRequestId||requestedCountry!==country)return;
+    const q=$('#search').value.trim().toLocaleLowerCase('cs');
+    let filtered=sequence;
+    if(q){
+      const numeric=q.replace(/\\s/g,'');
+      if(/^\\d{1,4}$/.test(numeric))filtered=sequence.filter(pc=>pc.startsWith(numeric));
+      else filtered=sequence.filter(pc=>(austriaRecordCache.get(pc)?.city||'').toLocaleLowerCase('cs').includes(q));
+    }
+    total=filtered.length;
+    const page=filtered.slice(offset,offset+PAGE_SIZE);
+    rows=page.map(pc=>{const record=austriaRecordCache.get(pc);return {postal_code:pc,city:record?.city||'',status:record?.status||''};});
+    renderList();
+    const current=selectedPostcode();
+    if(!current||!page.includes(current)){if(page[0])select(page[0],false);else renderDetail(null);}
+    else select(current,false);
+  }catch(error){if(requestId===listRequestId&&requestedCountry===country){$('#list').innerHTML='<div class="error">'+esc(error.message)+'</div>';$('#count').textContent='Chyba';}}
+}
+
 async function loadSlovakiaList(requestId, requestedCountry){
   $('#list').innerHTML='<div class="loading">Načítám slovenskou sequence z GitHubu…</div>';
   try{
@@ -136,6 +176,7 @@ async function loadNeonList(requestId, requestedCountry){
 async function loadList(){
   const requestId=++listRequestId;
   const requestedCountry=country;
+  if(requestedCountry==='AT')return loadAustriaList(requestId,requestedCountry);
   if(COUNTRY_CONFIG[requestedCountry]?.backend==='github')return loadSlovakiaList(requestId,requestedCountry);
   if(COUNTRY_CONFIG[requestedCountry]?.backend==='neon')return loadNeonList(requestId,requestedCountry);
   $('#list').innerHTML='<div class="loading">Načítám PSČ…</div>';
@@ -153,9 +194,9 @@ async function loadList(){
 function renderList(){
   $('#count').textContent=total==null?rows.length+' záznamů':total.toLocaleString('cs-CZ')+' záznamů';
   $('#list').innerHTML=rows.length?rows.map(r=>{
-    const cached=country==='SK'?slovakiaRecordCache.get(r.postal_code):null;
+    const cached=country==='SK'?slovakiaRecordCache.get(r.postal_code):country==='AT'?austriaRecordCache.get(r.postal_code):null;
     const status=r.status||cached?.status;
-    const label=r.city||(country==='SK'?(status==='placeholder'?'Čeká na rework':status==='validated'?'Čeká na audit':status==='published'?'Publikováno':'—'):country==='IT'?(r.has_record?(statusLabel[status]||statusLabel[r.record_status]||r.record_status||'JSON načten'):'Bez JSON'):'—');
+    const label=r.city||((country==='SK'||country==='AT')?(status==='placeholder'?'Čeká na rework':status==='validated'?'Čeká na audit':status==='published'?'Publikováno':''):country==='IT'?(r.has_record?(statusLabel[status]||statusLabel[r.record_status]||r.record_status||'JSON načten'):'Bez JSON'):'—');
     return '<div class="row '+(r.postal_code===selectedPostcode()?'active':'')+'" data-pc="'+esc(r.postal_code)+'"><div class="pc">'+esc(r.postal_code)+'</div><div class="city">'+esc(label)+'</div></div>';
   }).join(''):'<div class="empty">Nic nenalezeno.</div>';
   document.querySelectorAll('.row').forEach(x=>x.onclick=()=>select(x.dataset.pc,true));
@@ -187,6 +228,15 @@ async function select(pc,scroll=true){
           : {postcode:item.postcode,workflow_status:item.workflow_status,record:null,created_at:item.created_at,updated_at:item.updated_at};
       }
       renderDetail(selected);if(scroll)window.scrollTo({top:0,behavior:'smooth'});return;
+    }
+    if(country==='AT'){
+      const record=await getAustriaRecord(pc);
+      if(requestId!==selectionRequestId||requestedCountry!==country)return;
+      selected=record;
+      rows=rows.map(x=>x.postal_code===pc?{...x,city:record.city||'',status:record.status||''}:x);
+      renderList();renderDetail(record);
+      if(scroll)window.scrollTo({top:0,behavior:'smooth'});
+      return;
     }
     if(COUNTRY_CONFIG[country]?.backend==='github'){
       const record=await getSlovakiaRecord(pc);
@@ -238,11 +288,11 @@ function renderDetail(data){
   }
   const facts=factData(data);
   const langNames={cs:'Čeština',de:'Deutsch',en:'English',es:'Español',fr:'Français',it:'Italiano'};
-  if(country==='SK'||country==='IT')langNames.nl='Nederlands';
+  if(country==='SK'||country==='IT'||country==='AT')langNames.nl='Nederlands';
   const originalFacts=data.facts||[];
   el.innerHTML=
     '<div class="hero"><div><div class="postcode">'+esc(data.postcode)+'</div><div class="place">'+esc(data.city)+'</div><div class="meta"><span class="badge">'+esc(country==='IT'?(statusLabel[data.workflow_status]||data.workflow_status||'—'):(data.status||'—'))+'</span>'+(country==='IT'?'':' <span class="badge">V'+esc(data.data_version??'—')+'</span>')+'<br>'+
-    [data.representative_place?'📍 '+esc(data.representative_place):'',data.district?'🏛 '+esc(data.district):'',data.county?'📌 '+esc(data.county):'',data.state?(country==='DE'?'🇩🇪 ':country==='SK'?'🇸🇰 ':country==='IT'?'🇮🇹 ':'🇨🇿 ')+esc(data.state):''].filter(Boolean).join(' · ')+
+    [data.representative_place?'📍 '+esc(data.representative_place):'',data.district?'🏛 '+esc(data.district):'',data.county?'📌 '+esc(data.county):'',data.state?(country==='DE'?'🇩🇪 ':country==='SK'?'🇸🇰 ':country==='AT'?'🇦🇹 ':country==='IT'?'🇮🇹 ':'🇨🇿 ')+esc(data.state):''].filter(Boolean).join(' · ')+
     '</div></div><div class="actions"><button id="copyBtn">📋 Kopírovat JSON</button><button id="rawBtn">{} JSON</button></div></div>'+
     '<div class="section-title">Jazyk faktů</div><div class="langbar">'+Object.entries(langNames).map(([k,v])=>'<button class="lang '+(language===k?'active':'')+'" data-lang="'+k+'">'+k.toUpperCase()+' · '+v+'</button>').join('')+'</div>'+
     '<div class="section-title">'+(language==='cs'?'Fakta':'Facts')+' · '+facts.length+'</div>'+
@@ -286,7 +336,7 @@ document.querySelectorAll('.country').forEach(b=>b.onclick=()=>{
   country=b.dataset.country;
   offset=0; total=null; rows=[]; selected=null;
   listRequestId++; selectionRequestId++;
-  language=(country==='CZ'||country==='SK'||country==='IT')?'cs':'de';
+  language=(country==='CZ'||country==='SK'||country==='IT'||country==='AT')?'cs':'de';
   $('#count').textContent='Načítám…';
   $('#list').innerHTML='<div class="loading">Načítám PSČ…</div>';
   renderDetail(null);
