@@ -202,3 +202,12 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Pro všechna kontrolovaná nová umístění: **0 neplatných `location.type`, 0 neplatných `accuracy`, 0 chybějících vazeb `location.source` do root `content.sources`**.
 - Při doplňující kontrole byly zároveň doplněny chybějící root zdroje pro již existující location.source v 40725, 40729, 40741, 40760, 40779 a 40781; jejich existující souřadnice se neměnily.
 - Status všech řádků zůstává `validated`, `data_version=1`. Nebyla provedena publikace, záloha, read-only lock ani Neon import.
+
+
+### Upřesnění po závěrečném ověření mapových zdrojů — 2026-12-01
+
+- 40713/fact_001: poloha byla zpřesněna jako reprezentativní bod obce Ludvíkovice podle publikovaných GPS souřadnic Místopisů; typ `historic_settlement`, přesnost `area_representative`. NPÚ zůstává zdrojem historického jádra/tvrziště, nikoli zdrojem souřadnic.
+- 40714/fact_004: souřadnice sochy Panny Marie Assumpty byly převedeny z nepřesného sousedního adresního bodu na reprezentativní bod návsi Arnoltic podle Místopisů; přesnost `area_representative`. Umístění sochy na severovýchodním okraji návsi dokládá samostatný památkový zdroj.
+- 40711/fact_002, 40742/fact_005 a 40747/fact_001: `location.source` nyní odkazuje přímo na zdroj souřadnic/adresního bodu (Kurzy.cz pro Vítězství 70, Atlaso pro okolí Červeného dvora, ČVUT FA pro náměstí E. Beneše), zatímco historické zdroje zůstávají v `fact.sources`.
+- 40757/fact_002, fact_004, fact_006 a fact_007: pro reprezentativní bod obce je jako `location.source` použita stránka Místopisů s GPS; pro usedlost čp. 40 je zdrojem adresní bod Podnikatel.cz. Památkové a obecní zdroje zůstávají zachovány.
+- Všechna tato upřesnění zachovávají počty **41 doplněných poloh / 1 záměrný null**; žádné nové souřadnice nebyly odhadnuty bez mapového či adresního podkladu.
