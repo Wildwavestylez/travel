@@ -261,7 +261,7 @@
         "address": "Domplatz 1A, 5020 Salzburg, Austria",
         "lat": 47.79785,
         "lon": 13.04661,
-        "type": "cathedral",
+        "type": "church",
         "accuracy": "exact",
         "source": "https://mapcarta.com/de/26258940"
       }
@@ -305,7 +305,7 @@
         "lat": 47.80452,
         "lon": 13.04722,
         "type": "cemetery",
-        "accuracy": "exact",
+        "accuracy": "area_representative",
         "source": "https://mapcarta.com/de/W150606384"
       }
     },
@@ -328,6 +328,27 @@
         "type": "brewery",
         "accuracy": "exact",
         "source": "https://www.bierakademie.bayern/wp-content/uploads/2021/07/BIERROUTE-SALZBURGER-LAND.pdf#page=4"
+      }
+    },
+    {
+      "id": "fact_016",
+      "title": "Almkanal a Stiftsarmstollen – středověké vodní dílo pod městem",
+      "text": "Almkanal je mimořádné dílo historického vodního stavitelství, které od středověku přivádělo do Salcburku užitkovou, pitnou i požární vodu. Nejstarší část sítě, dnešní Müllner Arm, může pocházet už z 9. století. V letech 1137–1143 nechaly salcburská kapitula a opatství sv. Petra vyhloubit téměř 400 metrů dlouhý Stiftsarmstollen skrz Mönchsberg, aby přivedly vodu z oblasti Leopoldskronu. Část systému je stále v provozu a historický tunel lze během každoroční zářijové odstávky navštívit s průvodcem.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "Stadt Salzburg — Almkanal und Stiftsarmstollen – ein Kulturgut",
+        "Tourismus Salzburg — Almkanal: Historischer Wasserweg"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Brunnhaus mit Pumpwerk am Almkanal",
+        "address": "Brunnhausgasse 5, 5020 Salzburg, Austria",
+        "lat": 47.793428,
+        "lon": 13.047334,
+        "type": "waterworks",
+        "accuracy": "exact",
+        "source": "https://www.marterl.at/suche/detail-1?cHash=d394924941162e4d46d7907335550209&oid=4235"
       }
     }
   ],
@@ -576,6 +597,26 @@
       "title": "Mapcarta / OpenStreetMap — Salzburger Dom location",
       "url": "https://mapcarta.com/de/26258940",
       "type": "other"
+    },
+    {
+      "title": "Stadt Salzburg — Almkanal und Stiftsarmstollen – ein Kulturgut",
+      "url": "https://www.stadt-salzburg.at/almkanal/",
+      "type": "official"
+    },
+    {
+      "title": "Tourismus Salzburg — Almkanal: Historischer Wasserweg",
+      "url": "https://www.salzburg.info/de/reiseinfos/salzburg-a-z/almkanal-historischer-wasserweg-zwischen-koenigsseeache-und-salzburg_az_7149",
+      "type": "regional"
+    },
+    {
+      "title": "Marterl.at — Brunnhausgasse 5, coordinates and object details",
+      "url": "https://www.marterl.at/suche/detail-1?cHash=d394924941162e4d46d7907335550209&oid=4235",
+      "type": "other"
+    },
+    {
+      "title": "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Almkanal",
+      "url": "https://www.bda.gv.at/dam/jcr%3Ac6dd612e-a5b8-44e0-b6a4-87012ba0488f/_Salzburg_DML_2025.pdf.pdf",
+      "type": "official"
     }
   ],
   "translations": {
@@ -656,6 +697,11 @@
           "id": "fact_015",
           "title": "Augustiner Bräu Mülln",
           "text": "Augustiner Bräu v městské čtvrti Mülln založili roku 1621 augustiniánští mniši. Po období, kdy budova sloužila jako kasárna, převzali areál roku 1835 benediktini z opatství Michaelbeuern a pivovarnická tradice pokračovala. Dodnes se zde vaří převážně ručně, probíhá otevřené kvašení a mladina se chladí v posledním tradičním otevřeném chladicím zařízení svého druhu v Rakousku. K areálu patří rozsáhlý pivní hostinec a zahrada, která se stala výraznou součástí místního společenského života."
+        },
+        {
+          "id": "fact_016",
+          "title": "Almkanal a Stiftsarmstollen",
+          "text": "Almkanal je mimořádné dílo historického vodního stavitelství, které od středověku přivádělo do Salcburku užitkovou, pitnou i požární vodu. Nejstarší část sítě, dnešní Müllner Arm, může pocházet už z 9. století. V letech 1137–1143 nechaly salcburská kapitula a opatství sv. Petra vyhloubit téměř 400 metrů dlouhý Stiftsarmstollen skrz Mönchsberg, aby přivedly vodu z oblasti Leopoldskronu. Část systému je stále v provozu a historický tunel lze během každoroční zářijové odstávky navštívit s průvodcem."
         }
       ]
     },
@@ -736,6 +782,11 @@
           "id": "fact_015",
           "title": "Augustiner Bräu Mülln",
           "text": "Das Augustiner Bräu in Salzburg-Mülln wurde 1621 von Augustinermönchen gegründet. Nachdem das Gebäude zeitweise als Kaserne gedient hatte, übernahmen 1835 Benediktiner aus der Abtei Michaelbeuern die Anlage und führten die Brautradition fort. Bis heute wird weitgehend von Hand gebraut, offen vergoren und die Würze im letzten traditionellen offenen Kühlschiff seiner Art in Österreich gekühlt. Zum Komplex gehören ein großes Bräustübl und ein Gastgarten, die fest zum gesellschaftlichen Leben der Stadt gehören."
+        },
+        {
+          "id": "fact_016",
+          "title": "Almkanal und Stiftsarmstollen",
+          "text": "Der Almkanal ist ein außergewöhnliches Werk historischer Wasserbaukunst und versorgte Salzburg seit dem Mittelalter mit Nutz-, Trink- und Löschwasser. Der älteste Teil des Netzes, der heutige Müllner Arm, könnte bereits aus dem 9. Jahrhundert stammen. Zwischen 1137 und 1143 ließen das Salzburger Domkapitel und das Stift St. Peter den fast 400 Meter langen Stiftsarmstollen durch den Mönchsberg treiben, um Wasser aus dem Raum Leopoldskron heranzuführen. Teile des Systems sind bis heute in Betrieb; der historische Stollen kann während der jährlichen Abkehr im September geführt besichtigt werden."
         }
       ]
     },
@@ -816,6 +867,11 @@
           "id": "fact_015",
           "title": "Augustiner Bräu Mülln",
           "text": "Augustiner Bräu in Salzburg’s Mülln district was founded by Augustinian monks in 1621. After the building served for a time as a barracks, Benedictines from Michaelbeuern Abbey took over the complex in 1835 and continued the brewing tradition. Brewing is still largely done by hand, with open fermentation and wort cooling in Austria’s last traditional open cooling vessel of its kind. The site includes a large beer hall and garden that remain an important part of local social life."
+        },
+        {
+          "id": "fact_016",
+          "title": "The Alm Canal and Abbey Arm Tunnel",
+          "text": "The Alm Canal is an exceptional work of historic hydraulic engineering that supplied Salzburg with utility, drinking and firefighting water from the Middle Ages onward. The oldest part of the network, today’s Müllner Arm, may date back to the ninth century. Between 1137 and 1143, Salzburg Cathedral Chapter and St Peter’s Abbey had the nearly 400-metre Abbey Arm Tunnel excavated through the Mönchsberg to bring water from the Leopoldskron area. Parts of the system remain in use, and the historic tunnel can be visited on guided tours during the annual September maintenance shutdown."
         }
       ]
     },
@@ -896,6 +952,11 @@
           "id": "fact_015",
           "title": "Augustiner Bräu Mülln",
           "text": "Augustiner Bräu, en el barrio salzburgués de Mülln, fue fundado por monjes agustinos en 1621. Después de que el edificio se utilizara durante un tiempo como cuartel, los benedictinos de la abadía de Michaelbeuern asumieron el complejo en 1835 y continuaron la tradición cervecera. Hoy se sigue elaborando cerveza principalmente a mano, con fermentación abierta y enfriamiento del mosto en el último recipiente tradicional abierto de su tipo en Austria. El recinto incluye una gran cervecería-restaurante y jardín, parte importante de la vida social local."
+        },
+        {
+          "id": "fact_016",
+          "title": "El canal Alm y el túnel Stiftsarmstollen",
+          "text": "El canal Alm es una obra excepcional de ingeniería hidráulica histórica que abasteció a Salzburgo de agua de uso general, potable y contra incendios desde la Edad Media. La parte más antigua de la red, el actual Müllner Arm, podría remontarse al siglo IX. Entre 1137 y 1143, el cabildo de la catedral y la abadía de San Pedro hicieron excavar el túnel Stiftsarmstollen, de casi 400 metros, a través del Mönchsberg para conducir agua desde la zona de Leopoldskron. Parte del sistema sigue en uso y el túnel histórico puede visitarse con guía durante la parada anual de mantenimiento en septiembre."
         }
       ]
     },
@@ -976,6 +1037,11 @@
           "id": "fact_015",
           "title": "Augustiner Bräu Mülln",
           "text": "La brasserie Augustiner Bräu, dans le quartier salzbourgeois de Mülln, fut fondée par des moines augustins en 1621. Après une période où le bâtiment servit de caserne, des bénédictins de l’abbaye de Michaelbeuern reprirent le site en 1835 et poursuivirent la tradition brassicole. On y brasse encore largement à la main, avec fermentation ouverte et refroidissement du moût dans la dernière cuve ouverte traditionnelle de ce type en Autriche. Le site comprend une grande brasserie-restaurant et un jardin qui restent au cœur de la vie sociale locale."
+        },
+        {
+          "id": "fact_016",
+          "title": "Le canal Alm et le tunnel Stiftsarmstollen",
+          "text": "Le canal Alm est un ouvrage remarquable d’hydraulique historique qui alimentait Salzbourg en eau utilitaire, potable et d’extinction depuis le Moyen Âge. La partie la plus ancienne du réseau, l’actuel Müllner Arm, pourrait remonter au IXe siècle. Entre 1137 et 1143, le chapitre de la cathédrale et l’abbaye Saint-Pierre firent creuser à travers le Mönchsberg le tunnel Stiftsarmstollen, long de près de 400 mètres, afin d’amener l’eau de la région de Leopoldskron. Une partie du système fonctionne encore et le tunnel historique se visite avec un guide pendant l’arrêt annuel de maintenance en septembre."
         }
       ]
     },
@@ -1056,6 +1122,11 @@
           "id": "fact_015",
           "title": "Augustiner Bräu Mülln",
           "text": "L’Augustiner Bräu nel quartiere salisburghese di Mülln fu fondato da monaci agostiniani nel 1621. Dopo un periodo in cui l’edificio fu usato come caserma, nel 1835 i benedettini dell’abbazia di Michaelbeuern rilevarono il complesso e continuarono la tradizione birraria. Ancora oggi la birra è prodotta in gran parte a mano, con fermentazione aperta e raffreddamento del mosto nell’ultima vasca tradizionale aperta di questo tipo in Austria. Il complesso comprende una grande birreria-ristorante e un giardino che restano parte importante della vita sociale locale."
+        },
+        {
+          "id": "fact_016",
+          "title": "Il canale Alm e il tunnel Stiftsarmstollen",
+          "text": "Il canale Alm è un’opera eccezionale di ingegneria idraulica storica che fin dal Medioevo riforniva Salisburgo di acqua per usi civili, potabile e antincendio. La parte più antica della rete, l’attuale Müllner Arm, potrebbe risalire al IX secolo. Tra il 1137 e il 1143 il capitolo della cattedrale e l’abbazia di San Pietro fecero scavare attraverso il Mönchsberg il tunnel Stiftsarmstollen, lungo quasi 400 metri, per portare l’acqua dalla zona di Leopoldskron. Parte del sistema è ancora in funzione e il tunnel storico si può visitare con una guida durante la manutenzione annuale di settembre."
         }
       ]
     },
@@ -1136,6 +1207,11 @@
           "id": "fact_015",
           "title": "Augustiner Bräu Mülln",
           "text": "Augustiner Bräu in de Salzburgse wijk Mülln werd in 1621 door augustijner monniken gesticht. Nadat het gebouw enige tijd als kazerne had gediend, namen benedictijnen van de abdij Michaelbeuern het complex in 1835 over en zetten de brouwtraditie voort. Er wordt nog grotendeels met de hand gebrouwen, met open gisting en wortkoeling in het laatste traditionele open koelvat van dit type in Oostenrijk. Het complex omvat een grote bierhal en tuin die een belangrijk onderdeel van het plaatselijke sociale leven vormen."
+        },
+        {
+          "id": "fact_016",
+          "title": "Het Almkanal en de Stiftsarmstollen",
+          "text": "Het Almkanal is een bijzonder werk van historische waterbouwkunde dat Salzburg sinds de middeleeuwen voorzag van gebruiks-, drink- en bluswater. Het oudste deel van het netwerk, de huidige Müllner Arm, dateert mogelijk al uit de negende eeuw. Tussen 1137 en 1143 lieten het domkapittel van Salzburg en de abdij Sint-Pieter de bijna 400 meter lange Stiftsarmstollen door de Mönchsberg graven om water uit de omgeving van Leopoldskron aan te voeren. Delen van het systeem zijn nog in gebruik; de historische tunnel kan tijdens de jaarlijkse onderhoudsstop in september met een gids worden bezocht."
         }
       ]
     }
