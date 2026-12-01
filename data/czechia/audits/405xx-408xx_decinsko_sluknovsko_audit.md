@@ -1304,3 +1304,18 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
 
 **40781 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40782**.
+
+
+## 51. Obsahový a sémantický audit PSČ 40782 — 2026-12-01
+
+**40782 / Supabase ID 9521 — PASS.** Zkontrolováno všech 7 faktů a všech sedm jazykových verzí: barokní Pieta u hranice, farní kostel sv. Michaela archanděla, nedokončený evangelický kostel přeměněný na Centrum setkávání, historická papírna, výroba umělých květin, přeshraniční železnice do Sebnitzu a původ názvu Dolní Poustevny. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+### Závěrečný read-back 40782
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje: Dolní Poustevna, okres Děčín, Ústecký kraj; district Dolní Poustevna. Status validated a data_version 1, ID 9521 zachováno.
+- Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
+
+**40782 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40784**.
