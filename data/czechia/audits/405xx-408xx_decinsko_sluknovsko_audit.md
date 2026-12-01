@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755, 40756 a 40757 obsahově a správně uzavřeny PASS; 40760, 40761, 40777, 40778, 40779, 40780, 40781 a 40782 byly dokončeny PASS dne 2026-12-01; pokračovat od 40784. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755, 40756 a 40757 obsahově a správně uzavřeny PASS; 40760, 40761, 40777, 40778, 40779, 40780, 40781, 40782 a 40784 byly dokončeny PASS dne 2026-12-01; pokračovat od 40801. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -1165,3 +1165,21 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Žádné zápisy do záznamu nebyly potřeba.
 
 **40782 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40784**.
+
+
+## 52. Obsahový a sémantický audit PSČ 40784 — 2026-12-01
+
+**40784 / Supabase ID 9522 — PASS.** Zkontrolováno všech 6 faktů a všech sedm jazykových verzí.
+
+### Provedené opravy
+- **fact_002 / italština:** „grandi orecchioni“ označuje jinou skupinu netopýrů. Opraveno na „vespertili maggiori (Myotis myotis)“ a odpovídající název faktu. Read-back potvrdil.
+- **fact_006 / všech 7 jazyků:** upřesněn rozpor mezi rokem 1449 (obecně uváděná první písemná zmínka o obci) a starší zprávou z roku 1346 vztahující se ke kostelu a církevnímu postavení místa. Doplněno rozlišení dochovaných urbářů z let 1445–1446 podle odborného popisu kostela. Texty všech sedmi jazyků upraveny a ověřeny; doplněn odborný zdroj Cokolivokoli do fact.sources i root content.sources.
+
+### Závěrečný read-back 40784
+- 6 faktů; všech 7 jazyků má 6/6 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje: Lobendava, district Lobendava, Ústecký kraj; status validated, data_version 1, ID 9522 zachováno.
+
+**40784 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40801**.
