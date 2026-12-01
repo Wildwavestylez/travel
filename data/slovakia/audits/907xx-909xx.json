@@ -127,21 +127,21 @@
       "postcode": "90851",
       "status": "validated",
       "facts": 7,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
       "postcode": "90861",
       "status": "validated",
       "facts": 7,
-      "null_fact_locations": 4,
+      "null_fact_locations": 1,
       "geographic_test_data": false
     },
     {
       "postcode": "90862",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 5,
+      "null_fact_locations": 1,
       "geographic_test_data": false
     },
     {
@@ -308,9 +308,9 @@
     "coordinates": {
       "result": "REVIEW REQUIRED",
       "notes": [
-        "Four location-resolution batches have completed. Twenty-six null locations were resolved with named physical or representative points and direct location-source URLs: 90701 fact_005/fact_007; 90703 fact_001/fact_005; 90801 fact_001; 90841 fact_002/fact_004/fact_006; 90843 fact_001/fact_004/fact_005; 90844 fact_001/fact_004/fact_007; 90845 fact_001; 90846 fact_002/fact_006; 90847 fact_001/fact_003/fact_006; 90848 fact_002; 90849 fact_001/fact_002/fact_003/fact_005/fact_007.",
-        "Still open in reviewed postcodes: 90701 fact_004 and fact_008; 90801 fact_005; 90842 fact_001/fact_003/fact_004/fact_005; 90843 fact_003; 90847 fact_004 (fire-station building not yet geolocated); 90848 fact_006 (Cunín farmstead point not yet verified). These remain null until a defensible subject point or clearly named orientation point is established.",
-        "65 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
+        "Five location-resolution batches have completed. Thirty-three null locations were resolved with named physical or representative points and direct location-source URLs: 90701 fact_005/fact_007; 90703 fact_001/fact_005; 90801 fact_001; 90841 fact_002/fact_004/fact_006; 90843 fact_001/fact_004/fact_005; 90844 fact_001/fact_004/fact_007; 90845 fact_001; 90846 fact_002/fact_006; 90847 fact_001/fact_003/fact_006; 90848 fact_002; 90849 fact_001/fact_002/fact_003/fact_005/fact_007; 90851 fact_001; 90861 fact_001/fact_002/fact_006; 90862 fact_001/fact_002/fact_004/fact_005.",
+        "Still open in reviewed postcodes: 90701 fact_004 and fact_008; 90801 fact_005; 90842 fact_001/fact_003/fact_004/fact_005; 90843 fact_003; 90847 fact_004 (fire-station building not yet geolocated); 90848 fact_006 (Cunín farmstead point not yet verified); 90861 fact_007 (the historical hemp/flax soaking site is not identified); 90862 fact_006 (the historic route/stream/Zámčisko narrative needs a defensible point and a geographic consistency check).",
+        "58 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
       ]
     },
     "factual_and_source_review": {
@@ -345,9 +345,9 @@
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
-    "resolved_total": 26,
-    "resolved_in_last_batch": 9,
-    "remaining_null_locations": 65,
+    "resolved_total": 33,
+    "resolved_in_last_batch": 7,
+    "remaining_null_locations": 58,
     "completed_postcodes": [
       "90701",
       "90703",
@@ -357,7 +357,8 @@
       "90844",
       "90845",
       "90846",
-      "90849"
+      "90849",
+      "90851"
     ],
     "remaining_in_reviewed_postcodes": {
       "90701": [
@@ -381,6 +382,12 @@
       ],
       "90848": [
         "fact_006"
+      ],
+      "90861": [
+        "fact_007"
+      ],
+      "90862": [
+        "fact_006"
       ]
     },
     "notes": [
@@ -390,7 +397,9 @@
       "90842 fact_001: identify the historic settlement's public orientation point; fact_003: identify the actual position of the 1678 Marian column; fact_004: identify the principal chapel in the procession; fact_005: verify the Milkin grave or memorial plaque location.",
       "90843 fact_003: locate the named Vinohrádky landscape feature; do not substitute the church or settlement centroid.",
       "90847 fact_004: the 1970 fire station is documented, but its exact mapped building point has not been established.",
-      "90848 fact_006: the Cunín farmstead is confirmed south of Kopčany, but its physical point is not yet verified."
+      "90848 fact_006: the Cunín farmstead is confirmed south of Kopčany, but its physical point is not yet verified.",
+      "90861 fact_007: the narrative refers to historical soaking of hemp and flax, but the actual soaking place is not identified.",
+      "90862 fact_006: the local development plan places the Zámčisko nature area in cadastral territories of Unín, Radimov and Vieska, not Dubovce; verify whether the fact's Zámčisko reference is a separate archaeological locality or an inaccurate geographical claim before adding coordinates."
     ]
   }
 }
