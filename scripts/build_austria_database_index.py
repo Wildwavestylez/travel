@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build the Austrian database viewer index from canonical GitHub JSON records."""
+# Regenerated on every Austrian record or sequence change.
 import json
 from pathlib import Path
 
