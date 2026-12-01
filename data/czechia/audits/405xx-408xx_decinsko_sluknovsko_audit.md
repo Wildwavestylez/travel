@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755, 40756 a 40757 obsahově a správně uzavřeny PASS; 40760 bylo dokončeno PASS dne 2026-12-01; pokračovat od 40761. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755, 40756 a 40757 obsahově a správně uzavřeny PASS; 40760 a 40761 byly dokončeny PASS dne 2026-12-01; pokračovat od 40777. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -1057,3 +1057,21 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Žádné zápisy do záznamu nebyly potřeba.
 
 **40760 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40761**.
+
+
+## 45. Obsahový a správní audit PSČ 40761 — 2026-12-01
+
+**40761 / Supabase ID 9515 — PASS.** Zkontrolováno všech 7 faktů a všech sedm jazykových verzí.
+
+### Provedené opravy
+- **fact_001 / angličtina:** výraz „Resettlement began in 1686“ byl nepřesným překladem českého „Obnova sídel následovala od roku 1686“. Nahrazeno formulací „The settlements were rebuilt from 1686“; read-back potvrdil opravu. Ostatní jazykové verze významově odpovídají.
+- **Správní údaj district:** top-level district chybně uváděl Nové Křečany, zatímco oficiální adresa pošty 40761 je Staré Křečany č.p. 555. Opraveno top-level district i content.district na Staré Křečany a district_type na municipal_part. Ověření: detail pobočky České pošty https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/40761 a RIS Staré Křečany https://ris.gov.cz/cs/vyhledavace/uzemi/562823-stare-krecany. Cílený read-back potvrdil shodu obou district polí; city/municipality Staré Křečany a region Ústecký kraj zůstaly beze změny.
+
+### Závěrečný read-back 40761
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- status validated, data_version 1, ID 9515 zachováno.
+
+**40761 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40777**.
