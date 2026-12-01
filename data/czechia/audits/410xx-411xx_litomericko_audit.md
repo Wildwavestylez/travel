@@ -329,3 +329,19 @@
 - Kanonické poštovní údaje: Prackovice nad Labem, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9541 zachováno.
 
 **41133 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41141**.
+
+
+### 41141 — Žitenice — PASS
+
+**Supabase ID 9542.** Zkontrolováno všech 7 faktů a všech sedm jazykových verzí: žitenický zámek a jeho převzetí obcí v roce 2025, kostel sv. Petra a Pavla, kartograf a meteorolog František Jakub Jindřich Kreibich, industriální škola Ferdinanda Kindermanna, historické Pohořany s kaplí sv. Floriána, loretánská/Lurdská kaple na Viničném vrchu a ustavení Revolučního okresního národního výboru v dubnu 1945. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Správní údaje:** top-level city/municipality Žitenice, district null a souřadnice odpovídají kanonickému JSON; bez změn. Ověření pošty 41141 v Pohořanské 118 a geografické přiřazení zůstávají doloženy v záznamu.
+
+**Závěrečný read-back:**
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Žitenice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9542 zachováno.
+
+**41141 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41142**.
