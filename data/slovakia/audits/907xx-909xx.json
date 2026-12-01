@@ -440,6 +440,49 @@
       ],
       "limitation": "The browser-accessible documentation confirms the service and its capabilities but does not expose a static postal-code dataset or the full query parameter schema in readable page text. No API extraction or bulk address dataset was obtained in this audit step.",
       "next_action": "Use the official RAGEO client/API or an authorized municipal address-point dataset to test actual addresses carrying the audited PSČ. Do not mark geographic_test_data true from the existence of a post office or a single municipal contact address."
+    },
+    "null_location_rule_reassessment": {
+      "result": "REWORK_REQUIRED",
+      "checked_at": "2026-12-01",
+      "governing_rules": [
+        "Slovak prompt_rework.md section 7.3: null is the genuine last resort; use a specific object, distinct natural feature, representative point inside an extended site, approximate historical position, public orientation point in the associated settlement, or meaningful area-level point.",
+        "Czech prompt_rework.md section 29 (geographic fact placement), adopted by the Slovak methodology: every meaningfully locatable fact must receive a usable map point; during audit every null must be actively resolved through the hierarchy before it can remain null.",
+        "Slovak prompt_audit.md section 3.G: the exception for null locations requires use of the current Content Standard and rework hierarchy; an extended site gets a representative point within the site and uncertain history gets an approximate or public orientation point where justified."
+      ],
+      "finding": "The prior null_location_followup incorrectly treated lack of an exact physical coordinate as sufficient reason to retain null. That conclusion is invalid under the binding location hierarchy. The six cases must be reopened. No coordinate should be invented and no arbitrary individual object should represent a multi-object or linear subject.",
+      "reopened": [
+        {
+          "postcode": "90843",
+          "fact_id": "fact_006",
+          "strategy": "Find a defensible point for the historic mill/paper-mill site if possible; otherwise use a named public orientation point in Čáry, clearly marked approximate/historical_approximate."
+        },
+        {
+          "postcode": "90865",
+          "fact_id": "fact_003",
+          "strategy": "Locate the named U sv. Marka site from the municipal description; if its exact point cannot be independently established, use a clearly named public orientation point in Mokrý Háj."
+        },
+        {
+          "postcode": "90865",
+          "fact_id": "fact_006",
+          "strategy": "Identify the historic Katolický kruh building if possible; otherwise use a named public orientation point in Mokrý Háj, not null."
+        },
+        {
+          "postcode": "90874",
+          "fact_id": "fact_006",
+          "strategy": "Treat the 13 bunkers in two lines as one extended fortification area. Find a defensible representative point inside the actual line/area; do not select one random bunker as representative of all 13."
+        },
+        {
+          "postcode": "90880",
+          "fact_id": "fact_003",
+          "strategy": "Assess the two distinct archaeological localities separately as evidence. Select one defensible representative point for the fact's principal subject/area, or a named public orientation point in Sekule if the combined story cannot responsibly be represented by one site."
+        },
+        {
+          "postcode": "90885",
+          "fact_id": "fact_003",
+          "strategy": "Do not claim the exact historic ford at a modern bridge. Use the best-supported approximate crossing area if available; otherwise a named public orientation point in Brodské marked historical_approximate."
+        }
+      ],
+      "status_effect": "Keep records validated until each location has a verified point and schema-valid object. Do not change data_version, publish, or write to Neon."
     }
   },
   "corrections": {
@@ -460,8 +503,9 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
+    "Resolve all six reopened null fact locations using the binding Slovak location hierarchy; use representative/orientation points where appropriate and retain null only if no responsible point can be established.",
     "Complete authoritative postal/geographic address evidence for the 20 records with geographic_test_data=false and verify full coverage for the remaining ten.",
-    "Finish remaining material cross-postcode checks and final record-level PASS decisions, focusing on the six intentionally null locations only if new authoritative evidence becomes available.",
+    "Finish remaining material cross-postcode checks and final record-level PASS decisions.",
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
