@@ -1,0 +1,42 @@
+name: Build Austrian database index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/austria/records/**"
+      - "data/austria/sequence.json"
+      - "scripts/build_austria_database_index.py"
+      - ".github/workflows/austria-database-index.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: austria-database-index
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Build and validate index
+        run: python scripts/build_austria_database_index.py
+      - name: Commit index if changed
+        run: |
+          if git diff --quiet -- data/austria/database_index.json; then
+            echo "Austrian database index is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/austria/database_index.json
+          git commit -m "Build Austrian postcode database index"
+          git push
