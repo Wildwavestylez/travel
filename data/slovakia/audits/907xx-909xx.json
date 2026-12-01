@@ -197,14 +197,14 @@
       "postcode": "90875",
       "status": "validated",
       "facts": 4,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": true
     },
     {
       "postcode": "90876",
       "status": "validated",
       "facts": 5,
-      "null_fact_locations": 1,
+      "null_fact_locations": 0,
       "geographic_test_data": true
     },
     {
@@ -308,9 +308,9 @@
     "coordinates": {
       "result": "REVIEW REQUIRED",
       "notes": [
-        "Ten location-resolution batches plus follow-up corrections have resolved 81 of the original 91 null fact locations (89.0%). The latest work resolved the Brestovec tunnel and Myjavské kopanice regional point, the Radimov fire-brigade orientation point, Cunín farmstead locality, the Popudinské Močidľany agricultural landscape point, the Chvojnica river point in Dubovce and the Mokrý Háj fire-brigade orientation point.",
-        "10 facts still have location=null. The exact unresolved IDs are listed in null_location_resolution.remaining_in_reviewed_postcodes; these are intentional holds where the physical subject, a principal point among several sites, or a defensible representative point still needs verification.",
-        "No unresolved null was filled with an arbitrary municipality centroid. Representative points are explicitly named and use area_representative or approximate accuracy; historical birthplaces use a clearly labelled public orientation point rather than claiming the exact house."
+        "The audit has resolved 83 of the original 91 null fact locations (91.2%). The latest follow-up resolved the Holbičky archaeological locality using the named scientific locality coordinates and the Lakšárska Nová Ves chapel story using a clearly labelled public orientation point in the village centre.",
+        "Eight facts still have location=null. The exact unresolved IDs are listed in null_location_resolution.remaining_in_reviewed_postcodes; these are intentional holds where the physical subject, a principal point among several sites, or a defensible representative point still needs verification.",
+        "No unresolved null was filled with an arbitrary municipality centroid. Representative points are explicitly named and use area_representative or approximate accuracy; historical stories use clearly labelled public orientation points rather than claiming exact historic addresses."
       ]
     },
     "factual_and_source_review": {
@@ -339,15 +339,15 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "Resolve the remaining ten location cases only where direct evidence or a defensible representative point exists; retain null when the subject cannot be located responsibly.",
+    "Resolve the remaining eight location cases only where direct evidence or a defensible representative point exists; retain null when the subject cannot be located responsibly.",
     "Complete authoritative postal/geographic address evidence for the 20 records with geographic_test_data=false and verify full coverage for the remaining ten.",
     "Finish remaining material cross-postcode checks and final record-level PASS decisions.",
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
-    "resolved_total": 81,
-    "resolved_in_last_batch": 8,
-    "remaining_null_locations": 10,
+    "resolved_total": 83,
+    "resolved_in_last_batch": 2,
+    "remaining_null_locations": 8,
     "completed_postcodes": [
       "90701",
       "90703",
@@ -366,6 +366,8 @@
       "90864",
       "90872",
       "90873",
+      "90875",
+      "90876",
       "90877",
       "90878",
       "90879",
@@ -388,12 +390,6 @@
       "90874": [
         "fact_006"
       ],
-      "90875": [
-        "fact_002"
-      ],
-      "90876": [
-        "fact_002"
-      ],
       "90880": [
         "fact_003"
       ],
@@ -407,8 +403,6 @@
       "90865 fact_003: U sv. Marka is described as opposite the agricultural cooperative toward Radošovce, but a precise point is not confirmed; fact_006: locate the historic Katolický kruh hall before assigning a coordinate.",
       "90871 fact_007: the nature reserve Čeker–Čertova studňa is confirmed near the municipality, but the precise reserve point/boundary is not yet verified.",
       "90874 fact_006: 13 bunkers are spread across two lines; no single bunker has been selected as a verified representative point.",
-      "90875 fact_002: the fact combines a Celtic settlement and a copper axe find in the Holbičky floodplain; do not force one pin until the primary archaeological point is established.",
-      "90876 fact_002: the chapel is documented in the centre of the village, but its exact mapped point is not yet confirmed.",
       "90880 fact_003: the Germanic cemetery is mapped in the SNM study as a site east of the village, but the map has not yet been georeferenced to a defensible point; the separate Borová Slavic burial site also needs its own location.",
       "90885 fact_003: the historical ford is not yet distinguished from later river crossings; do not place it at the nearest modern monitoring station without evidence."
     ]
