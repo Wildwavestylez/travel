@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703 a 40711 obsahově a správně uzavřeny PASS; pokračovat od 40713. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711 a 40713 obsahově a správně uzavřeny PASS; pokračovat od 40714. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -387,5 +387,34 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 výskytů nedokončeného názvu „Hermann Eh…“ v překladech; všech 7 překladů fact_002 zachovává rok 1947 a všech 7 překladů fact_003 údaj o 26m vodojemu.
 - status='validated', data_version=1, ID 9490 zachováno.
 - **40711 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40713**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 19. Obsahový a správní audit PSČ 40713 — 2026-12-01
+
+**40713 / Supabase ID 9491 je uzavřeno jako PASS.** Záznam obsahuje 4 fakta a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Aktuální oficiální detail České pošty potvrzuje Poštu Partner Balíkovna 40713 na adrese Ludvíkovice 71, Ludvíkovice: https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/40713
+- RÚIAN inventář uvádí 428 adresních míst v obcích Kámen a Ludvíkovice a místních částech Kámen a Ludvíkovice.
+- Opraveny top-level city a municipality z Kámen na Ludvíkovice, protože právě v Ludvíkovicích fyzicky sídlí doručovací pošta. District je null, neboť obec Ludvíkovice má jedinou místní část; Kámen je samostatná obec v územním rozsahu PSČ, nikoli část Ludvíkovic.
+- content.city již uváděl Ludvíkovice; top-level údaje jsou nyní synchronizovány. Reprezentativní bod Ludvíkovice 71 zůstává, access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_001 — Ludvíkovice:** priorita snížena z A na B; zachována historie obce a zbytky tvrze nad Loubským potokem.
+- **fact_002 — Kudlichův pomník:** priorita snížena z A na B jako významná regionální památka, nikoli celostátní highlight.
+- **fact_003 — Kámen / Heidenstein:** priorita snížena z A na B, map_category změněna z historic_city na local_culture. Titulek byl zpřesněn: osada založená Thuny a tvrz doložená od 16. století; již netvrdí, že osada vznikla na místě staršího panského sídla, což NPÚ nepovažuje za spolehlivě doložené. Všech 7 jazyků aktualizováno.
+- **fact_004 — Slunečná brána:** zachován již dříve opravený název a poloha 50.8096081, 14.2570342 podle Mapy.com; žádná změna souřadnic.
+- Žádný fakt nebyl přidán ani odstraněn.
+
+### Závěrečný read-back 40713
+- 4 fakta; všech 7 jazyků má 4/4 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9491 zachováno.
+- **40713 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40714**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
