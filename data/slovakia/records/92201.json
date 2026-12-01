@@ -1,4 +1,527 @@
 {
   "postcode": "92201",
-  "status": "placeholder"
+  "city": "Ostrov",
+  "district": null,
+  "county": "Piešťany",
+  "state": "Trnavský kraj",
+  "representative_place": "Kostel sv. Imricha v Ostrově",
+  "representative_point": {
+    "lat": 48.628843107261225,
+    "lon": 17.76684895009159
+  },
+  "access_point": {
+    "lat": 48.628843107261225,
+    "lon": 17.76684895009159
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Ostrov a Malé Orvište – dvě sídla doložená už roku 1113",
+      "text": "Ostrov se poprvé písemně uvádí v Zoborské listině roku 1113 pod názvem Stro. Ve stejné listině se objevuje také Malé Orvište, tehdy označené jako Rivvis. Malé Orvište bylo k Ostrovu připojeno v roce 1974 a dodnes je jeho místní částí. Správní hranice se v druhé polovině 20. století několikrát měnily: Veľké Orvište bylo součástí Ostrova v letech 1980–1991 a Bašovce v letech 1980–1993. Ostrov leží v severní části Trnavské pahorkatiny a jeho katastrem protéká Dudváh.",
+      "category": "history",
+      "priority": "C",
+      "map_category": "local_culture",
+      "sources": [
+        "https://www.obecostrov.sk/",
+        "https://www.slovensko.sk/sk/lokality/_4f216f17-e7f6-45bc-b922-9d8cdba5ea22"
+      ],
+      "location": {
+        "name": "Kostel sv. Imricha v Ostrově",
+        "address": null,
+        "lat": 48.628843107261225,
+        "lon": 17.76684895009159,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://poi.oma.sk/w58009010"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Ostrovský poklad mincí – významný nález z poloviny 17. století",
+      "text": "V katastru Ostrova byl objeven významný poklad mincí z poloviny 17. století, který patří k nejzajímavějším archeologickým dokladům místních dějin. Obecní i státní přehledy vedle něj uvádějí také nálezy z doby bronzové, železné a mladší doby římské. Obyvatelé Ostrova se v minulosti živili hlavně zemědělstvím a vinohradnictvím; v obci fungoval také panský majer a mlýn. Přesná poloha mincovního nálezu ani jeho úplné složení nejsou v použitých veřejných přehledech uvedeny, proto zde nejsou doplňovány domnělé počty mincí či jména jejich původních majitelů.",
+      "category": "history",
+      "priority": "C",
+      "map_category": "local_culture",
+      "sources": [
+        "https://www.slovensko.sk/sk/lokality/_4f216f17-e7f6-45bc-b922-9d8cdba5ea22",
+        "https://www.obecostrov.sk/"
+      ],
+      "location": null
+    },
+    {
+      "id": "fact_003",
+      "title": "Kostel sv. Imricha, kaple Sedmibolestné a Immaculata – sakrální památky Ostrova",
+      "text": "Dominantou Ostrova je římskokatolický kostel sv. Imricha, původně barokní stavba přestavěná v roce 1804 do klasicistní podoby. Jde o jednolodní kostel s předsunutou věží, rovným stropem a oválným presbytářem; na jeho místě lze předpokládat starší kostel a přilehlý hřbitov. V obci stojí také kaple Panny Marie Sedmibolestné z roku 1810 a socha Panny Marie Immaculaty z 18. století. Tyto stavby a plastika tvoří soubor drobných sakrálních památek, které dokládají náboženský a stavební vývoj Ostrova od baroka po 19. století.",
+      "category": "architecture_and_urbanism",
+      "priority": "C",
+      "map_category": "religious_site",
+      "sources": [
+        "https://www.obecostrov.sk/obec/farsky-urad/",
+        "https://www.slovensko.sk/sk/lokality/_4f216f17-e7f6-45bc-b922-9d8cdba5ea22"
+      ],
+      "location": {
+        "name": "Kostel sv. Imricha v Ostrově",
+        "address": null,
+        "lat": 48.628843107261225,
+        "lon": 17.76684895009159,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://poi.oma.sk/w58009010"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Bašovce – neolitické sídliště, slovanské osídlení a první písemná zmínka z roku 1113",
+      "text": "Bašovce patří k archeologicky zajímavým sídlům v okolí Piešťan. V jejich katastru bylo odkryto neolitické sídliště z let přibližně 4600–3800 př. n. l. s keramikou volútové kultury a také slovanské sídliště z 9. století, z něhož pocházejí mimo jiné železné sekerovité hřivny. První písemná zmínka o obci je v Zoborské listině z roku 1113 pod názvem Bessan. Další nálezy dokládají osídlení v době bronzové, římské i raně středověké. V pozdním středověku patřily Bašovce k Čachtickému panství a později k majetku augustiniánské prepozitury v Novém Městě nad Váhom.",
+      "category": "history",
+      "priority": "C",
+      "map_category": "local_culture",
+      "sources": [
+        "https://basovce.sk/obec/obec-v-kocke/charakteristika-obce/",
+        "https://basovce.sk/obec/obec-v-kocke/poloha/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_d79028ca-666d-478c-b49e-d98da123e7fb"
+      ],
+      "location": null
+    },
+    {
+      "id": "fact_005",
+      "title": "Bašovce – kostel z roku 1906 a obecní budova postavená pro Alžbetu Schneiderovou",
+      "text": "V Bašovcích stojí římskokatolický kostel či kaple Ružencovej Panny Márie, postavená roku 1906. Jednolodní stavba má polygonální presbytář, rovný strop a věž před hlavním průčelím; vnitřní zařízení je pseudogotické. Ve středu obce se nachází také sloup sv. Trojice z poloviny 19. století. Zajímavý příběh má dnešní obecní úřad: jeho budova byla v roce 1912 postavena pro Alžbetu Schneiderovou a po druhé světové válce sloužila jako sídlo místního národního výboru i školy. Nová škola vznikla roku 1930 a kulturní dům vybudovali obyvatelé v roce 1934.",
+      "category": "architecture_and_urbanism",
+      "priority": "D",
+      "map_category": "architecture",
+      "sources": [
+        "https://basovce.sk/obec/obec-v-kocke/charakteristika-obce/",
+        "https://www.pamiatkynaslovensku.sk/basovce-kaplnka-kostol-ruzencovej-panny-marie",
+        "https://basovce.sk/obec/obec-v-kocke/poloha/",
+        "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_d79028ca-666d-478c-b49e-d98da123e7fb"
+      ],
+      "location": {
+        "name": "Kostel Ružencovej Panny Márie v Bašovcích",
+        "address": null,
+        "lat": 48.632888,
+        "lon": 17.796232,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/basovce-kaplnka-kostol-ruzencovej-panny-marie"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Veľké Orvište – pravěké osídlení a poklad 82 zlatých a stříbrných mincí",
+      "text": "Veľké Orvište se poprvé písemně připomíná roku 1113 v Zoborské listině pod názvem Rivvis. Archeologické nálezy z polohy Nižné cesty dokládají osídlení už přibližně 3500 let př. n. l. Zvlášť pozoruhodný je hromadný nález čtyř zlatých a 78 stříbrných mincí, které byly ukryty po roce 1649. Obec ležela na historické obchodní Slezské cestě vedoucí Povážím a její obyvatelé se živili především zemědělstvím. Ve druhé polovině 20. století byla obec dočasně spojena s Bašovcemi a Ostrovem; po místním referendu se roku 1990 znovu osamostatnila.",
+      "category": "history",
+      "priority": "C",
+      "map_category": "local_culture",
+      "sources": [
+        "https://www.slovensko.sk/sk/lokality/_cbb3ab7c-e282-47eb-b76b-2de5750b749c",
+        "https://www.piestanskydennik.sk/2010/12/20/velke-orviste-patri-medzi-najstarsie-v-okrese/",
+        "https://www.velkeorviste.sk/wp-content/uploads/Kr5xRD-STAMIKaMHABLAK.pdf#page=1"
+      ],
+      "location": null
+    },
+    {
+      "id": "fact_007",
+      "title": "Veľké Orvište – kostel z roku 1743, zvonice a soubor historických křížů",
+      "text": "Nejvýznamnější sakrální památkou Veľkého Orviště je kostel Nanebevzetí Panny Marie, který místní obecní seznam pamětihodností datuje do roku 1743. V areálu hřbitova stojí také evangelická zvonice z roku 1934, postavená z kamene dovezeného ze zbořeného starého kostela ve Vrbovém. Obecní seznam chrání dva kamenné hřbitovní kříže z let 1858 a 1926 a další drobné sakrální památky podél cest: sloup se Svatou rodinou z roku 1913, sloup Nejsvětější Trojice z roku 1941 a Pietu z roku 1942. Celek zachycuje místní podobu lidové zbožnosti i funerálního umění.",
+      "category": "heritage_and_monuments",
+      "priority": "C",
+      "map_category": "historical_monument",
+      "sources": [
+        "https://www.velkeorviste.sk/wp-content/uploads/VZN-2021_02-o-pamatihodnostiach.pdf#page=5",
+        "https://www.pamiatkynaslovensku.sk/velke-orviste-evanjelicka-zvonica",
+        "https://www.velkeorviste.sk/wp-content/uploads/vyrocna-sprava-2023.pdf#page=6"
+      ],
+      "location": {
+        "name": "Evangelická zvonice v areálu hřbitova Veľké Orvište",
+        "address": null,
+        "lat": 48.620778,
+        "lon": 17.790639,
+        "type": "landmark",
+        "accuracy": "exact",
+        "source": "https://www.pamiatkynaslovensku.sk/velke-orviste-evanjelicka-zvonica"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Obec Ostrov – oficiálna stránka, história a adresa 922 01",
+      "url": "https://www.obecostrov.sk/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Ostrov – Farský úrad, kostol sv. Imricha",
+      "url": "https://www.obecostrov.sk/obec/farsky-urad/",
+      "type": "official"
+    },
+    {
+      "title": "Kostol sv. Imricha v Ostrove – OMA / OpenStreetMap",
+      "url": "https://poi.oma.sk/w58009010",
+      "type": "other"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – lokalita Ostrov a Malé Orvište",
+      "url": "https://www.slovensko.sk/sk/lokality/_4f216f17-e7f6-45bc-b922-9d8cdba5ea22",
+      "type": "official"
+    },
+    {
+      "title": "Obec Bašovce – Charakteristika obce a archeologické nálezy",
+      "url": "https://basovce.sk/obec/obec-v-kocke/charakteristika-obce/",
+      "type": "official"
+    },
+    {
+      "title": "Obec Bašovce – Poloha, kontakty a adresa 922 01",
+      "url": "https://basovce.sk/obec/obec-v-kocke/poloha/",
+      "type": "official"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – Informácie o obci Bašovce",
+      "url": "https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_d79028ca-666d-478c-b49e-d98da123e7fb",
+      "type": "official"
+    },
+    {
+      "title": "Bašovce – Kaplnka/Kostol Ružencovej Panny Márie – Pamiatky na Slovensku",
+      "url": "https://www.pamiatkynaslovensku.sk/basovce-kaplnka-kostol-ruzencovej-panny-marie",
+      "type": "specialist"
+    },
+    {
+      "title": "Ústredný portál verejnej správy – lokalita Veľké Orvište",
+      "url": "https://www.slovensko.sk/sk/lokality/_cbb3ab7c-e282-47eb-b76b-2de5750b749c",
+      "type": "official"
+    },
+    {
+      "title": "Obec Veľké Orvište – VZN 2/2021, zoznam nehnuteľných pamätihodností",
+      "url": "https://www.velkeorviste.sk/wp-content/uploads/VZN-2021_02-o-pamatihodnostiach.pdf#page=5",
+      "type": "official"
+    },
+    {
+      "title": "Veľké Orvište – Evanjelická zvonica – Pamiatky na Slovensku",
+      "url": "https://www.pamiatkynaslovensku.sk/velke-orviste-evanjelicka-zvonica",
+      "type": "specialist"
+    },
+    {
+      "title": "Obec Veľké Orvište – Individuálna výročná správa 2023",
+      "url": "https://www.velkeorviste.sk/wp-content/uploads/vyrocna-sprava-2023.pdf#page=6",
+      "type": "official"
+    },
+    {
+      "title": "Veľké Orvište – historický prehľad a nález mincí, Piešťanský denník",
+      "url": "https://www.piestanskydennik.sk/2010/12/20/velke-orviste-patri-medzi-najstarsie-v-okrese/",
+      "type": "regional"
+    },
+    {
+      "title": "Obec Veľké Orvište – úradný dokument s adresou 922 01",
+      "url": "https://www.velkeorviste.sk/wp-content/uploads/Kr5xRD-STAMIKaMHABLAK.pdf#page=1",
+      "type": "official"
+    },
+    {
+      "title": "OMA – Poštové smerovacie číslo 922 01 a mapový rozsah",
+      "url": "https://92201.oma.sk/",
+      "type": "other"
+    },
+    {
+      "title": "Slovenská pošta – Zoznam pôšt s rozšíreným predajom, Pošta Ostrov pri Piešťanoch",
+      "url": "https://www.posta.sk/subory/37746/zoznam-post-s-rozsirenym-predajom.pdf#page=7",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Kostel sv. Imricha v Ostrově",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ostrov a Malé Orvište – dvě sídla doložená už roku 1113",
+          "text": "Ostrov se poprvé písemně uvádí v Zoborské listině roku 1113 pod názvem Stro. Ve stejné listině se objevuje také Malé Orvište, tehdy označené jako Rivvis. Malé Orvište bylo k Ostrovu připojeno v roce 1974 a dodnes je jeho místní částí. Správní hranice se v druhé polovině 20. století několikrát měnily: Veľké Orvište bylo součástí Ostrova v letech 1980–1991 a Bašovce v letech 1980–1993. Ostrov leží v severní části Trnavské pahorkatiny a jeho katastrem protéká Dudváh."
+        },
+        {
+          "id": "fact_002",
+          "title": "Ostrovský poklad mincí – významný nález z poloviny 17. století",
+          "text": "V katastru Ostrova byl objeven významný poklad mincí z poloviny 17. století, který patří k nejzajímavějším archeologickým dokladům místních dějin. Obecní i státní přehledy vedle něj uvádějí také nálezy z doby bronzové, železné a mladší doby římské. Obyvatelé Ostrova se v minulosti živili hlavně zemědělstvím a vinohradnictvím; v obci fungoval také panský majer a mlýn. Přesná poloha mincovního nálezu ani jeho úplné složení nejsou v použitých veřejných přehledech uvedeny, proto zde nejsou doplňovány domnělé počty mincí či jména jejich původních majitelů."
+        },
+        {
+          "id": "fact_003",
+          "title": "Kostel sv. Imricha, kaple Sedmibolestné a Immaculata – sakrální památky Ostrova",
+          "text": "Dominantou Ostrova je římskokatolický kostel sv. Imricha, původně barokní stavba přestavěná v roce 1804 do klasicistní podoby. Jde o jednolodní kostel s předsunutou věží, rovným stropem a oválným presbytářem; na jeho místě lze předpokládat starší kostel a přilehlý hřbitov. V obci stojí také kaple Panny Marie Sedmibolestné z roku 1810 a socha Panny Marie Immaculaty z 18. století. Tyto stavby a plastika tvoří soubor drobných sakrálních památek, které dokládají náboženský a stavební vývoj Ostrova od baroka po 19. století."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bašovce – neolitické sídliště, slovanské osídlení a první písemná zmínka z roku 1113",
+          "text": "Bašovce patří k archeologicky zajímavým sídlům v okolí Piešťan. V jejich katastru bylo odkryto neolitické sídliště z let přibližně 4600–3800 př. n. l. s keramikou volútové kultury a také slovanské sídliště z 9. století, z něhož pocházejí mimo jiné železné sekerovité hřivny. První písemná zmínka o obci je v Zoborské listině z roku 1113 pod názvem Bessan. Další nálezy dokládají osídlení v době bronzové, římské i raně středověké. V pozdním středověku patřily Bašovce k Čachtickému panství a později k majetku augustiniánské prepozitury v Novém Městě nad Váhom."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bašovce – kostel z roku 1906 a obecní budova postavená pro Alžbetu Schneiderovou",
+          "text": "V Bašovcích stojí římskokatolický kostel či kaple Ružencovej Panny Márie, postavená roku 1906. Jednolodní stavba má polygonální presbytář, rovný strop a věž před hlavním průčelím; vnitřní zařízení je pseudogotické. Ve středu obce se nachází také sloup sv. Trojice z poloviny 19. století. Zajímavý příběh má dnešní obecní úřad: jeho budova byla v roce 1912 postavena pro Alžbetu Schneiderovou a po druhé světové válce sloužila jako sídlo místního národního výboru i školy. Nová škola vznikla roku 1930 a kulturní dům vybudovali obyvatelé v roce 1934."
+        },
+        {
+          "id": "fact_006",
+          "title": "Veľké Orvište – pravěké osídlení a poklad 82 zlatých a stříbrných mincí",
+          "text": "Veľké Orvište se poprvé písemně připomíná roku 1113 v Zoborské listině pod názvem Rivvis. Archeologické nálezy z polohy Nižné cesty dokládají osídlení už přibližně 3500 let př. n. l. Zvlášť pozoruhodný je hromadný nález čtyř zlatých a 78 stříbrných mincí, které byly ukryty po roce 1649. Obec ležela na historické obchodní Slezské cestě vedoucí Povážím a její obyvatelé se živili především zemědělstvím. Ve druhé polovině 20. století byla obec dočasně spojena s Bašovcemi a Ostrovem; po místním referendu se roku 1990 znovu osamostatnila."
+        },
+        {
+          "id": "fact_007",
+          "title": "Veľké Orvište – kostel z roku 1743, zvonice a soubor historických křížů",
+          "text": "Nejvýznamnější sakrální památkou Veľkého Orviště je kostel Nanebevzetí Panny Marie, který místní obecní seznam pamětihodností datuje do roku 1743. V areálu hřbitova stojí také evangelická zvonice z roku 1934, postavená z kamene dovezeného ze zbořeného starého kostela ve Vrbovém. Obecní seznam chrání dva kamenné hřbitovní kříže z let 1858 a 1926 a další drobné sakrální památky podél cest: sloup se Svatou rodinou z roku 1913, sloup Nejsvětější Trojice z roku 1941 a Pietu z roku 1942. Celek zachycuje místní podobu lidové zbožnosti i funerálního umění."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Kirche des hl. Emmerich in Ostrov",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ostrov und Malé Orvište – zwei Siedlungen, die bereits 1113 belegt sind",
+          "text": "Ostrov wird erstmals 1113 in der Zoborer Urkunde unter dem Namen Stro erwähnt. In derselben Urkunde erscheint auch Malé Orvište, damals Rivvis genannt. Malé Orvište wurde 1974 an Ostrov angeschlossen und ist bis heute ein Ortsteil. Die Verwaltungsgrenzen änderten sich in der zweiten Hälfte des 20. Jahrhunderts mehrmals: Veľké Orvište gehörte 1980–1991 zu Ostrov, Bašovce von 1980 bis 1993. Ostrov liegt im nördlichen Teil des Tyrnauer Hügellandes; durch sein Gemeindegebiet fließt der Dudváh."
+        },
+        {
+          "id": "fact_002",
+          "title": "Der Münzschatz von Ostrov – ein bedeutender Fund aus der Mitte des 17. Jahrhunderts",
+          "text": "Im Katastergebiet von Ostrov wurde ein bedeutender Münzschatz aus der Mitte des 17. Jahrhunderts entdeckt, der zu den interessantesten archäologischen Zeugnissen der Ortsgeschichte gehört. Gemeinde- und Staatsübersichten nennen daneben Funde aus der Bronze- und Eisenzeit sowie aus der späten Römerzeit. Die Einwohner von Ostrov lebten früher hauptsächlich von Landwirtschaft und Weinbau; im Dorf gab es auch einen herrschaftlichen Meierhof und eine Mühle. Die genauen Fundumstände und die vollständige Zusammensetzung des Münzschatzes werden in den verwendeten öffentlichen Übersichten nicht angegeben. Deshalb werden hier keine vermuteten Münzzahlen oder Namen früherer Besitzer ergänzt."
+        },
+        {
+          "id": "fact_003",
+          "title": "Die Kirche des hl. Emmerich, die Schmerzenskirche und die Immaculata – Sakraldenkmäler von Ostrov",
+          "text": "Das Wahrzeichen von Ostrov ist die römisch-katholische Kirche des heiligen Emmerich, ursprünglich ein Barockbau, der 1804 klassizistisch umgestaltet wurde. Es handelt sich um eine einschiffige Kirche mit vorgestelltem Turm, flacher Decke und ovalem Chor. An dieser Stelle wird ein älterer Kirchenbau mit Friedhof vermutet. Im Dorf steht außerdem eine Kapelle der Sieben Schmerzen Mariens aus dem Jahr 1810 sowie eine Statue der Unbefleckten Jungfrau aus dem 18. Jahrhundert. Zusammen bilden diese Gebäude und die Skulptur ein Ensemble kleiner Sakraldenkmäler, das die religiöse und bauliche Entwicklung Ostrovs vom Barock bis ins 19. Jahrhundert dokumentiert."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bašovce – neolithische Siedlung, slawische Besiedlung und erste Erwähnung von 1113",
+          "text": "Bašovce gehört zu den archäologisch interessanten Orten in der Umgebung von Piešťany. Im Gemeindegebiet wurde eine neolithische Siedlung aus etwa 4600–3800 v. Chr. mit Keramik der Linearbandkeramikkultur entdeckt, ebenso eine slawische Siedlung aus dem 9. Jahrhundert mit eisenzeitlichen Axtbarren. Die erste schriftliche Erwähnung des Dorfes steht in der Zoborer Urkunde von 1113 unter dem Namen Bessan. Weitere Funde belegen Besiedlung in der Bronzezeit, Römerzeit und im frühen Mittelalter. Im Spätmittelalter gehörte Bašovce zur Herrschaft Čachtice und später zum Besitz der Augustinerpräpositur in Nové Mesto nad Váhom."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bašovce – die Kirche von 1906 und das Gemeindehaus, das für Alžbeta Schneiderová gebaut wurde",
+          "text": "In Bašovce steht die römisch-katholische Kirche beziehungsweise Kapelle Unserer Lieben Frau vom Rosenkranz, die 1906 erbaut wurde. Der einschiffige Bau besitzt einen polygonalen Chor, eine flache Decke und einen Turm vor der Hauptfassade; die Innenausstattung ist pseudogotisch. Im Ortszentrum steht außerdem eine Dreifaltigkeitssäule aus der Mitte des 19. Jahrhunderts. Eine besondere Geschichte hat das heutige Gemeindeamt: Das Gebäude wurde 1912 für Alžbeta Schneiderová errichtet und diente nach dem Zweiten Weltkrieg als Sitz des Nationalausschusses und als Schule. Eine neue Schule entstand 1930, das Kulturhaus bauten die Einwohner 1934."
+        },
+        {
+          "id": "fact_006",
+          "title": "Veľké Orvište – vorgeschichtliche Besiedlung und ein Schatz aus 82 Gold- und Silbermünzen",
+          "text": "Veľké Orvište wird erstmals 1113 in der Zoborer Urkunde unter dem Namen Rivvis erwähnt. Archäologische Funde aus dem Gebiet Nižné cesty belegen eine Besiedlung bereits um 3500 v. Chr. Besonders bemerkenswert ist ein Hortfund von vier Gold- und 78 Silbermünzen, die nach 1649 vergraben wurden. Das Dorf lag an der historischen Schlesischen Handelsstraße durch das Waagtal, und seine Einwohner lebten vor allem von der Landwirtschaft. In der zweiten Hälfte des 20. Jahrhunderts wurde der Ort zeitweise mit Bašovce und Ostrov vereinigt; nach einem lokalen Referendum erlangte Veľké Orvište 1990 seine Selbstständigkeit zurück."
+        },
+        {
+          "id": "fact_007",
+          "title": "Veľké Orvište – Kirche von 1743, Glockenturm und historische Kreuze",
+          "text": "Das wichtigste Sakraldenkmal von Veľké Orvište ist die Kirche Mariä Himmelfahrt, die das kommunale Denkmalverzeichnis auf 1743 datiert. Auf dem Friedhofsgelände steht außerdem ein evangelischer Glockenturm aus dem Jahr 1934, erbaut aus Stein des abgerissenen alten evangelischen Kirchengebäudes in Vrbové. Die kommunale Liste schützt zwei steinerne Friedhofskreuze von 1858 und 1926 sowie weitere kleine religiöse Denkmäler entlang der Straßen: eine Säule mit der Heiligen Familie von 1913, eine Dreifaltigkeitssäule von 1941 und eine Pietà von 1942. Zusammen zeigen sie die lokale Frömmigkeit und die Entwicklung der funerären Kunst."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Church of St Emeric in Ostrov",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ostrov and Malé Orvište – two settlements documented as early as 1113",
+          "text": "Ostrov is first mentioned in the Zobor charter of 1113 under the name Stro. The same charter also records Malé Orvište, then called Rivvis. Malé Orvište was incorporated into Ostrov in 1974 and remains its local part today. Administrative boundaries changed several times in the second half of the twentieth century: Veľké Orvište belonged to Ostrov from 1980 to 1991, while Bašovce was part of it from 1980 to 1993. Ostrov lies in the northern Trnava Hills, and the Dudváh River flows through its cadastral area."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Ostrov coin hoard – an important find from the mid-seventeenth century",
+          "text": "A significant coin hoard from the mid-seventeenth century was discovered in the cadastral area of Ostrov and is one of the most interesting archaeological records of local history. Municipal and government summaries also mention finds from the Bronze Age, Iron Age and late Roman period. In the past, the inhabitants of Ostrov mainly relied on farming and viticulture; the village also had an estate farm and a mill. The public summaries used here do not specify the exact findspot or the complete composition of the hoard. No speculative coin counts or names of former owners are therefore added."
+        },
+        {
+          "id": "fact_003",
+          "title": "The Church of St Emeric, the Chapel of Our Lady of Sorrows and the Immaculata – Ostrov’s religious heritage",
+          "text": "Ostrov’s landmark is the Roman Catholic Church of St Emeric, originally a Baroque building remodelled in a Neoclassical style in 1804. It is a single-nave church with a projecting tower, flat ceiling and oval presbytery. An older church and an adjoining cemetery are thought to have stood on the same site. The village also has a Chapel of Our Lady of the Seven Sorrows dating from 1810 and an eighteenth-century statue of the Immaculate Virgin. Together, these buildings and the sculpture form a group of small religious monuments documenting Ostrov’s architectural and devotional history from the Baroque period into the nineteenth century."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bašovce – a Neolithic settlement, Slavic remains and its first record in 1113",
+          "text": "Bašovce is one of the archaeologically interesting settlements near Piešťany. A Neolithic site dating to approximately 4600–3800 BC, with Linear Pottery culture ceramics, was discovered in its cadastral area, as well as a ninth-century Slavic settlement with iron axe-shaped ingots. The village’s first written record appears in the Zobor charter of 1113 under the name Bessan. Other finds demonstrate settlement during the Bronze Age, Roman period and early Middle Ages. In the late Middle Ages, Bašovce belonged to the Čachtice estate and later to the Augustinian provostry in Nové Mesto nad Váhom."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bašovce – the 1906 church and the municipal building built for Alžbeta Schneiderová",
+          "text": "Bašovce has a Roman Catholic church, also described as the Chapel of Our Lady of the Rosary, built in 1906. The single-nave building has a polygonal presbytery, a flat ceiling and a tower in front of the main façade; its interior furnishings are pseudo-Gothic. A column of the Holy Trinity from the mid-nineteenth century also stands in the village centre. The present municipal office has an unusual history: it was built in 1912 for Alžbeta Schneiderová and later served as the local national committee office and a school. A new school was completed in 1930, while residents built the cultural centre in 1934."
+        },
+        {
+          "id": "fact_006",
+          "title": "Veľké Orvište – prehistoric settlement and a hoard of 82 gold and silver coins",
+          "text": "Veľké Orvište is first mentioned in the Zobor charter of 1113 under the name Rivvis. Archaeological finds from the Nižné cesty area show that the territory was settled as early as around 3500 BC. Particularly remarkable is a hoard of four gold and 78 silver coins, buried after 1649. The village lay on the historic Silesian trade route through the Váh valley, and its inhabitants were mainly farmers. In the second half of the twentieth century, Veľké Orvište was temporarily united with Bašovce and Ostrov; following a local referendum, it regained independence in 1990."
+        },
+        {
+          "id": "fact_007",
+          "title": "Veľké Orvište – the 1743 church, bell tower and historic crosses",
+          "text": "The most important religious monument in Veľké Orvište is the Church of the Assumption of the Virgin Mary, dated to 1743 in the municipal heritage register. The cemetery grounds also contain an Evangelical bell tower from 1934, built using stone from the demolished old Evangelical church in Vrbové. The municipal list protects two stone cemetery crosses from 1858 and 1926, as well as smaller roadside religious monuments: a column with the Holy Family from 1913, a Holy Trinity column from 1941 and a Pietà from 1942. Together, these monuments reflect local devotional traditions and the development of funerary art."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Iglesia de San Emerico en Ostrov",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ostrov y Malé Orvište: dos asentamientos documentados ya en 1113",
+          "text": "Ostrov aparece por primera vez en la carta de Zobor de 1113 con el nombre de Stro. El mismo documento menciona también Malé Orvište, entonces llamado Rivvis. Malé Orvište se incorporó a Ostrov en 1974 y sigue siendo hoy una parte local del municipio. Los límites administrativos cambiaron varias veces en la segunda mitad del siglo XX: Veľké Orvište perteneció a Ostrov entre 1980 y 1991, y Bašovce entre 1980 y 1993. Ostrov se encuentra en la parte norte de las colinas de Trnava y el río Dudváh atraviesa su término municipal."
+        },
+        {
+          "id": "fact_002",
+          "title": "El tesoro de monedas de Ostrov: un hallazgo importante de mediados del siglo XVII",
+          "text": "En el término municipal de Ostrov se descubrió un importante tesoro de monedas de mediados del siglo XVII, uno de los testimonios arqueológicos más interesantes de la historia local. Los resúmenes municipales y estatales mencionan además hallazgos de la Edad del Bronce, la Edad del Hierro y la época romana tardía. En el pasado, los habitantes de Ostrov se dedicaban sobre todo a la agricultura y la viticultura; el pueblo también contaba con una granja señorial y un molino. Las fuentes públicas consultadas no precisan el lugar exacto ni la composición completa del tesoro, por lo que no se añaden cifras ni propietarios hipotéticos."
+        },
+        {
+          "id": "fact_003",
+          "title": "La iglesia de San Emerico, la capilla de los Siete Dolores y la Inmaculada: patrimonio religioso de Ostrov",
+          "text": "El principal monumento de Ostrov es la iglesia católica de San Emerico, originalmente barroca y reformada en estilo neoclásico en 1804. Es un templo de una sola nave, con torre adelantada, techo plano y presbiterio ovalado. Se supone que en el mismo lugar hubo una iglesia más antigua y un cementerio anexo. El pueblo cuenta también con una capilla de Nuestra Señora de los Siete Dolores de 1810 y una estatua de la Inmaculada del siglo XVIII. En conjunto, estos edificios y la escultura forman un grupo de pequeños monumentos religiosos que documentan la evolución arquitectónica y devocional de Ostrov desde el Barroco hasta el siglo XIX."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bašovce: asentamiento neolítico, restos eslavos y primera mención en 1113",
+          "text": "Bašovce es uno de los asentamientos arqueológicamente interesantes de los alrededores de Piešťany. En su término se descubrió un poblado neolítico de aproximadamente 4600–3800 a. C., con cerámica de la cultura de la cerámica de bandas, así como un asentamiento eslavo del siglo IX con lingotes de hierro en forma de hacha. La primera mención escrita del pueblo aparece en la carta de Zobor de 1113 con el nombre de Bessan. Otros hallazgos demuestran ocupación durante la Edad del Bronce, la época romana y la Alta Edad Media. En la Baja Edad Media, Bašovce perteneció al señorío de Čachtice y después a la prepositura agustina de Nové Mesto nad Váhom."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bašovce: la iglesia de 1906 y el edificio municipal construido para Alžbeta Schneiderová",
+          "text": "Bašovce cuenta con una iglesia católica romana, también descrita como capilla de Nuestra Señora del Rosario, construida en 1906. El edificio de una sola nave tiene presbiterio poligonal, techo plano y una torre delante de la fachada principal; su mobiliario interior es seudogótico. En el centro del pueblo se encuentra también una columna de la Santísima Trinidad de mediados del siglo XIX. El actual ayuntamiento tiene una historia singular: se construyó en 1912 para Alžbeta Schneiderová y después de la guerra albergó el comité nacional local y una escuela. La nueva escuela se terminó en 1930 y los vecinos construyeron el centro cultural en 1934."
+        },
+        {
+          "id": "fact_006",
+          "title": "Veľké Orvište: asentamiento prehistórico y tesoro de 82 monedas de oro y plata",
+          "text": "Veľké Orvište aparece por primera vez en la carta de Zobor de 1113 con el nombre de Rivvis. Los hallazgos arqueológicos de la zona de Nižné cesty demuestran que el territorio estaba habitado ya hacia el año 3500 a. C. Destaca especialmente un tesoro de cuatro monedas de oro y 78 de plata, enterrado después de 1649. El pueblo se encontraba en la histórica ruta comercial de Silesia que atravesaba el valle del Váh y sus habitantes se dedicaban principalmente a la agricultura. En la segunda mitad del siglo XX se unió temporalmente a Bašovce y Ostrov; tras un referéndum local recuperó su independencia en 1990."
+        },
+        {
+          "id": "fact_007",
+          "title": "Veľké Orvište: iglesia de 1743, campanario y cruces históricas",
+          "text": "El monumento religioso más importante de Veľké Orvište es la iglesia de la Asunción de la Virgen María, fechada en 1743 en el registro municipal de patrimonio. En el recinto del cementerio también se encuentra un campanario evangélico de 1934, construido con piedra procedente de la antigua iglesia evangélica demolida en Vrbové. La lista municipal protege dos cruces de piedra del cementerio, de 1858 y 1926, y otros monumentos religiosos junto a los caminos: una columna con la Sagrada Familia de 1913, una columna de la Santísima Trinidad de 1941 y una Piedad de 1942. En conjunto, reflejan la devoción local y la evolución del arte funerario."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Église Saint-Émeric à Ostrov",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ostrov et Malé Orvište – deux localités attestées dès 1113",
+          "text": "Ostrov est mentionné pour la première fois dans la charte de Zobor de 1113 sous le nom de Stro. Le même document cite également Malé Orvište, alors appelé Rivvis. Malé Orvište a été rattaché à Ostrov en 1974 et demeure aujourd’hui un quartier de la commune. Les limites administratives ont changé plusieurs fois dans la seconde moitié du XXe siècle : Veľké Orvište a fait partie d’Ostrov de 1980 à 1991, et Bašovce de 1980 à 1993. Ostrov se trouve dans la partie nord des collines de Trnava, traversée par la rivière Dudváh."
+        },
+        {
+          "id": "fact_002",
+          "title": "Le trésor monétaire d’Ostrov – une découverte importante du milieu du XVIIe siècle",
+          "text": "Un important trésor monétaire du milieu du XVIIe siècle a été découvert sur le territoire cadastral d’Ostrov ; il constitue l’un des témoignages archéologiques les plus intéressants de l’histoire locale. Les notices communales et nationales mentionnent également des découvertes de l’âge du bronze, de l’âge du fer et de l’époque romaine tardive. Autrefois, les habitants vivaient surtout de l’agriculture et de la viticulture ; le village possédait aussi un domaine agricole seigneurial et un moulin. Les sources publiques consultées ne précisent ni le lieu exact de la découverte ni la composition complète du trésor. Aucun chiffre ou propriétaire supposé n’est donc ajouté."
+        },
+        {
+          "id": "fact_003",
+          "title": "L’église Saint-Émeric, la chapelle des Sept-Douleurs et l’Immaculée – le patrimoine religieux d’Ostrov",
+          "text": "Le monument emblématique d’Ostrov est l’église catholique romaine Saint-Émeric, à l’origine baroque puis remaniée dans un style néoclassique en 1804. Il s’agit d’un édifice à nef unique, avec tour en avant-corps, plafond plat et chœur ovale. Un bâtiment religieux plus ancien et un cimetière sont supposés avoir occupé le même emplacement. Le village possède également une chapelle de Notre-Dame des Sept-Douleurs datant de 1810 et une statue de l’Immaculée du XVIIIe siècle. Ces bâtiments et cette sculpture forment un ensemble de petits monuments religieux qui témoignent de l’évolution architecturale et dévotionnelle d’Ostrov du baroque au XIXe siècle."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bašovce – habitat néolithique, vestiges slaves et première mention en 1113",
+          "text": "Bašovce compte parmi les localités archéologiquement intéressantes des environs de Piešťany. Un habitat néolithique datant d’environ 4600–3800 av. J.-C., avec des céramiques de la culture rubanée, a été découvert sur son territoire, ainsi qu’un habitat slave du IXe siècle avec des lingots de fer en forme de hache. La première mention écrite du village figure dans la charte de Zobor de 1113 sous le nom de Bessan. D’autres découvertes attestent une occupation à l’âge du bronze, à l’époque romaine et au haut Moyen Âge. À la fin du Moyen Âge, Bašovce appartenait au domaine de Čachtice puis à la prévôté augustinienne de Nové Mesto nad Váhom."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bašovce – l’église de 1906 et le bâtiment communal construit pour Alžbeta Schneiderová",
+          "text": "Bašovce possède une église catholique romaine, également décrite comme chapelle de Notre-Dame du Rosaire, construite en 1906. L’édifice à nef unique présente un chœur polygonal, un plafond plat et une tour devant la façade principale ; son mobilier intérieur est de style néogothique. Une colonne de la Sainte-Trinité datant du milieu du XIXe siècle se trouve également au centre du village. La mairie actuelle a une histoire particulière : elle fut construite en 1912 pour Alžbeta Schneiderová, puis accueillit le comité national local et une école après la guerre. Une nouvelle école fut achevée en 1930 et les habitants construisirent le centre culturel en 1934."
+        },
+        {
+          "id": "fact_006",
+          "title": "Veľké Orvište – habitat préhistorique et trésor de 82 pièces d’or et d’argent",
+          "text": "Veľké Orvište est mentionné pour la première fois dans la charte de Zobor de 1113 sous le nom de Rivvis. Des découvertes archéologiques dans le secteur de Nižné cesty attestent une occupation dès environ 3500 av. J.-C. Un trésor particulièrement remarquable comprend quatre pièces d’or et 78 pièces d’argent, enfouies après 1649. Le village se trouvait sur l’ancienne route commerciale de Silésie qui traversait la vallée du Váh ; ses habitants vivaient principalement de l’agriculture. Dans la seconde moitié du XXe siècle, Veľké Orvište fut temporairement fusionné avec Bašovce et Ostrov ; après un référendum local, il retrouva son autonomie en 1990."
+        },
+        {
+          "id": "fact_007",
+          "title": "Veľké Orvište – l’église de 1743, le clocher et les croix historiques",
+          "text": "Le principal monument religieux de Veľké Orvište est l’église de l’Assomption de la Vierge Marie, datée de 1743 dans le registre communal du patrimoine. Le cimetière abrite également un clocher évangélique de 1934, construit avec des pierres provenant de l’ancienne église évangélique démolie à Vrbové. La liste communale protège deux croix de pierre du cimetière, datant de 1858 et 1926, ainsi que plusieurs petits monuments religieux le long des routes : une colonne de la Sainte Famille de 1913, une colonne de la Sainte-Trinité de 1941 et une Pietà de 1942. Cet ensemble témoigne de la piété locale et de l’évolution de l’art funéraire."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Chiesa di Sant’Emerico a Ostrov",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ostrov e Malé Orvište – due insediamenti documentati già nel 1113",
+          "text": "Ostrov è citato per la prima volta nella carta di Zobor del 1113 con il nome di Stro. Lo stesso documento menziona anche Malé Orvište, allora chiamato Rivvis. Malé Orvište fu incorporato a Ostrov nel 1974 e oggi ne costituisce una parte locale. I confini amministrativi cambiarono più volte nella seconda metà del XX secolo: Veľké Orvište fece parte di Ostrov dal 1980 al 1991, mentre Bašovce dal 1980 al 1993. Ostrov si trova nella parte settentrionale delle colline di Trnava, attraversata dal fiume Dudváh."
+        },
+        {
+          "id": "fact_002",
+          "title": "Il tesoro di monete di Ostrov – un importante ritrovamento della metà del XVII secolo",
+          "text": "Nel territorio catastale di Ostrov è stato scoperto un importante tesoro di monete della metà del XVII secolo, uno dei reperti archeologici più interessanti della storia locale. Le schede comunali e statali menzionano anche ritrovamenti dell’età del bronzo, dell’età del ferro e della tarda epoca romana. In passato gli abitanti si dedicavano soprattutto all’agricoltura e alla viticoltura; nel paese esistevano anche una tenuta signorile e un mulino. Le fonti pubbliche consultate non indicano il luogo esatto del ritrovamento né la composizione completa del tesoro, perciò non vengono aggiunti numeri o proprietari ipotetici."
+        },
+        {
+          "id": "fact_003",
+          "title": "La chiesa di Sant’Emerico, la cappella dell’Addolorata e l’Immacolata – il patrimonio sacro di Ostrov",
+          "text": "Il monumento principale di Ostrov è la chiesa cattolica romana di Sant’Emerico, originariamente barocca e ristrutturata in stile neoclassico nel 1804. È un edificio a navata unica, con torre avanzata, soffitto piano e presbiterio ovale. Si presume che nello stesso luogo sorgessero una chiesa più antica e un cimitero. Nel paese si trovano anche una cappella della Madonna Addolorata del 1810 e una statua dell’Immacolata del XVIII secolo. Insieme, questi edifici e la scultura formano un gruppo di piccoli monumenti religiosi che documentano l’evoluzione architettonica e devozionale di Ostrov dal barocco al XIX secolo."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bašovce – insediamento neolitico, tracce slave e prima menzione del 1113",
+          "text": "Bašovce è uno degli insediamenti archeologicamente interessanti nei dintorni di Piešťany. Nel suo territorio è stato scoperto un sito neolitico datato circa 4600–3800 a.C., con ceramiche della cultura della ceramica lineare, oltre a un insediamento slavo del IX secolo con lingotti di ferro a forma di ascia. La prima menzione scritta del paese compare nella carta di Zobor del 1113 con il nome Bessan. Altri reperti attestano una presenza umana nell’età del bronzo, in epoca romana e nell’alto Medioevo. Nel tardo Medioevo Bašovce appartenne al dominio di Čachtice e poi alla prepositura agostiniana di Nové Mesto nad Váhom."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bašovce – la chiesa del 1906 e l’edificio comunale costruito per Alžbeta Schneiderová",
+          "text": "A Bašovce si trova una chiesa cattolica romana, chiamata anche cappella della Madonna del Rosario, costruita nel 1906. L’edificio a navata unica presenta presbiterio poligonale, soffitto piano e una torre davanti alla facciata principale; gli arredi interni sono pseudogotici. Nel centro del paese si trova anche una colonna della Santissima Trinità della metà del XIX secolo. L’attuale municipio ha una storia particolare: fu costruito nel 1912 per Alžbeta Schneiderová e dopo la guerra ospitò il comitato nazionale locale e una scuola. Una nuova scuola fu completata nel 1930 e gli abitanti costruirono il centro culturale nel 1934."
+        },
+        {
+          "id": "fact_006",
+          "title": "Veľké Orvište – insediamento preistorico e tesoro di 82 monete d’oro e d’argento",
+          "text": "Veľké Orvište è citato per la prima volta nella carta di Zobor del 1113 con il nome di Rivvis. I reperti archeologici della zona di Nižné cesty dimostrano che il territorio era abitato già intorno al 3500 a.C. Particolarmente notevole è un tesoro di quattro monete d’oro e 78 d’argento, sepolto dopo il 1649. Il paese sorgeva lungo la storica via commerciale della Slesia che attraversava la valle del Váh; gli abitanti si dedicavano soprattutto all’agricoltura. Nella seconda metà del XX secolo fu temporaneamente unito a Bašovce e Ostrov; dopo un referendum locale, tornò autonomo nel 1990."
+        },
+        {
+          "id": "fact_007",
+          "title": "Veľké Orvište – la chiesa del 1743, il campanile e le croci storiche",
+          "text": "Il principale monumento religioso di Veľké Orvište è la chiesa dell’Assunzione della Vergine Maria, datata 1743 nel registro comunale dei beni storici. Nel cimitero si trova anche un campanile evangelico del 1934, costruito con pietre provenienti dalla vecchia chiesa evangelica demolita a Vrbové. L’elenco comunale tutela due croci funerarie in pietra del 1858 e del 1926 e altri piccoli monumenti religiosi lungo le strade: una colonna con la Sacra Famiglia del 1913, una colonna della Santissima Trinità del 1941 e una Pietà del 1942. Nel loro insieme testimoniano la devozione locale e l’evoluzione dell’arte funeraria."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Sint-Emerikskerk in Ostrov",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ostrov en Malé Orvište – twee nederzettingen die al in 1113 worden vermeld",
+          "text": "Ostrov wordt voor het eerst genoemd in de Zobor-oorkonde van 1113 onder de naam Stro. Dezelfde oorkonde vermeldt ook Malé Orvište, toen Rivvis genoemd. Malé Orvište werd in 1974 bij Ostrov gevoegd en is nog steeds een lokaal deel ervan. De bestuurlijke grenzen veranderden in de tweede helft van de twintigste eeuw meerdere keren: Veľké Orvište maakte van 1980 tot 1991 deel uit van Ostrov en Bašovce van 1980 tot 1993. Ostrov ligt in het noordelijke deel van de Trnavaheuvels; de rivier Dudváh stroomt door het gemeentelijk gebied."
+        },
+        {
+          "id": "fact_002",
+          "title": "De muntschat van Ostrov – een belangrijke vondst uit het midden van de zeventiende eeuw",
+          "text": "In het kadastrale gebied van Ostrov werd een belangrijke muntschat uit het midden van de zeventiende eeuw gevonden, een van de interessantste archeologische getuigenissen van de plaatselijke geschiedenis. Gemeentelijke en nationale overzichten vermelden daarnaast vondsten uit de bronstijd, ijzertijd en late Romeinse periode. De inwoners leefden vroeger vooral van landbouw en wijnbouw; in het dorp waren ook een landgoedboerderij en een molen. De geraadpleegde openbare bronnen vermelden niet de exacte vindplaats of de volledige samenstelling van de schat. Daarom worden geen vermoedelijke aantallen munten of vroegere eigenaars toegevoegd."
+        },
+        {
+          "id": "fact_003",
+          "title": "De Sint-Emerikskerk, de kapel van Maria van Smarten en de Immaculata – religieus erfgoed van Ostrov",
+          "text": "Het herkenningspunt van Ostrov is de rooms-katholieke Sint-Emerikskerk, oorspronkelijk barok en in 1804 in neoclassicistische stijl verbouwd. Het is een eenbeukige kerk met vooruitstekende toren, vlak plafond en ovaal priesterkoor. Op dezelfde plek zouden eerder een oudere kerk en een aangrenzende begraafplaats hebben gestaan. Het dorp heeft ook een kapel van Onze-Lieve-Vrouw van Zeven Smarten uit 1810 en een achttiende-eeuws beeld van de Onbevlekte Maagd. Samen vormen de gebouwen en het beeld een groep kleine religieuze monumenten die de bouwkundige en devotionele ontwikkeling van Ostrov van de barok tot de negentiende eeuw documenteren."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bašovce – neolithische nederzetting, Slavische sporen en eerste vermelding in 1113",
+          "text": "Bašovce is een van de archeologisch interessante nederzettingen in de omgeving van Piešťany. In het kadastrale gebied werd een neolithische nederzetting uit ongeveer 4600–3800 v.Chr. ontdekt, met aardewerk van de bandkeramische cultuur, evenals een Slavische nederzetting uit de negende eeuw met ijzeren bijlvormige staven. De eerste schriftelijke vermelding van het dorp staat in de Zobor-oorkonde van 1113 onder de naam Bessan. Andere vondsten tonen bewoning in de bronstijd, de Romeinse periode en de vroege middeleeuwen aan. In de late middeleeuwen behoorde Bašovce tot het landgoed Čachtice en later tot de augustijner proosdij in Nové Mesto nad Váhom."
+        },
+        {
+          "id": "fact_005",
+          "title": "Bašovce – de kerk uit 1906 en het gemeentegebouw dat voor Alžbeta Schneiderová werd gebouwd",
+          "text": "Bašovce heeft een rooms-katholieke kerk, ook beschreven als kapel van Onze-Lieve-Vrouw van de Rozenkrans, gebouwd in 1906. Het eenbeukige gebouw heeft een veelhoekig priesterkoor, een vlak plafond en een toren vóór de voorgevel; het interieur is pseudogotisch ingericht. In het dorpscentrum staat ook een Drievuldigheidszuil uit het midden van de negentiende eeuw. Het huidige gemeentehuis heeft een bijzondere geschiedenis: het werd in 1912 voor Alžbeta Schneiderová gebouwd en diende na de oorlog als kantoor van het plaatselijke nationale comité en als school. Een nieuwe school werd in 1930 voltooid en de inwoners bouwden het cultuurhuis in 1934."
+        },
+        {
+          "id": "fact_006",
+          "title": "Veľké Orvište – prehistorische bewoning en een schat van 82 gouden en zilveren munten",
+          "text": "Veľké Orvište wordt voor het eerst vermeld in de Zobor-oorkonde van 1113 onder de naam Rivvis. Archeologische vondsten in het gebied Nižné cesty tonen aan dat het gebied al rond 3500 v.Chr. bewoond was. Bijzonder opmerkelijk is een schat van vier gouden en 78 zilveren munten, die na 1649 werd begraven. Het dorp lag aan de historische Silezische handelsroute door het Váhdal en de inwoners leefden vooral van landbouw. In de tweede helft van de twintigste eeuw werd Veľké Orvište tijdelijk samengevoegd met Bašovce en Ostrov; na een plaatselijk referendum werd het in 1990 opnieuw zelfstandig."
+        },
+        {
+          "id": "fact_007",
+          "title": "Veľké Orvište – de kerk uit 1743, de klokkentoren en historische kruisen",
+          "text": "Het belangrijkste religieuze monument van Veľké Orvište is de kerk van Maria-Tenhemelopneming, die in het gemeentelijke erfgoedregister op 1743 wordt gedateerd. Op het kerkhof staat ook een evangelische klokkentoren uit 1934, gebouwd met stenen van de afgebroken oude evangelische kerk in Vrbové. De gemeentelijke lijst beschermt twee stenen kerkhofkruisen uit 1858 en 1926 en andere kleine religieuze monumenten langs de wegen: een zuil met de Heilige Familie uit 1913, een Drievuldigheidszuil uit 1941 en een piëta uit 1942. Samen tonen ze de plaatselijke devotie en de ontwikkeling van grafkunst."
+        }
+      ]
+    }
+  },
+  "photo": null,
+  "verification": {
+    "plz_source": "Oficiálny zoznam pôšt Slovenskej pošty uvádza Poštu Ostrov pri Piešťanoch s PSČ 922 01. Oficiálne stránky obcí Ostrov a Bašovce uvádzajú adresy s PSČ 922 01; úradné dokumenty obce Veľké Orvište rovnako uvádzajú 922 01. Mapový register OMA/OSM zaraďuje do rozsahu PSČ 922 01 Ostrov, Malé Orvište, Bašovce a Veľké Orvište. Malé Orvište je od roku 1974 miestnou časťou Ostrova, nie samostatnou obcou. Ide teda o viacmiestnu poštovú oblasť.",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Slovenská pošta",
+    "postcode_source_dataset": null,
+    "postcode_source_release": null,
+    "postcode_source_checked_at": null,
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "Pošta Ostrov pri Piešťanoch, PSČ 922 01. Zoznam pobočiek potvrdzuje priradenie k pošte, nie sám osebe presnú hranicu doručovacej oblasti.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Oficiálne adresné údaje obcí Ostrov, Bašovce a Veľké Orvište; oficiálny portál UPVS pre správne a historické zaradenie; Slovenská pošta pre poštovú pobočku; OMA/OpenStreetMap pre mapový rozsah viacerých sídiel. Presná hranica ulíc nie je potvrdená oficiálnym poštovým polygonovým datasetom."
+  },
+  "status": "validated",
+  "district_type": null
 }
