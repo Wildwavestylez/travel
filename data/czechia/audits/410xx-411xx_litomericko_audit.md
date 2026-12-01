@@ -179,3 +179,21 @@
 - Kanonické poštovní údaje: Třebívlice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9532 zachováno.
 
 **41115 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41116**.
+
+
+### 41116 — Klapý — PASS
+
+**Supabase ID 9533.** Zkontrolováno všech 5 faktů a všech sedm jazykových verzí: hrad Házmburk a jeho historie, kostel Narození sv. Jana Křtitele, historické sesuvy Házmburku, geologie a přírodní památka Vrch Hazmburk a starší dějiny obce Klapý. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Opravy správních a geografických údajů:**
+- Top-level `district` opakovalo název celé obce Klapý, zatímco kanonický JSON správně uvádí `district=null`. Top-level district opraveno na null; souřadnice sjednoceny s `content.representative_point` (50.4314362202, 14.0064725442). Read-back potvrzen.
+- fact_003 — historické sesuvy Házmburku: původně chyběla poloha. Doplněna reprezentativní poloha oblasti Klapý zasažené sesuvy (typ `postal_area`, `area_representative`), založená na oficiální historické dokumentaci obce. Do root `content.sources` doplněny oficiální stránky obce o katastrofě roku 1900 a historie hradu Házmburk. Read-back ověřen.
+
+**Závěrečný read-back:**
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Klapý, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9533 zachováno.
+
+**41116 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41117**.
