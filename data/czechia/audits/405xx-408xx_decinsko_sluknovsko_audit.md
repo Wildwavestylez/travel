@@ -1259,3 +1259,18 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
 
 **40778 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40779**.
+
+
+## 48. Obsahový a sémantický audit PSČ 40779 — 2026-12-01
+
+**40779 / Supabase ID 9518 — PASS.** Zkontrolováno všech 8 faktů a všech sedm jazykových verzí: nožířská tradice a muzeum, rozhledna Tanečnice, kostel sv. Mikuláše, trojboká kaple Nejsvětější Trojice, soukromá hvězdárna Adolfa Krause, kaple na Salmově, smírčí kříž v Tomášově a zaniklý větrný mlýn. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+### Závěrečný read-back 40779
+- 8 faktů; všech 7 jazyků má 8/8 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje: Mikulášovice, okres Děčín, Ústecký kraj; district Mikulášovice. Status validated a data_version 1, ID 9518 zachováno.
+- Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
+
+**40779 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40780**.
