@@ -109,3 +109,19 @@
 - Kanonické poštovní údaje: Sulejovice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9528 zachováno.
 
 **41111 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41112**.
+
+
+### 41112 — Čížkovice — PASS
+
+**Supabase ID 9529.** Zkontrolována všechna 4 fakta a všech sedm jazykových verzí: barokní zámek Čížkovice, kostel sv. Jakuba Většího a rodina Broggiů, starolaténské pohřebiště a cementárna Holcim. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Oprava správních údajů:** top-level `district` opakovalo název celé obce Čížkovice, zatímco kanonický JSON správně uvádí `district=null`. Top-level district opraveno na null; souřadnice sjednoceny s `content.representative_point` (50.483459444444, 14.028481388889). Read-back potvrzen.
+
+**Závěrečný read-back:**
+- 4 fakta; všech 7 jazyků má 4/4 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Kanonické poštovní údaje: Čížkovice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9529 zachováno.
+
+**41112 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41113**.
