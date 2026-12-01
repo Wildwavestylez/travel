@@ -1244,3 +1244,18 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
 
 **40777 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40778**.
+
+
+## 47. Obsahový a sémantický audit PSČ 40778 — 2026-12-01
+
+**40778 / Supabase ID 9517 — PASS.** Zkontrolováno všech 7 faktů a všech sedm jazykových verzí: historie Velkého Šenova a Leopoldky, kostel sv. Bartoloměje, křížová cesta na Strážném vrchu, veřejné sochařské památky, historie Leopoldky a Malého Šenova, průmyslový rozvoj včetně knoflíkářství a železnice a osobnosti Augustina Bartoloměje Hilleho a Rudolfa Otty. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+### Závěrečný read-back 40778
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje: Velký Šenov, okres Děčín, Ústecký kraj; district Leopoldka. Status validated a data_version 1, ID 9517 zachováno.
+- Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
+
+**40778 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40779**.
