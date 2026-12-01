@@ -6,8 +6,8 @@
   "state": "Salzburg",
   "representative_place": "Südtiroler Platz a hlavní nádraží Salzburg",
   "representative_point": {
-    "lat": 47.813056,
-    "lon": 13.046667
+    "lat": 47.81306,
+    "lon": 13.04585
   },
   "access_point": null,
   "facts": [
@@ -25,11 +25,11 @@
       "location": {
         "name": "Residenzplatz – orientační bod historického centra",
         "address": "Residenzplatz, 5020 Salzburg, Austria",
-        "lat": 47.798757,
-        "lon": 13.046962,
+        "lat": 47.79781,
+        "lon": 13.04736,
         "type": "square",
         "accuracy": "area_representative",
-        "source": "https://www.coe.int/de/web/cultural-routes/-/domquartier-salzburg"
+        "source": "https://mapcarta.com/de/26258930"
       }
     },
     {
@@ -206,12 +206,13 @@
     {
       "id": "fact_010",
       "title": "Stiftsarchiv St. Peter – prameny salcburských dějin od raného středověku",
-      "text": "Archiv benediktinského opatství sv. Petra patří k nejstarším rakouským archivům a uchovává písemnosti od 8. do 20. století. Mezi jeho mimořádné památky patří Salcburská kniha bratrstev, raně středověký rukopis zapsaný roku 2014 do rakouského národního registru UNESCO Paměť světa. Nejstarší originální listina v archivu pochází z počátku 11. století. Fondy zachycují nejen duchovní život kláštera, ale také správu majetku, místní osobnosti a dějiny širšího Salcburska.",
+      "text": "Archiv benediktinského opatství sv. Petra patří k nejstarším rakouským archivům a uchovává písemnosti od 8. do 20. století. Jeho nejvzácnějším raně středověkým dokumentem je Salcburská kniha bratrstev, založená roku 784 za biskupa Virgila. Jde o jedinou památku svého druhu v Rakousku a nejstarší knihu bratrstev na světě; roku 2014 byla zapsána do rakouského registru UNESCO Memory of the World. Nejstarší originální listina archivu pochází z počátku 11. století.",
       "category": "history",
       "priority": "B",
       "sources": [
         "Erzabtei St. Peter — Stiftsarchiv",
-        "Erzabtei St. Peter — Geschichte des Stifts"
+        "Erzabtei St. Peter — Geschichte des Stifts",
+        "Österreichische UNESCO-Kommission — Verbrüderungsbuch von St. Peter in Salzburg, Hs. A1"
       ],
       "map_category": "local_culture",
       "location": {
@@ -226,8 +227,8 @@
     },
     {
       "id": "fact_011",
-      "title": "Klášter Nonnberg – nejstarší ženské opatství německy mluvící Evropy",
-      "text": "Benediktinské opatství Nonnberg bylo založeno přibližně v letech 711–715 a patří k nejstarším ženským klášterům německy mluvícího prostoru s nepřerušenou tradicí. Jeho první abatyší byla svatá Erentrudis, která je dodnes uctívána jako patronka Salcburska. Klášter stojí na svahu pod Festungsbergem; v klášterním kostele se každé ráno zachovává živá liturgická tradice zpívaných gregoriánských chorálů.",
+      "title": "Klášter Nonnberg – nejstarší ženské opatství v německy mluvícím prostoru",
+      "text": "Benediktinské opatství Nonnberg bylo založeno kolem roku 712 a patří k nejstarším ženským klášterům německy mluvící Evropy s nepřerušenou řeholní tradicí. Jeho první abatyší byla svatá Erentrudis, která je v Salcbursku uctívána jako zemská matka. Klášter stojí na svahu pod Festungsbergem; každodenní modlitby a zpěv řeholnic udržují živou liturgickou tradici, která je součástí identity tohoto místa.",
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
@@ -248,7 +249,7 @@
     {
       "id": "fact_012",
       "title": "Salcburská katedrála – raně barokní dominanta na starém posvátném místě",
-      "text": "Dnešní salcburská katedrála vznikla v letech 1614–1628 podle plánů architekta Santina Solariho a patří k nejvýznamnějším raně barokním chrámům severně od Alp. Stojí na místě starších biskupských kostelů; počátky salcburské katedrální tradice sahají nejméně do 8. století. V křtitelnici byli pokřtěni Wolfgang Amadé Mozart i autor textu koledy Tichá noc Joseph Mohr. Barokní náměstí kolem dómu tvoří součást světového dědictví UNESCO.",
+      "text": "Dnešní salcburská katedrála vznikla v letech 1614–1628 podle plánů architekta Santina Solariho a patří k nejvýznamnějším raně barokním chrámům severně od Alp. Stojí na místě starších biskupských kostelů; první salcburská katedrála byla vysvěcena roku 774. V křtitelnici byli pokřtěni Wolfgang Amadé Mozart i Joseph Mohr, autor textu koledy Tichá noc. Barokní náměstí kolem dómu tvoří součást světového dědictví UNESCO.",
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
@@ -379,15 +380,15 @@
     "plz_source": "Österreichische Post, aktuální PLZ-Verzeichnis (DEZ26) a Postlexikon; geografické adresní vazby ověřeny v Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Statistik Austria, část Salzburg, 10.08.2026.",
     "geographic_test_data": true,
     "access_point_verified": false,
-    "postcode_authority": "Österreichische Post — Postlexikon a aktuální PLZ-Verzeichnis; fyzické umístění provozovny ověřeno v oficiálním seznamu Geschäftsstellen für Großauflieferungen.",
-    "postcode_source_dataset": "Österreichische Post PLZ-Verzeichnis (XLSX, DEZ26)",
-    "postcode_source_release": "Dezember 2026",
+    "postcode_authority": "Österreichische Post — Postlexikon a PLZ-Verzeichnis DEZ26; nezávislá geografická kontrola přes Statistik Austria a EDM Liste 3899. Aktuální měsíční tabulku RTR Open Data a její legendu se nepodařilo načíst z dynamického portálu; tento povinný kontrolní krok zůstává otevřený.",
+    "postcode_source_dataset": "Österreichische Post PLZ-Verzeichnis (XLSX, DEZ26); EDM Liste 3899; Statistik Austria Straßen-/PLZ-Verzeichnis Salzburg",
+    "postcode_source_release": "Post PLZ-Verzeichnis Dezember 2026; Statistik Austria 10.08.2026; EDM aktuelle Liste 3899",
     "postcode_source_checked_at": "2026-12-01",
     "postcode_conflict": false,
-    "postcode_conflict_note": null,
-    "delivery_office_note": "Österreichische Post uvádí PA / Filiale 5020 Salzburg na adrese Südtiroler Platz 1, 5020 Salzburg (oficiální seznam Geschäftsstellen für Großauflieferungen, leden 2026; shodná adresa je uvedena také v oficiálním seznamu Filialen mit Post-Webdruck). Fyzická obec Salzburg je potvrzena Statistik Austria. BEV Adressregister bylo použito jako kompetenční reference, nikoli jako zdroj ověřeného polygonu.",
+    "postcode_conflict_note": "V dostupných úředních zdrojích nebyl nalezen rozpor. Měsíční dataset RTR a jeho legenda nebyly dostupné pro kontrolu; křížová kontrola RTR tedy zůstává otevřená.",
+    "delivery_office_note": "Postfiliale 5020 Salzburg: Südtiroler Platz 1, 5020 Salzburg. Přiřazení PLZ-Filiale 5020 k této adrese dokládá oficiální seznam rakouské pošty; stejnou adresu uvádí také oficiální seznam Geschäftsstellen für Großauflieferungen (leden 2026) jako PA 5020. Aktuální kariérní záznam Österreichische Post potvrzuje pokračující existenci Filiale 5020. Obec Salzburg potvrzuje Statistik Austria; polygon PSČ není tvrzen.",
     "postcode_override_reason": null,
-    "geographic_authority": "Statistik Austria — Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Teil Salzburg (10.08.2026), a Gemeindeliste Gebietsstand 2026; BEV Adressregister jako autoritativní evidence adres."
+    "geographic_authority": "Statistik Austria — Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Salzburg (10.08.2026) a Gemeindeliste 2026; EDM — aktuální Liste 3899 přiřazuje PSČ 5020 k Ortschaft Salzburg v Gemeinde Salzburg. BEV Adressregister bylo prověřeno jako autoritativní reference, živý přístup nebyl dostupný; polygon nebyl odvozován."
   },
   "sources": [
     {
@@ -659,6 +660,36 @@
       "title": "Baugeschichte.at — Makartplatz 1, coordinates and protected building",
       "url": "https://baugeschichte.at/Makartplatz_1_%28Salzburg%29",
       "type": "other"
+    },
+    {
+      "title": "Österreichische UNESCO-Kommission — Verbrüderungsbuch von St. Peter in Salzburg, Hs. A1",
+      "url": "https://www.unesco.at/kommunikation/dokumentenerbe/memory-of-austria/verzeichnis/detail/article/verbruederungsbuch-von-st-peter-in-salzburg-hs-a1",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap — Salzburg Hauptbahnhof location",
+      "url": "https://mapcarta.com/de/18120142",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap — Residenzplatz location",
+      "url": "https://mapcarta.com/de/26258930",
+      "type": "other"
+    },
+    {
+      "title": "RTR — Postleitzahlen, Open-Data-Tabelle und Legende",
+      "url": "https://www.rtr.at/TKP/was_wir_tun/telekommunikation/nummerierung/Postleitzahlen.de.html",
+      "type": "official"
+    },
+    {
+      "title": "EDM — Aktuelle Liste 3899: Österreichische Postleitzahlen",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?event=defaultList&seqCode=4y2r5k4f8z&search=PLZ",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post — Postfiliale 5020 Salzburg, aktueller Filialnetz-Eintrag",
+      "url": "https://karriere.post.at/job/Salzburg-Verkaufsexpertin-%28wmd%29-Filiale-5020-Salzburg-Salz-5020/1457675333/",
+      "type": "official"
     }
   ],
   "translations": {
@@ -1293,6 +1324,6 @@
       ]
     }
   },
-  "status": "validated",
+  "status": "placeholder",
   "district_type": null
 }
