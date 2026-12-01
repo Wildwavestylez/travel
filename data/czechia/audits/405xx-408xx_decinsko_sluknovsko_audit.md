@@ -211,3 +211,13 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 40711/fact_002, 40742/fact_005 a 40747/fact_001: `location.source` nyní odkazuje přímo na zdroj souřadnic/adresního bodu (Kurzy.cz pro Vítězství 70, Atlaso pro okolí Červeného dvora, ČVUT FA pro náměstí E. Beneše), zatímco historické zdroje zůstávají v `fact.sources`.
 - 40757/fact_002, fact_004, fact_006 a fact_007: pro reprezentativní bod obce je jako `location.source` použita stránka Místopisů s GPS; pro usedlost čp. 40 je zdrojem adresní bod Podnikatel.cz. Památkové a obecní zdroje zůstávají zachovány.
 - Všechna tato upřesnění zachovávají počty **41 doplněných poloh / 1 záměrný null**; žádné nové souřadnice nebyly odhadnuty bez mapového či adresního podkladu.
+
+
+### Uzavření poslední null polohy a oprava názvu — 2026-12-01
+
+- Uživatel upřesnil správný název přírodního útvaru: **Slunečná brána** (nikoli „Sluneční brána“).
+- Pro **40713 / fact_004** byla doplněna poloha podle uživatelem poskytnutého mapového bodu Mapy.com: **50.8096081 N, 14.2570342 E**.
+- `location`: `name='Slunečná brána'`, `type='rock_formation'`, `accuracy='exact'`; `location.source` a `fact.sources` odkazují na Mapy.com (https://mapy.com/cs/turisticka?x=14.2570342&y=50.8096081&z=17). Stejný zdroj byl přidán do root `content.sources`.
+- Opraven název v českém masteru i `translations.cs` (title i text). Ostatní jazykové překlady zůstaly významově přeložené a beze změny.
+- Cílený read-back potvrdil souřadnice, název, typ, přesnost a přítomnost mapového zdroje v root registru; český překlad nyní používá správný název.
+- Geografický úkol je tímto uzavřen: **42/42 původních null poloh doplněno, 0 null poloh zbývá**. Všech 39 řádků zůstává `validated` / `data_version=1`; bez publikace, zálohy, read-only locku a Neon importu.
