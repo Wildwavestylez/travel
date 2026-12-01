@@ -1319,3 +1319,18 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
 
 **40782 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40784**.
+
+
+## 52. Obsahový a sémantický audit PSČ 40784 — 2026-12-01
+
+**40784 / Supabase ID 9522 — PASS.** Zkontrolováno všech 6 faktů a všech sedm jazykových verzí: barokní kostel Navštívení Panny Marie, kolonie netopýra velkého v kostele, poutní areál sv. Anny, barokní socha sv. Jana Nepomuckého, zaniklá celnice a hostinec Štern na Raupenbergu a středověké kořeny s textilní tradicí Lobendavy. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+### Závěrečný read-back 40784
+- 6 faktů; všech 7 jazyků má 6/6 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje: Lobendava, okres Děčín, Ústecký kraj; district Lobendava. Status validated a data_version 1, ID 9522 zachováno.
+- Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
+
+**40784 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40801**.
