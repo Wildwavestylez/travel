@@ -1274,3 +1274,18 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
 
 **40779 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40780**.
+
+
+## 49. Obsahový a sémantický audit PSČ 40780 — 2026-12-01
+
+**40780 / Supabase ID 9519 — PASS.** Zkontrolováno všech 7 faktů a všech sedm jazykových verzí: barokní poutní kostel a rodová hrobka Salm-Reifferscheidtů, kaplička nad pramenem a místní legenda, křížová cesta, železniční viadukt, přádelna F. X. Richter v Dolině, podstávkový dům čp. 71 a selské povstání roku 1680. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+### Závěrečný read-back 40780
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje: Vilémov, okres Děčín, Ústecký kraj; district Dolina. Status validated a data_version 1, ID 9519 zachováno.
+- Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
+
+**40780 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40781**.
