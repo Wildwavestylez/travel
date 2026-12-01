@@ -1349,3 +1349,19 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
 
 **40801 PASS — obsah, překlady i technická konzistence uzavřeny.** Tím je dokončena aktuální sekvence rozsahu 405xx–408xx. Následující práce se řídí dalším rozsahem v sequence.json.
+
+
+## 55. Publikace V5 — 2026-12-01
+
+- Na výslovný pokyn uživatele bylo všech **39/39** přesných českých záznamů v rozsahu 405xx–408xx nastaveno na `data_version=5` a `status='published'`.
+- Cílový rozsah byl omezen přesným seznamem 39 PSČ a `country_code='CZ'`; žádná jiná země ani PSČ nebyly zahrnuty.
+- Read-back po publikaci vrátil přesně **39/39** očekávaných PSČ, bez chybějících nebo nadbytečných kódů; všech 39 má `data_version=5` a `status='published'`. Výsledek **PASS**.
+- Obsah, ID a pořadí faktů nebyly změněny. Read-only lock nebyl požadován ani proveden.
+
+### Záloha — BLOCKED
+
+- Záloha nebyla spuštěna, protože v projektu není dostupná ověřená dedikovaná Edge Function pro přesný rozsah 405xx–408xx.
+- Existující `travel-backup-validated` (verze 2) není pro tento účel způsobilá: exportuje obecný JSON po tabulkách, neprodukuje požadovaný restore SQL a nemá manifest s požadovaným `validation.status='VERIFIED'`, `readback_verified=true` a hash přesného rozsahu. Její kód navíc používá jiný způsob cílení než dedikované auditní backup funkce.
+- V projektu jsou dedikované zálohovací funkce pro jiné rozsahy, ale žádná pro tento blok. Nebyl použit cizí hard-coded rozsah ani upravena existující funkce.
+- Dropbox cílový aplikační namespace byl ověřen jako `/Apps/TRAVEL-Backup-Kalsped/TRAVEL_BACKUP/`; v něm zatím nebyla vytvořena nová záloha tohoto rozsahu.
+- **Další krok:** vytvořit/ověřit samostatnou dedikovanou zálohovací funkci pro přesných 39 PSČ, která vytvoří JSON, restore SQL a manifest a ověří všechny tři soubory SHA-256 read-backem. Do té doby zůstává publikace hotová a záloha otevřená.
