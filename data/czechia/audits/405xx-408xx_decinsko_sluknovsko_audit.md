@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713 a 40714 obsahově a správně uzavřeny PASS; pokračovat od 40715. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714 a 40715 obsahově a správně uzavřeny PASS; pokračovat od 40716. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -443,5 +443,34 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 zmínek o požáru v názvech a textech faktů.
 - status='validated', data_version=1, ID 9492 zachováno.
 - **40714 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40715**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 21. Obsahový a správní audit PSČ 40715 — 2026-12-01
+
+**40715 / Supabase ID 9493 je uzavřeno jako PASS.** Záznam obsahuje 5 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Obec Srbská Kamenice provozuje Poštu Partner na adrese Srbská Kamenice 54.
+- RÚIAN pro 40715 uvádí jedinou obec a jedinou místní část Srbská Kamenice. Top-level district i content.district proto zůstávají null; district_type není vyplněn.
+- Reprezentativní bod vychází z definičního bodu adresního místa; přesná poloha vstupních dveří nebyla nezávisle ověřena, access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_001 — katastrofa letu JAT 367:** titulek již netvrdí sporný pád z deseti kilometrů; nově uvádí Vesnu Vulović jako jedinou přeživší. Text výslovně připisuje výbuch nálože tehdejšímu vyšetřování. Všech 7 jazyků aktualizováno.
+- **fact_002 — kostel sv. Václava:** překlady doplněny o detail, že rokokový oltář byl pro chrám příliš vysoký a jeho nástavec se Svatým Duchem byl umístěn nad sakristii.
+- **fact_003 — skalní reliéf Korunování Panny Marie:** map_category změněna z religious_site na historical_monument, protože jde o samostatný skalní reliéf, nikoli kostel či sakrální areál.
+- Priority fact_002, fact_003 a fact_004 sníženy z A na B jako významné místní památky a přírodní lokalita. Fact_001 zůstává A vzhledem k mezinárodnímu historickému významu události.
+- Žádný fakt nebyl přidán ani odstraněn; souřadnice zůstaly beze změny.
+
+### Závěrečný read-back 40715
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- 0 zmínek o požáru v názvech a textech faktů; 0 výskytů sporného „pádu z deseti kilometrů“ v titulcích.
+- status='validated', data_version=1, ID 9493 zachováno.
+- **40715 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40716**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
