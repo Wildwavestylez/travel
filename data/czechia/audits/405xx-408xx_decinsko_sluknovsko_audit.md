@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752 a 40753 obsahově a správně uzavřeny PASS; pokračovat od 40755. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753 a 40755 obsahově a správně uzavřeny PASS; pokračovat od 40756. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -941,5 +941,31 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9510 zachováno.
 - **40753 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40755**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 39. Obsahový a správní audit PSČ 40755 — 2026-12-01
+
+**40755 / Supabase ID 9511 je uzavřeno jako PASS.** Záznam obsahuje 7 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Pošta Partner Dolní Podluží sídlí na adrese Dolní Podluží č.p. 6; od 2. 6. 2025 ji provozuje obec, řídící pošta je Varnsdorf 1.
+- Dolní Podluží je jednopartová obec, proto je top-level district i content.district záměrně null a district_type null. access_point zůstává null, protože přesný přístupový bod nebyl ověřen.
+
+### Obsahová a zdrojová revize
+- **fact_001 — kostel sv. Kateřiny:** odstraněna zmínka o požáru roku 1867; zachován neutrální název kvůli rozporu v zasvěcení mezi obecním webem a NPÚ.
+- **fact_001 — kostel**, **fact_003 — hrobka rodiny Brass**, **fact_006 — Pěnkavčí vrch** a **fact_007 — dům spojený s Josefem Ulbrichtem:** location.source převeden na oficiální katalog NPÚ nebo AOPK.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40755
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- Jazykově specifická kontrola výslovných výrazů pro požár/vypálení: 0 nálezů ve všech sedmi jazycích.
+- status='validated', data_version=1, ID 9511 zachováno.
+- **40755 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40756**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
