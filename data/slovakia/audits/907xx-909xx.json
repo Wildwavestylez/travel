@@ -64,7 +64,7 @@
       "postcode": "90841",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 3,
+      "null_fact_locations": 0,
       "geographic_test_data": false
     },
     {
@@ -78,7 +78,7 @@
       "postcode": "90843",
       "status": "validated",
       "facts": 6,
-      "null_fact_locations": 5,
+      "null_fact_locations": 2,
       "geographic_test_data": false
     },
     {
@@ -308,9 +308,9 @@
     "coordinates": {
       "result": "REVIEW REQUIRED",
       "notes": [
-        "The first location-resolution batch covered 90701, 90703 and 90801. Five null locations were resolved with named physical or representative points and direct location-source URLs: 90701 fact_005/fact_007; 90703 fact_001/fact_005; 90801 fact_001.",
-        "90701 fact_004 (Brestovec tunnel/memorial), 90701 fact_008 (Myjavské kopanice and emigration) and 90801 fact_005 (Kaniža, Hribov and Dedina) remain null pending a defensible point for the actual subject; no postcode representative point was copied.",
-        "86 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
+        "Two location-resolution batches have completed. Eleven null locations were resolved with named physical or representative points and direct location-source URLs: 90701 fact_005/fact_007; 90703 fact_001/fact_005; 90801 fact_001; 90841 fact_002/fact_004/fact_006; 90843 fact_001/fact_004/fact_005.",
+        "Still open in the first five postcodes: 90701 fact_004 (Brestovec tunnel/memorial) and fact_008 (Myjavské kopanice/emigration); 90801 fact_005 (Kaniža/Hribov/Dedina); 90842 four facts and 90843 two facts. These remain null until a defensible subject point or clearly named orientation point is established.",
+        "80 facts still have location=null. Continue in small postcode batches under the Slovak location hierarchy. Existing non-null coordinates were not blanket-rechecked or moved."
       ]
     },
     "factual_and_source_review": {
@@ -339,32 +339,49 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "Continue resolving null fact locations in small batches, prioritizing specific physical objects and verified public orientation points; leave null only when no responsible point can be established.",
+    "Continue resolving null fact locations in small postcode batches, prioritizing specific physical objects and verified public orientation points; leave null only when no responsible point can be established.",
     "Complete authoritative postal/geographic address evidence for the 20 records with geographic_test_data=false and verify full coverage for the remaining ten.",
     "Finish remaining material cross-postcode checks and final record-level PASS decisions.",
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
-    "resolved_this_batch": 5,
-    "remaining_null_locations": 86,
+    "resolved_total": 11,
+    "resolved_in_last_batch": 6,
+    "remaining_null_locations": 80,
     "completed_postcodes": [
       "90701",
       "90703",
-      "90801"
+      "90801",
+      "90841",
+      "90843"
     ],
-    "remaining_in_current_batch": {
+    "remaining_in_reviewed_postcodes": {
       "90701": [
         "fact_004",
         "fact_008"
       ],
       "90801": [
         "fact_005"
+      ],
+      "90842": [
+        "fact_001",
+        "fact_003",
+        "fact_004",
+        "fact_005"
+      ],
+      "90843": [
+        "fact_003",
+        "fact_006"
       ]
     },
     "notes": [
       "90701 fact_004: verify the Brestovec tunnel portal/memorial point separately; do not assume the tunnel's mapped feature point is the memorial.",
       "90701 fact_008: identify a defensible representative point for the Myjavské kopanice regional landscape/emigration story; avoid an unrelated town-centre default.",
-      "90801 fact_005: confirm the physical position of Kaniža/Hribov/Dedina before assigning a point; the bus-stop label 'Kamiža' is not sufficient proof that it is the historic Kaniža."
+      "90801 fact_005: confirm the physical position of Kaniža/Hribov/Dedina before assigning a point; the bus-stop label 'Kamiža' is not sufficient proof that it is the historic Kaniža.",
+      "90842 fact_003: identify the actual position of the 1678 Marian column, not just the nearby church.",
+      "90842 fact_004: two chapels and a procession are described; choose the principal chapel only if its actual point can be supported.",
+      "90842 fact_005: use a verified Milkin grave or memorial plaque location; do not substitute the church point as though it were the grave.",
+      "90843 fact_003: locate the named Vinohrádky landscape feature; do not substitute the church or settlement centroid."
     ]
   }
 }
