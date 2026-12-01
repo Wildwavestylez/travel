@@ -491,7 +491,7 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - **fact_006 — dětská ozdravovna:** zpřesněno, že podnět vzešel od místních německých sociálních demokratů, ale stavbu v letech 1926–1927 zajistilo děčínské okresní zastupitelstvo. Masaryk se zúčastnil otevření, nebyl však zakladatelem ani přímým investorem. Doplněno současné využití areálu pro kempování a ubytování podle aktuálního webu provozovatele.
 - **fact_007 — kříž Johanky Michelové:** titulek zjemněn na památku rodinné tragédie z roku 1819; priorita snížena z B na D jako drobná lokální památka s historickým příběhem. Doplněn oficiální zdroj města Děčín.
 - Zdroje fact_004, fact_006 a fact_007 byly rozšířeny; zachovány dřívější relevantní zdroje. Root source URL deduplikovány.
-- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+- Žádný fakt nebyl přidán ani odstraněn; souřadnice faktů nebyly měněny. Access_point byl opraven na aktuální pobočku.
 
 ### Závěrečný read-back 40716
 - 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
@@ -845,9 +845,9 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 **40747 / Supabase ID 9507 je uzavřeno jako PASS.** Záznam obsahuje 11 faktů a všech sedm jazyků.
 
 ### Správní a poštovní údaje
-- PSČ 40747 pokrývá 10 obcí a 37 částí obcí; proto zůstává district i content.district null a district_type null.
-- Fyzická pobočka pošty je ve Varnsdorfu na adrese T. G. Masaryka 1587. Top-level municipality byla opravena z chybné Dolní Poustevny na Varnsdorf, aby odpovídala skutečnému sídlu pobočky; city Varnsdorf zůstává správně.
-- Ověřený access_point zůstal beze změny.
+- PSČ 40747 pokrývá 10 obcí a 37 částí obcí. Pole district ale označuje část obce, ve které fyzicky sídlí obsluhující pošta; proto jsou top-level district i content.district nastaveny na Varnsdorf a district_type na municipal_part.
+- Fyzická pobočka pošty je ve Varnsdorfu na adrese T. G. Masaryka 1587. Top-level municipality byla opravena z chybné Dolní Poustevny na Varnsdorf; city Varnsdorf zůstává správně.
+- **Opraven access_point:** původní bod ukazoval na bývalou pobočku ve Studánce, nikoli na aktuální Varnsdorf 1. Souřadnice access_point byly opraveny na ověřený adresní bod T. G. Masaryka 1587; access_point_verified=true.
 
 ### Obsahová a zdrojová revize
 - **fact_005 — nejsevernější bod ČR:** location.source změněn na oficiální obecní PDF Lipoltice, které uvádí souřadnice bodu.
