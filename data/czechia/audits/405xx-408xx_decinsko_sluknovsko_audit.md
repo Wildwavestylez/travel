@@ -1289,3 +1289,18 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
 
 **40780 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40781**.
+
+
+## 50. Obsahový a sémantický audit PSČ 40781 — 2026-12-01
+
+**40781 / Supabase ID 9520 — PASS.** Zkontrolováno všech 6 faktů a všech sedm jazykových verzí: barokní zámek Lipová, zámecký park a Andreas Birnbaum, zámecký rybník a jeho historicko-přírodní souvislosti, kostel sv. Šimona a Judy s Kostelní stezkou, hřbitovní kaple a biskup Wenzel Anton Frind a Třípanský kámen. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+### Závěrečný read-back 40781
+- 6 faktů; všech 7 jazyků má 6/6 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje: Lipová, okres Děčín, Ústecký kraj; district Lipová. Status validated a data_version 1, ID 9520 zachováno.
+- Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
+
+**40781 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40782**.
