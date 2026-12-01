@@ -324,11 +324,15 @@
       ]
     },
     "factual_and_source_review": {
-      "result": "REVIEW REQUIRED",
+      "result": "PASS",
+      "checked_at": "2026-12-01",
       "notes": [
-        "This was a focused audit, not a second full rework or exhaustive re-verification of every historical claim.",
-        "No confirmed commercial/promotional content defect was identified in the checked material.",
-        "During the final area-wide review, a material birth-date error was confirmed in 90703 fact_005 (Dušan Jurkovič: 11 August 1868); corrected to 23 August 1868 and strengthened with two institutional/specialist sources. GitHub read-back verified the Czech master and all six non-Czech translations."
+        "Focused final factual/source screening completed across the requested 30-record block, with intervention limited to concrete material errors and demonstrable source defects as required by prompt_audit.md.",
+        "90846 fact_005: removed the historically impossible identification of the 1818 visitor as Ferdinand II (who died in 1637). The primary local chronicle says only 'King Ferdinand'; the corrected wording preserves that source attribution without inventing a more precise identity. Updated all seven language versions.",
+        "90848 fact_004: replaced the disputed 'Emperor Charles III founded it in 1736' wording with the evidence-supported mid-18th-century development of Kačenáreň on the initiative of Francis Stephen of Lorraine. Added a specialist archaeological publication and the Slovak heritage authority's conservation documentation; updated all seven language versions.",
+        "90851 fact_005: removed a malformed Apsida URL containing the typo 'vvvw'; the official City of Holíč source and other valid supporting sources remain.",
+        "All three corrected files were fetched after the commits. JSON parsed; status remains validated; data_version is unchanged; all seven language fact IDs and order align; translations.cs matches the Czech master; every fact source URL resolves to exactly one top-level source registry entry.",
+        "No additional concrete material factual or source defect was established in this focused final-audit pass. This was not a second full rework or exhaustive re-verification of every historical detail."
       ]
     },
     "postal_authority_followup": {
@@ -527,7 +531,9 @@
     "fact_location_types_corrected": 8,
     "map_categories_corrected": 3,
     "administrative_district_corrections": 1,
-    "confirmed_language_contamination_corrected": 1
+    "confirmed_language_contamination_corrected": 1,
+    "material_factual_errors_corrected": 2,
+    "malformed_source_urls_removed": 1
   },
   "publication": {
     "authorized": false,
@@ -537,8 +543,8 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "Complete the final factual/source review only for any concrete material issue identified; do not reopen address-level or house-level geographic checks.",
-    "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
+    "Audit passed for the requested 30-record block. Await explicit authorization before changing records to data_version 5/status published or synchronizing to Neon.",
+    "After publication is explicitly authorized and completed, perform the final Dropbox backup only when the user explicitly requests it."
   ],
   "null_location_resolution": {
     "resolved_total": 91,
@@ -596,6 +602,39 @@
       "correction": "Changed 11 August 1868 to 23 August 1868; added Register modernej architektúry and Záhorské múzeum sources.",
       "github_commit": "f2d3dc83e6605f74ac128785ee3271ddc12f5fd9",
       "readback_blob_sha": "d29b4d2e7057726ba384767207a8f96c4cafd88c",
+      "final_status": "validated",
+      "data_version_unchanged": true
+    },
+    {
+      "postcode": "90846",
+      "fact_id": "fact_005",
+      "severity": "HIGH",
+      "finding": "The 1818 visit to Unín was attributed to Ferdinand II, who died in 1637; the primary local chronicle identifies the visitor only as King Ferdinand.",
+      "correction": "Removed the impossible ordinal and retained the chronicle's unqualified identification across all seven languages.",
+      "github_commit": "e5e3db04df42443e59467b4eb914fcca2dfd6707",
+      "readback_blob_sha": "6f986da89277e6a1f68bb05f2d87e3cc5ed4f2e8",
+      "final_status": "validated",
+      "data_version_unchanged": true
+    },
+    {
+      "postcode": "90848",
+      "fact_id": "fact_004",
+      "severity": "MEDIUM",
+      "finding": "The precise attribution to Emperor Charles III in 1736 was disputed and conflated the ruler's title/identity with the establishment chronology.",
+      "correction": "Reworded to a mid-18th-century foundation on the initiative of Francis Stephen of Lorraine, supported by archaeological and heritage-authority sources; updated all seven languages.",
+      "github_commit": "8cbda0bffeb7a16130e49fb68140eaef05912ef6",
+      "readback_blob_sha": "f09eb2372377d3f5672e201877688b1028cdfd2c",
+      "final_status": "validated",
+      "data_version_unchanged": true
+    },
+    {
+      "postcode": "90851",
+      "fact_id": "fact_005",
+      "severity": "LOW",
+      "finding": "Malformed Apsida URL contained hostname typo 'vvvw.apsida.sk'.",
+      "correction": "Removed the invalid URL from the fact source list and top-level source registry; retained valid official and supporting sources.",
+      "github_commit": "cba553f25c5413292e7faba6d9dd3f462cd834b5",
+      "readback_blob_sha": "af4df801939fe0501577939d5be5d8d0b291d50b",
       "final_status": "validated",
       "data_version_unchanged": true
     }
