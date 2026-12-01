@@ -1021,3 +1021,24 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - **40757 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40760**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 42. Opětovné dokončení sémantické kontroly 40502 — 2026-12-01
+
+**40502 / Supabase ID 9485 — PASS.** Dokončena kontrola zbývajících faktů a všech sedmi jazyků; ověřeny také dříve revidované fakty 004 a 005. U faktu 005 zůstává provedená a ověřená oprava datace přesunu výroby Weserflug do Rabštejnského údolí na konec roku 1942 a oddělení od vzniku pobočného tábora na konci srpna 1944.
+
+- Fact_001 až fact_009: sémanticky odpovídající českému masteru; překlady cs/de/en/es/fr/it/nl zachovávají význam bez zjištěné věcné záměny.
+- Závěrečný read-back: 9 faktů; všech 7 jazyků 9/9; 0 krátkých českých master textů; 0 prázdných master polí; 0 CS/master mismatch; 0 duplicitních ID; 0 null poloh.
+- Zjištěna a opravena chybějící top-level hodnota region: z content.state = Ústecký kraj doplněno region='Ústecký kraj'. Cílený read-back potvrdil region, city Děčín, municipality Děčín, district Děčín IV-Podmokly; status validated a data_version 1 zachovány.
+- Žádné další obsahové, překladové ani geografické změny nebyly nutné.
+
+## 43. Sémantická kontrola 40505 — 2026-12-01
+
+**40505 / Supabase ID 9486 — PASS.**
+
+- Zkontrolovány všechny 3 fakty a jejich překlady v jazycích cs/de/en/es/fr/it/nl. Významy odpovídají českým master textům; nebyla zjištěna nutnost opravy.
+- Závěrečný read-back: 3/3 faktů ve všech sedmi jazycích; 0 krátkých českých master textů; 0 prázdných master polí; 0 CS/master mismatch; 0 duplicitních ID; 0 null poloh.
+- Správní údaje: city/municipality Děčín, district Děčín IX-Bynov, region Ústecký kraj. Pobočka Děčín 5 v Bynově byla zrušena k 1. 7. 2023; access_point zůstává null a access_point_verified=false. Status validated a data_version 1 zachovány.
+- Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů.
+
+**Další PSČ dle sequence a existujícího kontrolního bodu: 40760.** Již uzavřené záznamy 40701–40757 se znovu neotvírají bez konkrétního důvodu.
