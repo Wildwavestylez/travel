@@ -213,3 +213,19 @@
 - Kanonické poštovní údaje: Libochovice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9534 zachováno.
 
 **41117 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41118**.
+
+
+### 41118 — Budyně nad Ohří — PASS
+
+**Supabase ID 9535.** Zkontrolováno všech 7 faktů a všech sedm jazykových verzí: Vodní hrad a Jandovo muzeum, středověké městské jádro, kostel sv. Václava, obnovená synagoga, městská věž a zbytky opevnění, archeologické vrstvy Budyně a pomník T. G. Masaryka a obětem válek. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Oprava správních údajů:** top-level `district` opakovalo název celé obce Budyně nad Ohří, zatímco kanonický JSON správně uvádí `district=null`. Top-level district opraveno na null; souřadnice sjednoceny s `content.representative_point` (50.4046836, 14.1242936). Read-back potvrzen.
+
+**Závěrečný read-back:**
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Budyně nad Ohří, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9535 zachováno.
+
+**41118 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41119**.
