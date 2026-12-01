@@ -1334,3 +1334,18 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
 
 **40784 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40801**.
+
+
+## 53. Obsahový a sémantický audit PSČ 40801 — 2026-12-01
+
+**40801 / Supabase ID 9523 — PASS.** Zkontrolováno všech 9 faktů a všech sedm jazykových verzí: Loreta a kapucínský klášter, středověké jádro Rumburku a morový sloup, Rumburská vzpoura 1918, rozhledna Dymník a Strom života, textilní architektura a přezdívka Malá Paříž severu, Horní Jindřichov, Dolní Křečany, Jedlová s příběhem Františka Fišera a Valdek rozdělený mezi dvě obce. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+### Závěrečný read-back 40801
+- 9 faktů; všech 7 jazyků má 9/9 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje pošty: Rumburk, okres Děčín, Ústecký kraj; district Rumburk 1. Status validated a data_version 1, ID 9523 zachováno.
+- Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů nebyly potřeba.
+
+**40801 PASS — obsah, překlady i technická konzistence uzavřeny.** Tím je dokončena aktuální sekvence rozsahu 405xx–408xx. Následující práce se řídí dalším rozsahem v sequence.json.
