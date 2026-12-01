@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717 a 40721 obsahově a správně uzavřeny PASS; pokračovat od 40722. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721 a 40722 obsahově a správně uzavřeny PASS; pokračovat od 40723. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -563,5 +563,33 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 zmínek o požáru v názvech a textech všech jazyků.
 - status='validated', data_version=1, ID 9496 zachováno.
 - **40721 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40722**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 25. Obsahový a správní audit PSČ 40722 — 2026-12-01
+
+**40722 / Supabase ID 9497 je uzavřeno jako PASS.** Záznam obsahuje 10 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Oficiální detail České pošty potvrzuje pobočku Benešov nad Ploučnicí na adrese Mírové náměstí 1.
+- RÚIAN inventář uvádí 823 adresních míst v místní části Benešov nad Ploučnicí; Ovesná patří do PSČ 40502.
+- content.district byl sjednocen s top-level district na Benešov nad Ploučnicí a district_type nastaven na municipal_part. Reprezentativní bod Městského úřadu i pobočka leží v této místní části; access_point zůstává null.
+
+### Obsahová a překladová revize
+- **fact_002 — kostel Narození Panny Marie:** odstraněna zmínka o vypálení původního dřevěného kostela; zachována datace 1352 a 1483–1557, obranná věž, Salhausenská kaple a umělecká výbava.
+- **fact_006 — Mírové náměstí:** titulek i text přepracovány na Mariánský sloup, radnici a historické jádro města. Odstraněny všechny zmínky o požárech; zachovány městská práva, sloup z roku 1740, vývoj radnice a městský celek.
+- **fact_007 — Mattauschova přádelna** a **fact_008 — papírna a vodní elektrárna:** priority sníženy z A na B jako významné lokální technické a průmyslové dědictví.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40722
+- 10 faktů; všech 7 jazyků má 10/10 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- 0 zmínek o požáru v názvech a textech všech jazyků.
+- status='validated', data_version=1, ID 9497 zachováno.
+- **40722 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40723**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
