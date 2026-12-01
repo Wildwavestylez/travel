@@ -1,4 +1,718 @@
 {
   "postcode": "5023",
-  "status": "placeholder"
+  "status": "validated",
+  "city": "Salzburg",
+  "district": "Gnigl",
+  "district_type": "city_quarter",
+  "county": "Statutarstadt Salzburg",
+  "state": "Salzburg",
+  "representative_place": "Gnigl – okolí farního kostela",
+  "representative_point": {
+    "lat": 47.81207,
+    "lon": 13.07419
+  },
+  "access_point": {
+    "lat": 47.81264,
+    "lon": 13.07161
+  },
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Schloss Neuhaus – středověká pevnost nad Gniglem",
+      "text": "Schloss Neuhaus na svahu Kühbergu je doložené už roku 1219, kdy se v listině objevuje Chunradus de nova domo. Roku 1424 bylo za salcburského arcibiskupa Eberharda III. rozšířeno a opevněno; od roku 1508 sloužilo jako sídlo správního a soudního úřadu Pfleggericht. Po požáru způsobeném bleskem v roce 1695 se soudní správa přesunula do Gniglu. Hrad byl v 19. století přestavěn v novogotickém stylu a dnes je soukromým objektem bez běžného veřejného přístupu.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "Euregio Salzburg — Schloss Neuhaus",
+        "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Stand 23.06.2026"
+      ],
+      "map_category": "castle",
+      "location": {
+        "name": "Schloss Neuhaus",
+        "address": "Kühbergstraße 1, 5023 Salzburg, Austria",
+        "lat": 47.80926,
+        "lon": 13.07363,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/18991380"
+      }
+    },
+    {
+      "id": "fact_002",
+      "title": "Farní kostel v Gniglu – pozdně barokní chrám sv. Michaela",
+      "text": "Kostel v Gniglu je písemně doložen už roku 1585, dnešní pozdně barokní stavba však vznikla v letech 1731–1738 za arcibiskupa Leopolda Antona Firmiana. Na projektu a výzdobě se podíleli salcburští dvorní umělci, zejména stavitel Tobias Kendler a sochař Josef Anton Pfaffinger. Chrám je zasvěcen Nanebevzetí Panny Marie a svatému Michaelovi; na hlavním oltáři je kopie milostného obrazu Maria Pötsch, který do Gniglu přivedl poutní tradici.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "Technische Universität Graz — Österreichische Kunsttopographie, Gerichtsbezirk Salzburg (Digitalisat)",
+        "Bundesdenkmalamt — Verordnung Statutarstadt Salzburg"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Pfarrkirche Gnigl",
+        "address": "Eichstraße 43A, 5023 Salzburg, Austria",
+        "lat": 47.81207,
+        "lon": 13.07419,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W102401568"
+      }
+    },
+    {
+      "id": "fact_003",
+      "title": "Minnesheim Park – zbytek klasicistní zámecké zahrady",
+      "text": "Minnesheim Park uchovává část někdejší klasicistní zahrady zámku Minnesheim. Jeho nejvýraznější památkovou součástí je zahradní soubor „Die vier Jahreszeiten“ – čtyři alegorické postavy ročních období, které jsou vedeny v rakouské památkové evidenci jako chráněná zahradní památka. Po poškození vandalismem bylo sousoší v letech 2013–2014 obnoveno městem Salzburg. Park tak připomíná někdejší reprezentativní zahradní areál, jehož rozsah později zmenšilo rozšiřování hřbitova a výstavba silnice.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Stand 23.06.2026",
+        "Salzburgwiki — Minnesheim Park und Gartendenkmal Die vier Jahreszeiten"
+      ],
+      "map_category": "park_garden",
+      "location": {
+        "name": "Minnesheim Park",
+        "address": "Minnesheimstraße 50, 5023 Salzburg, Austria",
+        "lat": 47.81315,
+        "lon": 13.07422,
+        "type": "park",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/W30514229"
+      }
+    },
+    {
+      "id": "fact_004",
+      "title": "Schloss Minnesheim – sídlo arcibiskupa Paris Lodrona",
+      "text": "Schloss Minnesheim vznikl roku 1644 jako venkovské sídlo salcburského arcibiskupa Paris Lodrona. V letech 1915–1928 sloužil jako obecná škola a následně byl upraven na obytný dům. Objekt stojí na Grazer Bundesstraße a je veden v rakouské památkové evidenci jako chráněná stavba. Spolu s pozůstatky zámecké zahrady v dnešním Minnesheim Parku připomíná někdejší šlechtickou a církevní krajinu na okraji historického Gniglu.",
+      "category": "architecture_and_urbanism",
+      "priority": "B",
+      "sources": [
+        "Alle Burgen — Schloss Minnesheim",
+        "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Stand 23.06.2026"
+      ],
+      "map_category": "architecture",
+      "location": {
+        "name": "Schloss Minnesheim",
+        "address": "Grazer Bundesstraße 22, 5023 Salzburg, Austria",
+        "lat": 47.81401,
+        "lon": 13.07561,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.alleburgen.de/bd.php?id=35469"
+      }
+    },
+    {
+      "id": "fact_005",
+      "title": "Staudingers Kunstmühle – pozdně gotické jádro starého mlýna",
+      "text": "Areál Staudingers Kunstmühle, známý také jako Mosermühle nebo někdejší Au- či Neumühle, patří k nejstarším dochovaným technickým památkám Gniglu. Mlýnské hospodářství má pozdně gotické stavební jádro a je doloženo už na počátku 15. století. K areálu náleží také barokní výklenková kaple z roku 1730. Budovy na Grazer Bundesstraße jsou evidovány jako památkově chráněný celek a připomínají dobu, kdy podél zdejších vodních toků fungovala řada mlýnů.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "AustriaWiki — Staudingers Kunstmühle / Mosermühle",
+        "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Stand 23.06.2026"
+      ],
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Staudingers Kunstmühle / Mosermühle",
+        "address": "Grazer Bundesstraße 29, 5023 Salzburg, Austria",
+        "lat": 47.813433,
+        "lon": 13.078117,
+        "type": "historic_mill",
+        "accuracy": "exact",
+        "source": "https://commons.wikimedia.org/wiki/File:Salzburg-Gnigl_Staudingers_Kunstm%C3%BChle.JPG"
+      }
+    },
+    {
+      "id": "fact_006",
+      "title": "Bývalý St.-Anna-Spital – někdejší soudní a zdravotní areál",
+      "text": "Historický komplex na Grazer Bundesstraße vznikl roku 1697 jako Pfleggerichtshaus, tedy sídlo správního a soudního úřadu, zřízené za salcburského arcibiskupa Johanna Ernsta von Thun. V 19. století byl přeměněn na okresní nemocnici a zaopatřovací ústav St. Anna. Dochovaný areál s průjezdem je dnes veden v památkové evidenci jako bývalá nemocnice a ambulatorium. Jeho stavební proměny odrážejí přechod Gniglu od církevně-správního centra k modernější městské čtvrti.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Stand 23.06.2026",
+        "Technische Universität Graz — Österreichische Kunsttopographie, Gerichtsbezirk Salzburg (Digitalisat)"
+      ],
+      "map_category": "historical_monument",
+      "location": {
+        "name": "Ehemaliges St.-Anna-Spital – orientační bod hlavního areálu",
+        "address": "Grazer Bundesstraße 6–8, 5023 Salzburg, Austria",
+        "lat": 47.814555,
+        "lon": 13.070698,
+        "type": "historic_monument",
+        "accuracy": "approximate",
+        "source": "https://www.marterl.at/suche/detail-1?cHash=76705886d45406b6&oid=7877"
+      }
+    },
+    {
+      "id": "fact_007",
+      "title": "Luggaukapelle – votivní kaple na staré poutní cestě",
+      "text": "Kaple Unsere liebe Frau am Schnoderbach, známá jako Luggaukapelle, vznikla na konci 17. století jako votivní poděkování po nehodě při stavebních pracích, při níž se zřítilo lešení a dělníci vyvázli bez trvalých následků. V letech 1725–1727 byla rozšířena a získala převážně dnešní barokní podobu. Na oltáři je kopie obrazu Panny Marie z korutanského poutního místa Maria Luggau. Kaple stojí v Mühlstraße na někdejší poutní trase směrem ke Svatému Wolfgangovi.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "Marterl.at — Luggauer-Kapelle",
+        "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Stand 23.06.2026"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Luggaukapelle / Unsere liebe Frau am Schnoderbach",
+        "address": "Mühlstraße 18, 5023 Salzburg, Austria",
+        "lat": 47.81346,
+        "lon": 13.08188,
+        "type": "chapel",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W236720979"
+      }
+    },
+    {
+      "id": "fact_008",
+      "title": "Filialní kostel v Guggenthalu – novogotická kaple s gotickou kazatelnou",
+      "text": "Filialkirche Guggenthal, zasvěcený svatému Kříži, vznikl v letech 1863–1864 z podnětu rodiny Weickl, která tehdy vlastnila zdejší statek. Stavbu v novogotickém stylu provedl stavitel Valentin Ceconi a vysvěcena byla 11. září 1864 salcburským arcibiskupem Maximilianem von Tarnoczy. Pozoruhodným starším prvkem interiéru je kazatelna z roku 1512, která pochází ze starého salcburského dómu. Od roku 2009 je kostel začleněn do farnosti Koppl.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "Gemeinde Koppl — Filialkirche Guggenthal"
+      ],
+      "map_category": "religious_site",
+      "location": {
+        "name": "Filialkirche Guggenthal",
+        "address": "Brauhausstraße 7, 5023 Koppl, Austria",
+        "lat": 47.81645,
+        "lon": 13.10164,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W148477790"
+      }
+    },
+    {
+      "id": "fact_009",
+      "title": "Gut Guggenthal – historický statek a zaniklý pivovar",
+      "text": "Gut Guggenthal je historický areál v obci Koppl, jehož počátky sahají do 13. století. V 19. století jej rodina Weickl proměnila v hospodářský a pivovarský komplex; vznikly zde mimo jiné pivovar, hostinec a reprezentativní vila. Velká budova pivovaru byla zničena rozsáhlým požárem 24. června 2018 a její památková ochrana byla následně zrušena. Dochované části areálu, včetně historického hostince a vily, zůstávají významnou připomínkou místního hospodářského vývoje; jejich budoucnost byla v roce 2025 předmětem obecní stavební uzávěry.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "ORF Salzburg — Brand in der ehemaligen Brauerei Guggenthal (2018)",
+        "ORF Salzburg — Bausperre für Guggenthal (26.11.2025)",
+        "Gemeinde Koppl — Filialkirche Guggenthal"
+      ],
+      "map_category": "local_culture",
+      "location": {
+        "name": "Gut Guggenthal – areál bývalého statku",
+        "address": "Brauhausstraße 1–5, 5023 Koppl, Austria",
+        "lat": 47.81674,
+        "lon": 13.10191,
+        "type": "historic_estate",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/W525385248"
+      }
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon a aktuální PLZ-Verzeichnis DEZ26; EDM Liste 3899 (aktuální adresovací PLZ, která nezahrnuje poštovní přihrádky); Statistik Austria, Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Teil Salzburg, 10.08.2026. Úřední evidence potvrzují adresy 5023 v obci Salzburg i v obci Koppl.",
+    "geographic_test_data": true,
+    "access_point_verified": true,
+    "postcode_authority": "Österreichische Post je primární autoritou pro PLZ. Oficiální seznam jejích poboček Sodapop 2025 uvádí Filiale 5023 na Versorgungshausstraße 14 v Salzburg-Gnigl. EDM Liste 3899 výslovně obsahuje adresovací PSČ a v aktuálním řádku 5023 uvádí sídla Salzburg, Heuberg a Guggenthal; Statistik Austria dokládá adresy 5023 v politické obci Salzburg i v obci Koppl. RTR měsíční API bylo vyhledáno, ale jeho datový endpoint nebyl v tomto prostředí čitelný; tato dílčí kontrola je zaznamenána jako omezení, nikoli nahrazena odhadem.",
+    "postcode_source_dataset": "Österreichische Post PLZ-Verzeichnis DEZ26; EDM Liste 3899; Statistik Austria Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Salzburg",
+    "postcode_source_release": "Post PLZ-Verzeichnis Dezember 2026; EDM aktuelle Liste 3899 (kontrola 02.12.2026); Statistik Austria 10.08.2026",
+    "postcode_source_checked_at": "2026-12-02",
+    "postcode_conflict": false,
+    "postcode_conflict_note": "Aktuální EDM-Liste 3899 uvádí pro 5023 Ortschaften Salzburg (13582), Heuberg (13777) a Guggenthal (13775). Statistik Austria potvrzuje adresy s PLZ 5023 v politické obci Salzburg a současně ulice Brauhausstraße, Am Alterbach a Heubergstraße v obci Koppl. Záznam proto zahrnuje Gnigl v městě Salzburg i části Heuberg a Guggenthal v obci Koppl; nepřisuzuje celé obci Koppl PSČ 5023.",
+    "delivery_office_note": "Přiřazená pobočka je Österreichische Post Filiale 5023, Versorgungshausstraße 14, Salzburg-Gnigl. Oficiální seznam poboček Austrian Post (Sodapop-Filialliste 2025) uvádí kód 5023, Salzburg-Gnigl a tuto adresu. Statistik Austria uvádí Versorgungshausstraße v obci Salzburg s PLZ 5023. Souřadnice přístupového bodu 47.81264, 13.07161 jsou mapovým bodem OSM pro tuto poštu; dynamický Filialfinder nebyl v tomto prostředí čitelný.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria — Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Salzburg (10.08.2026) a Gemeindeliste 2026; EDM Liste 3899 potvrzuje adresovací PSČ a přiřazené Ortschaften. PLZ 5023 zasahuje do dvou politických obcí: Salzburg a Koppl. Header city zůstává Salzburg, protože přiřazená poštovní pobočka je fyzicky v městské části Gnigl."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post — Postlexikon a aktuální PLZ-Verzeichnis",
+      "url": "https://www.post.at/g/c/postlexikon",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische Post — Sodapop-Filialliste 2025",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Privat/Filialen/Sodapop-Filialliste-2025.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria — Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Teil Salzburg, 10.08.2026",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_5.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria — Gemeindeliste sortiert nach Gemeindekennziffer, Gebietsstand 2026",
+      "url": "https://www.statistik.at/verzeichnis/reglisten/gemliste_knz.pdf",
+      "type": "official"
+    },
+    {
+      "title": "EDM — Aktuelle Liste 3899: Österreichische Postleitzahlen",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?event=defaultList&seqCode=598c5vaxpkprtj",
+      "type": "official"
+    },
+    {
+      "title": "RTR — Postleitzahlen, Open-Data-Tabelle und Legende",
+      "url": "https://www.rtr.at/TKP/aktuelles/veroeffentlichungen/veroeffentlichungen/Postleitzahlen.de.html",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt — Denkmalverzeichnis Salzburg, Stand 23.06.2026",
+      "url": "https://www.bda.gv.at/dam/jcr%3Ac6dd612e-a5b8-44e0-b6a4-87012ba0488f/_Salzburg_DML_2025.pdf.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt — Verordnung Statutarstadt Salzburg",
+      "url": "https://www.bda.gv.at/dam/jcr%3A1956cfd8-c344-42d9-b730-254f6f940043/Verordnung_Salzburg_Statutarstadt.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Euregio Salzburg — Schloss Neuhaus",
+      "url": "https://www.euregio-salzburg.info/objekt/schloss-neuhaus/",
+      "type": "regional"
+    },
+    {
+      "title": "Technische Universität Graz — Österreichische Kunsttopographie, Gerichtsbezirk Salzburg (Digitalisat)",
+      "url": "https://diglib.tugraz.at/download.php?id=53e480cab568c&location=browse",
+      "type": "archive"
+    },
+    {
+      "title": "Gemeinde Koppl — Filialkirche Guggenthal",
+      "url": "https://www.koppl.at/Unser_Koppl/Kultur_und_Religion/Filialkirche_Guggenthal",
+      "type": "official"
+    },
+    {
+      "title": "ORF Salzburg — Brand in der ehemaligen Brauerei Guggenthal (2018)",
+      "url": "https://salzburg.orf.at/stories/3054427/",
+      "type": "news"
+    },
+    {
+      "title": "ORF Salzburg — Bausperre für Guggenthal (26.11.2025)",
+      "url": "https://salzburg.orf.at/stories/3331651/",
+      "type": "news"
+    },
+    {
+      "title": "Salzburgwiki — Minnesheim Park und Gartendenkmal Die vier Jahreszeiten",
+      "url": "https://wiki.sn.at/wiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Salzburg-Gnigl",
+      "type": "regional"
+    },
+    {
+      "title": "Alle Burgen — Schloss Minnesheim",
+      "url": "https://www.alleburgen.de/bd.php?id=35469",
+      "type": "specialist"
+    },
+    {
+      "title": "Marterl.at — Luggauer-Kapelle",
+      "url": "https://www.marterl.at/suche/detail-1?cHash=a9e812301d55d3d5ab86101755f8e429&oid=8358",
+      "type": "specialist"
+    },
+    {
+      "title": "AustriaWiki — Staudingers Kunstmühle / Mosermühle",
+      "url": "https://austria-forum.org/af/AustriaWiki/Liste_der_denkmalgesch%C3%BCtzten_Objekte_in_Salzburg-Gnigl",
+      "type": "regional"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap — Post Filiale 5023, Versorgungshausstraße 14",
+      "url": "https://mapcarta.com/W134146469",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap — Schloss Neuhaus",
+      "url": "https://mapcarta.com/18991380",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap — Pfarrkirche Gnigl",
+      "url": "https://mapcarta.com/W102401568",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap — Minnesheim Park",
+      "url": "https://mapcarta.com/W30514229",
+      "type": "other"
+    },
+    {
+      "title": "Alle Burgen — Schloss Minnesheim, Lagekoordinaten",
+      "url": "https://www.alleburgen.de/bd.php?id=35469",
+      "type": "specialist"
+    },
+    {
+      "title": "Wikimedia Commons / OpenStreetMap — Staudingers Kunstmühle, Lagekoordinaten",
+      "url": "https://commons.wikimedia.org/wiki/File:Salzburg-Gnigl_Staudingers_Kunstm%C3%BChle.JPG",
+      "type": "other"
+    },
+    {
+      "title": "Wikimedia Commons / OpenStreetMap — Strattner- oder Freyhammermühle, Lagekoordinaten",
+      "url": "https://commons.wikimedia.org/wiki/File:Salzburg-Gnigl_Freyhammerm%C3%BChle_Grazer_Bundesstrasse_19d.JPG",
+      "type": "other"
+    },
+    {
+      "title": "Marterl.at — Wappen am Versorgungshaus / ehemaliges St.-Anna-Spital, Lagekoordinaten",
+      "url": "https://www.marterl.at/suche/detail-1?cHash=76705886d45406f94ccec7ba2efb24b6&oid=7877",
+      "type": "specialist"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap — Luggaukapelle",
+      "url": "https://mapcarta.com/W236720979",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap — Filialkirche Guggenthal",
+      "url": "https://mapcarta.com/W148477790",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap — Gut Guggenthal",
+      "url": "https://mapcarta.com/W525385248",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Gnigl – okolí farního kostela",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schloss Neuhaus – středověká pevnost nad Gniglem",
+          "text": "Schloss Neuhaus na svahu Kühbergu je doložené už roku 1219, kdy se v listině objevuje Chunradus de nova domo. Roku 1424 bylo za salcburského arcibiskupa Eberharda III. rozšířeno a opevněno; od roku 1508 sloužilo jako sídlo správního a soudního úřadu Pfleggericht. Po požáru způsobeném bleskem v roce 1695 se soudní správa přesunula do Gniglu. Hrad byl v 19. století přestavěn v novogotickém stylu a dnes je soukromým objektem bez běžného veřejného přístupu."
+        },
+        {
+          "id": "fact_002",
+          "title": "Farní kostel v Gniglu – pozdně barokní chrám sv. Michaela",
+          "text": "Kostel v Gniglu je písemně doložen už roku 1585, dnešní pozdně barokní stavba však vznikla v letech 1731–1738 za arcibiskupa Leopolda Antona Firmiana. Na projektu a výzdobě se podíleli salcburští dvorní umělci, zejména stavitel Tobias Kendler a sochař Josef Anton Pfaffinger. Chrám je zasvěcen Nanebevzetí Panny Marie a svatému Michaelovi; na hlavním oltáři je kopie milostného obrazu Maria Pötsch, který do Gniglu přivedl poutní tradici."
+        },
+        {
+          "id": "fact_003",
+          "title": "Minnesheim Park – zbytek klasicistní zámecké zahrady",
+          "text": "Minnesheim Park uchovává část někdejší klasicistní zahrady zámku Minnesheim. Jeho nejvýraznější památkovou součástí je zahradní soubor „Die vier Jahreszeiten“ – čtyři alegorické postavy ročních období, které jsou vedeny v rakouské památkové evidenci jako chráněná zahradní památka. Po poškození vandalismem bylo sousoší v letech 2013–2014 obnoveno městem Salzburg. Park tak připomíná někdejší reprezentativní zahradní areál, jehož rozsah později zmenšilo rozšiřování hřbitova a výstavba silnice."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Minnesheim – sídlo arcibiskupa Paris Lodrona",
+          "text": "Schloss Minnesheim vznikl roku 1644 jako venkovské sídlo salcburského arcibiskupa Paris Lodrona. V letech 1915–1928 sloužil jako obecná škola a následně byl upraven na obytný dům. Objekt stojí na Grazer Bundesstraße a je veden v rakouské památkové evidenci jako chráněná stavba. Spolu s pozůstatky zámecké zahrady v dnešním Minnesheim Parku připomíná někdejší šlechtickou a církevní krajinu na okraji historického Gniglu."
+        },
+        {
+          "id": "fact_005",
+          "title": "Staudingers Kunstmühle – pozdně gotické jádro starého mlýna",
+          "text": "Areál Staudingers Kunstmühle, známý také jako Mosermühle nebo někdejší Au- či Neumühle, patří k nejstarším dochovaným technickým památkám Gniglu. Mlýnské hospodářství má pozdně gotické stavební jádro a je doloženo už na počátku 15. století. K areálu náleží také barokní výklenková kaple z roku 1730. Budovy na Grazer Bundesstraße jsou evidovány jako památkově chráněný celek a připomínají dobu, kdy podél zdejších vodních toků fungovala řada mlýnů."
+        },
+        {
+          "id": "fact_006",
+          "title": "Bývalý St.-Anna-Spital – někdejší soudní a zdravotní areál",
+          "text": "Historický komplex na Grazer Bundesstraße vznikl roku 1697 jako Pfleggerichtshaus, tedy sídlo správního a soudního úřadu, zřízené za salcburského arcibiskupa Johanna Ernsta von Thun. V 19. století byl přeměněn na okresní nemocnici a zaopatřovací ústav St. Anna. Dochovaný areál s průjezdem je dnes veden v památkové evidenci jako bývalá nemocnice a ambulatorium. Jeho stavební proměny odrážejí přechod Gniglu od církevně-správního centra k modernější městské čtvrti."
+        },
+        {
+          "id": "fact_007",
+          "title": "Luggaukapelle – votivní kaple na staré poutní cestě",
+          "text": "Kaple Unsere liebe Frau am Schnoderbach, známá jako Luggaukapelle, vznikla na konci 17. století jako votivní poděkování po nehodě při stavebních pracích, při níž se zřítilo lešení a dělníci vyvázli bez trvalých následků. V letech 1725–1727 byla rozšířena a získala převážně dnešní barokní podobu. Na oltáři je kopie obrazu Panny Marie z korutanského poutního místa Maria Luggau. Kaple stojí v Mühlstraße na někdejší poutní trase směrem ke Svatému Wolfgangovi."
+        },
+        {
+          "id": "fact_008",
+          "title": "Filialní kostel v Guggenthalu – novogotická kaple s gotickou kazatelnou",
+          "text": "Filialkirche Guggenthal, zasvěcený svatému Kříži, vznikl v letech 1863–1864 z podnětu rodiny Weickl, která tehdy vlastnila zdejší statek. Stavbu v novogotickém stylu provedl stavitel Valentin Ceconi a vysvěcena byla 11. září 1864 salcburským arcibiskupem Maximilianem von Tarnoczy. Pozoruhodným starším prvkem interiéru je kazatelna z roku 1512, která pochází ze starého salcburského dómu. Od roku 2009 je kostel začleněn do farnosti Koppl."
+        },
+        {
+          "id": "fact_009",
+          "title": "Gut Guggenthal – historický statek a zaniklý pivovar",
+          "text": "Gut Guggenthal je historický areál v obci Koppl, jehož počátky sahají do 13. století. V 19. století jej rodina Weickl proměnila v hospodářský a pivovarský komplex; vznikly zde mimo jiné pivovar, hostinec a reprezentativní vila. Velká budova pivovaru byla zničena rozsáhlým požárem 24. června 2018 a její památková ochrana byla následně zrušena. Dochované části areálu, včetně historického hostince a vily, zůstávají významnou připomínkou místního hospodářského vývoje; jejich budoucnost byla v roce 2025 předmětem obecní stavební uzávěry."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Gnigl – Umgebung der Pfarrkirche",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schloss Neuhaus – mittelalterliche Burg über Gnigl",
+          "text": "Schloss Neuhaus am Hang des Kühbergs ist bereits 1219 urkundlich belegt, als in einer Urkunde Chunradus de nova domo erscheint. 1424 wurde die Anlage unter Erzbischof Eberhard III. erweitert und befestigt; seit 1508 diente sie als Sitz des Pfleggerichts. Nach einem Blitzschlag und dem Brand von 1695 wurde die Gerichtsbarkeit 1697 nach Gnigl verlegt. Im 19. Jahrhundert erhielt die Burg ihr neugotisches Erscheinungsbild. Heute befindet sie sich in Privatbesitz und ist nicht regulär öffentlich zugänglich."
+        },
+        {
+          "id": "fact_002",
+          "title": "Pfarrkirche Gnigl – spätbarocker Kirchenbau des heiligen Michael",
+          "text": "Eine Kirche in Gnigl ist bereits 1585 urkundlich belegt; der heutige spätbarocke Bau entstand jedoch 1731–1738 unter Erzbischof Leopold Anton Firmian. An Planung und Ausstattung wirkten Salzburger Hofkünstler mit, darunter Baumeister Tobias Kendler und Bildhauer Josef Anton Pfaffinger. Die Kirche ist Mariä Himmelfahrt und dem heiligen Michael geweiht. Am Hochaltar befindet sich eine Kopie des Gnadenbildes Maria Pötsch, das eine Wallfahrtstradition begründete."
+        },
+        {
+          "id": "fact_003",
+          "title": "Minnesheim Park – Rest des klassizistischen Schlossgartens",
+          "text": "Der Minnesheim Park bewahrt einen Teil des ehemaligen klassizistischen Gartens von Schloss Minnesheim. Sein wichtigstes Gartendenkmal ist die Figurengruppe „Die vier Jahreszeiten“, die in der österreichischen Denkmalliste als geschütztes Gartendenkmal geführt wird. Nach einer Beschädigung durch Vandalismus wurde die Gruppe 2013–2014 von der Stadt Salzburg restauriert. Der Park erinnert an die einst repräsentative Gartenanlage, deren Ausdehnung später durch Friedhofserweiterung und Straßenbau verkleinert wurde."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Minnesheim – Landsitz von Erzbischof Paris Lodron",
+          "text": "Schloss Minnesheim wurde 1644 als Landsitz des Salzburger Erzbischofs Paris Lodron errichtet. Von 1915 bis 1928 diente das Gebäude als Volksschule und wurde anschließend zu einem Wohnhaus umgestaltet. Das Schloss an der Grazer Bundesstraße ist in der österreichischen Denkmalliste als geschütztes Objekt verzeichnet. Gemeinsam mit den Resten des Schlossgartens im heutigen Minnesheim Park erinnert es an die frühere herrschaftliche Landschaft am Rand des historischen Gnigl."
+        },
+        {
+          "id": "fact_005",
+          "title": "Staudingers Kunstmühle – spätgotischer Kern einer alten Mühle",
+          "text": "Die Staudingers Kunstmühle, auch Mosermühle oder ehemalige Au- bzw. Neumühle genannt, gehört zu den ältesten erhaltenen technischen Denkmälern von Gnigl. Der Mühlenhof besitzt einen spätgotischen Baukern und ist bereits zu Beginn des 15. Jahrhunderts belegt. Zum Anwesen gehört außerdem eine barocke Wegkapelle aus dem Jahr 1730. Die Gebäude an der Grazer Bundesstraße stehen unter Denkmalschutz und erinnern an die Zeit, als entlang der örtlichen Wasserläufe zahlreiche Mühlen betrieben wurden."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ehemaliges St.-Anna-Spital – einst Gerichts- und Gesundheitsstandort",
+          "text": "Der historische Gebäudekomplex an der Grazer Bundesstraße entstand 1697 als Pfleggerichtshaus, also als Verwaltungs- und Gerichtssitz, unter Erzbischof Johann Ernst von Thun. Im 19. Jahrhundert wurde er in ein Bezirkskranken- und Versorgungshaus umgewandelt. Die erhaltene Anlage mit Durchfahrt ist heute in der Denkmalliste als ehemaliges St.-Anna-Spital und Ambulatorium verzeichnet. Ihre Baugeschichte spiegelt den Wandel Gnigls von einem kirchlich-administrativen Zentrum zu einem modernen Stadtteil wider."
+        },
+        {
+          "id": "fact_007",
+          "title": "Luggaukapelle – Votivkapelle am alten Wallfahrtsweg",
+          "text": "Die Kapelle Unsere liebe Frau am Schnoderbach, bekannt als Luggaukapelle, entstand Ende des 17. Jahrhunderts als Dank für einen Unfall, bei dem ein Baugerüst einstürzte, ohne dass die Arbeiter bleibende Verletzungen erlitten. 1725–1727 wurde sie erweitert und erhielt weitgehend ihre heutige barocke Gestalt. Auf dem Altar befindet sich eine Kopie des Gnadenbildes aus dem Kärntner Wallfahrtsort Maria Luggau. Die Kapelle steht in der Mühlstraße an einem früheren Wallfahrtsweg in Richtung St. Wolfgang."
+        },
+        {
+          "id": "fact_008",
+          "title": "Filialkirche Guggenthal – neugotische Kirche mit spätmittelalterlicher Kanzel",
+          "text": "Die dem Heiligen Kreuz geweihte Filialkirche Guggenthal wurde 1863–1864 auf Initiative der damaligen Gutseigentümerfamilie Weickl errichtet. Der Baumeister Valentin Ceconi führte den neugotischen Bau aus; die Weihe erfolgte am 11. September 1864 durch Erzbischof Maximilian von Tarnoczy. Eine besondere ältere Ausstattung ist die Kanzel von 1512, die aus dem alten Salzburger Dom stammt. Seit 2009 gehört die Kirche zur Pfarre Koppl."
+        },
+        {
+          "id": "fact_009",
+          "title": "Gut Guggenthal – historisches Anwesen und untergegangene Brauerei",
+          "text": "Gut Guggenthal ist ein historisches Anwesen in der Gemeinde Koppl, dessen Ursprünge bis ins 13. Jahrhundert zurückreichen. Im 19. Jahrhundert entwickelte die Familie Weickl daraus einen landwirtschaftlichen und brauereiwirtschaftlichen Komplex mit Brauerei, Gasthof und repräsentativer Villa. Das große Brauereigebäude wurde am 24. Juni 2018 durch einen Großbrand zerstört; der Denkmalschutz für die Ruine wurde später aufgehoben. Die erhaltenen Teile, darunter der historische Gasthof und die Villa, erinnern an die lokale Wirtschaftsgeschichte. 2025 wurde die Zukunft des Areals durch eine dreijährige Bausperre neu geregelt."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Gnigl – around the parish church",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schloss Neuhaus – medieval castle above Gnigl",
+          "text": "Schloss Neuhaus on the slope of Kühberg is documented as early as 1219, when a charter mentions Chunradus de nova domo. It was enlarged and fortified in 1424 under Archbishop Eberhard III and became the seat of the local judicial administration in 1508. After a lightning strike caused a fire in 1695, the court moved to Gnigl in 1697. The castle was remodelled in the neo-Gothic style in the nineteenth century. It is now privately owned and is not generally open to visitors."
+        },
+        {
+          "id": "fact_002",
+          "title": "Gnigl Parish Church – a late-Baroque church dedicated to St Michael",
+          "text": "A church in Gnigl is documented in 1585, but the present late-Baroque building was constructed between 1731 and 1738 under Archbishop Leopold Anton Firmian. Salzburg court artists contributed to its design and decoration, including master builder Tobias Kendler and sculptor Josef Anton Pfaffinger. The church is dedicated to the Assumption of Mary and St Michael. Its high altar contains a copy of the revered image of Maria Pötsch, which established a local pilgrimage tradition."
+        },
+        {
+          "id": "fact_003",
+          "title": "Minnesheim Park – remains of a classical palace garden",
+          "text": "Minnesheim Park preserves part of the former classical garden of Schloss Minnesheim. Its most notable garden monument is the sculptural group The Four Seasons, listed in Austria’s heritage register as a protected garden monument. After being damaged by vandalism, the group was restored by the City of Salzburg in 2013–2014. The park recalls a once-grand garden whose extent was later reduced by cemetery expansion and road construction."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Minnesheim – country residence of Archbishop Paris Lodron",
+          "text": "Schloss Minnesheim was built in 1644 as a country residence for Salzburg Archbishop Paris Lodron. From 1915 to 1928 it served as a primary school and was later converted into a residential building. The castle on Grazer Bundesstraße is listed as a protected monument in Austria’s heritage register. Together with the remains of its garden in today’s Minnesheim Park, it recalls the former aristocratic landscape on the edge of historic Gnigl."
+        },
+        {
+          "id": "fact_005",
+          "title": "Staudinger’s Art Mill – a historic mill with a late-Gothic core",
+          "text": "Staudinger’s Kunstmühle, also known as the Mosermühle or former Au- and Neumühle, is among Gnigl’s oldest surviving industrial heritage sites. The mill complex contains a late-Gothic building core and is documented from the early fifteenth century. The site also includes a Baroque wayside chapel dating from 1730. The buildings on Grazer Bundesstraße are protected monuments and recall the period when numerous mills operated along the local waterways."
+        },
+        {
+          "id": "fact_006",
+          "title": "Former St Anna Hospital – a former court and healthcare complex",
+          "text": "The historic complex on Grazer Bundesstraße was built in 1697 as a Pfleggerichtshaus, an administrative and judicial seat, under Archbishop Johann Ernst von Thun. In the nineteenth century it was converted into a district hospital and welfare institution. The surviving complex and its gateway are listed as the former St Anna Hospital and outpatient facility. Its changing use reflects Gnigl’s transformation from an ecclesiastical-administrative centre into a modern urban district."
+        },
+        {
+          "id": "fact_007",
+          "title": "Luggau Chapel – a votive chapel on an old pilgrimage route",
+          "text": "The chapel of Unsere liebe Frau am Schnoderbach, known as Luggau Chapel, was built at the end of the seventeenth century as a votive offering after a construction accident in which scaffolding collapsed but the workers escaped lasting injury. It was enlarged in 1725–1727 and acquired most of its present Baroque appearance. The altar contains a copy of the devotional image from the Carinthian pilgrimage site of Maria Luggau. The chapel stands on Mühlstraße, along a former pilgrimage route towards St Wolfgang."
+        },
+        {
+          "id": "fact_008",
+          "title": "Guggenthal Branch Church – a neo-Gothic church with a medieval pulpit",
+          "text": "The branch church of Guggenthal, dedicated to the Holy Cross, was built in 1863–1864 at the initiative of the Weickl family, then owners of the estate. Builder Valentin Ceconi constructed the neo-Gothic church, which was consecrated on 11 September 1864 by Archbishop Maximilian von Tarnoczy. A remarkable older feature is its pulpit from 1512, which came from the old Salzburg Cathedral. Since 2009 the church has belonged to the parish of Koppl."
+        },
+        {
+          "id": "fact_009",
+          "title": "Gut Guggenthal – historic estate and lost brewery",
+          "text": "Gut Guggenthal is a historic estate in the municipality of Koppl whose origins date back to the thirteenth century. In the nineteenth century the Weickl family developed it into an agricultural and brewing complex with a brewery, inn and representative villa. The large brewery building was destroyed by a major fire on 24 June 2018, and heritage protection for the ruin was subsequently lifted. The surviving parts, including the historic inn and villa, remain reminders of local economic history. In 2025 a three-year building freeze was introduced to regulate the site’s future."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Gnigl – entorno de la iglesia parroquial",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schloss Neuhaus – castillo medieval sobre Gnigl",
+          "text": "Schloss Neuhaus, en la ladera del Kühberg, aparece documentado ya en 1219, cuando una escritura menciona a Chunradus de nova domo. En 1424 fue ampliado y fortificado bajo el arzobispo Eberhard III y, desde 1508, sirvió como sede de la administración judicial local. Tras un incendio provocado por un rayo en 1695, el tribunal se trasladó a Gnigl en 1697. En el siglo XIX el castillo fue remodelado en estilo neogótico. Hoy es propiedad privada y no suele estar abierto al público."
+        },
+        {
+          "id": "fact_002",
+          "title": "Iglesia parroquial de Gnigl – templo barroco tardío de San Miguel",
+          "text": "La existencia de una iglesia en Gnigl está documentada desde 1585, pero el edificio barroco tardío actual se construyó entre 1731 y 1738 bajo el arzobispo Leopold Anton Firmian. En su diseño y decoración participaron artistas de la corte de Salzburgo, entre ellos el maestro de obras Tobias Kendler y el escultor Josef Anton Pfaffinger. Está dedicada a la Asunción de María y a san Miguel. El altar mayor conserva una copia de la venerada imagen de Maria Pötsch, que dio origen a una tradición de peregrinación."
+        },
+        {
+          "id": "fact_003",
+          "title": "Parque Minnesheim – restos del jardín clasicista del palacio",
+          "text": "El parque Minnesheim conserva una parte del antiguo jardín clasicista del Schloss Minnesheim. Su elemento patrimonial más destacado es el conjunto escultórico «Las cuatro estaciones», inscrito en el registro patrimonial austríaco como jardín protegido. Tras sufrir daños por vandalismo, el conjunto fue restaurado por la ciudad de Salzburgo en 2013–2014. El parque recuerda un jardín señorial cuyo tamaño se redujo posteriormente por la ampliación del cementerio y la construcción de la carretera."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Minnesheim – residencia campestre del arzobispo Paris Lodron",
+          "text": "Schloss Minnesheim se construyó en 1644 como residencia campestre del arzobispo de Salzburgo Paris Lodron. Entre 1915 y 1928 funcionó como escuela primaria y después se transformó en edificio residencial. El castillo, situado en Grazer Bundesstraße, figura como monumento protegido en el registro patrimonial austríaco. Junto con los restos de su jardín en el actual parque Minnesheim, recuerda el antiguo paisaje señorial en el borde del Gnigl histórico."
+        },
+        {
+          "id": "fact_005",
+          "title": "Molino artístico de Staudinger – molino histórico de núcleo gótico tardío",
+          "text": "Staudingers Kunstmühle, también llamado Mosermühle o antigua Au- y Neumühle, es uno de los lugares de patrimonio industrial más antiguos que se conservan en Gnigl. El conjunto del molino tiene un núcleo constructivo gótico tardío y está documentado desde comienzos del siglo XV. También incluye una pequeña capilla barroca de camino de 1730. Los edificios de Grazer Bundesstraße están protegidos como monumentos y recuerdan la época en que funcionaban numerosos molinos junto a los cursos de agua locales."
+        },
+        {
+          "id": "fact_006",
+          "title": "Antiguo hospital St. Anna – antiguo complejo judicial y sanitario",
+          "text": "El conjunto histórico de Grazer Bundesstraße se construyó en 1697 como Pfleggerichtshaus, sede administrativa y judicial, bajo el arzobispo Johann Ernst von Thun. En el siglo XIX se transformó en hospital de distrito y centro asistencial. El conjunto conservado y su arco de entrada figuran en el registro patrimonial como antiguo hospital St. Anna y ambulatorio. Sus distintos usos reflejan la transformación de Gnigl, de centro eclesiástico y administrativo a barrio urbano moderno."
+        },
+        {
+          "id": "fact_007",
+          "title": "Capilla de Luggau – capilla votiva en una antigua ruta de peregrinación",
+          "text": "La capilla Unsere liebe Frau am Schnoderbach, conocida como capilla de Luggau, se levantó a finales del siglo XVII como exvoto tras un accidente de obra en el que se derrumbó un andamio sin causar lesiones permanentes a los trabajadores. Fue ampliada entre 1725 y 1727 y adquirió entonces gran parte de su aspecto barroco actual. El altar alberga una copia de la imagen venerada del santuario de Maria Luggau, en Carintia. La capilla se encuentra en Mühlstraße, en una antigua ruta de peregrinación hacia St. Wolfgang."
+        },
+        {
+          "id": "fact_008",
+          "title": "Iglesia filial de Guggenthal – templo neogótico con púlpito medieval",
+          "text": "La iglesia filial de Guggenthal, dedicada a la Santa Cruz, se construyó entre 1863 y 1864 por iniciativa de la familia Weickl, entonces propietaria de la finca. El maestro de obras Valentin Ceconi realizó el edificio neogótico, consagrado el 11 de septiembre de 1864 por el arzobispo Maximilian von Tarnoczy. Un elemento antiguo destacado es el púlpito de 1512, procedente de la antigua catedral de Salzburgo. Desde 2009 la iglesia pertenece a la parroquia de Koppl."
+        },
+        {
+          "id": "fact_009",
+          "title": "Gut Guggenthal – finca histórica y antigua cervecería desaparecida",
+          "text": "Gut Guggenthal es una finca histórica del municipio de Koppl cuyos orígenes se remontan al siglo XIII. En el siglo XIX la familia Weickl la convirtió en un complejo agrícola y cervecero con cervecería, posada y villa representativa. El gran edificio de la cervecería quedó destruido por un incendio el 24 de junio de 2018 y posteriormente se retiró la protección patrimonial de sus ruinas. Las partes conservadas, entre ellas la posada histórica y la villa, siguen recordando la historia económica local. En 2025 se estableció una suspensión de obras de tres años para regular el futuro del recinto."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Gnigl – autour de l’église paroissiale",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schloss Neuhaus – château médiéval au-dessus de Gnigl",
+          "text": "Schloss Neuhaus, sur le versant du Kühberg, est attesté dès 1219, lorsqu’un acte mentionne Chunradus de nova domo. Agrandi et fortifié en 1424 sous l’archevêque Eberhard III, il devient en 1508 le siège de l’administration judiciaire locale. Après un incendie provoqué par la foudre en 1695, le tribunal est transféré à Gnigl en 1697. Le château est remanié dans un style néogothique au XIXe siècle. Il est aujourd’hui privé et n’est pas normalement ouvert au public."
+        },
+        {
+          "id": "fact_002",
+          "title": "Église paroissiale de Gnigl – édifice baroque tardif dédié à saint Michel",
+          "text": "Une église à Gnigl est attestée dès 1585, mais l’édifice baroque tardif actuel est construit entre 1731 et 1738 sous l’archevêque Leopold Anton Firmian. Des artistes de la cour de Salzbourg participent à sa conception et à son décor, notamment le maître d’œuvre Tobias Kendler et le sculpteur Josef Anton Pfaffinger. L’église est dédiée à l’Assomption de Marie et à saint Michel. Le maître-autel abrite une copie de l’image vénérée de Maria Pötsch, à l’origine d’une tradition de pèlerinage."
+        },
+        {
+          "id": "fact_003",
+          "title": "Parc Minnesheim – vestiges du jardin classique du château",
+          "text": "Le parc Minnesheim conserve une partie de l’ancien jardin classique du Schloss Minnesheim. Son élément patrimonial le plus remarquable est le groupe sculpté « Les Quatre Saisons », inscrit au registre autrichien des monuments comme jardin protégé. Après des dégradations dues au vandalisme, le groupe a été restauré par la ville de Salzbourg en 2013–2014. Le parc rappelle un jardin d’apparat dont l’étendue a ensuite été réduite par l’agrandissement du cimetière et la construction de la route."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Minnesheim – résidence de campagne de l’archevêque Paris Lodron",
+          "text": "Schloss Minnesheim est construit en 1644 comme résidence de campagne de l’archevêque de Salzbourg Paris Lodron. De 1915 à 1928, le bâtiment sert d’école primaire, avant d’être transformé en immeuble résidentiel. Le château, situé sur la Grazer Bundesstraße, figure au registre autrichien des monuments protégés. Avec les vestiges de son jardin dans l’actuel parc Minnesheim, il rappelle l’ancien paysage seigneurial aux abords du Gnigl historique."
+        },
+        {
+          "id": "fact_005",
+          "title": "Moulin d’art de Staudinger – ancien moulin au noyau gothique tardif",
+          "text": "La Staudingers Kunstmühle, également appelée Mosermühle ou ancienne Au- et Neumühle, compte parmi les plus anciens sites de patrimoine technique conservés à Gnigl. Le domaine du moulin possède un noyau bâti gothique tardif et est attesté dès le début du XVe siècle. Il comprend également une petite chapelle baroque de chemin datant de 1730. Les bâtiments de la Grazer Bundesstraße sont protégés comme monuments et rappellent l’époque où de nombreux moulins fonctionnaient le long des cours d’eau locaux."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ancien hôpital St. Anna – ancien complexe judiciaire et sanitaire",
+          "text": "Le complexe historique de la Grazer Bundesstraße est construit en 1697 comme Pfleggerichtshaus, siège administratif et judiciaire, sous l’archevêque Johann Ernst von Thun. Au XIXe siècle, il est transformé en hôpital de district et établissement d’assistance. L’ensemble conservé et son passage figurent au registre des monuments comme ancien hôpital St. Anna et dispensaire. Ses transformations reflètent le passage de Gnigl d’un centre ecclésiastique et administratif à un quartier urbain moderne."
+        },
+        {
+          "id": "fact_007",
+          "title": "Chapelle de Luggau – chapelle votive sur un ancien chemin de pèlerinage",
+          "text": "La chapelle Unsere liebe Frau am Schnoderbach, dite chapelle de Luggau, est édifiée à la fin du XVIIe siècle en remerciement après l’effondrement d’un échafaudage qui n’a causé aucune blessure durable aux ouvriers. Agrandie entre 1725 et 1727, elle acquiert alors l’essentiel de son aspect baroque actuel. Son autel abrite une copie de l’image vénérée du sanctuaire de Maria Luggau, en Carinthie. La chapelle se trouve dans la Mühlstraße, sur un ancien chemin de pèlerinage vers St. Wolfgang."
+        },
+        {
+          "id": "fact_008",
+          "title": "Église filiale de Guggenthal – église néogothique et chaire médiévale",
+          "text": "L’église filiale de Guggenthal, dédiée à la Sainte-Croix, est construite en 1863–1864 à l’initiative de la famille Weickl, alors propriétaire du domaine. Le maître d’œuvre Valentin Ceconi réalise l’édifice néogothique, consacré le 11 septembre 1864 par l’archevêque Maximilian von Tarnoczy. Un élément ancien remarquable est la chaire de 1512, provenant de l’ancienne cathédrale de Salzbourg. Depuis 2009, l’église dépend de la paroisse de Koppl."
+        },
+        {
+          "id": "fact_009",
+          "title": "Gut Guggenthal – domaine historique et ancienne brasserie disparue",
+          "text": "Gut Guggenthal est un domaine historique de la commune de Koppl dont les origines remontent au XIIIe siècle. Au XIXe siècle, la famille Weickl le transforme en ensemble agricole et brassicole comprenant une brasserie, une auberge et une villa de représentation. Le grand bâtiment de la brasserie est détruit par un incendie majeur le 24 juin 2018 ; la protection patrimoniale de ses ruines est ensuite levée. Les parties conservées, notamment l’auberge historique et la villa, témoignent encore de l’histoire économique locale. En 2025, un gel des constructions de trois ans est instauré pour encadrer l’avenir du site."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Gnigl – dintorni della chiesa parrocchiale",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schloss Neuhaus – castello medievale sopra Gnigl",
+          "text": "Schloss Neuhaus, sul pendio del Kühberg, è documentato già nel 1219, quando un atto cita Chunradus de nova domo. Nel 1424 fu ampliato e fortificato sotto l’arcivescovo Eberhard III; dal 1508 ospitò la sede dell’amministrazione giudiziaria locale. Dopo un incendio causato da un fulmine nel 1695, il tribunale fu trasferito a Gnigl nel 1697. Nel XIX secolo il castello fu ristrutturato in stile neogotico. Oggi è proprietà privata e normalmente non è aperto al pubblico."
+        },
+        {
+          "id": "fact_002",
+          "title": "Chiesa parrocchiale di Gnigl – edificio tardo-barocco dedicato a san Michele",
+          "text": "Una chiesa a Gnigl è documentata dal 1585, ma l’attuale edificio tardo-barocco fu costruito tra il 1731 e il 1738 sotto l’arcivescovo Leopold Anton Firmian. Alla progettazione e alla decorazione parteciparono artisti di corte salisburghesi, tra cui il capomastro Tobias Kendler e lo scultore Josef Anton Pfaffinger. La chiesa è dedicata all’Assunzione di Maria e a san Michele. L’altare maggiore conserva una copia della venerata immagine di Maria Pötsch, che diede origine a una tradizione di pellegrinaggio."
+        },
+        {
+          "id": "fact_003",
+          "title": "Parco Minnesheim – resti del giardino classico del castello",
+          "text": "Il parco Minnesheim conserva una parte dell’antico giardino classico di Schloss Minnesheim. Il suo elemento storico più importante è il gruppo scultoreo «Le quattro stagioni», registrato nel repertorio austriaco dei monumenti come giardino protetto. Dopo i danni causati da atti vandalici, il gruppo è stato restaurato dalla città di Salisburgo nel 2013–2014. Il parco ricorda un giardino di rappresentanza la cui estensione fu in seguito ridotta dall’ampliamento del cimitero e dalla costruzione della strada."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Minnesheim – residenza di campagna dell’arcivescovo Paris Lodron",
+          "text": "Schloss Minnesheim fu costruito nel 1644 come residenza di campagna dell’arcivescovo di Salisburgo Paris Lodron. Dal 1915 al 1928 ospitò una scuola elementare e in seguito fu trasformato in edificio residenziale. Il castello, sulla Grazer Bundesstraße, è registrato come monumento protetto in Austria. Insieme ai resti del giardino nell’attuale parco Minnesheim, ricorda l’antico paesaggio signorile ai margini della Gnigl storica."
+        },
+        {
+          "id": "fact_005",
+          "title": "Staudingers Kunstmühle – antico mulino con nucleo tardogotico",
+          "text": "La Staudingers Kunstmühle, chiamata anche Mosermühle o antica Au- e Neumühle, è uno dei più antichi siti di patrimonio tecnico conservati a Gnigl. Il complesso del mulino possiede un nucleo edilizio tardogotico ed è documentato già all’inizio del XV secolo. Comprende inoltre una piccola cappella barocca del 1730. Gli edifici sulla Grazer Bundesstraße sono tutelati come monumenti e ricordano il periodo in cui lungo i corsi d’acqua locali funzionavano numerosi mulini."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ex ospedale St. Anna – antico complesso giudiziario e sanitario",
+          "text": "Il complesso storico sulla Grazer Bundesstraße fu costruito nel 1697 come Pfleggerichtshaus, sede amministrativa e giudiziaria, sotto l’arcivescovo Johann Ernst von Thun. Nel XIX secolo fu trasformato in ospedale distrettuale e struttura assistenziale. Il complesso conservato e il suo passaggio sono registrati come ex ospedale St. Anna e ambulatorio. I suoi diversi usi riflettono la trasformazione di Gnigl da centro ecclesiastico-amministrativo a quartiere urbano moderno."
+        },
+        {
+          "id": "fact_007",
+          "title": "Cappella di Luggau – cappella votiva su un antico percorso di pellegrinaggio",
+          "text": "La cappella Unsere liebe Frau am Schnoderbach, nota come cappella di Luggau, fu costruita alla fine del XVII secolo come ex voto dopo un incidente in cantiere: un’impalcatura crollò, ma gli operai non riportarono danni permanenti. Fu ampliata tra il 1725 e il 1727 e acquisì gran parte dell’attuale aspetto barocco. Sull’altare si trova una copia dell’immagine venerata del santuario carinziano di Maria Luggau. La cappella si trova in Mühlstraße, lungo un antico percorso di pellegrinaggio verso St. Wolfgang."
+        },
+        {
+          "id": "fact_008",
+          "title": "Chiesa filiale di Guggenthal – edificio neogotico con pulpito medievale",
+          "text": "La chiesa filiale di Guggenthal, dedicata alla Santa Croce, fu costruita nel 1863–1864 su iniziativa della famiglia Weickl, allora proprietaria della tenuta. Il capomastro Valentin Ceconi realizzò l’edificio neogotico, consacrato l’11 settembre 1864 dall’arcivescovo Maximilian von Tarnoczy. Un elemento antico notevole è il pulpito del 1512, proveniente dall’antico duomo di Salisburgo. Dal 2009 la chiesa appartiene alla parrocchia di Koppl."
+        },
+        {
+          "id": "fact_009",
+          "title": "Gut Guggenthal – tenuta storica e birrificio scomparso",
+          "text": "Gut Guggenthal è una tenuta storica nel comune di Koppl le cui origini risalgono al XIII secolo. Nel XIX secolo la famiglia Weickl la trasformò in un complesso agricolo e birrario con birrificio, locanda e villa rappresentativa. Il grande edificio del birrificio fu distrutto da un incendio il 24 giugno 2018 e la tutela monumentale delle rovine venne successivamente revocata. Le parti conservate, tra cui la locanda storica e la villa, ricordano ancora la storia economica locale. Nel 2025 fu introdotto un blocco edilizio triennale per disciplinare il futuro dell’area."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Gnigl – omgeving van de parochiekerk",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Schloss Neuhaus – middeleeuws kasteel boven Gnigl",
+          "text": "Schloss Neuhaus op de helling van de Kühberg wordt al in 1219 vermeld, wanneer een oorkonde Chunradus de nova domo noemt. In 1424 werd het onder aartsbisschop Eberhard III uitgebreid en versterkt; vanaf 1508 was het de zetel van het plaatselijke gerechtelijke bestuur. Na een blikseminslag en brand in 1695 verhuisde de rechtbank in 1697 naar Gnigl. In de negentiende eeuw kreeg het kasteel zijn neogotische uiterlijk. Tegenwoordig is het privébezit en niet regulier toegankelijk voor bezoekers."
+        },
+        {
+          "id": "fact_002",
+          "title": "Parochiekerk van Gnigl – laatbarokke kerk van Sint-Michaël",
+          "text": "Een kerk in Gnigl wordt al in 1585 vermeld, maar het huidige laatbarokke gebouw werd tussen 1731 en 1738 gebouwd onder aartsbisschop Leopold Anton Firmian. Salzburgse hofkunstenaars werkten mee aan het ontwerp en de inrichting, onder wie bouwmeester Tobias Kendler en beeldhouwer Josef Anton Pfaffinger. De kerk is gewijd aan Maria-Tenhemelopneming en Sint-Michaël. Op het hoofdaltaar staat een kopie van het vereerde beeld van Maria Pötsch, dat een lokale bedevaartstraditie op gang bracht."
+        },
+        {
+          "id": "fact_003",
+          "title": "Minnesheim Park – overblijfsel van de classicistische kasteeltuin",
+          "text": "Minnesheim Park bewaart een deel van de voormalige classicistische tuin van Schloss Minnesheim. Het belangrijkste tuinerfgoed is de beeldengroep ‘De vier jaargetijden’, die in het Oostenrijkse monumentenregister als beschermd tuinerfgoed is opgenomen. Nadat de beelden door vandalisme waren beschadigd, restaureerde de stad Salzburg ze in 2013–2014. Het park herinnert aan een voormalige siertuin waarvan de omvang later afnam door uitbreiding van de begraafplaats en aanleg van de weg."
+        },
+        {
+          "id": "fact_004",
+          "title": "Schloss Minnesheim – buitenverblijf van aartsbisschop Paris Lodron",
+          "text": "Schloss Minnesheim werd in 1644 gebouwd als buitenverblijf voor de Salzburgse aartsbisschop Paris Lodron. Van 1915 tot 1928 was het gebouw een lagere school; daarna werd het verbouwd tot woonhuis. Het kasteel aan de Grazer Bundesstraße staat in het Oostenrijkse monumentenregister als beschermd monument. Samen met de resten van de tuin in het huidige Minnesheim Park herinnert het aan het vroegere adellijke landschap aan de rand van het historische Gnigl."
+        },
+        {
+          "id": "fact_005",
+          "title": "Staudingers Kunstmühle – oude molen met een laatgotische kern",
+          "text": "Staudingers Kunstmühle, ook bekend als Mosermühle of de voormalige Au- en Neumühle, is een van de oudste bewaard gebleven technische erfgoedlocaties van Gnigl. Het molencomplex heeft een laatgotische bouwkern en wordt al aan het begin van de vijftiende eeuw vermeld. Bij het terrein hoort ook een kleine barokke wegkapel uit 1730. De gebouwen aan de Grazer Bundesstraße zijn beschermde monumenten en herinneren aan de tijd waarin langs de plaatselijke waterlopen veel molens actief waren."
+        },
+        {
+          "id": "fact_006",
+          "title": "Voormalig St.-Anna-ziekenhuis – vroegere rechtbank en zorginstelling",
+          "text": "Het historische complex aan de Grazer Bundesstraße werd in 1697 gebouwd als Pfleggerichtshaus, een bestuurlijke en gerechtelijke zetel, onder aartsbisschop Johann Ernst von Thun. In de negentiende eeuw werd het omgevormd tot districtsziekenhuis en verzorgingsinstelling. Het bewaard gebleven complex met doorgang staat in het monumentenregister vermeld als voormalig St.-Anna-ziekenhuis en polikliniek. De opeenvolgende functies weerspiegelen de ontwikkeling van Gnigl van kerkelijk-bestuurlijk centrum tot moderne stadswijk."
+        },
+        {
+          "id": "fact_007",
+          "title": "Luggaukapel – votiefkapel aan een oude pelgrimsroute",
+          "text": "De kapel Unsere liebe Frau am Schnoderbach, bekend als de Luggaukapel, werd aan het einde van de zeventiende eeuw gebouwd als dankoffer na een bouwongeval waarbij een steiger instortte, maar de arbeiders geen blijvend letsel opliepen. Tussen 1725 en 1727 werd de kapel uitgebreid en kreeg zij grotendeels haar huidige barokke uiterlijk. Op het altaar staat een kopie van het vereerde beeld uit het Karinthische bedevaartsoord Maria Luggau. De kapel staat aan de Mühlstraße, op een vroegere pelgrimsroute richting St. Wolfgang."
+        },
+        {
+          "id": "fact_008",
+          "title": "Filiaalkerk van Guggenthal – neogotische kerk met middeleeuwse preekstoel",
+          "text": "De aan het Heilig Kruis gewijde filiaalkerk van Guggenthal werd in 1863–1864 gebouwd op initiatief van de familie Weickl, destijds eigenaar van het landgoed. Bouwmeester Valentin Ceconi realiseerde het neogotische gebouw; de wijding vond plaats op 11 september 1864 door aartsbisschop Maximilian von Tarnoczy. Een bijzonder oud onderdeel is de preekstoel uit 1512, afkomstig uit de oude dom van Salzburg. Sinds 2009 behoort de kerk tot de parochie Koppl."
+        },
+        {
+          "id": "fact_009",
+          "title": "Gut Guggenthal – historisch landgoed en verdwenen brouwerij",
+          "text": "Gut Guggenthal is een historisch landgoed in de gemeente Koppl waarvan de oorsprong teruggaat tot de dertiende eeuw. In de negentiende eeuw ontwikkelde de familie Weickl het tot een agrarisch en brouwerijcomplex met brouwerij, herberg en representatieve villa. Het grote brouwerijgebouw werd op 24 juni 2018 door een zware brand verwoest; de monumentenbescherming van de ruïne werd later opgeheven. De overgebleven delen, waaronder de historische herberg en villa, herinneren aan de lokale economische geschiedenis. In 2025 werd een bouwstop van drie jaar ingesteld om de toekomst van het terrein te regelen."
+        }
+      ]
+    }
+  }
 }
