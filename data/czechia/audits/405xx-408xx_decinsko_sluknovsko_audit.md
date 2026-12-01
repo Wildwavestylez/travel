@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753 a 40755 obsahově a správně uzavřeny PASS; pokračovat od 40756. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755 a 40756 obsahově a správně uzavřeny PASS; pokračovat od 40757. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -967,5 +967,30 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Jazykově specifická kontrola výslovných výrazů pro požár/vypálení: 0 nálezů ve všech sedmi jazycích.
 - status='validated', data_version=1, ID 9511 zachováno.
 - **40755 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40756**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 40. Obsahový a správní audit PSČ 40756 — 2026-12-01
+
+**40756 / Supabase ID 9512 je uzavřeno jako PASS.** Záznam obsahuje 7 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Pošta 40756 sídlí na adrese Děčínská 103, Jiřetín pod Jedlovou; řídící poštou je Varnsdorf 40747.
+- RÚIAN snapshot 2026-10-31 uvádí 403 adresních míst ve třech částech obce: Jiřetín pod Jedlovou, Lesné a Rozhled.
+- Fyzická pobočka leží v části Jiřetín pod Jedlovou; top-level district i content.district byly sjednoceny na Jiřetín pod Jedlovou a district_type na municipal_part. access_point zůstává null, protože přesný vstupní bod nebyl nezávisle ověřen.
+
+### Obsahová revize
+- Věcný obsah sedmi faktů a všech sedmi jazykových verzí byl zkontrolován. Fakta, priority, map_category ani souřadnice nebyly měněny.
+- Všech sedm location.source je propojeno v příslušném fact.sources i root content.sources.
+
+### Závěrečný read-back 40756
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9512 zachováno.
+- **40756 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40757**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
