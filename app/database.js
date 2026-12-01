@@ -65,7 +65,7 @@ async function getSlovakiaRecord(pc){
 async function getAustriaSequence(){
   if(!austriaSequencePromise)austriaSequencePromise=githubJson(COUNTRY_CONFIG.AT.sequencePath).then(data=>{
     if(!Array.isArray(data.sequence)||data.count!==data.sequence.length)throw Error('Rakouská sequence.json má neplatný počet PSČ.');
-    if(new Set(data.sequence).size!==data.sequence.length||data.sequence.some(pc=>typeof pc!=='string'||!/^\\d{4}$/.test(pc)))throw Error('Rakouská sequence.json obsahuje duplicitní nebo neplatná PSČ.');
+    if(new Set(data.sequence).size!==data.sequence.length||data.sequence.some(pc=>typeof pc!=='string'||!/^\d{4}$/.test(pc)))throw Error('Rakouská sequence.json obsahuje duplicitní nebo neplatná PSČ.');
     return data.sequence;
   }).catch(error=>{austriaSequencePromise=null;throw error;});
   return austriaSequencePromise;
@@ -86,8 +86,8 @@ async function loadAustriaList(requestId, requestedCountry){
     const q=$('#search').value.trim().toLocaleLowerCase('cs');
     let filtered=sequence;
     if(q){
-      const numeric=q.replace(/\\s/g,'');
-      if(/^\\d{1,4}$/.test(numeric))filtered=sequence.filter(pc=>pc.startsWith(numeric));
+      const numeric=q.replace(/\s/g,'');
+      if(/^\d{1,4}$/.test(numeric))filtered=sequence.filter(pc=>pc.startsWith(numeric));
       else filtered=sequence.filter(pc=>(austriaRecordCache.get(pc)?.city||'').toLocaleLowerCase('cs').includes(q));
     }
     total=filtered.length;
