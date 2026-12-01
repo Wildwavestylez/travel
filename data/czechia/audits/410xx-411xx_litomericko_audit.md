@@ -91,3 +91,21 @@
 - Kanonické poštovní údaje: Štětí, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9527 zachováno.
 
 **41108 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41111**.
+
+
+### 41111 — Sulejovice — PASS
+
+**Supabase ID 9528.** Zkontrolována všechna 4 fakta a všech sedm jazykových verzí: nové Muzeum cihel, gotický kostel Nejsvětější Trojice a poustevník Friedrich Niedel, pohřebiště kultury se šňůrovou keramikou a dějiny rodu Kaplířů, tvrze a průmyslové proměny obce. Překlady zachovávají hlavní sdělení českých master textů; v nizozemském překladu fact_003 byla opravena chyba v názvu kultury: nesprávné „Klokbekercultuur“ (zvonovitá kultura) nahrazeno správným „Snoerkeramiekcultuur“ (kultura se šňůrovou keramikou). Opravený titul byl ověřen read-backem.
+
+**Opravy správních a zdrojových údajů:**
+- Top-level `district` opakovalo název celé obce Sulejovice, zatímco kanonický JSON správně uvádí `district=null`. Top-level district opraveno na null; souřadnice sjednoceny s `content.representative_point` (50.4985339, 14.0379681). Read-back potvrzen.
+- Ve fact_003 chyběla jedna použitá odborná URL v root `content.sources`. Doplněna správná adresa odborné práce Miroslava Buchvaldka; ověřeno, že ve zdrojích není chybná varianta URL.
+
+**Závěrečný read-back:**
+- 4 fakta; všech 7 jazyků má 4/4 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Kanonické poštovní údaje: Sulejovice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9528 zachováno.
+
+**41111 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41112**.
