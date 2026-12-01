@@ -54,3 +54,38 @@ Tyto kandidáty je nutné při obsahové kontrole A definitivně potvrdit, při�
 
 ## 5. Přesný další krok
 Pokračovat cílenou kontrolou prvního PSČ 69002 podle kontrolních oblastí B–H, potvrdit nebo opravit obsahové kandidáty a poté pokračovat vzestupně podle `sequence.json`. Po každém kompletně dokončeném PSČ uložit stručný checkpoint.
+
+
+## 6. Pokračování auditu — dílčí práce na 69002 (2026-12-01)
+**Stav 69002: IN PROGRESS — neuzavírat.**
+
+Načtené závazné podklady v této relaci:
+- `prompt_audit.md` V2.1
+- `QUERY_LIMITS.md`
+- `schema.json`
+- `CONTENT_STANDARD.md`
+- `prompt_rework.md`
+- `sequence.json`
+- `reference/README.md`
+- `reference/ruian_import_manifest.json`
+- `reference/ruian_postcodes.csv`
+Použité verze: prompt_audit blob `(načten aktuální main)`; QUERY_LIMITS blob `ef106c5ce0a46dc148d4cb0626f355d13f6e6a55`; schema blob `b00b9b7813bd526c009423997bac991c67bac631`; Content Standard načten z aktuální main; prompt_rework blob `3921970a6f5ba21b310b56b3db9704510ac369e8`; RÚIAN CSV blob `6702efcc374605e4374a41ab70240273c4997994`; manifest blob `4ab9f6f8d5653ddbb0ae8d4daf05ad7074d66fee`.
+
+### 69002 — potvrzené dílčí kontroly
+- Přesný řádek Supabase načten filtrem `country_code='CZ' AND postal_code='69002'`; ID řádku 10626.
+- RÚIAN CSV: 1 941 adresních míst; municipality_parts = Břeclav; shoda s `district = Břeclav` a `district_type = municipal_part`.
+- 7 master faktů; všech 7 map_category je v aktuálním enumu.
+- 0 českých master textů kratších než 350 znaků.
+- 0 faktů s `location: null`.
+- Překlady: přesně 7 jazykových klíčů; 0 prázdných master title/text; 0 duplicitních master ID; 0 rozdílů translations.cs proti master facts; 0 chybějících ID v de/en/es/fr/it/nl.
+- Nebyl proveden žádný databázový zápis.
+
+### 69002 — otevřené kontroly
+- E: sémantická kontrola všech šesti cizojazyčných překladů proti českým masterům nebyla dokončena. Počty a ID samy o sobě nepotvrzují sémantickou správnost.
+- C: kontrola duplicit napříč všemi 57 PSČ nebyla provedena.
+- D: enum validita ověřena; věcná vhodnost jednotlivých map_category nebyla zatím samostatně uzavřena.
+- F: ověřeny pouze výše uvedené strukturální počty a základní konzistence; úplná ruční kontrola všech požadovaných polí podle schématu není uzavřena. AJV se nespouští.
+- H: tematické podezření z inventáře: doplnění Ladislava Velena ze Žerotína do 69002 je kandidát z A, zatím nezapsán ani definitivně uzavřen.
+- A: kandidát Ladislav Velen zůstává k finálnímu rozhodnutí; žádné nové fakty nebyly přidány.
+
+**Přesný další krok:** dokončit E sémantiku, D věcnou vhodnost map_category, F ruční strukturální kontrolu a H u 69002; teprve poté označit PSČ jako dokončené a přejít na 69003. Neopakovat již potvrzené počty, ID, RÚIAN řádek, délky master textů a nulové location.
