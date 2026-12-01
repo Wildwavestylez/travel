@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755, 40756 a 40757 obsahově a správně uzavřeny PASS; 40760, 40761, 40777, 40778, 40779, 40780, 40781, 40782 a 40784 byly dokončeny PASS dne 2026-12-01; pokračovat od 40801. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** PASS — tematický průzkum proveden; všech 39/39 PSČ v rozsahu obsahově, překladově, správně i technicky uzavřeno PASS k 2026-12-01. Poslední záznam 40801 dokončen; žádné otevřené nálezy ani blokátory. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -1183,3 +1183,31 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Správní údaje: Lobendava, district Lobendava, Ústecký kraj; status validated, data_version 1, ID 9522 zachováno.
 
 **40784 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40801**.
+
+
+## 53. Závěrečný audit PSČ 40801 — 2026-12-01
+
+**40801 / Supabase ID 9523 — PASS.** Zkontrolováno všech 9 faktů a všech sedm jazykových verzí. Všechny faktové texty a překlady zachovávají význam; zjištěné významné vady byly opraveny.
+
+### Provedené opravy
+- **Správní metadata:** podle oficiálního detailu České pošty je obsluhující poštou 40801 Rumburk, adresa Františka Nohy 1096/3, Rumburk 1, okres Děčín, Ústecký kraj. Top-level city a municipality opraveny z Jiřetína pod Jedlovou na Rumburk; district opraven z Jedlové na Rumburk 1. Read-back potvrdil Rumburk / Rumburk / Rumburk 1 / Ústecký kraj. Geografický rozsah PSČ se nemění: RÚIAN inventář eviduje adresní body ve třech obcích a fact_009 výslovně rozlišuje jižní Valdek v obci Staré Křečany od severní části v Království města Šluknov.
+- **fact_005 / všech 7 jazyků:** původní formulace nesprávně vztahovala regionální prvenství přímo k Rumburku. Opravena tak, aby tvrzení odpovídalo městskému strategickému plánu: mezi tři nejlidnatější a nejprůmyslovější regiony Rakouska-Uherska patřil celý Šluknovský výběžek; Rumburk byl jeho významným průmyslovým a společenským centrem. Doplněn strategický plán města do fact.sources i root content.sources.
+- **fact_001 až fact_009:** dokončena sémantická kontrola všech překladů; další významná oprava nebyla nutná.
+
+### Závěrečný read-back 40801
+- 9 faktů; všech 7 jazyků má 9/9 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje: Rumburk, municipality Rumburk, district Rumburk 1, Ústecký kraj; status validated, data_version 1, ID 9523 zachováno.
+
+**40801 PASS — poslední PSČ rozsahu uzavřeno.**
+
+## 54. Závěrečný výsledek celého rozsahu 405xx–408xx
+
+- Přesný rozsah podle sequence: **39 PSČ**.
+- Dokončeno: **39/39 PASS**.
+- Otevřené nálezy: **0**.
+- Opravy v tomto dokončovacím běhu: Rabštejn/Weserflug (40502), správní kraj (40502), správní údaje pošty (40761 a 40801), významový překlad (40761), překlad druhu netopýra (40784), historická chronologie Lobendavy (40784), rozsah regionálního tvrzení o průmyslu (40801), doplnění odpovídajících zdrojových vazeb.
+- Základní technické kontroly: počty faktů a sedmi jazyků, česká minimální délka, prázdná pole, CS/master shoda, duplicitní ID, null polohy a vazby zdrojů — bez zjištěných nevyřešených vad. AJV nebyl spuštěn v souladu s promptem.
+- Status validated a data_version 1 zachovány u všech záznamů; žádná publikace, V5, záloha, read-only lock ani Neon import nebyly provedeny.
