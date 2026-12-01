@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729 a 40741 obsahově a správně uzavřeny PASS; pokračovat od 40742. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741 a 40742 obsahově a správně uzavřeny PASS; pokračovat od 40744. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -729,5 +729,31 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9502 zachováno.
 - **40741 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40742**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 31. Obsahový a geografický audit PSČ 40742 — 2026-12-01
+
+**40742 / Supabase ID 9503 je uzavřeno jako PASS.** Záznam obsahuje 5 faktů a všech sedm jazyků.
+
+### Správní údaje
+- Markvartice jsou v tomto záznamu vedeny jako jednopartová obec; proto zůstává top-level district i content.district null a district_type null. Nejde o chybějící údaj.
+- Pošta Partner Markvartice sídlí na adrese Markvartice 280; reprezentativní bod zůstává v obci.
+
+### Obsahová a geografická revize
+- **fact_001 — historie Markvartic:** map_category změněna z historic_city na local_culture, protože jde o historii venkovské lánové vsi, nikoli historického městského centra.
+- **fact_002 — Červený dvůr:** titulek opraven z „renesanční tvrze“ na přesnější „renesanční sídlo“; priorita snížena z A na B.
+- **fact_005 — kamenný most přes Bystrou:** původní pin přebíral polohu Červeného dvora, přestože most stojí pouze těsně vedle něj. Souřadnice nebyly měněny, ale přesnost byla poctivě snížena na area_representative; adresa upravena na „U Červeného dvora, Markvartice“ a location.source převeden na popis mostu na Hrady.cz. Zdroje polohy jsou propojeny i v fact.sources a root content.sources.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40742
+- 5 faktů; všech 7 jazyků má 5/5 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9503 zachováno.
+- **40742 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40744**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
