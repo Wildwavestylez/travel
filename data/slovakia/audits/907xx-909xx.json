@@ -473,7 +473,7 @@
       "note": "All six formerly null locations now contain schema-valid, explicitly named map points. Specific and approximate sites were used where supported; otherwise the required public orientation fallback was used. The fortification is represented by a central point derived from multiple official object coordinates, never by a random single bunker. No coordinates were invented."
     },
     "rageo_authority_review": {
-      "result": "SOURCE_PATH_CONFIRMED_DATA_EXTRACTION_PENDING",
+      "result": "OFFICIAL_ADDRESS_DATA_PATH_IDENTIFIED_EXTRACTION_PENDING",
       "checked_at": "2026-12-01",
       "sources": [
         {
@@ -495,10 +495,25 @@
           "title": "OpenData Register adries API documentation",
           "url": "https://rageo.minv.sk/openapi/docs/",
           "finding": "The published OpenAPI catalogue exposes address, street, building and administrative-unit endpoints."
+        },
+        {
+          "title": "National Open Data Catalogue — resolved Register of Addresses availability issue",
+          "url": "https://data.slovensko.sk/podnet/c9c0ebb8-6a31-4cda-83fd-8215adfc2ad7",
+          "finding": "The catalogue issue is marked resolved on 8 June 2026. The Ministry of Interior created a local open-data catalogue; datasets are labelled regional and named Adresy v obci..., Adresy v okrese..., Adresy v kraji..., Budovy v obci... and Ulice v obci.... The catalogue states these data are updated every 24 hours."
+        },
+        {
+          "title": "National Open Data Catalogue — SPARQL endpoint instructions",
+          "url": "https://slovak-egov.atlassian.net/wiki/spaces/opendata/pages/20054419",
+          "finding": "The official methodology confirms machine-readable metadata queries through https://data.slovensko.sk/api/sparql?query={SPARQLQuery}, using DCAT-AP-SK 3.0 metadata."
+        },
+        {
+          "title": "Slovenská pošta — official postcode search",
+          "url": "https://www.posta.sk/psc",
+          "finding": "The current official lookup is an interactive search by street and municipality; its static page does not expose query results or a downloadable complete address-to-PSČ table in readable page content."
         }
       ],
-      "limitation": "The browser-accessible documentation confirms the service and its capabilities but does not expose a static postal-code dataset or the full query parameter schema in readable page text. No API extraction or bulk address dataset was obtained in this audit step.",
-      "next_action": "Use the official RAGEO client/API or an authorized municipal address-point dataset to test actual addresses carrying the audited PSČ. Do not mark geographic_test_data true from the existence of a post office or a single municipal contact address."
+      "limitation": "The official data path is now identified more precisely, but no actual regional address dataset or RAGEO API response was extracted in this session. The SPARQL endpoint is documented but its query URL was not readable through the current web retrieval interface. Therefore no geographic_test_data flag, city assignment or postcode coverage conclusion is changed on this evidence alone.",
+      "next_action": "Query the official SPARQL catalogue for the Ministry of Interior regional address datasets, retrieve the relevant municipality/area datasets or use the RAGEO address API, then match actual address records and their PSČ to each of the 30 postcode records. Keep any postcode without sufficient address evidence REVIEW REQUIRED."
     },
     "null_location_rule_reassessment": {
       "result": "REWORK_REQUIRED",
@@ -562,7 +577,8 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "Complete authoritative postal/geographic address evidence for the 20 records with geographic_test_data=false and verify full coverage for the remaining ten.",
+    "Extract the Ministry of Interior's daily regional address datasets through the National Open Data Catalogue/SPARQL endpoint or RAGEO API and verify address-to-PSČ matches for all 30 records.",
+    "For the 20 records with geographic_test_data=false, establish address-point evidence; for the ten already true, verify multi-locality/full-area claims where applicable.",
     "Finish remaining material cross-postcode checks and final record-level PASS decisions.",
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
