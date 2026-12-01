@@ -55,13 +55,14 @@
     },
     {
       "id": "fact_003",
-      "title": "Erzabtei St. Peter – klášter s nepřerušenou tradicí od roku 696",
-      "text": "Benediktinské opatství sv. Petra založil roku 696 Rupert, biskup z Wormsu, a patří k nejstarším klášterům německy mluvící Evropy s nepřerušenou řeholní tradicí. Dnešní klášterní kostel vznikl ve 12. století a v průběhu času spojil románské, gotické, renesanční, barokní i rokokové prvky. Klášter byl také významným střediskem vzdělanosti: jeho středověká písařská škola vytvořila mimo jiné proslulý Antifonář sv. Petra z doby kolem roku 1160.",
+      "title": "Klášter sv. Petra – opatství, archiv a Salcburská kniha bratrstev",
+      "text": "Klášter sv. Petra, založený kolem roku 696, patří k nejstarším benediktinským opatstvím v německy mluvící Evropě s nepřerušenou tradicí. Jeho archiv uchovává písemnosti od 8. do 20. století. Nejvzácnější je Salcburská kniha bratrstev, založená roku 784 za biskupa Virgila: jde o jedinou památku svého druhu v Rakousku a nejstarší knihu bratrstev na světě. Roku 2014 byla zapsána do rakouského registru UNESCO Memory of the World. Nejstarší originální listina archivu pochází z počátku 11. století.",
       "category": "history",
       "priority": "A",
       "sources": [
         "Erzabtei St. Peter — Geschichte des Stifts",
-        "Tourismus Salzburg — Stift St. Peter – Erzabtei Salzburg"
+        "Erzabtei St. Peter — Stiftsarchiv",
+        "Österreichische UNESCO-Kommission — Verbrüderungsbuch von St. Peter in Salzburg, Hs. A1"
       ],
       "map_category": "religious_site",
       "location": {
@@ -201,28 +202,6 @@
         "type": "museum",
         "accuracy": "exact",
         "source": "https://www.piesendorf.at/pdf/SO_Info_DE_WEB.pdf"
-      }
-    },
-    {
-      "id": "fact_010",
-      "title": "Stiftsarchiv St. Peter – prameny salcburských dějin od raného středověku",
-      "text": "Archiv benediktinského opatství sv. Petra patří k nejstarším rakouským archivům a uchovává písemnosti od 8. do 20. století. Jeho nejvzácnějším raně středověkým dokumentem je Salcburská kniha bratrstev, založená roku 784 za biskupa Virgila. Jde o jedinou památku svého druhu v Rakousku a nejstarší knihu bratrstev na světě; roku 2014 byla zapsána do rakouského registru UNESCO Memory of the World. Nejstarší originální listina archivu pochází z počátku 11. století.",
-      "category": "history",
-      "priority": "B",
-      "sources": [
-        "Erzabtei St. Peter — Stiftsarchiv",
-        "Erzabtei St. Peter — Geschichte des Stifts",
-        "Österreichische UNESCO-Kommission — Verbrüderungsbuch von St. Peter in Salzburg, Hs. A1"
-      ],
-      "map_category": "local_culture",
-      "location": {
-        "name": "Stiftsarchiv St. Peter – orientační bod v klášterním areálu",
-        "address": "St. Peter-Bezirk 1, 5020 Salzburg, Austria",
-        "lat": 47.797128,
-        "lon": 13.044956,
-        "type": "archive",
-        "accuracy": "approximate",
-        "source": "https://www.erzabtei.at/de/kultur/index.asp?dat=Stiftsarchiv"
       }
     },
     {
@@ -917,6 +896,11 @@
       "title": "Mapy.com / OpenStreetMap — Paul Fürst memorial plaque, Brodgasse 13",
       "url": "https://mapy.com/en/?id=1103906089&source=osm",
       "type": "other"
+    },
+    {
+      "title": "Bierakademie Bayern — Bierroute Salzburger Land, Augustiner Bräu Mülln",
+      "url": "https://www.bierakademie.bayern/wp-content/uploads/2021/07/BIERROUTE-SALZBURGER-LAND.pdf#page=4",
+      "type": "other"
     }
   ],
   "translations": {
@@ -935,8 +919,8 @@
         },
         {
           "id": "fact_003",
-          "title": "Erzabtei St. Peter – klášter s nepřerušenou tradicí od roku 696",
-          "text": "Benediktinské opatství sv. Petra založil roku 696 Rupert, biskup z Wormsu, a patří k nejstarším klášterům německy mluvící Evropy s nepřerušenou řeholní tradicí. Dnešní klášterní kostel vznikl ve 12. století a v průběhu času spojil románské, gotické, renesanční, barokní i rokokové prvky. Klášter byl také významným střediskem vzdělanosti: jeho středověká písařská škola vytvořila mimo jiné proslulý Antifonář sv. Petra z doby kolem roku 1160."
+          "title": "Klášter sv. Petra – opatství, archiv a Salcburská kniha bratrstev",
+          "text": "Klášter sv. Petra, založený kolem roku 696, patří k nejstarším benediktinským opatstvím v německy mluvící Evropě s nepřerušenou tradicí. Jeho archiv uchovává písemnosti od 8. do 20. století. Nejvzácnější je Salcburská kniha bratrstev, založená roku 784 za biskupa Virgila: jde o jedinou památku svého druhu v Rakousku a nejstarší knihu bratrstev na světě. Roku 2014 byla zapsána do rakouského registru UNESCO Memory of the World. Nejstarší originální listina archivu pochází z počátku 11. století."
         },
         {
           "id": "fact_004",
@@ -967,11 +951,6 @@
           "id": "fact_009",
           "title": "Haus der Natur – přírodovědné muzeum s komplikovanou minulostí",
           "text": "Haus der Natur vzniklo roku 1924 z iniciativy přírodovědce Eduarda Paula Tratze jako Nové přírodovědné muzeum; od roku 1936 nese dnešní název. Po připojení Rakouska k nacistické Třetí říši bylo v letech 1938–1945 začleněno do výzkumné organizace SS Ahnenerbe a Tratz se podílel na jejích ideologicky zatížených výzkumných cílech. Po válce muzeum pokračovalo, roku 1959 se přestěhovalo do bývalého uršulinského kláštera a dnes spojuje přírodovědné sbírky, akvárium, terarijní expozice a interaktivní Science Center."
-        },
-        {
-          "id": "fact_010",
-          "title": "Stiftsarchiv St. Peter – prameny salcburských dějin od raného středověku",
-          "text": "Archiv benediktinského opatství sv. Petra patří k nejstarším rakouským archivům a uchovává písemnosti od 8. do 20. století. Jeho nejvzácnějším raně středověkým dokumentem je Salcburská kniha bratrstev, založená roku 784 za biskupa Virgila. Jde o jedinou památku svého druhu v Rakousku a nejstarší knihu bratrstev na světě; roku 2014 byla zapsána do rakouského registru UNESCO Memory of the World. Nejstarší originální listina archivu pochází z počátku 11. století."
         },
         {
           "id": "fact_011",
@@ -1060,8 +1039,8 @@
         },
         {
           "id": "fact_003",
-          "title": "Erzabtei St. Peter",
-          "text": "Die Benediktinerabtei St. Peter wurde 696 von Rupert, Bischof von Worms, gegründet und zählt zu den ältesten Klöstern im deutschen Sprachraum mit ununterbrochener klösterlicher Tradition. Die heutige Stiftskirche entstand im 12. Jahrhundert und vereint romanische, gotische, Renaissance-, Barock- und Rokokoelemente. Das Kloster war auch ein bedeutendes Bildungszentrum: Seine mittelalterliche Schreibschule schuf unter anderem das berühmte Antiphonar von St. Peter aus der Zeit um 1160."
+          "title": "Stift St. Peter – Kloster, Archiv und Salzburger Verbrüderungsbuch",
+          "text": "Das um 696 gegründete Benediktinerstift St. Peter zählt zu den ältesten Klöstern des deutschen Sprachraums mit ununterbrochener Tradition. Sein Archiv bewahrt Schriftstücke vom 8. bis zum 20. Jahrhundert. Das wertvollste frühmittelalterliche Zeugnis ist das Salzburger Verbrüderungsbuch, das 784 unter Bischof Virgil angelegt wurde: Es ist das einzige Werk seiner Art in Österreich und das älteste Verbrüderungsbuch der Welt. 2014 wurde es in das österreichische UNESCO-Register Memory of the World aufgenommen. Die älteste Originalurkunde des Archivs stammt aus dem frühen 11. Jahrhundert."
         },
         {
           "id": "fact_004",
@@ -1092,11 +1071,6 @@
           "id": "fact_009",
           "title": "Haus der Natur",
           "text": "Das Haus der Natur wurde 1924 auf Initiative des Naturforschers Eduard Paul Tratz als Neues Naturkundemuseum gegründet und erhielt 1936 seinen heutigen Namen. Nach dem „Anschluss“ Österreichs an das nationalsozialistische Deutschland wurde es 1938–1945 in die SS-Forschungsorganisation Ahnenerbe eingegliedert; Tratz wirkte an deren ideologisch geprägten Forschungszielen mit. Nach dem Krieg setzte das Museum seine Arbeit fort, übersiedelte 1959 in das ehemalige Ursulinenkloster und verbindet heute naturwissenschaftliche Sammlungen mit einem Science Center."
-        },
-        {
-          "id": "fact_010",
-          "title": "Stiftsarchiv St. Peter",
-          "text": "Das Archiv der Benediktinerabtei St. Peter zählt zu den ältesten Archiven Österreichs und bewahrt Schriftstücke aus dem 8. bis 20. Jahrhundert. Sein wertvollstes frühmittelalterliches Zeugnis ist das Salzburger Verbrüderungsbuch, das 784 unter Bischof Virgil angelegt wurde. Es ist das einzige Werk seiner Art in Österreich und das älteste Verbrüderungsbuch weltweit; 2014 wurde es in das österreichische UNESCO-Register Memory of the World aufgenommen. Die älteste Originalurkunde des Archivs stammt aus dem frühen 11. Jahrhundert."
         },
         {
           "id": "fact_011",
@@ -1185,8 +1159,8 @@
         },
         {
           "id": "fact_003",
-          "title": "St Peter’s Archabbey",
-          "text": "The Benedictine abbey of St Peter was founded in 696 by Rupert, Bishop of Worms, and is among the oldest monasteries in the German-speaking world with an unbroken monastic tradition. The present abbey church dates from the 12th century and combines Romanesque, Gothic, Renaissance, Baroque and Rococo elements. The monastery was also a centre of learning: its medieval scriptorium produced, among other works, the celebrated Antiphonary of St Peter, dating from around 1160."
+          "title": "St Peter’s Abbey – monastery, archive and the Salzburg Book of Fraternities",
+          "text": "Founded around 696, the Benedictine abbey of St Peter is among the oldest monasteries in the German-speaking world with an unbroken tradition. Its archive preserves records from the 8th to the 20th centuries. Its most precious early-medieval document is the Salzburg Book of Fraternities, begun in 784 under Bishop Virgil: it is the only work of its kind in Austria and the oldest book of fraternities in the world. In 2014 it was added to Austria’s UNESCO Memory of the World Register. The archive’s oldest original charter dates from the early 11th century."
         },
         {
           "id": "fact_004",
@@ -1217,11 +1191,6 @@
           "id": "fact_009",
           "title": "Haus der Natur",
           "text": "Haus der Natur was founded in 1924 by naturalist Eduard Paul Tratz as the New Natural History Museum; it adopted its present name in 1936. After Austria’s annexation by Nazi Germany, the museum was incorporated into the SS research organisation Ahnenerbe from 1938 to 1945, and Tratz contributed to its ideologically driven research aims. The museum continued after the war, moved to the former Ursuline convent in 1959 and today combines natural-science collections with an interactive Science Center."
-        },
-        {
-          "id": "fact_010",
-          "title": "St Peter’s Abbey Archive",
-          "text": "The archive of the Benedictine abbey of St Peter is among Austria’s oldest and preserves written records from the 8th to the 20th centuries. Its most precious early-medieval document is the Salzburg Book of Fraternities, begun in 784 under Bishop Virgil. It is the only work of its kind in Austria and the oldest book of fraternities in the world; in 2014 it was added to Austria’s UNESCO Memory of the World Register. The archive’s oldest original charter dates from the early 11th century."
         },
         {
           "id": "fact_011",
@@ -1310,8 +1279,8 @@
         },
         {
           "id": "fact_003",
-          "title": "Abadía de San Pedro",
-          "text": "La abadía benedictina de San Pedro fue fundada en 696 por Ruperto, obispo de Worms, y figura entre los monasterios más antiguos del ámbito germanófono con continuidad monástica ininterrumpida. La iglesia abacial actual data del siglo XII y reúne elementos románicos, góticos, renacentistas, barrocos y rococó. El monasterio fue también un centro de aprendizaje: su scriptorium medieval produjo, entre otras obras, el célebre Antifonario de San Pedro, de alrededor de 1160."
+          "title": "Abadía de San Pedro – monasterio, archivo y Libro de hermandades de Salzburgo",
+          "text": "Fundada hacia el año 696, la abadía benedictina de San Pedro figura entre los monasterios más antiguos del ámbito germanófono con una tradición ininterrumpida. Su archivo conserva documentos de los siglos VIII al XX. Su testimonio altomedieval más valioso es el Libro de hermandades de Salzburgo, iniciado en 784 bajo el obispo Virgilio: es la única obra de este tipo en Austria y el libro de hermandades más antiguo del mundo. En 2014 fue inscrito en el registro austríaco de la UNESCO Memoria del Mundo. El documento original más antiguo del archivo data de comienzos del siglo XI."
         },
         {
           "id": "fact_004",
@@ -1342,11 +1311,6 @@
           "id": "fact_009",
           "title": "Haus der Natur",
           "text": "Haus der Natur fue fundado en 1924 por el naturalista Eduard Paul Tratz como Nuevo Museo de Historia Natural y adoptó su nombre actual en 1936. Tras la anexión de Austria a la Alemania nazi, entre 1938 y 1945 quedó integrado en la organización de investigación de las SS Ahnenerbe, y Tratz participó en sus objetivos científicos de carácter ideológico. Tras la guerra continuó su actividad, se trasladó en 1959 al antiguo convento de las ursulinas y hoy combina colecciones científicas con un centro interactivo de ciencia."
-        },
-        {
-          "id": "fact_010",
-          "title": "Archivo de la abadía de San Pedro",
-          "text": "El archivo de la abadía benedictina de San Pedro es uno de los más antiguos de Austria y conserva documentos de los siglos VIII al XX. Su testimonio altomedieval más valioso es el Libro de hermandades de Salzburgo, iniciado en 784 bajo el obispo Virgilio. Es la única obra de este tipo en Austria y el libro de hermandades más antiguo del mundo; en 2014 fue inscrito en el registro austríaco de la UNESCO Memoria del Mundo. El documento original más antiguo del archivo data de comienzos del siglo XI."
         },
         {
           "id": "fact_011",
@@ -1435,8 +1399,8 @@
         },
         {
           "id": "fact_003",
-          "title": "Abbaye Saint-Pierre",
-          "text": "L’abbaye bénédictine Saint-Pierre fut fondée en 696 par Rupert, évêque de Worms, et figure parmi les plus anciens monastères de l’espace germanophone à avoir conservé une continuité monastique ininterrompue. L’église abbatiale actuelle date du XIIe siècle et associe des éléments romans, gothiques, Renaissance, baroques et rococo. Le monastère fut aussi un centre de savoir : son scriptorium médiéval produisit notamment le célèbre Antiphonaire de Saint-Pierre, vers 1160."
+          "title": "Abbaye Saint-Pierre – monastère, archives et Livre des confraternités de Salzbourg",
+          "text": "Fondée vers 696, l’abbaye bénédictine Saint-Pierre compte parmi les plus anciens monastères de l’espace germanophone à avoir conservé une tradition ininterrompue. Ses archives conservent des documents du VIIIe au XXe siècle. Leur témoignage du haut Moyen Âge le plus précieux est le Livre des confraternités de Salzbourg, commencé en 784 sous l’évêque Virgile : il est unique en Autriche et constitue le plus ancien livre de confraternités au monde. Il fut inscrit en 2014 au registre autrichien Mémoire du monde de l’UNESCO. Le plus ancien acte original conservé date du début du XIe siècle."
         },
         {
           "id": "fact_004",
@@ -1467,11 +1431,6 @@
           "id": "fact_009",
           "title": "Haus der Natur",
           "text": "Le Haus der Natur fut fondé en 1924 par le naturaliste Eduard Paul Tratz sous le nom de Nouveau musée d’histoire naturelle ; il prit son nom actuel en 1936. Après l’annexion de l’Autriche à l’Allemagne nazie, il fut intégré de 1938 à 1945 à l’organisation de recherche SS Ahnenerbe, et Tratz participa à ses objectifs de recherche idéologiquement orientés. Après la guerre, le musée poursuivit ses activités, s’installa en 1959 dans l’ancien couvent des Ursulines et associe aujourd’hui collections scientifiques et centre interactif de sciences."
-        },
-        {
-          "id": "fact_010",
-          "title": "Archives de l’abbaye Saint-Pierre",
-          "text": "Les archives de l’abbaye bénédictine Saint-Pierre comptent parmi les plus anciennes d’Autriche et conservent des documents du VIIIe au XXe siècle. Leur témoignage du haut Moyen Âge le plus précieux est le Livre des confraternités de Salzbourg, commencé en 784 sous l’évêque Virgile. Il est unique en Autriche et constitue le plus ancien livre de confraternités au monde ; il fut inscrit en 2014 au registre autrichien Mémoire du monde de l’UNESCO. Le plus ancien acte original conservé date du début du XIe siècle."
         },
         {
           "id": "fact_011",
@@ -1560,8 +1519,8 @@
         },
         {
           "id": "fact_003",
-          "title": "Abbazia di San Pietro",
-          "text": "L’abbazia benedettina di San Pietro fu fondata nel 696 da Ruperto, vescovo di Worms, ed è tra i monasteri più antichi dell’area germanofona con una continuità monastica ininterrotta. L’attuale chiesa abbaziale risale al XII secolo e riunisce elementi romanici, gotici, rinascimentali, barocchi e rococò. Il monastero fu anche un centro di cultura: il suo scriptorium medievale produsse, tra le altre opere, il celebre Antifonario di San Pietro, databile intorno al 1160."
+          "title": "Abbazia di San Pietro – monastero, archivio e Libro delle confraternite di Salisburgo",
+          "text": "Fondata intorno al 696, l’abbazia benedettina di San Pietro è tra i monasteri più antichi dell’area germanofona con una tradizione ininterrotta. Il suo archivio conserva documenti dall’VIII al XX secolo. Il più prezioso documento altomedievale è il Libro delle confraternite di Salisburgo, iniziato nel 784 sotto il vescovo Virgilio: è l’unica opera del genere in Austria e il più antico libro delle confraternite al mondo. Nel 2014 è stato inserito nel registro austriaco UNESCO Memoria del mondo. Il più antico documento originale conservato risale all’inizio dell’XI secolo."
         },
         {
           "id": "fact_004",
@@ -1592,11 +1551,6 @@
           "id": "fact_009",
           "title": "Haus der Natur",
           "text": "Haus der Natur fu fondato nel 1924 dal naturalista Eduard Paul Tratz come Nuovo Museo di Storia Naturale e assunse il nome attuale nel 1936. Dopo l’annessione dell’Austria alla Germania nazista, dal 1938 al 1945 fu integrato nell’organizzazione di ricerca delle SS Ahnenerbe e Tratz partecipò ai suoi obiettivi scientifici ideologicamente orientati. Dopo la guerra il museo proseguì l’attività, si trasferì nel 1959 nell’ex convento delle Orsoline e oggi unisce collezioni scientifiche e un centro interattivo di scienze."
-        },
-        {
-          "id": "fact_010",
-          "title": "Archivio dell’abbazia di San Pietro",
-          "text": "L’archivio dell’abbazia benedettina di San Pietro è tra i più antichi dell’Austria e conserva documenti dall’VIII al XX secolo. Il suo più prezioso documento altomedievale è il Libro delle confraternite di Salisburgo, iniziato nel 784 sotto il vescovo Virgilio. È l’unica opera del genere in Austria e il più antico libro delle confraternite al mondo; nel 2014 è stato inserito nel registro austriaco UNESCO Memoria del mondo. Il più antico documento originale conservato risale all’inizio dell’XI secolo."
         },
         {
           "id": "fact_011",
@@ -1685,8 +1639,8 @@
         },
         {
           "id": "fact_003",
-          "title": "Aartsabdij Sint-Pieter",
-          "text": "De benedictijnerabdij Sint-Pieter werd in 696 gesticht door Rupert, bisschop van Worms, en behoort tot de oudste kloosters in het Duitstalige gebied met een ononderbroken kloostertraditie. De huidige abdijkerk dateert uit de twaalfde eeuw en verenigt romaanse, gotische, renaissance-, barok- en rococo-elementen. Het klooster was ook een centrum van geleerdheid: het middeleeuwse scriptorium vervaardigde onder meer het beroemde Antifonarium van Sint-Pieter, van omstreeks 1160."
+          "title": "Abdij Sint-Pieter – klooster, archief en het Salzburger Verbrüderungsbuch",
+          "text": "De benedictijnerabdij Sint-Pieter werd omstreeks 696 gesticht en behoort tot de oudste kloosters in het Duitstalige gebied met een ononderbroken traditie. Het archief bewaart documenten uit de achtste tot en met de twintigste eeuw. Het kostbaarste vroegmiddeleeuwse document is het Salzburger Verbrüderungsbuch, dat in 784 onder bisschop Virgil werd begonnen: het is het enige werk van zijn soort in Oostenrijk en het oudste broederschapsboek ter wereld. In 2014 werd het opgenomen in het Oostenrijkse UNESCO-register Memory of the World. De oudste originele oorkonde dateert uit het begin van de elfde eeuw."
         },
         {
           "id": "fact_004",
@@ -1717,11 +1671,6 @@
           "id": "fact_009",
           "title": "Haus der Natur",
           "text": "Haus der Natur werd in 1924 op initiatief van natuuronderzoeker Eduard Paul Tratz opgericht als het Nieuwe Natuurhistorische Museum; sinds 1936 draagt het de huidige naam. Na de annexatie van Oostenrijk door nazi-Duitsland werd het museum van 1938 tot 1945 opgenomen in de SS-onderzoeksorganisatie Ahnenerbe; Tratz werkte mee aan de ideologisch gekleurde onderzoeksdoelen daarvan. Na de oorlog zette het museum zijn werk voort, verhuisde in 1959 naar het voormalige Ursulinenklooster en combineert tegenwoordig natuurwetenschappelijke collecties met een interactief Science Center."
-        },
-        {
-          "id": "fact_010",
-          "title": "Archief van de abdij Sint-Pieter",
-          "text": "Het archief van de benedictijnerabdij Sint-Pieter behoort tot de oudste archieven van Oostenrijk en bewaart documenten uit de achtste tot en met de twintigste eeuw. Het kostbaarste vroegmiddeleeuwse document is het Salzburger Verbrüderungsbuch, dat in 784 onder bisschop Virgil werd begonnen. Het is het enige werk van zijn soort in Oostenrijk en het oudste broederschapsboek ter wereld; in 2014 werd het opgenomen in het Oostenrijkse UNESCO-register Memory of the World. De oudste originele oorkonde dateert uit het begin van de elfde eeuw."
         },
         {
           "id": "fact_011",
