@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — nejprve proveden tematický průzkum; následně zahájena kontrola databázových záznamů. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502 obsahově a správně uzavřeno PASS; pokračovat od 40505. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -221,3 +221,30 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Opraven název v českém masteru i `translations.cs` (title i text). Ostatní jazykové překlady zůstaly významově přeložené a beze změny.
 - Cílený read-back potvrdil souřadnice, název, typ, přesnost a přítomnost mapového zdroje v root registru; český překlad nyní používá správný název.
 - Geografický úkol je tímto uzavřen: **42/42 původních null poloh doplněno, 0 null poloh zbývá**. Všech 39 řádků zůstává `validated` / `data_version=1`; bez publikace, zálohy, read-only locku a Neon importu.
+
+
+## 13. Obsahový a správní audit PSČ 40502 — 2026-12-01
+
+**40502 / Supabase ID 9485 je po dokončení kontroly uzavřeno jako PASS.** Záznam obsahuje 9 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Oficiální detail České pošty potvrzuje pobočku Děčín 2 na adrese Podmokelská 148/1, Děčín IV-Podmokly, obec Děčín: https://www.postaonline.cz/en/detail-pobocky/-/pobocky/detail/40502
+- RÚIAN inventář ruian_postcodes.csv, přesný řádek 40502, uvádí 14 775 adresních míst a zahrnuje Děčín IV-Podmokly i další obce a sídla poštovního obvodu.
+- Opravena dosud chybějící místní část sídla pošty: top-level district a content.district nyní Děčín IV-Podmokly, district_type='municipal_part'. city='Děčín', county='Děčín', state='Ústecký kraj' zůstaly správné. Cílený read-back potvrdil shodu.
+
+### Obsahové a překladové opravy
+- **fact_001 — Děčínský zámek:** doplněn diplomatický kongres panovníků Rakouska, Pruska a Saska v roce 1854 a Chopinův pobyt v září 1835 včetně prvního uvedení Děčínského valčíku As-dur op. 34 č. 1 a dedikace hraběnce Josefině Thunové. Všech 7 jazyků aktualizováno podle oficiální historie zámku.
+- **fact_004 — Edmundova soutěska:** opravena chronologie znovuotevření: 18. 6. 2026, nikoli 2025; provozní sezona 2026 skončila 1. 11., nikoli 8. 11. Z textu odstraněna samostatná zmínka o požáru v souladu s obsahovým přáním uživatele. Všech 7 jazyků sjednoceno; doplněny zdroje města Děčín a Office Hřensko.
+- **fact_005 — Rabštejn:** zpřesněna chronologie. Weserflugzeugbau Bremen využila tovární objekty a přesunula výrobu do Rabštejnského údolí koncem roku 1942; 34 pracovních táborů sloužilo nuceně nasazeným a dva další zajatecké tábory zajatým ruským a britským pilotům. Pobočný tábor Flossenbürgu vznikl koncem srpna 1944. Upřesněn rozsah podzemních chodeb (cca 4,5 km / 17 500 m²) a oběti při jejich budování. Všech 7 jazyků opraveno.
+- **fact_006 — Jetřichovické vyhlídky:** opravena chybná česká gramatika v titulku; upřesněno, že současný dřevěný přístřešek na Mariině skále nahradil starší stavbu v roce 2006. Všech 7 jazyků sémanticky aktualizováno.
+
+### Závěrečný read-back 40502
+- 9 faktů; všech 7 jazyků má 9/9 odpovídajících faktů.
+- 0 prázdných title/text; 0 duplicitních fact ID; 0 rozdílů facts vs translations.cs.
+- 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, location.type nebo location.accuracy.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh.
+- status='validated', data_version=1, ID 9485 zachováno.
+- **40502 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40505**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
