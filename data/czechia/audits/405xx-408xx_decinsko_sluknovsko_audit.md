@@ -150,3 +150,13 @@ Jeden sekvenční update pro dvě fakta v 40760 měl 8 987 znaků SQL a překro�
 ### Další krok
 
 Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null poloh, uzavřít nebo ponechat jako REVIEW REQUIRED historický rozpor 40717/fact_008 a poté provést finální kontrolu celého bloku. Bez výslovného pokynu nepublikovat, nezálohovat, nezamykat a neimportovat do Neon.
+
+
+## 11. Uzavření historického rozporu 40717/fact_008 — 2026-12-01
+
+- Historický rozpor je **UZAVŘEN**. Zábor pohraničí na základě Mnichovské dohody proběhl v říjnu **1938**: dohoda byla podepsána 29. 9. 1938, německé obsazování začalo 1. 10. a podle dohody mělo být dokončeno do 10. 10. 1938. Primární opora: Ministerstvo zahraničních věcí ČR, text Mnichovské dohody: https://mzv.gov.cz/jnp/cz/o_ministerstvu/historie_a_osobnosti_ceske_diplomacie/druha_svetova_valka_a_jeji_dusledky/dokumenty/mnichovska_dohoda.mobi?force_format=mobile
+- Rok **1939** se vztahuje k následnému správnímu uspořádání: zákon z 25. 3. 1939 vytvořil Říšskou župu Sudety z většiny již okupovaného pohraničí. Národní archivní kontext: https://www.nacr.cz/wp-content/uploads/2024/06/PH_16_2008_Pazout.pdf#page=1
+- Oficiální stránka Hřenska uvádí u připojení obce rok 1939, ale v kontextu samotného záboru je to nepřesné datování; místní historický přehled uvádí 1938: https://hrensko.eu/obec-hrensko/z-historie-hrenska/
+- V Supabase byl u **40717 / ID 9495 / fact_008** opraven český master text a šest překladů (de, en, es, fr, it, nl) z roku 1939 na 1938. Česká překladová verze již uváděla 1938 a zůstala beze změny. Read-back potvrdil shodu roku **1938 ve všech 7 jazycích i v českém masteru**.
+- Status validated a data_version 1, ID faktu, pořadí faktů a ostatní obsah zůstaly zachovány. Žádná publikace, změna verze, záloha, read-only lock ani Neon import nebyly provedeny.
+- Původní poznámka v oddílu 10 o otevřeném mismatch je historický stav před opravou; aktuální stav je **0 CS/master mismatch** pro tento případ. Tento historický rozpor již není důvodem pro REVIEW REQUIRED.
