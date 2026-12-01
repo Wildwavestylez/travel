@@ -73,3 +73,21 @@
 - Kanonické poštovní údaje: Libochovany, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9526 zachováno.
 
 **41103 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41108**.
+
+
+### 41108 — Štětí / široký poštovní obvod — PASS
+
+**Supabase ID 9527.** Zkontrolováno všech 11 faktů a všech sedm jazykových verzí napříč obcemi a místními částmi poštovního obvodu: papírenský závod Mondi ve Štětí, Labe Arena Račice a železniční stanice Hněvice, Brocno, židovský hřbitov a kaple v Radouni, Počeplice, Malešov a Velešice, Předonín, místní části Snědovic, Robeč, Stračí a Čakovice, Újezdský Špičák a Veselí. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Opravy správních a obsahových údajů:**
+- Top-level sloupce chybně uváděly Bechlín/Brocno, zatímco kanonický JSON a oficiální detail České pošty potvrzují sídlo pobočky 41108 ve Štětí, Obchodní 538. Opraveno `city='Štětí'`, `municipality='Štětí'`, `district=null`; top-level souřadnice sjednoceny s `content.representative_point` (50.453777, 14.375914). Read-back potvrzen.
+- fact_006 měl český master text dlouhý 348 znaků. Doplněna věta vysvětlující význam dvou sakrálních památek pro širší poštovní obvod; český překlad synchronizován a cíleně ověřen. Výsledná délka master textu 441 znaků.
+
+**Závěrečný read-back:**
+- 11 faktů; všech 7 jazyků má 11/11 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Kanonické poštovní údaje: Štětí, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9527 zachováno.
+
+**41108 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41111**.
