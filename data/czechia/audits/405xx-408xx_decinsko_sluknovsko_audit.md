@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744 a 40745 obsahově a správně uzavřeny PASS; pokračovat od 40746. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745 a 40746 obsahově a správně uzavřeny PASS; pokračovat od 40747. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -809,5 +809,32 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - status='validated', data_version=1, ID 9505 zachováno.
 - **40745 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40746**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 34. Obsahový a správní audit PSČ 40746 — 2026-12-01
+
+**40746 / Supabase ID 9506 je uzavřeno jako PASS.** Záznam obsahuje 8 faktů a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Krásná Lípa je v RÚIAN vedena jako jednopartová obec; inventář PSČ 40746 uvádí 870 adresních míst pouze v části obce Krásná Lípa.
+- Proto je top-level district i content.district záměrně null a district_type null — nejde o chybějící údaj.
+- Fyzická pobočka České pošty je Krásná Lípa u Rumburka na adrese Masarykova 246/6; řídící pošta je Varnsdorf 1. Ověřený access_point zůstal beze změny.
+
+### Obsahová a zdrojová revize
+- Location.source u kostela sv. Máří Magdalény a Dittrichova mauzolea změněn na oficiální katalog NPÚ.
+- U domu U Frinda, Domu Českého Švýcarska a pivovaru Falkenštejn byly zdroje polohy doplněny do příslušných fact.sources; u Křinického náměstí byl doplněn Mapy.com jako zdroj polohy do fact.sources.
+- Vila Eduarda Hielleho a bývalá dílna Čechie–Böhmerland již měly zdroje polohy správně propojené.
+- Žádný fakt nebyl přidán ani odstraněn; žádné souřadnice nebyly měněny.
+
+### Závěrečný read-back 40746
+- 8 faktů; všech 7 jazyků má 8/8 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9506 zachováno.
+- **40746 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40747**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
