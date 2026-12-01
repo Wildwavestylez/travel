@@ -345,3 +345,19 @@
 - Kanonické poštovní údaje: Žitenice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9542 zachováno.
 
 **41141 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41142**.
+
+
+### 41142 — Ploskovice — PASS
+
+**Supabase ID 9543.** Zkontrolováno všech 7 faktů a všech sedm jazykových verzí: barokní zámek Anny Marie Františky Toskánské, císař Ferdinand V. Dobrotivý, vodní grotty, nejstarší souvislá česká věta se zmínkou Ploskovic, selská vzpoura Dalibora z Kozojed, nacistická škola NAPOLA a zámecký park s evropsky chráněným páchníkem hnědým. Překlady zachovávají hlavní sdělení českých master textů; nebyla zjištěna nutnost věcné opravy.
+
+**Správní údaje:** top-level city/municipality Ploskovice, district null a souřadnice odpovídají kanonickému JSON; bez změn. Ověření Balíkovny 41142 na adrese Ploskovice čp. 44 zůstává doloženo v záznamu.
+
+**Závěrečný read-back:**
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb location.source do root content.sources.
+- Kanonické poštovní údaje: Ploskovice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9543 zachováno.
+
+**41142 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41145**.
