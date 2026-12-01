@@ -321,6 +321,51 @@
         "This was a focused audit, not a second full rework or exhaustive re-verification of every historical claim.",
         "No confirmed commercial/promotional content defect was identified in the checked material."
       ]
+    },
+    "postal_authority_followup": {
+      "result": "PARTIAL_EVIDENCE_REVIEW_REQUIRED",
+      "checked_at": "2026-12-01",
+      "sources": [
+        {
+          "title": "Slovenská pošta — Zoznam vybraných pôšt na predaj eKolkov k 15.04.2023",
+          "url": "https://www.posta.sk/subory/37391/zoznam-vybranych-post-na-predaj-ekolkov_k-15042023.pdf",
+          "codes": [
+            "90701",
+            "90841",
+            "90844",
+            "90845",
+            "90847",
+            "90848",
+            "90849",
+            "90861",
+            "90863",
+            "90871",
+            "90873",
+            "90880",
+            "90885",
+            "90901"
+          ],
+          "finding": "The postal operator's official list associates these codes with named physical delivery post offices/municipalities. This independently corroborates code-to-locality associations, but does not establish full delivery-area coverage or every served address."
+        },
+        {
+          "title": "Slovenská pošta — List of non-automated post offices",
+          "url": "https://tandt.posta.sk/en/files/1305/list-of-non-automated-post-offices.pdf",
+          "codes": [
+            "90874"
+          ],
+          "finding": "The official postal list associates 90874 with Malé Leváre. It establishes a physical post-office/locality association, not complete geographic coverage."
+        },
+        {
+          "title": "Slovenská pošta — PSČ search",
+          "url": "https://www.posta.sk/psc",
+          "codes": [
+            "all_scope"
+          ],
+          "finding": "The official interactive PSČ search is the primary postal lookup. The page itself does not expose a static downloadable address-to-PSČ dataset in the retrieved page text."
+        }
+      ],
+      "limitation": "A post-office listing or one municipal contact address is not proof of the complete geographic delivery area. The audit therefore does not change geographic_test_data flags, city assignments, statuses or data_version on this evidence alone.",
+      "next_action": "Obtain and check authoritative address-to-PSČ evidence (Slovenská pošta lookup and/or RAGEO address records) for the 20 records whose geographic_test_data=false; for the ten already true, verify multi-locality/full-area claims where applicable."
     }
   },
   "corrections": {
