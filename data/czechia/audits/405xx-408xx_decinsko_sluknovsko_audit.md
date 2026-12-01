@@ -1211,3 +1211,21 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Opravy v tomto dokončovacím běhu: Rabštejn/Weserflug (40502), správní kraj (40502), správní údaje pošty (40761 a 40801), významový překlad (40761), překlad druhu netopýra (40784), historická chronologie Lobendavy (40784), rozsah regionálního tvrzení o průmyslu (40801), doplnění odpovídajících zdrojových vazeb.
 - Základní technické kontroly: počty faktů a sedmi jazyků, česká minimální délka, prázdná pole, CS/master shoda, duplicitní ID, null polohy a vazby zdrojů — bez zjištěných nevyřešených vad. AJV nebyl spuštěn v souladu s promptem.
 - Status validated a data_version 1 zachovány u všech záznamů; žádná publikace, V5, záloha, read-only lock ani Neon import nebyly provedeny.
+
+
+## 45. Obsahový a sémantický audit PSČ 40761 — 2026-12-01
+
+**40761 / Supabase ID 9515 — PASS.** Zkontrolováno všech 7 faktů a všech sedm jazykových verzí.
+
+### Provedená oprava
+- fact_001 — Solná stezka, válečné zpustošení a Nové Křečany: v anglickém překladu byla nepřesná formulace, která spojovala začátek obnovy sídel s první písemnou zmínkou Nových Křečan. Text opraven tak, aby rozlišoval obnovu od roku 1686 a písemné doložení Nových Křečan v témže období. Zápis ověřen cíleným read-backem. Ostatní jazykové verze významově odpovídaly českému masteru.
+
+### Závěrečný read-back 40761
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje po závěrečném načtení: Staré Křečany, okres Děčín, Ústecký kraj; district Staré Křečany. Status validated a data_version 1, ID 9515 zachováno.
+- Žádné další opravy faktů, poloh ani překladů nebyly nutné.
+
+**40761 PASS — obsah, překlady i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **40777**.
