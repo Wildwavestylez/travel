@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751 a 40752 obsahově a správně uzavřeny PASS; pokračovat od 40753. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752 a 40753 obsahově a správně uzavřeny PASS; pokračovat od 40755. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -916,5 +916,30 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
 - access_point_verified=true; status='validated', data_version=1, ID 9509 zachováno.
 - **40752 PASS — obsah, překlady, správní údaje i aktuální poštovní přístupový bod uzavřeny.** Další PSČ dle sequence: **40753**.
+
+Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
+
+
+## 38. Obsahový a správní audit PSČ 40753 — 2026-12-01
+
+**40753 / Supabase ID 9510 je uzavřeno jako PASS.** Záznam obsahuje 4 fakta a všech sedm jazyků.
+
+### Správní a poštovní údaje
+- Fyzická pobočka 40753 Jiříkov sídlí na adrese Náměstí 464/1 v místní části Starý Jiříkov.
+- Top-level district byl opraven z chybného Filipova na Starý Jiříkov, v souladu s content.district; district_type=municipal_part. city i municipality zůstávají Jiříkov.
+- access_point zůstává null a access_point_verified=false, protože přesný přístupový bod nebyl nezávisle ověřen.
+
+### Obsahová revize
+- Věcný obsah všech čtyř faktů a jejich sedmi jazykových verzí byl zkontrolován; fakta, priority, map_category ani souřadnice nebyly měněny.
+- Všechny čtyři location.source jsou propojeny v příslušném fact.sources i root content.sources.
+
+### Závěrečný read-back 40753
+- 4 fakta; všech 7 jazyků má 4/4 odpovídajících faktů.
+- 0 null překladových položek; 0 prázdných title/text; 0 duplicitních fact ID; 0 chybějících nebo nadbytečných překladových ID.
+- 0 rozdílů facts vs translations.cs; 0 českých master textů pod 350 znaků.
+- 0 neplatných category, map_category, priority, location.type nebo location.accuracy.
+- 0 location.source chybějících v fact.sources; 0 chybějících vazeb fact.sources / location.source do root content.sources; 0 null faktových poloh; 0 duplicitních root source URL.
+- status='validated', data_version=1, ID 9510 zachováno.
+- **40753 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40755**.
 
 Žádná publikace, V5, záloha, read-only lock, změna životního cyklu ani Neon import nebyly provedeny.
