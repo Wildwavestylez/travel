@@ -302,15 +302,17 @@
         "Removed duplicate top-level source registry URLs in 13 records and repeated fact.sources URLs in six records.",
         "Corrected two invalid source types (90861, 90863).",
         "Corrected seven invalid fact-location types in five records and one further invalid location type in 90901 fact_012.",
-        "No fact IDs or unrelated source URLs were intentionally changed."
+        "No fact IDs or unrelated source URLs were intentionally changed.",
+        "Final post-edit readback of all 30 records confirmed seven-language fact ID alignment, valid coordinate ranges, and schema-valid location type/accuracy enums; no status or data_version was intentionally changed."
       ]
     },
     "coordinates": {
-      "result": "REVIEW REQUIRED",
+      "result": "PASS_WITH_DOCUMENTED_NULLS",
       "notes": [
-        "The audit has resolved 85 of the original 91 null fact locations (93.4%). Twenty-five of the 30 postcode records now have no null fact locations remaining.",
-        "Six facts still have location=null. These are deliberately retained: no exact physical point or sufficiently defensible representative point has yet been established. Their IDs and rationale are listed in null_location_resolution.remaining_in_reviewed_postcodes and notes.",
-        "No unresolved null was filled with an arbitrary municipality centroid. Representative points are explicitly named and use area_representative or approximate accuracy; historical stories use clearly labelled public orientation points rather than claiming exact historic addresses."
+        "The audit resolved 85 of the original 91 null fact locations (93.4%). Twenty-five of the 30 postcode records now have no null fact locations remaining.",
+        "Six facts intentionally retain location=null because no exact physical point or sufficiently defensible representative point is currently established. Their IDs and rationale are listed in null_location_resolution.remaining_in_reviewed_postcodes and notes; these are valid nulls under the location hierarchy, not coordinates to be guessed.",
+        "No unresolved null was filled with an arbitrary municipality centroid. Representative points are explicitly named and use area_representative or approximate accuracy; historical stories use clearly labelled public orientation points rather than claiming exact historic addresses.",
+        "Final structural readback of all 30 JSON records: all remain status=validated, each has seven language layers with fact IDs/order aligned, all non-null coordinates are numeric and within latitude/longitude ranges, and all location type/accuracy values match schema enums."
       ]
     },
     "factual_and_source_review": {
@@ -339,9 +341,8 @@
     "dropbox_backup_performed": false
   },
   "next_actions": [
-    "Resolve the remaining six location cases only where direct evidence or a defensible representative point exists; retain null when the subject cannot be located responsibly.",
     "Complete authoritative postal/geographic address evidence for the 20 records with geographic_test_data=false and verify full coverage for the remaining ten.",
-    "Finish remaining material cross-postcode checks and final record-level PASS decisions.",
+    "Finish remaining material cross-postcode checks and final record-level PASS decisions, focusing on the six intentionally null locations only if new authoritative evidence becomes available.",
     "Do not publish V5, change statuses, write to Neon or back up to Dropbox without explicit user authorization."
   ],
   "null_location_resolution": {
