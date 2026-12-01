@@ -6,7 +6,7 @@
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
 **Zdroj pravdy:** Supabase `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný jednotlivý kód  
-**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755, 40756 a 40757 obsahově a správně uzavřeny PASS; pokračovat od 40760. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
+**Stav:** IN PROGRESS — tematický průzkum proveden; 40502, 40505, 40701, 40702, 40703, 40711, 40713, 40714, 40715, 40716, 40717, 40721, 40722, 40723, 40724, 40725, 40729, 40741, 40742, 40744, 40745, 40746, 40747, 40751, 40752, 40753, 40755, 40756 a 40757 obsahově a správně uzavřeny PASS; 40760 bylo dokončeno PASS dne 2026-12-01; pokračovat od 40761. Žádná publikace, změna verze/statusu, záloha, read-only lock ani Neon import nebyly provedeny.
 
 ## 1. Závazný rozsah a pracovní pravidla
 
@@ -1042,3 +1042,18 @@ Dokončit zbývající obsahovou kontrolu a geografické posouzení 42 null polo
 - Bez zápisů do záznamu; žádné změny faktů, poloh ani překladů.
 
 **Další PSČ dle sequence a existujícího kontrolního bodu: 40760.** Již uzavřené záznamy 40701–40757 se znovu neotvírají bez konkrétního důvodu.
+
+
+## 44. Obsahový a sémantický audit PSČ 40760 — 2026-12-01
+
+**40760 / Supabase ID 9514 — PASS.** Zkontrolováno všech 7 faktů a jejich sedm jazykových verzí. Věcný význam překladů odpovídá českým master textům; nebyla zjištěna nutnost obsahové opravy. Historické údaje o Brtníkách, poutním areálu Křížového vrchu, podstávkových domech, zaniklém kostele sv. Martina, železniční zastávce, smírčím kříži a Brtnickém hrádku s Velkým pruským táborem jsou zachovány.
+
+### Závěrečný read-back 40760
+- 7 faktů; všech 7 jazyků má 7/7 odpovídajících faktů.
+- 0 českých master textů pod 350 znaků; 0 prázdných master polí.
+- 0 CS/master mismatch; 0 duplicitních fact ID; 0 null faktových poloh.
+- 0 chybějících vazeb fact.sources / location.source do root content.sources.
+- Správní údaje: Staré Křečany, district Brtníky, Ústecký kraj; status validated, data_version 1, ID 9514 zachováno.
+- Žádné zápisy do záznamu nebyly potřeba.
+
+**40760 PASS — obsah, překlady, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence: **40761**.
