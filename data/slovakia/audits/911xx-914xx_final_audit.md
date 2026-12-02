@@ -1,6 +1,6 @@
 # Finální audit slovenských PSČ 911xx–914xx
 
-**Stav auditu: ROZPRACOVÁNO – bez publikace do produkce**  
+**Stav auditu: REVIEW REQUIRED – 25 PASS, 1 REVIEW REQUIRED; bez publikace do produkce**  
 **Rozsah:** přesně 26 geografických PSČ zadaných pro tento audit.  
 **Zdrojová větev:** GitHub `main`; žádné zápisy do Neon ani Supabase.
 
@@ -11,6 +11,7 @@
 - Počet záznamů: **26**
 - Počáteční stav: **26 validated, 0 published, 0 placeholder**
 - Stav po dosavadních opravách: **26 validated, 0 published, 0 placeholder**
+- Závěrečný auditní výsledek: **25 PASS, 1 REVIEW REQUIRED (91333)**
 - Počet faktů po odstranění Pohody: **228**
 - `data_version`: pole nebylo přítomno v žádném z 26 záznamů; nebylo doplněno ani změněno.
 - Žádný záznam nebyl publikován. K tomu je nutný samostatný výslovný pokyn uživatele.
@@ -65,6 +66,34 @@
 - `fact_003` dostal ověřený mapový bod kostela na Súhradské 15, Horné Srnie (48.9921818254, 18.1002675301); souřadnice a adresa odpovídají mapovému záznamu kostela.
 - Commit: `05bc368948d5889f419e0ad8f425cd1b0b94bb97`
 
+### 91336 – oddělení vodního kola od duplicitní železnice
+
+- fact_003 byl redakčně zúžen na historický dům s vodním kolem v Selci. Lesní železnice byla odstraněna z tohoto faktu, protože její samostatný příběh správně zůstává v 91338 fact_009.
+- Zachováno stabilní ID fact_003; zdroj Trenčianského osvetového strediska zůstává jako přímá opora domu s vodním kolem. Nepodporující zdroj MAS Inovec byl z tohoto faktu i registru odstraněn.
+- Všech sedm jazyků aktualizováno, translations.cs přesně odpovídá originálu.
+- Commit: 84ab3e4f2e9f659f2a108c88b3e6b71e828080fc (blob f2905ac977169444a13280e5f4813e903959680b).
+
+### 91325 – Michal Rešetka
+
+- fact_003 byl zúžen na vazbu k Bobotu: místo narození 2. 9. 1794 a místní bustu odhalenou v září 2026.
+- Biografické a vzdělávací působení v Horné Súči zůstává v 91333 fact_003; tím se odstranilo zbytečné překrytí příběhů napříč PSČ.
+- ID, zdroje, mapa a priorita zachovány; všech sedm jazyků aktualizováno.
+- Commit: 6fecdd247102f3599953b617bb87eb823a7e1bea (blob 54e030fd80d76d9f30b5d086059b20a7748b999f).
+
+### 91442 – normalizace struktury souřadnic
+
+- Odstraněna čtyři nepovolená top-level metadata: access_point_name, access_point_address, access_point_note a geographic_scope.
+- representative_point a access_point ponechány v přesném schématovém tvaru {lat, lon}. Informace o poště zůstává v povoleném verification.delivery_office_note.
+- Souřadnice, fakta, zdroje, status a ostatní metadata zachovány.
+- Commit: 9752ce7cbfdde448b50a173bbaebc56ecc86f6b8 (blob 3a92c3d00528a541b7cf65acfaca8793eaea4ffc).
+
+### 91333 – zpřesnění otevřeného PSČ konfliktu
+
+- verification.postcode_conflict zůstává true. Poznámka byla zpřesněna podle adresních dokladů: Repákovci č. d. 798 a 827 jsou v obecních dokumentech uvedeny s PSČ 91332; veřejné mapové/dopravní body č. d. 784 a 795 uvádějí 91333.
+- Z toho nelze odvodit jednotné PSČ pro celou osadu ani přesnou doručovací hranici. Repákovci proto nejsou jako celek přiřazeny k 91333; žádný existující fakt nebyl přesunut.
+- Konflikt zůstává otevřený do adresního ověření přes živé vyhledávání Slovenské pošty / příslušné adresní body.
+- Commit: 48d96386a23a586fbe0908cbc1567296f11a2379 (blob c3f09218e00b3ca4d2485b0d7755e4cb6ab00794).
+
 Všechny uvedené zápisy byly po commitu znovu načteny a ověřeny. Všech šest oprav typů poloh zachovalo souřadnice, názvy, zdroje a status `validated`.
 
 ## Hlavní obsahové pokrytí
@@ -110,26 +139,45 @@ Po načtení pravidel pro práci s `null` byly doplněny následující polohy. 
 
 U historických míst s neznámou přesnou polohou byly použity veřejné orientační body v příslušné místní části a `historical_approximate`. U chráněných území a širších krajinných témat byly použity body v území nebo jeho doložené orientační body s odpovídající přesností. Například PP Petrová má orientační bod Rubanica, rezervace Bindárka má bod přímo v mapovaném chráněném území a NPP Lánce je orientována přes vrchol Baské. Původní `null` nebyl nahrazován automaticky reprezentativním bodem PSČ.
 
-### 2. Křížové přiřazení a možné duplicity k dořešení
+### 2. Křížové přiřazení a duplicity – uzavřeno
 
-- **91336 fact_003 × 91338 fact_009:** obě fakta popisují lesní železnici Trenčín–Selec z roku 1912. V 91336 je železnice sloučena s příběhem vodního kola; v 91338 má vlastní fakt. Jde o potvrzené překrytí stejného železničního příběhu. Je třeba rozhodnout, zda se fakt v 91336 zúží pouze na vodní kolo, nebo se odstraní jako duplicitní/nízkoprioritní celek. Zatím bez změny.
-- **91325 fact_003 × 91333 fact_003:** Michal Rešetka je popsán v obou záznamech. Lokální vazby jsou odlišné (rodiště a připomínka v Bobotě versus hlavní působení a hrob v Horné Súči), ale texty se biograficky překrývají. Vyžaduje se redakční rozdělení příběhu, nikoli automatické smazání.
-- **91336 fact_003 × 91338 fact_009:** oficiální obecní zdroj potvrzuje, že jde o tutéž lesní železnici Trenčín–Selec, která vedla přes Selec i Soblahov. V 91336 je navíc zmíněn vodní mlýn; rozhodnout, zda fakt rozdělit a ponechat pouze mlýn, nebo odstranit jako nízkoprioritní překryv. Zatím bez změny.
-- **91101 fact_012 × 91338 fact_015:** nejde o stejnou polohu. Cintorín hrdinov je pohřebiště; Memento je památník v místě poprav v Dušově dolině. Obě fakta mohou zůstat samostatná.
+- 91336 fact_003 × 91338 fact_009: vyřešeno zúžením faktu v 91336 pouze na dům s vodním kolem. Lesní železnice Trenčín–Selec má nyní jediný samostatný příběh v 91338.
+- 91325 fact_003 × 91333 fact_003: vyřešeno redakčním rozdělením. Bobot obsahuje narození a místní bustu; Horná Súča obsahuje kněžské působení, knihovnu a vzdělávací práci.
+- 91101 fact_012 × 91338 fact_015: potvrzeno jako dvě odlišná místa a příběhy. Cintorín hrdinov je pohřebiště; Memento v Dušově dolině je původní místo poprav. Obě fakta zůstávají.
+- Další jasná duplicita mezi 26 záznamy nezůstala.
 
-### 3. Zbývající auditní kontroly
+### 3. Geografické PSČ a administrativní údaje
 
-- Null polohy: **0**. U 91332 fact_003 (PP Súčanka) je použita pouze `area_representative` poloha v údolí u Dolné Súče; nejde o přesné určení celého liniového toku.
-- Dokončit cílenou kontrolu geografického PSČ, reprezentativní obce a administrativních polí proti příslušným slovenským autoritám.
-- Při doplňování poloh byla dodržena hierarchie: přesný objekt/přírodní prvek → bod reprezentující rozšířené území → veřejný orientační bod v příslušné místní části pro historicky neurčitá místa. U orientačních bodů je použita `historical_approximate` nebo `approximate`; plošná území mají `area_representative`. Nebyly domýšleny souřadnice archeologických sond, zaniklých objektů ani liniových toků.
-- Dokončit obsahovou jazykovou kontrolu skutečného prose textu ve všech sedmi jazycích, zejména čeština/slovenština a případné zbytky češtiny či slovenštiny v překladech. Strukturální shoda ID sama o sobě jazykovou správnost nedokazuje.
-- Po uzavření všech otevřených bodů znovu vyhodnotit každý záznam. Do té doby zůstává všech 26 záznamů ve stavu `validated`.
+- Všech 26 záznamů má verification.geographic_test_data = true; všechny mají doložený zdroj Slovenské pošty a administrativní autoritu. county a state odpovídají reprezentativní obci: 91307 a 91308 jsou v okrese Nové Mesto nad Váhom, ostatní záznamy v okrese Trenčín; všech 26 je v Trenčianském kraji.
+- postcode_conflict = false u 25 záznamů. Jediná výjimka je 91333, kde zůstává otevřená adresní nejednoznačnost osady Repákovci. Obecní dokumenty dokládají adresy č. d. 798 a 827 s PSČ 91332; veřejné mapové/dopravní podklady uvádějí zastávky č. d. 784 a 795 s PSČ 91333. Bez živého adresního ověření Slovenskou poštou nelze bezpečně určit, zda a v jakém rozsahu 91333 zasahuje do Repákovců. Žádné faktum z 91333 tam není umístěno. 91333 zůstává REVIEW REQUIRED a validated.
+- Aktuální inventář neobsahuje žádné geografické PSČ 912xx. Kódy 91103 a 91104 nebyly přidány: oficiální seznam poboček je označuje jako podávací pošty (P), nikoli doručovací oblasti. Rozsah ani inventář nebyl rozšířen.
+
+### 4. Sedm jazyků – kontrola dokončena
+
+- Všech 26 záznamů má úplné jazykové větve cs, de, en, es, fr, it, nl; ID a pořadí souhlasí a translations.cs přesně odpovídá českému originálu.
+- Provedena kontrola skutečného prose textu na české/slovenské jazykové příměsi. Nebyla potvrzena žádná věta ani významný úsek v nesprávném jazyce. Zachycené výrazy byly vlastní názvy (např. Mierové námestie) nebo slova společná češtině a slovenštině (např. „však“).
+- Žádná větev sk nebyla vytvořena.
+
+### 5. JSON a technická integrita – PASS
+
+- Všech 26 kompletních JSON záznamů po opravách prošlo kontrolou aktuálního schema.json; bez nepovolených vlastností, neplatných enumů či chybných typů.
+- Všech 26 má 0 location: null. Všechna ID jsou jedinečná a stabilní; každá facts[].sources[] URL odpovídá právě jedné položce registru sources[]; duplicitní URL v registrech nezůstaly.
+- Celkový počet faktů zůstává 228. data_version nebyl přítomen v žádném z 26 záznamů a nebyl doplněn ani změněn.
+- Po opravě 91442 odpovídají oba souřadnicové objekty přesně schématu. Status všech záznamů zůstává validated.
+
+### 6. Závěrečný výsledek a další krok
+
+- 25 záznamů: auditní PASS (bez publikace).
+- 1 záznam: REVIEW REQUIRED – 91333, pouze kvůli nevyřešenému adresnímu přiřazení Repákovců.
+- Další krok: ověřit jednotlivá čísla domů v Repákovcích přes živé vyhledávání Slovenské pošty a vhodné oficiální adresní body. Do té doby ponechat 91333 ve stavu validated; neodvozovat hranici z obecních či mapových seznamů.
+- Festival Pohoda zůstává odstraněn z 91311 jako propagační obsah. Festival Okolo Súče v 91333 zůstává jako samostatně doložená místní tradice dechové hudby, nikoli jako reklama.
 
 ## Produkce a verze
 
-- GitHub archiv: opravy uvedené výše byly zapsány a ověřeny.
-- Neon: žádné zápisy ani produkční ověření nebyly provedeny.
+- GitHub archiv: aktualizovány a zpětně načteny čtyři soubory: 91325, 91333, 91336 a 91442. Finální commity a blob SHA jsou uvedeny u jednotlivých oprav výše.
+- Neon: žádné zápisy ani produkční ověření nebyly provedeny; nebyla udělena výslovná autorizace V5 + published.
 - Supabase: nepoužito.
-- `status` nebyl změněn na `published`.
-- `data_version` nebyl doplněn ani změněn.
-- Další krok: vyřešit dvě překryvná témata a dokončit jazykovou a geografickou validaci.
+- Dropbox: záloha nebyla provedena; čeká se na samostatný výslovný pokyn po uzavření auditu.
+- status nebyl změněn na published; všech 26 záznamů zůstává validated.
+- data_version nebyl doplněn ani změněn.
+- Další krok: vyřešit adresní přiřazení Repákovců v 91333; poté lze znovu vyhodnotit blok jako celek. Publikace do Neon je samostatný krok vyžadující výslovný pokyn.
