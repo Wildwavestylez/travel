@@ -81,7 +81,7 @@ Všechny uvedené zápisy byly po commitu znovu načteny a ověřeny. Všech pě
 
 ### 1. Chybějící mapové polohy
 
-V 17 záznamech zůstává **37 faktů s `location: null`**. Každý bod vyžaduje samostatné posouzení podle slovenské hierarchie poloh; souřadnice se nesmějí domýšlet.
+V 16 záznamech zůstává **37 faktů s `location: null`**. Každý bod vyžaduje samostatné posouzení podle slovenské hierarchie poloh; souřadnice se nesmějí domýšlet.
 
 | PSČ | Fakta bez polohy |
 |---|---|
