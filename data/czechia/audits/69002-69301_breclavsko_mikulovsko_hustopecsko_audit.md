@@ -188,3 +188,25 @@ Všech šest změn bylo potvrzeno read-backem v přesném českém PSČ. Texty f
 **Kontroly bez změny:** u 69141 bylo ponecháno historické téma moravských Chorvatů propojující Poštornou a Charvátskou Novou Ves; poloha faktu zůstává v Poštorné. U 69154–69168 a 69181–69189 nebyla při tomto průchodu potvrzena další chyba vyžadující zápis, s výjimkou výše uvedených oprav. U 69167 zůstávají tři fakta; Content Standard výslovně nestanovuje minimální počet a zakazuje doplňovat obsah pouze kvůli kvótě.
 
 Tato následná kontrola nemění status auditu: **STRUKTURÁLNÍ AUDIT PASS — REVIEW REQUIRED**. Plná sémantická revize starších překladů a individuální ověření obsluhujících pošt zůstávají otevřené. V5, export/záloha, Neon import ani read-only lock nebyly provedeny.
+
+
+### 7.10 Překladový screening a kontrola sídel pošt — 2026-12-02
+
+**Překladový screening E — dílčí PASS, úplná sémantická revize zůstává otevřená**
+- Všech 57 záznamů bylo znovu načteno po jednom přesným filtrem country_code='CZ' a postal_code='<exact>'.
+- Prošlo všech 434 faktů a všech 2 604 cizojazyčných nadpisů (6 jazyků × 434 faktů). U 69006 bylo nalezeno 30 nadpisů ponechaných česky (5 faktů × 6 jazyků); u 69101 dalších 30. Ostatních 2 544 nadpisů nebylo přesnou kopií českého názvu.
+- U všech 2 604 cizojazyčných textů faktů byla provedena kontrola přesné shody s českým master textem: žádný cizojazyčný text nebyl doslovnou kopií českého textu. Tato kontrola sama o sobě nedokazuje úplnou sémantickou správnost, ale vylučuje prosté ponechání celých českých odstavců.
+- **Oprava 69006:** všech 30 cizojazyčných nadpisů v de/en/es/fr/it/nl bylo přeloženo. Texty faktů se neměnily; jejich obsahové překlady byly v kontrolovaných případech jazykově správné.
+- **Oprava 69101:** všech 30 cizojazyčných nadpisů v de/en/es/fr/it/nl bylo přeloženo. Texty faktů se neměnily; jejich obsahové překlady byly v kontrolovaných případech jazykově správné.
+- Obě opravy byly po zápisu ověřeny read-backem: 60/60 nadpisů je neprázdných a již nejsou totožné s českými nadpisy.
+- Nebyla provedena úplná individuální redakční kontrola všech 2 604 cizojazyčných odstavců. Jejich sémantická kontrola zůstává otevřená; tento oddíl proto nepovyšuje celý audit na jazykový PASS.
+
+**Sídla obsluhujících pošt B — kontrola všech 57 záznamů**
+- U všech 57 přesných PSČ byly zkontrolovány hodnoty city, district, county, state a uložená poznámka verification.delivery_office_note.
+- Žádné pole city neukazuje na Teplice, Vimperk ani jiné vzdálené sídlo mimo auditované území. Hodnoty odpovídají lokálním pobočkám nebo jejich skutečným fyzickým sídlům.
+- Některé pobočky jsou správně v okrese Brno-venkov, nikoli Břeclav: zejména Pasohlávky (69122), Pohořelice (69123), Přibice (69124), Vranovice (69125), Vlasatice (69130) a Nosislav (69164). To není zatoulání; vyplývá to ze skutečného sídla obsluhující pošty.
+- Přímé oficiální kontroly České pošty potvrzují mimo jiné Moravský Žižkov 69101 (Břeclavská 222), Pasohlávky 69122 (č.p. 1), Pohořelice 69123 (Brněnská 3), Břeclav 4 / Poštorná 69141 (Osvobození 270/4), Lednice 69144 (Zámecké náměstí 71) a Ladná 69146 (Masarykova 1/64).
+- **Oprava 69141:** oficiální detail České pošty fyzicky umisťuje pobočku Břeclav 4 na adresu Osvobození 270/4 v Poštorné. city=Břeclav zůstává správně, ale chybějící část obce byla doplněna: district=Poštorná, district_type=municipal_part. Read-back potvrzen.
+- **Oprava poznámky 69101:** oficiální detail České pošty jednoznačně potvrzuje provozovnu 69101 na adrese Břeclavská 222, Moravský Žižkov. Starší poznámka, která spoléhala na rozpornou obecní stránku, byla nahrazena aktuálním oficiálním potvrzením. city=Moravský Žižkov zůstává správně; řídící pošta Břeclav 2 není zaměněna za fyzické sídlo. Read-back potvrzen.
+
+Výsledek tohoto kroku: **poštovní sídla bez nálezu cizího regionu; 1 doplnění district; 1 oprava zdrojové poznámky; 60 překladových nadpisů opraveno.** Úplná sémantická revize odstavců zůstává otevřená. Bez V5, exportu/zálohy, Neon importu a read-only locku.
