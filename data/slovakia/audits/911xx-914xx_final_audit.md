@@ -65,7 +65,7 @@
 - `fact_003` dostal ověřený mapový bod kostela na Súhradské 15, Horné Srnie (48.9921818254, 18.1002675301); souřadnice a adresa odpovídají mapovému záznamu kostela.
 - Commit: `05bc368948d5889f419e0ad8f425cd1b0b94bb97`
 
-Všechny uvedené zápisy byly po commitu znovu načteny a ověřeny. Všech pět oprav typů poloh zachovalo souřadnice, názvy, zdroje a status `validated`.
+Všechny uvedené zápisy byly po commitu znovu načteny a ověřeny. Všech šest oprav typů poloh zachovalo souřadnice, názvy, zdroje a status `validated`.
 
 ## Hlavní obsahové pokrytí
 
@@ -83,7 +83,33 @@ Všechny uvedené zápisy byly po commitu znovu načteny a ověřeny. Všech pě
 
 Po aplikaci metodiky z promptů zůstává pouze **1 fakt s `location: null`**. Celkem bylo doplněno 36 obhajitelných mapových poloh; zbylý bod je ponechán null, protože pro relevantní část chráněného vodního toku nebyl nalezen dostatečně přesný a obhajitelný bod uvnitř PSČ 91332.
 
-| PSČ | Fakta bez polohy |\n|---|---|\n| 91332 | fact_003 – Prírodná pamiatka Súčanka |
+| PSČ | Fakta bez polohy |
+|---|---|
+| 91332 | fact_003 – Prírodná pamiatka Súčanka |
+
+### Doplnění 36 mapových poloh podle prompt metodiky
+
+Po načtení pravidel pro práci s `null` byly doplněny následující polohy. Každý bod má samostatný zdroj v `facts[].location.source`; orientační body nejsou vydávány za přesnou polohu historického objektu.
+
+| PSČ | Doplněná fakta |
+|---|---|
+| 91106 | fact_003 |
+| 91303 | fact_005 |
+| 91304 | fact_001, fact_003, fact_004, fact_006, fact_009 |
+| 91305 | fact_002, fact_003, fact_004, fact_005 |
+| 91307 | fact_009 |
+| 91308 | fact_003, fact_007, fact_008 |
+| 91311 | fact_002, fact_008 |
+| 91321 | fact_007 |
+| 91322 | fact_004 |
+| 91331 | fact_001, fact_002, fact_005, fact_008 |
+| 91336 | fact_003 |
+| 91338 | fact_008, fact_012 |
+| 91401 | fact_002, fact_008, fact_010, fact_011 |
+| 91441 | fact_004, fact_006, fact_007, fact_010, fact_014 |
+| 91443 | fact_010 |
+
+U historických míst s neznámou přesnou polohou byly použity veřejné orientační body v příslušné místní části a `historical_approximate`. U chráněných území a širších krajinných témat byly použity body v území nebo jeho doložené orientační body s odpovídající přesností. Například PP Petrová má orientační bod Rubanica, rezervace Bindárka má bod přímo v mapovaném chráněném území a NPP Lánce je orientována přes vrchol Baské. Původní `null` nebyl nahrazován automaticky reprezentativním bodem PSČ.
 
 ### 2. Křížové přiřazení a možné duplicity k dořešení
 
