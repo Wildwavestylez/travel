@@ -170,3 +170,21 @@ Tato prioritní kontrola nenahrazuje otevřenou úplnou sémantickou revizi star
 - **69129/fact_001 — Věstonická venuše a Dolní Věstonice I:** potvrzeno, že venuše byla nalezena v centrálním ohništi horní části paleolitického sídliště Dolní Věstonice I, nikoli v přírodní rezervaci Věstonická nádrž. Dokládá to Ministerstvo kultury a Státní archeologický seznam NPÚ; Archeologický atlas ČR rovněž výslovně spojuje venuši s areálem Dolní Věstonice I.
 - Dosavadní souřadnice 48.8885, 16.6430278 jsou v Archeologickém atlasu označeny jako navigační bod u archeologické expozice, nikoli jako přesná poloha nálezového ohniště. Proto nebyly vydávány za přesnou polohu naleziště: název bodu byl změněn na „Rozcestník u archeologické expozice – orientační bod pro lokalitu Dolní Věstonice I“, přesnost ponechána area_representative a zdroj polohy změněn na oficiální záznam NPÚ https://isad.npu.cz/dolni-vestonice-i-31203. Změna byla ověřena read-backem.
 - Fakt o Věstonické nádrži v 69122 zůstává samostatný: týká se mokřadního ekosystému a naučné stezky, nikoli místa nálezu venuše.
+
+
+### 7.9 Geografická a mapová následná kontrola — 2026-12-02
+V pokračování kontroly byly prověřeny další konkrétní mapové body a geografická přiřazení. Následující změny byly zapsány do Supabase a každý cílový řádek byl po zápisu znovu načten.
+
+**Ověřené změny:**
+- **69121/fact_002 — kostel sv. Víta v Sedleci:** původní souřadnice odpovídaly orientačnímu bodu historického jádra obce, nikoli poloze kostela. Souřadnice byly opraveny na 48.7795522, 16.6981033 a zdroj polohy změněn na https://bohosluzby.eu/bohosluzby/1464/sedlec/.
+- **69151/fact_002 — kostel Povýšení sv. Kříže v Lanžhotě:** původní bod byl zaměněn s polohou centra obce. Souřadnice byly opraveny na 48.7244, 16.967 a zdroj polohy změněn na https://www.nockostelu.cz/kostel/1447/.
+- **69153/fact_004 — přírodní rezervace Stibůrkovská jezera:** poloha je reprezentativním bodem rozlehlého chráněného území, nikoli přesným bodem objektu. Přesnost byla změněna z exact na area_representative a zdroj polohy na oficiální AOPK https://beskydy.aopk.gov.cz/web/chko-soutok/maloplosna-zvlaste-chranena-uzemi.
+- **69155/fact_002 — kostel sv. Jakuba Staršího v Moravské Nové Vsi:** původní souřadnice odpovídaly orientačnímu bodu centra obce. Bod byl opraven na 48.8016694, 17.0150444; zdroj polohy: https://web.kurzy.cz/wiki/Kostel_svat%C3%A9ho_Jakuba_Star%C5%A1%C3%ADho_%28Moravsk%C3%A1_Nov%C3%A1_Ves%29.
+- **69186/fact_007 — Spálenka u Perné:** zdroj mapové polohy byl nahrazen oficiálním územním plánem města Mikulov, který lokalitu Spálená hospoda výslovně vymezuje: https://www.mikulov.cz/data/content_files/415/perna-textova-cast-ii-oduvodneni-z2.pdf. Souřadnice zůstaly orientační a accuracy approximate.
+- **69188/fact_005 — přírodní rezervace Milovická stráň:** u reprezentativního bodu rozlehlé rezervace byla přesnost změněna z exact na area_representative; souřadnice zůstaly beze změny a zdroj zůstává oficiální AOPK WebGIS.
+
+Všech šest změn bylo potvrzeno read-backem v přesném českém PSČ. Texty faktů, jejich ID a jazykové překlady se těmito opravami neměnily.
+
+**Kontroly bez změny:** u 69141 bylo ponecháno historické téma moravských Chorvatů propojující Poštornou a Charvátskou Novou Ves; poloha faktu zůstává v Poštorné. U 69154–69168 a 69181–69189 nebyla při tomto průchodu potvrzena další chyba vyžadující zápis, s výjimkou výše uvedených oprav. U 69167 zůstávají tři fakta; Content Standard výslovně nestanovuje minimální počet a zakazuje doplňovat obsah pouze kvůli kvótě.
+
+Tato následná kontrola nemění status auditu: **STRUKTURÁLNÍ AUDIT PASS — REVIEW REQUIRED**. Plná sémantická revize starších překladů a individuální ověření obsluhujících pošt zůstávají otevřené. V5, export/záloha, Neon import ani read-only lock nebyly provedeny.
