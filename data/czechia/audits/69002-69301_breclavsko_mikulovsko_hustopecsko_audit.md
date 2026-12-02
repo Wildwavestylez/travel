@@ -145,3 +145,20 @@ Všech pět má zdroje, polohu a sedm jazykových verzí. Maharalův text byl zp
 - Změny byly provedeny cílenými zápisy do jednotlivých přesných PSČ; každý zápis byl následně načten zpět.
 - Nebyla provedena publikace V5, záloha/export, Neon import ani read-only lock.
 - Další bezpečný krok: dokončit sémantickou kontrolu starších překladů a samostatné ověření obsluhujících pošt; teprve poté rozhodnout o případném V5 a záloze.
+
+
+### 7.7 Prioritní následná kontrola — 2026-12-02
+Po uživatelském pokynu byl proveden krátký cílený průchod nejvýznamnějšími lokalitami a mapovými zdroji; nešlo o opakování úplného auditu všech 57 PSČ.
+
+**Ověřené a provedené úpravy v Supabase:**
+- **69002/fact_001 — Břeclavský hrad:** zdroj mapové polohy změněn ze sekundárního agregátoru na oficiální městský prohlídkový okruh: https://breclav.eu/kultura-prohlidkovy-okruh
+- **69002/fact_003 — Břeclavské nádraží:** zdroj mapové polohy změněn na oficiální stránku města věnovanou nádraží: https://breclav.eu/kultura-cestovni-ruch-breclavske-nadrazi
+- **69002/fact_007 — kostel sv. Václava:** zdroj mapové polohy změněn z nesouvisejícího katalogu zaniklých kostelů na oficiální městský prohlídkový okruh: https://breclav.eu/kultura-prohlidkovy-okruh
+- **69171/fact_001 — zámek Diváky:** zdroj mapové polohy změněn ze sekundárního wiki/agregátoru na oficiální web obce: https://www.divaky.cz/obec-divaky
+
+Všechny čtyři změny byly po zápisu ověřeny cíleným read-backem v přesném PSČ. Texty faktů, ID, překlady a souřadnice nebyly těmito změnami měněny.
+
+**Prověřený bod bez nutnosti opravy:**
+- **69122/fact_007 — Věstonická nádrž a naučná stezka:** souřadnice ukazují na přírodní památku Betlém, která je skutečnou zastávkou oficiálně popsané 16km naučné stezky. Bod proto nebyl přesunut; je třeba jej chápat jako konkrétní zastávku trasy, nikoli jako geometrický střed celé rezervace.
+
+Tato prioritní kontrola nenahrazuje otevřenou úplnou sémantickou revizi starších překladů ani individuální ověření obsluhujících pošt. Stav auditu proto zůstává **STRUKTURÁLNÍ AUDIT PASS — REVIEW REQUIRED**.
