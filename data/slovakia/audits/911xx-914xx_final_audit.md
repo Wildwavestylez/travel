@@ -1,6 +1,6 @@
 # Finální audit slovenských PSČ 911xx–914xx
 
-**Stav auditu: REVIEW REQUIRED – 25 PASS, 1 REVIEW REQUIRED; bez publikace do produkce**  
+**Stav auditu: FINAL PASS — 26 PASS; 26/26 publikováno jako Europe Explorer V5 a synchronizováno do Neonu**  
 **Rozsah:** přesně 26 geografických PSČ zadaných pro tento audit.  
 **Zdrojová větev:** GitHub `main`; žádné zápisy do Neon ani Supabase.
 
@@ -181,3 +181,18 @@ U historických míst s neznámou přesnou polohou byly použity veřejné orien
 - status nebyl změněn na published; všech 26 záznamů zůstává validated.
 - data_version nebyl doplněn ani změněn.
 - Další krok: vyřešit adresní přiřazení Repákovců v 91333; poté lze znovu vyhodnotit blok jako celek. Publikace do Neon je samostatný krok vyžadující výslovný pokyn.
+
+
+## Uzavření oblasti a publikace V5 — 2. 12. 2026
+
+- Na výslovný pokyn uživatele byla oblast 911xx–914xx uzavřena jako hotová. Uživatel výslovně rozhodl dále neřešit otevřenou poznámku k Repákovcům v 91333; tato poznámka proto neblokuje uzavření ani publikaci. Nebyla provedena žádná další změna jejího obsahu ani geografických údajů.
+- Všech 26 záznamů bylo v kanonických souborech `data/slovakia/records/{postcode}.json` nastaveno na `data_version: 5` a `status: "published"`. Ostatní obsah, ID, překlady, zdroje a souřadnice zůstaly zachovány.
+- GitHub Database Viewer cache `data/slovakia/database_index.json` byla synchronizována pouze pro těchto 26 PSČ; hodnoty `city`, ostatní položky a celkový počet záznamů zůstaly beze změny.
+- Neon production: projekt `Europe Explorer` (`dry-rain-69965329`), databáze `neondb`, tabulka `public.slovakia_cap_records`. Provedeny idempotentní upserty všech 26 přesných PSČ; `workflow_status = published`, JSON `status = published`, `data_version = 5`.
+- Jediný cílený dávkový read-back z Neonu vrátil přesně 26/26 požadovaných PSČ. Všechna mají správný workflow status, JSON status a V5. Počet faktů v každém záznamu souhlasí s GitHub archivem.
+- Úplná shoda uložených JSONB záznamů s GitHub archivem ověřena porovnáním MD5 nad kanonickým textovým zápisem JSONB: **26/26 shod, 0 rozdílů**.
+- Konečný stav rozsahu: **26 published + V5, 0 validated, 0 placeholder**; 228 faktů.
+- Žádné zápisy do Supabase. Nebyly vytvářeny Explorer indexy, dlaždice ani manifesty.
+- Dropbox záloha nebyla provedena; podle slovenského workflow čeká na samostatný výslovný pokyn.
+
+**Výsledek: AREA CLOSED — 26/26 PASS, V5 PUBLISHED, NEON VERIFIED 26/26.**
