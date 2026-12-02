@@ -210,3 +210,26 @@ Tato následná kontrola nemění status auditu: **STRUKTURÁLNÍ AUDIT PASS —
 - **Oprava poznámky 69101:** oficiální detail České pošty jednoznačně potvrzuje provozovnu 69101 na adrese Břeclavská 222, Moravský Žižkov. Starší poznámka, která spoléhala na rozpornou obecní stránku, byla nahrazena aktuálním oficiálním potvrzením. city=Moravský Žižkov zůstává správně; řídící pošta Břeclav 2 není zaměněna za fyzické sídlo. Read-back potvrzen.
 
 Výsledek tohoto kroku: **poštovní sídla bez nálezu cizího regionu; 1 doplnění district; 1 oprava zdrojové poznámky; 60 překladových nadpisů opraveno.** Úplná sémantická revize odstavců zůstává otevřená. Bez V5, exportu/zálohy, Neon importu a read-only locku.
+
+
+### 7.11 Sémantická revize překladů — první uzavřená dávka 2026-12-02
+
+**Rozsah této dávky: 69002 Břeclav — 8 faktů / 48 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech osm faktů bylo jednotlivě porovnáno s českým master textem ve všech šesti cizojazyčných verzích. Nešlo pouze o kontrolu doslovné shody; posuzovány byly významové detaily, historické údaje, osoby, data, názvy, místní pojmy a vynechaná tvrzení.
+
+**Cílené obsahové opravy v Supabase:**
+- **fact_001 — Břeclavský hrad:** ve všech šesti překladech doplněna obranná funkce hradu (střežení jižního vstupu do země); v němčině navíc výslovně doplněno, že název Bretyzlawe je odvozen od knížete.
+- **fact_002 — Pohansko:** ve všech šesti překladech doplněna závěrečná informace o expozici propojující krajinu, archeologické nálezy a příběh mocenského centra Velké Moravy.
+- **fact_003 — železniční stanice:** ve všech šesti překladech doplněno, že železnice výrazně změnila tempo růstu Břeclavi.
+- **fact_004 — synagoga:** ve všech šesti překladech doplněna ženská galerie nesená litinovými sloupky a obnovený hebrejský nápis nad vstupem; upřesněno, že stavbu chrámu financoval židovský starosta David Kuffner; rozvedena role synagogy v hospodářském i společenském životě obce.
+- **fact_005 — židovský hřbitov:** ve všech šesti překladech doplněna vzdálenost přibližně 700 m, plocha přes 7 000 m², vývoj náhrobního umění od barokních reliéfů s hebrejskými nápisy po pozdější monumenty a chybějící domek hrobníka; zpřesněna podoba hrobky Kuffnerů a hrozba demolice.
+- **fact_006 — Kuffnerův cukrovar:** ve všech šesti překladech doplněno zpracování cukrové řepy, výroba bílého cukru, účel vlečky z roku 1870, poválečné opravy a zachování průmyslového charakteru v městské krajině.
+
+**Bez nutnosti opravy:**
+- **fact_007 — kostel sv. Václava:** všech šest překladů věcně odpovídá českému textu; roky 1990 a 1992–1995, Ludvík Kolek, Karel Stádník, trojúhelníkový půdorys, Nejsvětější Trojice a Helmholtzovy rezonátory jsou zachovány.
+- **fact_008 — Ladislav Velen ze Žerotína:** všech šest překladů zachovává datum a místo narození, rodovou příslušnost, dědictví, volbu moravským zemským hejtmanem v roce 1619, exil, službu Dánsku, velení švédským vojskům ve Slezsku a úmrtí v Poznani roku 1638.
+
+**Ověření zápisů:** všechny opravy byly provedeny cílenými JSONB změnami pouze v přesném záznamu `country_code='CZ' AND postal_code='69002'`. Po každém logickém zápisu následoval read-back; ověřeny byly zachované identifikátory faktů a přítomnost doplněných pasáží ve všech šesti jazycích. Nebyla měněna česká master fakta, pořadí ani ID.
+
+**Výsledek dávky:** 8/8 faktů a 48/48 cizojazyčných odstavců individuálně sémanticky zkontrolováno; 6 faktů × 6 jazyků opraveno (36 cíleně upravených jazykových textů); 2 fakta × 6 jazyků bez opravy. Tento dílčí výsledek **neznamená dokončení sémantického auditu celého rozsahu 69002–69301**. Zbývá 56 PSČ. Stav zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**. Bez V5, zálohy/exportu, Neon importu a read-only locku.
