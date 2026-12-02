@@ -139,7 +139,7 @@ Všech pět má zdroje, polohu a sedm jazykových verzí. Maharalův text byl zp
 ### 7.5 Překlady E — strukturálně PASS, sémantika starších textů OTEVŘENÁ
 - Kompletnost všech sedmi jazyků, ID, počty, neprázdnost a synchronizace translations.cs byly ověřeny napříč rozsahem.
 - Sémanticky byly zkontrolovány nové a upravené texty, zejména pět doplněných osobností, opravený text Maharala a nově rozšířený text 69171/fact_005.
-- **Nebylo individuálně přečteno a sémanticky potvrzeno všech 2 604 starších cizojazyčných položek.** Tato část zůstává otevřená a nesmí být označena jako plný jazykový PASS.
+- **Nebylo individuálně přečteno a sémanticky potvrzeno všech 2 604 cizojazyčných položek; nově vložené a upravené texty byly zkontrolovány, zbývající starší obsah zůstává otevřený.** Tato část zůstává otevřená a nesmí být označena jako plný jazykový PASS.
 
 ### 7.6 Provozní stav
 - Změny byly provedeny cílenými zápisy do jednotlivých přesných PSČ; každý zápis byl následně načten zpět.
