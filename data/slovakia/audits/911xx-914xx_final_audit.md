@@ -81,15 +81,13 @@ Všechny uvedené zápisy byly po commitu znovu načteny a ověřeny. Všech še
 
 ### 1. Chybějící mapové polohy
 
-Po aplikaci metodiky z promptů zůstává pouze **1 fakt s `location: null`**. Celkem bylo doplněno 36 obhajitelných mapových poloh; zbylý bod je ponechán null, protože pro relevantní část chráněného vodního toku nebyl nalezen dostatečně přesný a obhajitelný bod uvnitř PSČ 91332.
+Nyní nezůstává žádný fakt s `location: null`. Všech **37 původně prázdných poloh** bylo vyřešeno. Poslední PP Súčanka dostala pouze reprezentativní orientační bod v údolí u Dolné Súče (`area_representative`), nikoli tvrzení o přesné poloze celého liniového toku.
 
-| PSČ | Fakta bez polohy |
-|---|---|
-| 91332 | fact_003 – Prírodná pamiatka Súčanka |
+Žádná `location: null` již v rozsahu nezůstává.
 
-### Doplnění 36 mapových poloh podle prompt metodiky
+### Doplnění 37 mapových poloh podle prompt metodiky
 
-Po načtení pravidel pro práci s `null` byly doplněny následující polohy. Každý bod má samostatný zdroj v `facts[].location.source`; orientační body nejsou vydávány za přesnou polohu historického objektu.
+Po načtení pravidel pro práci s `null` byly doplněny následující polohy. Každý bod má samostatný zdroj v `facts[].location.source`; orientační body nejsou vydávány za přesnou polohu historického objektu. U Súčanky je bod výslovně jen reprezentativní pro úsek údolí, nikoli přesným bodem celého vodního toku.
 
 | PSČ | Doplněná fakta |
 |---|---|
@@ -103,6 +101,7 @@ Po načtení pravidel pro práci s `null` byly doplněny následující polohy. 
 | 91321 | fact_007 |
 | 91322 | fact_004 |
 | 91331 | fact_001, fact_002, fact_005, fact_008 |
+| 91332 | fact_003 |
 | 91336 | fact_003 |
 | 91338 | fact_008, fact_012 |
 | 91401 | fact_002, fact_008, fact_010, fact_011 |
@@ -120,7 +119,7 @@ U historických míst s neznámou přesnou polohou byly použity veřejné orien
 
 ### 3. Zbývající auditní kontroly
 
-- Zbývá jediná null poloha: 91332 fact_003 (PP Súčanka). Jde o chráněný liniový vodní tok; bez spolehlivě ověřeného bodu na relevantním úseku v rámci PSČ 91332 zůstává null. Nepoužívat náhodný bod v centru obce ani bod z jiné části toku.
+- Null polohy: **0**. U 91332 fact_003 (PP Súčanka) je použita pouze `area_representative` poloha v údolí u Dolné Súče; nejde o přesné určení celého liniového toku.
 - Dokončit cílenou kontrolu geografického PSČ, reprezentativní obce a administrativních polí proti příslušným slovenským autoritám.
 - Při doplňování poloh byla dodržena hierarchie: přesný objekt/přírodní prvek → bod reprezentující rozšířené území → veřejný orientační bod v příslušné místní části pro historicky neurčitá místa. U orientačních bodů je použita `historical_approximate` nebo `approximate`; plošná území mají `area_representative`. Nebyly domýšleny souřadnice archeologických sond, zaniklých objektů ani liniových toků.
 - Dokončit obsahovou jazykovou kontrolu skutečného prose textu ve všech sedmi jazycích, zejména čeština/slovenština a případné zbytky češtiny či slovenštiny v překladech. Strukturální shoda ID sama o sobě jazykovou správnost nedokazuje.
@@ -133,4 +132,4 @@ U historických míst s neznámou přesnou polohou byly použity veřejné orien
 - Supabase: nepoužito.
 - `status` nebyl změněn na `published`.
 - `data_version` nebyl doplněn ani změněn.
-- Další krok: dokončit null polohy a vyřešit dvě překryvná témata, poté pokračovat v jazykové a geografické validaci.
+- Další krok: vyřešit dvě překryvná témata a dokončit jazykovou a geografickou validaci.
