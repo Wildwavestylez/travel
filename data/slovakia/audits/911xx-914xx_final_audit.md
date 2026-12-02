@@ -60,6 +60,11 @@
 - `fact_009`: `railway_remains` → `railway_heritage_site`
 - Commit: `da85420dafc8fd7691818e33aff0071ed7d81ada`
 
+### 91442 – doplnění polohy kostela sv. Jana Nepomuckého
+
+- `fact_003` dostal ověřený mapový bod kostela na Súhradské 15, Horné Srnie (48.9921818254, 18.1002675301); souřadnice a adresa odpovídají mapovému záznamu kostela.
+- Commit: `05bc368948d5889f419e0ad8f425cd1b0b94bb97`
+
 Všechny uvedené zápisy byly po commitu znovu načteny a ověřeny. Všech pět oprav typů poloh zachovalo souřadnice, názvy, zdroje a status `validated`.
 
 ## Hlavní obsahové pokrytí
@@ -76,7 +81,7 @@ Všechny uvedené zápisy byly po commitu znovu načteny a ověřeny. Všech pě
 
 ### 1. Chybějící mapové polohy
 
-V 17 záznamech zůstává **38 faktů s `location: null`**. Každý bod vyžaduje samostatné posouzení podle slovenské hierarchie poloh; souřadnice se nesmějí domýšlet.
+V 17 záznamech zůstává **37 faktů s `location: null`**. Každý bod vyžaduje samostatné posouzení podle slovenské hierarchie poloh; souřadnice se nesmějí domýšlet.
 
 | PSČ | Fakta bez polohy |
 |---|---|
@@ -95,13 +100,13 @@ V 17 záznamech zůstává **38 faktů s `location: null`**. Každý bod vyžadu
 | 91338 | fact_008, fact_012 |
 | 91401 | fact_002, fact_008, fact_010, fact_011 |
 | 91441 | fact_004, fact_006, fact_007, fact_010, fact_014 |
-| 91442 | fact_003 |
 | 91443 | fact_010 |
 
 ### 2. Křížové přiřazení a možné duplicity k dořešení
 
 - **91336 fact_003 × 91338 fact_009:** obě fakta popisují lesní železnici Trenčín–Selec z roku 1912. V 91336 je železnice sloučena s příběhem vodního kola; v 91338 má vlastní fakt. Jde o potvrzené překrytí stejného železničního příběhu. Je třeba rozhodnout, zda se fakt v 91336 zúží pouze na vodní kolo, nebo se odstraní jako duplicitní/nízkoprioritní celek. Zatím bez změny.
 - **91325 fact_003 × 91333 fact_003:** Michal Rešetka je popsán v obou záznamech. Lokální vazby jsou odlišné (rodiště a připomínka v Bobotě versus hlavní působení a hrob v Horné Súči), ale texty se biograficky překrývají. Vyžaduje se redakční rozdělení příběhu, nikoli automatické smazání.
+- **91336 fact_003 × 91338 fact_009:** oficiální obecní zdroj potvrzuje, že jde o tutéž lesní železnici Trenčín–Selec, která vedla přes Selec i Soblahov. V 91336 je navíc zmíněn vodní mlýn; rozhodnout, zda fakt rozdělit a ponechat pouze mlýn, nebo odstranit jako nízkoprioritní překryv. Zatím bez změny.
 - **91101 fact_012 × 91338 fact_015:** nejde o stejnou polohu. Cintorín hrdinov je pohřebiště; Memento je památník v místě poprav v Dušově dolině. Obě fakta mohou zůstat samostatná.
 
 ### 3. Zbývající auditní kontroly
