@@ -233,3 +233,21 @@ Všech osm faktů bylo jednotlivě porovnáno s českým master textem ve všech
 **Ověření zápisů:** všechny opravy byly provedeny cílenými JSONB změnami pouze v přesném záznamu `country_code='CZ' AND postal_code='69002'`. Po každém logickém zápisu následoval read-back; ověřeny byly zachované identifikátory faktů a přítomnost doplněných pasáží ve všech šesti jazycích. Nebyla měněna česká master fakta, pořadí ani ID.
 
 **Výsledek dávky:** 8/8 faktů a 48/48 cizojazyčných odstavců individuálně sémanticky zkontrolováno; 6 faktů × 6 jazyků opraveno (36 cíleně upravených jazykových textů); 2 fakta × 6 jazyků bez opravy. Tento dílčí výsledek **neznamená dokončení sémantického auditu celého rozsahu 69002–69301**. Zbývá 56 PSČ. Stav zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.12 Sémantická revize překladů — druhá dávka 2026-12-03
+
+**Rozsah dávky: 69003, 69006, 69101, 69102 a 69103 — celkem 28 faktů / 168 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Každý český master text byl individuálně porovnán se všemi šesti jazykovými verzemi. Kontrola zahrnovala úplnost tvrzení, osoby, data, historické a místní termíny, geografické nuance, negace a významové posuny. Záznam 69004 v sekvenci není; po 69003 následuje 69006.
+
+**Cílené opravy odstavců v Supabase:**
+- **69003 Stará Břeclav — 7/7 faktů, 42/42 odstavců:** opraveno 13 jazykových textů. U fact_001 doplněn význam „radikální“ reformace ve španělštině, francouzštině a italštině; u fact_002 v němčině doplněno, že původ a širší souvislosti typu zbraně dále zkoumají odborníci; u fact_003 zpřesněno označení sloupkových božích muk v němčině, francouzštině a nizozemštině; u fact_004 ve všech šesti jazycích odstraněno nepodložené tvrzení, že pošta byla bývalá. Ostatní překlady odpovídaly českému textu.
+- **69006 Charvátská Nová Ves — 5/5 faktů, 30/30 odstavců:** všechny překlady významově odpovídají master textům; nebyla nutná oprava odstavců. Zvlášť ověřeny popis Tří Grácií, Nového dvora, římského pochodového tábora, chorvatského osídlení a drobných sakrálních staveb.
+- **69101 Moravský Žižkov — 5/5 faktů, 30/30 odstavců:** opraven 1 španělský text fact_004; výraz „altomedievales“ chybně zužoval české „raně historická období“, nahrazen přesnějším „protohistóricas“.
+- **69102 Velké Bílovice — 6/6 faktů, 36/36 odstavců:** opraveny 3 odstavce fact_006 v angličtině, italštině a nizozemštině, aby vyjadřovaly pokračující využití Habánského sklepa pro vinařskou/vinařskou produkci, nikoli obecně pro obchod s vínem. Opravena také jazykově kontaminovaná německá podoba nadpisu fact_002 („Renaissancetvrz“) na „Renaissancefestung“.
+- **69103 Rakvice — 5/5 faktů, 30/30 odstavců:** opraveny 2 odstavce fact_004 v angličtině a nizozemštině. České „pramice“ bylo nesprávně zúženo na přívoz/ferry; nyní je zachován význam ploché pramice. Nizozemská věta byla zároveň gramaticky upravena a zpřesněn popis rozvodněné Dyje.
+
+**Ověření zápisů:** všechny změny byly provedeny cílenými JSONB úpravami výhradně v přesných řádcích CZ/69003, CZ/69101, CZ/69102 a CZ/69103. Změny byly následně načteny zpět a ověřeny; ID faktů a struktura záznamů zůstaly zachovány. U 69006 nebyl zápis potřeba. Česká master fakta nebyla měněna.
+
+**Výsledek dávky:** 5/5 PSČ, 28/28 faktů a 168/168 cizojazyčných odstavců individuálně sémanticky zkontrolováno; 19 odstavců opraveno a read-back ověřeno; 1 cizojazyčný nadpis opraven. Bez změny zůstává stav celého rozsahu **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN** — zbývá sémanticky zkontrolovat dalších 52 PSČ. Bez V5, zálohy/exportu, Neon importu a read-only locku.
