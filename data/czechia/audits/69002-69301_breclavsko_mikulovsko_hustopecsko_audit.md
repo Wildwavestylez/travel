@@ -162,3 +162,5 @@ Všechny čtyři změny byly po zápisu ověřeny cíleným read-backem v přesn
 - **69122/fact_007 — Věstonická nádrž a naučná stezka:** souřadnice ukazují na přírodní památku Betlém, která je skutečnou zastávkou oficiálně popsané 16km naučné stezky. Bod proto nebyl přesunut; je třeba jej chápat jako konkrétní zastávku trasy, nikoli jako geometrický střed celé rezervace.
 
 Tato prioritní kontrola nenahrazuje otevřenou úplnou sémantickou revizi starších překladů ani individuální ověření obsluhujících pošt. Stav auditu proto zůstává **STRUKTURÁLNÍ AUDIT PASS — REVIEW REQUIRED**.
+
+- **69109/fact_001 a fact_004 — Vrbice:** zdroje mapové polohy změněny na oficiální historickou stránku obce, která přímo dokládá historické jádro, vrch Stráž i větrný mlýn od roku 1839: https://www.vrbice.cz/o-obci-historie. Obě změny byly ověřeny cíleným read-backem; souřadnice ani texty nebyly měněny.
