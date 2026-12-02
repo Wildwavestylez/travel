@@ -81,26 +81,9 @@ Všechny uvedené zápisy byly po commitu znovu načteny a ověřeny. Všech pě
 
 ### 1. Chybějící mapové polohy
 
-V 16 záznamech zůstává **37 faktů s `location: null`**. Každý bod vyžaduje samostatné posouzení podle slovenské hierarchie poloh; souřadnice se nesmějí domýšlet.
+Po aplikaci metodiky z promptů zůstává pouze **1 fakt s `location: null`**. Celkem bylo doplněno 36 obhajitelných mapových poloh; zbylý bod je ponechán null, protože pro relevantní část chráněného vodního toku nebyl nalezen dostatečně přesný a obhajitelný bod uvnitř PSČ 91332.
 
-| PSČ | Fakta bez polohy |
-|---|---|
-| 91106 | fact_003 |
-| 91303 | fact_005 |
-| 91304 | fact_001, fact_003, fact_004, fact_006, fact_009 |
-| 91305 | fact_002, fact_003, fact_004, fact_005 |
-| 91307 | fact_009 |
-| 91308 | fact_003, fact_007, fact_008 |
-| 91311 | fact_002, fact_008 |
-| 91321 | fact_007 |
-| 91322 | fact_004 |
-| 91331 | fact_001, fact_002, fact_005, fact_008 |
-| 91332 | fact_003 |
-| 91336 | fact_003 |
-| 91338 | fact_008, fact_012 |
-| 91401 | fact_002, fact_008, fact_010, fact_011 |
-| 91441 | fact_004, fact_006, fact_007, fact_010, fact_014 |
-| 91443 | fact_010 |
+| PSČ | Fakta bez polohy |\n|---|---|\n| 91332 | fact_003 – Prírodná pamiatka Súčanka |
 
 ### 2. Křížové přiřazení a možné duplicity k dořešení
 
@@ -111,8 +94,9 @@ V 16 záznamech zůstává **37 faktů s `location: null`**. Každý bod vyžadu
 
 ### 3. Zbývající auditní kontroly
 
-- Dokončit posouzení 38 null poloh a ověřit, zda lze každou z nich bezpečně umístit; neřešitelné ponechat null s odůvodněním.
+- Zbývá jediná null poloha: 91332 fact_003 (PP Súčanka). Jde o chráněný liniový vodní tok; bez spolehlivě ověřeného bodu na relevantním úseku v rámci PSČ 91332 zůstává null. Nepoužívat náhodný bod v centru obce ani bod z jiné části toku.
 - Dokončit cílenou kontrolu geografického PSČ, reprezentativní obce a administrativních polí proti příslušným slovenským autoritám.
+- Při doplňování poloh byla dodržena hierarchie: přesný objekt/přírodní prvek → bod reprezentující rozšířené území → veřejný orientační bod v příslušné místní části pro historicky neurčitá místa. U orientačních bodů je použita `historical_approximate` nebo `approximate`; plošná území mají `area_representative`. Nebyly domýšleny souřadnice archeologických sond, zaniklých objektů ani liniových toků.
 - Dokončit obsahovou jazykovou kontrolu skutečného prose textu ve všech sedmi jazycích, zejména čeština/slovenština a případné zbytky češtiny či slovenštiny v překladech. Strukturální shoda ID sama o sobě jazykovou správnost nedokazuje.
 - Po uzavření všech otevřených bodů znovu vyhodnotit každý záznam. Do té doby zůstává všech 26 záznamů ve stavu `validated`.
 
