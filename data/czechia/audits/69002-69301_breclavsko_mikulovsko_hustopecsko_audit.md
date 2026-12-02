@@ -164,3 +164,9 @@ Všechny čtyři změny byly po zápisu ověřeny cíleným read-backem v přesn
 Tato prioritní kontrola nenahrazuje otevřenou úplnou sémantickou revizi starších překladů ani individuální ověření obsluhujících pošt. Stav auditu proto zůstává **STRUKTURÁLNÍ AUDIT PASS — REVIEW REQUIRED**.
 
 - **69109/fact_001 a fact_004 — Vrbice:** zdroje mapové polohy změněny na oficiální historickou stránku obce, která přímo dokládá historické jádro, vrch Stráž i větrný mlýn od roku 1839: https://www.vrbice.cz/o-obci-historie. Obě změny byly ověřeny cíleným read-backem; souřadnice ani texty nebyly měněny.
+
+
+### 7.8 Upřesnění Věstonické venuše — 2026-12-02
+- **69129/fact_001 — Věstonická venuše a Dolní Věstonice I:** potvrzeno, že venuše byla nalezena v centrálním ohništi horní části paleolitického sídliště Dolní Věstonice I, nikoli v přírodní rezervaci Věstonická nádrž. Dokládá to Ministerstvo kultury a Státní archeologický seznam NPÚ; Archeologický atlas ČR rovněž výslovně spojuje venuši s areálem Dolní Věstonice I.
+- Dosavadní souřadnice 48.8885, 16.6430278 jsou v Archeologickém atlasu označeny jako navigační bod u archeologické expozice, nikoli jako přesná poloha nálezového ohniště. Proto nebyly vydávány za přesnou polohu naleziště: název bodu byl změněn na „Rozcestník u archeologické expozice – orientační bod pro lokalitu Dolní Věstonice I“, přesnost ponechána area_representative a zdroj polohy změněn na oficiální záznam NPÚ https://isad.npu.cz/dolni-vestonice-i-31203. Změna byla ověřena read-backem.
+- Fakt o Věstonické nádrži v 69122 zůstává samostatný: týká se mokřadního ekosystému a naučné stezky, nikoli místa nálezu venuše.
