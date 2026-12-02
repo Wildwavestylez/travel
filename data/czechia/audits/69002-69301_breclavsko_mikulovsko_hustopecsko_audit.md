@@ -1,6 +1,6 @@
 # Finální audit PSČ 69002–69301 — Břeclavsko, Mikulovsko a Hustopečsko
 
-**Stav:** IN PROGRESS — tematický průzkum dokončen, vlastní kontrolní oblasti B–H otevřené  
+**Stav:** STRUKTURÁLNÍ AUDIT PASS — REVIEW REQUIRED (plná sémantická revize starších překladů zůstává otevřená)  
 **Kanonické ID:** CZ-69002-69301  
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
@@ -28,16 +28,16 @@ Porovnány hlavní tematické okruhy s existujícími fakty v Supabase. Zásadn�
 - 69185 Dolní Dunajovice: Karel Renner.
 - Další pokryté události a témata: Rakvická tragédie 1936, bitva u Staroviček 1945, CLAY, tornádo 2021 v Moravské Nové Vsi, moravští Chorvati, novokřtěnci, podlužácký folklor.
 
-### Potenciální zásadní doplnění — ověřeno externími zdroji, zatím NEZAPSÁNO
+### Kandidáti A — ověřeno externími zdroji; finální zápis a úpravy shrnuje oddíl 7
 1. **69002 — Ladislav Velen ze Žerotína (1579–1638):** rodák z Břeclavi, moravský zemský hejtman a vůdce stavovského povstání. Aktuální titulkový inventář 69002 jej neobsahuje. Zdroje: https://breclav.eu/ladislav-velen-ze-zerotina ; https://www.opava-city.cz/cz/mesto-urad/o-meste/osobnosti/vojevudci/velen-ladislav-zerotina.html
 2. **69201 — Jan Evangelista Purkyně (1787–1869):** studoval v Mikulově na piaristické škole a gymnáziu v letech 1798–1804; v aktuálních deseti faktech není. Zdroje: https://pamatkovykatalog.cz/gymnazium-3136377 ; https://ziva.avcr.cz/files/ziva/pdf/jan-evangelista-purkyne-a-piariste.pdf
 3. **69201 — Balthasar Hubmaier (1480–1528):** významný novokřtěnecký teolog a reformátor, působil v Nikolsburgu od roku 1526; v aktuálních deseti faktech není. Zdroje: https://academic.oup.com/edited-volume/58970/chapter-abstract/494434761 ; https://www.cambridge.org/core/journals/church-history/article/abs/nicolsburg-articles-a-problem-of-eary-anabaptist-history/F4B881EA9ED4C109D36073951B572732
 4. **69201 — rabi Jehuda Löw ben Becalel (Maharal):** významný židovský učenec; jeho dlouhodobé působení na Moravě je spojeno s Mikulovem. Přesné vymezení formálního úřadu a výlučného sídla je odborně diskutované, text musí zachovat tuto nuanci. Zdroje: https://academic.oup.com/liverpool-scholarship-online/book/40416/chapter-abstract/347403019 ; https://encyclopedia.yivo.org/article/2308 ; https://kems.upol.cz/fileadmin/userdata/FF/katedry/kae/veda/sborniky/Vino_jako_multikulturni_fenomen_2011.pdf
 5. **69301 — Tomáš Garrigue Masaryk (1850–1937):** v letech 1861–1863 studoval německou reálku v Hustopečích a jeho matka Terezie pocházela z Hustopečí; v aktuálních sedmi faktech není. Zdroje: https://www.hrad.cz/cs/prezident-cr/prezidenti-v-minulosti/tomas-garrigue-masaryk/zivotopis ; https://dml.cz/bitstream/handle/10338.dmlcz/402271/DejinyMat_51-2011-1_9.pdf#page=3 ; https://www.hustopece.cz/sobotu-uplynulo-165-od-narozeni-t-g-masaryka?menu=true
 
-Tyto kandidáty je nutné při obsahové kontrole A definitivně potvrdit, přiřadit pouze k primárnímu PSČ a zapsat s úplnými zdroji, sedmi jazykovými verzemi a doloženou polohou. Zatím nebyly provedeny žádné databázové zápisy.
+Všech pět kandidátů bylo následně potvrzeno, doplněno do správných PSČ a opatřeno sedmi jazykovými verzemi; u Maharala byla formulace zpřesněna s ohledem na odbornou diskusi. Podrobnosti jsou v oddílu 7.
 
-## 3. Otevřené kontrolní oblasti
+## 3. Původní otevřené kontrolní oblasti — historický stav, aktualizováno oddílem 7
 - B — PSČ a správní údaje: ověřit všech 57 záznamů proti přesnému RÚIAN inventáři a pravidlům sídla obsluhující pošty.
 - C — duplicity a přiřazení: kontrola napříč blokem, včetně jedinečného primárního PSČ.
 - D — map_category: povolené enumy a věcná shoda.
@@ -52,12 +52,12 @@ Tyto kandidáty je nutné při obsahové kontrole A definitivně potvrdit, při�
 - Žádné plošné SELECT, celotabulkové počty, Neon porovnání, exporty, zálohy ani read-only zámky.
 - Hotové kontroly neopakovat. Publikaci V5 ani zálohu nespouštět bez výslovného pokynu uživatele.
 
-## 5. Přesný další krok
-Pokračovat cílenou kontrolou prvního PSČ 69002 podle kontrolních oblastí B–H, potvrdit nebo opravit obsahové kandidáty a poté pokračovat vzestupně podle `sequence.json`. Po každém kompletně dokončeném PSČ uložit stručný checkpoint.
+## 5. Původní další krok — překonán změnou pracovního režimu
+Uživatel následně výslovně požádal o jeden souvislý průchod celým rozsahem, společný seznam nálezů a následné opravy; tomu odpovídá oddíl 7.
 
 
 ## 6. Pokračování auditu — dílčí práce na 69002 (2026-12-01)
-**Stav 69002: IN PROGRESS — neuzavírat.**
+**Původní stav 69002: IN PROGRESS.** Tento dílčí checkpoint je historický a byl následně uzavřen v rámci souvislého průchodu.
 
 Načtené závazné podklady v této relaci:
 - `prompt_audit.md` V2.1
@@ -71,7 +71,7 @@ Načtené závazné podklady v této relaci:
 - `reference/ruian_postcodes.csv`
 Použité verze: prompt_audit blob `(načten aktuální main)`; QUERY_LIMITS blob `ef106c5ce0a46dc148d4cb0626f355d13f6e6a55`; schema blob `b00b9b7813bd526c009423997bac991c67bac631`; Content Standard načten z aktuální main; prompt_rework blob `3921970a6f5ba21b310b56b3db9704510ac369e8`; RÚIAN CSV blob `6702efcc374605e4374a41ab70240273c4997994`; manifest blob `4ab9f6f8d5653ddbb0ae8d4daf05ad7074d66fee`.
 
-### 69002 — potvrzené dílčí kontroly
+### 69002 — potvrzené dílčí kontroly (stav z 2026-12-01; následně rozšířeno v oddílu 7)
 - Přesný řádek Supabase načten filtrem `country_code='CZ' AND postal_code='69002'`; ID řádku 10626.
 - RÚIAN CSV: 1 941 adresních míst; municipality_parts = Břeclav; shoda s `district = Břeclav` a `district_type = municipal_part`.
 - 7 master faktů; všech 7 map_category je v aktuálním enumu.
@@ -89,3 +89,59 @@ Použité verze: prompt_audit blob `(načten aktuální main)`; QUERY_LIMITS blo
 - A: kandidát Ladislav Velen zůstává k finálnímu rozhodnutí; žádné nové fakty nebyly přidány.
 
 **Přesný další krok:** dokončit E sémantiku, D věcnou vhodnost map_category, F ruční strukturální kontrolu a H u 69002; teprve poté označit PSČ jako dokončené a přejít na 69003. Neopakovat již potvrzené počty, ID, RÚIAN řádek, délky master textů a nulové location.
+
+
+## 7. Souvislý průchod celým rozsahem — stav k 2026-12-02
+
+**Výsledek:** strukturální a geografická kontrola 57/57 záznamů prošla; tematické a vybrané věcné opravy byly zapsány. Zůstává otevřená úplná sémantická revize všech starších cizojazyčných překladů a úplná individuální kontrola sídel obsluhujících pošt podle České pošty. Nejde tedy o publikovaný V5 audit.
+
+### 7.1 Rozsah a inventář
+- Přesně 57 PSČ z sequence.json, 57/57 nalezeno v Supabase a 57/57 v referenčním RÚIAN CSV.
+- Kontrola sequence.json a groups: 2 677/2 677 jedinečných kódů, žádné duplicity, žádné chybějící ani nadbytečné kódy mezi sekvencí a skupinami.
+- V rozsahu není žádné PSČ 694xx.
+- Aktuální inventář po opravách: 434 master faktů a 3 038 jazykových položek napříč sedmi jazyky.
+
+### 7.2 Strukturální kontrola F — PASS
+- Povinná kořenová pole a povinná pole verification přítomna.
+- Ověřeny tvary representative_point, access_point, photo a typy polí verification.
+- Fakta mají povinná pole; category, priority a map_category jsou v povolených enum hodnotách.
+- Všech sedm jazyků cs/de/en/es/fr/it/nl má shodný počet faktů; ID překladů odpovídají master faktům; translations.cs je synchronizováno s masterem.
+- Žádné duplicitní master ID, žádné prázdné povinné texty, žádné chybějící vazby faktových zdrojů do kořenového seznamu.
+- Kořenové i faktové zdrojové URL mají HTTP(S) schéma; duplicitní URL v seznamech byly deduplikovány.
+- Po úpravách 0 českých master textů kratších než 350 znaků.
+- Nebyl spuštěn AJV; jde o ruční/SQL strukturální kontrolu podle schématu, nikoli o tvrzení, že proběhl plný formální JSON Schema validator.
+
+### 7.3 Geografie G a RÚIAN — PASS S ORIENTAČNÍMI VÝJIMKAMI
+- Všech 57 PSČ má odpovídající řádek v referenčním RÚIAN CSV s evidovanými adresními místy.
+- Po průchodu nezůstává žádné facts[].location: null.
+- Všechny faktové polohy mají povolený location.type a accuracy, úplná povinná pole a souřadnice v zeměpisných mezích.
+- Osm dříve prázdných poloh bylo doplněno veřejným orientačním bodem s historical_approximate nebo area_representative, nikoli falešnou přesností: 69112/fact_008; 69127/fact_016; 69171/fact_005; 69174/fact_007–008; 69175/fact_006–007; 69176/fact_001. U těchto bodů je v názvu výslovně uvedeno, že jde o orientační umístění.
+- Nebyla provedena plošná změna dříve existujících souřadnic.
+
+### 7.4 Obsah A, duplicity C, mapové kategorie D a věcné nálezy H
+**Doplněné osobnosti (5):**
+- 69002 — Ladislav Velen ze Žerotína.
+- 69201 — Jan Evangelista Purkyně, Balthasar Hubmaier a Jehuda Löw ben Becalel (Maharal).
+- 69301 — Tomáš Garrigue Masaryk.
+Všech pět má zdroje, polohu a sedm jazykových verzí. Maharalův text byl zpřesněn: tradiční spojení s Mikulovem je uvedeno, ale přesné sídlo a povaha jeho moravského úřadu jsou označeny jako odborně diskutované.
+
+**Opravená geografická přiřazení a duplicity:**
+- Apollonův chrám byl odstraněn z 69006 a obnoven jako 69144/fact_005; oficiální adresa je Chrám Apollo 196, Lednice 691 44. V 69006 zůstává chrám Tří Grácií, jehož evidovaná adresa je Břeclav 69006.
+- Chrám Tří Grácií byl odstraněn z 69144, aby nebyl duplicitně přiřazen k jinému PSČ.
+- Křivé jezero bylo odstraněno z 69201 jako duplicita; ponecháno u 69189.
+- Duplicitní fakt o Neuhausu byl odstraněn z 69186; zůstává v geograficky odpovídajícím záznamu 69181.
+- U 69112/fact_008 byla opravena poloha: dřívější souřadnice patřily památníku bratří Mrštíků v Divákách, nikoli Helenčinu údolí. Nyní je použit pouze orientační bod v Boleradicích a oficiální zdroj městyse.
+
+**Věcná shoda map_category:**
+- Opraveny jasné neshody: 69109/fact_004 → technical_heritage; 69110/fact_007 → personality; 69110/fact_010 → museum; 69111/fact_002 → personality; 69129/fact_006 → historical_monument; 69173/fact_006–007 → technical_heritage.
+- Zbývající kategorie jsou v povolených enum hodnotách; proběhl titulkový/tematický průchod, nikoli samostatná plná odborná revize každého mapového bodu.
+
+### 7.5 Překlady E — strukturálně PASS, sémantika starších textů OTEVŘENÁ
+- Kompletnost všech sedmi jazyků, ID, počty, neprázdnost a synchronizace translations.cs byly ověřeny napříč rozsahem.
+- Sémanticky byly zkontrolovány nové a upravené texty, zejména pět doplněných osobností, opravený text Maharala a nově rozšířený text 69171/fact_005.
+- **Nebylo individuálně přečteno a sémanticky potvrzeno všech 2 604 starších cizojazyčných položek.** Tato část zůstává otevřená a nesmí být označena jako plný jazykový PASS.
+
+### 7.6 Provozní stav
+- Změny byly provedeny cílenými zápisy do jednotlivých přesných PSČ; každý zápis byl následně načten zpět.
+- Nebyla provedena publikace V5, záloha/export, Neon import ani read-only lock.
+- Další bezpečný krok: dokončit sémantickou kontrolu starších překladů a samostatné ověření obsluhujících pošt; teprve poté rozhodnout o případném V5 a záloze.
