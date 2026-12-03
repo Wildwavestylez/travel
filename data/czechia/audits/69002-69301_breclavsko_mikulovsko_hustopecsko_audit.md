@@ -1109,3 +1109,20 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; francouzský a nizozemský termín fact_003 opraven, fact_007 vysvětlen ve všech šesti jazycích a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69189** podle sequence.json. Již uzavřené dávky 69002–69188 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.62 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69189 Bulhary — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala fosilní žebro sirény nalezené při kopání studny, paleolitické a neolitické nálezy, hradiště Pustý zámek, kostel sv. Jiljí a barokní památky na návsi, historické výměry vinic, NPR Křivé jezero, přírodě blízký bypassový rybí přechod na jezu Bulhary a vinařskou akci Hodové toulání po Pulgarských sklepech.
+
+**Oprava fact_003 — boží muka:** francouzské „calvaires“ a nizozemské „wegkruisen“ byly nepřesné ekvivalenty pro drobné sakrální objekty podél cest. Opraveny na „oratoires routiers“ a „wegheiligdommen“. Read-back změn potvrzen.
+
+**Výsledek sémantické kontroly:** 42/42 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají nejistotu a rozsah archeologického využití Pustého zámku, historické výměry vinic, nepřístupnost citlivé NPR Křivé jezero a technickou funkci rybího přechodu jako bypassu kolem jezu a malé vodní elektrárny.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; francouzský a nizozemský překlad božích muk opraven a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69189 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
