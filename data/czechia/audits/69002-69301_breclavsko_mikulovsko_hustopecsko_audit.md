@@ -875,3 +875,20 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69165 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.48 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69167 Šakvice — 3 fakta / 18 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všechna tři česká master fakta byla porovnána se šesti cizojazyčnými verzemi. Kontrola zahrnovala gotické jádro kostela sv. Barbory a požár roku 1801, barokní sousoší sv. Jana Nepomuckého se žebračkou a další plastiky na návsi Dědina a bronzový meč z velatické kultury střední doby bronzové nalezený v poloze Kopce.
+
+**Oprava fact_002 — anglický překlad žebračky:** anglické „supplicant“ bylo příliš obecné a nevyjadřovalo konkrétní postavu žebračky v sousoší. Titulek i text byly opraveny na „beggar woman“. Oprava byla ověřena read-backem.
+
+**Výsledek sémantické kontroly:** 18/18 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají datace kostela a zvonů, ikonografii zpovědi královny Žofie i archeologickou klasifikaci bronzového meče. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 3/3 faktů; všech sedm jazyků má tři odpovídající položky; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 18/18 cizojazyčných odstavců sémanticky zkontrolováno; anglický titulek a text fact_002 opraveny a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69168** podle sequence.json. Již uzavřené dávky 69002–69167 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
