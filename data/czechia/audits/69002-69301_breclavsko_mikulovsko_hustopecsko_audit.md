@@ -440,3 +440,18 @@ Všech deset českých master faktů bylo individuálně porovnáno se všemi š
 **Výsledek dávky:** 60/60 cizojazyčných odstavců sémanticky zkontrolováno; 1 španělský text a titulek opraveny a read-back ověřeny. Bez změny českých master textů a souřadnic.
 
 **Přesný další krok:** pokračovat sekvenčně na **69121** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69112 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.23 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69121 Sedlec — 9 faktů / 54 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala dějiny osídlení a moravsko-rakouské hranice, kostel sv. Víta, sirné lázně, panský areál a sýpku, Portzinsel/Tichý ostrov, rybník Nesyt, NPR Slanisko u Nesytu, vinařskou krajinu a vazbu na CHKO Pálava a biosférickou rezervaci Dolní Morava.
+
+**Výsledek sémantické kontroly:** 54/54 cizojazyčných odstavců zachovává význam českých master textů, data, osoby a geografické souvislosti. Místní historický termín „fojtství“ je ve francouzštině, italštině a nizozemštině ponechán jako vlastní historický pojem, ale bezprostředně vysvětlen jako sídlo správce panství; ostatní jazyky používají srozumitelný ekvivalent. Nebyla zjištěna významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 9/9 faktů; všech sedm jazyků má devět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69122** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69121 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
