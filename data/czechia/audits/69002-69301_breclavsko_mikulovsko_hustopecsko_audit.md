@@ -455,3 +455,18 @@ Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými 
 **Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69122** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69121 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.24 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69122 Pasohlávky — 9 faktů / 54 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala historické osídlení a charvátskou komunitu, kostel sv. Anny a místní hody, římské vojenské ležení na Hradisku u Mušova, knížecí germánský hrob, Novomlýnské nádrže a zánik Mušova, kostel sv. Linharta, Věstonickou nádrž a mokřadní lokality, Aqualand Moravia a novokřtěnce v Pasohlávkách.
+
+**Výsledek sémantické kontroly:** 54/54 cizojazyčných odstavců zachovává význam českých master textů, chronologii, historické pojmy, osoby a geografické souvislosti. Fact_009 byl zvlášť zkontrolován ve všech šesti jazycích: novokřtěnci jsou správně přeloženi jako Täufer / Anabaptists / anabaptistas / anabaptistes / anabattisti / wederdopers a je vysvětlen jejich důraz na křest dospělých a společný náboženský život. Nebyla zjištěna významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 9/9 faktů; všech sedm jazyků má devět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69123** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69122 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
