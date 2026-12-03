@@ -941,3 +941,20 @@ Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými 
 **Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; fact_005 doplněn ve všech šesti jazycích a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69172 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.52 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69173 Krumvíř — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala první písemnou zmínku z roku 1350 a doložený vinný desátek až od roku 1723, kostel sv. Bartoloměje, muzeum v usedlosti č. p. 213, festival Kraj beze stínu, přírodní památku Louky pod Kumstátem, lokální železnici Čejč–Ždánice a jedinou adresu v části Dambořice vedenou pod PSČ 69173 – historické místo Kunštátského mlýna.
+
+**Doplnění fact_001 a fact_004:** do všech šesti překladů fact_001 bylo doplněno vysvětlení pojmu žudro jako zdobeného vstupního portiku/portálu tradičních jihomoravských vinných sklepů. Do všech šesti překladů fact_004 bylo doplněno vysvětlení soutěže verbířů jako vystoupení tanečníků verbuňku, tradičního verbuňkového/rekrutačního tance ze Slovácka.
+
+**Výsledek sémantické kontroly:** 42/42 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají důležité omezení, že středověká vinařská tradice není doložena před rokem 1723, historické a kulturní souvislosti festivalu, chráněné stepní druhy, časovou osu železničního provozu a nepřístupnost místa Kunštátského mlýna. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; fact_001 a fact_004 doplněny ve všech šesti jazycích a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69174** podle sequence.json. Již uzavřené dávky 69002–69173 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
