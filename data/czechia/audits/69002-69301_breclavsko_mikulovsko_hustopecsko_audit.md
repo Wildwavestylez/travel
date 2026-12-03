@@ -909,3 +909,18 @@ Všechna čtyři česká master fakta byla porovnána se šesti cizojazyčnými 
 **Výsledek dávky:** 24/24 cizojazyčných odstavců sémanticky zkontrolováno; francouzský, italský a nizozemský titulek a text fact_004 opraveny a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69171** podle sequence.json. Již uzavřené dávky 69002–69168 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.50 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69171 Diváky — 6 faktů / 36 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala středověké Diváky a jezuitskou rezidenci, útočiště mladých židovských přeživších holokaustu po roce 1945, bratry Aloise a Viléma Mrštíkovy a literární Habrůvku, halštatské hradiště Burberk, Schallerův smírčí kříž z roku 1663 a archeologické a církevní dějiny Nikolčic v rámci stejného poštovního obvodu.
+
+**Výsledek sémantické kontroly:** 36/36 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají rozlišení mezi doloženou zmínkou z roku 1237 a falzem s datem 1210, poválečné využití zámku jako útočiště pro mladé židovské přeživší, literární transformaci Diváků na Habrůvku, archeologickou klasifikaci Burberku a nejistotu historického podání o Schallerově smrti. Texty o Nikolčicích jsou záměrně ponechány v tomto PSČ, protože spadají do stejného poštovního obvodu.
+
+**Výsledek mechanické kontroly:** 6/6 faktů; všech sedm jazyků má šest odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69172** podle sequence.json. Již uzavřené dávky 69002–69171 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
