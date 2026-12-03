@@ -274,3 +274,27 @@ Každý český master text byl individuálně porovnán se všemi šesti jazyko
 **Přesný další krok:** pokračovat v sekvenční sémantické revizi od dalšího nedokončeného PSČ po dávce 69103, tedy **69104** (v sequence následuje 69105, poté 69106? ověřit přes sequence před pokračováním; nepředpokládat neexistující PSČ). Neopakovat uzavřenou dávku 69002–69103 ani hotovou sémantickou kontrolu 69201. Poštovní sídla byla v oddílu 7.10 ověřena jako kontrola všech 57; neotvírat znovu bez konkrétního nového důkazu.
 
 Celkový rozsah zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.14 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69104 Přítluky — 6 faktů / 36 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech šest českých master faktů bylo jednotlivě porovnáno se všemi šesti jazykovými verzemi. Kontrola zahrnovala historické údaje, místní názvy, národopisné termíny, geografické nuance, přírodní a archeologické souvislosti a významová omezení.
+
+**Cílená oprava v Supabase:**
+- **fact_001 — kostel sv. Markéty, zvonice a boží muka:** ve španělštině bylo nepřesné „pilares religiosos“ nahrazeno výrazem „humilladeros“, který odpovídá českým božím mukám / wayside shrines. Ostatní jazykové verze správně zachovávaly význam.
+- Oprava byla zapsána pouze do CZ/69104/translations.es/facts/fact_001 a potvrzena read-backem.
+
+**Bez nutnosti opravy:**
+- **fact_002 — krojované hody a verbuňk:** všech šest verzí zachovává místní krojové prvky, názvy „obršlák“, „kotúč“, „húseňáček“, význam chasy a informaci o Zdeňku Nečasovi a soutěži v roce 2025.
+- **fact_003 — vinařská tradice:** překlady zachovávají historickou vazbu na velehradský klášter, Lichtenštejny, Veltlínské zelené a výsadu týkající se desátku z červeného vína.
+- **fact_004 — slovanské mohyly a pravěké osídlení:** zachovány datace 5.–7. století, počet mohyl a žárových hrobů, pozdější kostrové pohřby i další archeologické horizonty.
+- **fact_005 — Přítlucká hora a rozhledna Maják:** zachovány výška kopce i rozhledny, počet schodů, výhledy a znovuotevření v roce 2025.
+- **fact_006 — Mahenovo jezero / Panvást:** překlady zachovávají rozlohu, vazbu na EVL Niva Dyje, přírodní hodnoty a názvy botanických druhů i menších vod.
+
+**Výsledek mechanické kontroly:** 6/6 faktů; všech sedm jazyků má šest odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category; 0 null poloh. Všechny faktové ID jsou zachovány. Nebyla provedena změna českých master textů ani souřadnic.
+
+**Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; 1 jazykový text opraven a read-back ověřen. Bez změny zůstává stav celého rozsahu **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**.
+
+**Přesný další krok:** pokračovat sekvenčně na **69105** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69104 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
