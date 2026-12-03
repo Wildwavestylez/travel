@@ -667,3 +667,20 @@ Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými 
 **Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; tři tematické doplňky zapsány do odpovídajících překladů a ověřeny read-backem. Bez změny českých master textů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69145** podle sequence.json. Již uzavřené dávky 69002–69144 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.36 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69145 Podivín — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala raně středověký hrad a královská privilegia Podivína, soužití křesťanské, židovské a novokřtěnecké komunity, rybářský cech a knihu z roku 1717, kostel sv. Petra a Pavla, židovský hřbitov a obřadní síň, Janův hrad/Janohrad v katastru Podivína, železniční stanici na trati Břeclav–Brno a kapli Cyrilka.
+
+**Oprava fact_002 — španělský název novokřtěnců:** španělské „habanos“ znamenalo doutníky. Bylo nahrazeno výrazem „huteritas“, který odpovídá huteritům/anabaptistům. Oprava byla ověřena read-backem.
+
+**Výsledek sémantické kontroly:** 42/42 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají nejistotu přesné polohy hradu zmiňovaného roku 1067, historickou chronologii, údaje o židovském hřbitově, katastrální příslušnost Janova hradu a lokální tradici o cihle z Cyriliky a Národním divadle. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; jeden španělský překlad fact_002 opraven a read-back ověřen. Bez změny českých master textů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69145 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
