@@ -298,3 +298,18 @@ Všech šest českých master faktů bylo jednotlivě porovnáno se všemi šest
 **Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; 1 jazykový text opraven a read-back ověřen. Bez změny zůstává stav celého rozsahu **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**.
 
 **Přesný další krok:** pokračovat sekvenčně na **69105** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69104 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.15 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69105 Zaječí — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo individuálně porovnáno se všemi šesti jazykovými verzemi. Kontrola zahrnovala vinařskou terminologii a historické souvislosti, opevněný kostel, změnu obyvatelstva po roce 1945, místní krojové tradice a hodové právo, rozhlednu, železniční historii a archeologické nálezy.
+
+**Výsledek sémantické kontroly:** všech 42 cizojazyčných odstavců významově odpovídá českým master textům. Nebyla zjištěna záměna jazyka, vynechání zásadního tvrzení, převrácení významu ani chyba vyžadující opravu. Stylistické rozdíly nebyly důvodem k zásahu.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category; 0 null poloh. Všechny faktové ID jsou zachovány. Nebyla provedena změna databázového záznamu.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; 0 oprav. Stav celého rozsahu zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**.
+
+**Přesný další krok:** pokračovat sekvenčně na **69106** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69105 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
