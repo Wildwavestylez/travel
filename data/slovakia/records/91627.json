@@ -18,9 +18,9 @@
       "category": "heritage_and_monuments",
       "priority": "A",
       "sources": [
-        "s1",
-        "s2",
-        "s3"
+        "https://www.castkovce.sk/obec-2/historia-obce/?lang=sk&zmena-vzhladu=1",
+        "https://www.castkovce.sk/obec-2/vyznamne-pamiatky-v-obci/",
+        "https://www.pamiatkynaslovensku.sk/castkovce"
       ],
       "map_category": "architecture",
       "location": {
@@ -40,7 +40,7 @@
       "category": "history",
       "priority": "A",
       "sources": [
-        "s4"
+        "https://www.archeologickemuzeum.sk/swift_data/source/archeologicke_muzeum/zborniky/z34/6-Godis-Javorek.pdf"
       ],
       "map_category": "archaeological_site",
       "location": null
@@ -52,9 +52,9 @@
       "category": "people",
       "priority": "B",
       "sources": [
-        "s3",
-        "s5",
-        "s6"
+        "https://www.pamiatkynaslovensku.sk/castkovce",
+        "https://kapitula.sk/wp-content/uploads/2021/12/kapitula-3-2014.pdf",
+        "https://www.slovensko.sk/sk/lokality/_99535d1f-c605-49de-b566-0c6c095c5bbd"
       ],
       "map_category": "personality",
       "location": {
@@ -74,8 +74,8 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s2",
-        "s7"
+        "https://www.castkovce.sk/obec-2/vyznamne-pamiatky-v-obci/",
+        "https://www.krizom-krazom.online/zvonica-v-castkovciach/"
       ],
       "map_category": "religious_site",
       "location": {
@@ -95,8 +95,8 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s8",
-        "s9"
+        "https://www.castkovce.sk/obec-2/historia-obce/?lang=sk&zmena-vzhladu=1",
+        "https://poi.oma.sk/w61273624"
       ],
       "map_category": "religious_site",
       "location": {
@@ -116,7 +116,7 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s1"
+        "https://www.castkovce.sk/obec-2/historia-obce/?lang=sk&zmena-vzhladu=1"
       ],
       "map_category": "historical_monument",
       "location": null
@@ -139,67 +139,51 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "Obec Častkovce – História obce",
       "url": "https://www.castkovce.sk/obec-2/historia-obce/?lang=sk&zmena-vzhladu=1",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Obec Častkovce – Významné pamiatky v obci",
       "url": "https://www.castkovce.sk/obec-2/vyznamne-pamiatky-v-obci/",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Pamiatky na Slovensku – Častkovce",
       "url": "https://www.pamiatkynaslovensku.sk/castkovce",
       "type": "specialist"
     },
     {
-      "id": "s4",
       "title": "Godiš – Javorek: Odetá slnkom – pozoruhodný hrob z kosziderského obdobia v Častkovciach, Zborník SNM, Archeológia 34 (2024)",
       "url": "https://www.archeologickemuzeum.sk/swift_data/source/archeologicke_muzeum/zborniky/z34/6-Godis-Javorek.pdf",
       "type": "museum"
     },
     {
-      "id": "s5",
       "title": "Kapitula – Ján Anton de Réva (Révay), 1748–1806",
       "url": "https://kapitula.sk/wp-content/uploads/2021/12/kapitula-3-2014.pdf",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Slovensko.sk – Lokality: Častkovce",
       "url": "https://www.slovensko.sk/sk/lokality/_99535d1f-c605-49de-b566-0c6c095c5bbd",
       "type": "official"
     },
     {
-      "id": "s7",
       "title": "Krížom-krážom Slovenskom – Zvonica v Častkovciach",
       "url": "https://www.krizom-krazom.online/zvonica-v-castkovciach/",
       "type": "specialist"
     },
     {
-      "id": "s8",
-      "title": "Obec Častkovce – História obce, výstavba kostela 1991–1992",
-      "url": "https://www.castkovce.sk/obec-2/historia-obce/?lang=sk&zmena-vzhladu=1",
-      "type": "official"
-    },
-    {
-      "id": "s9",
       "title": "OMA – Kostol Sedembolestnej Panny Márie, Častkovce",
       "url": "https://poi.oma.sk/w61273624",
       "type": "other"
     },
     {
-      "id": "s10",
       "title": "Úrad pre verejné obstarávanie – Profil obstarávateľa Obec Častkovce",
       "url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-profilov/detail/4646?cHash=669a8ee435740f8ac684de7d19cb85eb&tx_web2pdf_pi1%5Baction%5D=generatePdfLink&tx_web2pdf_pi1%5Bargument%5D=printPage&tx_web2pdf_pi1%5Bcontroller%5D=Pdf",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "PSČ Častkovce 916 27 – pscpsc.eu",
       "url": "https://www.pscpsc.eu/sk/postove-smerovacie-cislo/castkovce%2C916-27",
       "type": "other"
