@@ -328,3 +328,24 @@ Všech dvanáct českých master faktů bylo individuálně porovnáno se všemi
 **Výsledek dávky:** 72/72 cizojazyčných odstavců sémanticky zkontrolováno; 0 oprav. Stav celého rozsahu zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**.
 
 **Přesný další krok:** pokračovat sekvenčně na **69107** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69106 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.17 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69107 Němčičky — 13 faktů / 78 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech třináct českých master faktů bylo individuálně porovnáno se všemi šesti jazykovými verzemi. Kontrola zahrnovala historické dějiny obce, vinařství a habánskou komunitu, ovocnářství, rukopis horenského práva, folklorní tradice, sakrální a technické dědictví, památný strom, nově rozpoznané archeologické ohrazení, lyžařský areál a chráněnou přírodu.
+
+**Opravy sémantických a faktografických nepřesností v překladech:**
+- **fact_002 — habáni:** ve španělštině bylo chybné „habanos“ (významově doutníky) opraveno na „huteritas“, tedy huterity/anabaptisty.
+- **fact_008 — kaplička U Větřáka a větrný mlýn:** ve všech šesti jazycích byla datace kapličky opravena z „první třetiny 18. století“ na „polovinu 18. století“, podle českého masteru. V němčině byla navíc opravena chybná informace o zániku mlýna na počátku 20. století; nyní je uvedeno doložené rozebrání roku 1922 Františkem Komárkem z domu č. 69.
+- **fact_012 — Jesličky:** v nizozemštině byl botanický název třemdavy bílé chybně přeložen jako „gewone es“ (jasan); opraven na „vuurwerkplant“.
+- **fact_013 — Nosperk:** ve všech šesti jazycích byla opravena gramaticky chybná vazba data vyhlášení 9. října 1986.
+
+Všechny změny byly zapsány pouze do jazykových verzí faktů v přesném řádku CZ/69107. Následný cílený read-back potvrdil opravené pasáže, data a jazykové texty.
+
+**Výsledek mechanické kontroly:** 13/13 faktů; všech sedm jazyků má 13 odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 78/78 cizojazyčných odstavců sémanticky zkontrolováno; 14 jazykových odstavců opraveno a read-back ověřeno. Stav celého rozsahu zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**.
+
+**Přesný další krok:** pokračovat sekvenčně na **69108** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69107 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
