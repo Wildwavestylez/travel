@@ -830,3 +830,18 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; fact_001 a fact_005 doplněny ve všech šesti jazycích a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69163** podle sequence.json. Již uzavřené dávky 69002–69162 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.45 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69163 Velké Němčice — 8 faktů / 48 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala archeologické lokality a hrdelní právo, zámek Zikmunda Heldta, kostel sv. Václava a Víta, renesanční pivovar, Furchův mlýn a výrobu kytar, slanomilný mokřad Plácky, přirozené meandry Svratky a příchod habánů s luteránskou tiskárnou Václava Zázvorky.
+
+**Výsledek sémantické kontroly:** 48/48 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají význam hrdelního práva jako jurisdikce nad hrdelními zločiny, historické období pivovaru, průmyslovou kontinuitu Furch Guitars, ekologické charakteristiky halofilního mokřadu i náboženský kontext habánů a luteránské tiskárny. Nebyla zjištěna významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 8/8 faktů; všech sedm jazyků má osm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69164** podle sequence.json. Již uzavřené dávky 69002–69163 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
