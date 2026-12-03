@@ -143,8 +143,8 @@ Všech pět má zdroje, polohu a sedm jazykových verzí. Maharalův text byl zp
 
 ### 7.6 Provozní stav
 - Změny byly provedeny cílenými zápisy do jednotlivých přesných PSČ; každý zápis byl následně načten zpět.
-- Nebyla provedena publikace V5, záloha/export, Neon import ani read-only lock.
-- Další bezpečný krok: dokončit sémantickou kontrolu starších překladů a samostatné ověření obsluhujících pošt; teprve poté rozhodnout o případném V5 a záloze.
+- Sémantická kontrola překladů a ověření obsluhujících pošt jsou dokončeny pro celý rozsah sekvence 69002–69301.
+- Nebyla provedena publikace V5, záloha/export, Neon import ani read-only lock; tyto provozní kroky zůstávají samostatným rozhodnutím a nebyly součástí tohoto auditu.
 
 
 ### 7.7 Prioritní následná kontrola — 2026-12-02
@@ -1143,3 +1143,24 @@ Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými ver
 **Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; francouzský a nizozemský překlad božích muk opraven a read-back ověřen.
 
 **Přesný další krok:** provést kontrolu úplnosti celé sekvence 69002–69301 a potvrdit, že žádné PSČ nebylo vynecháno. Již uzavřené dávky neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.64 Závěrečný souhrn úplnosti a globální validace — 2026-12-03
+
+**Rozsah:** všechny záznamy uvedené v aktuálním `data/czechia/sequence.json` v intervalu 69002–69301.
+
+**Úplnost sekvence:** 57/57 poštovních kódů má v Supabase právě jeden odpovídající záznam a každý záznam má samostatnou auditní kontrolu. Kódy 69161, 69190 a další mezery v číselné řadě nejsou v sekvenci; nebyly uměle vytvářeny. Kód 69201 byl zkontrolován a tematicky doplněn v oddílu 7.13, posledním záznamem sekvence je 69301. V rozsahu sekvence nejsou žádné kódy 694xx.
+
+**Obsahový rozsah:** 437 českých master faktů a 2 622 cizojazyčných odstavců (de, en, es, fr, it, nl) prošlo sémantickou kontrolou. Všechny jazykové verze zachovávají odpovídající počet faktů; nebyla nalezena prázdná pole title/text.
+
+**Globální mechanická validace proti aktuálnímu `schema.json`:**
+- 57/57 záznamů, 57/57 unikátních poštovních kódů.
+- 437 faktů; 0 českých master textů kratších než 350 znaků nebo prázdných.
+- 0 neplatných kategorií, map_category nebo priorit.
+- 0 faktů bez zdroje; 0 neplatných URL ve zdrojích.
+- 0 neplatných nebo neúplných geografických poloh; všechny polohy mají povolený typ a accuracy a souřadnice v platném rozsahu.
+- 0 chybných jazykových struktur, 0 prázdných překladových titulků/textů a 0 duplicitních ID faktů.
+
+**Závěrečný stav:** `STRUCTURAL AUDIT PASS / GEOGRAPHY PASS WITH DOCUMENTED APPROXIMATE POINTS / CONTENT REVIEW PASS`. Historické a archeologické polohy, které jsou v datech výslovně vedeny jako přibližné nebo reprezentativní, zůstávají označeny podle své skutečné míry jistoty; nebyly svévolně zpřesňovány.
+
+**Provozní omezení:** V5, záloha/export, Neon import a read-only lock nebyly spuštěny. Tyto kroky vyžadují samostatné rozhodnutí a nejsou automatickým důsledkem dokončení obsahového auditu.
