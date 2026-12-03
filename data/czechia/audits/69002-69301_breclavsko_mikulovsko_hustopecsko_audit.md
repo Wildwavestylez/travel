@@ -504,3 +504,20 @@ Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými ver
 **Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; jedna tematická kategorie opravena a read-back ověřen. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69125** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69124 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.27 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69125 Vranovice — 6 faktů / 36 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala pravěké pohřebiště kultury zvoncových pohárů, první zmínku obce, železniční trať a srážku vlaků roku 1839, kostel Navštívení Panny Marie, kostnici, sochu sv. Floriána a evropsky významnou lokalitu Vranovický a Plačkův les.
+
+**Cílená oprava fact_006 — chybný druh obojživelníka:** český master uvádí skokana ostronosého (*Rana arvalis*). Německý překlad „Moorfrosch“ byl správný, ale anglické „agile frog“, španělské „rana ágil“, francouzské „grenouille agile“, italské „rana agile“ a nizozemské „bruine kikker“ označovaly jiný druh. V pěti jazycích byly názvy opraveny na moor frog, rana de los pantanos, grenouille des champs, rana arvalis a heikikker. Do zdrojů fact_006 byl doplněn EPPO Global Database, který uvádí druh *Rana arvalis* a jeho vícejazyčná běžná jména: https://gd.eppo.int/taxon/RANSAR. Všechny změny byly ověřeny read-backem.
+
+**Výsledek sémantické kontroly:** 36/36 cizojazyčných odstavců zkontrolováno; pět chybných druhových názvů opraveno. Ostatní překlady správně zachovávají význam, historická data, místní názvy i kontext. U železniční srážky zůstává zachováno omezení „podle obecních pramenů“, nikoli nepodložené absolutní tvrzení.
+
+**Výsledek mechanické kontroly:** 6/6 faktů; všech sedm jazyků má šest odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; pět jazykových názvů druhu opraveno, zdroj doplněn a read-back ověřen. Bez změny českých master textů a souřadnic.
+
+**Přesný další krok:** pokračovat sekvenčně na **69126** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69125 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
