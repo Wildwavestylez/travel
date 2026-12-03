@@ -1020,3 +1020,20 @@ Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými ver
 **Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; tři překlady názvu orla mořského zpřesněny a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69182** podle sequence.json. Již uzavřené dávky 69002–69181 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.57 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69182 Novosedly — 8 faktů / 48 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala středověké Novosedly/Neusiedel a povýšení na městečko, románské jádro kostela sv. Oldřicha a kapli sv. Rocha, mariánský sloup a drobnou sakrální architekturu, vinařské lisovny a sklepní kolonii Na jámě, naučnou stezku Stará hora, přírodní památku Slanisko Novosedly, muzeum československého opevnění U Starého lomu a nález starobronzového pohřebiště v centru obce.
+
+**Oprava fact_003 — boží muka:** španělské „cruces de camino“, francouzské „calvaires“ a nizozemské „wegkruisen“ označovaly silniční kříže, nikoli drobné sakrální objekty typu boží muka. Opraveny na „humilladeros“, „oratoires routiers“ a „wegheiligdommen“. Read-back změn potvrzen.
+
+**Výsledek sémantické kontroly:** 48/48 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají dataci a rozsah ochrany slaniska, technické parametry řopíku A–160, sezónní návštěvní režim muzea a opatrné vymezení starobronzového pohřebiště, jehož celý rozsah nebylo možné výkopem ověřit.
+
+**Výsledek mechanické kontroly:** 8/8 faktů; všech sedm jazyků má osm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; tři překlady termínu boží muka opraveny a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69183** podle sequence.json. Již uzavřené dávky 69002–69182 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
