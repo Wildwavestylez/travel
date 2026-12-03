@@ -779,3 +779,20 @@ Všech pět českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 30/30 cizojazyčných odstavců sémanticky zkontrolováno; všech šest překladů fact_001 doplněno a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69155** podle sequence.json. Již uzavřené dávky 69002–69154 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.42 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69155 Moravská Nová Ves — 6 faktů / 36 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala založení Waltersdorfu velehradskými cisterciáky, kostel sv. Jakuba Staršího a barokní sochařskou výzdobu, tornádo z 24. června 2021 a obnovu centra, podlužácké folklorní soubory a slavnosti a Neoveská jezera s vinařskými uličkami.
+
+**Oprava fact_004 — dokončené přemístění knihovny:** původní překlady vyjadřovaly pouze výběr nové lokality nebo budoucí umístění knihovny. Český master uvádí, že po zničení původní budovy byla knihovna přesunuta do nového objektu v centru. Všech šest překladů bylo upraveno tak, aby popisovalo dokončené přestěhování, nikoli plán.
+
+**Výsledek sémantické kontroly:** 36/36 cizojazyčných odstavců zkontrolováno; všechny zachovávají dataci založení, sakrální a folklorní kontext i přesnou chronologii tornáda a obnovy. Oprava fact_004 byla ověřena read-backem.
+
+**Výsledek mechanické kontroly:** 6/6 faktů; všech sedm jazyků má šest odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; fact_004 opraven ve všech šesti jazycích a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69156** podle sequence.json. Již uzavřené dávky 69002–69155 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
