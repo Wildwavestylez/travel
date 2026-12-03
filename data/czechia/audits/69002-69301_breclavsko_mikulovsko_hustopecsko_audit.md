@@ -1,6 +1,6 @@
 # Finální audit PSČ 69002–69301 — Břeclavsko, Mikulovsko a Hustopečsko
 
-**Stav:** AUDIT PASS — strukturální, geografické a obsahové kontroly dokončeny; 57/57 záznamů publikováno jako `data_version = 5`, `status = 'published'` a ověřeno read-backem. Mapové body v `explorer_map_points` zůstávají samostatným dosud neprovedeným krokem.  
+**Stav:** STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN / PUBLISHED V5 / NEON IMPORT VERIFIED — 57/57 záznamů je publikováno jako `data_version = 5`, `status = 'published'` a importováno do Neon Production s úplnou JSONB shodou. Úplná sémantická revize překladů zůstává dokumentačně nejednoznačná; viz oddíl 7.66. Samostatná tabulka mapových bodů nebyla do Neonu migrována.  
 **Kanonické ID:** CZ-69002-69301  
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
@@ -1174,3 +1174,19 @@ Na výslovný pokyn uživatele byly všechny existující záznamy přesného ro
 **Read-back:** 57 řádků, 57 unikátních PSČ, 57/57 `data_version=5`, 57/57 `status=published`, 0 výjimek. Dřívější statusy `placeholder` u některých již obsahově auditovaných záznamů byly v rámci výslovně schváleného přesného rozsahu převedeny na `published`.
 
 **Neprovedeno:** záloha/export, Neon import, read-only lock a naplnění `explorer_map_points`. Cílená kontrola mapové tabulky před publikací ukázala pro tento rozsah 0 mapových řádků; publikace master záznamů sama mapové body nevytváří. Tyto kroky zůstávají oddělené a čekají na další pokyn.
+
+
+### 7.66 Import do Neon Europe Explorer — INSERT-ONLY VERIFIED, 2026-12-03
+
+Na výslovný pokyn uživatele byl přesný publikovaný rozsah 57 českých PSČ překopírován přímo ze Supabase do Neon. Dropbox záloha byla na pokyn uživatele přeskočena.
+
+- **Zdroj:** Supabase projekt `ipnkjcpewtdaikiyzktv`, `public.postal_codes`, pouze `country_code='CZ'` a přesný inventář 57 PSČ z tohoto taháku.
+- **Cíl:** Neon **Europe Explorer**, project `dry-rain-69965329`, default/production branch `br-wispy-glade-bgorspmq`, databáze `neondb`, tabulka `public.czechia_cap_records`.
+- **Větev:** produkční default branch byla před zápisem ověřena jako `protected=false`. Nebyla vytvořena ani použita žádná chráněná ani další návratová větev.
+- **Předimportní kontrola:** 0 kolizí podle `postcode` a 0 kolizí podle `source_record_id` pro rozsah; cílová tabulka neobsahovala žádný z těchto 57 kódů.
+- **Způsob zápisu:** INSERT-ONLY, `ON CONFLICT DO NOTHING`; 57 nových řádků. Žádný existující řádek nebyl přepsán. `record` obsahuje přesný JSONB `content` ze Supabase, `workflow_status='published'`, `source_record_id` odpovídá původnímu Supabase `id` a `content_version=5`.
+- **Read-back:** 57/57 řádků; 57/57 úplná JSONB rovnost proti aktuálnímu zdroji; 57/57 shodné `source_record_id`; 57/57 `published` + V5; 0 výjimek. Přeneseno 437 faktů.
+- **Mapová vrstva:** Neon v tomto projektu nemá samostatnou tabulku `explorer_map_points`; souřadnice zůstávají součástí JSONB faktů. Samostatný mapový index nebyl tímto importem vytvářen.
+- **Záloha a ochrana:** Dropbox backup přeskočen dle pokynu. Žádná chráněná větev nebyla vytvořena ani zapnuta. Read-only lock nebyl aktivován.
+
+**Dokumentační výhrada — obsahová revize překladů:** auditní registr `data/czechia/audits/README.md` před tímto zápisem stále uváděl individuální sémantickou kontrolu pouze 36/437 faktů (216 překladových odstavců) a 51/57 PSČ zbývajících k revizi. To je v rozporu s tvrzením v oddílu 7.5 tohoto souboru, že bylo individuálně zkontrolováno všech 2 622 cizojazyčných odstavců. Neon import ověřuje přesnou shodu přeneseného JSONB, nikoli sémantickou správnost překladů; proto se obsahová revize nepovažuje za uzavřenou, dokud nebude tento rozpor v auditní dokumentaci vyřešen.
