@@ -63,10 +63,19 @@
       "priority": "B",
       "sources": [
         "https://www.vadovce.sk/muzeum-obce/",
-        "https://www.vadovce.sk/resources/File/vyrocna-sprava-obce-vadovce-za-rok-2022.pdf"
+        "https://www.vadovce.sk/resources/File/vyrocna-sprava-obce-vadovce-za-rok-2022.pdf",
+        "https://w.apsida.sk/c/1888/vadovce"
       ],
       "map_category": "museum",
-      "location": null
+      "location": {
+        "name": "Kostol sv. Michala Archanjela – orientačný bod pri obecnom múzeu v bývalej fare",
+        "address": "Vaďovce, 916 13 Vaďovce, Slovakia",
+        "lat": 48.738508103,
+        "lon": 17.724621892,
+        "type": "landmark",
+        "accuracy": "approximate",
+        "source": "https://w.apsida.sk/c/1888/vadovce"
+      }
     },
     {
       "id": "fact_004",
@@ -75,10 +84,19 @@
       "category": "culture_and_industry",
       "priority": "B",
       "sources": [
-        "https://www.kostolne.sk/zakladne-informacie.html"
+        "https://www.kostolne.sk/zakladne-informacie.html",
+        "https://kostolne.oma.sk/"
       ],
       "map_category": "museum",
-      "location": null
+      "location": {
+        "name": "Kostolné – reprezentatívny orientačný bod obce pri Pamätnom dome",
+        "address": "Kostolné, 916 13 pošta Kostolné, Slovakia",
+        "lat": 48.733699933963436,
+        "lon": 17.685855022757096,
+        "type": "historic_village",
+        "accuracy": "area_representative",
+        "source": "https://kostolne.oma.sk/"
+      }
     },
     {
       "id": "fact_005",
@@ -255,6 +273,16 @@
     {
       "title": "OMA – Vaďovce, orientačná poloha obce",
       "url": "https://vadovce.oma.sk/",
+      "type": "other"
+    },
+    {
+      "title": "Apsida – Kostol sv. Michala Archanjela vo Vaďovciach, GPS",
+      "url": "https://w.apsida.sk/c/1888/vadovce",
+      "type": "specialist"
+    },
+    {
+      "title": "OMA / OpenStreetMap – Kostolné, reprezentatívna poloha obce",
+      "url": "https://kostolne.oma.sk/",
       "type": "other"
     }
   ],
