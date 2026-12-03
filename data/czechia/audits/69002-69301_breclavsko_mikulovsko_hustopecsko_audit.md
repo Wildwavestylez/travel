@@ -860,3 +860,18 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69165** podle sequence.json. Již uzavřené dávky 69002–69164 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.47 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69165 Křepice — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala kostel sv. Bartoloměje a tři historické zvony, barokní sochu sv. Jana Nepomuckého, poutní místo U Svaté s pramenem a křížovou cestou, památník Bratislavsko-brněnské operace na Čertoraji, keltské nálezy z doby laténské, paleolitické nálezy aurignacienu ze Starých hor a obnovu místního kroje prostřednictvím Křepické chasy.
+
+**Výsledek sémantické kontroly:** 42/42 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají datace zvonů, ikonografii sochy, živou poutní tradici, nedokončený status monumentálního památníku, rozdíl mezi laténským a aurignackým osídlením i skutečnost, že obnova kroje je současnou komunitní iniciativou. Nebyla zjištěna významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69165 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
