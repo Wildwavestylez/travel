@@ -924,3 +924,20 @@ Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými v
 **Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69172** podle sequence.json. Již uzavřené dávky 69002–69171 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.51 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69172 Klobouky u Brna — 9 faktů / 54 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala Kašnice a založení reformovanými evangelíky roku 1785, větrný mlýn na severním okraji Klobouk, zámek a osobnosti spojené s městečkem, kapli sv. Barbory, městské muzeum a výstavu z roku 1903, Bohumilice, raně středověké hradiště v Morkůvkách, stíhacího pilota Františka Peřinu a přírodní rezervaci Hrádek.
+
+**Doplnění fact_005:** do všech šesti překladů byla doplněna srozumitelná identifikace historické „České cesty“ jako středověké obchodní trasy procházející regionem. Původní překlady ponechávaly název bez vysvětlení.
+
+**Výsledek sémantické kontroly:** 54/54 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají reformované vyznání zakladatelů Kašnic, funkční stav větrného mlýna, chronologii muzea, nejistotu datace raně středověkého hradiště, vojenskou kariéru Františka Peřiny v RAF i ekologický význam Hrádku. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 9/9 faktů; všech sedm jazyků má devět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; fact_005 doplněn ve všech šesti jazycích a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69172 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
