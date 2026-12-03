@@ -116,10 +116,19 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "https://www.castkovce.sk/obec-2/historia-obce/?lang=sk&zmena-vzhladu=1"
+        "https://www.castkovce.sk/obec-2/historia-obce/?lang=sk&zmena-vzhladu=1",
+        "https://castkovce.oma.sk/c/36"
       ],
       "map_category": "historical_monument",
-      "location": null
+      "location": {
+        "name": "Historické jadro Častkoviec – orientačný bod obce",
+        "address": "Častkovce, 916 27 Častkovce, Slovakia",
+        "lat": 48.6890806,
+        "lon": 17.7826783,
+        "type": "historic_settlement",
+        "accuracy": "area_representative",
+        "source": "https://castkovce.oma.sk/c/36"
+      }
     }
   ],
   "photo": null,
@@ -186,6 +195,11 @@
     {
       "title": "PSČ Častkovce 916 27 – pscpsc.eu",
       "url": "https://www.pscpsc.eu/sk/postove-smerovacie-cislo/castkovce%2C916-27",
+      "type": "other"
+    },
+    {
+      "title": "OMA – Častkovce 36, orientačná poloha centra obce",
+      "url": "https://castkovce.oma.sk/c/36",
       "type": "other"
     }
   ],
