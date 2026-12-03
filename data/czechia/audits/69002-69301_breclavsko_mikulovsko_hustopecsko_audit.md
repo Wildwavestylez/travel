@@ -593,3 +593,20 @@ Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými 
 **Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; fact_009 opraven ve všech sedmi jazykových verzích včetně titulků, zdroj doplněn a read-back ověřen; fact_007 rozšířen v šesti jazycích a nizozemský titulek fact_001 opraven.
 
 **Přesný další krok:** pokračovat sekvenčně na **69141** podle sequence.json. Již uzavřené dávky 69002–69130 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.32 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69141 Břeclav – Poštorná — 6 faktů / 36 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala moravské Chorvaty a obnovu Poštorné kolem roku 1533, vznik Charvátské Nové Vsi, kostel Navštívení Panny Marie od Karla Weinbrennera, lichtenštejnskou cihelnu a keramické závody, historickou příslušnost obou sídel k Dolnímu Rakousku do roku 1920, epidemie cholery a Weinbrennerův architektonický soubor kolem kostela.
+
+**Doplnění fact_001:** do všech šesti překladů byla doplněna informace, že Teymenaw je roku 1414 uváděno jako pusté a že se v pramenech objevují historické názvy Unnder Krabatten a Obern Krabatn. Tím se zachovávají významné historické názvy a časová osa českého master textu.
+
+**Výsledek sémantické kontroly:** 36/36 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají chorvatský původ osídlení, historické vazby na Dolní Rakousko, chronologii průmyslového rozvoje a počty obětí cholerových epidemií. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 6/6 faktů; všech sedm jazyků má šest odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; všech šest překladů fact_001 doplněno a read-back ověřen. Bez změny českých master textů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69142** podle sequence.json. Již uzavřené dávky 69002–69141 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
