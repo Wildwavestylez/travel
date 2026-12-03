@@ -684,3 +684,24 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; jeden španělský překlad fact_002 opraven a read-back ověřen. Bez změny českých master textů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69145 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.37 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69146 Ladná — 4 fakta / 24 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všechna čtyři česká master fakta byla porovnána se šesti cizojazyčnými verzemi. Kontrola zahrnovala historický název Lanštorf a středověkou kolonizaci, zemědělský vývoj a osamostatnění obce v roce 2006, novorománský kostel sv. Archanděla Michaela od Karla Weinbrennera, kapli sv. Michala jako připomínku zrušení roboty a přírodní park/Natura 2000 Niva Dyje.
+
+**Opravy fact_003 — význam zrušení roboty:** anglický a španělský titulek nesprávně vyjadřoval zrušení nevolnictví/servitude. Opraven na přesný význam „abolition of compulsory labour“ / „abolición del trabajo obligatorio“, tedy zrušení roboty, nikoli zrušení nevolnictví.
+
+**Opravy fact_004 — druh obojživelníka:** italské „ululone dal ventre giallo“ a nizozemské „geelbuikvuurpad“ označovaly kuňku žlutobřichou (*Bombina variegata*), nikoli kuňku ohnivou (*Bombina bombina*). Opraveny na „ululone a ventre grosso“ a „roodbuikvuurpad“, v obou případech doplněno vědecké jméno. Do zdrojů byl doplněn evropský taxonomický portál PESI: https://www.eu-nomen.eu/portal/taxon.php?GUID=urn%3Alsid%3Afaunaeur.org%3Ataxname%3A177876.
+
+**Další jazykové zpřesnění fact_001:** španělské „fue chequizada“ bylo nahrazeno přirozeným a srozumitelným vyjádřením, že obyvatelstvo v 15. století postupně přijalo češtinu.
+
+**Výsledek sémantické kontroly:** 24/24 cizojazyčných odstavců zkontrolováno; tři jazykové opravy a jedno doplnění zdroje provedeny a read-back ověřeny.
+
+**Výsledek mechanické kontroly:** 4/4 faktů; všech sedm jazyků má čtyři odpovídající položky; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 24/24 cizojazyčných odstavců sémanticky zkontrolováno; EN/ES titulek fact_003 a IT/NL text fact_004 opraveny, ES fact_001 stylisticky zpřesněn a taxonomický zdroj přidán.
+
+**Přesný další krok:** pokračovat sekvenčně na **69151** podle sequence.json. Již uzavřené dávky 69002–69146 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
