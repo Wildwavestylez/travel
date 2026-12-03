@@ -89,10 +89,19 @@
       "sources": [
         "https://www.vadovce.sk/resources/File/vyrocna-sprava-obce-rok-2019-t-iuz-vadovce-na-www-audit.pdf",
         "https://slovacivraf.sk/pozemny-personal/",
-        "https://www.rafaci.cz/?pismeno=p&sekce1=cs_letci&sekce2=letci_raf"
+        "https://www.rafaci.cz/?pismeno=p&sekce1=cs_letci&sekce2=letci_raf",
+        "https://vadovce.oma.sk/"
       ],
       "map_category": "personality",
-      "location": null
+      "location": {
+        "name": "Vaďovce – orientačný bod rodnej obce Adama Piláta",
+        "address": "Vaďovce, 916 13 Vaďovce, Slovakia",
+        "lat": 48.7470976,
+        "lon": 17.7254027,
+        "type": "historic_settlement",
+        "accuracy": "area_representative",
+        "source": "https://vadovce.oma.sk/"
+      }
     },
     {
       "id": "fact_006",
@@ -242,6 +251,11 @@
       "title": "Slovenská pošta v Kostolnom – obecný web",
       "url": "https://www.kostolne.sk/slovenska-posta.html",
       "type": "official"
+    },
+    {
+      "title": "OMA – Vaďovce, orientačná poloha obce",
+      "url": "https://vadovce.oma.sk/",
+      "type": "other"
     }
   ],
   "translations": {
