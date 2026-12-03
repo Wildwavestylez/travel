@@ -574,3 +574,22 @@ Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými 
 **Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; 48 odstavců doplněno či přepracováno, šest odstavců fact_009 po kontrole ponecháno. Změny byly ověřeny read-backem.
 
 **Přesný další krok:** pokračovat sekvenčně na **69130** podle sequence.json. Již uzavřené dávky 69002–69129 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.31 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69130 Vlasatice — 9 faktů / 54 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala první zmínku Wassaticz z roku 1276 a tržní privilegia Ferdinanda I. z roku 1537, zámek a rod Thurnů, kostel sv. Jana Křtitele, válečné události let 1619 a 1663, rybniční soustavu a chráněné ptáky, místní tradici zaniklého sídla u Křížového rybníka, vinařskou oblast a Znojemskou vinařskou stezku, soubor sedmi kulturních památek a poválečné dosídlení.
+
+**Zásadní oprava fact_009 — Vojvodovo, nikoli Vojvodina ani Banát:** původní titulek zaměňoval bulharskou obec Vojvodovo za Banát; český text a cizojazyčné titulky navíc nepřesně pracovaly s pojmem „bulharská Vojvodina“. Oficiální historie obce Vlasatice výslovně uvádí příchod českých rodin z české vesnice Vojvodovo v Bulharsku. Český master text, titulek a všech šest překladů byly sjednoceny na „vesnice Vojvodovo v Bulharsku“. Do zdrojů byl doplněn odborný text o poválečné reemigraci, který uvádí Vojvodovo a Vlasatice mezi cílovými obcemi: https://www.forumhistoriae.sk/sites/default/files/balkan_a_migrace_fulltext1_0.pdf#page=11. Všechny změny byly ověřeny read-backem.
+
+**Další zpřesnění:** do všech šesti překladů fact_007 byl doplněn údaj o přibližně 35 hektarech vinic. Nizozemský titulek fact_001 byl opraven z doslovného „marktplaats“ (tržiště) na významově správné „marktdorp“ (městečko s tržním právem).
+
+**Výsledek sémantické kontroly:** 54/54 cizojazyčných odstavců zkontrolováno; všechny zachovávají hlavní fakta a opatrné rozlišení místní tradice od archeologicky potvrzené lokality. Opraveny byly názvy a údaje uvedené výše.
+
+**Výsledek mechanické kontroly:** 9/9 faktů; všech sedm jazyků má devět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; fact_009 opraven ve všech sedmi jazykových verzích včetně titulků, zdroj doplněn a read-back ověřen; fact_007 rozšířen v šesti jazycích a nizozemský titulek fact_001 opraven.
+
+**Přesný další krok:** pokračovat sekvenčně na **69141** podle sequence.json. Již uzavřené dávky 69002–69130 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
