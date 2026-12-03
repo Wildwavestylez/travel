@@ -705,3 +705,22 @@ Všechna čtyři česká master fakta byla porovnána se šesti cizojazyčnými 
 **Výsledek dávky:** 24/24 cizojazyčných odstavců sémanticky zkontrolováno; EN/ES titulek fact_003 a IT/NL text fact_004 opraveny, ES fact_001 stylisticky zpřesněn a taxonomický zdroj přidán.
 
 **Přesný další krok:** pokračovat sekvenčně na **69151** podle sequence.json. Již uzavřené dávky 69002–69146 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.38 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69151 Lanžhot — 5 faktů / 30 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech pět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala první zmínku Lanžhota roku 1384, význam názvu Landshut a pohraniční funkci, vpád Bočkajovců, novokřtěnce a jejich odchod roku 1622, kostel Povýšení sv. Kříže, vesnické muzeum, nově vyhlášenou NPR Lanžhotské pralesy a soutok Moravy s Dyjí na trojmezí Česka, Slovenska a Rakouska.
+
+**Doplnění fact_003 — žudro:** do všech šesti překladů bylo doplněno vysvětlení místního architektonického pojmu žudro jako tradičně zdobeného vstupního portiku/předsíně s motivy Slovácka. Zůstává zachován také český název termínu, aby jej návštěvník mohl rozpoznat na místě.
+
+**Zpřesnění fact_004:** do všech šesti překladů byla doplněna příslušnost NPR Lanžhotské pralesy k biosférické rezervaci Dolní Morava a síti Natura 2000. Titulky překladů byly upraveny tak, aby oficiální název „Lanžhotské pralesy“ nebyl doslovně zaměňován za tvrzení, že jde o nedotčený prales; nyní zdůrazňují chráněné lužní lesy.
+
+**Výsledek sémantické kontroly:** 30/30 cizojazyčných odstavců zkontrolováno; všechny zachovávají význam a chronologii českých master faktů. Význam lokálního pojmu žudro byl vysvětlen a environmentální status rezervace doplněn.
+
+**Výsledek mechanické kontroly:** 5/5 faktů; všech sedm jazyků má pět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 30/30 cizojazyčných odstavců sémanticky zkontrolováno; šest textů fact_003 doplněno, šest textů fact_004 doplněno a šest překladových titulků fact_004 terminologicky zpřesněno.
+
+**Přesný další krok:** pokračovat sekvenčně na **69152** podle sequence.json. Již uzavřené dávky 69002–69151 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
