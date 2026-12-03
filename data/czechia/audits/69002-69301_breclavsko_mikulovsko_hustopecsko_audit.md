@@ -1090,3 +1090,22 @@ Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými v
 **Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69188** podle sequence.json. Již uzavřené dávky 69002–69186 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.61 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69188 Milovice — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala mamutí lovce a podzemní chodby pod návsí, kostel sv. Osvalda a středověké sídelní jádro, kapličku sv. Jana Nepomuckého a renesanční hřbitovní bránu, historický název Milwitz a válečné zkázy, přírodní rezervaci Milovická stráň, sedm viničních tratí s výměrou vinic podle statistiky 2026 a živou lidovou kulturu s krojovanými hody a verbuňkem.
+
+**Oprava fact_003 — boží muka:** francouzské „calvaire“ a nizozemské „wegkruis“ byly nepřesné ekvivalenty pro drobnou sakrální stavbu u cesty. Opraveny na „oratoire routier“ a „wegheiligdom“.
+
+**Doplnění fact_007 — verbuňk:** do všech šesti překladů bylo doplněno vysvětlení, že verbuňk je tradiční rekrutační tanec ze Slovácka. Původní překlady ponechávaly název bez vysvětlení.
+
+**Výsledek sémantické kontroly:** 42/42 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají dataci mamutích a středověkých nálezů, nejistotu zasvěcení kostela sv. Osvalda, dataci válkami zničených usedlostí, botanické a zoologické druhy Milovické stráně, viniční tratě i folklorní charakter verbuňku.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; francouzský a nizozemský termín fact_003 opraven, fact_007 vysvětlen ve všech šesti jazycích a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69189** podle sequence.json. Již uzavřené dávky 69002–69188 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
