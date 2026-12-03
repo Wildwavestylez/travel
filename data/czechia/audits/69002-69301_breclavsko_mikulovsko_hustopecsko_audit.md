@@ -796,3 +796,18 @@ Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými v
 **Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; fact_004 opraven ve všech šesti jazycích a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69156** podle sequence.json. Již uzavřené dávky 69002–69155 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.43 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69156 Hrušky — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala středověké osídlení a pečeť z roku 1622, kostel sv. Bartoloměje se zvonem Václava Malého z roku 1683, úkryt paraskupiny CLAY-EVA a role jednotlivých členů, železnici Břeclav–Olomouc a cukrovarnickou logistiku, válečné památníky a osvobození 13. dubna 1945, tornádo F4 z 24. června 2021 a obnovu obce a vinařskou krajinu Podluží.
+
+**Výsledek sémantické kontroly:** 42/42 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají nejistotu lidové etymologie názvu Hrušky, technickou roli radiostanice Eva a funkcí členů skupiny CLAY, přesné datum železničního otevření, datum osvobození a klasifikaci tornáda F4. Nebyla zjištěna významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69161** podle sequence.json. Již uzavřené dávky 69002–69156 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
