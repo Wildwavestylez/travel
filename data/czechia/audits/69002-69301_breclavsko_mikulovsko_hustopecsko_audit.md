@@ -487,3 +487,20 @@ Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými 
 **Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; tři jazykové texty fact_004 opraveny a read-back ověřeny. Bez změny českých master textů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69124** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69123 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.26 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69124 Přibice — 8 faktů / 48 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala pravěké a středověké osídlení, římské polní tábory z markomanských válek, kostel sv. Jana Křtitele a johanitskou komendu, zkázu obce během třicetileté války, kapličku Apoštolka a místní tradici o Cyrilu a Metodějovi, novokřtěneckou komunitu, československé řopíky a zaniklou středověkou ves Bořanovice.
+
+**Oprava tematické kategorie:** fact_006 (novokřtěnecká náboženská komunita) byl chybně zařazen do culture_and_industry; kategorie byla opravena na history. Změna byla ověřena read-backem. Mapová kategorie local_culture zůstala správně zachována.
+
+**Výsledek sémantické kontroly:** 48/48 cizojazyčných odstavců zachovává význam českých master textů. Překlady správně vysvětlují novokřtěnce jako anabaptisty / Täufer / wederdopers, řopíky jako malé železobetonové bunkry a legendu o Cyrilu a Metodějovi výslovně odlišují od historicky doložené události. Nebyla zjištěna chyba vyžadující jazykovou opravu.
+
+**Výsledek mechanické kontroly:** 8/8 faktů; všech sedm jazyků má osm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; jedna tematická kategorie opravena a read-back ověřen. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69125** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69124 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
