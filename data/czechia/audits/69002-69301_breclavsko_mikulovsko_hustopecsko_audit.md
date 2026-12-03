@@ -1058,3 +1058,20 @@ Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými 
 **Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; vysvětlení vinařských rolí, původu rodin z Vojvodova a Kiritofu doplněno ve všech šesti jazycích.
 
 **Přesný další krok:** pokračovat sekvenčně na **69185** podle sequence.json. Již uzavřené dávky 69002–69183 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.59 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69185 Dolní Dunajovice — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala slovansko-avarské kostrové pohřebiště z 8. století, kostel sv. Jiljí a obrazy Jana Sterna, kamenný pranýř z 18. století, historické vinařské sklepy, NPP Dunajovické kopce, rodáka Karla Rennera a místní zvyk Teuffenbachova zvonění s výslovným rozlišením mezi folklorní pověstí a doloženou historií.
+
+**Oprava fact_005 — botanický název katránu tatarského:** španělské „cardo tártaro“ a nizozemské „Tataarse zoutkruid“ označovaly jinou botanickou skupinu; italské a francouzské překlady používaly málo srozumitelný transliterovaný název. Ve všech šesti jazycích byl název zpřesněn na odpovídající běžný název pro *Crambe tataria* a doplněno vědecké jméno. Španělská gramatika byla následně ověřena.
+
+**Výsledek sémantické kontroly:** 42/42 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají dataci pohřebiště, rozlišení městeckých práv a pozdějšího pranýře, vinařskou chronologii, status chráněného území, Rennerovy politické funkce i folklorní charakter Teuffenbachova zvonění.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; botanické názvy fact_005 zpřesněny ve všech šesti jazycích a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69185 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
