@@ -1037,3 +1037,24 @@ Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými ver
 **Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; tři překlady termínu boží muka opraveny a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69183** podle sequence.json. Již uzavřené dávky 69002–69182 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.58 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69183 Drnholec — 9 faktů / 54 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Poštovní obvod zahrnuje také Jevišovku, Novosedly, Dobré Pole a Nový Přerov. Kontrola zahrnovala raně středověké kořeny a falzum listiny z roku 1046, zámek na místě středověkého hradu, historické náměstí s radnicí, farou, kostelem Nejsvětější Trojice a morovým sloupem, horenské právo z roku 1652, poválečné dosídlení, moravské Chorvaty a Chorvatský dům, funkcionalistický kostel sv. Kunhuty, vrbový háj a soutok Dyje s Jevišovkou a rozhlednu U Křížku.
+
+**Doplnění fact_004 — vinařské termíny:** do všech šesti překladů bylo doplněno vysvětlení, že perkmistr dohlížel na vinice a hotaři plnili funkci vinohradnických hlídačů. Samotné označení „vineyard law“ bez rolí těchto osob nebylo pro zahraniční čtenáře dostatečně srozumitelné.
+
+**Zpřesnění fact_005:** ve všech šesti překladech bylo upřesněno, že šestnáct rodin, které přišly roku 1950, pocházelo z bulharské vesnice Vojvodovo, nikoli pouze z neurčeného Vojvodova/Vojvodiny.
+
+**Doplnění fact_006:** ve všech šesti překladech bylo vysvětleno, že Kiritof je tradiční chorvatská vesnická slavnost s kroji, hudbou a kulturními vystoupeními.
+
+**Výsledek sémantické kontroly:** 54/54 cizojazyčných odstavců zkontrolováno; 18 odstavců fact_004–fact_006 doplněno a read-back ověřen. Překlady správně zachovávají nejistotu historické listiny 1046, poválečné přesuny obyvatel, význam moravských Chorvatů a geografickou vazbu jednotlivých sídel v rámci poštovního obvodu.
+
+**Výsledek mechanické kontroly:** 9/9 faktů; všech sedm jazyků má devět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; vysvětlení vinařských rolí, původu rodin z Vojvodova a Kiritofu doplněno ve všech šesti jazycích.
+
+**Přesný další krok:** pokračovat sekvenčně na **69185** podle sequence.json. Již uzavřené dávky 69002–69183 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
