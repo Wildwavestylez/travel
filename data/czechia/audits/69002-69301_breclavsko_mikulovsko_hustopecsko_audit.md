@@ -313,3 +313,18 @@ Všech sedm českých master faktů bylo individuálně porovnáno se všemi še
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; 0 oprav. Stav celého rozsahu zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**.
 
 **Přesný další krok:** pokračovat sekvenčně na **69106** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69105 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.16 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69106 Velké Pavlovice — 12 faktů / 72 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech dvanáct českých master faktů bylo individuálně porovnáno se všemi šesti jazykovými verzemi. Kontrola zahrnovala šlechtění odrůdy André, místní meruňkářství, krojované hody a vinohradnické obřady, nářečí, sakrální dědictví, historické osídlení, rozhlednu, zámeček a pruský štáb roku 1866, sklepní architekturu, železnici a biocentrum Zahájka.
+
+**Výsledek sémantické kontroly:** všech 72 cizojazyčných odstavců významově odpovídá českým master textům. Zachovány jsou odborné názvy odrůd, místní kulturní pojmy, osoby, data, historické nuance a geografické souvislosti. Nebyla zjištěna záměna jazyka, vynechání zásadního tvrzení ani významová chyba vyžadující opravu. Drobné stylistické rozdíly a vypuštění nepodstatného popisného detailu nebyly důvodem k přepisování.
+
+**Výsledek mechanické kontroly:** 12/12 faktů; všech sedm jazyků má 12 odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category; 0 null poloh. Všechny faktové ID jsou zachovány. Nebyla provedena změna databázového záznamu.
+
+**Výsledek dávky:** 72/72 cizojazyčných odstavců sémanticky zkontrolováno; 0 oprav. Stav celého rozsahu zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**.
+
+**Přesný další krok:** pokračovat sekvenčně na **69107** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69106 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
