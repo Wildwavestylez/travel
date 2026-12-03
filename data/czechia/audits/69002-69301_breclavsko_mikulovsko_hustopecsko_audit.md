@@ -743,3 +743,22 @@ Všech pět českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 30/30 cizojazyčných odstavců sémanticky zkontrolováno; český master fact_003 opraven, fact_001 doplněn v šesti jazycích a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69153** podle sequence.json. Již uzavřené dávky 69002–69152 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.40 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69153 Tvrdonice — 6 faktů / 36 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala první písemnou zmínku z roku 1264, povýšení na městečko roku 1538, rybářskou a vinařskou tradici, funkcionalistický kostel sv. Mikuláše, trojboká boží muka a sochu sv. Jana Nepomuckého, přírodní rezervaci Stibůrkovská jezera, festival Podluží v písni a tanci od roku 1946 a vysílačku paradesantní skupiny CLAY.
+
+**Doplnění fact_001:** do všech šesti překladů byla doplněna opatrně formulovaná místní tradice, podle níž se název Tvrdonic odvozuje od osoby jménem Tvrdoň.
+
+**Oprava fact_003:** nizozemský titulek překládal trojboká boží muka jako „wegkruis“, tedy silniční kříž. Byl opraven na „wegheiligdom“, které odpovídá trojbokému drobnému sakrálnímu objektu bez tvrzení, že jde o kříž.
+
+**Výsledek sémantické kontroly:** 36/36 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají místní tradici jako tradici, chronologii kostela, ekologický význam rezervace a název odbojové skupiny CLAY. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 6/6 faktů; všech sedm jazyků má šest odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; fact_001 doplněn v šesti jazycích, nizozemský titulek fact_003 opraven a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69154** podle sequence.json. Již uzavřené dávky 69002–69153 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
