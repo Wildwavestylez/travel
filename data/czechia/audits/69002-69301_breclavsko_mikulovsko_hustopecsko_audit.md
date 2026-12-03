@@ -422,3 +422,21 @@ Všech devět českých master faktů bylo individuálně porovnáno se všemi �
 **Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; osm jazykových odstavců opraveno nebo rozšířeno o kontext a read-back ověřeno. Bez změny českých master textů a souřadnic.
 
 **Přesný další krok:** pokračovat sekvenčně na **69112** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69111 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.22 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69112 Boleradice — 10 faktů / 60 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech deset českých master faktů bylo individuálně porovnáno se všemi šesti jazykovými verzemi. Kontrola zahrnovala slovanské pohřebiště a první zmínku 1141, středověký hrad, kostel sv. Jana Křtitele, českobratrskou a novokřtěneckou minulost, přírodní rezervaci Velký Kuntínov, rozhlednu Nedánov a hluboký vrt, naučnou stezku Paseky, Helenčino údolí a Viléma Mrštíka, venkovské divadlo a vinařský spolek.
+
+**Cílená oprava:**
+- **fact_004 — habáni:** ve španělštině bylo chybné „habanos“ (doutníky) opraveno na „huteritas“ (huterité/anabaptisté); upraven byl i titulek. Read-back potvrzen.
+
+**Výsledek sémantické kontroly:** 60/60 cizojazyčných odstavců zkontrolováno. Ostatní jazykové verze zachovávají význam, historické údaje, osobnosti, místní názvy i přírodní souvislosti. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 10/10 faktů; všech sedm jazyků má deset odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 60/60 cizojazyčných odstavců sémanticky zkontrolováno; 1 španělský text a titulek opraveny a read-back ověřeny. Bez změny českých master textů a souřadnic.
+
+**Přesný další krok:** pokračovat sekvenčně na **69121** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69112 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
