@@ -650,3 +650,20 @@ Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými v
 **Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; fact_001 a fact_006 doplněny ve všech šesti jazycích a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69144** podle sequence.json. Již uzavřené dávky 69002–69143 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.35 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69144 Lednice — 9 faktů / 54 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala zámek Lednice, palmový skleník, minaret, zámecký park a vodní stavby, Apollonův chrám, Rybniční zámeček, NPR Lednické rybníky, raně středověké hradiště Pohansko u Nejdku a Zámecký mlýn.
+
+**Doplnění fact_004, fact_007 a fact_009:** do všech šesti překladů fact_004 byl doplněn Zámecký rybník s patnácti ostrůvky; do španělštiny, francouzštiny, italštiny a nizozemštiny fact_007 informace, že Rybniční zámeček je dnes spojen s Mendelovou univerzitou a veřejnosti se otevírá jen při vybraných příležitostech; do všech šesti překladů fact_009 byly doplněny doklady pravěkého a raně středověkého osídlení a kontaktů s karolinskou kulturní oblastí.
+
+**Výsledek sémantické kontroly:** 54/54 cizojazyčných odstavců zkontrolováno. V průběhu úprav byly kontrolovány také sousední položky v překladových polích; konečný read-back potvrdil, že doplnění jsou u správných faktů: patnáct ostrůvků u zámeckého parku, omezený přístup u Rybničního zámečku, karolinské kontakty u Pohanska. Texty NPR Lednické rybníky a Zámeckého mlýna byly zachovány bez těchto cizích doplnění.
+
+**Výsledek mechanické kontroly:** 9/9 faktů; všech sedm jazyků má devět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; tři tematické doplňky zapsány do odpovídajících překladů a ověřeny read-backem. Bez změny českých master textů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69145** podle sequence.json. Již uzavřené dávky 69002–69144 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
