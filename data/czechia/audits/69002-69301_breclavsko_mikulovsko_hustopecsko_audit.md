@@ -521,3 +521,20 @@ Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými v
 **Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; pět jazykových názvů druhu opraveno, zdroj doplněn a read-back ověřen. Bez změny českých master textů a souřadnic.
 
 **Přesný další krok:** pokračovat sekvenčně na **69126** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69125 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.28 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69126 Pouzdřany — 6 faktů / 36 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala povýšení obce na městečko Rudolfem II., pozdně gotický opevněný kostel sv. Mikuláše a sv. Václava, pouzdřanský zámek, renesanční měšťanský dům s mázhausem, novokřtěneckou/habánskou komunitu a NPP Pouzdřanská step–Kolby.
+
+**Cílená oprava fact_005 — španělský název habánů:** španělské „habanos“ znamenalo doutníky a bylo chybné. Bylo nahrazeno výrazem „huteritas“, který odpovídá huteritům/anabaptistům. Titulek nebylo nutné měnit. Read-back opravy potvrzen.
+
+**Výsledek sémantické kontroly:** 36/36 cizojazyčných odstavců zkontrolováno; jedna významová chyba ve španělštině opravena. Ostatní překlady správně zachovávají významy a vysvětlují mázhaus jako velkou vstupní/pracovní místnost historického měšťanského domu a novokřtěnce jako anabaptisty/huterity. Nebyla zjištěna další chyba vyžadující zásah.
+
+**Výsledek mechanické kontroly:** 6/6 faktů; všech sedm jazyků má šest odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; jeden španělský text fact_005 opraven a read-back ověřen. Bez změny českých master textů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69127** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69126 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
