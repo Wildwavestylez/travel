@@ -1075,3 +1075,18 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; botanické názvy fact_005 zpřesněny ve všech šesti jazycích a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69185 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.60 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69186 Perná — 6 faktů / 36 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala únětické, popelnicové a laténské nálezy, první písemnou zmínku z roku 1305 a kapli sv. Mikuláše doloženou roku 1323, kostel sv. Mikuláše s křtitelnicí a díly Jana Sterna, pranýř z 18. století, vinařskou krajinu s horenskou rentou, NPR Tabulová, odrůdy Pálava a Aurelius a zaniklou přepřahací stanici Spálenka.
+
+**Výsledek sémantické kontroly:** 36/36 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají dataci pravěkých kultur, rozdíl mezi kaplí doloženou roku 1323 a pozdějším kostelem, dataci pranýře do 18. století, údaj o dvojnásobném výnosu horenské renty oproti polím, šlechtění odrůd Pálava a Aurelius i poválečné vysídlení většiny německojazyčných obyvatel. Nebyla zjištěna významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 6/6 faktů; všech sedm jazyků má šest odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69188** podle sequence.json. Již uzavřené dávky 69002–69186 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
