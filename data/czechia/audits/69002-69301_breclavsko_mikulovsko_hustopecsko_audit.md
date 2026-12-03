@@ -557,3 +557,20 @@ Všech 18 českých master faktů bylo porovnáno se šesti cizojazyčnými verz
 **Výsledek dávky:** 108/108 cizojazyčných odstavců sémanticky zkontrolováno; tři překladové texty fact_004/fact_005 opraveny, vysvětlení drajlinku doplněno do českého masteru a šesti překladů, zdroj doplněn a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69127 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.30 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69129 Dolní Věstonice — 9 faktů / 54 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala evropsky významné gravettienské sídliště Dolní Věstonice I a Věstonickou venuši, geologický profil Kalendář věků, hradiště Vysoká zahrada, kostel sv. Michaela archanděla, habánské sklepy a Husí plácek, střet roku 1619, přírodní rezervaci Věstonická nádrž, expozici Věk lovců a mamutů a dějiny obce od názvu Wistanicz.
+
+**Rozsáhlejší sémantické doplnění překladů:** všech šest překladů fact_001 bylo doplněno o polohu naleziště, výzkumy Karla Absolona, doklady zpracování keramiky a textilu, dataci venuše přibližně 27–29 tisíc let a status národní kulturní památky. Všech šest překladů fact_007 bylo doplněno o rozlohu rezervace (přibližně 1 019,6 ha), vodní parcelu 1929, ochranné cíle a druhy ptáků, které jsou důvodem ochrany. Dále byly doplněny podstatné informace v překladech fact_002 (rozloha a význam názvu Kalendář věků), fact_003 (opatrně formulovaná možná identifikace s písemně uváděným Strachotínem), fact_004 (vazba interiéru na Ignáce Lengelachera), fact_005 (Habánské náměstí a Sklepní ulice), fact_006 (strategický význam krajiny u Dyje) a fact_008 (název expozice, spolupráce s Regionálním muzeem v Mikulově a její interpretační kontext). Celkem bylo doplněno nebo přepracováno 48 z 54 cizojazyčných odstavců; fact_009 zůstal po kontrole beze změny.
+
+**Cílené jazykové opravy:** ve španělském fact_005 byl chybný výraz „habana“ nahrazen srozumitelným „huterita“. Ve španělském fact_006 bylo „tropas de los Estados de Moravia“ zpřesněno na „tropas de los estamentos moravos“, aby bylo jasné, že jde o moravské stavy, nikoli státy. Překlady fact_001 nyní jednoznačně označují Věstonickou venuši jako figurku a zachovávají informaci, že originál není vystaven v místní expozici.
+
+**Výsledek mechanické kontroly:** 9/9 faktů; všech sedm jazyků má devět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; 48 odstavců doplněno či přepracováno, šest odstavců fact_009 po kontrole ponecháno. Změny byly ověřeny read-backem.
+
+**Přesný další krok:** pokračovat sekvenčně na **69130** podle sequence.json. Již uzavřené dávky 69002–69129 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
