@@ -631,3 +631,22 @@ Všech deset českých master faktů bylo porovnáno se šesti cizojazyčnými v
 **Výsledek dávky:** 60/60 cizojazyčných odstavců sémanticky zkontrolováno; fact_001 zpřesněn v šesti jazycích, fact_008 opraven ve dvou jazycích a fact_006 opraven ve španělštině.
 
 **Přesný další krok:** pokračovat sekvenčně na **69143** podle sequence.json. Již uzavřené dávky 69002–69142 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.34 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69143 Hlohovec — 6 faktů / 36 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala založení obce pasovským biskupstvím, chorvatské osídlení a proměny hranic, Hraniční zámeček a historickou moravsko-rakouskou hranici, Hlohovecký rybník a NPR Lednické rybníky, kostel sv. Bartoloměje, slovácké hody a vinařské tradice a dějiny českého školství pod dolnorakouskou správou.
+
+**Rozšíření fact_001:** všech šest překladů bylo doplněno o význam německého názvu Bischofswarth („biskupská stráž“), první písemnou zmínku z roku 1414, dočasné úlevy chorvatských osadníků od dávek a roboty, příslušnost k valtickému panství do roku 1848 a připojení k nacistickému Německu v roce 1938.
+
+**Rozšíření fact_006:** všech šest překladů bylo doplněno o přechod na německou výuku po anexi v říjnu 1938, pokus spolku Komenský z roku 1909 o samostatnou českou školu a politicko-jazykový kontext moravsko-rakouského pomezí.
+
+**Výsledek sémantické kontroly:** 36/36 cizojazyčných odstavců zkontrolováno; významové doplnění provedeno u faktů 001 a 006. Ostatní překlady správně zachovávají chronologii, názvy, chráněné území, patrocinium kostela a místní folklorní tradice. Nebyla zjištěna další chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 6/6 faktů; všech sedm jazyků má šest odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; fact_001 a fact_006 doplněny ve všech šesti jazycích a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69144** podle sequence.json. Již uzavřené dávky 69002–69143 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
