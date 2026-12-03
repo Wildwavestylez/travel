@@ -402,3 +402,23 @@ Všech deset českých master faktů bylo individuálně porovnáno se všemi š
 **Výsledek dávky:** 60/60 cizojazyčných odstavců sémanticky zkontrolováno; 1 jazykový text a titulek opraveny a read-back ověřeny. Bez změny českých master textů a souřadnic.
 
 **Přesný další krok:** pokračovat sekvenčně na **69111** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69110 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.21 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69111 Brumovice — 9 faktů / 54 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech devět českých master faktů bylo individuálně porovnáno se všemi šesti jazykovými verzemi. Kontrola zahrnovala středověkou kolonizaci, Jana Herbena, protestantské a novokřtěnecké dějiny, kostel sv. Antonína, evangelickou modlitebnu, místní hody, vinařství, válečné ztráty obou světových válek a činnost místního historického klubu.
+
+**Opravy a zpřesnění:**
+- **fact_006 — hody a Brumovická zavádka:** ve všech šesti jazycích byly vysvětleny role stárků a stárek jako vedoucích mladých párů slavnosti a chasa jako skupiny mladých účastníků. Zavádka je výslovně popsána jako místní píseň a obřadní tanec. Tím se odstranila závislost na neznalosti českých folklorních termínů.
+- **fact_001 — Jan/Kuna z Obřan:** v němčině byla opravena větná vazba darovací listiny, aby bylo jednoznačné, že markrabě daroval ves Kunu z Obřan.
+- **fact_005 — evangelická církev:** německé označení bylo zpřesněno na Evangelische Kirche der Böhmischen Brüder, tedy Českobratrskou církev evangelickou.
+
+**Výsledek sémantické kontroly:** 54/54 odstavců zkontrolováno; ostatní překlady zachovávají význam, historická data, osoby a geografické souvislosti. Válečné ztráty a osud židovských obyvatel jsou přeloženy bez změny významu.
+
+**Výsledek mechanické kontroly:** 9/9 faktů; všech sedm jazyků má devět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; osm jazykových odstavců opraveno nebo rozšířeno o kontext a read-back ověřeno. Bez změny českých master textů a souřadnic.
+
+**Přesný další krok:** pokračovat sekvenčně na **69112** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69111 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
