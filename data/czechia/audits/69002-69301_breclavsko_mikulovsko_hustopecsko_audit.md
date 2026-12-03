@@ -384,3 +384,21 @@ Všech devět českých master faktů bylo individuálně porovnáno se všemi �
 **Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; šest jazykových odstavců rozšířeno o potřebný kulturní kontext. Bez změny českých master textů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69110** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69109 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.20 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69110 Kobylí — 10 faktů / 60 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech deset českých master faktů bylo individuálně porovnáno se všemi šesti jazykovými verzemi. Kontrola zahrnovala neolitický rondel a listinné dějiny, habánskou komunitu a fajáns, vinařství, sklepní architekturu Suchořádské zmoly, obřad Zarážení hory, kostel sv. Jiří, osobnost Augusty Šebestové, bezbariérovou rozhlednu, zaniklé Kobylské jezero a muzeum.
+
+**Cílená oprava:**
+- **fact_002 — habáni a fajáns:** ve španělštině bylo chybné „habanos“ (doutníky) opraveno na „huteritas“ (huterité/anabaptisté). Nepřirozený zápis názvu fajáns byl současně upraven na „loza de fayenza“. Opraven titulek i text; read-back potvrzen.
+
+**Výsledek sémantické kontroly:** všech 60 cizojazyčných odstavců bylo porovnáno s českými master texty. Ostatní jazykové verze správně zachovávají významy, data, historické souvislosti, osobnosti i geografické informace; nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 10/10 faktů; všech sedm jazyků má deset odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 60/60 cizojazyčných odstavců sémanticky zkontrolováno; 1 jazykový text a titulek opraveny a read-back ověřeny. Bez změny českých master textů a souřadnic.
+
+**Přesný další krok:** pokračovat sekvenčně na **69111** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69110 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
