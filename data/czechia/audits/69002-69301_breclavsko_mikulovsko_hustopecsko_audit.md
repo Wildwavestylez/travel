@@ -1126,3 +1126,20 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; francouzský a nizozemský překlad božích muk opraven a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69189 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.63 Sémantická revize překladů — závěrečná sekvenční dávka 2026-12-03
+
+**Rozsah dávky: 69301 Hustopeče — 8 faktů / 48 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Poštovní obvod zahrnuje také Kurdějov, Starovice, Strachotín a Horní Bojanovice. Kontrola zahrnovala historické jádro Hustopečí a dům U Synků, mandloňové sady a rozhlednu, opevněný kostel v Kurdějově, PP Kamenný vrch, kostel ve Starovicích, gotický kostel ve Strachotíně, kostel sv. Vavřince v Horních Bojanovicích a studia T. G. Masaryka na německé reálce v Hustopečích.
+
+**Oprava fact_006 — boží muka:** francouzské „calvaire“ a nizozemské „wegkruis“ byly nepřesné ekvivalenty pro drobnou sakrální stavbu u cesty. Opraveny na „oratoire routier“ a „wegheiligdom“. Read-back změn potvrzen.
+
+**Výsledek sémantické kontroly:** 48/48 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají datace historických staveb, technické parametry rozhledny, obranné prvky kostela v Kurdějově, botanické názvy chráněných druhů Kamenného vrchu, dataci zvonů a skutečnost, že gotická madona v Horních Bojanovicích již není v kostele uložena. U Masarykových studií je zachováno, že šlo o německou nižší reálku, nikoli českou školu.
+
+**Výsledek mechanické kontroly:** 8/8 faktů; všech sedm jazyků má osm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; francouzský a nizozemský překlad božích muk opraven a read-back ověřen.
+
+**Přesný další krok:** provést kontrolu úplnosti celé sekvence 69002–69301 a potvrdit, že žádné PSČ nebylo vynecháno. Již uzavřené dávky neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
