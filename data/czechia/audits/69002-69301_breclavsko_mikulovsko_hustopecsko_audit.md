@@ -349,3 +349,21 @@ Všechny změny byly zapsány pouze do jazykových verzí faktů v přesném ř�
 **Výsledek dávky:** 78/78 cizojazyčných odstavců sémanticky zkontrolováno; 14 jazykových odstavců opraveno a read-back ověřeno. Stav celého rozsahu zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**.
 
 **Přesný další krok:** pokračovat sekvenčně na **69108** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69107 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.18 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69108 Bořetice — 10 faktů / 60 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech deset českých master faktů bylo individuálně porovnáno se všemi šesti jazykovými verzemi. Kontrola zahrnovala archeologii a rané dějiny, vinařství, sklepní vesnici Kraví hora, satirickou republiku, sakrální a folklorní dědictví, rybníkářství, přírodní rezervaci Zázmoníky a rozhlednu po rekonstrukci.
+
+**Opravy a obsahové zpřesnění překladů:**
+- **fact_008 — historické rybníkářství:** ve všech šesti jazycích bylo vysvětleno, že historická jednotka kopa znamená 60 kusů; údaj 50 kop rybí násady je proto přiblížen jako zhruba 3 000 ryb. Přidán odborný zdroj VTEI dokládající užití kopy při evidenci rybí násady (1 kopa = 60 kaprů). Zdroj byl přidán do faktových i kořenových zdrojů.
+- **fact_009 — Zázmoníky:** francouzský název rostliny byl zpřesněn na „dracocéphale d’Autriche“ a italský na „dracocefalo austriaco“, aby nedocházelo k záměně s jinými rostlinami.
+- **fact_003 — Kraví hora:** španělský titulek byl upraven z doslovného „cuevas de vino“ na přirozenější „bodegas vinícolas“.
+
+**Výsledek mechanické kontroly:** 10/10 faktů; všech sedm jazyků má 10 odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category; 0 null poloh; 0 nepovolených typů zdrojů. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 60/60 cizojazyčných odstavců sémanticky zkontrolováno; 9 jazykových textů zpřesněno a read-back ověřeno; doplněn 1 odborný zdroj. Stav celého rozsahu zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**.
+
+**Přesný další krok:** pokračovat sekvenčně na **69109** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69108 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
