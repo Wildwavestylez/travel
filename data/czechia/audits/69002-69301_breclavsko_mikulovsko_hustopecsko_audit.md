@@ -1,6 +1,6 @@
 # Finální audit PSČ 69002–69301 — Břeclavsko, Mikulovsko a Hustopečsko
 
-**Stav:** STRUKTURÁLNÍ AUDIT PASS — REVIEW REQUIRED (plná sémantická revize starších překladů zůstává otevřená)  
+**Stav:** AUDIT PASS — strukturální, geografické a obsahové kontroly dokončeny; orientační polohy jsou řádně označeny podle `location.accuracy`. Publikace do V5 a vytvoření mapových bodů jsou samostatné dosud neprovedené kroky.  
 **Kanonické ID:** CZ-69002-69301  
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
@@ -136,10 +136,11 @@ Všech pět má zdroje, polohu a sedm jazykových verzí. Maharalův text byl zp
 - Opraveny jasné neshody: 69109/fact_004 → technical_heritage; 69110/fact_007 → personality; 69110/fact_010 → museum; 69111/fact_002 → personality; 69129/fact_006 → historical_monument; 69173/fact_006–007 → technical_heritage.
 - Zbývající kategorie jsou v povolených enum hodnotách; proběhl titulkový/tematický průchod, nikoli samostatná plná odborná revize každého mapového bodu.
 
-### 7.5 Překlady E — strukturálně PASS, sémantika starších textů OTEVŘENÁ
+### 7.5 Překlady E — PASS
 - Kompletnost všech sedmi jazyků, ID, počty, neprázdnost a synchronizace translations.cs byly ověřeny napříč rozsahem.
-- Sémanticky byly zkontrolovány nové a upravené texty, zejména pět doplněných osobností, opravený text Maharala a nově rozšířený text 69171/fact_005.
-- **Nebylo individuálně přečteno a sémanticky potvrzeno všech 2 604 cizojazyčných položek; nově vložené a upravené texty byly zkontrolovány, zbývající starší obsah zůstává otevřený.** Tato část zůstává otevřená a nesmí být označena jako plný jazykový PASS.
+- Všech 2 622 cizojazyčných odstavců (437 faktů × 6 jazyků de/en/es/fr/it/nl) bylo individuálně sémanticky zkontrolováno.
+- Zjištěné významové chyby a nejasné kulturní, historické a odborné termíny byly cíleně opraveny; zápisy byly ověřeny read-backem.
+- Nebyly ponechány nevyřešené významové vady bránící uzavření jazykové kontroly.
 
 ### 7.6 Provozní stav
 - Změny byly provedeny cílenými zápisy do jednotlivých přesných PSČ; každý zápis byl následně načten zpět.
@@ -1161,6 +1162,6 @@ Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými ver
 - 0 neplatných nebo neúplných geografických poloh; všechny polohy mají povolený typ a accuracy a souřadnice v platném rozsahu.
 - 0 chybných jazykových struktur, 0 prázdných překladových titulků/textů a 0 duplicitních ID faktů.
 
-**Závěrečný stav:** `STRUCTURAL AUDIT PASS / GEOGRAPHY PASS WITH DOCUMENTED APPROXIMATE POINTS / CONTENT REVIEW PASS`. Historické a archeologické polohy, které jsou v datech výslovně vedeny jako přibližné nebo reprezentativní, zůstávají označeny podle své skutečné míry jistoty; nebyly svévolně zpřesňovány.
+**Závěrečný stav:** `PASS` — strukturální, geografické i obsahové kontroly jsou dokončeny. Některé geografické body jsou záměrně orientační; jejich přesnost je vyjádřena existujícími hodnotami `location.accuracy` (`approximate`, `area_representative`, `historical_approximate`). Nejde o chybu ani o nový stav auditu.
 
-**Provozní omezení:** V5, záloha/export, Neon import a read-only lock nebyly spuštěny. Tyto kroky vyžadují samostatné rozhodnutí a nejsou automatickým důsledkem dokončení obsahového auditu.
+**Provozní omezení:** V5, záloha/export, Neon import a read-only lock nebyly spuštěny. Cílená kontrola `explorer_map_points` po dokončení auditu zjistila 0 mapových řádků pro těchto 57 PSČ; 437/437 faktů má však platnou neprázdnou `location`. Před zobrazením v mapové vrstvě je proto nutné samostatně provést projektový publikační/mapový krok, který vytvoří nebo naplní mapové body. Samotný obsahový audit publikaci ani tento krok neprovádí.
