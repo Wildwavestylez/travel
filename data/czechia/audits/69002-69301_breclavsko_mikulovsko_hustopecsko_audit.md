@@ -538,3 +538,22 @@ Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými v
 **Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; jeden španělský text fact_005 opraven a read-back ověřen. Bez změny českých master textů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69127** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69126 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.29 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69127 Popice — 18 faktů / 108 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech 18 českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala středověké osídlení a tvrziště Mohyla, kostel sv. Ondřeje, morovou kapli, habánskou komunitu a náboženské poměry obce, vinařskou historii Sonberku, přírodní památku Hochberk, vinařský dům Gotberg, faráře Františka Pokorného, poválečné dosídlení, sochy sv. Floriána a sv. Vendelína, botanické lokality Mez u sv. Gotharda a Rafle, křížovou cestu ve Svidrunku, vinařství Žídek, historické vodní zdroje, obnovu rybníka a drobné sakrální památky.
+
+**Oprava fact_005 — španělský a italský název habánů:** výrazy „habana“ / „habanos“ byly odstraněny, protože v těchto jazycích mohou znamenat obyvatele Havany či doutníky, nikoli moravské novokřtěnce. Obě verze nyní používají srozumitelný termín huterita / hutterita. V fact_004 byla navíc ve španělštině opravena ponechaná česká podoba přídavného jména „brněnský“ na „de Brno“ u zvonaře Klementa Stechera.
+
+**Zpřesnění fact_006 — historická jednotka drajlink:** český master text nyní vysvětluje, že drajlink byl historickou měrnou jednotkou vína. Stejné vysvětlení bylo doplněno do všech šesti cizojazyčných verzí. Do zdrojů faktu byl přidán přehled historických českých a moravských měr: https://www.trnova.cz/e_download.php?file=data%2Feditor%2F69cs_19.pdf&original=Metrologick%C3%A9+soustavy+u%C5%BE%C3%ADvan%C3%A9+v+%C4%8Cech%C3%A1ch+a+na+Morav%C4%9B+v+18.+a+19.+stolet%C3%AD.pdf#page=3. Všechny změny byly ověřeny read-backem.
+
+**Výsledek sémantické kontroly:** 108/108 cizojazyčných odstavců zkontrolováno. Kromě uvedených oprav nebyla zjištěna další významová chyba vyžadující zásah; místní názvy, historické osoby, chronologie a geografické souvislosti zůstávají zachovány.
+
+**Výsledek mechanické kontroly:** 18/18 faktů; všech sedm jazyků má 18 odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 108/108 cizojazyčných odstavců sémanticky zkontrolováno; tři překladové texty fact_004/fact_005 opraveny, vysvětlení drajlinku doplněno do českého masteru a šesti překladů, zdroj doplněn a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69127 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
