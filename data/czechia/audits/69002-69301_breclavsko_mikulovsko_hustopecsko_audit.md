@@ -251,3 +251,26 @@ Každý český master text byl individuálně porovnán se všemi šesti jazyko
 **Ověření zápisů:** všechny změny byly provedeny cílenými JSONB úpravami výhradně v přesných řádcích CZ/69003, CZ/69101, CZ/69102 a CZ/69103. Změny byly následně načteny zpět a ověřeny; ID faktů a struktura záznamů zůstaly zachovány. U 69006 nebyl zápis potřeba. Česká master fakta nebyla měněna.
 
 **Výsledek dávky:** 5/5 PSČ, 28/28 faktů a 168/168 cizojazyčných odstavců individuálně sémanticky zkontrolováno; 19 odstavců opraveno a read-back ověřeno; 1 cizojazyčný nadpis opraven. Bez změny zůstává stav celého rozsahu **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN** — zbývá sémanticky zkontrolovat dalších 52 PSČ. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+
+### 7.13 Tematické doplnění a sémantická revize překladů — 2026-12-03
+
+**69001/69201 — nové zásadní mikulovské příběhy**
+- Cílená kontrola existujícího obsahu 69201 potvrdila, že Mikulovský mír 1621 a příměří z roku 1866 dosud nebyly samostatně zpracovány. František kardinál z Ditrichštejna byl zmíněn v souvislosti s rodem a zámkem, ale chyběl samostatný fakt o jeho zásadní politické, církevní a kulturní roli.
+- Do přesného řádku CZ/69201 byly doplněny tři nové fakty: **fact_014 Mikulovský mír 1621**, **fact_015 Mikulovské příměří 1866**, **fact_016 František kardinál z Ditrichštejna**.
+- Obě události jsou geograficky přiřazeny k mikulovskému zámku a doloženy oficiální časovou osou zámku. Kardinálův život a mikulovské působení jsou doloženy Regionálním muzeem v Mikulově, Českou divadelní encyklopedií a městem Opava.
+- Všechny tři fakty mají category/map_category v povolených enum hodnotách, prioritu A, polohu, faktové zdroje a sedm jazykových verzí cs/de/en/es/fr/it/nl.
+- Cílený read-back potvrdil 15 faktů v 69201 a existenci všech tří nových překladů v každém ze sedmi jazyků (21/21 jazykových položek). České master texty mají 632, 579 a 780 znaků, tedy všechny splňují hranici 350 znaků.
+- Nebyl měněn žádný existující fakt, souřadnice ani jiné PSČ.
+
+**Sémantická revize E — 69201 Mikulov**
+- Individuálně porovnáno všech 15 faktů (včetně tří nově doplněných) se šesti cizojazyčnými verzemi: **90/90 odstavců** v de/en/es/fr/it/nl.
+- Prověřeny osoby, historické souvislosti, data, názvy, geografické nuance a výhrady k odborně diskutovanému působení Maharala. Překlady zachovávají význam českých master textů; nebyla zjištěna chyba vyžadující opravu.
+- V německé, anglické, španělské, francouzské, italské a nizozemské verzi nebyly zjištěny záměny jazyků, chybějící celé pasáže ani významové převrácení. Stylistické rozdíly bez změny významu nebyly upravovány.
+
+**Výsledek dávky:** 69201 — 15/15 faktů, 90/90 cizojazyčných odstavců sémanticky zkontrolováno; 3 nové zásadní fakty doplněny, 21 jazykových položek read-back ověřeno; bez nutnosti oprav starších překladů.
+
+**Přesný další krok:** pokračovat v sekvenční sémantické revizi od dalšího nedokončeného PSČ po dávce 69103, tedy **69104** (v sequence následuje 69105, poté 69106? ověřit přes sequence před pokračováním; nepředpokládat neexistující PSČ). Neopakovat uzavřenou dávku 69002–69103 ani hotovou sémantickou kontrolu 69201. Poštovní sídla byla v oddílu 7.10 ověřena jako kontrola všech 57; neotvírat znovu bez konkrétního nového důkazu.
+
+Celkový rozsah zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**. Bez V5, zálohy/exportu, Neon importu a read-only locku.
