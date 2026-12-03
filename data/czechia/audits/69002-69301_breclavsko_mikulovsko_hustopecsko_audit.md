@@ -988,3 +988,18 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69176** podle sequence.json. Již uzavřené dávky 69002–69175 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.55 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69176 Šitbořice — 8 faktů / 48 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala mohylové pohřebiště z doby bronzové, urnové pohřebiště z pozdní doby bronzové a mladší doby železné, sídliště kultury zvoncovitých pohárů, kostel sv. Mikuláše a zaniklý kostel sv. Anny, přírodní památku Štengar a místní pramen, vinařskou tradici s horenským právem a perkmistry a současné slavnosti se stavěním máje.
+
+**Výsledek sémantické kontroly:** 48/48 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají rozlišení jednotlivých pravěkých kultur a typů pohřebišť, dataci zaniklého kostela, místní vysvětlení názvu Štengar jako lidovou etymologii, význam horenského práva a perkmistra i současnou podobu slavností. Nebyla zjištěna významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 8/8 faktů; všech sedm jazyků má osm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69176 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
