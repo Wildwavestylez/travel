@@ -48,9 +48,18 @@
         "https://www.obec-beckov.sk/sk/turisticke-ciele/125-rodny-dom-j-m-hurbana",
         "https://www.litcentrum.sk/autor/jozef-miloslav-hurban/zivotopis-autora",
         "https://www.obec-beckov.sk/sk/obec/3-zakladne-informacie",
-        "https://www.obec-beckov.sk/upload/2ccetlei-PRO-obce-Beckov-2024-2030.pdf"
+        "https://www.obec-beckov.sk/upload/2ccetlei-PRO-obce-Beckov-2024-2030.pdf",
+        "https://www.krizom-krazom.online/pamatna-tabula-j-m-hurbana-v-beckove/"
       ],
-      "location": null
+      "location": {
+        "name": "Evanjelická fara – pamätné miesto Jozefa Miloslava Hurbana",
+        "address": "Pod Hôrkou 86, 916 38 Beckov, Slovakia",
+        "lat": 48.7863542,
+        "lon": 17.8980347,
+        "type": "historic_address",
+        "accuracy": "approximate",
+        "source": "https://www.krizom-krazom.online/pamatna-tabula-j-m-hurbana-v-beckove/"
+      }
     },
     {
       "id": "fact_003",
@@ -106,9 +115,18 @@
       "sources": [
         "https://www.obec-beckov.sk/sk/turisticke-ciele/122-kostol-sv-jozefa-pestuna-a-klastor",
         "https://www.obec-beckov.sk/sk/obec/3-zakladne-informacie",
-        "https://www.obec-beckov.sk/upload/2ccetlei-PRO-obce-Beckov-2024-2030.pdf"
+        "https://www.obec-beckov.sk/upload/2ccetlei-PRO-obce-Beckov-2024-2030.pdf",
+        "https://commons.wikimedia.org/wiki/File:Beckov_-_Kostol_sv._Jozefa_pri_franti%C5%A1k%C3%A1nskom_kl%C3%A1%C5%A1tore.jpg"
       ],
-      "location": null
+      "location": {
+        "name": "Kostol svätého Jozefa pri františkánskom kláštore",
+        "address": "Beckov 6, 916 38 Beckov, Slovakia",
+        "lat": 48.7884,
+        "lon": 17.897933,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://commons.wikimedia.org/wiki/File:Beckov_-_Kostol_sv._Jozefa_pri_franti%C5%A1k%C3%A1nskom_kl%C3%A1%C5%A1tore.jpg"
+      }
     },
     {
       "id": "fact_006",
@@ -163,9 +181,18 @@
       "map_category": "nature",
       "sources": [
         "https://www.obec-beckov.sk/sk/pamiatky/136-beckovska-jaskyna",
-        "https://www.obec-beckov.sk/upload/2ccetlei-PRO-obce-Beckov-2024-2030.pdf"
+        "https://www.obec-beckov.sk/upload/2ccetlei-PRO-obce-Beckov-2024-2030.pdf",
+        "https://www.tecnet.cz/index_en.php?id=43&page=view_en"
       ],
-      "location": null
+      "location": {
+        "name": "Beckovská jaskyňa – orientačný bod jaskynného systému v Bukovinkách",
+        "address": null,
+        "lat": 48.8013333,
+        "lon": 17.9247222,
+        "type": "cave",
+        "accuracy": "approximate",
+        "source": "https://www.tecnet.cz/index_en.php?id=43&page=view_en"
+      }
     }
   ],
   "photo": null,
@@ -283,6 +310,21 @@
       "title": "SITA – PSČ 91638 Beckov",
       "url": "https://sita.sk/hladat-psc-postove-smerove-cislo/91638/",
       "type": "other"
+    },
+    {
+      "url": "https://www.krizom-krazom.online/pamatna-tabula-j-m-hurbana-v-beckove/",
+      "title": "Pamätné miesto Jozefa Miloslava Hurbana v Beckove – poloha a súradnice",
+      "type": "specialist"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Beckov_-_Kostol_sv._Jozefa_pri_franti%C5%A1k%C3%A1nskom_kl%C3%A1%C5%A1tore.jpg",
+      "title": "Wikimedia Commons – Kostol sv. Jozefa pri františkánskom kláštore, poloha",
+      "type": "other"
+    },
+    {
+      "url": "https://www.tecnet.cz/index_en.php?id=43&page=view_en",
+      "title": "TecNet – Beckovská jaskyňa, geologická monitorovacia poloha",
+      "type": "specialist"
     }
   ],
   "translations": {
