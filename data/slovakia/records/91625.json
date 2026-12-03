@@ -36,9 +36,18 @@
       "sources": [
         "https://www.potvorice.sk/o-obci.html",
         "https://www.e-obce.sk/obec/potvorice/2-historia.html",
-        "https://www.juls.savba.sk/ediela/ks/2015/4/KS4-2015.pdf"
+        "https://www.juls.savba.sk/ediela/ks/2015/4/KS4-2015.pdf",
+        "https://potvorice.oma.sk/"
       ],
-      "location": null,
+      "location": {
+        "name": "Historické jadro Potvoríc – reprezentatívny bod obce",
+        "address": "Potvorice, 916 25 Potvorice, Slovakia",
+        "lat": 48.689265062671446,
+        "lon": 17.853000232385217,
+        "type": "historic_village",
+        "accuracy": "area_representative",
+        "source": "https://potvorice.oma.sk/"
+      },
       "map_category": "historical_monument"
     },
     {
@@ -106,9 +115,18 @@
       "priority": "B",
       "sources": [
         "https://www.potvorice.sk/o-obci.html",
-        "https://www.nove-mesto.sk/resources/File/1_koncepcia-rozvoja-cestovneho-ruchu-mesta-nmnv-a-jeho-blizkeho-okolia-do-roku-2030.pdf"
+        "https://www.nove-mesto.sk/resources/File/1_koncepcia-rozvoja-cestovneho-ruchu-mesta-nmnv-a-jeho-blizkeho-okolia-do-roku-2030.pdf",
+        "https://www.jurkovicuv-svet.cz/uploads/images/obrazky/pruvodce_vystrihovanka/sprievodca_65_vyletov.pdf#page=32"
       ],
-      "location": null,
+      "location": {
+        "name": "Kostol Nepoškvrneného Srdca Panny Márie",
+        "address": "Potvorice, 916 25 Potvorice, Slovakia",
+        "lat": 48.6495167,
+        "lon": 17.8019667,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.jurkovicuv-svet.cz/uploads/images/obrazky/pruvodce_vystrihovanka/sprievodca_65_vyletov.pdf#page=32"
+      },
       "map_category": "religious_site"
     }
   ],
@@ -177,6 +195,11 @@
       "title": "OMA – Potvorice: obec a geografické údaje",
       "url": "https://potvorice.oma.sk/",
       "type": "other"
+    },
+    {
+      "title": "Sprievodca 65 výletov – moderný kostol Nepoškvrneného Srdca Panny Márie v Potvoriciach, GPS",
+      "url": "https://www.jurkovicuv-svet.cz/uploads/images/obrazky/pruvodce_vystrihovanka/sprievodca_65_vyletov.pdf#page=32",
+      "type": "regional"
     }
   ],
   "translations": {
