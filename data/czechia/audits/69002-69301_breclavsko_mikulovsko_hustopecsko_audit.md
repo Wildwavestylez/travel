@@ -958,3 +958,18 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; fact_001 a fact_004 doplněny ve všech šesti jazycích a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69174** podle sequence.json. Již uzavřené dávky 69002–69173 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.53 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69174 Velké Hostěrádky — 8 faktů / 48 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala klášterní dar z roku 1210, místní vladyky a Lichtenštejny, kostel sv. Šebestiána, Rocha a Rozálie, evangelickou kapli a počty protestantských rodin roku 1785, lichtenštejnský zájezdní hostinec, císařské hody a lidovou výšivku, mohylníky Skřípov a Líchy a laténské a římské archeologické lokality Podlipiny.
+
+**Výsledek sémantické kontroly:** 48/48 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají nejistotu archeologického ztotožnění Hradiska s tvrzí, rozdíly v sociálních kategoriích evangelických rodin, historickou funkci zájezdního hostince a především rozlišení dvou samostatných mohylníků Líchy – jednoho v katastru Velkých Hostěrádek a druhého v katastru Dambořic. Nebyla zjištěna významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 8/8 faktů; všech sedm jazyků má osm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69175** podle sequence.json. Již uzavřené dávky 69002–69174 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
