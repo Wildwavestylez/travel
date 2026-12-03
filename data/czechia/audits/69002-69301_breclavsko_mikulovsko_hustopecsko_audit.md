@@ -845,3 +845,18 @@ Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými ver
 **Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69164** podle sequence.json. Již uzavřené dávky 69002–69163 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.46 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69164 Nosislav — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala listinu z roku 1278, povýšení na městečko Matyášem Korvínem roku 1486, horenské právo a hrdelní soud, opevněný kostel sv. Jakuba Většího, vodní tvrz na Tvrzi 72, evangelický sbor a kostel, vinařskou krajinu s historickými výměrami vinic, přírodní památku Nosislavská zátočina a novokřtěnce z roku 1583.
+
+**Výsledek sémantické kontroly:** 42/42 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají význam horenského práva jako souboru pravidel pro správu a ochranu vinic, roli perkmistra, rozdíl mezi vodní tvrzí a opevněným kostelem, historické výměry vinic i náboženský kontext novokřtěnců. Nebyla zjištěna významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69165** podle sequence.json. Již uzavřené dávky 69002–69164 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
