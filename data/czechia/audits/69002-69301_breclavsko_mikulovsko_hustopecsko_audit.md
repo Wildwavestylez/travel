@@ -973,3 +973,18 @@ Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými ver
 **Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69175** podle sequence.json. Již uzavřené dávky 69002–69174 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.54 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69175 Borkovany — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala středověké klášterní držby a vinařskou krajinu, kostel Nanebevzetí Panny Marie, evangelickou hřbitovní bránu se zvonicí a ocelovými zvony, techniku zdobení kraslic zvanou résování, krojované císařské hody, archeologickou lokalitu Panské a krajinné lokality Líchy, Randle a Gagrazy.
+
+**Výsledek sémantické kontroly:** 42/42 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají důležité pramenné rozlišení: údaj z roku 1210 pochází z listiny považované za pozdější falzum, zatímco bezpečnější písemná zmínka je z roku 1237. Zachovávají také rozsah vinařství před třicetiletou válkou, tvrzení o prvních evangelických zvonech na Moravě s uvedením odborného pramene, místní techniku résování a přesné oddělení borkovanské části lokality Panské od území Těšan.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69176** podle sequence.json. Již uzavřené dávky 69002–69175 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
