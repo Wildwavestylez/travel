@@ -1,6 +1,6 @@
 # Finální audit PSČ 69002–69301 — Břeclavsko, Mikulovsko a Hustopečsko
 
-**Stav:** AUDIT PASS — strukturální, geografické a obsahové kontroly dokončeny; orientační polohy jsou řádně označeny podle `location.accuracy`. Publikace do V5 a vytvoření mapových bodů jsou samostatné dosud neprovedené kroky.  
+**Stav:** AUDIT PASS — strukturální, geografické a obsahové kontroly dokončeny; 57/57 záznamů publikováno jako `data_version = 5`, `status = 'published'` a ověřeno read-backem. Mapové body v `explorer_map_points` zůstávají samostatným dosud neprovedeným krokem.  
 **Kanonické ID:** CZ-69002-69301  
 **Auditní pravidla:** `data/czechia/prompt_audit.md` V2.1  
 **Provozní limity:** `data/czechia/QUERY_LIMITS.md`  
@@ -1165,3 +1165,12 @@ Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými ver
 **Závěrečný stav:** `PASS` — strukturální, geografické i obsahové kontroly jsou dokončeny. Některé geografické body jsou záměrně orientační; jejich přesnost je vyjádřena existujícími hodnotami `location.accuracy` (`approximate`, `area_representative`, `historical_approximate`). Nejde o chybu ani o nový stav auditu.
 
 **Provozní omezení:** V5, záloha/export, Neon import a read-only lock nebyly spuštěny. Cílená kontrola `explorer_map_points` po dokončení auditu zjistila 0 mapových řádků pro těchto 57 PSČ; 437/437 faktů má však platnou neprázdnou `location`. Před zobrazením v mapové vrstvě je proto nutné samostatně provést projektový publikační/mapový krok, který vytvoří nebo naplní mapové body. Samotný obsahový audit publikaci ani tento krok neprovádí.
+
+
+### 7.65 Publikace V5 — přesný rozsah a read-back, 2026-12-03
+
+Na výslovný pokyn uživatele byly všechny existující záznamy přesného rozsahu z aktuální `sequence.json` (country_code=CZ, 69002–69301) nastaveny na `data_version = 5` a `status = 'published'`. Aktualizace se dotkla pouze 57 cílových řádků; obsah JSONB, ID, souřadnice ani jiné země/PSČ nebyly měněny.
+
+**Read-back:** 57 řádků, 57 unikátních PSČ, 57/57 `data_version=5`, 57/57 `status=published`, 0 výjimek. Dřívější statusy `placeholder` u některých již obsahově auditovaných záznamů byly v rámci výslovně schváleného přesného rozsahu převedeny na `published`.
+
+**Neprovedeno:** záloha/export, Neon import, read-only lock a naplnění `explorer_map_points`. Cílená kontrola mapové tabulky před publikací ukázala pro tento rozsah 0 mapových řádků; publikace master záznamů sama mapové body nevytváří. Tyto kroky zůstávají oddělené a čekají na další pokyn.
