@@ -762,3 +762,20 @@ Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými v
 **Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; fact_001 doplněn v šesti jazycích, nizozemský titulek fact_003 opraven a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69154** podle sequence.json. Již uzavřené dávky 69002–69153 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.41 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69154 Týnec — 5 faktů / 30 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech pět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala staré listiny a rozdílné datování první písemné zmínky, tvrz a neúspěšné husitské obléhání roku 1426, poutní kostel Stětí sv. Jana Křtitele, přírodní památku Týnecké fleky, kapli Panny Marie Pomocné s památným dubem, pomníky T. G. Masaryka a obětí světových válek a slavnost Hody pod zeleným.
+
+**Doplnění fact_001:** všech šest překladů bylo doplněno o konkrétní průběh obléhání tvrze husity roku 1426 a její polohu u Kyjovky. Informace byla přesunuta do chronologicky správného pořadí před vypálení obce roku 1605. Rozdíl mezi tradicí o darování roku 1030 a regionálně uváděnou první písemnou zmínkou 1244 zůstává výslovně zachován.
+
+**Výsledek sémantické kontroly:** 30/30 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají význam zasvěcení kostela jako Stětí/Decollation of St John the Baptist, ekologické charakteristiky mokřadů a význam místní slavnosti „pod zeleným“. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 5/5 faktů; všech sedm jazyků má pět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 30/30 cizojazyčných odstavců sémanticky zkontrolováno; všech šest překladů fact_001 doplněno a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69155** podle sequence.json. Již uzavřené dávky 69002–69154 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
