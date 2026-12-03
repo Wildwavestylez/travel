@@ -367,3 +367,20 @@ Všech deset českých master faktů bylo individuálně porovnáno se všemi š
 **Výsledek dávky:** 60/60 cizojazyčných odstavců sémanticky zkontrolováno; 9 jazykových textů zpřesněno a read-back ověřeno; doplněn 1 odborný zdroj. Stav celého rozsahu zůstává **STRUCTURAL AUDIT PASS / CONTENT REVIEW OPEN**.
 
 **Přesný další krok:** pokračovat sekvenčně na **69109** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69108 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.19 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69109 Vrbice — 9 faktů / 54 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech devět českých master faktů bylo individuálně porovnáno se všemi šesti jazykovými verzemi. Kontrola zahrnovala historické názvy a obrannou funkci vrchu Stráž, vinařství a historické horenské právo, sklepní kolonie, větrný mlýn a požáry, kostel sv. Jiljí, drobné sakrální stavby, osvobození v roce 1945, mužský pěvecký sbor a obecní muzeum.
+
+**Sémantické zpřesnění fact_002 — horenské právo:** ve všech šesti jazycích byla doplněna srozumitelná interpretace místního historického vinohradnického práva jako souboru pravidel pro správu a užívání vinic. Vysvětlen byl také bergmistr jako místní dozor nad vinohrady a Horenská kniha jako místní registr vinic. Oprava podporuje mezinárodní srozumitelnost bez změny českého masteru.
+
+**Výsledek sémantické kontroly:** všech 54 cizojazyčných odstavců odpovídá českým master textům. Byla zachována nuance nejednotných historických dat 1248/1252; překlady nepředstírají jistotu jednoho roku. Nebyly zjištěny další chyby vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 9/9 faktů; všech sedm jazyků má devět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category; 0 null poloh; 0 nepovolených typů zdrojů. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; šest jazykových odstavců rozšířeno o potřebný kulturní kontext. Bez změny českých master textů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69110** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69109 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
