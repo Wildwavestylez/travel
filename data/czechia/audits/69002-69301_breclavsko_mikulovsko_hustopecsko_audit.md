@@ -811,3 +811,22 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** PSČ 69161 v sequence.json není; pokračovat sekvenčně na **69162**. Již uzavřené dávky 69002–69156 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.44 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69162 Uherčice — 7 faktů / 42 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala listinu z roku 1220 a benediktinské proboštství, dva kostely sv. Jana Křtitele, renesanční radnici z roku 1602, vinařskou tradici, přírodní památku Hochberk, pomník obětem světových válek včetně romských obětí holokaustu a archeologické nálezy od neolitu po dobu bronzovou.
+
+**Doplnění fact_001:** všech šest překladů bylo doplněno o darování obce Přemyslem Otakarem I. Konrádovi z Hardeggu, existenci farního kostela již roku 1220, benediktinské proboštství a sídlo opata a historické podoby názvu Uhricic, Hursit, Aurcicz a Určice.
+
+**Doplnění fact_005:** do všech šesti překladů byly doplněny vědecké názvy významných rostlin přírodní památky Hochberk: katrán tatarský (*Crambe tataria*), čilimník bílý (*Chamaecytisus albus*) a len chlupatý (*Linum hirsutum*). Tím se odstranila závislost na proměnlivých běžných názvech v cílových jazycích.
+
+**Výsledek sémantické kontroly:** 42/42 cizojazyčných odstavců zkontrolováno. Překlady fact_006 výslovně zachovávají informaci, že pomník připomíná také romské oběti holokaustu a další obyvatele zavražděné nacistickým režimem. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 7/7 faktů; všech sedm jazyků má sedm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; fact_001 a fact_005 doplněny ve všech šesti jazycích a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69163** podle sequence.json. Již uzavřené dávky 69002–69162 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
