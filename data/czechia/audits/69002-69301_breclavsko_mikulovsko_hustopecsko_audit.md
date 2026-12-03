@@ -470,3 +470,20 @@ Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými 
 **Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69123** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69122 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.25 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69123 Pohořelice — 9 faktů / 54 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech devět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala dějiny Pohořelic a jejich poštovního obvodu (včetně Cvrčovic a Ivaně), kostel sv. Jakuba Staršího, židovskou čtvrť a hřbitov, Pohořelického kapra s chráněným označením původu EU, cvrčovický zámek/Petersovu vilu, Ivaň a kostel sv. Bartoloměje, bývalou železniční trať z Vranovic, mokřadní a lužní lokality a kostel sv. Jakuba v Cvrčovicích.
+
+**Cílená oprava fact_004 — výlovy rybníků:** anglické „seasonal draining“, francouzské „vidanges saisonnières“ a nizozemské „vijveraflaten“ nesprávně posouvaly význam českého „výlovy“ k vypouštění rybníků. Opraveny byly tři texty na jednoznačné označení sezónních výlovů/sklizně ryb: „seasonal fish harvests“, „pêches saisonnières des étangs“ a „seizoensgebonden visoogsten“. Všechny tři změny byly ověřeny read-backem. Ostatní jazykové verze význam výlovů zachovávaly.
+
+**Výsledek sémantické kontroly:** všech 54 cizojazyčných odstavců zkontrolováno; kromě uvedených tří oprav nebyla zjištěna další významová chyba vyžadující zásah.
+
+**Výsledek mechanické kontroly:** 9/9 faktů; všech sedm jazyků má devět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 54/54 cizojazyčných odstavců sémanticky zkontrolováno; tři jazykové texty fact_004 opraveny a read-back ověřeny. Bez změny českých master textů, souřadnic a zdrojů.
+
+**Přesný další krok:** pokračovat sekvenčně na **69124** a následně dalšími PSČ podle sequence.json. Již uzavřené dávky 69002–69123 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
