@@ -724,3 +724,22 @@ Všech pět českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 **Výsledek dávky:** 30/30 cizojazyčných odstavců sémanticky zkontrolováno; šest textů fact_003 doplněno, šest textů fact_004 doplněno a šest překladových titulků fact_004 terminologicky zpřesněno.
 
 **Přesný další krok:** pokračovat sekvenčně na **69152** podle sequence.json. Již uzavřené dávky 69002–69151 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.39 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69152 Kostice — 5 faktů / 30 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech pět českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala historické vazby Kostic na Podluží, Břeclav a Týnec, rozpor v obecních pramenech o první písemné zmínce (1348 versus 1384), lichtenštejnskou držbu, kapli sv. Terezie, soubor drobných sakrálních památek, krajinu Soutoku a CHKO Soutok vyhlášenou v roce 2025 a krojované hody s dětským souborem Kostičánek.
+
+**Oprava českého master textu fact_003:** gramaticky chybný tvar „Balíkových kapličku“ byl opraven na „Balíkovu kapličku“. Titulek byl sjednocen na „Kaple sv. Kříže a Balíkova kaplička – sakrální památky cest“; český překladový záznam byl synchronizován a změna ověřena read-backem.
+
+**Doplnění fact_001:** do všech šesti překladů byla doplněna informace o školní výuce doložené od roku 1845 a do jazyků, které ji dosud neobsahovaly, také opakované vojenské vpády přes brod na Moravě. U rozporu v dataci první zmínky zůstávají zachovány obě obecní varianty; audit je bez dalšího pramenného důkazu nerozhoduje.
+
+**Výsledek sémantické kontroly:** 30/30 cizojazyčných odstavců zkontrolováno; všechny zachovávají nejistotu ohledně první zmínky a chronologii dalších událostí. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 5/5 faktů; všech sedm jazyků má pět odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 30/30 cizojazyčných odstavců sémanticky zkontrolováno; český master fact_003 opraven, fact_001 doplněn v šesti jazycích a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69153** podle sequence.json. Již uzavřené dávky 69002–69152 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
