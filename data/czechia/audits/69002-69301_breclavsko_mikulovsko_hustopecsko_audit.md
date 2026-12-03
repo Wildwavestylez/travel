@@ -892,3 +892,20 @@ Všechna tři česká master fakta byla porovnána se šesti cizojazyčnými ver
 **Výsledek dávky:** 18/18 cizojazyčných odstavců sémanticky zkontrolováno; anglický titulek a text fact_002 opraveny a read-back ověřen.
 
 **Přesný další krok:** pokračovat sekvenčně na **69168** podle sequence.json. Již uzavřené dávky 69002–69167 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.49 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69168 Starovičky — 4 fakta / 24 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všechna čtyři česká master fakta byla porovnána se šesti cizojazyčnými verzemi. Kontrola zahrnovala keramiku kultury s moravskou malovanou keramikou kolem roku 4700 př. n. l., nálezy z mladší doby bronzové, první písemnou zmínku Nastorovice z roku 1239, kostel sv. Kateřiny a sochu sv. Jana Nepomuckého od Ignáce Lengelachera, tankový střet u kóty 237 v dubnu 1945 a pozdně gotická boží muka s novou křížovou cestou blahoslaveného Václava Drboly.
+
+**Opravy fact_004 — překlad božích muk:** francouzské „calvaire“, italské „capitello votivo“ a nizozemské „stenen kruis/wegkruis“ nebyly přesnými ekvivalenty božích muk, tedy drobné sakrální stavby s lucernou a reliéfy. Byly opraveny na „oratoire routier“, „edicola votiva“ a „wegheiligdom“. Texty zachovávají dataci kolem roku 1500, přesun v 80. letech 19. století a ochranu od roku 2002.
+
+**Výsledek sémantické kontroly:** 24/24 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají nejistotu románského jádra kostela, připsání sochy Ignáci Lengelacherovi, rozdíl mezi doloženým svědectvím Ivana Mirenkova a pozdějšími legendami i časovou osu beatifikace Václava Drboly (6. června 2026). Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 4/4 faktů; všech sedm jazyků má čtyři odpovídající položky; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 24/24 cizojazyčných odstavců sémanticky zkontrolováno; francouzský, italský a nizozemský titulek a text fact_004 opraveny a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69171** podle sequence.json. Již uzavřené dávky 69002–69168 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
