@@ -610,3 +610,24 @@ Všech šest českých master faktů bylo porovnáno se šesti cizojazyčnými v
 **Výsledek dávky:** 36/36 cizojazyčných odstavců sémanticky zkontrolováno; všech šest překladů fact_001 doplněno a read-back ověřen. Bez změny českých master textů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně na **69142** podle sequence.json. Již uzavřené dávky 69002–69141 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.33 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69142 Valtice — 10 faktů / 60 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech deset českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Kontrola zahrnovala dějiny Valtic a Lichtenštejnů, barokní zámek s divadlem a jízdárnou, kostel Nanebevzetí Panny Marie a klášter milosrdných bratří, kolonádu na Reistně, Dianin chrám Rendez-vous, Salon vín České republiky, Úvaly/Garschönthal, Úvalský rybník, přírodní památku Kameníky a historické náměstí.
+
+**Oprava fact_001 — chronologie držby Lichtenštejnů:** překlady byly zpřesněny tak, aby bylo jasné, že Lichtenštejnové sjednotili panství v letech 1387–1391 a drželi je až do konfiskace roku 1945; původní znění mohlo působit dojmem, že držba trvala pouze v rozmezí 1387–1391. Všech šest verzí nyní zachovává také hlavní rodové sídlo od 17. století a připojení Valticka k Československu roku 1920.
+
+**Opravy fact_008 — druh obojživelníka:** italské „ululone dal ventre giallo“ a nizozemské „geelbuikvuurpad“ označovaly kuňku žlutobřichou (*Bombina variegata*), nikoli kuňku ohnivou (*Bombina bombina*). Byly opraveny na „ululone a ventre grosso“ a „roodbuikvuurpad“ a doplněno vědecké jméno. Vícejazyčné názvy ověřeny v evropském taxonomickém portálu PESI: https://www.eu-nomen.eu/portal/taxon.php?GUID=urn%3Alsid%3Afaunaeur.org%3Ataxname%3A177876.
+
+**Oprava fact_006:** španělské „exposición anual“ nesprávně vyjadřovalo každoroční, nikoli celoročně přístupnou expozici Salonu vín. Opraveno na „exposición de degustación abierta todo el año“.
+
+**Výsledek sémantické kontroly:** 60/60 cizojazyčných odstavců zkontrolováno; tři cílené opravy významu a terminologie provedeny a read-back ověřen. Ostatní překlady zachovávají hlavní historické, architektonické a přírodní údaje.
+
+**Výsledek mechanické kontroly:** 10/10 faktů; všech sedm jazyků má deset odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 60/60 cizojazyčných odstavců sémanticky zkontrolováno; fact_001 zpřesněn v šesti jazycích, fact_008 opraven ve dvou jazycích a fact_006 opraven ve španělštině.
+
+**Přesný další krok:** pokračovat sekvenčně na **69143** podle sequence.json. Již uzavřené dávky 69002–69142 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
