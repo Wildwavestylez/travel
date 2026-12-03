@@ -18,10 +18,10 @@
       "category": "history",
       "priority": "B",
       "sources": [
-        "s1",
-        "s2",
-        "s3",
-        "s18"
+        "https://horkanadvahom.sk/obec/historia-obce/",
+        "https://www.slovensko.sk/sk/lokality/_7cdad8b0-3bea-485f-a718-e2ae2c8ce198",
+        "https://region.nmnv.sk/o_horkanadvahom.html",
+        "https://hradok.fara.sk/z-historie-obce-horka-nad-vahom/"
       ],
       "location": null,
       "map_category": "historical_monument"
@@ -33,9 +33,9 @@
       "category": "heritage_and_monuments",
       "priority": "B",
       "sources": [
-        "s1",
-        "s4",
-        "s19"
+        "https://horkanadvahom.sk/obec/historia-obce/",
+        "https://poi.oma.sk/w762480924",
+        "https://www.turistika.cz/mista/horka-nad-vahom-kastiel-rodiny-szokoloczi/detail"
       ],
       "location": {
         "name": "Kaštieľ rodiny Szokolóczi",
@@ -54,7 +54,7 @@
       "category": "culture_and_industry",
       "priority": "C",
       "sources": [
-        "s1"
+        "https://horkanadvahom.sk/obec/historia-obce/"
       ],
       "location": null,
       "map_category": "technical_heritage"
@@ -66,8 +66,8 @@
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "s5",
-        "s6"
+        "https://hradok.fara.sk/918/",
+        "https://organy.hc.sk/lokalita/1285-horka-nad-vahom?stavid_a=3737"
       ],
       "location": {
         "name": "Kostel svatých Petra a Pavla",
@@ -86,10 +86,10 @@
       "category": "nature_and_landscape",
       "priority": "B",
       "sources": [
-        "s2",
-        "s3",
-        "s8",
-        "s16"
+        "https://www.slovensko.sk/sk/lokality/_7cdad8b0-3bea-485f-a718-e2ae2c8ce198",
+        "https://region.nmnv.sk/o_horkanadvahom.html",
+        "https://horkanadvahom.obecnyarchiv.sk/default/default/3847_o-obci.html",
+        "https://horkanadvahom.sk/wp-content/uploads/dokumenty/vyrocne-spravy/vyrocna-sprava-2022-plkkuk.pdf"
       ],
       "location": null,
       "map_category": "viewpoint_landscape"
@@ -101,10 +101,10 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s3",
-        "s9",
-        "s10",
-        "s17"
+        "https://region.nmnv.sk/o_horkanadvahom.html",
+        "https://www.nove-mesto.sk/resources/File/zamer-navrhovanej-cinnosti.pdf",
+        "https://www.skgeodesy.sk/files/sk/slovensky/ugkk/rezortne-periodika/nazvoslovne_informacie/ni47.pdf",
+        "https://soaringweb.org/TP/Dubnica/control_points.html"
       ],
       "location": {
         "name": "Vrchol Prieľačina – orientační bod na hřebeni",
@@ -123,9 +123,9 @@
       "category": "nature_and_landscape",
       "priority": "A",
       "sources": [
-        "s11",
-        "s12",
-        "s13"
+        "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
+        "https://www.minv.sk/swift_data/source/verejna_sprava/obu_nove_mesto_nad_vahom/odbor_zivotneho_prostredia_oznamy_a_dokumenty_na_stiahnutie/ruses_okresu_nove_mesto_nad_vahom/RUSES%20Nove%20Mesto%20nad%20Vahom.pdf",
+        "https://mapcarta.com/W81004431"
       ],
       "location": {
         "name": "Pseudoterasa Váhu – orientační bod chráněného území",
@@ -155,109 +155,91 @@
   },
   "sources": [
     {
-      "id": "s1",
       "title": "História obce – Obec Hôrka nad Váhom",
       "url": "https://horkanadvahom.sk/obec/historia-obce/",
       "type": "official"
     },
     {
-      "id": "s2",
       "title": "Hôrka nad Váhom – Ústredný portál verejnej správy",
       "url": "https://www.slovensko.sk/sk/lokality/_7cdad8b0-3bea-485f-a718-e2ae2c8ce198",
       "type": "official"
     },
     {
-      "id": "s3",
       "title": "Hôrka nad Váhom – Región Nové Mesto nad Váhom",
       "url": "https://region.nmnv.sk/o_horkanadvahom.html",
       "type": "regional"
     },
     {
-      "id": "s4",
       "title": "Kaštieľ rodiny Szokolóczi – OpenStreetMap POI",
       "url": "https://poi.oma.sk/w762480924",
       "type": "other"
     },
     {
-      "id": "s5",
       "title": "Kostol v Hôrke nad Váhom – Farnosť Hrádok",
       "url": "https://hradok.fara.sk/918/",
       "type": "official"
     },
     {
-      "id": "s6",
       "title": "Kostol sv. Petra a Pavla – Organy a organári na Slovensku",
       "url": "https://organy.hc.sk/lokalita/1285-horka-nad-vahom?stavid_a=3737",
       "type": "specialist"
     },
     {
-      "id": "s8",
       "title": "O obci – geografické podmínky a Hôrčanská dolina",
       "url": "https://horkanadvahom.obecnyarchiv.sk/default/default/3847_o-obci.html",
       "type": "official"
     },
     {
-      "id": "s9",
       "title": "Prírodná rezervácia Prieľačina – odborný podklad mesta Nové Mesto nad Váhom",
       "url": "https://www.nove-mesto.sk/resources/File/zamer-navrhovanej-cinnosti.pdf",
       "type": "official"
     },
     {
-      "id": "s10",
       "title": "Štandardizované geografické názvy – ÚGKK SR",
       "url": "https://www.skgeodesy.sk/files/sk/slovensky/ugkk/rezortne-periodika/nazvoslovne_informacie/ni47.pdf",
       "type": "official"
     },
     {
-      "id": "s11",
       "title": "Maloplošné chránené územia – CHKO Biele Karpaty",
       "url": "https://chkobielekarpaty.sopsr.sk/priroda/maloplosne-chranene-uzemia/",
       "type": "official"
     },
     {
-      "id": "s12",
       "title": "RÚSES okresu Nové Mesto nad Váhom – Ministerstvo vnútra SR",
       "url": "https://www.minv.sk/swift_data/source/verejna_sprava/obu_nove_mesto_nad_vahom/odbor_zivotneho_prostredia_oznamy_a_dokumenty_na_stiahnutie/ruses_okresu_nove_mesto_nad_vahom/RUSES%20Nove%20Mesto%20nad%20Vahom.pdf",
       "type": "official"
     },
     {
-      "id": "s13",
       "title": "Pseudoterasa Váhu – Mapcarta / OpenStreetMap",
       "url": "https://mapcarta.com/W81004431",
       "type": "other"
     },
     {
-      "id": "s14",
       "title": "Vyhľadávanie PSČ – Slovenská pošta",
       "url": "https://www.posta.sk/psc",
       "type": "official"
     },
     {
-      "id": "s15",
       "title": "PSČ 916 32 – Hôrka nad Váhom",
       "url": "https://www.pscpsc.eu/sk/postove-smerovacie-cislo/horka-nad-vahom%2C916-32",
       "type": "other"
     },
     {
-      "id": "s16",
       "title": "Výročná správa obce Hôrka nad Váhom 2022",
       "url": "https://horkanadvahom.sk/wp-content/uploads/dokumenty/vyrocne-spravy/vyrocna-sprava-2022-plkkuk.pdf",
       "type": "official"
     },
     {
-      "id": "s17",
       "title": "Preliačina – souřadnice vrcholu, Worldwide Soaring Turnpoint Exchange",
       "url": "https://soaringweb.org/TP/Dubnica/control_points.html",
       "type": "other"
     },
     {
-      "id": "s18",
       "title": "Z histórie obce Hôrka nad Váhom – Farnosť Hrádok",
       "url": "https://hradok.fara.sk/z-historie-obce-horka-nad-vahom/",
       "type": "official"
     },
     {
-      "id": "s19",
       "title": "Kaštieľ rodiny Szokolóczi – Turistika.cz",
       "url": "https://www.turistika.cz/mista/horka-nad-vahom-kastiel-rodiny-szokoloczi/detail",
       "type": "specialist"
