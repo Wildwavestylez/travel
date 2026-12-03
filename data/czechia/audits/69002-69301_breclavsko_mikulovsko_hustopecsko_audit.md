@@ -1003,3 +1003,20 @@ Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými ver
 **Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
 **Přesný další krok:** pokračovat sekvenčně podle sequence.json. Již uzavřené dávky 69002–69176 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+
+
+### 7.56 Sémantická revize překladů — další dávka 2026-12-03
+
+**Rozsah dávky: 69181 Březí — 8 faktů / 48 cizojazyčných odstavců (de, en, es, fr, it, nl).**
+
+Všech osm českých master faktů bylo porovnáno se šesti cizojazyčnými verzemi. Poštovní obvod zahrnuje také lokality Brod nad Dyjí, Dobré Pole, Horní Věstonice a Nový Přerov. Kontrola zahrnovala středověký Guldenberg a zánik nivních luk při stavbě Nových Mlýnů, Ptačí poloostrov a horní Mušovskou nádrž, Bratelsbrunn a křišťálový lustr v kostele sv. Jana Křtitele, chorvatské osídlení Dobrého Pole a první českou školu na Mikulovsku, slanisko Dobré Pole, hrad Neuhaus, kostel sv. Michaela v Novém Přerově a NPP Dunajovické kopce.
+
+**Opravy fact_002 — přesný druh ptáka:** španělské „águilas marinas“, francouzské „pygargues“ a italské „aquile di mare“ byly příliš obecné pro orla mořského/běloocasého. Byly zpřesněny na „pigargos europeos“, „pygargues à queue blanche“ a „aquile di mare dalla coda bianca“. Opravy byly ověřeny read-backem.
+
+**Výsledek sémantické kontroly:** 48/48 cizojazyčných odstavců zkontrolováno. Překlady správně zachovávají rozdíl mezi historickým sídlem Guldenberg a dnešním Brodem nad Dyjí, chráněné slaniskové rostliny, nejistotu datace zániku Neuhausu a vývoj chorvatského osídlení v Novém Přerově. Nebyla zjištěna další významová chyba vyžadující opravu.
+
+**Výsledek mechanické kontroly:** 8/8 faktů; všech sedm jazyků má osm odpovídajících položek; 0 českých master textů pod 350 znaky; 0 nepovolených map_category podle aktuálního schema.json; 0 null poloh. Všechna ID zůstala zachována.
+
+**Výsledek dávky:** 48/48 cizojazyčných odstavců sémanticky zkontrolováno; tři překlady názvu orla mořského zpřesněny a read-back ověřen.
+
+**Přesný další krok:** pokračovat sekvenčně na **69182** podle sequence.json. Již uzavřené dávky 69002–69181 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
