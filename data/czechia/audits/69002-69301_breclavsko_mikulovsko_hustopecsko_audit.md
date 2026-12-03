@@ -810,4 +810,4 @@ Všech sedm českých master faktů bylo porovnáno se šesti cizojazyčnými ve
 
 **Výsledek dávky:** 42/42 cizojazyčných odstavců sémanticky zkontrolováno; bez nutnosti oprav. Bez změny českých master textů, překladů, souřadnic a zdrojů.
 
-**Přesný další krok:** pokračovat sekvenčně na **69161** podle sequence.json. Již uzavřené dávky 69002–69156 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
+**Přesný další krok:** PSČ 69161 v sequence.json není; pokračovat sekvenčně na **69162**. Již uzavřené dávky 69002–69156 neopakovat. Bez V5, zálohy/exportu, Neon importu a read-only locku.
