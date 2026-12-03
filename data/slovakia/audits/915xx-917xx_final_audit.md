@@ -145,3 +145,18 @@ Zůstalo 17 faktů s `location: null`. Nejde o zapomenuté body: po kontrole neb
 - GitHub archiv na větvi `main` je jediným upraveným úložištěm v této fázi.
 
 **Výsledek: FINAL PASS — oblast 915xx–917xx je auditně uzavřena a připravena k samostatnému rozhodnutí o V5/publikaci.**
+
+
+## Uzavření oblasti a publikace V5 — 3. 12. 2026
+
+- Na výslovný pokyn uživatele bylo všech 26 záznamů v rozsahu 915xx–917xx nastaveno na `status: "published"` a `data_version: 5`.
+- Všechny kanonické soubory `data/slovakia/records/{postcode}.json` byly aktualizovány na GitHub `main`. Obsah faktů, ID, zdroje, souřadnice a překlady nebyly při publikaci měněny.
+- GitHub Database Viewer cache `data/slovakia/database_index.json` byla synchronizována pro přesně těchto 26 PSČ; `status` je `published`, názvy obcí a ostatní položky zůstaly zachovány.
+- Neon production: projekt `Europe Explorer` (`dry-rain-69965329`), výchozí větev `production` (`br-wispy-glade-bgorspmq`), databáze `neondb`, tabulka `public.slovakia_cap_records`.
+- Provedeny idempotentní upserty všech 26 přesných PSČ. Každý záznam byl uložen s `workflow_status = 'published'`, JSON `status = 'published'` a `data_version = 5`.
+- Cílený read-back z Neonu vrátil přesně **26/26** požadovaných PSČ. Všechna mají správný workflow status, JSON status a V5. Počty faktů v Neonu odpovídají GitHub archivu: 188 faktů celkem.
+- Počty faktů ověřené v Neonu: 91501 (8), 91601 (20), 91611 (7), 91612 (7), 91613 (7), 91614 (4), 91616 (8), 91621 (9), 91622 (7), 91623 (7), 91624 (7), 91625 (6), 91626 (7), 91627 (6), 91631 (7), 91632 (7), 91633 (4), 91635 (7), 91637 (5), 91638 (8), 91641 (5), 91642 (12), 91701 (11), 91702 (6), 91705 (3), 91708 (3).
+- Žádné zápisy do Supabase. Dropbox záloha nebyla provedena.
+- Konečný stav rozsahu: **26 published + V5, 0 validated, 0 placeholder**; 188 faktů.
+
+**Výsledek: AREA CLOSED — 26/26 PASS, V5 PUBLISHED, NEON VERIFIED 26/26.**
