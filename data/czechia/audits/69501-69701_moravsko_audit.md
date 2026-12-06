@@ -133,6 +133,11 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 - Read-back potvrdil `status=validated`, `data_version=1`, správná města, okres a kraj, sedm jazyků, zdroje, kategorie, mapové kategorie a platné typy lokalizací. Sekvenční soubor `sequence.json` nebyl změněn.
 - **Publikace neproběhla.** Oba záznamy jsou validované, nikoli publikované.
 
+### Sdílené přírodní celky — otevřené jediné primární přiřazení
+- **Přírodní památka Váté písky:** liniový pás přibližně 8 km × 60 m zasahuje do katastru Rohatce, ale pokračuje podél železnice směrem k Bzenci-Přívozu. Zatím není vytvořen samostatný duplicitní fakt v 69601; při celoplošném auditu je nutné vybrat jediné primární PSČ podle hlavního návštěvnického přístupu.
+- **Přírodní park Strážnické Pomoraví:** přibližně 31 km², téměř polovina plochy zasahuje do katastru Rohatce a park pokračuje směrem ke Strážnici. V Rohatci je popsán pouze místní říční a lužní kontext; samotný park musí mít jediné primární PSČ.
+- **Moravská Sahara:** samostatný historicko-krajinářský fakt je umístěn v 69602 Ratíškovice; v 69601 není duplikován.
+
 ## Dosavadní podklady a otevřené kroky
 - V `data/czechia/audits/` nebyl nalezen existující tahák pro tento rozsah; tento soubor je jediný kanonický tahák pro 69501–69701.
 - V `data/czechia/rework_notes/` existují podklady pro 69611–69619 a 69621; využít jako kontext, nikoli jako náhradu kontroly aktuální DB.
