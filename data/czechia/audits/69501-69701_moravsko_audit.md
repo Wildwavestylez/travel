@@ -20,8 +20,8 @@
 | 69605 | ⬜ | čeká | — | — |
 | 69606 | ⬜ | čeká | — | — |
 | 69611 | ⬜ | čeká | — | — |
-| 69612 | ⬜ | čeká | — | — |
-| 69613 | ⬜ | čeká | — | — |
+| 69612 | ☑ | PASS | 13 faktů; 4 texty doplněny; překlady všech faktů zkontrolovány | PASS |
+| 69613 | ☑ | PASS | 14 faktů; 7 textů doplněno; překlady všech faktů zkontrolovány | PASS |
 | 69614 | ⬜ | čeká | — | — |
 | 69615 | ⬜ | čeká | — | — |
 | 69616 | ⬜ | čeká | — | — |
@@ -46,8 +46,8 @@
 | 69650 | ⬜ | čeká | — | — |
 | 69651 | ⬜ | čeká | — | — |
 | 69655 | ⬜ | čeká | — | — |
-| 69661 | ⬜ | čeká | — | — |
-| 69662 | ⬜ | čeká | — | — |
+| 69661 | ◐ | dílčí PASS | Jan Skácel doplněn; úplný audit a stav placeholder otevřen | — |
+| 69662 | ◐ | dílčí PASS | Festival, skanzen a Čertoryje doplněny; úplný audit a stav placeholder otevřen | — |
 | 69663 | ⬜ | čeká | — | — |
 | 69664 | ⬜ | čeká | — | — |
 | 69665 | ⬜ | čeká | — | — |
@@ -120,6 +120,9 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 
 - **69661 Vnorovy — zásadní osobnost doplněna a read-back PASS:** přidán Jan Skácel (1922–1989), rodák narozený ve staré škole ve Vnorovech; doplněn master text 467 znaků a překlad do všech sedmi jazyků. Potvrzeno 9 faktů a 9 překladových položek v každém jazyce. Poloha narození zůstává `null`, protože zdroj určuje historickou budovu, nikoli spolehlivý geobod. Stav zůstává `placeholder`, V1.
 - **69662 Strážnice — tři zásadní turistické mezery doplněny a read-back PASS:** přidán Mezinárodní folklorní festival Strážnice (od 1946), Muzeum vesnice jihovýchodní Moravy / skanzen (1973–1981, 16 ha, více než 60 objektů) a NPR Čertoryje. Čertoryje je vedena pouze zde jako primární záznam, protože oficiální AOPK doporučuje přístup z Lučiny u Tvarožné Lhoty; území přitom zasahuje i do katastrů Kněždub a Hrubá Vrbka. Doplněny souřadnice reprezentativního bodu NPR a přesný bod skanzenu. Všechny tři fakty mají český text nad 350 znaků a překlady v sedmi jazycích. Read-back potvrdil 10 faktů a 10 překladových položek v každém jazyce. Stav zůstává `placeholder`, V1.
+
+- **69612 Hovorany — celý lokální audit PASS:** po doplnění textů byly zkontrolovány všechna fakta a jejich překlady v `cs,de,en,es,fr,it,nl`; obsahové významy souhlasí, jazykové sady mají shodná ID. Prázdné polohy zůstávají jen u plošných či historicky neukotvených témat, kde by souřadnice byly spekulativní.
+- **69613 Šardice — celý lokální audit PASS:** zkontrolována všechna fakta a překlady v sedmi jazycích. Zásadní překladové rozpory nenalezeny; master texty pod 350 znaků doplněny a ověřeny read-backem.
 
 ## Dosavadní podklady a otevřené kroky
 - V `data/czechia/audits/` nebyl nalezen existující tahák pro tento rozsah; tento soubor je jediný kanonický tahák pro 69501–69701.
