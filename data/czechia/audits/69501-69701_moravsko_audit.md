@@ -166,6 +166,8 @@ Tyto položky vycházejí z úvodního průzkumu a předchozího částečného 
 
 - **69701 Kyjov — A částečně doplněno:** nové `fact_005` renesanční zámeček / Vlastivědné muzeum a `fact_006` kostel Nanebevzetí Panny Marie uloženy a read-back ověřeny v sedmi jazycích; obě české master délky nad 350 znaků, ID shodná, CS/master shoda. Další A kandidát – židovská obec, zaniklá synagoga a památník – je potvrzený, ale dosud neuložený; zůstává otevřený.
 
+- **Checkpoint 7. 12. 2026 — aktuální pokračování A/C:** lokální B–H pro 69633 již bylo hotové v předchozím checkpointu; nebylo znovu otevíráno. V tomto běhu byl opraven C překryv Baťova kanálu v 69665, doplněna NPP Váté písky v 69681 a v 69701 doplněny dva A-prioritní cíle (Vlastivědné muzeum v renesančním zámečku a kostel Nanebevzetí Panny Marie). Všechny změny byly načteny zpět a ověřeny v sedmi jazycích. Další otevřený krok A: doplnit nebo rozhodnout o samostatném faktu pro židovskou obec, zaniklou synagogu a památník v Kyjově; poté pokračovat dalšími potvrzenými A kandidáty a dokončit průřezovou kontrolu C. **Blok zůstává AUDIT OPEN; žádný finální PASS.**
+
 ### Aktualizace společné kontroly C — 7. 12. 2026
 
 - **69665 Petrov / Baťův kanál — C nález opraven a ověřen:** historický příběh kanálu zůstává v 69662; 69665 nyní popisuje pouze přístav Petrov, jeho kapacitu 47 plavidel a návštěvnickou funkci. Všech sedm jazyků aktualizováno a read-back ověřil `fact_003`, synchronizaci cs/master a délku českého masteru 636 znaků. `status=placeholder`, `data_version=1` beze změny. Zdroj pro aktuální prodloužení do Hodonína: https://rvc.gov.cz/aktuality/plavba-z-otrokovic-az-do-hodonina-je-volna-plavebni-komora-rohatec-sudomerice-i-nove-rozsirene-pristaviste-v-hodonine-jsou-v-pro.
