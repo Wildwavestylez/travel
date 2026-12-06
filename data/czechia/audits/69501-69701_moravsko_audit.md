@@ -12,16 +12,16 @@
 
 | PSČ | Audit | Stav | Nálezy / opravy | Výsledek |
 |---|---|---|---|---|
-| 69501 | ☑ | PASS | 8 faktů; 7 jazyků; tornádo 2021 doplněno; 6 překladů opraveno; RÚIAN metadata aktualizována | PASS |
-| 69601 | ☑ | PASS | 8 faktů; 7 jazyků; 3 lokalizované body; povinná pole a enumy ověřeny | PASS |
-| 69602 | ☑ | PASS | 8 faktů; 7 jazyků; 5 lokalizovaných bodů; povinná pole a enumy ověřeny | PASS |
-| 69603 | ☑ | PASS | 5 faktů; 7 jazyků; všech 5 českých textů nad 350 zn.; RÚIAN metadata aktualizována | PASS |
-| 69604 | ☑ | PASS | 6 faktů; 7 jazyků; 2 drobné překladové opravy; RÚIAN metadata aktualizována | PASS |
+| 69501 | ◐ | dílčí práce | Tornádo doplněno; překlad fact_005 opraven; RÚIAN metadata aktualizována; kompletní audit B–H a společné A/C neuzavřeny | OTEVŘENO |
+| 69601 | ◐ | rework hotov | 8 faktů a 7 jazyků vytvořeno; rework není náhradou kompletního auditu B–H a společných A/C | OTEVŘENO |
+| 69602 | ◐ | rework hotov | 8 faktů a 7 jazyků vytvořeno; rework není náhradou kompletního auditu B–H a společných A/C | OTEVŘENO |
+| 69603 | ◐ | dílčí práce | Předběžná kontrola 5 českých textů a RÚIAN metadat; překlady a ostatní oblasti auditu nejsou doloženě uzavřeny | OTEVŘENO |
+| 69604 | ◐ | dílčí práce | Předběžně zkontrolovány délky masterů, vzorky překladů a RÚIAN metadata; úplná kontrola všech jazyků a ostatních oblastí není uzavřena | OTEVŘENO |
 | 69605 | ⬜ | čeká | — | — |
 | 69606 | ⬜ | čeká | — | — |
 | 69611 | ⬜ | čeká | — | — |
-| 69612 | ☑ | PASS | 13 faktů; 4 texty doplněny; překlady všech faktů zkontrolovány | PASS |
-| 69613 | ☑ | PASS | 14 faktů; 7 textů doplněno; překlady všech faktů zkontrolovány | PASS |
+| 69612 | ◐ | dílčí kontroly | 4 krátké master texty opraveny; překladová kontrola zaznamenána; kompletní audit B–H a společné A/C není doložen jako uzavřený | OTEVŘENO |
+| 69613 | ◐ | dílčí kontroly | 7 krátkých master textů opraveno; překladová kontrola zaznamenána; kompletní audit B–H a společné A/C není doložen jako uzavřený | OTEVŘENO |
 | 69614 | ⬜ | čeká | — | — |
 | 69615 | ⬜ | čeká | — | — |
 | 69616 | ⬜ | čeká | — | — |
@@ -64,6 +64,17 @@
 | 69685 | ⬜ | čeká | — | — |
 | 69701 | ⬜ | čeká | — | — |
 
+## Korekce auditního stavu — 2026-12-06
+
+Předchozí průběžné označení 69501, 69603 a 69604 jako „celý lokální audit PASS“ bylo předčasné a je tímto výslovně staženo. Provedené opravy a dílčí kontroly zůstávají platné, ale nebyly doloženy všechny relevantní oblasti A–H podle promptu v2.1. Stejně tak rework 69601–69602 ani opravy textů 69612–69613 samy o sobě neznamenají dokončený audit.
+
+**Stav celého bloku: AUDIT OPEN — žádný finální PASS pro rozsah 69501–69701 zatím nebyl udělen.**
+
+- Sekvence obsahuje přesně 51 PSČ od 69501 do 69701 v pořadí uvedeném v tabulce; SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c beze změny.
+- Kanonický RÚIAN CSV obsahuje všech 51 kódů. Feed 2026-12-01, stažený 2026-12-03. Vybrané počty a územní vazby jsou referenční podklady, nikoli samy o sobě dokončené ověření poštovního města a správního členění.
+- Kontrola A (zásadní turistická úplnost za celé území) a kontrola C (zjevné duplicity/přiřazení napříč blokem) nejsou uzavřeny.
+- Kontroly B, D, E, E2, F, G a H nejsou doloženy jako kompletně uzavřené pro všech 51 PSČ. Existující souřadnice se znovu neměří; kontrola G se týká pouze location=null.
+- Dosavadní jednotlivé opravy se zachovávají; žádné publikování, změna statusu/data_version ani záloha neproběhly.
 ## Potvrzené nálezy z úvodního průzkumu
 
 ### HIGH — prázdné placeholdery
@@ -121,12 +132,12 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 - **69661 Vnorovy — zásadní osobnost doplněna a read-back PASS:** přidán Jan Skácel (1922–1989), rodák narozený ve staré škole ve Vnorovech; doplněn master text 467 znaků a překlad do všech sedmi jazyků. Potvrzeno 9 faktů a 9 překladových položek v každém jazyce. Poloha narození zůstává `null`, protože zdroj určuje historickou budovu, nikoli spolehlivý geobod. Stav zůstává `placeholder`, V1.
 - **69662 Strážnice — tři zásadní turistické mezery doplněny a read-back PASS:** přidán Mezinárodní folklorní festival Strážnice (od 1946), Muzeum vesnice jihovýchodní Moravy / skanzen (1973–1981, 16 ha, více než 60 objektů) a NPR Čertoryje. Čertoryje je vedena pouze zde jako primární záznam, protože oficiální AOPK doporučuje přístup z Lučiny u Tvarožné Lhoty; území přitom zasahuje i do katastrů Kněždub a Hrubá Vrbka. Doplněny souřadnice reprezentativního bodu NPR a přesný bod skanzenu. Všechny tři fakty mají český text nad 350 znaků a překlady v sedmi jazycích. Read-back potvrdil 10 faktů a 10 překladových položek v každém jazyce. Stav zůstává `placeholder`, V1.
 
-- **69612 Hovorany — celý lokální audit PASS:** po doplnění textů byly zkontrolovány všechna fakta a jejich překlady v `cs,de,en,es,fr,it,nl`; obsahové významy souhlasí, jazykové sady mají shodná ID. Prázdné polohy zůstávají jen u plošných či historicky neukotvených témat, kde by souřadnice byly spekulativní.
-- **69613 Šardice — celý lokální audit PASS:** zkontrolována všechna fakta a překlady v sedmi jazycích. Zásadní překladové rozpory nenalezeny; master texty pod 350 znaků doplněny a ověřeny read-backem.
+- **69612 Hovorany — délkové a překladové kontroly provedeny; úplnost auditu B–H NEPOTVRZENA:** po doplnění textů byly zkontrolovány všechna fakta a jejich překlady v `cs,de,en,es,fr,it,nl`; obsahové významy souhlasí, jazykové sady mají shodná ID. Prázdné polohy zůstávají jen u plošných či historicky neukotvených témat, kde by souřadnice byly spekulativní.
+- **69613 Šardice — délkové a překladové kontroly provedeny; úplnost auditu B–H NEPOTVRZENA:** zkontrolována všechna fakta a překlady v sedmi jazycích. Zásadní překladové rozpory nenalezeny; master texty pod 350 znaků doplněny a ověřeny read-backem.
 
-- **69604 Svatobořice-Mistřín — celý lokální audit PASS:** ověřeno všech 6 faktů a překladů v sedmi jazycích; všech šest českých master textů má 497–598 znaků. Pokryty jsou obě historické obce, internační tábor a památník, kostel a původní lokalita Kostelíky, barokní památky i živé folklorní a vinařské tradice. Oficiální obecní zdroje, Ústav dějin umění AV ČR a regionální turistický zdroj potvrzují hlavní příběh tábora, památník i další dominanty. Opraven pouze nepřesný německý titul kostela (odstraněno nepodložené označení poutního kostela) a gramatický překlep v španělském překladu fact_004. Read-back potvrdil 6 faktů v masteru i každém ze 7 jazyků, status=validated, data_version=1. Aktuální RÚIAN feed (2026-12-01; staženo 2026-12-03) uvádí 1 254 adresních míst v obci Svatobořice-Mistřín, v částech Svatobořice a Mistřín; metadata byla aktualizována a ověřena read-backem.
-- **69501 Hodonín — celý lokální audit PASS:** ověřeno 7 původních faktů, jejich překlady v cs/de/en/es/fr/it/nl a české délky (všechny nad 350 znaků). V oficiálních podkladech ČHMÚ a Zoo Hodonín potvrzeno významné chybějící téma: tornádo z 24. 6. 2021, klasifikované jako F4, které zasáhlo severní části města a Bažantnici včetně areálu zoo. Přidán nový fact_008 v češtině a šesti překladech; poloha zůstává null, protože jde o plošnou/koridorovou událost bez jednoho obhajitelného bodu. Ve fact_005 opraveny druhové názvy v překladech (kavyl písečný = Stipa borysthenica, lýkovec vonný = Daphne cneorum) bez změny českého masteru. Read-back potvrdil 8 faktů a 8 překladových položek v každém ze sedmi jazyků, status=validated, data_version=1. Aktuální RÚIAN feed (2026-12-01; staženo 2026-12-03) uvádí 6 217 adresních míst v obci Hodonín; zastaralá metadata byla opravena a ověřena read-backem. Zdroje: https://www.chmi.cz/files/portal/docs/tiskove_zpravy/2021/Zprava_k_tornadu_1.pdf ; https://www.zoo-hodonin.cz/o-zoo/novinky/2023/06/23/tornado-pred-dvema-lety-uzavrelo-zoo-hodonin/ ; https://www.rvc.gov.cz/aktuality/plavba-z-otrokovic-az-do-hodonina-je-volna-plavebni-komora-rohatec-sudomerice-i-nove-rozsirene-pristaviste-v-hodonine-jsou-v-pro.
-- **69603 Dubňany — celý lokální audit PASS:** zkontrolováno všech 5 faktů, jejich překlady v sedmi jazycích, kategorie a mapové kategorie. Všech pět českých master textů má 449–574 znaků; významové rozpory ani zásadní duplicity nenalezeny. Historie sklářství a lignitu, Jarohněvice, kostel, starý dub a Kosteliska pokrývají hlavní identitu lokality. Aktuální RÚIAN feed (2026-12-01; staženo 2026-12-03) uvádí 1 921 adresních míst v obci Dubňany; zastaralá metadata byla opravena a ověřena read-backem. Stav status=validated, data_version=1 zachován.
+- **69604 Svatobořice-Mistřín — dílčí kontrola, audit NEUZAVŘEN:** ověřeno všech 6 faktů a překladů v sedmi jazycích; všech šest českých master textů má 497–598 znaků. Pokryty jsou obě historické obce, internační tábor a památník, kostel a původní lokalita Kostelíky, barokní památky i živé folklorní a vinařské tradice. Oficiální obecní zdroje, Ústav dějin umění AV ČR a regionální turistický zdroj potvrzují hlavní příběh tábora, památník i další dominanty. Opraven pouze nepřesný německý titul kostela (odstraněno nepodložené označení poutního kostela) a gramatický překlep v španělském překladu fact_004. Read-back potvrdil 6 faktů v masteru i každém ze 7 jazyků, status=validated, data_version=1. Aktuální RÚIAN feed (2026-12-01; staženo 2026-12-03) uvádí 1 254 adresních míst v obci Svatobořice-Mistřín, v částech Svatobořice a Mistřín; metadata byla aktualizována a ověřena read-backem.
+- **69501 Hodonín — dílčí opravy, audit NEUZAVŘEN:** ověřeno 7 původních faktů, jejich překlady v cs/de/en/es/fr/it/nl a české délky (všechny nad 350 znaků). V oficiálních podkladech ČHMÚ a Zoo Hodonín potvrzeno významné chybějící téma: tornádo z 24. 6. 2021, klasifikované jako F4, které zasáhlo severní části města a Bažantnici včetně areálu zoo. Přidán nový fact_008 v češtině a šesti překladech; poloha zůstává null, protože jde o plošnou/koridorovou událost bez jednoho obhajitelného bodu. Ve fact_005 opraveny druhové názvy v překladech (kavyl písečný = Stipa borysthenica, lýkovec vonný = Daphne cneorum) bez změny českého masteru. Read-back potvrdil 8 faktů a 8 překladových položek v každém ze sedmi jazyků, status=validated, data_version=1. Aktuální RÚIAN feed (2026-12-01; staženo 2026-12-03) uvádí 6 217 adresních míst v obci Hodonín; zastaralá metadata byla opravena a ověřena read-backem. Zdroje: https://www.chmi.cz/files/portal/docs/tiskove_zpravy/2021/Zprava_k_tornadu_1.pdf ; https://www.zoo-hodonin.cz/o-zoo/novinky/2023/06/23/tornado-pred-dvema-lety-uzavrelo-zoo-hodonin/ ; https://www.rvc.gov.cz/aktuality/plavba-z-otrokovic-az-do-hodonina-je-volna-plavebni-komora-rohatec-sudomerice-i-nove-rozsirene-pristaviste-v-hodonine-jsou-v-pro.
+- **69603 Dubňany — dílčí kontrola, audit NEUZAVŘEN:** zkontrolováno všech 5 faktů, jejich překlady v sedmi jazycích, kategorie a mapové kategorie. Všech pět českých master textů má 449–574 znaků; významové rozpory ani zásadní duplicity nenalezeny. Historie sklářství a lignitu, Jarohněvice, kostel, starý dub a Kosteliska pokrývají hlavní identitu lokality. Aktuální RÚIAN feed (2026-12-01; staženo 2026-12-03) uvádí 1 921 adresních míst v obci Dubňany; zastaralá metadata byla opravena a ověřena read-backem. Stav status=validated, data_version=1 zachován.
 
 ## Plnohodnotný rework prázdných záznamů — dokončeno
 
@@ -146,4 +157,4 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 - V `data/czechia/audits/` nebyl nalezen existující tahák pro tento rozsah; tento soubor je jediný kanonický tahák pro 69501–69701.
 - V `data/czechia/rework_notes/` existují podklady pro 69611–69619 a 69621; využít jako kontext, nikoli jako náhradu kontroly aktuální DB.
 - Další krok: pokračovat sekvenčně PSČ 69605 Milotice a 69606 Vacenovice; následně dokončit rozpracované 69661 a 69662 a pokračovat podle taháku.
-- **Aktuální checkpoint:** 69501, 69603 a 69604 dokončeny s výsledkem PASS; 69601, 69602, 69612 a 69613 zůstávají PASS, 69661 a 69662 jsou dílčí PASS. Další cílové PSČ: 69605. sequence.json beze změny; publikace neproběhla.
+- **Aktuální checkpoint:** audit celého bloku je otevřen. Žádné z výše uvedených lokálních/dílčích prací není vydáváno za finální PASS celého auditu. Další cílové PSČ podle sequence: 69605; nejprve dokončit všechny relevantní kontroly B–H a pokračovat bez čekání na potvrzení. Společné kontroly A/C uzavřít pro celý blok. sequence.json beze změny; publikace neproběhla.
