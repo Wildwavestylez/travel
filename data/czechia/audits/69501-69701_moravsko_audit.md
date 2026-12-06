@@ -13,8 +13,8 @@
 | PSČ | Audit | Stav | Nálezy / opravy | Výsledek |
 |---|---|---|---|---|
 | 69501 | ⬜ | čeká | — | — |
-| 69601 | ⬜ | čeká | — | — |
-| 69602 | ⬜ | čeká | — | — |
+| 69601 | ⬜ | FIX REQUIRED | placeholder, content=null; plný rework mimo tento audit | — |
+| 69602 | ⬜ | FIX REQUIRED | placeholder, content=null; plný rework mimo tento audit | — |
 | 69603 | ⬜ | čeká | — | — |
 | 69604 | ⬜ | čeká | — | — |
 | 69605 | ⬜ | čeká | — | — |
