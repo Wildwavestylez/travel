@@ -1,4 +1,820 @@
 {
   "postcode": "6065",
-  "status": "placeholder"
+  "city": "Rum",
+  "district": null,
+  "district_type": null,
+  "county": "Innsbruck-Land",
+  "state": "Tirol",
+  "representative_place": "Dorfplatz, Thaur",
+  "representative_point": {
+    "lat": 47.29327,
+    "lon": 11.47254
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Kapons ukrývá žárové pohřebiště staré přibližně 5 500 let",
+      "text": "V lokalitě Kapons byla odkryta žárová nekropole z doby kolem roku 3500 př. n. l., kterou místní historický spolek Chronos označuje za nejstarší známé pohřebiště tohoto typu v Tyrolsku. Nález dokládá velmi rané osídlení území dnešního Thauru a jeho okolí.",
+      "category": "archaeology_and_early_history",
+      "priority": "A",
+      "sources": [
+        "https://www.chronos-thaur.at/highlights/archaeologisches-aus-thaur",
+        "https://www.chronos-thaur.at/images/uploads/publications_files/DORFBUCH.pdf"
+      ],
+      "location": {
+        "name": "Kapons – orientační oblast archeologického naleziště",
+        "lat": 47.3009,
+        "lon": 11.472,
+        "type": "archaeological_site",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/W823400453"
+      },
+      "map_category": "archaeological_site"
+    },
+    {
+      "id": "fact_002",
+      "title": "Vigilgasse vydala urnové hroby i raně středověké pohřebiště",
+      "text": "V nejzazší části Vigilgasse byly nalezeny urnové hroby přibližně z roku 1300 př. n. l. a také části rozsáhlého raně středověkého pohřebiště z 5.–7. století. Archeologické nálezy ukazují, že se osídlení postupně přesouvalo z výše položených míst do prostoru dnešní vesnice.",
+      "category": "archaeology_and_early_history",
+      "priority": "A",
+      "sources": [
+        "https://www.chronos-thaur.at/highlights/archaeologisches-aus-thaur",
+        "https://doczz.net/doc/6078853/inhalt---land-tirol"
+      ],
+      "location": null,
+      "map_category": "archaeological_site"
+    },
+    {
+      "id": "fact_003",
+      "title": "Hrad Thaur byl zemským soudním a správním centrem",
+      "text": "Hrad Thaur je poprvé písemně doložen roku 1232 a od roku 1284 patřil tyrolským zeměpánům. Sloužil jako sídlo zemského soudu, správy i výběru daní; po velkém požáru roku 1536 začal chátrat a zemětřesení v roce 1670 jej učinilo neobyvatelným. Rozsáhlé ruiny se od roku 2003 postupně konzervují a obnovují.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.ruinethaur.at/baugeschichte/geschichte/",
+        "https://www.ruinethaur.at/chronik/",
+        "https://www.bda.gv.at/dam/jcr%3Acf2d0736-55ca-44b6-9695-774ec33f7386/Tir._2024_4929POS_formatiert.pdf"
+      ],
+      "location": {
+        "name": "Burgruine Thaur",
+        "address": "Schloßgasse 17, 6065 Thaur, Austria",
+        "lat": 47.30118,
+        "lon": 11.46593,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://commons.wikimedia.org/wiki/File:Schlossruine_Thaur_1.JPG"
+      },
+      "map_category": "castle"
+    },
+    {
+      "id": "fact_004",
+      "title": "Muzeum rundumTHAUR vypráví šest tisíciletí místních dějin",
+      "text": "Malé muzeum rundumTHAUR sídlí v horním patře hostince Romediwirt pod hradem. Úvodní film provází dějinami osídlení od neolitu po současnost a vitríny představují nálezy z Kiechlbergu, historii hradu i příběh patrona Romedia. Expozice vznikla ve spolupráci obce Thaur, spolku Chronos a přírodního parku Karwendel.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.rundum-thaur.at/",
+        "https://www.thaur.gv.at/Gemeindeamt/Organisation/Kontakt"
+      ],
+      "location": {
+        "name": "Museum rundumTHAUR / Romediwirt",
+        "address": "Schloßgasse 17, 6065 Thaur, Austria",
+        "lat": 47.3012,
+        "lon": 11.46769,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/N9751995116"
+      },
+      "map_category": "museum"
+    },
+    {
+      "id": "fact_005",
+      "title": "Farní kostel v Thauru stojí na místě raně křesťanské svatyně",
+      "text": "Archeologický průzkum při obnově kostela v roce 1986 odhalil, že na tomto místě existovala raně křesťanská svatyně už v 5. století. Dnešní kostel Nanebevzetí Panny Marie má gotické jádro, kolem roku 1766 byl barokně upraven a jeho interiér zdobí fresky Franze Xavera Pernlochnera z let 1878–1880.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://pfarre-thaur.at/at/01-pfarre/01-pfarrgeschichte.php",
+        "https://de.wikipedia.org/wiki/Pfarrkirche_Thaur",
+        "https://www.austriawiki.at/"
+      ],
+      "location": {
+        "name": "Pfarrkirche Mariä Himmelfahrt",
+        "address": "Kirchgasse, 6065 Thaur, Austria",
+        "lat": 47.2945,
+        "lon": 11.47155,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://de.wikipedia.org/wiki/Pfarrkirche_Thaur"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_006",
+      "title": "Ulrichskirche má kořeny už v 8. století",
+      "text": "Kostel sv. Ulricha v areálu Ulrichshofu patří k nejstarším dochovaným sakrálním stavbám Rakouska. Archeologické a stavebněhistorické průzkumy datují východní část kostela a apsidu do pozdního 8. století. Komplex původně tvořil kostel, věž a hospodářsko-správní dvůr spojený s majetky augsburského biskupství v Tyrolsku.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.kulturraumtirol.at/st-ulrich-am-ulrichshof-in-thaur-eine-der-aeltesten-kirchen-oesterreichs-ab-780/",
+        "https://tirv1.orf.at/stories/309710",
+        "https://www.chronos-thaur.at/images/uploads/publications_files/DORFBUCH.pdf"
+      ],
+      "location": {
+        "name": "Ulrichskirche a Ulrichshof – areál",
+        "address": "Bauerngasse 5, 6065 Thaur, Austria",
+        "lat": 47.29211,
+        "lon": 11.47251,
+        "type": "church",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/W112893408"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_007",
+      "title": "Romedikirchl je zasvěceno Petrovi a Pavlovi, nikoli sv. Romediovi",
+      "text": "Poutní kostel pod hradem se lidově nazývá Romedikirchl, jeho skutečnými patrony jsou však apoštolové Petr a Pavel. Na místě se kostel připomíná už roku 1367; nový chrám vznikl v letech 1633–1642 a dnešní barokní podobu získal v letech 1778–1779. K poutnímu areálu vede také Kalvárie se sedmi kapličkami křížové cesty z doby kolem roku 1870.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.ruinethaur.at/baugeschichte/geschichte/",
+        "https://www.hall-wattens.at/de/kirchen-kloester-thaur.html",
+        "https://pfarre-thaur.at/at/01-pfarre/08-kalvarienberg-thaur.php"
+      ],
+      "location": {
+        "name": "Schlosskirche St. Romedius / Romedikirchl",
+        "address": "Schloßgasse, 6065 Thaur, Austria",
+        "lat": 47.30115,
+        "lon": 11.46819,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W83012730"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_008",
+      "title": "Thaur uchovává poslední palmovou procesí svého druhu v Tyrolsku",
+      "text": "Na Květnou neděli vychází od farního kostela v Thauru procesí s životní velikostí vyřezávanou postavou Krista sedícího na oslu. Vůz táhnou ministranti k Romedikirchlu, poté průvod sestupuje přes Kalvárii do sousedního Rum a vrací se polní cestou zpět do Thauru. Místní farnost ji označuje za poslední zachovanou palmovou procesi tohoto druhu v Tyrolsku.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://pfarre-thaur.at/at/01-pfarre/07-palmprozession-thaur.php",
+        "https://pfarre-thaur.at/at/03-pfarrgemeinde/ministranten.php"
+      ],
+      "location": {
+        "name": "Začátek palmové procesí – Pfarrkirche Thaur",
+        "address": "Kirchgasse, 6065 Thaur, Austria",
+        "lat": 47.2945,
+        "lon": 11.47155,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://de.wikipedia.org/wiki/Pfarrkirche_Thaur"
+      },
+      "map_category": "cultural_site"
+    },
+    {
+      "id": "fact_009",
+      "title": "Mullen a Matschgern jsou zapsány v rakouském seznamu nehmotného dědictví",
+      "text": "Masopustní tradice Mullen a Matschgern má v obcích MARTHA – Mühlau, Arzl, Rum, Thaur a Absam – staleté kořeny. V průvodech vystupují například čarodějnice, Melcher, Spiegeltuxer, Zaggler a Zottler; vrcholem je Mullen, obřadné poctění vybraného diváka. Tradice byla roku 2011 zapsána do rakouského národního seznamu nehmotného kulturního dědictví.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.unesco.at/kultur/immaterielles-kulturerbe/verzeichnis/element/mullen-und-matschgern-in-den-martha-doerfern",
+        "https://www.unesco.at/fileadmin/user_upload/2011_Brochure.pdf"
+      ],
+      "location": null,
+      "map_category": "local_culture"
+    },
+    {
+      "id": "fact_010",
+      "title": "Thaur je známý jako krippenová vesnice",
+      "text": "Vánoční betléřská tradice je v Thauru doložena od 18. století a místní řezbáři i malíři výrazně ovlivnili tyrolské betlémářství. Rodina Ginerů patří k jeho nejvýznamnějším tvůrcům. O Vánocích se dodnes chodí na „Krippele-schaugen“ – prohlídky betlémů v kostelech i soukromých domech; místní průvodce vyznačuje sedm tras.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.krippenverein-thaur.at/die-gr%C3%BCndung/",
+        "https://www.krippenverein-thaur.at/krippenf%C3%BChrungen/",
+        "https://pfarre-thaur.at/at/01-pfarre/06-weihnachtskrippen-thaur.php",
+        "https://www.chronos-thaur.at/highlights/krippendorf-thaur"
+      ],
+      "location": null,
+      "map_category": "local_culture"
+    },
+    {
+      "id": "fact_011",
+      "title": "Thaur je jednou z hlavních zeleninářských obcí Tyrolska",
+      "text": "Úrodné naplavené půdy v údolí Innu a dlouhá zemědělská tradice udělaly z Thauru významnou oblast pěstování zeleniny. Místní pěstitelé zásobují Tyrolsko ředkvičkami, saláty a další čerstvou zeleninou; turistická oblast Hall-Wattens proto okolí označuje za „největší zeleninovou zahradu Tyrolska“.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "https://tourism.hall-wattens.at/media/kulturfuehrer-de.pdf",
+        "https://www.thaur.gv.at/Leben_in_Thaur/Der_Ort/Wirtschaftsbetriebe",
+        "https://www.bmluk.gv.at/"
+      ],
+      "location": null,
+      "map_category": "local_culture"
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon; EDM current list of Austrian address postcodes; Statistik Austria Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Tirol, created 03.09.2026.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; RTR/EDM current address-postcode inventory; Statistik Austria street/postcode directory.",
+    "postcode_source_dataset": "Österreichische Post Postlexikon; EDM current list (2,234 address-postcode entries); Statistik Austria Tirol street/postcode directory.",
+    "postcode_source_release": "Statistik Austria Tirol street/postcode directory created 03.09.2026; EDM current list accessed 06.12.2026.",
+    "postcode_source_checked_at": "2026-12-06",
+    "postcode_conflict": true,
+    "postcode_conflict_note": "The current EDM inventory associates PLZ 6065 with Thaur. Statistik Austria's Tirol street/postcode directory also shows that Thaur's political municipality has address-level postcode exceptions: some addresses in streets such as Loretto-Umgebung and Dörferstraße are listed under other PLZ, while the majority of the village's address inventory is 6065. Do not equate the entire political municipality with one postcode and do not infer a postal polygon from municipal boundaries. A separate municipal-location nuance applies to the postal partner: the current MPREIS operator page lists postal services at Dörferstraße 2a, 6065 Thaur, while the official Tirol government address dataset classifies Dörferstraße 2a as physically located in the political municipality Rum. The Thaur municipality business directory still lists Bäckerei Romedis/Postpartner at Solegasse 1, 6065 Thaur. The physical postal-service location and the postal destination locality therefore differ; city is set to Rum based on the physical address municipality. Exact entrance coordinates and the current official Austrian Post facility assignment should be rechecked in the later group audit.",
+    "delivery_office_note": "MPREIS's own current branch page for Dörferstraße 2a, 6065 Thaur lists 'Post' as a service; the Herold Austrian Post location directory identifies this same address as 'Post-Partner 6065 Thaur'. However, the official Tirol government address dataset (Landesstraßen-Lärmimmissionskataster 2022) classifies Dörferstraße 2a under political municipality Rum, not Thaur. The municipality of Thaur still lists an older Bäckerei Romedis/Postpartner at Solegasse 1, 6065 Thaur. The current postal service location is therefore recorded at Dörferstraße 2a, while the physical municipality in the city field is Rum. This assignment should be cross-checked against the live Österreichische Post Filialfinder during the final group audit. access_point is null because an exact entrance coordinate was not independently verified.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria Tirol street/postcode directory for street-to-PLZ associations; official Tirol government address dataset for the physical municipality of the postal service address; official municipality and specialist local-history sources for local sites. BEV Adressregister was not queried for individual house-number ranges."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Postlexikon",
+      "url": "https://www.post.at/g/c/postlexikon",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Aktuelle Liste österreichischer Postleitzahlen",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?d-49520-p=24&seqCode=598c5vaxpkprtj&ubastyle_lang=de&ubastyle_nav=true",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Tirol (03.09.2026)",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_7.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Land Tirol – Landesstraßen-Lärmimmissionskataster 2022, Bezirk Innsbruck-Land",
+      "url": "https://www.tirol.gv.at/fileadmin/themen/bauen-wohnen/wohnbaufoerderung/downloads_2019/Bezirk_Innsbruck-Land_2022.pdf#page=61",
+      "type": "official"
+    },
+    {
+      "title": "MPREIS – Filiale Thaur, Dörferstraße 2a (Post service)",
+      "url": "https://www.mpreis.at/maerkte/id-8152/mpreis-thaur",
+      "type": "official"
+    },
+    {
+      "title": "Herold – Österreichische Post AG, Post-Partner 6065 Thaur",
+      "url": "https://www.herold.at/gelbe-seiten/firma_CGtdT/oesterreichische-post-ag/seite/21/",
+      "type": "other"
+    },
+    {
+      "title": "Gemeinde Thaur – Bäckerei Romedis und Postpartner",
+      "url": "https://www.thaur.gv.at/Baeckerei_Romedis_und_Postpartner",
+      "type": "official"
+    },
+    {
+      "title": "Gemeinde Thaur – Kontakt und Adresse",
+      "url": "https://www.thaur.gv.at/Gemeindeamt/Organisation/Kontakt",
+      "type": "official"
+    },
+    {
+      "title": "Verein Chronos Thaur – Archäologisches aus Thaur",
+      "url": "https://www.chronos-thaur.at/highlights/archaeologisches-aus-thaur",
+      "type": "specialist"
+    },
+    {
+      "title": "Verein Chronos Thaur – Dorfbuch Thaur",
+      "url": "https://www.chronos-thaur.at/images/uploads/publications_files/DORFBUCH.pdf",
+      "type": "specialist"
+    },
+    {
+      "title": "Ruine Thaur – Geschichte der Burganlage",
+      "url": "https://www.ruinethaur.at/baugeschichte/geschichte/",
+      "type": "specialist"
+    },
+    {
+      "title": "Ruine Thaur – Chronik",
+      "url": "https://www.ruinethaur.at/chronik/",
+      "type": "specialist"
+    },
+    {
+      "title": "Museum rundumTHAUR – Schauraum zur Geschichte von Thaur",
+      "url": "https://www.rundum-thaur.at/",
+      "type": "official"
+    },
+    {
+      "title": "Pfarre Thaur – Pfarrgeschichte",
+      "url": "https://pfarre-thaur.at/at/01-pfarre/01-pfarrgeschichte.php",
+      "type": "official"
+    },
+    {
+      "title": "Pfarrkirche Thaur – Baugeschichte und Koordinaten",
+      "url": "https://de.wikipedia.org/wiki/Pfarrkirche_Thaur",
+      "type": "specialist"
+    },
+    {
+      "title": "Kulturraum Tirol – St. Ulrich am Ulrichshof",
+      "url": "https://www.kulturraumtirol.at/st-ulrich-am-ulrichshof-in-thaur-eine-der-aeltesten-kirchen-oesterreichs-ab-780/",
+      "type": "specialist"
+    },
+    {
+      "title": "ORF Tirol – Älteste Kirche Österreichs steht in Thaur",
+      "url": "https://tirv1.orf.at/stories/309710",
+      "type": "media"
+    },
+    {
+      "title": "Hall-Wattens – Kirchen und Klöster in Thaur",
+      "url": "https://www.hall-wattens.at/de/kirchen-kloester-thaur.html",
+      "type": "official"
+    },
+    {
+      "title": "Pfarre Thaur – Kalvarienberg",
+      "url": "https://pfarre-thaur.at/at/01-pfarre/08-kalvarienberg-thaur.php",
+      "type": "official"
+    },
+    {
+      "title": "Pfarre Thaur – Palmprozession",
+      "url": "https://pfarre-thaur.at/at/01-pfarre/07-palmprozession-thaur.php",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische UNESCO-Kommission – Mullen und Matschgern in den MARTHA-Dörfern",
+      "url": "https://www.unesco.at/kultur/immaterielles-kulturerbe/verzeichnis/element/mullen-und-matschgern-in-den-martha-doerfern",
+      "type": "official"
+    },
+    {
+      "title": "Krippenverein Thaur – Die Gründung und Geschichte",
+      "url": "https://www.krippenverein-thaur.at/die-gr%C3%BCndung/",
+      "type": "official"
+    },
+    {
+      "title": "Krippenverein Thaur – Krippenführungen",
+      "url": "https://www.krippenverein-thaur.at/krippenf%C3%BChrungen/",
+      "type": "official"
+    },
+    {
+      "title": "Pfarre Thaur – Weihnachtskrippen in Thaurer Kirchen",
+      "url": "https://pfarre-thaur.at/at/01-pfarre/06-weihnachtskrippen-thaur.php",
+      "type": "official"
+    },
+    {
+      "title": "Chronos Thaur – Krippendorf Thaur",
+      "url": "https://www.chronos-thaur.at/highlights/krippendorf-thaur",
+      "type": "specialist"
+    },
+    {
+      "title": "Hall-Wattens – Kulturführer Tirol, Thaur",
+      "url": "https://tourism.hall-wattens.at/media/kulturfuehrer-de.pdf#page=20",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Dorfplatz 4, Thaur",
+      "url": "https://mapcarta.com/W112893375",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Kapons / Stollen reservoir",
+      "url": "https://mapcarta.com/W823400453",
+      "type": "other"
+    },
+    {
+      "title": "Wikimedia Commons – Burgruine Thaur, georeferenced image",
+      "url": "https://commons.wikimedia.org/wiki/File:Schlossruine_Thaur_1.JPG",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – rundumTHAUR",
+      "url": "https://mapcarta.com/N9751995116",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Schlosskirche St. Romedius",
+      "url": "https://mapcarta.com/W83012730",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Ansitz Granz / Ulrichshof area",
+      "url": "https://mapcarta.com/W112893408",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Dorfplatz, Thaur",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kapons ukrývá žárové pohřebiště staré přibližně 5 500 let",
+          "text": "V lokalitě Kapons byla odkryta žárová nekropole z doby kolem roku 3500 př. n. l., kterou místní historický spolek Chronos označuje za nejstarší známé pohřebiště tohoto typu v Tyrolsku. Nález dokládá velmi rané osídlení území dnešního Thauru a jeho okolí."
+        },
+        {
+          "id": "fact_002",
+          "title": "Vigilgasse vydala urnové hroby i raně středověké pohřebiště",
+          "text": "V nejzazší části Vigilgasse byly nalezeny urnové hroby přibližně z roku 1300 př. n. l. a také části rozsáhlého raně středověkého pohřebiště z 5.–7. století. Archeologické nálezy ukazují, že se osídlení postupně přesouvalo z výše položených míst do prostoru dnešní vesnice."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hrad Thaur byl zemským soudním a správním centrem",
+          "text": "Hrad Thaur je poprvé písemně doložen roku 1232 a od roku 1284 patřil tyrolským zeměpánům. Sloužil jako sídlo zemského soudu, správy i výběru daní; po velkém požáru roku 1536 začal chátrat a zemětřesení v roce 1670 jej učinilo neobyvatelným. Rozsáhlé ruiny se od roku 2003 postupně konzervují a obnovují."
+        },
+        {
+          "id": "fact_004",
+          "title": "Muzeum rundumTHAUR vypráví šest tisíciletí místních dějin",
+          "text": "Malé muzeum rundumTHAUR sídlí v horním patře hostince Romediwirt pod hradem. Úvodní film provází dějinami osídlení od neolitu po současnost a vitríny představují nálezy z Kiechlbergu, historii hradu i příběh patrona Romedia. Expozice vznikla ve spolupráci obce Thaur, spolku Chronos a přírodního parku Karwendel."
+        },
+        {
+          "id": "fact_005",
+          "title": "Farní kostel v Thauru stojí na místě raně křesťanské svatyně",
+          "text": "Archeologický průzkum při obnově kostela v roce 1986 odhalil, že na tomto místě existovala raně křesťanská svatyně už v 5. století. Dnešní kostel Nanebevzetí Panny Marie má gotické jádro, kolem roku 1766 byl barokně upraven a jeho interiér zdobí fresky Franze Xavera Pernlochnera z let 1878–1880."
+        },
+        {
+          "id": "fact_006",
+          "title": "Ulrichskirche má kořeny už v 8. století",
+          "text": "Kostel sv. Ulricha v areálu Ulrichshofu patří k nejstarším dochovaným sakrálním stavbám Rakouska. Archeologické a stavebněhistorické průzkumy datují východní část kostela a apsidu do pozdního 8. století. Komplex původně tvořil kostel, věž a hospodářsko-správní dvůr spojený s majetky augsburského biskupství v Tyrolsku."
+        },
+        {
+          "id": "fact_007",
+          "title": "Romedikirchl je zasvěceno Petrovi a Pavlovi, nikoli sv. Romediovi",
+          "text": "Poutní kostel pod hradem se lidově nazývá Romedikirchl, jeho skutečnými patrony jsou však apoštolové Petr a Pavel. Na místě se kostel připomíná už roku 1367; nový chrám vznikl v letech 1633–1642 a dnešní barokní podobu získal v letech 1778–1779. K poutnímu areálu vede také Kalvárie se sedmi kapličkami křížové cesty z doby kolem roku 1870."
+        },
+        {
+          "id": "fact_008",
+          "title": "Thaur uchovává poslední palmovou procesí svého druhu v Tyrolsku",
+          "text": "Na Květnou neděli vychází od farního kostela v Thauru procesí s životní velikostí vyřezávanou postavou Krista sedícího na oslu. Vůz táhnou ministranti k Romedikirchlu, poté průvod sestupuje přes Kalvárii do sousedního Rum a vrací se polní cestou zpět do Thauru. Místní farnost ji označuje za poslední zachovanou palmovou procesi tohoto druhu v Tyrolsku."
+        },
+        {
+          "id": "fact_009",
+          "title": "Mullen a Matschgern jsou zapsány v rakouském seznamu nehmotného dědictví",
+          "text": "Masopustní tradice Mullen a Matschgern má v obcích MARTHA – Mühlau, Arzl, Rum, Thaur a Absam – staleté kořeny. V průvodech vystupují například čarodějnice, Melcher, Spiegeltuxer, Zaggler a Zottler; vrcholem je Mullen, obřadné poctění vybraného diváka. Tradice byla roku 2011 zapsána do rakouského národního seznamu nehmotného kulturního dědictví."
+        },
+        {
+          "id": "fact_010",
+          "title": "Thaur je známý jako krippenová vesnice",
+          "text": "Vánoční betléřská tradice je v Thauru doložena od 18. století a místní řezbáři i malíři výrazně ovlivnili tyrolské betlémářství. Rodina Ginerů patří k jeho nejvýznamnějším tvůrcům. O Vánocích se dodnes chodí na „Krippele-schaugen“ – prohlídky betlémů v kostelech i soukromých domech; místní průvodce vyznačuje sedm tras."
+        },
+        {
+          "id": "fact_011",
+          "title": "Thaur je jednou z hlavních zeleninářských obcí Tyrolska",
+          "text": "Úrodné naplavené půdy v údolí Innu a dlouhá zemědělská tradice udělaly z Thauru významnou oblast pěstování zeleniny. Místní pěstitelé zásobují Tyrolsko ředkvičkami, saláty a další čerstvou zeleninou; turistická oblast Hall-Wattens proto okolí označuje za „největší zeleninovou zahradu Tyrolska“."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Dorfplatz, Thaur",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kapons birgt einen Brandbestattungsplatz aus der Zeit um 3500 v. Chr.",
+          "text": "In Kapons wurde eine Brandnekropole aus der Zeit um 3500 v. Chr. freigelegt, die der örtliche Geschichtsverein Chronos als ältesten bekannten Bestattungsplatz dieser Art in Tirol bezeichnet. Der Fund belegt eine sehr frühe Besiedlung des Gebietes des heutigen Thaur und seiner Umgebung."
+        },
+        {
+          "id": "fact_002",
+          "title": "Die Vigilgasse brachte Urnengräber und einen frühmittelalterlichen Friedhof ans Licht",
+          "text": "Am äußersten Ende der Vigilgasse wurden Urnengräber aus der Zeit um 1300 v. Chr. sowie Teile eines großen frühmittelalterlichen Friedhofs aus dem 5. bis 7. Jahrhundert entdeckt. Die Funde zeigen, dass sich die Besiedlung allmählich von höher gelegenen Plätzen in den Bereich des heutigen Dorfes verlagerte."
+        },
+        {
+          "id": "fact_003",
+          "title": "Burg Thaur war Sitz des Landgerichts und der Verwaltung",
+          "text": "Burg Thaur ist erstmals 1232 urkundlich erwähnt und gehörte ab 1284 den Tiroler Landesfürsten. Sie diente als Sitz des Landgerichts, der Verwaltung und der Steuererhebung. Nach einem großen Brand 1536 verfiel die Anlage; das Erdbeben von 1670 machte sie unbewohnbar. Seit 2003 werden die weitläufigen Ruinen konserviert und restauriert."
+        },
+        {
+          "id": "fact_004",
+          "title": "Das Museum rundumTHAUR erzählt sechstausend Jahre Ortsgeschichte",
+          "text": "Das kleine Museum rundumTHAUR befindet sich im Obergeschoss des Gasthauses Romediwirt unterhalb der Burg. Ein Einführungsfilm führt durch die Siedlungsgeschichte von der Jungsteinzeit bis in die Gegenwart; Vitrinen zeigen Funde vom Kiechlberg, die Geschichte der Burg und den Dorfpatron Romedius. Die Ausstellung entstand in Zusammenarbeit der Gemeinde Thaur, des Vereins Chronos und des Naturparks Karwendel."
+        },
+        {
+          "id": "fact_005",
+          "title": "Die Pfarrkirche in Thaur steht auf dem Platz eines frühchristlichen Heiligtums",
+          "text": "Archäologische Untersuchungen während der Restaurierung 1986 ergaben, dass an dieser Stelle bereits im 5. Jahrhundert ein frühchristliches Heiligtum bestand. Die heutige Pfarrkirche Mariä Himmelfahrt besitzt einen gotischen Kern, wurde um 1766 barockisiert und erhielt 1878–1880 Fresken von Franz Xaver Pernlochner."
+        },
+        {
+          "id": "fact_006",
+          "title": "Die Ulrichskirche hat ihre Wurzeln im 8. Jahrhundert",
+          "text": "Die Kirche St. Ulrich im Komplex des Ulrichshofs zählt zu den ältesten erhaltenen Sakralbauten Österreichs. Bauhistorische und archäologische Untersuchungen datieren den östlichen Kirchenbereich und die Apsis in das späte 8. Jahrhundert. Zum ursprünglichen Ensemble gehörten eine Kirche, ein Turm und ein Wirtschaftshof, der mit den Besitzungen des Augsburger Hochstifts in Tirol verbunden war."
+        },
+        {
+          "id": "fact_007",
+          "title": "Das Romedikirchl ist den Aposteln Petrus und Paulus geweiht",
+          "text": "Die Wallfahrtskirche unterhalb der Burg wird im Volksmund Romedikirchl genannt, ihre eigentlichen Patrone sind jedoch die Apostel Petrus und Paulus. Eine Kirche an dieser Stelle ist 1367 belegt; ein Neubau entstand 1633–1642, seine heutige barocke Gestalt erhielt das Gotteshaus 1778–1779. Zum Wallfahrtsbereich gehört auch der Kalvarienberg mit sieben Kreuzwegkapellen aus der Zeit um 1870."
+        },
+        {
+          "id": "fact_008",
+          "title": "Thaur bewahrt die letzte Palmprozession ihrer Art in Tirol",
+          "text": "Am Palmsonntag zieht von der Pfarrkirche Thaur eine Prozession mit einer lebensgroßen geschnitzten Christusfigur auf einem Esel los. Ministranten ziehen den Wagen hinauf zum Romedikirchl; anschließend führt der Weg über den Kalvarienberg nach Rum und über die Felder zurück nach Thaur. Die Pfarre bezeichnet sie als letzte erhaltene Palmprozession dieser Art in Tirol."
+        },
+        {
+          "id": "fact_009",
+          "title": "Mullen und Matschgern stehen im österreichischen Verzeichnis des immateriellen Kulturerbes",
+          "text": "Der Fasnachtsbrauch Mullen und Matschgern hat in den MARTHA-Dörfern – Mühlau, Arzl, Rum, Thaur und Absam – eine jahrhundertealte Tradition. Bei den Umzügen treten unter anderem Hexen, Melcher, Spiegeltuxer, Zaggler und Zottler auf; Höhepunkt ist das Mullen, eine besondere Ehrbezeugung an ausgewählte Zuschauer. 2011 wurde der Brauch in das österreichische Verzeichnis des immateriellen Kulturerbes aufgenommen."
+        },
+        {
+          "id": "fact_010",
+          "title": "Thaur ist als Krippendorf bekannt",
+          "text": "Die Weihnachtskrippentradition ist in Thaur seit dem 18. Jahrhundert nachweisbar; heimische Schnitzer und Maler prägten die Tiroler Krippenkunst maßgeblich. Die Familie Giner zählt zu ihren bedeutendsten Künstlerdynastien. Zu Weihnachten wird bis heute das „Krippele-schaugen“ gepflegt: Krippen in Kirchen und Privathäusern werden besucht; der örtliche Krippenführer kennzeichnet sieben Routen."
+        },
+        {
+          "id": "fact_011",
+          "title": "Thaur gehört zu den wichtigsten Gemüsebauorten Tirols",
+          "text": "Die fruchtbaren Schwemmlandböden des Inntals und eine lange landwirtschaftliche Tradition machten Thaur zu einem bedeutenden Gemüsebaugebiet. Die örtlichen Gemüsebauern versorgen Tirol mit Radieschen, Salaten und weiterem frischem Gemüse; die Tourismusregion Hall-Wattens bezeichnet die Gegend deshalb als „Tirols größten Gemüsegarten“."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Dorfplatz, Thaur",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kapons contains a cremation burial site dating to around 3500 BC",
+          "text": "A cremation cemetery dating to around 3500 BC was excavated at Kapons. The local history association Chronos describes it as the oldest known burial site of this type in Tyrol. The discovery provides evidence of very early settlement in the area of present-day Thaur and its surroundings."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Vigilgasse revealed urn graves and an early medieval cemetery",
+          "text": "At the far end of Vigilgasse, archaeologists discovered urn graves dating to around 1300 BC as well as parts of a large early medieval cemetery from the 5th to 7th centuries. The finds show how settlement gradually moved from higher locations into the area of the present village."
+        },
+        {
+          "id": "fact_003",
+          "title": "Thaur Castle served as a judicial and administrative centre",
+          "text": "Thaur Castle is first documented in 1232 and became a princely castle of the Counts of Tyrol from 1284. It served as the seat of the regional court, administration and tax collection. A major fire in 1536 began its decline; the 1670 earthquake made it uninhabitable. Since 2003, the extensive ruins have been conserved and restored."
+        },
+        {
+          "id": "fact_004",
+          "title": "The rundumTHAUR museum tells six thousand years of local history",
+          "text": "The small rundumTHAUR museum is on the upper floor of the Romediwirt inn below the castle. An introductory film traces settlement from the Neolithic to the present, while display cases present finds from Kiechlberg, the castle’s history and the village patron Romedius. The exhibition was created by the municipality, the Chronos history association and Karwendel Nature Park."
+        },
+        {
+          "id": "fact_005",
+          "title": "Thaur’s parish church stands on the site of an early Christian sanctuary",
+          "text": "Archaeological work during the church’s 1986 restoration revealed an early Christian sanctuary on this site as early as the 5th century. The present parish church of the Assumption of Mary has a Gothic core, was remodelled in Baroque style around 1766 and received frescoes by Franz Xaver Pernlochner in 1878–1880."
+        },
+        {
+          "id": "fact_006",
+          "title": "St Ulrich’s Church dates back to the 8th century",
+          "text": "St Ulrich’s Church, part of the Ulrichshof complex, is among Austria’s oldest surviving ecclesiastical buildings. Architectural and archaeological research dates the eastern part of the church and its apse to the late 8th century. The original complex included a church, a tower and an estate connected with the Bishopric of Augsburg’s holdings in Tyrol."
+        },
+        {
+          "id": "fact_007",
+          "title": "The Romedikirchl is dedicated to Saints Peter and Paul",
+          "text": "The pilgrimage church below the castle is popularly called the Romedikirchl, but its actual patrons are the apostles Peter and Paul. A church on this site is documented in 1367; a new building was erected in 1633–1642 and received its present Baroque appearance in 1778–1779. The pilgrimage area also includes a Calvary with seven Stations of the Cross chapels dating from around 1870."
+        },
+        {
+          "id": "fact_008",
+          "title": "Thaur preserves the last Palm Sunday procession of its kind in Tyrol",
+          "text": "On Palm Sunday, a procession leaves Thaur’s parish church carrying a life-size carved figure of Christ seated on a donkey. The altar servers pull the cart uphill to the Romedikirchl; the route then descends via the Calvary to Rum and returns to Thaur across the fields. The parish describes it as the last surviving Palm Sunday procession of its kind in Tyrol."
+        },
+        {
+          "id": "fact_009",
+          "title": "Mullen and Matschgern are listed in Austria’s intangible cultural heritage register",
+          "text": "The Shrovetide custom of Mullen and Matschgern has centuries-old roots in the MARTHA villages of Mühlau, Arzl, Rum, Thaur and Absam. Processions feature figures such as witches, Melcher, Spiegeltuxer, Zaggler and Zottler; the highlight is Mullen, a special gesture of honour towards selected spectators. The custom was added to Austria’s national intangible cultural heritage register in 2011."
+        },
+        {
+          "id": "fact_010",
+          "title": "Thaur is known as a village of nativity scenes",
+          "text": "The Christmas nativity tradition has been documented in Thaur since the 18th century, and local carvers and painters helped shape Tyrolean nativity art. The Giner family is among its most important artistic dynasties. The custom of “Krippele-schaugen” continues at Christmas: visitors see nativity scenes in churches and private homes, and a local guide marks out seven routes."
+        },
+        {
+          "id": "fact_011",
+          "title": "Thaur is one of Tyrol’s key vegetable-growing communities",
+          "text": "The fertile alluvial soils of the Inn Valley and a long farming tradition have made Thaur an important vegetable-growing area. Local growers supply Tyrol with radishes, lettuce and other fresh vegetables; the Hall-Wattens tourism region therefore calls the area “Tyrol’s largest vegetable garden”."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Dorfplatz, Thaur",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kapons alberga un lugar de cremación funeraria de alrededor del 3500 a. C.",
+          "text": "En Kapons se excavó una necrópolis de cremación de alrededor del 3500 a. C. La asociación local de historia Chronos la describe como el lugar funerario de este tipo más antiguo conocido en el Tirol. El hallazgo demuestra que el territorio del actual Thaur y sus alrededores ya estaba habitado en épocas muy tempranas."
+        },
+        {
+          "id": "fact_002",
+          "title": "Vigilgasse reveló urnas funerarias y un cementerio altomedieval",
+          "text": "En el extremo de Vigilgasse se descubrieron urnas funerarias de alrededor del 1300 a. C. y partes de un gran cementerio altomedieval de los siglos V al VII. Los hallazgos muestran cómo el poblamiento fue trasladándose gradualmente desde lugares elevados hacia el espacio del pueblo actual."
+        },
+        {
+          "id": "fact_003",
+          "title": "El castillo de Thaur fue un centro judicial y administrativo",
+          "text": "El castillo de Thaur aparece documentado por primera vez en 1232 y desde 1284 perteneció a los príncipes del Tirol. Fue sede del tribunal regional, de la administración y de la recaudación de impuestos. Un gran incendio en 1536 inició su decadencia; el terremoto de 1670 lo dejó inhabitable. Desde 2003 se conservan y restauran sus extensas ruinas."
+        },
+        {
+          "id": "fact_004",
+          "title": "El museo rundumTHAUR cuenta seis mil años de historia local",
+          "text": "El pequeño museo rundumTHAUR se encuentra en la planta superior de la posada Romediwirt, bajo el castillo. Una película introductoria recorre la historia del poblamiento desde el Neolítico hasta la actualidad, y las vitrinas muestran hallazgos de Kiechlberg, la historia del castillo y el patrón del pueblo, Romedius. La exposición fue creada por el municipio, la asociación histórica Chronos y el Parque Natural de Karwendel."
+        },
+        {
+          "id": "fact_005",
+          "title": "La iglesia parroquial de Thaur se levanta sobre un santuario paleocristiano",
+          "text": "Las investigaciones arqueológicas durante la restauración de 1986 revelaron que en este lugar ya existía un santuario paleocristiano en el siglo V. La actual iglesia parroquial de la Asunción de María conserva un núcleo gótico, fue transformada al estilo barroco hacia 1766 y recibió frescos de Franz Xaver Pernlochner entre 1878 y 1880."
+        },
+        {
+          "id": "fact_006",
+          "title": "La iglesia de San Ulrico se remonta al siglo VIII",
+          "text": "La iglesia de San Ulrico, integrada en el conjunto de Ulrichshof, es uno de los edificios religiosos conservados más antiguos de Austria. Los estudios arqueológicos y arquitectónicos datan la parte oriental de la iglesia y su ábside a finales del siglo VIII. El conjunto original incluía una iglesia, una torre y una explotación vinculada a las posesiones del obispado de Augsburgo en el Tirol."
+        },
+        {
+          "id": "fact_007",
+          "title": "El Romedikirchl está dedicado a los apóstoles Pedro y Pablo",
+          "text": "La iglesia de peregrinación situada bajo el castillo se conoce popularmente como Romedikirchl, pero sus verdaderos patronos son los apóstoles Pedro y Pablo. Una iglesia en este lugar está documentada en 1367; se construyó un nuevo edificio entre 1633 y 1642 y adquirió su aspecto barroco actual en 1778–1779. El recinto de peregrinación también incluye un Calvario con siete capillas del vía crucis de alrededor de 1870."
+        },
+        {
+          "id": "fact_008",
+          "title": "Thaur conserva la última procesión del Domingo de Ramos de su tipo en el Tirol",
+          "text": "El Domingo de Ramos sale de la iglesia parroquial de Thaur una procesión con una figura de Cristo de tamaño natural, tallada y sentada sobre un asno. Los monaguillos tiran del carro cuesta arriba hasta el Romedikirchl; después el recorrido baja por el Calvario hacia Rum y regresa a Thaur por los campos. La parroquia la considera la última procesión del Domingo de Ramos de este tipo que se conserva en el Tirol."
+        },
+        {
+          "id": "fact_009",
+          "title": "Mullen y Matschgern figuran en el registro austríaco del patrimonio cultural inmaterial",
+          "text": "La costumbre carnavalesca de Mullen y Matschgern tiene siglos de historia en los pueblos MARTHA: Mühlau, Arzl, Rum, Thaur y Absam. En los desfiles aparecen figuras como brujas, Melcher, Spiegeltuxer, Zaggler y Zottler; el momento culminante es el Mullen, un gesto especial de homenaje a determinados espectadores. La tradición se incorporó al registro nacional austríaco del patrimonio cultural inmaterial en 2011."
+        },
+        {
+          "id": "fact_010",
+          "title": "Thaur es conocido como pueblo de belenes",
+          "text": "La tradición de los belenes navideños está documentada en Thaur desde el siglo XVIII, y los tallistas y pintores locales contribuyeron decisivamente al arte tirolés del belén. La familia Giner es una de sus dinastías artísticas más importantes. En Navidad continúa la costumbre de “Krippele-schaugen”: se visitan belenes en iglesias y casas particulares, y una guía local señala siete rutas."
+        },
+        {
+          "id": "fact_011",
+          "title": "Thaur es uno de los principales municipios hortícolas del Tirol",
+          "text": "Los fértiles suelos aluviales del valle del Inn y una larga tradición agrícola han convertido a Thaur en una importante zona de cultivo de hortalizas. Los agricultores locales abastecen al Tirol de rábanos, lechugas y otras verduras frescas; por ello, la región turística Hall-Wattens llama a esta zona “el mayor huerto del Tirol”."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Dorfplatz, Thaur",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kapons abrite un site de crémation datant d’environ 3500 av. J.-C.",
+          "text": "Une nécropole à crémation datant d’environ 3500 av. J.-C. a été fouillée à Kapons. L’association locale d’histoire Chronos la décrit comme le plus ancien site funéraire connu de ce type au Tyrol. Cette découverte atteste une occupation très ancienne du territoire de l’actuelle commune de Thaur et de ses environs."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Vigilgasse a révélé des urnes funéraires et une nécropole du haut Moyen Âge",
+          "text": "À l’extrémité de la Vigilgasse, des archéologues ont découvert des urnes funéraires datant d’environ 1300 av. J.-C. ainsi que des parties d’une vaste nécropole du haut Moyen Âge, des Ve au VIIe siècles. Ces découvertes montrent que l’habitat s’est progressivement déplacé des hauteurs vers l’emplacement du village actuel."
+        },
+        {
+          "id": "fact_003",
+          "title": "Le château de Thaur fut un centre judiciaire et administratif",
+          "text": "Le château de Thaur est mentionné pour la première fois en 1232 et appartient aux princes du Tyrol à partir de 1284. Il sert de siège au tribunal régional, à l’administration et à la perception des impôts. Un grand incendie en 1536 marque le début de son déclin ; le séisme de 1670 le rend inhabitable. Depuis 2003, les vastes ruines sont consolidées et restaurées."
+        },
+        {
+          "id": "fact_004",
+          "title": "Le musée rundumTHAUR raconte six mille ans d’histoire locale",
+          "text": "Le petit musée rundumTHAUR se trouve à l’étage supérieur de l’auberge Romediwirt, sous le château. Un film introductif retrace l’histoire de l’occupation humaine du Néolithique à nos jours ; les vitrines présentent des découvertes du Kiechlberg, l’histoire du château et le saint patron du village, Romedius. L’exposition a été créée par la commune, l’association historique Chronos et le parc naturel du Karwendel."
+        },
+        {
+          "id": "fact_005",
+          "title": "L’église paroissiale de Thaur occupe le site d’un sanctuaire paléochrétien",
+          "text": "Les recherches archéologiques menées lors de la restauration de 1986 ont révélé qu’un sanctuaire paléochrétien existait déjà à cet endroit au Ve siècle. L’actuelle église paroissiale de l’Assomption de Marie possède un noyau gothique, a été baroquisée vers 1766 et a reçu des fresques de Franz Xaver Pernlochner en 1878–1880."
+        },
+        {
+          "id": "fact_006",
+          "title": "L’église Saint-Ulrich remonte au VIIIe siècle",
+          "text": "L’église Saint-Ulrich, intégrée au complexe de l’Ulrichshof, compte parmi les plus anciens édifices religieux conservés d’Autriche. Les recherches archéologiques et architecturales datent la partie orientale de l’église et son abside de la fin du VIIIe siècle. L’ensemble d’origine comprenait une église, une tour et un domaine liés aux possessions de l’évêché d’Augsbourg au Tyrol."
+        },
+        {
+          "id": "fact_007",
+          "title": "Le Romedikirchl est dédié aux apôtres Pierre et Paul",
+          "text": "L’église de pèlerinage située sous le château est appelée familièrement Romedikirchl, mais ses véritables patrons sont les apôtres Pierre et Paul. Une église est attestée à cet endroit en 1367 ; un nouvel édifice est construit entre 1633 et 1642 et prend son aspect baroque actuel en 1778–1779. Le site comprend également un calvaire avec sept chapelles du chemin de croix datant d’environ 1870."
+        },
+        {
+          "id": "fact_008",
+          "title": "Thaur conserve la dernière procession des Rameaux de ce type au Tyrol",
+          "text": "Le dimanche des Rameaux, une procession quitte l’église paroissiale de Thaur avec une statue grandeur nature du Christ sculptée, assise sur un âne. Les servants d’autel tirent le char jusqu’au Romedikirchl ; le parcours descend ensuite par le calvaire vers Rum et revient à Thaur à travers les champs. La paroisse la décrit comme la dernière procession des Rameaux de ce type encore conservée au Tyrol."
+        },
+        {
+          "id": "fact_009",
+          "title": "Mullen et Matschgern figurent au registre autrichien du patrimoine culturel immatériel",
+          "text": "La coutume carnavalesque de Mullen et Matschgern possède des racines séculaires dans les villages MARTHA : Mühlau, Arzl, Rum, Thaur et Absam. Les défilés mettent en scène des sorcières, Melcher, Spiegeltuxer, Zaggler et Zottler ; le point culminant est le Mullen, un geste particulier d’hommage adressé à certains spectateurs. La tradition a été inscrite en 2011 au registre national autrichien du patrimoine culturel immatériel."
+        },
+        {
+          "id": "fact_010",
+          "title": "Thaur est connu comme un village de crèches",
+          "text": "La tradition des crèches de Noël est attestée à Thaur depuis le XVIIIe siècle, et les sculpteurs et peintres locaux ont fortement marqué l’art tyrolien de la crèche. La famille Giner compte parmi ses dynasties artistiques les plus importantes. À Noël, la coutume du « Krippele-schaugen » perdure : on visite les crèches dans les églises et les maisons privées ; le guide local balise sept itinéraires."
+        },
+        {
+          "id": "fact_011",
+          "title": "Thaur est l’une des principales communes maraîchères du Tyrol",
+          "text": "Les sols alluviaux fertiles de la vallée de l’Inn et une longue tradition agricole ont fait de Thaur une importante région maraîchère. Les producteurs locaux approvisionnent le Tyrol en radis, salades et autres légumes frais ; la région touristique Hall-Wattens qualifie donc le secteur de « plus grand potager du Tyrol »."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Dorfplatz, Thaur",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kapons ospita un sito di cremazione risalente a circa il 3500 a.C.",
+          "text": "A Kapons è stata scavata una necropoli a cremazione risalente a circa il 3500 a.C. L’associazione locale di storia Chronos la descrive come il più antico sito funerario noto di questo tipo in Tirolo. Il ritrovamento testimonia un insediamento molto antico nell’area dell’attuale Thaur e nei suoi dintorni."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Vigilgasse ha restituito urne funerarie e una necropoli altomedievale",
+          "text": "All’estremità della Vigilgasse sono state scoperte urne funerarie databili intorno al 1300 a.C. e parti di una grande necropoli altomedievale del V–VII secolo. I reperti mostrano come l’insediamento si sia gradualmente spostato dalle zone più elevate verso l’area dell’attuale villaggio."
+        },
+        {
+          "id": "fact_003",
+          "title": "Il castello di Thaur fu un centro giudiziario e amministrativo",
+          "text": "Il castello di Thaur è documentato per la prima volta nel 1232 e dal 1284 apparteneva ai principi del Tirolo. Fu sede del tribunale regionale, dell’amministrazione e della riscossione delle imposte. Un grande incendio nel 1536 ne avviò il declino; il terremoto del 1670 lo rese inabitabile. Dal 2003 le estese rovine sono oggetto di conservazione e restauro."
+        },
+        {
+          "id": "fact_004",
+          "title": "Il museo rundumTHAUR racconta seimila anni di storia locale",
+          "text": "Il piccolo museo rundumTHAUR si trova al piano superiore della locanda Romediwirt, sotto il castello. Un film introduttivo ripercorre la storia dell’insediamento dal Neolitico a oggi; le vetrine presentano reperti del Kiechlberg, la storia del castello e il patrono del paese Romedius. La mostra è stata realizzata dal comune, dall’associazione storica Chronos e dal Parco Naturale del Karwendel."
+        },
+        {
+          "id": "fact_005",
+          "title": "La chiesa parrocchiale di Thaur sorge sul sito di un santuario paleocristiano",
+          "text": "Le indagini archeologiche durante il restauro del 1986 hanno rivelato che in questo luogo esisteva già un santuario paleocristiano nel V secolo. L’attuale chiesa parrocchiale dell’Assunzione di Maria conserva un nucleo gotico, fu trasformata in stile barocco intorno al 1766 e ricevette affreschi di Franz Xaver Pernlochner nel 1878–1880."
+        },
+        {
+          "id": "fact_006",
+          "title": "La chiesa di Sant’Ulrico risale all’VIII secolo",
+          "text": "La chiesa di Sant’Ulrico, parte del complesso dell’Ulrichshof, è uno degli edifici religiosi conservati più antichi dell’Austria. Gli studi archeologici e architettonici datano la parte orientale della chiesa e l’abside alla fine dell’VIII secolo. Il complesso originario comprendeva una chiesa, una torre e una tenuta legata ai possedimenti del vescovado di Augusta in Tirolo."
+        },
+        {
+          "id": "fact_007",
+          "title": "Il Romedikirchl è dedicato agli apostoli Pietro e Paolo",
+          "text": "La chiesa di pellegrinaggio sotto il castello è popolarmente chiamata Romedikirchl, ma i suoi veri patroni sono gli apostoli Pietro e Paolo. Una chiesa in questo luogo è documentata nel 1367; un nuovo edificio fu costruito tra il 1633 e il 1642 e assunse l’attuale aspetto barocco nel 1778–1779. Il complesso di pellegrinaggio comprende anche un Calvario con sette cappelle della Via Crucis risalenti a circa il 1870."
+        },
+        {
+          "id": "fact_008",
+          "title": "Thaur conserva l’ultima processione delle Palme del suo genere in Tirolo",
+          "text": "La Domenica delle Palme parte dalla chiesa parrocchiale di Thaur una processione con una figura scolpita a grandezza naturale di Cristo seduto su un asino. I ministranti trainano il carro fino al Romedikirchl; il percorso scende poi lungo il Calvario verso Rum e ritorna a Thaur attraverso i campi. La parrocchia la definisce l’ultima processione delle Palme di questo tipo ancora conservata in Tirolo."
+        },
+        {
+          "id": "fact_009",
+          "title": "Mullen e Matschgern sono iscritti nel registro austriaco del patrimonio culturale immateriale",
+          "text": "La tradizione carnevalesca di Mullen e Matschgern ha radici secolari nei villaggi MARTHA: Mühlau, Arzl, Rum, Thaur e Absam. Alle sfilate partecipano figure come streghe, Melcher, Spiegeltuxer, Zaggler e Zottler; il momento culminante è il Mullen, un gesto speciale di omaggio rivolto ad alcuni spettatori. Nel 2011 la tradizione è stata inserita nel registro nazionale austriaco del patrimonio culturale immateriale."
+        },
+        {
+          "id": "fact_010",
+          "title": "Thaur è noto come paese dei presepi",
+          "text": "La tradizione dei presepi natalizi è documentata a Thaur dal XVIII secolo; gli intagliatori e pittori locali hanno contribuito in modo importante all’arte tirolese del presepe. La famiglia Giner è una delle sue dinastie artistiche più importanti. A Natale continua la consuetudine del «Krippele-schaugen»: si visitano i presepi nelle chiese e nelle case private, e una guida locale indica sette itinerari."
+        },
+        {
+          "id": "fact_011",
+          "title": "Thaur è uno dei principali comuni orticoli del Tirolo",
+          "text": "I fertili terreni alluvionali della valle dell’Inn e una lunga tradizione agricola hanno reso Thaur un’importante area di coltivazione degli ortaggi. I produttori locali riforniscono il Tirolo di ravanelli, insalate e altre verdure fresche; per questo la regione turistica Hall-Wattens definisce la zona «il più grande orto del Tirolo»."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Dorfplatz, Thaur",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Kapons herbergt een crematiebegraafplaats uit ongeveer 3500 v.Chr.",
+          "text": "In Kapons werd een crematiebegraafplaats uit ongeveer 3500 v.Chr. opgegraven. De lokale historische vereniging Chronos noemt dit de oudste bekende begraafplaats van dit type in Tirol. De vondst toont aan dat het gebied van het huidige Thaur en de omgeving al zeer vroeg bewoond was."
+        },
+        {
+          "id": "fact_002",
+          "title": "In de Vigilgasse zijn urnengraven en een vroegmiddeleeuwse begraafplaats gevonden",
+          "text": "Aan het uiteinde van de Vigilgasse zijn urnengraven uit ongeveer 1300 v.Chr. en delen van een grote vroegmiddeleeuwse begraafplaats uit de 5e tot 7e eeuw ontdekt. De vondsten laten zien hoe de bewoning zich geleidelijk van hoger gelegen plaatsen naar het gebied van het huidige dorp verplaatste."
+        },
+        {
+          "id": "fact_003",
+          "title": "Burcht Thaur was een gerechtelijk en bestuurlijk centrum",
+          "text": "Burcht Thaur wordt voor het eerst schriftelijk vermeld in 1232 en behoorde vanaf 1284 toe aan de landsheren van Tirol. Het was de zetel van de regionale rechtbank, het bestuur en de belastinginning. Een grote brand in 1536 luidde het verval in; de aardbeving van 1670 maakte de burcht onbewoonbaar. Sinds 2003 worden de uitgestrekte ruïnes geconserveerd en gerestaureerd."
+        },
+        {
+          "id": "fact_004",
+          "title": "Het museum rundumTHAUR vertelt zesduizend jaar lokale geschiedenis",
+          "text": "Het kleine museum rundumTHAUR bevindt zich op de bovenverdieping van herberg Romediwirt onder de burcht. Een introductiefilm volgt de bewoningsgeschiedenis van het neolithicum tot nu; vitrines tonen vondsten van de Kiechlberg, de geschiedenis van de burcht en de dorpspatroon Romedius. De tentoonstelling is opgezet door de gemeente, de historische vereniging Chronos en het natuurpark Karwendel."
+        },
+        {
+          "id": "fact_005",
+          "title": "De parochiekerk van Thaur staat op de plaats van een vroegchristelijk heiligdom",
+          "text": "Archeologisch onderzoek tijdens de restauratie in 1986 wees uit dat hier al in de 5e eeuw een vroegchristelijk heiligdom stond. De huidige parochiekerk Maria-Tenhemelopneming heeft een gotische kern, werd rond 1766 in barokstijl aangepast en kreeg in 1878–1880 fresco’s van Franz Xaver Pernlochner."
+        },
+        {
+          "id": "fact_006",
+          "title": "De Sint-Ulrichkerk gaat terug tot de 8e eeuw",
+          "text": "De Sint-Ulrichkerk, onderdeel van het complex Ulrichshof, behoort tot de oudste bewaard gebleven kerkgebouwen van Oostenrijk. Bouwkundig en archeologisch onderzoek dateert het oostelijke deel van de kerk en de apsis in de late 8e eeuw. Het oorspronkelijke complex bestond uit een kerk, een toren en een landgoed dat verbonden was met de bezittingen van het bisdom Augsburg in Tirol."
+        },
+        {
+          "id": "fact_007",
+          "title": "Het Romedikirchl is gewijd aan de apostelen Petrus en Paulus",
+          "text": "De bedevaartskerk onder de burcht wordt in de volksmond Romedikirchl genoemd, maar de eigenlijke patroonheiligen zijn de apostelen Petrus en Paulus. Een kerk op deze plek wordt in 1367 vermeld; tussen 1633 en 1642 werd een nieuw gebouw opgetrokken en in 1778–1779 kreeg het zijn huidige barokke vorm. Bij het bedevaartsoord hoort ook een Calvarieberg met zeven kruiswegkapellen uit ongeveer 1870."
+        },
+        {
+          "id": "fact_008",
+          "title": "Thaur bewaart de laatste Palmzondagprocessie van dit type in Tirol",
+          "text": "Op Palmzondag vertrekt bij de parochiekerk van Thaur een processie met een levensgroot, gesneden beeld van Christus op een ezel. Misdienaars trekken de kar omhoog naar het Romedikirchl; daarna daalt de route via de Calvarieberg af naar Rum en keert over de velden terug naar Thaur. De parochie noemt dit de laatste bewaard gebleven Palmzondagprocessie van dit type in Tirol."
+        },
+        {
+          "id": "fact_009",
+          "title": "Mullen en Matschgern staan in het Oostenrijkse register van immaterieel cultureel erfgoed",
+          "text": "De carnavalsgewoonte Mullen en Matschgern heeft eeuwenoude wortels in de MARTHA-dorpen Mühlau, Arzl, Rum, Thaur en Absam. In de optochten verschijnen onder meer heksen, Melcher, Spiegeltuxer, Zaggler en Zottler; het hoogtepunt is Mullen, een bijzondere eerbetuiging aan geselecteerde toeschouwers. In 2011 werd de traditie opgenomen in het nationale Oostenrijkse register van immaterieel cultureel erfgoed."
+        },
+        {
+          "id": "fact_010",
+          "title": "Thaur staat bekend als een dorp van kerststallen",
+          "text": "De traditie van kerststallen is in Thaur sinds de 18e eeuw gedocumenteerd; plaatselijke beeldhouwers en schilders hebben de Tiroolse kerststal-kunst sterk beïnvloed. De familie Giner is een van de belangrijkste kunstenaarsdynastieën. Met Kerstmis leeft het gebruik van ‘Krippele-schaugen’ voort: bezoekers bekijken kerststallen in kerken en particuliere huizen, en een lokale gids heeft zeven routes uitgestippeld."
+        },
+        {
+          "id": "fact_011",
+          "title": "Thaur is een van de belangrijkste groenteteeltgemeenten van Tirol",
+          "text": "De vruchtbare alluviale bodems van het Inndal en een lange landbouwtraditie hebben Thaur tot een belangrijk groenteteeltgebied gemaakt. Lokale telers voorzien Tirol van radijsjes, sla en andere verse groenten; daarom noemt de toeristische regio Hall-Wattens het gebied ‘de grootste groentetuin van Tirol’."
+        }
+      ]
+    }
+  }
 }
