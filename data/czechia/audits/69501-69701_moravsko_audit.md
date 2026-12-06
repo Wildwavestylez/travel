@@ -92,8 +92,8 @@
 Tyto položky vycházejí z úvodního průzkumu a předchozího částečného porovnání. Nejsou zatím potvrzenými nálezy; nejprve ověřit v aktuálních záznamech a důvěryhodných zdrojích.
 
 - **69662 Strážnice:** Mezinárodní folklorní festival Strážnice (od roku 1946) a Muzeum vesnice jihovýchodní Moravy / skanzen — ověřit, zda jsou v záznamu dostatečně zastoupeny.
-- **69661 Vnorovy:** básník Jan Skácel — ověřit přesnou vazbu na Vnorovy a případné chybění.
-- **Čertoryje:** NPR a její geografický rozsah — ověřit relevantní PSČ/katastrální přiřazení a vybrat jediné primární PSČ bez duplicit.
+- **69661 Vnorovy:** Jan Skácel byl doplněn jako nový fakt 009; obecní zdroj potvrzuje narození ve staré škole.
+- **Čertoryje:** NPR byla doplněna jednou pod 69662 s primárním přístupem z Lučiny; nezdvojovat v 69664 ani 69673.
 - **69619 Mikulčice / Velká Morava, 69641 Skoronice / jízda králů, 69647 Žeravice / Jednota bratrská a Komenský, 69665 Petrov / Plže:** dříve uváděno jako pokryté; znovu potvrdit pouze cíleným čtením konkrétních záznamů, ne předpokládat.
 
 ## První databázový průchod — strukturální checkpoint
@@ -117,6 +117,9 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 
 - **69613 Šardice — délkové opravy provedeny a read-back PASS:** sedm českých master textů bylo doplněno na 364–417 znaků. Upravena odpovídající pole ve všech sedmi jazykových verzích; k faktu o smírčím kameni doplněn obecní územně-plánovací zdroj potvrzující, že dnešní kámen je kopií. Read-back potvrdil všechny délky, zdroje, zachovaný `status=validated` a `data_version=1`. Zbývá kontrola ostatních faktů a překladů PSČ.
 - **69612 Hovorany — obsahové opravy provedeny a read-back PASS:** čtyři české master texty pod 350 znaků byly doplněny na 404–430 znaků. Upravena odpovídající textová pole ve všech sedmi jazykových verzích; do zdrojů kostelního faktu přidán obecní strategický dokument dokládající zvon z roku 1735. Read-back potvrdil délky, zdroje, zachovaný `status=validated` a `data_version=1`. Zbývá sémantická kontrola ostatních faktů a jejich překladů, takže PSČ zatím není uzavřeno.
+
+- **69661 Vnorovy — zásadní osobnost doplněna a read-back PASS:** přidán Jan Skácel (1922–1989), rodák narozený ve staré škole ve Vnorovech; doplněn master text 467 znaků a překlad do všech sedmi jazyků. Potvrzeno 9 faktů a 9 překladových položek v každém jazyce. Poloha narození zůstává `null`, protože zdroj určuje historickou budovu, nikoli spolehlivý geobod. Stav zůstává `placeholder`, V1.
+- **69662 Strážnice — tři zásadní turistické mezery doplněny a read-back PASS:** přidán Mezinárodní folklorní festival Strážnice (od 1946), Muzeum vesnice jihovýchodní Moravy / skanzen (1973–1981, 16 ha, více než 60 objektů) a NPR Čertoryje. Čertoryje je vedena pouze zde jako primární záznam, protože oficiální AOPK doporučuje přístup z Lučiny u Tvarožné Lhoty; území přitom zasahuje i do katastrů Kněždub a Hrubá Vrbka. Doplněny souřadnice reprezentativního bodu NPR a přesný bod skanzenu. Všechny tři fakty mají český text nad 350 znaků a překlady v sedmi jazycích. Read-back potvrdil 10 faktů a 10 překladových položek v každém jazyce. Stav zůstává `placeholder`, V1.
 
 ## Dosavadní podklady a otevřené kroky
 - V `data/czechia/audits/` nebyl nalezen existující tahák pro tento rozsah; tento soubor je jediný kanonický tahák pro 69501–69701.
