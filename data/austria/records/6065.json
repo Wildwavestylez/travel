@@ -227,10 +227,10 @@
     "postcode_source_release": "Statistik Austria Tirol street/postcode directory created 03.09.2026; EDM current list accessed 06.12.2026.",
     "postcode_source_checked_at": "2026-12-06",
     "postcode_conflict": true,
-    "postcode_conflict_note": "The current EDM inventory associates PLZ 6065 with Thaur. Statistik Austria's Tirol street/postcode directory also shows that Thaur's political municipality has address-level postcode exceptions: some addresses in streets such as Loretto-Umgebung and Dörferstraße are listed under other PLZ, while the majority of the village's address inventory is 6065. Do not equate the entire political municipality with one postcode and do not infer a postal polygon from municipal boundaries. A separate municipal-location nuance applies to the postal partner: the current MPREIS operator page lists postal services at Dörferstraße 2a, 6065 Thaur, while the official Tirol government address dataset classifies Dörferstraße 2a as physically located in the political municipality Rum. The Thaur municipality business directory still lists Bäckerei Romedis/Postpartner at Solegasse 1, 6065 Thaur. The physical postal-service location and the postal destination locality therefore differ; city is set to Rum based on the physical address municipality. Exact entrance coordinates and the current official Austrian Post facility assignment should be rechecked in the later group audit.",
-    "delivery_office_note": "MPREIS's own current branch page for Dörferstraße 2a, 6065 Thaur lists 'Post' as a service; the Herold Austrian Post location directory identifies this same address as 'Post-Partner 6065 Thaur'. However, the official Tirol government address dataset (Landesstraßen-Lärmimmissionskataster 2022) classifies Dörferstraße 2a under political municipality Rum, not Thaur. The municipality of Thaur still lists an older Bäckerei Romedis/Postpartner at Solegasse 1, 6065 Thaur. The current postal service location is therefore recorded at Dörferstraße 2a, while the physical municipality in the city field is Rum. This assignment should be cross-checked against the live Österreichische Post Filialfinder during the final group audit. access_point is null because an exact entrance coordinate was not independently verified.",
+    "postcode_conflict_note": "The current EDM inventory associates PLZ 6065 with Thaur. Statistik Austria's Tirol street/postcode directory also shows that Thaur's political municipality has address-level postcode exceptions: some addresses in streets such as Loretto-Umgebung and Römerstraße are listed under other PLZ, while the majority of the village's address inventory is 6065. Do not equate the entire political municipality with one postcode and do not infer a postal polygon from municipal boundaries. A separate municipal-location ambiguity applies to the postal partner: MPREIS's current operator page lists postal services at Dörferstraße 2a, 6065 Thaur. The official Tirol government address dataset (2022) lists Dörferstraße 2a under both political municipalities Rum and Thaur. OpenStreetMap/Mapcarta places the mapped MPREIS building point in Rum, but the BEV Address Register is currently unavailable for a definitive address-to-municipality lookup. The city field is provisionally set to Rum and explicitly flagged for confirmation in the later group audit; do not treat this provisional value as finally resolved.",
+    "delivery_office_note": "MPREIS's own current branch page identifies the location as MPREIS Thaur, Dörferstraße 2a, 6065 Thaur and lists 'Post' as a service with its own opening hours. Herold also lists this address as 'Post-Partner 6065 Thaur', but labels its directory entry unverified. The official Thaur municipality business directory still lists an older Bäckerei Romedis/Postpartner at Solegasse 1. The official Tirol government address dataset (Landesstraßen-Lärmimmissionskataster 2022) lists Dörferstraße 2a under both municipalities Rum and Thaur; Mapcarta/OSM places the mapped MPREIS building point in Rum (47.28915, 11.46529). The city field is provisionally set to Rum on the basis of the mapped physical building location, but the duplicate official address entries mean the exact municipal assignment of the postal counter must be checked in the BEV Address Register / cadastral map during the final group audit. access_point remains null because the exact entrance/access coordinate was not independently verified.",
     "postcode_override_reason": null,
-    "geographic_authority": "Statistik Austria Tirol street/postcode directory for street-to-PLZ associations; official Tirol government address dataset for the physical municipality of the postal service address; official municipality and specialist local-history sources for local sites. BEV Adressregister was not queried for individual house-number ranges."
+    "geographic_authority": "Statistik Austria Tirol street/postcode directory for street-to-PLZ associations; official Tirol government address dataset for address/municipality cross-check; BEV Address Register is the definitive address-to-municipality reference but was unavailable during this rework. Official municipality and specialist local-history sources support local sites."
   },
   "sources": [
     {
@@ -257,11 +257,6 @@
       "title": "MPREIS – Filiale Thaur, Dörferstraße 2a (Post service)",
       "url": "https://www.mpreis.at/maerkte/id-8152/mpreis-thaur",
       "type": "official"
-    },
-    {
-      "title": "Herold – Österreichische Post AG, Post-Partner 6065 Thaur",
-      "url": "https://www.herold.at/gelbe-seiten/firma_CGtdT/oesterreichische-post-ag/seite/21/",
-      "type": "other"
     },
     {
       "title": "Gemeinde Thaur – Bäckerei Romedis und Postpartner",
@@ -412,6 +407,21 @@
       "title": "Bundesministerium – Tiroler Gemüse, Anbaugebiet Inntal",
       "url": "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/feldfruechte/tiroler-gemuese.html",
       "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister (official address and municipality reference)",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – MPREIS, Dörferstraße 2a (mapped physical location)",
+      "url": "https://mapcarta.com/W112887506",
+      "type": "other"
+    },
+    {
+      "title": "Herold – Post-Partner 6065 Thaur, Dörferstraße 2a (unverified directory listing)",
+      "url": "https://www.herold.at/gelbe-seiten/thaur/bDwdS/post-partner-6065-thaur/",
+      "type": "other"
     }
   ],
   "translations": {
