@@ -150,7 +150,7 @@ Tyto položky vycházejí z úvodního průzkumu a předchozího částečného 
 
 ### C — průběžně ověřené vztahy
 
-- **Baťův kanál:** primární historický příběh 69662; 69665 má být zúžen na Petrovský přístav; 69501 popisuje novou etapu prodloužení do Hodonína v roce 2026. Výklopník zůstává samostatně v 69666.
+- **Baťův kanál — C NÁLEZ VYŘEŠEN:** primární historický příběh zůstává v 69662; fact_003 v 69665 byl zúžen na veřejný přístav Petrov a jeho současnou rekreační funkci, bez opakování historie výstavby, nákladní dopravy a přepravy lignitu. Překlady cs/de/en/es/fr/it/nl byly upraveny souběžně. Read-back potvrdil 3 fakta, ID fact_003 ve všech jazycích, český master a CS překlad shodné, master 636 znaků; status=placeholder a data_version=1 zachovány. Fact_007 v 69501 zůstává samostatným příběhem nového prodloužení do Hodonína v roce 2026; Výklopník zůstává samostatně v 69666.
 - **Váté písky × Moravská Sahara:** odlišná měřítka a předměty – konkrétní NPP Váté písky v 69681 versus širší krajinný celek Moravská Sahara v 69602. Nejde o duplicitu, pokud nový fakt v 69681 zůstane výhradně o právně chráněné lokalitě.
 - **Strážnické Pomoraví × Osypané břehy:** park a samostatná přírodní památka jsou prostorově provázané, nikoli totožné; doporučené společné návštěvnické pokrytí v 69662, bez kopie v 69601.
 - **Čertoryje × Kútky:** samostatná NPR Čertoryje (69662) a PR Kútky (69667) jsou dvě odlišná maloplošná chráněná území v širší evropsky významné lokalitě Čertoryje; zachovat oba záznamy a nepřepisovat jedno území na druhé.
@@ -161,6 +161,11 @@ Tyto položky vycházejí z úvodního průzkumu a předchozího částečného 
 - **Svatý Antonínek:** jeden primární záznam v 69671; v 69673 nebyla zjištěna kopie.
 - **Porta Tasi:** historická cesta je zatím doložena jen v 69663; duplicitní záznam v kontrolovaných kandidátech nenalezen.
 - **Šumárník:** chybný starší překlad v 69662 je opraven; archeologické hradiště patří k 69664 Kněždub, žádná druhá kopie se nemá vytvářet.
+
+### Aktualizace společné kontroly C — 7. 12. 2026
+
+- **69665 Petrov / Baťův kanál — C nález opraven a ověřen:** historický příběh kanálu zůstává v 69662; 69665 nyní popisuje pouze přístav Petrov, jeho kapacitu 47 plavidel a návštěvnickou funkci. Všech sedm jazyků aktualizováno a read-back ověřil `fact_003`, synchronizaci cs/master a délku českého masteru 636 znaků. `status=placeholder`, `data_version=1` beze změny. Zdroj pro aktuální prodloužení do Hodonína: https://rvc.gov.cz/aktuality/plavba-z-otrokovic-az-do-hodonina-je-volna-plavebni-komora-rohatec-sudomerice-i-nove-rozsirene-pristaviste-v-hodonine-jsou-v-pro.
+- Ostatní společné kontroly A/C zůstávají otevřené; tento dílčí nález neznamená uzavření kontroly C za celý blok.
 
 ## První databázový průchod — strukturální checkpoint
 
