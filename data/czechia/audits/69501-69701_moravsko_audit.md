@@ -2,7 +2,7 @@
 
 - **Rozsah:** přesně 51 PSČ podle `data/czechia/sequence.json` (main).
 - **Sequence SHA:** `bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c`.
-- **Stav při založení:** audit zahájen; databázové záznamy zatím nebyly změněny.
+- **Stav při založení:** při zahájení auditu nebyly databázové záznamy změněny; následné cílené opravy a jejich read-back jsou zaznamenány níže.
 - **Pravidla:** `prompt_audit.md` v2.1, `QUERY_LIMITS.md`, `schema.json`, `CONTENT_STANDARD.md`, `prompt_rework.md`.
 - **Provoz:** jeden cílový PSČ na databázovou operaci; jeden bounded read, lokální kontrola, nejmenší bezpečná oprava, read-back a validace. Žádné hromadné SQL ani změny sequence.
 - **Publikace:** neprovádět automaticky; V5/published až na výslovný pokyn po dokončení auditu.
@@ -12,10 +12,10 @@
 
 | PSČ | Audit | Stav | Nálezy / opravy | Výsledek |
 |---|---|---|---|---|
-| 69501 | ⬜ | čeká | — | — |
+| 69501 | ☑ | PASS | 8 faktů; 7 jazyků; tornádo 2021 doplněno; 6 překladů opraveno; RÚIAN metadata aktualizována | PASS |
 | 69601 | ☑ | PASS | 8 faktů; 7 jazyků; 3 lokalizované body; povinná pole a enumy ověřeny | PASS |
 | 69602 | ☑ | PASS | 8 faktů; 7 jazyků; 5 lokalizovaných bodů; povinná pole a enumy ověřeny | PASS |
-| 69603 | ⬜ | čeká | — | — |
+| 69603 | ☑ | PASS | 5 faktů; 7 jazyků; všech 5 českých textů nad 350 zn.; RÚIAN metadata aktualizována | PASS |
 | 69604 | ⬜ | čeká | — | — |
 | 69605 | ⬜ | čeká | — | — |
 | 69606 | ⬜ | čeká | — | — |
@@ -124,6 +124,9 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 - **69612 Hovorany — celý lokální audit PASS:** po doplnění textů byly zkontrolovány všechna fakta a jejich překlady v `cs,de,en,es,fr,it,nl`; obsahové významy souhlasí, jazykové sady mají shodná ID. Prázdné polohy zůstávají jen u plošných či historicky neukotvených témat, kde by souřadnice byly spekulativní.
 - **69613 Šardice — celý lokální audit PASS:** zkontrolována všechna fakta a překlady v sedmi jazycích. Zásadní překladové rozpory nenalezeny; master texty pod 350 znaků doplněny a ověřeny read-backem.
 
+- **69501 Hodonín — celý lokální audit PASS:** ověřeno 7 původních faktů, jejich překlady v cs/de/en/es/fr/it/nl a české délky (všechny nad 350 znaků). V oficiálních podkladech ČHMÚ a Zoo Hodonín potvrzeno významné chybějící téma: tornádo z 24. 6. 2021, klasifikované jako F4, které zasáhlo severní části města a Bažantnici včetně areálu zoo. Přidán nový fact_008 v češtině a šesti překladech; poloha zůstává null, protože jde o plošnou/koridorovou událost bez jednoho obhajitelného bodu. Ve fact_005 opraveny druhové názvy v překladech (kavyl písečný = Stipa borysthenica, lýkovec vonný = Daphne cneorum) bez změny českého masteru. Read-back potvrdil 8 faktů a 8 překladových položek v každém ze sedmi jazyků, status=validated, data_version=1. Aktuální RÚIAN feed (2026-12-01; staženo 2026-12-03) uvádí 6 217 adresních míst v obci Hodonín; zastaralá metadata byla opravena a ověřena read-backem. Zdroje: https://www.chmi.cz/files/portal/docs/tiskove_zpravy/2021/Zprava_k_tornadu_1.pdf ; https://www.zoo-hodonin.cz/o-zoo/novinky/2023/06/23/tornado-pred-dvema-lety-uzavrelo-zoo-hodonin/ ; https://www.rvc.gov.cz/aktuality/plavba-z-otrokovic-az-do-hodonina-je-volna-plavebni-komora-rohatec-sudomerice-i-nove-rozsirene-pristaviste-v-hodonine-jsou-v-pro.
+- **69603 Dubňany — celý lokální audit PASS:** zkontrolováno všech 5 faktů, jejich překlady v sedmi jazycích, kategorie a mapové kategorie. Všech pět českých master textů má 449–574 znaků; významové rozpory ani zásadní duplicity nenalezeny. Historie sklářství a lignitu, Jarohněvice, kostel, starý dub a Kosteliska pokrývají hlavní identitu lokality. Aktuální RÚIAN feed (2026-12-01; staženo 2026-12-03) uvádí 1 921 adresních míst v obci Dubňany; zastaralá metadata byla opravena a ověřena read-backem. Stav status=validated, data_version=1 zachován.
+
 ## Plnohodnotný rework prázdných záznamů — dokončeno
 
 - **69601 Rohatec:** vytvořeno 8 faktů: středověký „pas rohatecký“ a přechod přes Moravu; kostel sv. Bartoloměje; gotický presbytář kaple; průmyslová Kolonie (cukrovar, železnice a čokoládovna Maryša); Soboňky včetně Baťova lignitového dolu; dvě přístaviště; osvobození 12. 4. 1945 u Gebhardu; Morava, Tečelec a lužní krajina.
@@ -141,5 +144,5 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 ## Dosavadní podklady a otevřené kroky
 - V `data/czechia/audits/` nebyl nalezen existující tahák pro tento rozsah; tento soubor je jediný kanonický tahák pro 69501–69701.
 - V `data/czechia/rework_notes/` existují podklady pro 69611–69619 a 69621; využít jako kontext, nikoli jako náhradu kontroly aktuální DB.
-- Další krok: uzavřít celoplošnou turistickou rešerši (zejména Rohatec, Ratíškovice, festival/skanzen, Skácel a Čertoryje), potom pokračovat s detailní kontrolou překladů a bezpečnými opravami jednotlivých PSČ podle limitů jedno PSČ / operace.
-- **Aktuální checkpoint:** inventář 51 PSČ potvrzen; celoplošný tematický scan a první strukturální databázový průchod hotov. Žádné PSČ zatím není označeno jako auditně dokončené; detailní překladová a lokalizační kontrola a opravy čekají.
+- Další krok: pokračovat sekvenčně PSČ 69604 Svatobořice-Mistřín, poté 69605 a 69606; následně dokončit rozpracované 69661 a 69662 a pokračovat podle taháku.
+- **Aktuální checkpoint:** 69501 a 69603 dokončeny s výsledkem PASS; 69601, 69602, 69612 a 69613 zůstávají PASS, 69661 a 69662 jsou dílčí PASS. Další cílové PSČ: 69604. sequence.json beze změny; publikace neproběhla.
