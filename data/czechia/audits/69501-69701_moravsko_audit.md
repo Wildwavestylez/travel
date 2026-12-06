@@ -171,5 +171,5 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 ## Dosavadní podklady a otevřené kroky
 - V `data/czechia/audits/` nebyl nalezen existující tahák pro tento rozsah; tento soubor je jediný kanonický tahák pro 69501–69701.
 - V `data/czechia/rework_notes/` existují podklady pro 69611–69619 a 69621; využít jako kontext, nikoli jako náhradu kontroly aktuální DB.
-- Další krok: pokračovat sekvenčně PSČ 69605 Milotice a 69606 Vacenovice; následně dokončit rozpracované 69661 a 69662 a pokračovat podle taháku.
-- **Aktuální checkpoint:** audit celého bloku je otevřen. Žádné z výše uvedených lokálních/dílčích prací není vydáváno za finální PASS celého auditu. Další cílové PSČ podle sequence: 69605; nejprve dokončit všechny relevantní kontroly B–H a pokračovat bez čekání na potvrzení. Společné kontroly A/C uzavřít pro celý blok. sequence.json beze změny; publikace neproběhla.
+- Další krok: pokračovat sekvenčně PSČ 69621; následně projít všechna zbývající PSČ podle `sequence.json`, dokončit B–H, poté provést společné kontroly A/C pro celý blok.
+- **Aktuální checkpoint:** lokální kontroly B–H dokončeny pro 16 PSČ: 69501, 69601–69606 a 69611–69619. Tyto výsledky nejsou finálním PASS celého auditu; společné kontroly A/C za celý blok 69501–69701 zůstávají otevřené. Další cílové PSČ podle `sequence.json`: 69621. `sequence.json` beze změny; žádné nové publikování neproběhlo.
