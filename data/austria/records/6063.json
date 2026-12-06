@@ -1,4 +1,575 @@
 {
   "postcode": "6063",
-  "status": "placeholder"
+  "city": "Rum",
+  "district": null,
+  "district_type": null,
+  "county": "Innsbruck-Land",
+  "state": "Tirol",
+  "representative_place": "Rathausplatz, Rum",
+  "representative_point": {
+    "lat": 47.28735,
+    "lon": 11.45838
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Rum: jméno doložené už roku 1153",
+      "text": "Název Rum se objevuje už v listině z roku 1153 v podobě „Rumme“; jako samostatná vesnice je Rum uváděn od roku 1313. Terasovité uspořádání polí na slunných svazích Nordkette podle obecní historie svědčí o velmi starém, pravděpodobně předřímském osídlení.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.rum.gv.at/Gemeindeamt/Wissenswertes/Geschichte"
+      ],
+      "location": {
+        "name": "Rathausplatz a historické jádro Rum",
+        "lat": 47.28735,
+        "lon": 11.45838,
+        "type": "historic_settlement",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/W111448145"
+      },
+      "map_category": "historic_city"
+    },
+    {
+      "id": "fact_002",
+      "title": "Rumer Mure formovala krajinu i samotný název obce",
+      "text": "Staré jádro Rum leží na rozsáhlém náplavovém kuželu Rumer Mure, mohutného svahového toku ze svahů Nordkette. Obecní kronika zaznamenává ničivé mury v letech 1729, 1769, 1770, 1788, 1875, 1894 a 1905; obecní znak proto připomíná obranu proti této přírodní síle.",
+      "category": "nature_and_landscape",
+      "priority": "A",
+      "sources": [
+        "https://www.rum.gv.at/Gemeindeamt/Wissenswertes/Geschichte",
+        "https://www.rum.gv.at/Das_Rumer_Wappen_2"
+      ],
+      "location": {
+        "name": "Náplavový kužel Rumer Mure v oblasti historického jádra",
+        "lat": 47.28735,
+        "lon": 11.45838,
+        "type": "landscape",
+        "accuracy": "area_representative",
+        "source": "https://www.rum.gv.at/Gemeindeamt/Wissenswertes/Geschichte"
+      },
+      "map_category": "viewpoint_landscape"
+    },
+    {
+      "id": "fact_003",
+      "title": "Farní kostel sv. Jiří: gotické jádro a dlouhé stavební proměny",
+      "text": "Kostel v Rum je písemně doložen už roku 1337. Nová gotická stavba vznikla přibližně v letech 1460–1480; v roce 1765 byla barokizována, v letech 1862–1865 rozšířena a upravena a v letech 1966–1967 znovu barokně obnovena.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.rum.gv.at/Gemeindeamt/Wissenswertes/Geschichte",
+        "https://www.rum.gv.at/Gemeindeamt/Wissenswertes/Sehenswuerdigkeiten",
+        "https://de.wikipedia.org/wiki/Pfarrkirche_Rum"
+      ],
+      "location": {
+        "name": "Pfarrkirche St. Georg",
+        "address": "Dörferstraße, 6063 Rum, Austria",
+        "lat": 47.286833,
+        "lon": 11.460278,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://de.wikipedia.org/wiki/Pfarrkirche_Rum"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_004",
+      "title": "Marienkapelle chránila obec před Rumer Mure",
+      "text": "Na západním okraji Rum stojí barokní Marienkapelle, jejíž vznik obec klade pravděpodobně do 17. století. Strop zdobí freska s Madonou, sv. Janem Nepomuckým a sv. Floriánem; kaple byla vybudována jako ochrana před Rumer Mure a její vánoční voskový betlém pochází přibližně z roku 1800.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.rum.gv.at/Marienkapelle",
+        "https://mapcarta.com/N1446579753"
+      ],
+      "location": {
+        "name": "Marienkapelle, západní okraj Rum",
+        "address": "proti Dörferstraße 4, 6063 Rum, Austria",
+        "lat": 47.28767,
+        "lon": 11.45397,
+        "type": "chapel",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/N1446579753"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_005",
+      "title": "Pestkapelle připomíná morové roky 1611 a 1612",
+      "text": "Kaple Maria Heimsuchung, známá jako Pestkapelle, stojí v polích jihozápadně od starého Rum pod školou Rum-Dorf. Obec ji datuje pravděpodobně do 17. století a spojuje její vznik s morovou epidemií z let 1611–1612; v okolí kaple se podle místní tradice mohl nacházet také morový hřbitov.",
+      "category": "local_story",
+      "priority": "B",
+      "sources": [
+        "https://www.rum.gv.at/Pestkapelle",
+        "https://www.rum.gv.at/Gemeindeamt/Wissenswertes/Geschichte",
+        "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_7.pdf",
+        "https://www.bda.gv.at/dam/jcr%3A8fd426b3-46ea-45bd-9bc1-424b815885b2/Verordnung_Innsbruck_Land.pdf"
+      ],
+      "location": null,
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_006",
+      "title": "Kaiserkreuz připomíná nástup Františka Josefa I.",
+      "text": "Kříž na návrší severozápadně od obce byl vztyčen roku 1848 u příležitosti nástupu císaře Františka Josefa I. na trůn a obnoven při jubileu vlády v roce 1898. Místní historie uvádí, že v revolučním roce 1848 Rum často navštěvovala císařova matka Žofie i jeho bratři, kteří tehdy uprchli do Innsbrucku.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.rum.gv.at/Kaiserkreuz",
+        "https://www.rum.gv.at/Gemeindeamt/Wissenswertes/Sehenswuerdigkeiten",
+        "https://www.innsbruck.info/wandern/m/rum-bellevuesteig-kaiserkreuz.html"
+      ],
+      "location": null,
+      "map_category": "historical_monument"
+    },
+    {
+      "id": "fact_007",
+      "title": "Rumer Alm leží ve výšce 1 243 metrů",
+      "text": "Rumer Alm je horská chata nad obcí ve výšce 1 243 metrů. Dostanete se k ní po několika turistických trasách, na horském kole i v zimě na saních; v roce 2016 byla připojena k veřejnému vodovodu, kanalizaci a elektrické síti a v roce 2021 obec instalovala na její střechu fotovoltaiku.",
+      "category": "tourism_and_surroundings",
+      "priority": "A",
+      "sources": [
+        "https://www.rum.gv.at/Rumer_Alm",
+        "https://mapcarta.com/W128930752",
+        "https://www.rum.gv.at/system/web/GetDocument.ashx?cts=1741000769&fileId=1874173&useFlipbook=true#page=12"
+      ],
+      "location": {
+        "name": "Rumer Alm",
+        "address": "Garneid 7, 6063 Rum, Austria",
+        "lat": 47.30291,
+        "lon": 11.42134,
+        "type": "building",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W128930752"
+      },
+      "map_category": "visitor_attraction"
+    },
+    {
+      "id": "fact_008",
+      "title": "V roce 1920 hledali uhlí a narazili na obří artéský pramen",
+      "text": "V roce 1920 se na území Rum začalo podle obecní kroniky vrtat kvůli hledání uhlí. V hloubce přibližně 200 metrů se místo něj podařilo navrtat artéský pramen, který pod tlakem 20 atmosfér vystřikoval až do výšky kolem 20 metrů; jeho uzavření pak stálo značné úsilí.",
+      "category": "local_story",
+      "priority": "B",
+      "sources": [
+        "https://www.rum.gv.at/Gemeindeamt/Wissenswertes/Geschichte"
+      ],
+      "location": null,
+      "map_category": "local_culture"
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon; EDM current list of Austrian address postcodes; Statistik Austria Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Tirol, created 03.09.2026.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; RTR/EDM current address-postcode inventory as an official inventory cross-check.",
+    "postcode_source_dataset": "Österreichische Post Postlexikon download area; EDM current list (2,234 address-postcode entries); Statistik Austria Tirol street/postcode directory.",
+    "postcode_source_release": "Statistik Austria Tirol street/postcode directory created 03.09.2026; EDM current list accessed 06.12.2026.",
+    "postcode_source_checked_at": "2026-12-06",
+    "postcode_conflict": true,
+    "postcode_conflict_note": "The current EDM list associates 6063 with the localities Rum and Thaur. Statistik Austria's Tirol street directory (created 03.09.2026) lists Rum streets under 6063 and identifies only Römerstraße in political municipality Thaur as 6063; the other listed Thaur streets are 6065. The official Rum municipality website lists the Marienkapelle, Pestkapelle and parish church as 6063 Rum, but the BDA Innsbruck-Land monument ordinance still lists several Rum monuments under 6064. This is a material address-level attribution discrepancy; do not extend 6063 to all of Thaur and do not infer a polygon. The record includes only locally documented Rum sites and flags the discrepancy for the later group audit.",
+    "delivery_office_note": "Rum has no separately operated Postfiliale according to the municipality's spatial-planning analysis; it records a Postpartner in Serlesstraße. An independent current location directory identifies this partner at Serlesstraße 11, 6063 Rum. The representative municipality is therefore Rum; access_point remains null because the exact official Austrian Post assignment and current access coordinates were not independently confirmed.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria Tirol street/postcode directory for street-to-PLZ and political-municipality associations; official municipality sources for local places and addresses. BEV Adressregister was not queried for individual house-number ranges."
+  },
+  "sources": [
+    {
+      "title": "Postlexikon Österreich – aktuelle und historische Postleitzahlen",
+      "url": "https://www.post.at/g/c/postlexikon",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Aktuelle Liste österreichischer Postleitzahlen",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?d-49520-p=24&seqCode=598c5vaxpkprtj&ubastyle_lang=de&ubastyle_nav=true",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Tirol (03.09.2026)",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_7.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Marktgemeinde Rum – Geschichte",
+      "url": "https://www.rum.gv.at/Gemeindeamt/Wissenswertes/Geschichte",
+      "type": "official"
+    },
+    {
+      "title": "Marktgemeinde Rum – Sehenswürdigkeiten",
+      "url": "https://www.rum.gv.at/Gemeindeamt/Wissenswertes/Sehenswuerdigkeiten",
+      "type": "official"
+    },
+    {
+      "title": "Pfarrkirche Rum – Lage und Baugeschichte",
+      "url": "https://de.wikipedia.org/wiki/Pfarrkirche_Rum",
+      "type": "specialist"
+    },
+    {
+      "title": "Marktgemeinde Rum – Marienkapelle",
+      "url": "https://www.rum.gv.at/Marienkapelle",
+      "type": "official"
+    },
+    {
+      "title": "Marktgemeinde Rum – Pestkapelle",
+      "url": "https://www.rum.gv.at/Pestkapelle",
+      "type": "official"
+    },
+    {
+      "title": "Marktgemeinde Rum – Kaiserkreuz",
+      "url": "https://www.rum.gv.at/Kaiserkreuz",
+      "type": "official"
+    },
+    {
+      "title": "Marktgemeinde Rum – Rumer Alm",
+      "url": "https://www.rum.gv.at/Rumer_Alm",
+      "type": "official"
+    },
+    {
+      "title": "Marktgemeinde Rum – Das Rumer Wappen",
+      "url": "https://www.rum.gv.at/Das_Rumer_Wappen_2",
+      "type": "official"
+    },
+    {
+      "title": "Örtliches Raumordnungskonzept der Marktgemeinde Rum – Bestandsanalyse",
+      "url": "https://www.rum.gv.at/system/web/GetDocument.ashx?cts=1741000989&fileid=2271491&useFlipbook=true#page=30",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Verordnung Innsbruck-Land",
+      "url": "https://www.bda.gv.at/dam/jcr%3A8fd426b3-46ea-45bd-9bc1-424b815885b2/Verordnung_Innsbruck_Land.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Rathaus Rum",
+      "url": "https://mapcarta.com/W111448145",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Rumer Alm",
+      "url": "https://mapcarta.com/W128930752",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Haltestelle Rum Marienkapelle",
+      "url": "https://mapcarta.com/N1446579753",
+      "type": "other"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Rathausplatz, Rum",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Rum: jméno doložené už roku 1153",
+          "text": "Název Rum se objevuje už v listině z roku 1153 v podobě „Rumme“; jako samostatná vesnice je Rum uváděn od roku 1313. Terasovité uspořádání polí na slunných svazích Nordkette podle obecní historie svědčí o velmi starém, pravděpodobně předřímském osídlení."
+        },
+        {
+          "id": "fact_002",
+          "title": "Rumer Mure formovala krajinu i samotný název obce",
+          "text": "Staré jádro Rum leží na rozsáhlém náplavovém kuželu Rumer Mure, mohutného svahového toku ze svahů Nordkette. Obecní kronika zaznamenává ničivé mury v letech 1729, 1769, 1770, 1788, 1875, 1894 a 1905; obecní znak proto připomíná obranu proti této přírodní síle."
+        },
+        {
+          "id": "fact_003",
+          "title": "Farní kostel sv. Jiří: gotické jádro a dlouhé stavební proměny",
+          "text": "Kostel v Rum je písemně doložen už roku 1337. Nová gotická stavba vznikla přibližně v letech 1460–1480; v roce 1765 byla barokizována, v letech 1862–1865 rozšířena a upravena a v letech 1966–1967 znovu barokně obnovena."
+        },
+        {
+          "id": "fact_004",
+          "title": "Marienkapelle chránila obec před Rumer Mure",
+          "text": "Na západním okraji Rum stojí barokní Marienkapelle, jejíž vznik obec klade pravděpodobně do 17. století. Strop zdobí freska s Madonou, sv. Janem Nepomuckým a sv. Floriánem; kaple byla vybudována jako ochrana před Rumer Mure a její vánoční voskový betlém pochází přibližně z roku 1800."
+        },
+        {
+          "id": "fact_005",
+          "title": "Pestkapelle připomíná morové roky 1611 a 1612",
+          "text": "Kaple Maria Heimsuchung, známá jako Pestkapelle, stojí v polích jihozápadně od starého Rum pod školou Rum-Dorf. Obec ji datuje pravděpodobně do 17. století a spojuje její vznik s morovou epidemií z let 1611–1612; v okolí kaple se podle místní tradice mohl nacházet také morový hřbitov."
+        },
+        {
+          "id": "fact_006",
+          "title": "Kaiserkreuz připomíná nástup Františka Josefa I.",
+          "text": "Kříž na návrší severozápadně od obce byl vztyčen roku 1848 u příležitosti nástupu císaře Františka Josefa I. na trůn a obnoven při jubileu vlády v roce 1898. Místní historie uvádí, že v revolučním roce 1848 Rum často navštěvovala císařova matka Žofie i jeho bratři, kteří tehdy uprchli do Innsbrucku."
+        },
+        {
+          "id": "fact_007",
+          "title": "Rumer Alm leží ve výšce 1 243 metrů",
+          "text": "Rumer Alm je horská chata nad obcí ve výšce 1 243 metrů. Dostanete se k ní po několika turistických trasách, na horském kole i v zimě na saních; v roce 2016 byla připojena k veřejnému vodovodu, kanalizaci a elektrické síti a v roce 2021 obec instalovala na její střechu fotovoltaiku."
+        },
+        {
+          "id": "fact_008",
+          "title": "V roce 1920 hledali uhlí a narazili na obří artéský pramen",
+          "text": "V roce 1920 se na území Rum začalo podle obecní kroniky vrtat kvůli hledání uhlí. V hloubce přibližně 200 metrů se místo něj podařilo navrtat artéský pramen, který pod tlakem 20 atmosfér vystřikoval až do výšky kolem 20 metrů; jeho uzavření pak stálo značné úsilí."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Rathausplatz, Rum",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Rum: Der Ortsname ist bereits 1153 belegt",
+          "text": "Der Ortsname Rum erscheint bereits 1153 in einer Urkunde in der Form „Rumme“; als selbständiges Dorf wird Rum seit 1313 genannt. Die Terrassenfelder an den sonnigen Hängen der Nordkette gelten laut Ortsgeschichte als Hinweis auf eine sehr frühe, vermutlich vorrömische Besiedlung."
+        },
+        {
+          "id": "fact_002",
+          "title": "Die Rumer Mure prägte Landschaft und Ortsnamen",
+          "text": "Der alte Ortskern von Rum liegt auf dem großen Schuttkegel der Rumer Mure, eines mächtigen Murgangs von den Hängen der Nordkette. Die Ortschronik verzeichnet schwere Murenabgänge in den Jahren 1729, 1769, 1770, 1788, 1875, 1894 und 1905; das Gemeindewappen erinnert ebenfalls an die Abwehr dieser Naturgewalt."
+        },
+        {
+          "id": "fact_003",
+          "title": "Pfarrkirche St. Georg: gotischer Kern mit langer Baugeschichte",
+          "text": "Eine Kirche in Rum ist erstmals 1337 urkundlich erwähnt. Der gotische Neubau entstand etwa zwischen 1460 und 1480; 1765 wurde die Kirche barockisiert, 1862–1865 erweitert und umgestaltet sowie 1966–1967 erneut barockisierend restauriert."
+        },
+        {
+          "id": "fact_004",
+          "title": "Die Marienkapelle sollte Rum vor der Rumer Mure schützen",
+          "text": "Am westlichen Ortsrand steht die barocke Marienkapelle, deren Entstehung die Gemeinde vermutlich ins 17. Jahrhundert datiert. Ein Deckenfresko zeigt Madonna, Johannes Nepomuk und Florian; die Kapelle wurde zum Schutz vor der Rumer Mure errichtet. Die Wachsfigurenkrippe stammt ungefähr aus dem Jahr 1800."
+        },
+        {
+          "id": "fact_005",
+          "title": "Die Pestkapelle erinnert an die Pestjahre 1611 und 1612",
+          "text": "Die Kapelle Maria Heimsuchung, bekannt als Pestkapelle, liegt südwestlich des alten Dorfes unterhalb der Volksschule Rum-Dorf. Die Gemeinde datiert sie vermutlich ins 17. Jahrhundert und verbindet sie mit der Pestepidemie von 1611–1612; in ihrer Nähe könnte auch der Pestfriedhof gelegen haben."
+        },
+        {
+          "id": "fact_006",
+          "title": "Das Kaiserkreuz erinnert an den Regierungsantritt Franz Josephs I.",
+          "text": "Das Kreuz auf einer Anhöhe nordwestlich des Dorfes wurde 1848 anlässlich des Regierungsantritts Kaiser Franz Josephs I. errichtet und 1898 zum Regierungsjubiläum erneuert. Laut Ortsgeschichte besuchten die nach Innsbruck geflüchtete Kaisermutter Sophie und die Brüder des jungen Herrschers Rum im Revolutionsjahr 1848 häufig."
+        },
+        {
+          "id": "fact_007",
+          "title": "Die Rumer Alm liegt auf 1.243 Metern",
+          "text": "Die Rumer Alm ist eine bewirtschaftete Alm oberhalb des Ortes auf 1.243 Metern Seehöhe. Sie ist über mehrere Wanderwege, mit dem Mountainbike und im Winter mit der Rodel erreichbar. 2016 erhielt sie Wasser-, Kanal- und Stromanschluss; 2021 installierte die Gemeinde eine Photovoltaikanlage auf dem Dach."
+        },
+        {
+          "id": "fact_008",
+          "title": "1920 suchte man nach Kohle und stieß auf eine artesische Quelle",
+          "text": "Laut Ortschronik wurde 1920 in Rum nach Kohle gebohrt. In etwa 200 Metern Tiefe traf man stattdessen auf eine artesische Quelle, die unter einem Druck von 20 Atmosphären eine Wasserfontäne von rund 20 Metern Höhe erzeugte. Das Verschließen der Quelle war anschließend aufwendig."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Rathausplatz, Rum",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Rum: a place name recorded as early as 1153",
+          "text": "The name Rum appears in a 1153 document in the form “Rumme”; Rum is recorded as an independent village from 1313. According to local history, the terraced fields on the sunny slopes of the Nordkette point to very early, probably pre-Roman settlement."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Rumer Mure shaped both the landscape and the town’s name",
+          "text": "The old centre of Rum lies on the broad debris fan of the Rumer Mure, a powerful debris flow descending from the Nordkette slopes. Local history records major events in 1729, 1769, 1770, 1788, 1875, 1894 and 1905; the municipal coat of arms also recalls the community’s efforts to defend itself against this natural force."
+        },
+        {
+          "id": "fact_003",
+          "title": "St George’s parish church: a Gothic core with a long building history",
+          "text": "A church in Rum is first documented in 1337. The Gothic replacement was built around 1460–1480; it was remodelled in Baroque style in 1765, enlarged and altered between 1862 and 1865, and given another Baroque-style restoration in 1966–1967."
+        },
+        {
+          "id": "fact_004",
+          "title": "The Marienkapelle was built to protect Rum from the Rumer Mure",
+          "text": "At the western edge of the village stands the Baroque Marienkapelle, which the municipality dates probably to the 17th century. Its ceiling fresco depicts the Madonna, St John of Nepomuk and St Florian. The chapel was built as protection against the Rumer Mure, and its wax nativity figures date from around 1800."
+        },
+        {
+          "id": "fact_005",
+          "title": "The Pestkapelle commemorates the plague years of 1611 and 1612",
+          "text": "The Maria Heimsuchung chapel, known as the Pestkapelle, stands in fields southwest of old Rum, below the Rum-Dorf school. The municipality dates it probably to the 17th century and links it to the plague epidemic of 1611–1612; a plague cemetery may also have been located nearby."
+        },
+        {
+          "id": "fact_006",
+          "title": "The Kaiserkreuz commemorates Franz Joseph I’s accession",
+          "text": "The cross on a hill northwest of the village was erected in 1848 to mark Emperor Franz Joseph I’s accession and renewed for his jubilee in 1898. Local history says that the emperor’s mother Sophie and his brothers, who had fled to Innsbruck, often visited Rum during the revolutionary year of 1848."
+        },
+        {
+          "id": "fact_007",
+          "title": "Rumer Alm stands at an elevation of 1,243 metres",
+          "text": "Rumer Alm is a mountain inn above the village at 1,243 metres. It can be reached by several hiking trails, by mountain bike and by toboggan in winter. It was connected to the public water, sewage and electricity networks in 2016; the municipality installed solar panels on its roof in 2021."
+        },
+        {
+          "id": "fact_008",
+          "title": "A search for coal in 1920 uncovered a powerful artesian spring",
+          "text": "According to the local chronicle, drilling for coal began in Rum in 1920. At a depth of about 200 metres, the drill struck an artesian spring instead, sending water roughly 20 metres into the air under a pressure of 20 atmospheres. Sealing the spring afterwards required considerable effort."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Rathausplatz, Rum",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Rum: un topónimo documentado ya en 1153",
+          "text": "El nombre Rum aparece en un documento de 1153 con la forma «Rumme»; el lugar figura como pueblo independiente desde 1313. Según la historia local, los campos en terrazas de las laderas soleadas de Nordkette indican un poblamiento muy antiguo, probablemente prerromano."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Rumer Mure modeló el paisaje y el propio nombre del municipio",
+          "text": "El casco antiguo de Rum se asienta sobre el amplio cono de derrubios de la Rumer Mure, un potente flujo de detritos que desciende de las laderas de Nordkette. La crónica local registra grandes episodios en 1729, 1769, 1770, 1788, 1875, 1894 y 1905; el escudo municipal también recuerda la defensa frente a esta fuerza natural."
+        },
+        {
+          "id": "fact_003",
+          "title": "La iglesia parroquial de San Jorge conserva un núcleo gótico",
+          "text": "La primera mención documental de una iglesia en Rum data de 1337. El nuevo edificio gótico se construyó aproximadamente entre 1460 y 1480; fue transformado al estilo barroco en 1765, ampliado y reformado entre 1862 y 1865 y restaurado de nuevo en 1966–1967."
+        },
+        {
+          "id": "fact_004",
+          "title": "La Marienkapelle se construyó para proteger Rum de la Rumer Mure",
+          "text": "En el extremo occidental del pueblo se encuentra la Marienkapelle barroca, cuya construcción se sitúa probablemente en el siglo XVII. Un fresco del techo representa a la Virgen, san Juan Nepomuceno y san Florián. La capilla se levantó como protección frente a la Rumer Mure y su belén de figuras de cera data aproximadamente de 1800."
+        },
+        {
+          "id": "fact_005",
+          "title": "La Pestkapelle recuerda la peste de 1611 y 1612",
+          "text": "La capilla Maria Heimsuchung, conocida como Pestkapelle, se encuentra en los campos al suroeste del antiguo Rum, bajo la escuela de Rum-Dorf. El municipio la fecha probablemente en el siglo XVII y la relaciona con la epidemia de peste de 1611–1612; cerca pudo estar también el cementerio de la peste."
+        },
+        {
+          "id": "fact_006",
+          "title": "La Kaiserkreuz conmemora la llegada al trono de Francisco José I",
+          "text": "La cruz situada en una colina al noroeste del pueblo se erigió en 1848 con motivo de la llegada al trono del emperador Francisco José I y se renovó en 1898 por su jubileo. La historia local cuenta que la emperatriz madre Sofía y los hermanos del joven soberano, refugiados en Innsbruck, visitaron Rum con frecuencia durante 1848."
+        },
+        {
+          "id": "fact_007",
+          "title": "La Rumer Alm se encuentra a 1.243 metros de altitud",
+          "text": "La Rumer Alm es un refugio de montaña situado sobre el pueblo, a 1.243 metros. Se puede llegar por varias rutas de senderismo, en bicicleta de montaña y en trineo durante el invierno. En 2016 se conectó a las redes públicas de agua, saneamiento y electricidad; en 2021 el municipio instaló paneles fotovoltaicos."
+        },
+        {
+          "id": "fact_008",
+          "title": "En 1920 se buscaba carbón y se encontró una fuente artesiana",
+          "text": "Según la crónica local, en 1920 comenzaron en Rum unas perforaciones para buscar carbón. A unos 200 metros de profundidad se encontró una fuente artesiana que lanzó agua hasta unos 20 metros de altura bajo una presión de 20 atmósferas. Después fue necesario un gran esfuerzo para sellarla."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Rathausplatz, Rum",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Rum : un nom attesté dès 1153",
+          "text": "Le nom Rum apparaît dans un document de 1153 sous la forme « Rumme » ; le lieu est mentionné comme village indépendant à partir de 1313. Selon l’histoire communale, les champs en terrasses sur les versants ensoleillés de la Nordkette témoignent d’un peuplement très ancien, probablement antérieur à l’époque romaine."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Rumer Mure a façonné le paysage et le nom de la commune",
+          "text": "Le vieux centre de Rum se trouve sur le vaste cône de déjection de la Rumer Mure, un puissant écoulement de débris provenant des pentes de la Nordkette. La chronique locale signale de grands épisodes en 1729, 1769, 1770, 1788, 1875, 1894 et 1905 ; les armoiries communales rappellent elles aussi la lutte contre cette force naturelle."
+        },
+        {
+          "id": "fact_003",
+          "title": "L’église paroissiale Saint-Georges possède un noyau gothique",
+          "text": "Une église à Rum est attestée pour la première fois en 1337. Le nouvel édifice gothique a été construit vers 1460–1480 ; il a été baroquisé en 1765, agrandi et remanié entre 1862 et 1865, puis restauré dans un style baroque en 1966–1967."
+        },
+        {
+          "id": "fact_004",
+          "title": "La Marienkapelle devait protéger Rum contre la Rumer Mure",
+          "text": "À l’extrémité ouest du village se trouve la Marienkapelle baroque, dont la construction remonterait probablement au XVIIe siècle. Une fresque au plafond représente la Vierge, saint Jean Népomucène et saint Florian. La chapelle a été édifiée pour protéger le village de la Rumer Mure ; sa crèche en personnages de cire date d’environ 1800."
+        },
+        {
+          "id": "fact_005",
+          "title": "La Pestkapelle commémore les années de peste 1611 et 1612",
+          "text": "La chapelle Maria Heimsuchung, appelée Pestkapelle, se trouve dans les champs au sud-ouest du vieux Rum, sous l’école de Rum-Dorf. La commune la date probablement du XVIIe siècle et la relie à l’épidémie de peste de 1611–1612 ; un cimetière de pestiférés aurait également pu se trouver à proximité."
+        },
+        {
+          "id": "fact_006",
+          "title": "La Kaiserkreuz rappelle l’accession au trône de François-Joseph Ier",
+          "text": "La croix située sur une colline au nord-ouest du village a été érigée en 1848 à l’occasion de l’accession au trône de l’empereur François-Joseph Ier, puis rénovée en 1898. Selon l’histoire locale, l’impératrice Sophie et les frères du jeune souverain, réfugiés à Innsbruck, se rendaient souvent à Rum pendant l’année révolutionnaire 1848."
+        },
+        {
+          "id": "fact_007",
+          "title": "La Rumer Alm se trouve à 1 243 mètres d’altitude",
+          "text": "La Rumer Alm est une auberge d’alpage située au-dessus du village, à 1 243 mètres. On peut y accéder par plusieurs sentiers, en VTT et en luge en hiver. Elle a été raccordée aux réseaux publics d’eau, d’assainissement et d’électricité en 2016 ; la commune a installé des panneaux photovoltaïques sur son toit en 2021."
+        },
+        {
+          "id": "fact_008",
+          "title": "En 1920, un forage à la recherche de charbon a découvert une source artésienne",
+          "text": "Selon la chronique locale, des forages à la recherche de charbon ont commencé à Rum en 1920. À environ 200 mètres de profondeur, les travaux ont rencontré une source artésienne qui projetait l’eau à près de 20 mètres de hauteur sous une pression de 20 atmosphères. Il a ensuite fallu beaucoup d’efforts pour obturer la source."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Rathausplatz, Rum",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Rum: il nome è attestato già nel 1153",
+          "text": "Il nome Rum compare in un documento del 1153 nella forma «Rumme»; dal 1313 il luogo è menzionato come villaggio autonomo. Secondo la storia locale, i campi terrazzati sui pendii soleggiati della Nordkette testimoniano un insediamento molto antico, probabilmente preromano."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Rumer Mure ha modellato il paesaggio e il nome del comune",
+          "text": "Il centro storico di Rum sorge sull’ampio cono detritico della Rumer Mure, un potente flusso di detriti che scende dai versanti della Nordkette. La cronaca locale registra grandi eventi nel 1729, 1769, 1770, 1788, 1875, 1894 e 1905; anche lo stemma comunale ricorda la difesa contro questa forza naturale."
+        },
+        {
+          "id": "fact_003",
+          "title": "La chiesa parrocchiale di San Giorgio conserva un nucleo gotico",
+          "text": "Una chiesa a Rum è documentata per la prima volta nel 1337. Il nuovo edificio gotico fu costruito circa tra il 1460 e il 1480; venne trasformato in stile barocco nel 1765, ampliato e modificato tra il 1862 e il 1865 e nuovamente restaurato nel 1966–1967."
+        },
+        {
+          "id": "fact_004",
+          "title": "La Marienkapelle fu costruita per proteggere Rum dalla Rumer Mure",
+          "text": "All’estremità occidentale del paese sorge la Marienkapelle barocca, la cui costruzione risalirebbe probabilmente al XVII secolo. Un affresco sul soffitto raffigura la Madonna, san Giovanni Nepomuceno e san Floriano. La cappella fu costruita per proteggere il paese dalla Rumer Mure; il presepe con figure di cera risale circa al 1800."
+        },
+        {
+          "id": "fact_005",
+          "title": "La Pestkapelle ricorda gli anni della peste del 1611 e 1612",
+          "text": "La cappella Maria Heimsuchung, nota come Pestkapelle, si trova nei campi a sud-ovest del vecchio Rum, sotto la scuola di Rum-Dorf. Il comune la data probabilmente al XVII secolo e la collega all’epidemia di peste del 1611–1612; nelle vicinanze potrebbe esserci stato anche il cimitero delle vittime."
+        },
+        {
+          "id": "fact_006",
+          "title": "La Kaiserkreuz ricorda l’ascesa al trono di Francesco Giuseppe I",
+          "text": "La croce su una collina a nord-ovest del paese fu eretta nel 1848 in occasione dell’ascesa al trono dell’imperatore Francesco Giuseppe I e rinnovata nel 1898. Secondo la storia locale, l’imperatrice madre Sofia e i fratelli del giovane sovrano, rifugiatisi a Innsbruck, visitarono spesso Rum durante il 1848."
+        },
+        {
+          "id": "fact_007",
+          "title": "La Rumer Alm si trova a 1.243 metri di quota",
+          "text": "La Rumer Alm è un rifugio alpino sopra il paese, a 1.243 metri di altitudine. È raggiungibile attraverso diversi sentieri, in mountain bike e in slittino d’inverno. Nel 2016 è stata collegata alle reti pubbliche di acqua, fognatura ed elettricità; nel 2021 il comune ha installato pannelli fotovoltaici sul tetto."
+        },
+        {
+          "id": "fact_008",
+          "title": "Nel 1920, cercando carbone, fu scoperta una potente sorgente artesiana",
+          "text": "Secondo la cronaca locale, nel 1920 a Rum iniziarono perforazioni alla ricerca di carbone. A circa 200 metri di profondità fu invece intercettata una sorgente artesiana, che sotto una pressione di 20 atmosfere lanciava acqua fino a circa 20 metri d’altezza. Chiuderla richiese poi un notevole lavoro."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Rathausplatz, Rum",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Rum: de plaatsnaam is al in 1153 vermeld",
+          "text": "De naam Rum komt al in een oorkonde uit 1153 voor in de vorm ‘Rumme’; vanaf 1313 wordt Rum als zelfstandig dorp vermeld. Volgens de lokale geschiedenis wijzen de terrasvormige akkers op de zonnige hellingen van de Nordkette op een zeer vroege, waarschijnlijk pre-Romeinse bewoning."
+        },
+        {
+          "id": "fact_002",
+          "title": "De Rumer Mure vormde het landschap én de naam van de gemeente",
+          "text": "De oude dorpskern van Rum ligt op de brede puinwaaier van de Rumer Mure, een krachtige puinstroom vanaf de hellingen van de Nordkette. De plaatselijke kroniek vermeldt zware gebeurtenissen in 1729, 1769, 1770, 1788, 1875, 1894 en 1905; ook het gemeentewapen herinnert aan de verdediging tegen dit natuurgeweld."
+        },
+        {
+          "id": "fact_003",
+          "title": "De parochiekerk van Sint-Joris heeft een gotische kern",
+          "text": "Een kerk in Rum wordt voor het eerst schriftelijk vermeld in 1337. De nieuwe gotische kerk werd ongeveer tussen 1460 en 1480 gebouwd; in 1765 kreeg zij een barokke vorm, tussen 1862 en 1865 werd zij uitgebreid en aangepast en in 1966–1967 volgde opnieuw een barokiserende restauratie."
+        },
+        {
+          "id": "fact_004",
+          "title": "De Marienkapelle moest Rum beschermen tegen de Rumer Mure",
+          "text": "Aan de westelijke rand van het dorp staat de barokke Marienkapelle, die volgens de gemeente waarschijnlijk uit de 17e eeuw dateert. Een plafondfresco toont Maria, Johannes Nepomuk en Florian. De kapel werd gebouwd als bescherming tegen de Rumer Mure; de wassen kerststalfiguren dateren van ongeveer 1800."
+        },
+        {
+          "id": "fact_005",
+          "title": "De Pestkapelle herdenkt de pestjaren 1611 en 1612",
+          "text": "De kapel Maria Heimsuchung, bekend als de Pestkapelle, staat in de velden ten zuidwesten van het oude Rum, onder de school Rum-Dorf. De gemeente dateert haar vermoedelijk in de 17e eeuw en verbindt haar met de pestepidemie van 1611–1612; mogelijk lag er ook een pestbegraafplaats in de buurt."
+        },
+        {
+          "id": "fact_006",
+          "title": "Het Kaiserkreuz herinnert aan de troonsbestijging van Frans Jozef I",
+          "text": "Het kruis op een heuvel ten noordwesten van het dorp werd in 1848 opgericht ter gelegenheid van de troonsbestijging van keizer Frans Jozef I en in 1898 voor zijn regeringsjubileum vernieuwd. Volgens de lokale geschiedenis bezochten keizerin-moeder Sophie en de broers van de jonge vorst, die naar Innsbruck waren gevlucht, Rum vaak in 1848."
+        },
+        {
+          "id": "fact_007",
+          "title": "De Rumer Alm ligt op 1.243 meter hoogte",
+          "text": "De Rumer Alm is een berghut boven het dorp op 1.243 meter hoogte. Ze is bereikbaar via verschillende wandelroutes, met de mountainbike en in de winter met de slee. In 2016 werd ze aangesloten op het openbare water-, riool- en elektriciteitsnet; in 2021 plaatste de gemeente zonnepanelen op het dak."
+        },
+        {
+          "id": "fact_008",
+          "title": "In 1920 werd bij het zoeken naar steenkool een krachtige artesische bron ontdekt",
+          "text": "Volgens de lokale kroniek werd in 1920 in Rum naar steenkool geboord. Op ongeveer 200 meter diepte trof men in plaats daarvan een artesische bron aan, die onder een druk van 20 atmosfeer water tot ongeveer 20 meter hoog spoot. Het afsluiten van de bron vergde daarna veel werk."
+        }
+      ]
+    }
+  }
 }
