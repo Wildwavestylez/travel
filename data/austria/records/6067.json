@@ -1,4 +1,891 @@
 {
   "postcode": "6067",
-  "status": "placeholder"
+  "city": "Absam",
+  "district": null,
+  "district_type": null,
+  "county": "Innsbruck-Land",
+  "state": "Tirol",
+  "representative_place": "Basilika Absam – Pfarr- und Wallfahrtskirche St. Michael",
+  "representative_point": {
+    "lat": 47.29568,
+    "lon": 11.50141
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Obraz v okenní tabulce proměnil Absam v poutní místo",
+      "text": "Dne 17. ledna 1797 si osmnáctiletá Rosina Bucher všimla v okenní tabulce rodného domu obrazu ženské tváře, který byl následně uctíván jako mariánské zjevení. Dne 24. června 1797 bylo takzvané Gnadenbild přeneseno do kostela sv. Michaela. Událost založila poutní tradici Absamu; církevní zdroje zároveň připomínají, že nebyla formálně uznána jako nadpřirozený zázrak. Kostel získal titul baziliky minor 24. června 2000.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://pfarre-absam.at/at/wallfahrt/wallfahrtsgeschichte.php",
+        "https://www.absam.at/Kirchengeschichte",
+        "https://www.dibk.at/meldungen/Absamer-Gnadenbild-Ausdruck-der-Naehe-Marias-zu-den-Menschen",
+        "https://mapcarta.com/W98524313"
+      ],
+      "location": {
+        "name": "Basilika St. Michael / Marienbasilika Absam",
+        "address": "Dörferstraße 55a, 6067 Absam, Austria",
+        "lat": 47.29568,
+        "lon": 11.50141,
+        "type": "pilgrimage_site",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W98524313"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_002",
+      "title": "Jakob Stainer: houslař, jehož nástroje znala Evropa",
+      "text": "Jakob Stainer (přibližně 1617–1683) se narodil i zemřel v Absamu a patří k nejvýznamnějším evropským houslařům 17. století. Jeho nástroje vyhledávali přední hudebníci a hudební centra v Rakousku i za jeho hranicemi. Roku 1656 koupil dům ve Stainerstraße 7, kde žil a pracoval až do smrti; pamětní deska na domě byla osazena roku 1880. Přesné datum jeho narození ani podrobnosti učňovských let nejsou spolehlivě doloženy.",
+      "category": "people",
+      "priority": "A",
+      "sources": [
+        "https://www.absam.at/Jakob_Stainer",
+        "https://www.tirol.gv.at/gesundheit-vorsorge/oeffentliche-gesundheit/gesundheitsfoerderung-und-praevention/hitze-und-gesundheit/trinkwassermapping-tirol/absam-stainerbrunnen/",
+        "https://www.bda.gv.at/dam/jcr%3Acf2d0736-55ca-44b6-9695-774ec33f7386/Tir._2024_4929POS_formatiert.pdf#page=2"
+      ],
+      "location": null,
+      "map_category": "personality"
+    },
+    {
+      "id": "fact_003",
+      "title": "Halltal: solný důl, který živil tyrolské panovníky",
+      "text": "Písemné doklady spojují získávání soli v Halltalu už s rokem 1232; zpočátku se využívaly přirozené slané prameny. V 16. a 17. století dosáhl důl vrcholu a pracovalo zde až 500 horníků, z nichž přibližně polovina měla domov v Absamu. Náročná doprava, klesající ceny a hospodářské změny vedly k uzavření provozu 5. srpna 1967. Šlo o nejstarší průmyslový podnik v Tyrolsku.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.absam.at/Salzabbau_im_Halltal_1",
+        "https://mapcarta.com/17899558"
+      ],
+      "location": {
+        "name": "Halltal – orientační bod oblasti historického solného dolu",
+        "address": null,
+        "lat": 47.32894,
+        "lon": 11.50069,
+        "type": "mine",
+        "accuracy": "area_representative",
+        "source": "https://mapcarta.com/17899558"
+      },
+      "map_category": "technical_heritage"
+    },
+    {
+      "id": "fact_004",
+      "title": "Na Überschalljochu se těžilo olovo a zinkové rudy už ve 13. století",
+      "text": "Halltal nebyl jen solným revírem. Obecní kronika uvádí, že se na západním svahu Überschalljochu už ve 13. století dobývaly olověné a zinkové rudy, doprovázené kalcitem a fluoritem. Těžba zde pokračovala do roku 1490. Pokus obnovit provoz v letech 1846–1848 neuspěl; další hornická činnost probíhala na počátku 16. století také v údolí Lafatscher. Vysoká poloha a obtížný transport byly zásadní překážkou.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.absam.at/Vergessener_Bergbau_1",
+        "https://mapcarta.com/N1361234075"
+      ],
+      "location": {
+        "name": "Überschalljoch – přibližná poloha historického rudního revíru",
+        "address": null,
+        "lat": 47.3536,
+        "lon": 11.4957,
+        "type": "mine",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/N1361234075"
+      },
+      "map_category": "archaeological_site"
+    },
+    {
+      "id": "fact_005",
+      "title": "St. Magdalena: klášter založený pro horníky a poustevníky",
+      "text": "Hallerův solní mistr Hans Frankfurter založil v Halltalu roku 1441 dům pro lesní bratry a kapli, vysvěcenou roku 1446. Roku 1448 převzaly poustevnu dvě řeholnice z kláštera Kürenberg a komunita postupně narostla až na 24 sester. Poslední jeptišky odešly roku 1522. Klášter poškodila zemětřesení v letech 1670 a 1689; kostel byl obnoven roku 1690 a po další obnově znovu vysvěcen roku 1946, přesně pět století po první konsekraci.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.absam.at/Die_Kapellen_von_Absam",
+        "https://www.bda.gv.at/dam/jcr%3Acf2d0736-55ca-44b6-9695-774ec33f7386/Tir._2024_4929POS_formatiert.pdf#page=2",
+        "https://mapcarta.com/W152508780"
+      ],
+      "location": {
+        "name": "Filialkirche hl. Maria Magdalena, St. Magdalena im Halltal",
+        "address": "Halltal 23, 6067 Absam, Austria",
+        "lat": 47.3268,
+        "lon": 11.49307,
+        "type": "monastery",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W152508780"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_006",
+      "title": "Bergerkapelle vyznačovala zvláštní hornickou soudní výsadu",
+      "text": "U vstupu do Halltalu stojí Bergerkapelle, která označovala začátek takzvané Freyung. V tomto vymezeném prostoru nepodléhali horníci běžné soudní pravomoci městského a zemského soudu; soudní moc nad nimi měl výhradně solní mistr. Obecní popis zmiňuje nápis s letopočtem 1335, zatímco Bundesdenkmalamt datuje dochovanou kapli do pozdního 17. století. V interiéru jsou také tři deskové obrazy a křížový výjev z roku 1801.",
+      "category": "history",
+      "priority": "B",
+      "sources": [
+        "https://www.absam.at/Die_Kapellen_von_Absam",
+        "https://www.bda.gv.at/dam/jcr%3Acf2d0736-55ca-44b6-9695-774ec33f7386/Tir._2024_4929POS_formatiert.pdf#page=2",
+        "https://www.outdooractive.com/en/poi/hall-wattens/bergerkapelle/54595245/"
+      ],
+      "location": {
+        "name": "Bergerkapelle / Freyungskapelle",
+        "address": "Halltal, 6067 Absam, Austria",
+        "lat": 47.31727,
+        "lon": 11.515073,
+        "type": "chapel",
+        "accuracy": "exact",
+        "source": "https://www.outdooractive.com/en/poi/hall-wattens/bergerkapelle/54595245/"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_007",
+      "title": "Wiesenhofská kaple přežila zánik šlechtického sídla",
+      "text": "Kaple Bolestné Matky Boží u Wiesenhofu vznikla v letech 1723–1732 jako zámecký kostel a rodová hrobka rodiny Wicka z někdejšího Braitwiesenhofu, zvaného také Wickburg. Samotné panské sídlo vyhořelo roku 1805, kaple však zůstala zachována. Její hlavní fresku Nanebevzetí a korunování Panny Marie vytvořil roku 1740 malíř Josef Ignaz Mildorfer. Zakladatelský pár odpočívá v kryptě pod kamennou podlahou.",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "sources": [
+        "https://www.absam.at/Die_Kapellen_von_Absam",
+        "https://www.bda.gv.at/dam/jcr%3Acf2d0736-55ca-44b6-9695-774ec33f7386/Tir._2024_4929POS_formatiert.pdf#page=2",
+        "https://mapcarta.com/de/W120721578"
+      ],
+      "location": {
+        "name": "Kapelle zur Schmerzhaften Muttergottes beim Wiesenhof",
+        "address": "bei Walderstraße 26, 6067 Absam, Austria",
+        "lat": 47.31641,
+        "lon": 11.54653,
+        "type": "chapel",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/de/W120721578"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_008",
+      "title": "Matschgerermuseum uchovává dvě stovky dřevěných masek",
+      "text": "Absamer Matschgerer přestavěli v letech 1985–1987 bývalou obecní hasičskou zbrojnici ve Stainerstraße 1 na klubovnu a muzeum. Expozice představuje přibližně 200 dřevěných masek neboli Larven, kroje, fotografie a další předměty masopustní tradice; nejstarší masky mají zhruba 200 let. Pro Absam typický Zottler má hnědé třásně, které podle tyrolského muzejního článku pocházejí z někdejší místní textilní továrny Herrburger & Rhomberg.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "https://www.absam.at/Matschgerer_Museum_1",
+        "https://www.tirol.gv.at/fileadmin/themen/kunst-kultur/museum/Museen_in_Tirol/Fachartikel_A-Z_2010-2022/Absam-Matschgerermuseum_MdM_10-2020_TB.pdf#page=3",
+        "https://www.outdooractive.com/de/poi/hall-wattens/matschgerermuseum-absam/18380033/"
+      ],
+      "location": {
+        "name": "Absamer Matschgerermuseum",
+        "address": "Stainerstraße 1, 6067 Absam, Austria",
+        "lat": 47.296098,
+        "lon": 11.503228,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://www.outdooractive.com/de/poi/hall-wattens/matschgerermuseum-absam/18380033/"
+      },
+      "map_category": "museum"
+    },
+    {
+      "id": "fact_009",
+      "title": "Kraftwerk Halltal: vodní elektrárna v provozu od roku 1913",
+      "text": "Město Hall rozhodlo o stavbě elektrárny u výstupu z Halltalu roku 1907; práce začaly v roce 1911 a první regionální elektrárna zahájila provoz roku 1913. Využívá vodu Weißenbachu a její tlakové potrubí překonává hrubý spád 221 metrů. Dnešní zařízení má instalovaný výkon 1,8 MW a prošlo několika modernizacemi, mimo jiné automatizací a obnovou turbínového kola. Historická strojovna na Walderstraße je vedena jako památkově chráněný objekt.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "https://www.hall.ag/Ueber-uns/Anlagen-im-Portrait/Anlagen-Strom2/Kraftwerke-Halltal",
+        "https://www.bda.gv.at/dam/jcr%3Acf2d0736-55ca-44b6-9695-774ec33f7386/Tir._2024_4929POS_formatiert.pdf#page=2",
+        "https://mapcarta.com/W119691798"
+      ],
+      "location": {
+        "name": "Elektrizitätswerk der Stadt Hall / Kraftwerk Halltal",
+        "address": "Walderstraße 1, 6067 Absam, Austria",
+        "lat": 47.30656,
+        "lon": 11.5204,
+        "type": "power_station",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W119691798"
+      },
+      "map_category": "technical_heritage"
+    },
+    {
+      "id": "fact_010",
+      "title": "Bettelwurfhütte stojí vysoko nad Halltalem už od roku 1894",
+      "text": "Horská chata Bettelwurfhütte leží na jižním svahu Großer Bettelwurf ve výšce 2 077 metrů. Dřevěná stavba byla vyrobena v letech 1891–1893, nejprve představena na innsbrucké zemské výstavě a roku 1894 přenesena na dnešní horské stanoviště. Chata Österreichischer Alpenverein slouží jako základna pro túry a lezení v Karwendelu; nabízí 34 lůžek v pokojích a dalších 28 míst ve společné noclehárně.",
+      "category": "tourism_and_surroundings",
+      "priority": "B",
+      "sources": [
+        "https://www.alpenverein.at/bettelwurfhuette/geschichte/Geschichte.php",
+        "https://www.tirol.at/aktivitaeten/sport/wandern/av-huetten/alle-huetten/bettelwurf-huette"
+      ],
+      "location": {
+        "name": "Bettelwurfhütte",
+        "address": null,
+        "lat": 47.338551,
+        "lon": 11.507488,
+        "type": "building",
+        "accuracy": "exact",
+        "source": "https://www.tirol.at/aktivitaeten/sport/wandern/av-huetten/alle-huetten/bettelwurf-huette"
+      },
+      "map_category": "visitor_attraction"
+    },
+    {
+      "id": "fact_011",
+      "title": "Alpensöhnehütte je malá klubová zastávka u vstupu do Halltalu",
+      "text": "Alpensöhnehütte leží na území obce Absam ve výšce 1 345 metrů, přibližně v polovině výstupu k Halltaler Zunterkopf. Chatu spravuje spolek Alpensöhne Hall: od května do konce října ji jeho členové otevírají v neděli a o svátcích, kdy nabízejí pouze nápoje. Přenocování zde není možné. Halltal je uzavřen pro běžný soukromý automobilový provoz; u jeho vstupu obec vybudovala parkoviště a odpočinkové zázemí.",
+      "category": "tourism_and_surroundings",
+      "priority": "C",
+      "sources": [
+        "https://www.alpensoehne-hall.info/unsere-h%C3%BCtte/"
+      ],
+      "location": {
+        "name": "Alpensöhnehütte",
+        "address": null,
+        "lat": 47.32528,
+        "lon": 11.51611,
+        "type": "building",
+        "accuracy": "exact",
+        "source": "https://www.alpensoehne-hall.info/unsere-h%C3%BCtte/"
+      },
+      "map_category": "visitor_attraction"
+    },
+    {
+      "id": "fact_012",
+      "title": "Rodelbahn Runstboden: 1,28 kilometru zatáček v lese",
+      "text": "Sáňkařská dráha Runstboden v Halltalu vznikla z iniciativy místního Rodelvereinu v polovině 80. let 20. století, který ji dodnes udržuje. Trať měří 1 280 metrů a překonává výškový rozdíl 160 metrů; její průměrný sklon činí 13 procent. Na trase jsou čtyři běžné zatáčky a šest esovitých oblouků. Díky délce a technickému profilu byla navržena také pro pořádání mezinárodních závodů.",
+      "category": "tourism_and_surroundings",
+      "priority": "C",
+      "sources": [
+        "https://www.rodelverein-absam.at/rodelverein/rodelbahn-rodelhuette/"
+      ],
+      "location": {
+        "name": "Rodelbahn Runstboden – startovací domek",
+        "address": "Halltal, 6067 Absam, Austria",
+        "lat": 47.313913,
+        "lon": 11.512186,
+        "type": "sports_facility",
+        "accuracy": "area_representative",
+        "source": "https://www.rodelverein-absam.at/rodelverein/rodelbahn-rodelhuette/"
+      },
+      "map_category": "sports_venue"
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Postlexikon; EDM current list of Austrian postcodes (6067 → locality 16467 Absam); Statistik Austria Tirol street/postcode directory created 03.12.2026; official Gemeinde Absam and MPREIS notices confirming the current official Post Partner at Dörferstraße 4, 6067 Absam.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post as primary postal authority; RTR publishes the current monthly postcode inventory under the Austrian postal-market framework; EDM provides the current postcode-to-locality cross-check.",
+    "postcode_source_dataset": "Österreichische Post Postlexikon; EDM current list (6067 = Ortschaft 16467 Absam); Statistik Austria Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Tirol (03.12.2026).",
+    "postcode_source_release": "Statistik Austria Tirol street/postcode directory created 03.12.2026; EDM current postcode and locality lists checked 06.12.2026; Österreichische Post Postlexikon page checked 06.12.2026.",
+    "postcode_source_checked_at": "2026-12-06",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
+    "delivery_office_note": "The current postal service point is the official Post Partner at MPREIS Absam, Dörferstraße 4, 6067 Absam. The municipality's February 2026 notice states that MPREIS took over the official Post Partner role on 03.02.2026; MPREIS's own branch page confirms the address and Post service, and the opening notice names the head of Post AG's Post Partner Management. This is a Post Partner, not a separately asserted Postfiliale. access_point remains null because the exact public entrance/access coordinate was not verified from BEV or the Post locator.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria's current Tirol street/postcode directory (created 03.12.2026) identifies political municipality 70301 Absam, locality 16467 Absam, and assigns the listed Absam streets plus Halltal, Alpensöhnehütte, Bettelwurfhütte and Halleranger to 6067. EDM's current postcode list independently maps 6067 only to locality 16467 Absam. BEV Adressregister is the official geocoding authority; its public service reported an outage when checked on 06.12.2026, so individual feature coordinates were taken from the cited official operator, specialist or OpenStreetMap-derived location sources rather than claimed as BEV-verified."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Postlexikon",
+      "url": "https://www.post.at/g/c/postlexikon",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Aktuelle Liste österreichischer Postleitzahlen (6067 = Absam)",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?d-49520-o=1&d-49520-p=1&d-49520-s=0&display=plain&entireLsq=true&event=changePaging&seqCode=598c5vaxpkprtj&show=all",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis, Tirol (03.12.2026)",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_7.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Ortsverzeichnis Tirol (2001), historischer PLZ-Vergleich",
+      "url": "https://www.statistik.at/fileadmin/publications/Ortsverzeichnis_2001__Tirol.pdf#page=49",
+      "type": "official"
+    },
+    {
+      "title": "BEV – Österreichisches Adressregister und Statushinweis zur Verfügbarkeit",
+      "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "Gemeinde Absam – Die Geschichte von Absam",
+      "url": "https://www.absam.at/Die_Geschichte_von_Absam_1",
+      "type": "official"
+    },
+    {
+      "title": "Gemeinde Absam – Kirchengeschichte und Wallfahrtskirche St. Michael",
+      "url": "https://www.absam.at/Kirchengeschichte",
+      "type": "official"
+    },
+    {
+      "title": "Pfarre Absam – Wallfahrtsgeschichte des Gnadenbildes",
+      "url": "https://pfarre-absam.at/at/wallfahrt/wallfahrtsgeschichte.php",
+      "type": "official"
+    },
+    {
+      "title": "Diözese Innsbruck – Absamer Gnadenbild und 225. Jahrestag",
+      "url": "https://www.dibk.at/meldungen/Absamer-Gnadenbild-Ausdruck-der-Naehe-Marias-zu-den-Menschen",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Basilika Absam",
+      "url": "https://mapcarta.com/W98524313",
+      "type": "other"
+    },
+    {
+      "title": "Gemeinde Absam – Jakob Stainer",
+      "url": "https://www.absam.at/Jakob_Stainer",
+      "type": "official"
+    },
+    {
+      "title": "Land Tirol – Stainerbrunnen, Stainerstraße 7",
+      "url": "https://www.tirol.gv.at/gesundheit-vorsorge/oeffentliche-gesundheit/gesundheitsfoerderung-und-praevention/hitze-und-gesundheit/trinkwassermapping-tirol/absam-stainerbrunnen/",
+      "type": "official"
+    },
+    {
+      "title": "Gemeinde Absam – Salzabbau im Halltal",
+      "url": "https://www.absam.at/Salzabbau_im_Halltal_1",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Halltal",
+      "url": "https://mapcarta.com/17899558",
+      "type": "other"
+    },
+    {
+      "title": "Gemeinde Absam – Vergessener Bergbau am Überschalljoch",
+      "url": "https://www.absam.at/Vergessener_Bergbau_1",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Überschalljoch",
+      "url": "https://mapcarta.com/N1361234075",
+      "type": "other"
+    },
+    {
+      "title": "Gemeinde Absam – Die Kapellen von Absam",
+      "url": "https://www.absam.at/Die_Kapellen_von_Absam",
+      "type": "official"
+    },
+    {
+      "title": "Bundesdenkmalamt – Tirol: unbewegliche und archäologische Denkmale, Stand 23.06.2026",
+      "url": "https://www.bda.gv.at/dam/jcr%3Acf2d0736-55ca-44b6-9695-774ec33f7386/Tir._2024_4929POS_formatiert.pdf#page=2",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – St. Magdalena im Halltal",
+      "url": "https://mapcarta.com/W152508780",
+      "type": "other"
+    },
+    {
+      "title": "Outdooractive / Alpenverein Hall in Tirol – Bergerkapelle, Koordinaten",
+      "url": "https://www.outdooractive.com/en/poi/hall-wattens/bergerkapelle/54595245/",
+      "type": "specialist"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Wiesenhof-Kapelle",
+      "url": "https://mapcarta.com/de/W120721578",
+      "type": "other"
+    },
+    {
+      "title": "Gemeinde Absam – Matschgerer Museum",
+      "url": "https://www.absam.at/Matschgerer_Museum_1",
+      "type": "official"
+    },
+    {
+      "title": "Land Tirol – Museum des Monats: Absamer Matschgerermuseum (10/2020)",
+      "url": "https://www.tirol.gv.at/fileadmin/themen/kunst-kultur/museum/Museen_in_Tirol/Fachartikel_A-Z_2010-2022/Absam-Matschgerermuseum_MdM_10-2020_TB.pdf#page=3",
+      "type": "official"
+    },
+    {
+      "title": "Outdooractive – Matschgerermuseum Absam, Koordinaten",
+      "url": "https://www.outdooractive.com/de/poi/hall-wattens/matschgerermuseum-absam/18380033/",
+      "type": "specialist"
+    },
+    {
+      "title": "Hall AG – Kraftwerke Halltal, Baugeschichte und technische údaje",
+      "url": "https://www.hall.ag/Ueber-uns/Anlagen-im-Portrait/Anlagen-Strom2/Kraftwerke-Halltal",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OpenStreetMap – Elektrizitätswerk Walderstraße",
+      "url": "https://mapcarta.com/W119691798",
+      "type": "other"
+    },
+    {
+      "title": "Österreichischer Alpenverein – Geschichte der Bettelwurfhütte",
+      "url": "https://www.alpenverein.at/bettelwurfhuette/geschichte/Geschichte.php",
+      "type": "official"
+    },
+    {
+      "title": "Tirol – Bettelwurf-Hütte, Lage und Ausstattung",
+      "url": "https://www.tirol.at/aktivitaeten/sport/wandern/av-huetten/alle-huetten/bettelwurf-huette",
+      "type": "official"
+    },
+    {
+      "title": "Alpensöhne Hall – Unsere Hütte im Halltal",
+      "url": "https://www.alpensoehne-hall.info/unsere-h%C3%BCtte/",
+      "type": "official"
+    },
+    {
+      "title": "Rodelverein Absam – Rodelbahn Runstboden, Streckendaten",
+      "url": "https://www.rodelverein-absam.at/rodelverein/rodelbahn-rodelhuette/",
+      "type": "official"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Bazilika Absam – farní a poutní kostel sv. Michaela",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Obraz v okenní tabulce proměnil Absam v poutní místo",
+          "text": "Dne 17. ledna 1797 si osmnáctiletá Rosina Bucher všimla v okenní tabulce rodného domu obrazu ženské tváře, který byl následně uctíván jako mariánské zjevení. Dne 24. června 1797 bylo takzvané Gnadenbild přeneseno do kostela sv. Michaela. Událost založila poutní tradici Absamu; církevní zdroje zároveň připomínají, že nebyla formálně uznána jako nadpřirozený zázrak. Kostel získal titul baziliky minor 24. června 2000."
+        },
+        {
+          "id": "fact_002",
+          "title": "Jakob Stainer: houslař, jehož nástroje znala Evropa",
+          "text": "Jakob Stainer (přibližně 1617–1683) se narodil i zemřel v Absamu a patří k nejvýznamnějším evropským houslařům 17. století. Jeho nástroje vyhledávali přední hudebníci a hudební centra v Rakousku i za jeho hranicemi. Roku 1656 koupil dům ve Stainerstraße 7, kde žil a pracoval až do smrti; pamětní deska na domě byla osazena roku 1880. Přesné datum jeho narození ani podrobnosti učňovských let nejsou spolehlivě doloženy."
+        },
+        {
+          "id": "fact_003",
+          "title": "Halltal: solný důl, který živil tyrolské panovníky",
+          "text": "Písemné doklady spojují získávání soli v Halltalu už s rokem 1232; zpočátku se využívaly přirozené slané prameny. V 16. a 17. století dosáhl důl vrcholu a pracovalo zde až 500 horníků, z nichž přibližně polovina měla domov v Absamu. Náročná doprava, klesající ceny a hospodářské změny vedly k uzavření provozu 5. srpna 1967. Šlo o nejstarší průmyslový podnik v Tyrolsku."
+        },
+        {
+          "id": "fact_004",
+          "title": "Na Überschalljochu se těžilo olovo a zinkové rudy už ve 13. století",
+          "text": "Halltal nebyl jen solným revírem. Obecní kronika uvádí, že se na západním svahu Überschalljochu už ve 13. století dobývaly olověné a zinkové rudy, doprovázené kalcitem a fluoritem. Těžba zde pokračovala do roku 1490. Pokus obnovit provoz v letech 1846–1848 neuspěl; další hornická činnost probíhala na počátku 16. století také v údolí Lafatscher. Vysoká poloha a obtížný transport byly zásadní překážkou."
+        },
+        {
+          "id": "fact_005",
+          "title": "St. Magdalena: klášter založený pro horníky a poustevníky",
+          "text": "Hallerův solní mistr Hans Frankfurter založil v Halltalu roku 1441 dům pro lesní bratry a kapli, vysvěcenou roku 1446. Roku 1448 převzaly poustevnu dvě řeholnice z kláštera Kürenberg a komunita postupně narostla až na 24 sester. Poslední jeptišky odešly roku 1522. Klášter poškodila zemětřesení v letech 1670 a 1689; kostel byl obnoven roku 1690 a po další obnově znovu vysvěcen roku 1946, přesně pět století po první konsekraci."
+        },
+        {
+          "id": "fact_006",
+          "title": "Bergerkapelle vyznačovala zvláštní hornickou soudní výsadu",
+          "text": "U vstupu do Halltalu stojí Bergerkapelle, která označovala začátek takzvané Freyung. V tomto vymezeném prostoru nepodléhali horníci běžné soudní pravomoci městského a zemského soudu; soudní moc nad nimi měl výhradně solní mistr. Obecní popis zmiňuje nápis s letopočtem 1335, zatímco Bundesdenkmalamt datuje dochovanou kapli do pozdního 17. století. V interiéru jsou také tři deskové obrazy a křížový výjev z roku 1801."
+        },
+        {
+          "id": "fact_007",
+          "title": "Wiesenhofská kaple přežila zánik šlechtického sídla",
+          "text": "Kaple Bolestné Matky Boží u Wiesenhofu vznikla v letech 1723–1732 jako zámecký kostel a rodová hrobka rodiny Wicka z někdejšího Braitwiesenhofu, zvaného také Wickburg. Samotné panské sídlo vyhořelo roku 1805, kaple však zůstala zachována. Její hlavní fresku Nanebevzetí a korunování Panny Marie vytvořil roku 1740 malíř Josef Ignaz Mildorfer. Zakladatelský pár odpočívá v kryptě pod kamennou podlahou."
+        },
+        {
+          "id": "fact_008",
+          "title": "Matschgerermuseum uchovává dvě stovky dřevěných masek",
+          "text": "Absamer Matschgerer přestavěli v letech 1985–1987 bývalou obecní hasičskou zbrojnici ve Stainerstraße 1 na klubovnu a muzeum. Expozice představuje přibližně 200 dřevěných masek neboli Larven, kroje, fotografie a další předměty masopustní tradice; nejstarší masky mají zhruba 200 let. Pro Absam typický Zottler má hnědé třásně, které podle tyrolského muzejního článku pocházejí z někdejší místní textilní továrny Herrburger & Rhomberg."
+        },
+        {
+          "id": "fact_009",
+          "title": "Kraftwerk Halltal: vodní elektrárna v provozu od roku 1913",
+          "text": "Město Hall rozhodlo o stavbě elektrárny u výstupu z Halltalu roku 1907; práce začaly v roce 1911 a první regionální elektrárna zahájila provoz roku 1913. Využívá vodu Weißenbachu a její tlakové potrubí překonává hrubý spád 221 metrů. Dnešní zařízení má instalovaný výkon 1,8 MW a prošlo několika modernizacemi, mimo jiné automatizací a obnovou turbínového kola. Historická strojovna na Walderstraße je vedena jako památkově chráněný objekt."
+        },
+        {
+          "id": "fact_010",
+          "title": "Bettelwurfhütte stojí vysoko nad Halltalem už od roku 1894",
+          "text": "Horská chata Bettelwurfhütte leží na jižním svahu Großer Bettelwurf ve výšce 2 077 metrů. Dřevěná stavba byla vyrobena v letech 1891–1893, nejprve představena na innsbrucké zemské výstavě a roku 1894 přenesena na dnešní horské stanoviště. Chata Österreichischer Alpenverein slouží jako základna pro túry a lezení v Karwendelu; nabízí 34 lůžek v pokojích a dalších 28 míst ve společné noclehárně."
+        },
+        {
+          "id": "fact_011",
+          "title": "Alpensöhnehütte je malá klubová zastávka u vstupu do Halltalu",
+          "text": "Alpensöhnehütte leží na území obce Absam ve výšce 1 345 metrů, přibližně v polovině výstupu k Halltaler Zunterkopf. Chatu spravuje spolek Alpensöhne Hall: od května do konce října ji jeho členové otevírají v neděli a o svátcích, kdy nabízejí pouze nápoje. Přenocování zde není možné. Halltal je uzavřen pro běžný soukromý automobilový provoz; u jeho vstupu obec vybudovala parkoviště a odpočinkové zázemí."
+        },
+        {
+          "id": "fact_012",
+          "title": "Rodelbahn Runstboden: 1,28 kilometru zatáček v lese",
+          "text": "Sáňkařská dráha Runstboden v Halltalu vznikla z iniciativy místního Rodelvereinu v polovině 80. let 20. století, který ji dodnes udržuje. Trať měří 1 280 metrů a překonává výškový rozdíl 160 metrů; její průměrný sklon činí 13 procent. Na trase jsou čtyři běžné zatáčky a šest esovitých oblouků. Díky délce a technickému profilu byla navržena také pro pořádání mezinárodních závodů."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Basilika Absam – Pfarr- und Wallfahrtskirche St. Michael",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Ein Bild in einer Fensterscheibe machte Absam zum Wallfahrtsort",
+          "text": "Am 17. Jänner 1797 bemerkte die 18-jährige Rosina Bucher in einer Fensterscheibe des Elternhauses das Bild eines Frauengesichts, das später als Marienerscheinung verehrt wurde. Am 24. Juni 1797 wurde das sogenannte Gnadenbild in die Kirche St. Michael übertragen. Das Ereignis begründete die Wallfahrtstradition von Absam; kirchliche Quellen halten zugleich fest, dass es nicht offiziell als übernatürliches Wunder anerkannt wurde. Am 24. Juni 2000 erhielt die Kirche den Rang einer Basilica minor."
+        },
+        {
+          "id": "fact_002",
+          "title": "Jakob Stainer: ein Geigenbauer von europäischem Rang",
+          "text": "Jakob Stainer (etwa 1617–1683) wurde in Absam geboren und starb hier. Er zählt zu den bedeutendsten europäischen Geigenbauern des 17. Jahrhunderts; seine Instrumente waren in führenden Musikzentren Österreichs und darüber hinaus gefragt. 1656 kaufte er das Haus Stainerstraße 7, in dem er bis zu seinem Tod lebte und arbeitete. Eine Gedenktafel erinnert dort seit 1880 an ihn. Sein genaues Geburtsdatum und Einzelheiten seiner Lehrjahre sind nicht gesichert."
+        },
+        {
+          "id": "fact_003",
+          "title": "Halltal: ein Salzbergwerk, das Tirols Landesherren finanzierte",
+          "text": "Schriftliche Belege verbinden die Salzgewinnung im Halltal bereits mit dem Jahr 1232; zunächst nutzte man natürliche salzhaltige Quellen. Im 16. und 17. Jahrhundert erreichte das Bergwerk seinen Höhepunkt und beschäftigte bis zu 500 Bergleute, von denen etwa die Hälfte in Absam wohnte. Schwierige Transportwege, sinkende Preise und wirtschaftliche Veränderungen führten am 5. August 1967 zur Schließung. Es galt als ältester Industriebetrieb Tirols."
+        },
+        {
+          "id": "fact_004",
+          "title": "Am Überschalljoch wurde schon im 13. Jahrhundert Blei- und Zinkerz abgebaut",
+          "text": "Das Halltal war nicht nur ein Salzrevier. Laut Gemeindegeschichte wurden am Westhang des Überschalljochs bereits im 13. Jahrhundert Blei- und Zinkerze sowie Kalkspat und Flussspat gewonnen. Der Abbau dauerte bis 1490. Ein Versuch, den Betrieb 1846–1848 wieder aufzunehmen, scheiterte; auch im Lafatscher Tal wurde zu Beginn des 16. Jahrhunderts Erz abgebaut. Die Höhenlage und die schwierigen Transportwege waren entscheidende Hindernisse."
+        },
+        {
+          "id": "fact_005",
+          "title": "St. Magdalena: ein Kloster für Bergleute und Einsiedler",
+          "text": "Der Haller Salzmeier Hans Frankfurter gründete 1441 im Halltal ein Haus für Waldbrüder und eine Kapelle, die 1446 geweiht wurde. 1448 übernahmen zwei Nonnen aus dem Kloster Kürenberg die Einsiedelei; die Gemeinschaft wuchs auf bis zu 24 Schwestern. 1522 verließen die letzten Nonnen den Ort. Erdbeben 1670 und 1689 beschädigten beziehungsweise zerstörten das Kloster; die Kirche wurde 1690 instand gesetzt und nach einer weiteren Restaurierung 1946, genau 500 Jahre nach ihrer ersten Weihe, erneut geweiht."
+        },
+        {
+          "id": "fact_006",
+          "title": "Die Bergerkapelle markierte ein besonderes Gerichtsprivileg der Bergleute",
+          "text": "Am Eingang des Halltals steht die Bergerkapelle, die den Beginn der sogenannten Freyung markierte. Innerhalb dieses Bereichs unterstanden die Bergleute nicht der ordentlichen Gerichtsbarkeit des Stadt- und Landgerichts; zuständig war ausschließlich der Salzmeier. Die Gemeinde erwähnt eine kleine Inschrift mit der Jahreszahl 1335, während das Bundesdenkmalamt die erhaltene Kapelle in das späte 17. Jahrhundert datiert. Im Inneren befinden sich drei Tafelbilder und eine Kreuzigungsdarstellung von 1801."
+        },
+        {
+          "id": "fact_007",
+          "title": "Die Wiesenhofkapelle überdauerte den Untergang des Adelssitzes",
+          "text": "Die Kapelle zur Schmerzhaften Muttergottes beim Wiesenhof entstand 1723–1732 als Schlosskirche und Familiengrablege der Familie Wicka auf dem einstigen Braitwiesenhof, auch Wickburg genannt. Das Herrenhaus brannte 1805 ab, die Kapelle blieb erhalten. Das zentrale Fresko mit Mariä Himmelfahrt und Krönung schuf 1740 der Maler Josef Ignaz Mildorfer. Das Stifterpaar ruht in einer Gruft unter dem Steinboden."
+        },
+        {
+          "id": "fact_008",
+          "title": "Das Matschgerermuseum bewahrt rund 200 Holzmasken",
+          "text": "Die Absamer Matschgerer bauten 1985–1987 das ehemalige Feuerwehrhaus in der Stainerstraße 1 in Eigenregie zu Vereinslokal und Museum um. Die Ausstellung zeigt rund 200 hölzerne Larven, Trachten, Fotografien und weitere Zeugnisse des Fasnachtsbrauchs; die ältesten Masken sind etwa 200 Jahre alt. Der für Absam typische Zottler trägt braune Fransen, die laut einem Tiroler Museumsbeitrag aus der früheren örtlichen Textilfabrik Herrburger & Rhomberg stammen."
+        },
+        {
+          "id": "fact_009",
+          "title": "Kraftwerk Halltal: ein Wasserkraftwerk in Betrieb seit 1913",
+          "text": "Die Stadt Hall beschloss 1907 den Bau eines Kraftwerks am Ausgang des Halltals; die Arbeiten begannen 1911, und 1913 nahm das erste Kraftwerk der Region den Betrieb auf. Es nutzt das Wasser des Weißenbachs und überwindet eine Bruttofallhöhe von 221 Metern. Die heutige Anlage verfügt über 1,8 MW Engpassleistung und wurde mehrfach modernisiert. Das historische Maschinenhaus an der Walderstraße steht unter Denkmalschutz."
+        },
+        {
+          "id": "fact_010",
+          "title": "Die Bettelwurfhütte steht seit 1894 hoch über dem Halltal",
+          "text": "Die Bettelwurfhütte liegt am Südhang des Großen Bettelwurfs auf 2.077 Metern. Das Holzgebäude wurde 1891–1893 gefertigt, zunächst auf der Innsbrucker Landesausstellung gezeigt und 1894 an seinen heutigen hochalpinen Standort gebracht. Die Hütte des Österreichischen Alpenvereins dient als Stützpunkt für Wanderungen und Klettertouren im Karwendel. Sie bietet 34 Betten in Zimmerlagern und weitere 28 Plätze im Matratzenlager."
+        },
+        {
+          "id": "fact_011",
+          "title": "Die Alpensöhnehütte ist eine kleine Vereinshütte am Eingang des Halltals",
+          "text": "Die Alpensöhnehütte liegt auf Absamer Gemeindegebiet auf 1.345 Metern, etwa auf halbem Weg zum Halltaler Zunterkopf. Der Verein Alpensöhne Hall bewirtschaftet sie von Mai bis Ende Oktober an Sonn- und Feiertagen; angeboten werden Getränke, eine Übernachtung ist nicht möglich. Das Halltal ist für den normalen privaten Autoverkehr gesperrt. Am Eingang hat die Gemeinde einen Parkplatz und Rastmöglichkeiten eingerichtet."
+        },
+        {
+          "id": "fact_012",
+          "title": "Die Rodelbahn Runstboden: 1,28 Kilometer Kurven im Wald",
+          "text": "Die Rodelbahn Runstboden im Halltal entstand Mitte der 1980er-Jahre auf Initiative des örtlichen Rodelvereins, der sie bis heute betreut. Die Strecke ist 1.280 Meter lang und überwindet 160 Höhenmeter; das durchschnittliche Gefälle beträgt 13 Prozent. Sie hat vier normale Kurven und sechs S-Kurven. Aufgrund ihrer Länge und ihres technischen Profils wurde sie auch für internationale Rennen angelegt."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Basilica of Absam – Parish and Pilgrimage Church of St Michael",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "A face in a windowpane turned Absam into a pilgrimage site",
+          "text": "On 17 January 1797, 18-year-old Rosina Bucher noticed the image of a woman’s face in a windowpane at her family home. It later became venerated as a Marian apparition. On 24 June 1797, the image known as the Gnadenbild was transferred to St Michael’s Church. The event began Absam’s pilgrimage tradition; church sources also note that it was not formally recognised as a supernatural miracle. The church became a minor basilica on 24 June 2000."
+        },
+        {
+          "id": "fact_002",
+          "title": "Jakob Stainer: a violin maker of European stature",
+          "text": "Jakob Stainer (c. 1617–1683) was born and died in Absam. He is regarded as one of Europe’s leading violin makers of the 17th century, and his instruments were sought after in major musical centres in Austria and abroad. In 1656 he bought the house at Stainerstraße 7, where he lived and worked until his death. A memorial plaque has marked the house since 1880. His exact birth date and details of his apprenticeship are not securely documented."
+        },
+        {
+          "id": "fact_003",
+          "title": "Halltal: the salt mine that sustained Tyrol’s rulers",
+          "text": "Written records connect salt production in Halltal with 1232; at first, naturally occurring salt springs were used. The mine reached its peak in the 16th and 17th centuries, employing as many as 500 miners, about half of whom lived in Absam. Difficult transport, falling prices and economic changes led to its closure on 5 August 1967. It was regarded as Tyrol’s oldest industrial enterprise."
+        },
+        {
+          "id": "fact_004",
+          "title": "Lead and zinc ores were mined at Überschalljoch as early as the 13th century",
+          "text": "Halltal was more than a salt-mining district. According to the municipality’s history, lead and zinc ores, together with calcite and fluorite, were mined on the western slope of Überschalljoch from as early as the 13th century. Mining continued until 1490. An attempt to restart operations in 1846–1848 failed; ore was also mined in the Lafatscher Valley in the early 16th century. The high altitude and difficult transport were major obstacles."
+        },
+        {
+          "id": "fact_005",
+          "title": "St Magdalena: a monastery founded for miners and hermits",
+          "text": "In 1441, Haller salt official Hans Frankfurter founded a house for forest hermits and a chapel in Halltal; the chapel was consecrated in 1446. In 1448, two nuns from the Kürenberg convent took over the hermitage, and the community eventually grew to 24 sisters. The last nuns left in 1522. Earthquakes in 1670 and 1689 damaged and then destroyed the monastery; the church was repaired in 1690 and, after another restoration, reconsecrated in 1946—exactly 500 years after its first consecration."
+        },
+        {
+          "id": "fact_006",
+          "title": "Berger Chapel marked a special legal privilege for miners",
+          "text": "At the entrance to Halltal stands Berger Chapel, which marked the beginning of the so-called Freyung. Within this area, miners were exempt from the ordinary jurisdiction of the town and regional courts; only the salt official had authority over them. The municipality mentions a small inscription dated 1335, while the Federal Monuments Office dates the surviving chapel to the late 17th century. Inside are three panel paintings and a Crucifixion scene from 1801."
+        },
+        {
+          "id": "fact_007",
+          "title": "Wiesenhof Chapel survived the destruction of the manor",
+          "text": "The Chapel of Our Lady of Sorrows at Wiesenhof was built between 1723 and 1732 as the family chapel and burial place of the Wicka family at the former Braitwiesenhof, also known as Wickburg. The manor burned down in 1805, but the chapel survived. Its central fresco of the Assumption and Coronation of Mary was painted in 1740 by Josef Ignaz Mildorfer. The founding couple rests in a crypt beneath the stone floor."
+        },
+        {
+          "id": "fact_008",
+          "title": "The Matschgerer Museum preserves around 200 wooden masks",
+          "text": "Between 1985 and 1987, the Absam Matschgerer group converted the former fire station at Stainerstraße 1 into its club premises and a museum. The collection includes around 200 wooden masks, costumes, photographs and other objects connected with the local carnival; the oldest masks are about 200 years old. The Zottler figure distinctive to Absam wears brown fringes which, according to a Tyrolean museum article, came from the former local Herrburger & Rhomberg textile factory."
+        },
+        {
+          "id": "fact_009",
+          "title": "Kraftwerk Halltal: a hydroelectric plant operating since 1913",
+          "text": "The City of Hall decided to build a power station at the entrance to Halltal in 1907; construction began in 1911 and the region’s first power station entered service in 1913. It uses water from the Weißenbach and has a gross head of 221 metres. The present plant has an installed capacity of 1.8 MW and has undergone several modernisations. The historic machine hall on Walderstraße is a protected monument."
+        },
+        {
+          "id": "fact_010",
+          "title": "Bettelwurfhütte has stood high above Halltal since 1894",
+          "text": "Bettelwurfhütte stands on the southern slope of Großer Bettelwurf at an altitude of 2,077 metres. The timber building was made between 1891 and 1893, first displayed at the Innsbruck regional exhibition and moved to its present alpine site in 1894. The Austrian Alpine Club hut is a base for hiking and climbing in the Karwendel. It offers 34 beds in rooms and another 28 places in a shared mattress dormitory."
+        },
+        {
+          "id": "fact_011",
+          "title": "Alpensöhnehütte is a small club-run stop at the entrance to Halltal",
+          "text": "Alpensöhnehütte lies within the municipality of Absam at 1,345 metres, roughly halfway up the route to Halltaler Zunterkopf. The Alpensöhne Hall association runs it from May to the end of October on Sundays and public holidays, serving drinks only; overnight stays are not possible. Halltal is closed to ordinary private car traffic. The municipality has provided a car park and rest facilities at the valley entrance."
+        },
+        {
+          "id": "fact_012",
+          "title": "Runstboden toboggan run: 1.28 kilometres of forest bends",
+          "text": "The Runstboden toboggan run in Halltal was created in the mid-1980s on the initiative of the local sledging club, which still maintains it. The course is 1,280 metres long with 160 metres of vertical drop and an average gradient of 13 percent. It has four regular bends and six S-bends. Its length and technical profile also make it suitable for international competitions."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "Basílica de Absam – iglesia parroquial y de peregrinación de San Miguel",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Un rostro en un cristal convirtió Absam en lugar de peregrinación",
+          "text": "El 17 de enero de 1797, Rosina Bucher, de 18 años, vio la imagen de un rostro femenino en el cristal de una ventana de la casa familiar. Más tarde, la imagen fue venerada como una aparición mariana. El 24 de junio de 1797, la imagen conocida como Gnadenbild fue trasladada a la iglesia de San Miguel. El suceso dio origen a la tradición de peregrinación de Absam; las fuentes eclesiásticas señalan también que no fue reconocido oficialmente como milagro sobrenatural. La iglesia fue elevada a basílica menor el 24 de junio de 2000."
+        },
+        {
+          "id": "fact_002",
+          "title": "Jakob Stainer: un fabricante de violines de fama europea",
+          "text": "Jakob Stainer (hacia 1617–1683) nació y murió en Absam. Está considerado uno de los grandes fabricantes europeos de violines del siglo XVII; sus instrumentos eran apreciados en los principales centros musicales de Austria y del extranjero. En 1656 compró la casa de Stainerstraße 7, donde vivió y trabajó hasta su muerte. Una placa conmemorativa recuerda allí al maestro desde 1880. No se conocen con certeza su fecha exacta de nacimiento ni los detalles de su aprendizaje."
+        },
+        {
+          "id": "fact_003",
+          "title": "Halltal: la mina de sal que sostuvo a los gobernantes del Tirol",
+          "text": "Los documentos escritos relacionan la extracción de sal en Halltal con el año 1232; al principio se aprovechaban manantiales salinos naturales. La mina alcanzó su apogeo en los siglos XVI y XVII, cuando trabajaban allí hasta 500 mineros, aproximadamente la mitad residentes en Absam. Las dificultades de transporte, la caída de los precios y los cambios económicos provocaron su cierre el 5 de agosto de 1967. Se consideraba la empresa industrial más antigua del Tirol."
+        },
+        {
+          "id": "fact_004",
+          "title": "En Überschalljoch se extraían plomo y zinc desde el siglo XIII",
+          "text": "Halltal no fue únicamente una zona minera de sal. Según la historia municipal, en la ladera occidental de Überschalljoch se extraían desde el siglo XIII minerales de plomo y zinc, junto con calcita y fluorita. La explotación continuó hasta 1490. Un intento de reanudarla entre 1846 y 1848 fracasó; a comienzos del siglo XVI también hubo minería en el valle de Lafatscher. La altitud y las difíciles condiciones de transporte fueron obstáculos decisivos."
+        },
+        {
+          "id": "fact_005",
+          "title": "St. Magdalena: un monasterio fundado para mineros y ermitaños",
+          "text": "En 1441, el administrador de la sal de Hall, Hans Frankfurter, fundó en Halltal una casa para ermitaños del bosque y una capilla, consagrada en 1446. En 1448, dos monjas del convento de Kürenberg se hicieron cargo de la ermita y la comunidad llegó a contar con 24 hermanas. Las últimas monjas se marcharon en 1522. Los terremotos de 1670 y 1689 dañaron y después destruyeron el monasterio; la iglesia fue reparada en 1690 y, tras otra restauración, consagrada de nuevo en 1946, exactamente 500 años después de la primera consagración."
+        },
+        {
+          "id": "fact_006",
+          "title": "La capilla Berger señalaba un privilegio judicial especial para los mineros",
+          "text": "A la entrada de Halltal se encuentra la capilla Berger, que marcaba el comienzo de la llamada Freyung. Dentro de esta zona, los mineros quedaban fuera de la jurisdicción ordinaria de los tribunales municipales y regionales; solo el administrador de la sal tenía autoridad sobre ellos. El municipio menciona una pequeña inscripción fechada en 1335, mientras que la Oficina Federal de Monumentos data la capilla conservada a finales del siglo XVII. En su interior hay tres pinturas sobre tabla y una escena de la Crucifixión de 1801."
+        },
+        {
+          "id": "fact_007",
+          "title": "La capilla de Wiesenhof sobrevivió a la desaparición de la residencia señorial",
+          "text": "La capilla de Nuestra Señora de los Dolores de Wiesenhof se construyó entre 1723 y 1732 como iglesia familiar y sepultura de los Wicka en la antigua finca Braitwiesenhof, también llamada Wickburg. La residencia se incendió en 1805, pero la capilla sobrevivió. Su fresco central de la Asunción y Coronación de María fue pintado en 1740 por Josef Ignaz Mildorfer. La pareja fundadora descansa en una cripta bajo el suelo de piedra."
+        },
+        {
+          "id": "fact_008",
+          "title": "El Museo Matschgerer conserva unas 200 máscaras de madera",
+          "text": "Entre 1985 y 1987, el grupo Absamer Matschgerer convirtió el antiguo parque de bomberos de Stainerstraße 1 en su sede y museo. La colección reúne unas 200 máscaras de madera, trajes, fotografías y otros objetos del carnaval local; las más antiguas tienen unos 200 años. El personaje Zottler, característico de Absam, lleva flecos marrones que, según un artículo museístico tirolés, procedían de la antigua fábrica textil local Herrburger & Rhomberg."
+        },
+        {
+          "id": "fact_009",
+          "title": "Kraftwerk Halltal: una central hidroeléctrica en servicio desde 1913",
+          "text": "La ciudad de Hall decidió construir una central a la salida de Halltal en 1907; las obras comenzaron en 1911 y la primera central de la región entró en servicio en 1913. Aprovecha el agua del Weißenbach y tiene un salto bruto de 221 metros. La instalación actual dispone de una potencia instalada de 1,8 MW y ha sido modernizada varias veces. La antigua sala de máquinas de Walderstraße está protegida como monumento."
+        },
+        {
+          "id": "fact_010",
+          "title": "Bettelwurfhütte se alza sobre Halltal desde 1894",
+          "text": "Bettelwurfhütte se encuentra en la ladera sur del Großer Bettelwurf, a 2.077 metros de altitud. El edificio de madera se fabricó entre 1891 y 1893, se mostró primero en la exposición regional de Innsbruck y fue trasladado a su emplazamiento alpino actual en 1894. El refugio del Club Alpino Austríaco sirve de base para excursiones y escalada en Karwendel. Ofrece 34 camas en habitaciones y otras 28 plazas en un dormitorio común."
+        },
+        {
+          "id": "fact_011",
+          "title": "Alpensöhnehütte es una pequeña parada asociativa a la entrada de Halltal",
+          "text": "Alpensöhnehütte se encuentra en el término municipal de Absam, a 1.345 metros, aproximadamente a mitad del ascenso hacia Halltaler Zunterkopf. La asociación Alpensöhne Hall la atiende de mayo a finales de octubre los domingos y festivos, y solo sirve bebidas; no ofrece alojamiento nocturno. Halltal está cerrado al tráfico privado ordinario. El municipio ha habilitado un aparcamiento y zonas de descanso a la entrada del valle."
+        },
+        {
+          "id": "fact_012",
+          "title": "La pista de trineo Runstboden: 1,28 kilómetros de curvas entre bosques",
+          "text": "La pista de trineo Runstboden, en Halltal, se creó a mediados de los años ochenta por iniciativa del club local de trineo, que todavía la mantiene. El recorrido mide 1.280 metros y salva un desnivel de 160 metros, con una pendiente media del 13 %. Tiene cuatro curvas y seis curvas en forma de S. Por su longitud y perfil técnico también se diseñó para acoger competiciones internacionales."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "Basilique d’Absam – église paroissiale et de pèlerinage Saint-Michel",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Un visage sur une vitre fit d’Absam un lieu de pèlerinage",
+          "text": "Le 17 janvier 1797, Rosina Bucher, âgée de 18 ans, remarqua l’image d’un visage féminin sur une vitre de la maison familiale. L’image fut ensuite vénérée comme une apparition mariale. Le 24 juin 1797, l’image appelée Gnadenbild fut transférée dans l’église Saint-Michel. L’événement donna naissance à la tradition de pèlerinage d’Absam ; les sources ecclésiastiques précisent aussi qu’il ne fut pas officiellement reconnu comme miracle surnaturel. L’église devint basilique mineure le 24 juin 2000."
+        },
+        {
+          "id": "fact_002",
+          "title": "Jakob Stainer : un luthier de renommée européenne",
+          "text": "Jakob Stainer (vers 1617–1683) est né et mort à Absam. Il compte parmi les plus grands luthiers européens du XVIIe siècle ; ses instruments étaient recherchés dans les principaux centres musicaux d’Autriche et à l’étranger. En 1656, il acheta la maison du Stainerstraße 7, où il vécut et travailla jusqu’à sa mort. Une plaque commémorative y rappelle le maître depuis 1880. Sa date exacte de naissance et les détails de son apprentissage ne sont pas établis avec certitude."
+        },
+        {
+          "id": "fact_003",
+          "title": "Halltal : la mine de sel qui faisait vivre les souverains du Tyrol",
+          "text": "Les documents écrits associent l’extraction du sel à Halltal dès 1232 ; au début, on exploitait des sources naturellement salées. La mine connut son apogée aux XVIe et XVIIe siècles et employa jusqu’à 500 mineurs, dont environ la moitié résidaient à Absam. Les difficultés de transport, la baisse des prix et les mutations économiques entraînèrent sa fermeture le 5 août 1967. Elle était considérée comme la plus ancienne entreprise industrielle du Tyrol."
+        },
+        {
+          "id": "fact_004",
+          "title": "Le plomb et le zinc étaient extraits à Überschalljoch dès le XIIIe siècle",
+          "text": "Halltal n’était pas seulement un bassin salin. Selon l’histoire communale, on extrayait sur le versant ouest d’Überschalljoch, dès le XIIIe siècle, des minerais de plomb et de zinc, ainsi que de la calcite et de la fluorite. L’exploitation se poursuivit jusqu’en 1490. Une tentative de reprise en 1846–1848 échoua ; le minerai fut également exploité dans la vallée de Lafatscher au début du XVIe siècle. L’altitude et les difficultés de transport constituaient des obstacles majeurs."
+        },
+        {
+          "id": "fact_005",
+          "title": "St. Magdalena : un monastère fondé pour les mineurs et les ermites",
+          "text": "En 1441, Hans Frankfurter, maître du sel de Hall, fonda à Halltal une maison pour des ermites forestiers et une chapelle, consacrée en 1446. En 1448, deux religieuses du couvent de Kürenberg prirent en charge l’ermitage ; la communauté compta jusqu’à 24 sœurs. Les dernières religieuses partirent en 1522. Les séismes de 1670 et 1689 endommagèrent puis détruisirent le monastère ; l’église fut réparée en 1690 et, après une nouvelle restauration, consacrée à nouveau en 1946, exactement 500 ans après sa première consécration."
+        },
+        {
+          "id": "fact_006",
+          "title": "La chapelle Berger marquait un privilège judiciaire particulier des mineurs",
+          "text": "À l’entrée de Halltal se trouve la chapelle Berger, qui marquait le début de la Freyung. Dans cette zone, les mineurs échappaient à la juridiction ordinaire des tribunaux municipaux et régionaux ; seul le maître du sel avait autorité sur eux. La commune mentionne une petite inscription datée de 1335, tandis que l’Office fédéral des monuments date la chapelle conservée de la fin du XVIIe siècle. L’intérieur abrite trois panneaux peints et une scène de Crucifixion de 1801."
+        },
+        {
+          "id": "fact_007",
+          "title": "La chapelle de Wiesenhof a survécu à la disparition du manoir",
+          "text": "La chapelle Notre-Dame des Douleurs de Wiesenhof fut construite entre 1723 et 1732 comme église familiale et sépulture des Wicka dans l’ancien domaine de Braitwiesenhof, également appelé Wickburg. Le manoir brûla en 1805, mais la chapelle subsista. Sa fresque centrale représentant l’Assomption et le Couronnement de Marie fut réalisée en 1740 par Josef Ignaz Mildorfer. Le couple fondateur repose dans une crypte sous le sol de pierre."
+        },
+        {
+          "id": "fact_008",
+          "title": "Le musée Matschgerer conserve environ 200 masques en bois",
+          "text": "Entre 1985 et 1987, le groupe des Absamer Matschgerer transforma l’ancienne caserne des pompiers de Stainerstraße 1 en local associatif et musée. La collection présente environ 200 masques en bois, des costumes, des photographies et d’autres objets liés au carnaval local ; les plus anciens masques ont près de 200 ans. Le personnage Zottler, propre à Absam, porte des franges brunes qui provenaient, selon un article muséal tyrolien, de l’ancienne usine textile locale Herrburger & Rhomberg."
+        },
+        {
+          "id": "fact_009",
+          "title": "Kraftwerk Halltal : une centrale hydroélectrique en service depuis 1913",
+          "text": "La ville de Hall décida en 1907 de construire une centrale à la sortie de Halltal ; les travaux commencèrent en 1911 et la première centrale de la région fut mise en service en 1913. Elle utilise l’eau du Weißenbach et présente une hauteur de chute brute de 221 mètres. L’installation actuelle dispose d’une puissance installée de 1,8 MW et a connu plusieurs modernisations. L’ancienne salle des machines de Walderstraße est protégée au titre des monuments."
+        },
+        {
+          "id": "fact_010",
+          "title": "La Bettelwurfhütte domine Halltal depuis 1894",
+          "text": "La Bettelwurfhütte se trouve sur le versant sud du Großer Bettelwurf, à 2 077 mètres d’altitude. Le bâtiment en bois fut fabriqué entre 1891 et 1893, présenté d’abord à l’exposition régionale d’Innsbruck, puis transporté en 1894 à son emplacement alpin actuel. Ce refuge du Club alpin autrichien sert de base aux randonnées et à l’escalade dans le Karwendel. Il offre 34 lits en chambres et 28 places supplémentaires en dortoir collectif."
+        },
+        {
+          "id": "fact_011",
+          "title": "L’Alpensöhnehütte est une petite halte associative à l’entrée de Halltal",
+          "text": "L’Alpensöhnehütte se trouve sur le territoire communal d’Absam, à 1 345 mètres, à peu près à mi-chemin de l’ascension vers le Halltaler Zunterkopf. L’association Alpensöhne Hall l’ouvre de mai à fin octobre les dimanches et jours fériés, avec boissons uniquement ; il n’est pas possible d’y passer la nuit. Halltal est fermé à la circulation automobile privée ordinaire. La commune a aménagé un parking et des espaces de repos à l’entrée de la vallée."
+        },
+        {
+          "id": "fact_012",
+          "title": "La piste de luge Runstboden : 1,28 kilomètre de virages en forêt",
+          "text": "La piste de luge Runstboden, dans Halltal, fut créée au milieu des années 1980 à l’initiative du club local de luge, qui l’entretient toujours. Elle mesure 1 280 mètres et présente 160 mètres de dénivelé, avec une pente moyenne de 13 %. Elle compte quatre virages et six courbes en S. Sa longueur et son profil technique ont également été conçus pour accueillir des compétitions internationales."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Basilica di Absam – chiesa parrocchiale e santuario di San Michele",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Un volto sul vetro di una finestra trasformò Absam in meta di pellegrinaggio",
+          "text": "Il 17 gennaio 1797 la diciottenne Rosina Bucher notò l’immagine di un volto femminile sul vetro di una finestra della casa di famiglia. L’immagine fu poi venerata come apparizione mariana. Il 24 giugno 1797 il cosiddetto Gnadenbild fu trasferito nella chiesa di San Michele. L’evento diede origine alla tradizione di pellegrinaggio di Absam; le fonti ecclesiastiche ricordano anche che non fu riconosciuto ufficialmente come miracolo soprannaturale. La chiesa divenne basilica minore il 24 giugno 2000."
+        },
+        {
+          "id": "fact_002",
+          "title": "Jakob Stainer: un liutaio di fama europea",
+          "text": "Jakob Stainer (circa 1617–1683) nacque e morì ad Absam. È considerato uno dei più importanti liutai europei del XVII secolo; i suoi strumenti erano richiesti nei principali centri musicali austriaci e all’estero. Nel 1656 acquistò la casa in Stainerstraße 7, dove visse e lavorò fino alla morte. Una targa commemorativa lo ricorda sull’edificio dal 1880. La data esatta di nascita e i dettagli del suo apprendistato non sono documentati con certezza."
+        },
+        {
+          "id": "fact_003",
+          "title": "Halltal: la miniera di sale che sosteneva i sovrani del Tirolo",
+          "text": "I documenti scritti collegano l’estrazione del sale a Halltal già al 1232; inizialmente si sfruttavano sorgenti naturalmente saline. La miniera raggiunse il massimo sviluppo nei secoli XVI e XVII, dando lavoro fino a 500 minatori, circa la metà dei quali viveva ad Absam. Le difficoltà di trasporto, il calo dei prezzi e i cambiamenti economici portarono alla chiusura il 5 agosto 1967. Era considerata la più antica attività industriale del Tirolo."
+        },
+        {
+          "id": "fact_004",
+          "title": "A Überschalljoch si estraevano piombo e zinco già dal XIII secolo",
+          "text": "Halltal non era soltanto un distretto minerario del sale. Secondo la storia comunale, sul versante occidentale di Überschalljoch si estraevano già dal XIII secolo minerali di piombo e zinco, insieme a calcite e fluorite. L’attività proseguì fino al 1490. Un tentativo di riapertura nel 1846–1848 fallì; all’inizio del XVI secolo si estraeva minerale anche nella valle Lafatscher. L’altitudine e le difficoltà di trasporto erano ostacoli decisivi."
+        },
+        {
+          "id": "fact_005",
+          "title": "St. Magdalena: un monastero fondato per minatori ed eremiti",
+          "text": "Nel 1441 Hans Frankfurter, funzionario del sale di Hall, fondò a Halltal una casa per eremiti dei boschi e una cappella, consacrata nel 1446. Nel 1448 due monache del convento di Kürenberg presero in carico l’eremo e la comunità arrivò a contare fino a 24 sorelle. Le ultime monache partirono nel 1522. I terremoti del 1670 e del 1689 danneggiarono e poi distrussero il monastero; la chiesa fu riparata nel 1690 e, dopo un ulteriore restauro, riconsacrata nel 1946, esattamente 500 anni dopo la prima consacrazione."
+        },
+        {
+          "id": "fact_006",
+          "title": "La cappella Berger segnava uno speciale privilegio giudiziario dei minatori",
+          "text": "All’ingresso di Halltal si trova la cappella Berger, che segnava l’inizio della cosiddetta Freyung. In quest’area i minatori erano esclusi dalla giurisdizione ordinaria dei tribunali cittadini e regionali; solo il funzionario del sale aveva autorità su di loro. Il comune menziona una piccola iscrizione con la data 1335, mentre l’Ufficio federale dei monumenti data la cappella conservata alla fine del XVII secolo. All’interno si trovano tre tavole dipinte e una scena della Crocifissione del 1801."
+        },
+        {
+          "id": "fact_007",
+          "title": "La cappella di Wiesenhof sopravvisse alla scomparsa della residenza nobiliare",
+          "text": "La cappella della Madonna Addolorata presso Wiesenhof fu costruita tra il 1723 e il 1732 come chiesa di famiglia e sepoltura dei Wicka nell’antica tenuta Braitwiesenhof, detta anche Wickburg. Il palazzo bruciò nel 1805, ma la cappella rimase. Il suo affresco centrale dell’Assunzione e Incoronazione di Maria fu dipinto nel 1740 da Josef Ignaz Mildorfer. La coppia fondatrice riposa in una cripta sotto il pavimento di pietra."
+        },
+        {
+          "id": "fact_008",
+          "title": "Il museo Matschgerer conserva circa 200 maschere di legno",
+          "text": "Tra il 1985 e il 1987 il gruppo Absamer Matschgerer trasformò l’ex caserma dei pompieri di Stainerstraße 1 nella propria sede e in un museo. La collezione comprende circa 200 maschere di legno, costumi, fotografie e altri oggetti del carnevale locale; le maschere più antiche hanno circa 200 anni. Lo Zottler, figura tipica di Absam, porta frange marroni che, secondo un articolo museale tirolese, provenivano dall’ex fabbrica tessile locale Herrburger & Rhomberg."
+        },
+        {
+          "id": "fact_009",
+          "title": "Kraftwerk Halltal: una centrale idroelettrica in funzione dal 1913",
+          "text": "La città di Hall decise nel 1907 di costruire una centrale all’uscita di Halltal; i lavori iniziarono nel 1911 e la prima centrale della regione entrò in funzione nel 1913. Sfrutta l’acqua del Weißenbach e ha un salto lordo di 221 metri. L’impianto attuale dispone di una potenza installata di 1,8 MW ed è stato modernizzato più volte. La storica sala macchine di Walderstraße è tutelata come monumento."
+        },
+        {
+          "id": "fact_010",
+          "title": "La Bettelwurfhütte domina Halltal dal 1894",
+          "text": "La Bettelwurfhütte si trova sul versante meridionale del Großer Bettelwurf, a 2.077 metri di quota. L’edificio in legno fu realizzato tra il 1891 e il 1893, presentato prima all’esposizione regionale di Innsbruck e trasferito nel 1894 nell’attuale posizione alpina. Il rifugio del Club alpino austriaco è una base per escursioni e arrampicate nel Karwendel. Offre 34 posti letto in camere e altri 28 posti in dormitorio comune."
+        },
+        {
+          "id": "fact_011",
+          "title": "L’Alpensöhnehütte è una piccola sosta associativa all’ingresso di Halltal",
+          "text": "L’Alpensöhnehütte si trova nel territorio comunale di Absam a 1.345 metri, circa a metà della salita verso l’Halltaler Zunterkopf. L’associazione Alpensöhne Hall la gestisce da maggio a fine ottobre la domenica e nei giorni festivi, servendo soltanto bevande; non è possibile pernottare. Halltal è chiusa al normale traffico privato. All’ingresso della valle il comune ha realizzato un parcheggio e un’area di sosta."
+        },
+        {
+          "id": "fact_012",
+          "title": "La pista da slittino Runstboden: 1,28 chilometri di curve nel bosco",
+          "text": "La pista da slittino Runstboden, a Halltal, fu realizzata a metà degli anni Ottanta su iniziativa del club locale di slittino, che ancora oggi la cura. Il tracciato misura 1.280 metri e supera un dislivello di 160 metri, con una pendenza media del 13 per cento. Presenta quattro curve e sei curve a S. La lunghezza e il profilo tecnico furono pensati anche per ospitare gare internazionali."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Basiliek van Absam – parochie- en bedevaartskerk van Sint-Michaël",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Een gezicht in een vensterruit maakte van Absam een bedevaartsoord",
+          "text": "Op 17 januari 1797 zag de 18-jarige Rosina Bucher het beeld van een vrouwengezicht in een vensterruit van haar ouderlijk huis. Het beeld werd later vereerd als een Mariaverschijning. Op 24 juni 1797 werd het zogenaamde Gnadenbild overgebracht naar de Sint-Michaëlskerk. De gebeurtenis vormde het begin van de bedevaartstraditie van Absam; kerkelijke bronnen vermelden ook dat zij niet officieel als bovennatuurlijk wonder werd erkend. Op 24 juni 2000 kreeg de kerk de rang van basilica minor."
+        },
+        {
+          "id": "fact_002",
+          "title": "Jakob Stainer: een vioolbouwer van Europese faam",
+          "text": "Jakob Stainer (circa 1617–1683) werd geboren en stierf in Absam. Hij geldt als een van de belangrijkste Europese vioolbouwers van de zeventiende eeuw; zijn instrumenten waren gewild in toonaangevende muziekcentra in Oostenrijk en daarbuiten. In 1656 kocht hij het huis aan de Stainerstraße 7, waar hij tot zijn dood woonde en werkte. Sinds 1880 herinnert een gedenkplaat aan hem. Zijn exacte geboortedatum en bijzonderheden over zijn leertijd zijn niet met zekerheid bekend."
+        },
+        {
+          "id": "fact_003",
+          "title": "Halltal: de zoutmijn die de Tiroler machthebbers in stand hield",
+          "text": "Schriftelijke bronnen verbinden de zoutwinning in Halltal al met het jaar 1232; aanvankelijk werden natuurlijke zoute bronnen benut. De mijn beleefde haar hoogtepunt in de zestiende en zeventiende eeuw en bood werk aan maximaal 500 mijnwerkers, van wie ongeveer de helft in Absam woonde. Moeilijk transport, dalende prijzen en economische veranderingen leidden op 5 augustus 1967 tot sluiting. De mijn gold als het oudste industriële bedrijf van Tirol."
+        },
+        {
+          "id": "fact_004",
+          "title": "Bij Überschalljoch werd al in de dertiende eeuw lood- en zinkerts gewonnen",
+          "text": "Halltal was niet alleen een zoutmijngebied. Volgens de gemeentegeschiedenis werd op de westhelling van Überschalljoch al vanaf de dertiende eeuw lood- en zinkerts gewonnen, samen met calciet en fluoriet. De mijnbouw duurde tot 1490. Een poging om de activiteiten in 1846–1848 te hervatten mislukte; ook in het Lafatschertal werd aan het begin van de zestiende eeuw erts gewonnen. De hoge ligging en het moeilijke vervoer vormden grote hindernissen."
+        },
+        {
+          "id": "fact_005",
+          "title": "St. Magdalena: een klooster gesticht voor mijnwerkers en kluizenaars",
+          "text": "In 1441 stichtte de Haller zoutmeester Hans Frankfurter in Halltal een huis voor boskluizenaars en een kapel, die in 1446 werd ingewijd. In 1448 namen twee nonnen uit het klooster Kürenberg de kluis over; de gemeenschap groeide uiteindelijk tot 24 zusters. De laatste nonnen vertrokken in 1522. Aardbevingen in 1670 en 1689 beschadigden en verwoestten het klooster; de kerk werd in 1690 hersteld en na een nieuwe restauratie in 1946 opnieuw ingewijd, precies 500 jaar na de eerste wijding."
+        },
+        {
+          "id": "fact_006",
+          "title": "De Bergerkapelle markeerde een bijzonder rechtsprivilege voor mijnwerkers",
+          "text": "Bij de ingang van Halltal staat de Bergerkapelle, die het begin van de zogenaamde Freyung markeerde. Binnen dit gebied vielen mijnwerkers buiten de gewone rechtsmacht van de stads- en regionale rechtbanken; alleen de zoutmeester was voor hen bevoegd. De gemeente vermeldt een kleine inscriptie met het jaartal 1335, terwijl het Bundesdenkmalamt de bewaard gebleven kapel in de late zeventiende eeuw dateert. Binnen bevinden zich drie paneelschilderingen en een kruisigingsscène uit 1801."
+        },
+        {
+          "id": "fact_007",
+          "title": "De Wiesenhofkapel overleefde de ondergang van het adellijke landgoed",
+          "text": "De kapel van Onze-Lieve-Vrouw van Smarten bij Wiesenhof werd tussen 1723 en 1732 gebouwd als familiekapel en grafkerk van de familie Wicka op het voormalige landgoed Braitwiesenhof, ook Wickburg genoemd. Het landhuis brandde in 1805 af, maar de kapel bleef behouden. Het centrale fresco van Maria-Tenhemelopneming en Kroning werd in 1740 geschilderd door Josef Ignaz Mildorfer. Het stichtersechtpaar rust in een grafkelder onder de stenen vloer."
+        },
+        {
+          "id": "fact_008",
+          "title": "Het Matschgerermuseum bewaart ongeveer 200 houten maskers",
+          "text": "Tussen 1985 en 1987 bouwde de Absamer Matschgerer-groep de voormalige brandweerkazerne aan de Stainerstraße 1 om tot verenigingsruimte en museum. De collectie omvat ongeveer 200 houten maskers, kostuums, foto’s en andere voorwerpen van het plaatselijke carnaval; de oudste maskers zijn ongeveer 200 jaar oud. De voor Absam kenmerkende Zottler draagt bruine franjes die volgens een Tiroler museumartikel afkomstig zijn van de voormalige plaatselijke textielfabriek Herrburger & Rhomberg."
+        },
+        {
+          "id": "fact_009",
+          "title": "Kraftwerk Halltal: een waterkrachtcentrale in bedrijf sinds 1913",
+          "text": "De stad Hall besloot in 1907 een centrale bij de uitgang van Halltal te bouwen; de werkzaamheden begonnen in 1911 en de eerste centrale in de regio werd in 1913 in gebruik genomen. De installatie benut het water van de Weißenbach en heeft een bruto vervalhoogte van 221 meter. De huidige centrale heeft een geïnstalleerd vermogen van 1,8 MW en is meerdere keren gemoderniseerd. De historische machinehal aan de Walderstraße is beschermd als monument."
+        },
+        {
+          "id": "fact_010",
+          "title": "De Bettelwurfhütte staat sinds 1894 hoog boven Halltal",
+          "text": "De Bettelwurfhütte ligt op de zuidhelling van de Großer Bettelwurf op 2.077 meter hoogte. Het houten gebouw werd tussen 1891 en 1893 vervaardigd, eerst op de regionale tentoonstelling in Innsbruck getoond en in 1894 naar de huidige alpiene locatie verplaatst. De hut van de Oostenrijkse Alpenvereniging is een uitvalsbasis voor wandel- en klimtochten in het Karwendel. Er zijn 34 bedden in kamers en nog eens 28 slaapplaatsen in een gezamenlijke slaapzaal."
+        },
+        {
+          "id": "fact_011",
+          "title": "De Alpensöhnehütte is een kleine verenigingshut bij de ingang van Halltal",
+          "text": "De Alpensöhnehütte ligt op het grondgebied van Absam op 1.345 meter, ongeveer halverwege de klim naar de Halltaler Zunterkopf. De vereniging Alpensöhne Hall beheert de hut van mei tot eind oktober op zondagen en feestdagen; er worden alleen drankjes geserveerd en overnachten is niet mogelijk. Halltal is gesloten voor normaal particulier autoverkeer. Bij de ingang van het dal heeft de gemeente een parkeerplaats en rustvoorzieningen aangelegd."
+        },
+        {
+          "id": "fact_012",
+          "title": "Rodelbaan Runstboden: 1,28 kilometer bochten door het bos",
+          "text": "De rodelbaan Runstboden in Halltal werd halverwege de jaren tachtig op initiatief van de plaatselijke rodelvereniging aangelegd; de vereniging onderhoudt de baan nog steeds. De route is 1.280 meter lang en overbrugt 160 meter hoogteverschil, met een gemiddeld verval van 13 procent. Er zijn vier gewone bochten en zes S-bochten. Door de lengte en het technische profiel is de baan ook geschikt gemaakt voor internationale wedstrijden."
+        }
+      ]
+    }
+  },
+  "status": "validated"
 }
