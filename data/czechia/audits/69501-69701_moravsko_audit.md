@@ -116,18 +116,18 @@ Tyto položky vycházejí z úvodního průzkumu a předchozího částečného 
 - U všech 49 záznamů s obsahem je strukturálně přítomno sedm jazyků `cs,de,en,es,fr,it,nl`; počty faktů a jejich ID se mezi masterem a překlady shodují. **To potvrzuje strukturu, nikoli sémantickou správnost překladů.**
 - Dosavadní přehled kategorií a `map_category` odpovídá enumům v aktuálním `schema.json`; detailní validace se uzavře s lokální kontrolou.
 
-### HIGH — české master texty pod limitem 350 znaků
-- **69612 Hovorany:** fact_002 (287), fact_003 (310), fact_006 (344), fact_007 (338).
-- **69613 Šardice:** fact_003 (346), fact_004 (297), fact_008 (346), fact_009 (328), fact_010 (294), fact_011 (345), fact_012 (344).
-- Podle auditního pravidla doplnit české master texty na minimálně 350 znaků ověřitelnými informacemi; návazné překlady upravit pouze podle změněného významu. Zatím bez zápisu.
+### Vyřešený HIGH nález — české master texty pod limitem 350 znaků
+- **69612 Hovorany:** původně krátké fact_002, fact_003, fact_006 a fact_007 byly doplněny; všechny české master texty nyní splňují minimum 350 znaků.
+- **69613 Šardice:** původně krátké fact_003, fact_004, fact_008–fact_012 byly doplněny; všechny české master texty nyní splňují minimum 350 znaků.
+- Návazné překlady byly zkontrolovány a doplněny podle změněného významu; lokální kontroly B–H jsou uzavřeny (viz níže).
 
 ### Otevřená kontrola poloh
 V řadě existujících faktů je `location=null`. Existující neprázdné souřadnice se nesmí přeměřovat; doplnit lze pouze prázdnou polohu, pokud ji lze přesně a doložitelně určit. Položky se vyhodnotí lokálně při dokončování jednotlivých PSČ.
 
 ## Lokální auditní checkpointy
 
-- **69613 Šardice — délkové opravy provedeny a read-back PASS:** sedm českých master textů bylo doplněno na 364–417 znaků. Upravena odpovídající pole ve všech sedmi jazykových verzích; k faktu o smírčím kameni doplněn obecní územně-plánovací zdroj potvrzující, že dnešní kámen je kopií. Read-back potvrdil všechny délky, zdroje, zachovaný `status=validated` a `data_version=1`. Zbývá kontrola ostatních faktů a překladů PSČ.
-- **69612 Hovorany — obsahové opravy provedeny a read-back PASS:** čtyři české master texty pod 350 znaků byly doplněny na 404–430 znaků. Upravena odpovídající textová pole ve všech sedmi jazykových verzích; do zdrojů kostelního faktu přidán obecní strategický dokument dokládající zvon z roku 1735. Read-back potvrdil délky, zdroje, zachovaný `status=validated` a `data_version=1`. Zbývá sémantická kontrola ostatních faktů a jejich překladů, takže PSČ zatím není uzavřeno.
+- **69613 Šardice — historický délkový checkpoint:** sedm českých master textů bylo doplněno na 364–417 znaků a odpovídající překlady byly upraveny. Následná úplná kontrola faktů a překladů B–H je dokončena; viz závěrečný lokální záznam níže.
+- **69612 Hovorany — historický obsahový checkpoint:** čtyři krátké české master texty byly doplněny na 404–430 znaků a návazné překlady upraveny. Následná úplná sémantická a technická kontrola B–H je dokončena; viz závěrečný lokální záznam níže.
 
 - **69661 Vnorovy — zásadní osobnost doplněna a read-back PASS:** přidán Jan Skácel (1922–1989), rodák narozený ve staré škole ve Vnorovech; doplněn master text 467 znaků a překlad do všech sedmi jazyků. Potvrzeno 9 faktů a 9 překladových položek v každém jazyce. Poloha narození zůstává `null`, protože zdroj určuje historickou budovu, nikoli spolehlivý geobod. Stav zůstává `placeholder`, V1.
 - **69662 Strážnice — tři zásadní turistické mezery doplněny a read-back PASS:** přidán Mezinárodní folklorní festival Strážnice (od 1946), Muzeum vesnice jihovýchodní Moravy / skanzen (1973–1981, 16 ha, více než 60 objektů) a NPR Čertoryje. Čertoryje je vedena pouze zde jako primární záznam, protože oficiální AOPK doporučuje přístup z Lučiny u Tvarožné Lhoty; území přitom zasahuje i do katastrů Kněždub a Hrubá Vrbka. Doplněny souřadnice reprezentativního bodu NPR a přesný bod skanzenu. Všechny tři fakty mají český text nad 350 znaků a překlady v sedmi jazycích. Read-back potvrdil 10 faktů a 10 překladových položek v každém jazyce. Stav zůstává `placeholder`, V1.
