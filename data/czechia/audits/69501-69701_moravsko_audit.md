@@ -113,6 +113,10 @@ Tyto položky vycházejí z úvodního průzkumu a předchozího částečného 
 ### Otevřená kontrola poloh
 V řadě existujících faktů je `location=null`. Existující neprázdné souřadnice se nesmí přeměřovat; doplnit lze pouze prázdnou polohu, pokud ji lze přesně a doložitelně určit. Položky se vyhodnotí lokálně při dokončování jednotlivých PSČ.
 
+## Lokální auditní checkpointy
+
+- **69612 Hovorany — obsahové opravy provedeny a read-back PASS:** čtyři české master texty pod 350 znaků byly doplněny na 404–430 znaků. Upravena odpovídající textová pole ve všech sedmi jazykových verzích; do zdrojů kostelního faktu přidán obecní strategický dokument dokládající zvon z roku 1735. Read-back potvrdil délky, zdroje, zachovaný `status=validated` a `data_version=1`. Zbývá sémantická kontrola ostatních faktů a jejich překladů, takže PSČ zatím není uzavřeno.
+
 ## Dosavadní podklady a otevřené kroky
 - V `data/czechia/audits/` nebyl nalezen existující tahák pro tento rozsah; tento soubor je jediný kanonický tahák pro 69501–69701.
 - V `data/czechia/rework_notes/` existují podklady pro 69611–69619 a 69621; využít jako kontext, nikoli jako náhradu kontroly aktuální DB.
