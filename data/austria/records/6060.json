@@ -1,4 +1,630 @@
 {
   "postcode": "6060",
-  "status": "placeholder"
+  "city": "Hall in Tirol",
+  "district": null,
+  "county": "Innsbruck-Land",
+  "state": "Tirol",
+  "representative_place": "Rathaus a Oberer Stadtplatz, historické centrum Hall in Tirol",
+  "representative_point": {
+    "lat": 47.28194,
+    "lon": 11.50658
+  },
+  "access_point": null,
+  "facts": [
+    {
+      "id": "fact_001",
+      "title": "Hall – město, které vyrostlo na soli",
+      "text": "Hall byl poprvé písemně zmíněn roku 1256. Jeho jméno souvisí se středohornoněmeckým slovem „hal“, označujícím solné provozy. Od 13. století se solanka získávala v Halltalu, dřevěným potrubím vedla do solnice u Innu a zde se odpařovala na sůl. Roku 1303 získal Hall městská práva a stal se jedním z nejvýznamnějších hospodářských center severního Tyrolska. Samotné doly v Halltalu leží mimo PSČ 6060; jejich příběh však vysvětluje vznik a bohatství města.",
+      "category": "history",
+      "priority": "A",
+      "sources": [
+        "https://www.hall-in-tirol.at/Hall-Kompakt/Wissenswertes/Hall-in-der-Geschichte",
+        "https://www.hall-wattens.at/de/hall-in-tirol/info/altstadt-hall-in-tirol.html"
+      ],
+      "location": {
+        "name": "Oberer Stadtplatz – historické jádro Hallu",
+        "address": "Oberer Stadtplatz, 6060 Hall in Tirol, Austria",
+        "lat": 47.28194,
+        "lon": 11.50658,
+        "type": "historic_square",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W66452217"
+      },
+      "map_category": "historic_city"
+    },
+    {
+      "id": "fact_002",
+      "title": "Mincovna Hall a zrod Guldineru",
+      "text": "Roku 1477 přenesl tyrolský arcivévoda Zikmund mincovnu z Merana do Hallu. Zde byl roku 1486 vyražen velký stříbrný Guldiner, předchůdce pozdějšího Taleru, jehož název se rozšířil do mnoha jazyků. Roku 1567 byla mincovna umístěna do pevnostního areálu Burg Hasegg. Hall se stal významným centrem evropského mincovnictví a mechanizované ražby. Dnešní muzeum Münze Hall představuje historii mincovnictví na původním místě; Hall je na předběžném seznamu UNESCO, nikoli na hlavním Seznamu světového dědictví.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.hall-in-tirol.at/Hall-Kompakt/Wissenswertes/Hall-in-der-Geschichte",
+        "https://www.coe.int/en/web/cultural-routes/-/hallag-kommunal-gmbh",
+        "https://whc.unesco.org/en/tentativelists/5801/"
+      ],
+      "location": {
+        "name": "Münze Hall – Burg Hasegg",
+        "address": "Burg Hasegg 6, 6060 Hall in Tirol, Austria",
+        "lat": 47.279481,
+        "lon": 11.506886,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://www.coe.int/en/web/cultural-routes/-/hallag-kommunal-gmbh"
+      },
+      "map_category": "museum"
+    },
+    {
+      "id": "fact_003",
+      "title": "Burg Hasegg a Münzerturm – stráž nad městem a mincovnou",
+      "text": "Burg Hasegg vznikal jako pozdně středověký hradní areál spojený s ochranou solnice, přechodu přes Inn a obchodních cest. Od roku 1567 zde sídlila tyrolská mincovna. Dominantou areálu je Münzerturm, mohutná pozdně gotická věž, a součástí je také Münzertor, poslední dochovaná městská brána Hallu. Hrad dnes tvoří historické prostředí muzea Münze Hall a připomíná dobu, kdy Hall patřil k významným hospodářským centrům habsburského Tyrolska.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.hall-wattens.at/de/hall-in-tirol/info/altstadt-hall-in-tirol.html",
+        "https://www.coe.int/en/web/cultural-routes/-/hallag-kommunal-gmbh"
+      ],
+      "location": {
+        "name": "Burg Hasegg a Münzerturm",
+        "address": "Burg Hasegg 6, 6060 Hall in Tirol, Austria",
+        "lat": 47.27956,
+        "lon": 11.50746,
+        "type": "castle",
+        "accuracy": "exact",
+        "source": "https://www.burgenwelt.org/oesterreich/hasegg/object.php"
+      },
+      "map_category": "castle"
+    },
+    {
+      "id": "fact_004",
+      "title": "Pfarrkirche St. Nikolaus – gotická dominanta starého Hallu",
+      "text": "Kostel svatého Mikuláše byl v Hallu poprvé písemně doložen a vysvěcen roku 1281. Rostoucí solné město potřebovalo větší chrám, proto byl kostel v první polovině 15. století rozšířen do podoby pozdně gotické halové stavby. Po zemětřesení roku 1670 získala věž barokní cibulovou báň a v 18. století byl barokně upraven také interiér. Výzdoba zahrnuje fresky dvorního malíře Adama Mölka a hlavní oltář spojený s vlámským malířem Erasmussem Quellinem.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://www.hall-wattens.at/de/hall-in-tirol/info/pfarrkirche-st-nikolaus.html",
+        "https://www.hall-in-tirol.at/Hall-Kompakt/Wissenswertes/Hall-in-der-Geschichte"
+      ],
+      "location": {
+        "name": "Stadtpfarrkirche St. Nikolaus",
+        "address": "Pfarrplatz 1, 6060 Hall in Tirol, Austria",
+        "lat": 47.28158,
+        "lon": 11.50676,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/de/W47698398"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_005",
+      "title": "Heiligkreuz – kostel s freskou Klanění Tří králů z roku 1443",
+      "text": "Heiligkreuz je samostatná historická místní část Hallu, nikoli obec Thaur. Kostel zde byl poprvé písemně zmíněn roku 1420. Podle místního podání získalo místo jméno podle kříže, který byl nalezen v nivě Haller Au a stal se předmětem úcty. Při restaurování roku 1966 byly odkryty cenné gotické a renesanční nástěnné malby. Zvlášť významná je freska Klanění Tří králů, datovaná rokem 1443 a řazená k okruhu brixenské malířské školy.",
+      "category": "heritage_and_monuments",
+      "priority": "A",
+      "sources": [
+        "https://pfarre-hall.at/at/pfarrgemeinde/unsere_kirchen/heiligkreuz.php"
+      ],
+      "location": {
+        "name": "Heiligkreuzkirche",
+        "address": "Heiligkreuz, 6060 Hall in Tirol, Austria",
+        "lat": 47.28703,
+        "lon": 11.49406,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/35530408"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_006",
+      "title": "Allerheiligenkirche – jezuitský kostel a živá tradice gardy",
+      "text": "Bývalý jezuitský kostel v Hallu byl postaven v letech 1608–1610 a vysvěcen roku 1610 jako součást jezuitského kolegia. Po zrušení jezuitského řádu roku 1773 přešel kostel do správy městské farnosti. Dnes je domovem Partisaner Garde zu Hall. Tato sakramentská garda doprovází při náboženských procesích Nejsvětější svátost v historickém oděvu inspirovaném španělským dvorem. Tyrolské Sakramentsgarden, včetně tradice v Hallu, jsou od roku 2013 zapsány v rakouském národním seznamu nehmotného kulturního dědictví UNESCO.",
+      "category": "culture_and_industry",
+      "priority": "A",
+      "sources": [
+        "https://www.unesco.at/kultur/immaterielles-kulturerbe/verzeichnis/element/sakramentsgarden-in-tirol",
+        "https://www.partisanergarde.at/",
+        "https://erdteilallegorien.univie.ac.at/orte/hall-tirol-pb-innsbruck-land?language=de"
+      ],
+      "location": {
+        "name": "Allerheiligenkirche / bývalý jezuitský kostel",
+        "address": "Schulgasse 4, 6060 Hall in Tirol, Austria",
+        "lat": 47.28152,
+        "lon": 11.51004,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/de/W64801554"
+      },
+      "map_category": "religious_site"
+    },
+    {
+      "id": "fact_007",
+      "title": "Bergbaumuseum – podzemní svět soli představený ve městě",
+      "text": "Bergbaumuseum Hall připomíná solné doly v Halltalu, které po staletí živily hospodářství města. Muzeum v historickém městském domě pomocí důlních chodeb, výdřevy, nástrojů a modelů přibližuje práci horníků i technologii dobývání a zpracování soli. Důležité je geografické rozlišení: muzeum leží v Hallu v PSČ 6060, zatímco vlastní historické štoly a těžební oblast se nacházejí v Halltalu mimo toto PSČ.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "https://www.hall-in-tirol.at/Hall-Kompakt/Sehenswuerdigkeiten",
+        "https://www.hall-wattens.at/de/hall-in-tirol/info/altstadt-hall-in-tirol.html"
+      ],
+      "location": {
+        "name": "Bergbaumuseum Hall",
+        "address": "Fürstengasse 2, 6060 Hall in Tirol, Austria",
+        "lat": 47.2811,
+        "lon": 11.50782,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/N1604290323"
+      },
+      "map_category": "museum"
+    },
+    {
+      "id": "fact_008",
+      "title": "Klocker Museum – rakouské umění po roce 1945",
+      "text": "Klocker Museum uchovává soukromou sbírku, kterou založili Emmy a Wolfgang Klockerovi. Jejím jádrem je rakouské a tyrolské umění po roce 1945; kolekce zahrnuje přibližně 1 200 děl a dále se rozšiřuje. Muzeum v centru Hallu propojuje poválečné umění s aktuální tvorbou prostřednictvím tematických výstav a uměleckých cen. Je tak současnou kulturní protiváhou středověkých a raně novověkých památek města.",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "sources": [
+        "https://www.klockermuseum.at/de/",
+        "https://www.klockermuseum.at/en/art-collection/year/"
+      ],
+      "location": {
+        "name": "Klocker Museum",
+        "address": "Unterer Stadtplatz 5, 6060 Hall in Tirol, Austria",
+        "lat": 47.280554,
+        "lon": 11.506031,
+        "type": "museum",
+        "accuracy": "exact",
+        "source": "https://www.outdooractive.com/de/poi/hall-wattens/klocker-museum/808752692/"
+      },
+      "map_category": "museum"
+    }
+  ],
+  "photo": null,
+  "verification": {
+    "plz_source": "Österreichische Post Filialliste 2025 potvrzuje Filiale 6060 na Krippgasse 7 v Hall in Tirol. Statistik Austria, Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Tirol (03.09.2026) potvrzuje adresní rozsah 6060 v politické obci Hall in Tirol (Ortschaften Hall in Tirol a Heiligkreuz) a také ulicové záznamy Loretto-Umgebung a Innsbrucker Straße v obci Thaur. Fakta jsou mapována pouze na konkrétní místa s doloženou adresou 6060 v Hallu a Heiligkreuz.",
+    "geographic_test_data": true,
+    "access_point_verified": false,
+    "postcode_authority": "Österreichische Post; Statistik Austria; BEV Adressregister je autoritativní zdroj pro přesné adresní body, avšak jednotlivá čísla domů v thaurerských úsecích nebyla při tomto reworku ověřena.",
+    "postcode_source_dataset": "Österreichische Post Filialliste 2025; Statistik Austria Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Tirol",
+    "postcode_source_release": "Austrian Post Filialliste 2025; Statistik Austria Tirol directory dated 03.09.2026",
+    "postcode_source_checked_at": "2026-12-06",
+    "postcode_conflict": true,
+    "postcode_conflict_note": "Statistik Austria uvádí 6060 pro Hall in Tirol a Heiligkreuz a současně pro ulicové záznamy Loretto-Umgebung a Innsbrucker Straße v politické obci Thaur. Loretto-Umgebung je v Thaur současně evidována také s 6065, což ukazuje na rozdělené/rozsahově smíšené adresní přiřazení. Přesná čísla domů a hranice úseků nebyly ověřeny v BEV. Produkční fakta proto obsahují pouze konkrétní objekty s doloženou adresou 6060 v Hallu a Heiligkreuz; žádný objekt v thaurerských úsecích není bez adresního důkazu přiřazen.",
+    "delivery_office_note": "Österreichische Post Filialliste 2025 uvádí Filiale 6060 na Krippgasse 7, Hall in Tirol. Hlavičkové city je Hall in Tirol. Access point zůstává null, protože přesná přístupová souřadnice pobočky nebyla ověřena z primárního adresního zdroje.",
+    "postcode_override_reason": null,
+    "geographic_authority": "Statistik Austria Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Tirol; BEV Adressregister jako autoritativní registr přesných adresních bodů a přístupových souřadnic."
+  },
+  "sources": [
+    {
+      "title": "Österreichische Post – Filialliste 2025",
+      "url": "https://assets.post.at/-/media/Dokumente/De/Privat/Filialen/Sodapop-Filialliste-2025.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Statistik Austria – Gemeinde-, Ortschafts-, Straßen- und PLZ-Verzeichnis Tirol (03.09.2026)",
+      "url": "https://www.statistik.at/verzeichnis/strassenliste/gemplzstr_7.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Land Tirol – Stadtgemeinde Hall in Tirol",
+      "url": "https://www.tirol.gv.at/gemeinden/gemeinde/70354/",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Hall in Tirol – Hall in der Geschichte",
+      "url": "https://www.hall-in-tirol.at/Hall-Kompakt/Wissenswertes/Hall-in-der-Geschichte",
+      "type": "official"
+    },
+    {
+      "title": "Stadt Hall in Tirol – Sehenswürdigkeiten",
+      "url": "https://www.hall-in-tirol.at/Hall-Kompakt/Sehenswuerdigkeiten",
+      "type": "official"
+    },
+    {
+      "title": "Hall-Wattens Tourismus – Historische Altstadt Hall in Tirol",
+      "url": "https://www.hall-wattens.at/de/hall-in-tirol/info/altstadt-hall-in-tirol.html",
+      "type": "regional"
+    },
+    {
+      "title": "Hall-Wattens Tourismus – Pfarrkirche St. Nikolaus",
+      "url": "https://www.hall-wattens.at/de/hall-in-tirol/info/pfarrkirche-st-nikolaus.html",
+      "type": "regional"
+    },
+    {
+      "title": "Pfarre Hall – Heiligkreuz",
+      "url": "https://pfarre-hall.at/at/pfarrgemeinde/unsere_kirchen/heiligkreuz.php",
+      "type": "official"
+    },
+    {
+      "title": "Österreichische UNESCO-Kommission – Sakramentsgarden in Tirol",
+      "url": "https://www.unesco.at/kultur/immaterielles-kulturerbe/verzeichnis/element/sakramentsgarden-in-tirol",
+      "type": "official"
+    },
+    {
+      "title": "Partisaner Garde zu Hall",
+      "url": "https://www.partisanergarde.at/",
+      "type": "primary"
+    },
+    {
+      "title": "Universität Wien – Allerheiligenkirche / Jesuitenkirche Hall",
+      "url": "https://erdteilallegorien.univie.ac.at/orte/hall-tirol-pb-innsbruck-land?language=de",
+      "type": "university"
+    },
+    {
+      "title": "Klocker Museum – Sammlung und Besuch",
+      "url": "https://www.klockermuseum.at/de/",
+      "type": "museum"
+    },
+    {
+      "title": "Klocker Museum – Art Collection",
+      "url": "https://www.klockermuseum.at/en/art-collection/year/",
+      "type": "museum"
+    },
+    {
+      "title": "Council of Europe – Münze Hall / Via Habsburg",
+      "url": "https://www.coe.int/en/web/cultural-routes/-/hallag-kommunal-gmbh",
+      "type": "official"
+    },
+    {
+      "title": "Mapcarta / OSM – Rathaus Hall",
+      "url": "https://mapcarta.com/W66452217",
+      "type": "other"
+    },
+    {
+      "title": "Burgenwelt – Burg Hasegg",
+      "url": "https://www.burgenwelt.org/oesterreich/hasegg/object.php",
+      "type": "specialist"
+    },
+    {
+      "title": "Mapcarta / OSM – Stadtpfarrkirche St. Nikolaus",
+      "url": "https://mapcarta.com/de/W47698398",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OSM – Heiligkreuz",
+      "url": "https://mapcarta.com/35530408",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OSM – Jesuitenkirche",
+      "url": "https://mapcarta.com/de/W64801554",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OSM – Bergbaumuseum Hall",
+      "url": "https://mapcarta.com/N1604290323",
+      "type": "other"
+    },
+    {
+      "title": "Mapcarta / OSM – Salzlager Hall",
+      "url": "https://mapcarta.com/de/W30250635",
+      "type": "other"
+    },
+    {
+      "title": "Outdooractive – Klocker Museum",
+      "url": "https://www.outdooractive.com/de/poi/hall-wattens/klocker-museum/808752692/",
+      "type": "regional"
+    }
+  ],
+  "translations": {
+    "cs": {
+      "representative_place": "Rathaus a Oberer Stadtplatz, historické centrum Hall in Tirol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hall – město, které vyrostlo na soli",
+          "text": "Hall byl poprvé písemně zmíněn roku 1256. Jeho jméno souvisí se středohornoněmeckým slovem „hal“, označujícím solné provozy. Od 13. století se solanka získávala v Halltalu, dřevěným potrubím vedla do solnice u Innu a zde se odpařovala na sůl. Roku 1303 získal Hall městská práva a stal se jedním z nejvýznamnějších hospodářských center severního Tyrolska. Samotné doly v Halltalu leží mimo PSČ 6060; jejich příběh však vysvětluje vznik a bohatství města."
+        },
+        {
+          "id": "fact_002",
+          "title": "Mincovna Hall a zrod Guldineru",
+          "text": "Roku 1477 přenesl tyrolský arcivévoda Zikmund mincovnu z Merana do Hallu. Zde byl roku 1486 vyražen velký stříbrný Guldiner, předchůdce pozdějšího Taleru, jehož název se rozšířil do mnoha jazyků. Roku 1567 byla mincovna umístěna do pevnostního areálu Burg Hasegg. Hall se stal významným centrem evropského mincovnictví a mechanizované ražby. Dnešní muzeum Münze Hall představuje historii mincovnictví na původním místě; Hall je na předběžném seznamu UNESCO, nikoli na hlavním Seznamu světového dědictví."
+        },
+        {
+          "id": "fact_003",
+          "title": "Burg Hasegg a Münzerturm – stráž nad městem a mincovnou",
+          "text": "Burg Hasegg vznikal jako pozdně středověký hradní areál spojený s ochranou solnice, přechodu přes Inn a obchodních cest. Od roku 1567 zde sídlila tyrolská mincovna. Dominantou areálu je Münzerturm, mohutná pozdně gotická věž, a součástí je také Münzertor, poslední dochovaná městská brána Hallu. Hrad dnes tvoří historické prostředí muzea Münze Hall a připomíná dobu, kdy Hall patřil k významným hospodářským centrům habsburského Tyrolska."
+        },
+        {
+          "id": "fact_004",
+          "title": "Pfarrkirche St. Nikolaus – gotická dominanta starého Hallu",
+          "text": "Kostel svatého Mikuláše byl v Hallu poprvé písemně doložen a vysvěcen roku 1281. Rostoucí solné město potřebovalo větší chrám, proto byl kostel v první polovině 15. století rozšířen do podoby pozdně gotické halové stavby. Po zemětřesení roku 1670 získala věž barokní cibulovou báň a v 18. století byl barokně upraven také interiér. Výzdoba zahrnuje fresky dvorního malíře Adama Mölka a hlavní oltář spojený s vlámským malířem Erasmussem Quellinem."
+        },
+        {
+          "id": "fact_005",
+          "title": "Heiligkreuz – kostel s freskou Klanění Tří králů z roku 1443",
+          "text": "Heiligkreuz je samostatná historická místní část Hallu, nikoli obec Thaur. Kostel zde byl poprvé písemně zmíněn roku 1420. Podle místního podání získalo místo jméno podle kříže, který byl nalezen v nivě Haller Au a stal se předmětem úcty. Při restaurování roku 1966 byly odkryty cenné gotické a renesanční nástěnné malby. Zvlášť významná je freska Klanění Tří králů, datovaná rokem 1443 a řazená k okruhu brixenské malířské školy."
+        },
+        {
+          "id": "fact_006",
+          "title": "Allerheiligenkirche – jezuitský kostel a živá tradice gardy",
+          "text": "Bývalý jezuitský kostel v Hallu byl postaven v letech 1608–1610 a vysvěcen roku 1610 jako součást jezuitského kolegia. Po zrušení jezuitského řádu roku 1773 přešel kostel do správy městské farnosti. Dnes je domovem Partisaner Garde zu Hall. Tato sakramentská garda doprovází při náboženských procesích Nejsvětější svátost v historickém oděvu inspirovaném španělským dvorem. Tyrolské Sakramentsgarden, včetně tradice v Hallu, jsou od roku 2013 zapsány v rakouském národním seznamu nehmotného kulturního dědictví UNESCO."
+        },
+        {
+          "id": "fact_007",
+          "title": "Bergbaumuseum – podzemní svět soli představený ve městě",
+          "text": "Bergbaumuseum Hall připomíná solné doly v Halltalu, které po staletí živily hospodářství města. Muzeum v historickém městském domě pomocí důlních chodeb, výdřevy, nástrojů a modelů přibližuje práci horníků i technologii dobývání a zpracování soli. Důležité je geografické rozlišení: muzeum leží v Hallu v PSČ 6060, zatímco vlastní historické štoly a těžební oblast se nacházejí v Halltalu mimo toto PSČ."
+        },
+        {
+          "id": "fact_008",
+          "title": "Klocker Museum – rakouské umění po roce 1945",
+          "text": "Klocker Museum uchovává soukromou sbírku, kterou založili Emmy a Wolfgang Klockerovi. Jejím jádrem je rakouské a tyrolské umění po roce 1945; kolekce zahrnuje přibližně 1 200 děl a dále se rozšiřuje. Muzeum v centru Hallu propojuje poválečné umění s aktuální tvorbou prostřednictvím tematických výstav a uměleckých cen. Je tak současnou kulturní protiváhou středověkých a raně novověkých památek města."
+        }
+      ]
+    },
+    "de": {
+      "representative_place": "Rathaus und Oberer Stadtplatz in der historischen Altstadt von Hall in Tirol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hall – eine Stadt, die durch Salz reich wurde",
+          "text": "Hall wurde 1256 erstmals urkundlich erwähnt. Der Name geht auf das mittelhochdeutsche Wort „hal“ für Salinen zurück. Seit dem 13. Jahrhundert wurde die Sole im Halltal gewonnen, durch eine hölzerne Leitung zur Saline am Inn geführt und dort zu Salz gesotten. 1303 erhielt Hall das Stadtrecht und entwickelte sich zu einem der wichtigsten Wirtschaftszentren Nordtirols. Die Bergwerke im Halltal liegen außerhalb der PLZ 6060; ihre Geschichte erklärt jedoch die Entstehung und den Wohlstand der Stadt."
+        },
+        {
+          "id": "fact_002",
+          "title": "Die Münze Hall und die Entstehung des Guldiners",
+          "text": "1477 verlegte Erzherzog Sigismund die landesfürstliche Münzstätte von Meran nach Hall. 1486 wurde hier der große Silberguldiner geprägt, ein Vorläufer des späteren Talers. 1567 zog die Münzstätte in die Burg Hasegg um. Hall wurde zu einem wichtigen Zentrum der europäischen Münzprägung und mechanisierten Prägetechnik. Das Museum Münze Hall erzählt diese Geschichte am historischen Standort; Hall steht auf der UNESCO-Tentativliste, nicht auf der Welterbeliste."
+        },
+        {
+          "id": "fact_003",
+          "title": "Burg Hasegg und Münzerturm – Schutz von Stadt und Münze",
+          "text": "Burg Hasegg entstand als spätmittelalterliche Anlage zum Schutz der Saline, des Innübergangs und der Handelswege. Seit 1567 befand sich hier die Tiroler Münzstätte. Wahrzeichen ist der spätgotische Münzerturm; zum Komplex gehört auch das Münzertor, das letzte erhaltene Stadttor von Hall. Heute bildet die Burg den historischen Rahmen des Museums Münze Hall."
+        },
+        {
+          "id": "fact_004",
+          "title": "Pfarrkirche St. Nikolaus – gotisches Wahrzeichen der Altstadt",
+          "text": "Die Kirche des heiligen Nikolaus ist in Hall erstmals 1281 urkundlich belegt und geweiht worden. Die wachsende Salinenstadt benötigte einen größeren Sakralbau; deshalb wurde die Kirche in der ersten Hälfte des 15. Jahrhunderts zu einer spätgotischen Hallenkirche erweitert. Nach dem Erdbeben von 1670 erhielt der Turm eine barocke Zwiebelhaube, im 18. Jahrhundert wurde auch der Innenraum barockisiert. Zur Ausstattung gehören Fresken des Hofmalers Adam Mölk."
+        },
+        {
+          "id": "fact_005",
+          "title": "Heiligkreuz – Kirche mit einer Anbetung der Könige von 1443",
+          "text": "Heiligkreuz ist ein eigener historischer Ortsteil von Hall, nicht die Gemeinde Thaur. Die Kirche wurde 1420 erstmals urkundlich erwähnt. Der Überlieferung nach erhielt der Ort seinen Namen von einem Kruzifix, das in der Haller Au angeschwemmt und anschließend verehrt wurde. Bei der Restaurierung 1966 kamen wertvolle gotische und renaissancezeitliche Fresken zum Vorschein. Besonders bedeutend ist die auf 1443 datierte Anbetung der Könige aus dem Umkreis der Brixner Schule."
+        },
+        {
+          "id": "fact_006",
+          "title": "Allerheiligenkirche – Jesuitenkirche und lebendige Gardetradition",
+          "text": "Die ehemalige Jesuitenkirche in Hall wurde 1608–1610 errichtet und 1610 geweiht. Nach der Aufhebung des Jesuitenordens 1773 ging sie an die Stadtpfarre über. Heute ist sie die Heimstätte der Partisaner Garde zu Hall. Diese Sakramentsgarde begleitet bei Prozessionen das Allerheiligste und trägt historische, vom spanischen Hof inspirierte Kleidung. Die Tiroler Sakramentsgarden stehen seit 2013 im österreichischen Verzeichnis des immateriellen Kulturerbes."
+        },
+        {
+          "id": "fact_007",
+          "title": "Bergbaumuseum – die Welt des Salzes im Stadtzentrum",
+          "text": "Das Bergbaumuseum Hall erinnert an die Salzbergwerke im Halltal, die über Jahrhunderte den Wohlstand der Stadt begründeten. In einem historischen Stadthaus veranschaulicht das Museum mit nachgebildeten Stollen, Werkzeugen und Modellen die Arbeit der Bergleute sowie die Technik der Salzgewinnung und -verarbeitung. Das Museum liegt in Hall innerhalb der PLZ 6060; die historischen Stollen im Halltal liegen außerhalb."
+        },
+        {
+          "id": "fact_008",
+          "title": "Klocker Museum – österreichische Kunst seit 1945",
+          "text": "Das Klocker Museum bewahrt eine Privatsammlung von Emmy und Wolfgang Klocker. Im Mittelpunkt steht österreichische und Tiroler Kunst nach 1945; die Sammlung umfasst rund 1.200 Werke und wächst weiter. Mit wechselnden Ausstellungen und Kunstpreisen verbindet das Museum im Zentrum von Hall Nachkriegskunst mit aktuellen künstlerischen Positionen."
+        }
+      ]
+    },
+    "en": {
+      "representative_place": "Rathaus and Oberer Stadtplatz in the historic centre of Hall in Tirol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hall – a town built on salt",
+          "text": "Hall was first mentioned in a document in 1256. Its name is linked to the Middle High German word “hal”, referring to salt works. From the 13th century, brine was extracted in Halltal, carried through wooden pipes to the saltworks by the Inn and boiled down into salt. Hall received town privileges in 1303 and became one of North Tyrol’s major economic centres. The mines in Halltal lie outside postcode 6060, but their history explains the town’s origins and prosperity."
+        },
+        {
+          "id": "fact_002",
+          "title": "The Hall Mint and the birth of the Guldiner",
+          "text": "In 1477 Archduke Sigismund moved the princely mint from Merano to Hall. In 1486 the large silver Guldiner was struck here, a forerunner of the later thaler. In 1567 the mint moved into Hasegg Castle. Hall became a major centre of European coinage and mechanised minting technology. The Münze Hall museum tells this story at the historic site; Hall is on UNESCO’s Tentative List, not the World Heritage List."
+        },
+        {
+          "id": "fact_003",
+          "title": "Hasegg Castle and the Mint Tower",
+          "text": "Hasegg Castle developed as a late-medieval fortified complex protecting the saltworks, the crossing of the Inn and trade routes. From 1567 it housed the Tyrolean mint. Its landmark is the late-Gothic Mint Tower, and the complex also includes the Münzertor, the last surviving town gate of Hall. Today the castle provides the historic setting for the Münze Hall museum."
+        },
+        {
+          "id": "fact_004",
+          "title": "St Nicholas Parish Church – a Gothic landmark",
+          "text": "The church of St Nicholas was first documented and consecrated in Hall in 1281. As the salt town grew, it needed a larger church, and the building was expanded into a late-Gothic hall church in the first half of the 15th century. After the 1670 earthquake, its tower received a Baroque onion dome, and the interior was remodelled in the 18th century. Its decoration includes frescoes by court painter Adam Mölk."
+        },
+        {
+          "id": "fact_005",
+          "title": "Heiligkreuz – a church with a 1443 Adoration of the Magi",
+          "text": "Heiligkreuz is a distinct historic locality within Hall, not the municipality of Thaur. Its church was first mentioned in 1420. Local tradition says the place took its name from a crucifix washed ashore in the Haller Au floodplain and subsequently venerated. Restoration in 1966 uncovered valuable Gothic and Renaissance wall paintings. Particularly important is the Adoration of the Magi, dated 1443 and associated with the Brixen school."
+        },
+        {
+          "id": "fact_006",
+          "title": "All Saints’ Church – a Jesuit church and a living guard tradition",
+          "text": "Hall’s former Jesuit church was built between 1608 and 1610 and consecrated in 1610. After the Jesuit order was suppressed in 1773, it passed to the town parish. Today it is home to the Partisaner Garde zu Hall. This sacramental guard accompanies the Blessed Sacrament during processions, wearing historic dress inspired by the Spanish court. The Tyrolean sacramental guards have been listed in Austria’s national inventory of intangible cultural heritage since 2013."
+        },
+        {
+          "id": "fact_007",
+          "title": "The Mining Museum – the world of salt in the town",
+          "text": "The Hall Mining Museum recalls the salt mines in Halltal, which sustained the town’s economy for centuries. Housed in a historic town building, it uses recreated mine galleries, tools and models to explain miners’ work and the technology of salt extraction and processing. The museum is in Hall within postcode 6060, while the historic tunnels in Halltal are outside it."
+        },
+        {
+          "id": "fact_008",
+          "title": "Klocker Museum – Austrian art after 1945",
+          "text": "The Klocker Museum preserves a private collection founded by Emmy and Wolfgang Klocker. Its core is Austrian and Tyrolean art created after 1945; the collection contains around 1,200 works and continues to grow. Through changing exhibitions and art awards, the museum connects post-war art with contemporary artistic practice."
+        }
+      ]
+    },
+    "es": {
+      "representative_place": "El ayuntamiento y Oberer Stadtplatz, en el casco histórico de Hall in Tirol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hall, una ciudad nacida de la sal",
+          "text": "Hall aparece mencionado por primera vez en un documento de 1256. Su nombre está relacionado con la palabra del alto alemán medio «hal», que designaba las instalaciones salineras. Desde el siglo XIII, la salmuera se extraía en Halltal, se conducía por tuberías de madera hasta las salinas junto al Inn y allí se evaporaba. En 1303 Hall recibió derechos de ciudad y se convirtió en uno de los principales centros económicos del Tirol del Norte. Las minas de Halltal están fuera del código postal 6060, pero su historia explica el origen de la ciudad."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Casa de la Moneda de Hall y el Guldiner",
+          "text": "En 1477 el archiduque Segismundo trasladó la ceca de Merano a Hall. En 1486 se acuñó aquí el gran Guldiner de plata, precursor del tálero. En 1567 la ceca se trasladó al castillo de Hasegg. Hall se convirtió en un centro importante de la moneda europea y de la acuñación mecanizada. El museo Münze Hall cuenta hoy esta historia en el lugar histórico; Hall figura en la Lista Indicativa de la UNESCO, no en la Lista del Patrimonio Mundial."
+        },
+        {
+          "id": "fact_003",
+          "title": "Castillo de Hasegg y Torre de la Moneda",
+          "text": "El castillo de Hasegg se desarrolló como fortaleza bajomedieval para proteger las salinas, el cruce del Inn y las rutas comerciales. Desde 1567 albergó la ceca tirolesa. Destaca la Torre de la Moneda, de estilo gótico tardío, y la Münzertor, la última puerta urbana conservada de Hall. Hoy el castillo alberga el museo Münze Hall."
+        },
+        {
+          "id": "fact_004",
+          "title": "Iglesia parroquial de San Nicolás",
+          "text": "La iglesia de San Nicolás aparece documentada y consagrada en Hall en 1281. Al crecer la ciudad salinera, fue ampliada en la primera mitad del siglo XV hasta adquirir la forma de iglesia gótica de salón. Tras el terremoto de 1670, la torre recibió una cúpula barroca y el interior fue reformado en el siglo XVIII. La decoración incluye frescos del pintor de corte Adam Mölk."
+        },
+        {
+          "id": "fact_005",
+          "title": "Heiligkreuz y el fresco de la Adoración de los Reyes Magos de 1443",
+          "text": "Heiligkreuz es una localidad histórica de Hall, no el municipio de Thaur. Su iglesia aparece mencionada por primera vez en 1420. Según la tradición, el lugar recibió su nombre de un crucifijo arrastrado por las aguas hasta la llanura de Haller Au y venerado después. La restauración de 1966 descubrió frescos góticos y renacentistas; destaca la Adoración de los Reyes Magos de 1443, vinculada a la escuela de Brixen."
+        },
+        {
+          "id": "fact_006",
+          "title": "Iglesia de Todos los Santos: templo jesuita y tradición de la guardia",
+          "text": "La antigua iglesia jesuita de Hall se construyó entre 1608 y 1610 y fue consagrada en 1610. Tras la supresión de la orden en 1773, pasó a la parroquia de la ciudad. Hoy es la sede de la Partisaner Garde zu Hall, que acompaña al Santísimo Sacramento durante las procesiones con indumentaria histórica inspirada en la corte española. Las guardias sacramentales tirolesas figuran desde 2013 en el inventario austríaco del patrimonio cultural inmaterial."
+        },
+        {
+          "id": "fact_007",
+          "title": "Museo de la Minería: el mundo de la sal en la ciudad",
+          "text": "El Museo de la Minería de Hall recuerda las minas de sal de Halltal, que durante siglos sostuvieron la economía local. En una casa histórica presenta galerías reconstruidas, herramientas y maquetas que explican el trabajo minero y la extracción de sal. El museo está dentro del código postal 6060; las galerías históricas de Halltal quedan fuera."
+        },
+        {
+          "id": "fact_008",
+          "title": "Klocker Museum: arte austríaco después de 1945",
+          "text": "El Klocker Museum conserva una colección privada fundada por Emmy y Wolfgang Klocker. Su núcleo es el arte austríaco y tirolés posterior a 1945; reúne alrededor de 1.200 obras y sigue creciendo. Mediante exposiciones temporales y premios artísticos, conecta el arte de posguerra con la creación contemporánea."
+        }
+      ]
+    },
+    "fr": {
+      "representative_place": "L’hôtel de ville et l’Oberer Stadtplatz, dans le centre historique de Hall in Tirol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hall, une ville née du sel",
+          "text": "Hall est mentionnée pour la première fois dans un document en 1256. Son nom est lié au moyen haut allemand « hal », qui désignait les installations salines. À partir du XIIIe siècle, la saumure était extraite dans la vallée de Halltal, acheminée par une conduite en bois jusqu’aux salines près de l’Inn, puis évaporée. En 1303, Hall obtint le statut de ville et devint un centre économique majeur du nord du Tyrol. Les mines de Halltal sont hors du code postal 6060, mais leur histoire explique la naissance de la ville."
+        },
+        {
+          "id": "fact_002",
+          "title": "La Monnaie de Hall et le Guldiner",
+          "text": "En 1477, l’archiduc Sigismond transféra l’atelier monétaire de Merano à Hall. En 1486, on y frappa le grand Guldiner d’argent, précurseur du thaler. En 1567, l’atelier fut installé dans le château de Hasegg. Hall devint un centre important de la monnaie européenne et de la frappe mécanisée. Le musée Münze Hall raconte cette histoire sur le site historique ; Hall figure sur la liste indicative de l’UNESCO, et non sur la Liste du patrimoine mondial."
+        },
+        {
+          "id": "fact_003",
+          "title": "Le château de Hasegg et la Tour de la Monnaie",
+          "text": "Le château de Hasegg s’est développé comme une forteresse de la fin du Moyen Âge destinée à protéger les salines, le passage de l’Inn et les routes commerciales. À partir de 1567, il abrita l’atelier monétaire tyrolien. Son emblème est la Tour de la Monnaie gothique tardive ; l’ensemble comprend aussi la Münzertor, dernière porte de ville conservée à Hall. Le château accueille aujourd’hui le musée Münze Hall."
+        },
+        {
+          "id": "fact_004",
+          "title": "L’église paroissiale Saint-Nicolas",
+          "text": "L’église Saint-Nicolas est attestée et consacrée à Hall en 1281. La ville saline en croissance avait besoin d’un édifice plus vaste ; l’église fut agrandie en église-halle gothique tardive dans la première moitié du XVe siècle. Après le séisme de 1670, sa tour reçut un bulbe baroque et l’intérieur fut remanié au XVIIIe siècle. Le décor comprend des fresques du peintre de cour Adam Mölk."
+        },
+        {
+          "id": "fact_005",
+          "title": "Heiligkreuz et la fresque de l’Adoration des mages de 1443",
+          "text": "Heiligkreuz est une localité historique de Hall, et non la commune de Thaur. Son église est mentionnée pour la première fois en 1420. Selon la tradition, le lieu doit son nom à un crucifix apporté par les eaux dans la plaine de Haller Au, puis vénéré. La restauration de 1966 révéla des fresques gothiques et Renaissance, notamment l’Adoration des mages datée de 1443 et rattachée à l’école de Brixen."
+        },
+        {
+          "id": "fact_006",
+          "title": "L’église de Tous-les-Saints, ancienne église jésuite et tradition de la garde",
+          "text": "L’ancienne église jésuite de Hall fut construite entre 1608 et 1610 et consacrée en 1610. Après la suppression de l’ordre en 1773, elle passa à la paroisse de la ville. Elle est aujourd’hui le siège de la Partisaner Garde zu Hall, qui accompagne le Saint-Sacrement lors des processions en costume historique inspiré de la cour espagnole. Les gardes sacramentelles du Tyrol figurent depuis 2013 dans l’inventaire autrichien du patrimoine culturel immatériel."
+        },
+        {
+          "id": "fact_007",
+          "title": "Le musée minier, le monde du sel présenté en ville",
+          "text": "Le musée minier de Hall rappelle les mines de sel de Halltal, qui ont soutenu l’économie de la ville pendant des siècles. Installé dans une maison historique, il présente des galeries reconstituées, des outils et des maquettes expliquant le travail des mineurs et l’extraction du sel. Le musée se trouve dans le code postal 6060, tandis que les galeries historiques de Halltal sont à l’extérieur."
+        },
+        {
+          "id": "fact_008",
+          "title": "Klocker Museum, l’art autrichien après 1945",
+          "text": "Le Klocker Museum conserve une collection privée créée par Emmy et Wolfgang Klocker. Elle est principalement consacrée à l’art autrichien et tyrolien après 1945 ; elle compte environ 1 200 œuvres et continue de s’enrichir. Grâce à des expositions temporaires et à des prix artistiques, le musée met en dialogue l’art de l’après-guerre et la création contemporaine."
+        }
+      ]
+    },
+    "it": {
+      "representative_place": "Il municipio e l’Oberer Stadtplatz nel centro storico di Hall in Tirol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hall, una città nata dal sale",
+          "text": "Hall è menzionata per la prima volta in un documento nel 1256. Il suo nome è legato alla parola alto-tedesca media «hal», che indicava gli impianti salinari. Dal XIII secolo la salamoia veniva estratta nella valle di Halltal, condotta attraverso tubi di legno fino alle saline presso l’Inn e lì evaporata. Nel 1303 Hall ricevette i diritti cittadini e divenne uno dei principali centri economici del Tirolo settentrionale. Le miniere di Halltal sono fuori dal CAP 6060, ma la loro storia spiega le origini della città."
+        },
+        {
+          "id": "fact_002",
+          "title": "La zecca di Hall e la nascita del Guldiner",
+          "text": "Nel 1477 l’arciduca Sigismondo trasferì la zecca da Merano a Hall. Nel 1486 qui fu coniato il grande Guldiner d’argento, precursore del tallero. Nel 1567 la zecca fu trasferita nel castello di Hasegg. Hall divenne un importante centro della monetazione europea e della coniazione meccanizzata. Il museo Münze Hall racconta questa storia nella sede storica; Hall è nella Lista propositiva UNESCO, non nella Lista del Patrimonio Mondiale."
+        },
+        {
+          "id": "fact_003",
+          "title": "Castello di Hasegg e Torre della Zecca",
+          "text": "Il castello di Hasegg si sviluppò come complesso fortificato tardomedievale per proteggere le saline, il passaggio sull’Inn e le vie commerciali. Dal 1567 ospitò la zecca tirolese. Il simbolo è la Torre della Zecca tardogotica; il complesso comprende anche la Münzertor, l’ultima porta cittadina conservata di Hall. Oggi il castello ospita il museo Münze Hall."
+        },
+        {
+          "id": "fact_004",
+          "title": "La chiesa parrocchiale di San Nicola",
+          "text": "La chiesa di San Nicola è documentata e consacrata a Hall nel 1281. La città salinara in crescita aveva bisogno di un edificio più grande; nella prima metà del XV secolo fu ampliata assumendo la forma di una sala tardogotica. Dopo il terremoto del 1670 la torre ricevette una cupola a cipolla barocca e nel XVIII secolo fu rinnovato anche l’interno. La decorazione comprende affreschi del pittore di corte Adam Mölk."
+        },
+        {
+          "id": "fact_005",
+          "title": "Heiligkreuz e l’affresco dell’Adorazione dei Magi del 1443",
+          "text": "Heiligkreuz è una località storica di Hall, non il comune di Thaur. La chiesa è menzionata per la prima volta nel 1420. Secondo la tradizione, il luogo prese il nome da un crocifisso trasportato dalle acque nella pianura di Haller Au e poi venerato. Il restauro del 1966 portò alla luce affreschi gotici e rinascimentali, tra cui l’Adorazione dei Magi del 1443, legata alla scuola pittorica di Bressanone."
+        },
+        {
+          "id": "fact_006",
+          "title": "La chiesa di Ognissanti, ex chiesa gesuita e tradizione della guardia",
+          "text": "L’ex chiesa gesuita di Hall fu costruita tra il 1608 e il 1610 e consacrata nel 1610. Dopo la soppressione dell’ordine nel 1773 passò alla parrocchia cittadina. Oggi è la sede della Partisaner Garde zu Hall, che accompagna il Santissimo Sacramento durante le processioni con abiti storici ispirati alla corte spagnola. Le guardie sacramentali tirolesi sono iscritte dal 2013 nell’inventario austriaco del patrimonio culturale immateriale."
+        },
+        {
+          "id": "fact_007",
+          "title": "Il Museo minerario, il mondo del sale raccontato in città",
+          "text": "Il Museo minerario di Hall ricorda le miniere di sale di Halltal, che per secoli sostennero l’economia cittadina. Ospitato in una casa storica, presenta gallerie ricostruite, attrezzi e modelli per spiegare il lavoro dei minatori e l’estrazione del sale. Il museo si trova nel CAP 6060, mentre le gallerie storiche di Halltal sono fuori da questo CAP."
+        },
+        {
+          "id": "fact_008",
+          "title": "Klocker Museum, arte austriaca dopo il 1945",
+          "text": "Il Klocker Museum conserva una collezione privata fondata da Emmy e Wolfgang Klocker. Il nucleo è costituito dall’arte austriaca e tirolese dopo il 1945; la raccolta comprende circa 1.200 opere e continua a crescere. Con mostre temporanee e premi artistici, il museo mette in dialogo l’arte del dopoguerra e la produzione contemporanea."
+        }
+      ]
+    },
+    "nl": {
+      "representative_place": "Het stadhuis en de Oberer Stadtplatz in de historische binnenstad van Hall in Tirol",
+      "facts": [
+        {
+          "id": "fact_001",
+          "title": "Hall – een stad die door zout ontstond",
+          "text": "Hall wordt voor het eerst schriftelijk vermeld in 1256. De naam hangt samen met het Middelhoogduitse woord „hal” voor zoutziederijen. Vanaf de 13e eeuw werd pekel gewonnen in het Halltal, via houten leidingen naar de zoutziederij aan de Inn gevoerd en daar ingekookt. In 1303 kreeg Hall stadsrechten en groeide het uit tot een belangrijk economisch centrum van Noord-Tirol. De mijnen in het Halltal liggen buiten postcodegebied 6060, maar hun geschiedenis verklaart het ontstaan van de stad."
+        },
+        {
+          "id": "fact_002",
+          "title": "De Munt van Hall en het ontstaan van de Guldiner",
+          "text": "In 1477 verplaatste aartshertog Sigismund de vorstelijke munt van Meran naar Hall. In 1486 werd hier de grote zilveren Guldiner geslagen, een voorloper van de daalder. In 1567 verhuisde de munt naar kasteel Hasegg. Hall werd een belangrijk centrum van de Europese muntslag en gemechaniseerde munttechniek. Het museum Münze Hall vertelt dit verhaal op de historische locatie; Hall staat op de voorlopige UNESCO-lijst, niet op de Werelderfgoedlijst."
+        },
+        {
+          "id": "fact_003",
+          "title": "Kasteel Hasegg en de Munttoren",
+          "text": "Kasteel Hasegg ontwikkelde zich als een laatmiddeleeuws vestingcomplex ter bescherming van de zoutziederij, de oversteek van de Inn en de handelsroutes. Vanaf 1567 was hier de Tiroolse munt gevestigd. Het herkenningspunt is de laatgotische Munttoren; bij het complex hoort ook de Münzertor, de laatst overgebleven stadspoort van Hall. Tegenwoordig huisvest het kasteel museum Münze Hall."
+        },
+        {
+          "id": "fact_004",
+          "title": "De parochiekerk St. Nikolaus – gotisch herkenningspunt",
+          "text": "De kerk van Sint-Nicolaas werd in Hall voor het eerst vermeld en ingewijd in 1281. De groeiende zoutstad had een grotere kerk nodig; in de eerste helft van de 15e eeuw werd het gebouw uitgebreid tot een laatgotische hallenkerk. Na de aardbeving van 1670 kreeg de toren een barokke uivormige koepel en in de 18e eeuw werd ook het interieur gebarokiseerd. De decoratie omvat fresco’s van hofschilder Adam Mölk."
+        },
+        {
+          "id": "fact_005",
+          "title": "Heiligkreuz – kerk met een Aanbidding der Wijzen uit 1443",
+          "text": "Heiligkreuz is een eigen historische plaats binnen Hall en niet de gemeente Thaur. De kerk wordt voor het eerst vermeld in 1420. Volgens de lokale overlevering dankt de plaats haar naam aan een kruisbeeld dat in de uiterwaarden van Haller Au aanspoelde en daarna werd vereerd. Bij de restauratie in 1966 kwamen gotische en renaissancistische muurschilderingen aan het licht, waaronder de Aanbidding der Wijzen uit 1443."
+        },
+        {
+          "id": "fact_006",
+          "title": "Allerheiligenkerk – jezuïetenkerk en levende gardetraditie",
+          "text": "De voormalige jezuïetenkerk in Hall werd tussen 1608 en 1610 gebouwd en in 1610 ingewijd. Na de opheffing van de orde in 1773 ging de kerk over naar de stadparochie. Tegenwoordig is zij de thuisbasis van de Partisaner Garde zu Hall, die het Allerheiligste tijdens processies begeleidt in historische kleding geïnspireerd op het Spaanse hof. De Tiroolse sacramentenwachten staan sinds 2013 op de Oostenrijkse inventaris van immaterieel cultureel erfgoed."
+        },
+        {
+          "id": "fact_007",
+          "title": "Het Mijnmuseum – de zoutmijnwereld in de stad",
+          "text": "Het Mijnmuseum Hall herinnert aan de zoutmijnen in het Halltal, die eeuwenlang de economie van de stad ondersteunden. In een historisch stadspand toont het museum nagebouwde mijngangen, gereedschap en modellen om mijnwerk en zoutwinning uit te leggen. Het museum ligt in Hall binnen postcode 6060, terwijl de historische gangen in het Halltal erbuiten liggen."
+        },
+        {
+          "id": "fact_008",
+          "title": "Klocker Museum – Oostenrijkse kunst na 1945",
+          "text": "Het Klocker Museum bewaart een privécollectie die Emmy en Wolfgang Klocker hebben opgebouwd. De kern bestaat uit Oostenrijkse en Tiroolse kunst van na 1945; de collectie omvat ongeveer 1.200 werken en groeit nog steeds. Met wisselende tentoonstellingen en kunstprijzen verbindt het museum naoorlogse kunst met hedendaagse kunstpraktijken."
+        }
+      ]
+    }
+  },
+  "district_type": null,
+  "status": "validated"
 }
