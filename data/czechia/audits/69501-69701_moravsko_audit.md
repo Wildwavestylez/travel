@@ -115,6 +115,7 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 
 ## Lokální auditní checkpointy
 
+- **69613 Šardice — délkové opravy provedeny a read-back PASS:** sedm českých master textů bylo doplněno na 364–417 znaků. Upravena odpovídající pole ve všech sedmi jazykových verzích; k faktu o smírčím kameni doplněn obecní územně-plánovací zdroj potvrzující, že dnešní kámen je kopií. Read-back potvrdil všechny délky, zdroje, zachovaný `status=validated` a `data_version=1`. Zbývá kontrola ostatních faktů a překladů PSČ.
 - **69612 Hovorany — obsahové opravy provedeny a read-back PASS:** čtyři české master texty pod 350 znaků byly doplněny na 404–430 znaků. Upravena odpovídající textová pole ve všech sedmi jazykových verzích; do zdrojů kostelního faktu přidán obecní strategický dokument dokládající zvon z roku 1735. Read-back potvrdil délky, zdroje, zachovaný `status=validated` a `data_version=1`. Zbývá sémantická kontrola ostatních faktů a jejich překladů, takže PSČ zatím není uzavřeno.
 
 ## Dosavadní podklady a otevřené kroky
