@@ -96,8 +96,25 @@ Tyto položky vycházejí z úvodního průzkumu a předchozího částečného 
 - **Čertoryje:** NPR a její geografický rozsah — ověřit relevantní PSČ/katastrální přiřazení a vybrat jediné primární PSČ bez duplicit.
 - **69619 Mikulčice / Velká Morava, 69641 Skoronice / jízda králů, 69647 Žeravice / Jednota bratrská a Komenský, 69665 Petrov / Plže:** dříve uváděno jako pokryté; znovu potvrdit pouze cíleným čtením konkrétních záznamů, ne předpokládat.
 
+## První databázový průchod — strukturální checkpoint
+
+- Přes všech 51 PSČ proběhlo jedno cílené čtení na PSČ; žádný globální inventář ani hromadný SQL dotaz.
+- RÚIAN reference CSV (feed aktualizován 2026-12-01, staženo 2026-12-03) obsahuje všech 51 PSČ. Každý řádek má evidované adresní body; seznam obcí a částí obcí byl porovnán s databázovými poli.
+- Poštovní město `city`, okres `Hodonín` a kraj `Jihomoravský kraj` odpovídají u prohlédnutých záznamů referenčnímu členění. Víceobecní PSČ obsahují více obcí/částí; obsah se posuzuje podle těchto územních vazeb, ne jen názvu pošty.
+- Stav záznamů: **37 placeholder**, **13 validated**, **1 published**; všech 51 má `data_version=1`. Z 37 placeholderů má 35 vyplněný obsah a překlady, pouze 69601 a 69602 mají `content=null`. Stavové nesoulady se nemění bez výslovného publikačního pokynu.
+- U všech 49 záznamů s obsahem je strukturálně přítomno sedm jazyků `cs,de,en,es,fr,it,nl`; počty faktů a jejich ID se mezi masterem a překlady shodují. **To potvrzuje strukturu, nikoli sémantickou správnost překladů.**
+- Dosavadní přehled kategorií a `map_category` odpovídá enumům v aktuálním `schema.json`; detailní validace se uzavře s lokální kontrolou.
+
+### HIGH — české master texty pod limitem 350 znaků
+- **69612 Hovorany:** fact_002 (287), fact_003 (310), fact_006 (344), fact_007 (338).
+- **69613 Šardice:** fact_003 (346), fact_004 (297), fact_008 (346), fact_009 (328), fact_010 (294), fact_011 (345), fact_012 (344).
+- Podle auditního pravidla doplnit české master texty na minimálně 350 znaků ověřitelnými informacemi; návazné překlady upravit pouze podle změněného významu. Zatím bez zápisu.
+
+### Otevřená kontrola poloh
+V řadě existujících faktů je `location=null`. Existující neprázdné souřadnice se nesmí přeměřovat; doplnit lze pouze prázdnou polohu, pokud ji lze přesně a doložitelně určit. Položky se vyhodnotí lokálně při dokončování jednotlivých PSČ.
+
 ## Dosavadní podklady a otevřené kroky
 - V `data/czechia/audits/` nebyl nalezen existující tahák pro tento rozsah; tento soubor je jediný kanonický tahák pro 69501–69701.
 - V `data/czechia/rework_notes/` existují podklady pro 69611–69619 a 69621; využít jako kontext, nikoli jako náhradu kontroly aktuální DB.
-- Další krok: dokončit průzkum celoplošné turistické úplnosti a poté auditovat všech 51 PSČ postupně, vždy podle limitů jedno PSČ / operace.
-- **Aktuální checkpoint:** inventář potvrzen; žádné PSČ zatím není označeno jako auditně dokončené.
+- Další krok: uzavřít celoplošnou turistickou rešerši (zejména Rohatec, Ratíškovice, festival/skanzen, Skácel a Čertoryje), potom pokračovat s detailní kontrolou překladů a bezpečnými opravami jednotlivých PSČ podle limitů jedno PSČ / operace.
+- **Aktuální checkpoint:** inventář 51 PSČ potvrzen; celoplošný tematický scan a první strukturální databázový průchod hotov. Žádné PSČ zatím není označeno jako auditně dokončené; detailní překladová a lokalizační kontrola a opravy čekají.
