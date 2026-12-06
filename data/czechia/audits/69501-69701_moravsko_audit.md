@@ -64,6 +64,30 @@
 | 69685 | ⬜ | čeká | — | — |
 | 69701 | ⬜ | čeká | — | — |
 
+## Potvrzené nálezy z úvodního průzkumu
+
+### HIGH — prázdné placeholdery
+- **69601 Rohatec:** záznam `id=10684`, `status=placeholder`, `data_version=1`, `content=null`, bez faktů a překladů. Vyžaduje samostatný plnohodnotný rework; audit sám nebude konstruovat celý nový obsah.
+- **69602 Ratíškovice:** záznam `id=10685`, `status=placeholder`, `data_version=1`, `content=null`, bez faktů a překladů. Vyžaduje samostatný plnohodnotný rework; audit sám nebude konstruovat celý nový obsah.
+
+### HIGH — zásadní chybějící témata v existujících záznamech
+- **69661 Vnorovy:** Jan Skácel (nar. 7. 2. 1922 ve Vnorovech, ve staré škole) chybí mezi osmi fakty. Primární zdroj: https://www.vnorovy.cz/obec/slavni-rodaci/skacel-jan-23cs.html
+- **69662 Strážnice:** chybí Mezinárodní folklorní festival Strážnice (první ročník 5.–7. 7. 1946, každoročně od té doby) a Muzeum vesnice jihovýchodní Moravy / skanzen (vybudován 1973–1981, přes 60 objektů na 16 ha). Primární zdroje: https://slovnik.ceskyhudebnislovnik.cz/index.php?id=5488&option=com_mdictionary&task=record.record_detail ; https://www.nulk.cz/skanzen/
+- **69662 / Čertoryje:** NPR o rozloze 334,1165 ha, vyhlášená 24. 7. 1987, zasahuje do katastrů Hrubá Vrbka, Kněždub a Tvarožná Lhota. Předběžné jediné primární přiřazení: **69662 (Tvarožná Lhota/Lučina)**, protože návštěvnická trasa je popisována od rekreačního střediska Lučina přes centrální část rezervace do Hrubé Vrbky. Při dalším ověření zachovat jediný záznam a geograficky ukotvit fakt. Zdroje: https://portal.nature.cz/cs/web/cz/w/uzemi-904 ; https://www.chranena-uzemi.cz/certoryje.php
+
+### Potvrzené pokrytí — nepřidávat duplicitně
+- **69619:** Valy / mocenské centrum Velké Moravy a Fanoš Mikulecký již jsou ve faktech.
+- **69641:** Skoronská jízda králů již je ve faktech.
+- **69647:** Jan Amos Komenský a bratrská synoda v Žeravicích již jsou ve faktech.
+- **69665:** Plže v Petrově již jsou ve faktech.
+- **69673:** Kuželovský větrný mlýn již je ve faktech.
+- **69674:** Horňácké slavnosti již jsou ve faktech.
+- **69701:** Slovácký rok a Věteřovské hradiště již jsou ve faktech.
+
+### Další ověřené kandidáty pro doplnění prázdných záznamů
+- **69601 Rohatec:** významný historický přechod přes Moravu a starý přívoz „pas rohatecký“, první písemný doklad 1270, gotický předchůdce kaple sv. Bartoloměje, kostel z let 1911–1912, průmyslová historie cukrovaru a železnice. Obecní zdroje: https://www.rohatec.cz/obec/historie/ ; https://www.rohatec.cz/obec/turistika/kulturni-pamatky/
+- **69602 Ratíškovice:** Baťův důl Tomáš, historická důlní vlečka, Ratíškovická železnice se šlapacími drezínami a Muzeum ve vagónu; samostatný silný přírodní příběh Moravské Sahary (váté písky a borové lesy). Zdroje: https://www.ratiskovice.com/obec-2/informace-o-obci/historie/bata-as-dul-tomas-ratiskovice-u-hodonina/ ; https://app.batacanal.cz/turisticke-cile.html ; https://www.ratiskovice.com/obec-2/informace-o-obci/historie/moravska-sahara/
+
 ## Celoplošná turistická úplnost — předběžné kandidáty k ověření
 Tyto položky vycházejí z úvodního průzkumu a předchozího částečného porovnání. Nejsou zatím potvrzenými nálezy; nejprve ověřit v aktuálních záznamech a důvěryhodných zdrojích.
 
