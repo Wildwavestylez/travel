@@ -13,8 +13,8 @@
 | PSČ | Audit | Stav | Nálezy / opravy | Výsledek |
 |---|---|---|---|---|
 | 69501 | ⬜ | čeká | — | — |
-| 69601 | ⬜ | FIX REQUIRED | placeholder, content=null; plný rework mimo tento audit | — |
-| 69602 | ⬜ | FIX REQUIRED | placeholder, content=null; plný rework mimo tento audit | — |
+| 69601 | ☑ | PASS | 8 faktů; 7 jazyků; 3 lokalizované body; povinná pole a enumy ověřeny | PASS |
+| 69602 | ☑ | PASS | 8 faktů; 7 jazyků; 5 lokalizovaných bodů; povinná pole a enumy ověřeny | PASS |
 | 69603 | ⬜ | čeká | — | — |
 | 69604 | ⬜ | čeká | — | — |
 | 69605 | ⬜ | čeká | — | — |
@@ -67,8 +67,8 @@
 ## Potvrzené nálezy z úvodního průzkumu
 
 ### HIGH — prázdné placeholdery
-- **69601 Rohatec:** záznam `id=10684`, `status=placeholder`, `data_version=1`, `content=null`, bez faktů a překladů. Vyžaduje samostatný plnohodnotný rework; audit sám nebude konstruovat celý nový obsah.
-- **69602 Ratíškovice:** záznam `id=10685`, `status=placeholder`, `data_version=1`, `content=null`, bez faktů a překladů. Vyžaduje samostatný plnohodnotný rework; audit sám nebude konstruovat celý nový obsah.
+- **69601 Rohatec — vyřešeno:** původně prázdný záznam `id=10684` byl kompletně vytvořen podle `prompt_rework.md`, uložen jako `status=validated`, `data_version=1`.
+- **69602 Ratíškovice — vyřešeno:** původně prázdný záznam `id=10685` byl kompletně vytvořen podle `prompt_rework.md`, uložen jako `status=validated`, `data_version=1`.
 
 ### HIGH — zásadní chybějící témata v existujících záznamech
 - **69661 Vnorovy:** Jan Skácel (nar. 7. 2. 1922 ve Vnorovech, ve staré škole) chybí mezi osmi fakty. Primární zdroj: https://www.vnorovy.cz/obec/slavni-rodaci/skacel-jan-23cs.html
@@ -85,8 +85,8 @@
 - **69701:** Slovácký rok a Věteřovské hradiště již jsou ve faktech.
 
 ### Další ověřené kandidáty pro doplnění prázdných záznamů
-- **69601 Rohatec:** významný historický přechod přes Moravu a starý přívoz „pas rohatecký“, první písemný doklad 1270, gotický předchůdce kaple sv. Bartoloměje, kostel z let 1911–1912, průmyslová historie cukrovaru a železnice. Obecní zdroje: https://www.rohatec.cz/obec/historie/ ; https://www.rohatec.cz/obec/turistika/kulturni-pamatky/
-- **69602 Ratíškovice:** Baťův důl Tomáš, historická důlní vlečka, Ratíškovická železnice se šlapacími drezínami a Muzeum ve vagónu; samostatný silný přírodní příběh Moravské Sahary (váté písky a borové lesy). Zdroje: https://www.ratiskovice.com/obec-2/informace-o-obci/historie/bata-as-dul-tomas-ratiskovice-u-hodonina/ ; https://app.batacanal.cz/turisticke-cile.html ; https://www.ratiskovice.com/obec-2/informace-o-obci/historie/moravska-sahara/
+- **69601 Rohatec:** historický přechod, sakrální památky, průmyslová Kolonie, Soboňky, přístaviště, osvobození 1945 a přírodní krajina jsou nyní zahrnuty v osmi hotových faktech.
+- **69602 Ratíškovice:** hornictví, Moravská Sahara, železniční dědictví, sakrální památky, Náklo, CARBON a vinařská kultura jsou nyní zahrnuty v osmi hotových faktech.
 
 ## Celoplošná turistická úplnost — předběžné kandidáty k ověření
 Tyto položky vycházejí z úvodního průzkumu a předchozího částečného porovnání. Nejsou zatím potvrzenými nálezy; nejprve ověřit v aktuálních záznamech a důvěryhodných zdrojích.
@@ -101,7 +101,7 @@ Tyto položky vycházejí z úvodního průzkumu a předchozího částečného 
 - Přes všech 51 PSČ proběhlo jedno cílené čtení na PSČ; žádný globální inventář ani hromadný SQL dotaz.
 - RÚIAN reference CSV (feed aktualizován 2026-12-01, staženo 2026-12-03) obsahuje všech 51 PSČ. Každý řádek má evidované adresní body; seznam obcí a částí obcí byl porovnán s databázovými poli.
 - Poštovní město `city`, okres `Hodonín` a kraj `Jihomoravský kraj` odpovídají u prohlédnutých záznamů referenčnímu členění. Víceobecní PSČ obsahují více obcí/částí; obsah se posuzuje podle těchto územních vazeb, ne jen názvu pošty.
-- Stav záznamů: **37 placeholder**, **13 validated**, **1 published**; všech 51 má `data_version=1`. Z 37 placeholderů má 35 vyplněný obsah a překlady, pouze 69601 a 69602 mají `content=null`. Stavové nesoulady se nemění bez výslovného publikačního pokynu.
+- Stav záznamů po reworku: **35 placeholder**, **15 validated**, **1 published**; všech 51 má `data_version=1`. Všech 51 záznamů má nyní obsah; prázdné placeholdery 69601 a 69602 byly doplněny a převedeny do `validated`. Žádný záznam nebyl publikován.
 - U všech 49 záznamů s obsahem je strukturálně přítomno sedm jazyků `cs,de,en,es,fr,it,nl`; počty faktů a jejich ID se mezi masterem a překlady shodují. **To potvrzuje strukturu, nikoli sémantickou správnost překladů.**
 - Dosavadní přehled kategorií a `map_category` odpovídá enumům v aktuálním `schema.json`; detailní validace se uzavře s lokální kontrolou.
 
@@ -123,6 +123,15 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 
 - **69612 Hovorany — celý lokální audit PASS:** po doplnění textů byly zkontrolovány všechna fakta a jejich překlady v `cs,de,en,es,fr,it,nl`; obsahové významy souhlasí, jazykové sady mají shodná ID. Prázdné polohy zůstávají jen u plošných či historicky neukotvených témat, kde by souřadnice byly spekulativní.
 - **69613 Šardice — celý lokální audit PASS:** zkontrolována všechna fakta a překlady v sedmi jazycích. Zásadní překladové rozpory nenalezeny; master texty pod 350 znaků doplněny a ověřeny read-backem.
+
+## Plnohodnotný rework prázdných záznamů — dokončeno
+
+- **69601 Rohatec:** vytvořeno 8 faktů: středověký „pas rohatecký“ a přechod přes Moravu; kostel sv. Bartoloměje; gotický presbytář kaple; průmyslová Kolonie (cukrovar, železnice a čokoládovna Maryša); Soboňky včetně Baťova lignitového dolu; dvě přístaviště; osvobození 12. 4. 1945 u Gebhardu; Morava, Tečelec a lužní krajina.
+- **69602 Ratíškovice:** vytvořeno 8 faktů: důl Tomáš a Baťovka; důl Vlasta; Moravská Sahara; Ratíškovická železnice a Muzeum ve vagónu; kostel sv. Cyrila a Metoděje; vrch Náklo; výsadek CARBON; vinařské lokality Nácestek a Slavín.
+- Oba záznamy mají kompletní překlady `cs,de,en,es,fr,it,nl`; počty faktů a ID jsou ve všech jazycích shodné. Všechny české master texty přesahují 350 znaků.
+- Pro Rohatec jsou vyplněny 3 samostatné polohy, pro Ratíškovice 5; neověřené polohy zůstávají `null`, nikoli domyšlené souřadnice.
+- Read-back potvrdil `status=validated`, `data_version=1`, správná města, okres a kraj, sedm jazyků, zdroje, kategorie, mapové kategorie a platné typy lokalizací. Sekvenční soubor `sequence.json` nebyl změněn.
+- **Publikace neproběhla.** Oba záznamy jsou validované, nikoli publikované.
 
 ## Dosavadní podklady a otevřené kroky
 - V `data/czechia/audits/` nebyl nalezen existující tahák pro tento rozsah; tento soubor je jediný kanonický tahák pro 69501–69701.
