@@ -334,6 +334,18 @@ Při následné kontrole po publikaci bylo zjištěno, že 27 faktů stále měl
 - **Datový obsah po dodatečné geografické opravě:** 312 faktů a 312 navázaných mapových bodů. Všech 27 původních `location: null` bylo doplněno; odpovídajících 27 mapových bodů bylo vloženo do `explorer_map_points`. Cílený read-back 17 dotčených PSČ potvrdil 0 zbývajících null poloh, 0 chybějících mapových řádků a 0 rozdílů souřadnic mezi JSON a mapovou tabulkou. Přesnost doplněných poloh: 1 exact, 3 approximate, 12 area_representative a 11 historical_approximate. Texty faktů, překlady, ID, přiřazení PSČ, `data_version=5` a `status=published` zůstaly beze změny.
 - **Dropbox záloha BLOKOVÁNA / NEPROVEDENA:** v projektu není existující dedikovaná backup Edge Function pro tento přesný rozsah. Ověřená `travel-backup-validated` podporuje cílený export, ale její kód vytváří JSON části, mapové body, validační schéma a manifest — nikoli požadovaný restore SQL — a ukládá do `/TRAVEL_BACKUP/DATABASE`, nikoli do auditní cesty `/Apps/TRAVEL-Backup-Kalsped/TRAVEL_BACKUP/AUDITED/`. Podle promptu nebyl nahrazen neověřeným endpointem ani improvizovaným exportem. Záloha tedy zůstává otevřeným krokem; publikace není tímto dotčena.
 - Read-only lock nebyl požadován ani aktivován.
-- `sequence.json` beze změny; nebyla provedena synchronizace do Neonu ani změna aplikačního kódu.
+- `sequence.json` beze změny; k okamžiku uzavření původního auditu ještě nebyla provedena synchronizace do Neonu ani změna aplikačního kódu.
 
 **Finální verdikt po dodatečné opravě G: obsahové a geografické kontroly A–H uzavřeny pro všech 51 PSČ; 27/27 dříve chybějících poloh doplněno a mapová vrstva ověřena bez rozdílů. Zaznamenána jedna historická procedurální odchylka od QUERY_LIMITS; záloha zůstává blokována a read-only lock není aktivní.**
+
+
+## Neon Production import — 7. 12. 2026
+
+- Rozsah **69501–69701: 51/51 PSČ** vložen insert-only do existujícího Neon projektu **Europe Explorer**, databáze `neondb`, tabulka `public.czechia_cap_records`, výchozí větev `production`.
+- Před zápisem ověřeno **0 kolizí PSČ a 0 kolizí source_record_id**. Bylo vloženo 51 nových řádků; žádný existující řádek nebyl přepsán.
+- Read-back: **51/51** řádků `workflow_status=published`, `content_version=5`; 51 unikátních `source_record_id`.
+- Obsah read-backu: **312/312 faktů**, 312/312 faktů s objektem `location` v JSONB, 312/312 s neprázdnými zdroji; **2 184/2 184 jazykových položek** v sedmi jazycích cs/de/en/es/fr/it/nl (sedm jazyků včetně cs); 0 chybných faktových objektů a 0 rozdílů sad fact ID mezi masterem a kterýmkoli ze sedmi překladů.
+- Import proběhl přímo na existující výchozí větvi `production`. **Nevznikla žádná nová větev, snapshot ani kopie databáze.** Schéma ani aplikační kód nebyly měněny.
+- **Předimportní datová výjimka v Supabase:** v `content.facts` u 69602, 69612, 69613 a 69618 byly nalezeny čtyři samostatné objekty souřadnic bez `id`, které nahrazovaly vlastní faktové objekty. Chybějící texty a titulky byly obnoveny z existujících `translations.cs`; původní objekty polohy byly zachovány a faktová metadata doplněna z dostupných zdrojů a mapových údajů. Jde o faktové záznamy 69602/fact_002, 69612/fact_008, 69613/fact_014 a 69618/fact_001. U 69612/fact_008 navíc chyběl samostatný řádek v Supabase `explorer_map_points`; poloha je zachována přímo v importovaném `record.facts[].location`.
+- **Supabase zdroj nebyl tímto importem změněn.** Čtyři výše uvedené zdrojové objekty a chybějící mapový řádek zůstávají otevřenou opravou před případným dalším exportem. Neon import je kompletní a read-back ověřen.
+- Dropbox záloha zůstává blokována; read-only lock nebyl aktivován.
