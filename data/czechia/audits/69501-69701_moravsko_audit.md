@@ -14,8 +14,8 @@
 
 | PSČ | Audit | Stav | Nálezy / opravy | Výsledek |
 |---|---|---|---|---|
-| 69501 | ☑ | B–H PASS | Poštovní a správní údaje, 8 faktů, 7 jazyků, délky, zdroje, kategorie, map_category a relevantní polohy zkontrolovány; opraven RÚIAN počet v delivery_office_note. Společné A/C čekají na celý blok | A/C PASS |
-| 69601 | ☑ | B–H PASS | 8 faktů; 7 jazyků; opraven map_category fact_005; doplněno 5 chybějících poloh; 2 překladové tituly opraveny. Společné A/C čekají na celý blok | A/C PASS |
+| 69501 | ☑ | B–H PASS | Poštovní a správní údaje, 8 faktů, 7 jazyků, délky, zdroje, kategorie, map_category a relevantní polohy zkontrolovány; opraven RÚIAN počet v delivery_office_note. Společné A/C uzavřeny — viz finální oddíl | A/C PASS |
+| 69601 | ☑ | B–H PASS | 8 faktů; 7 jazyků; opraven map_category fact_005; doplněno 5 chybějících poloh; 2 překladové tituly opraveny. Společné A/C uzavřeny — viz finální oddíl | A/C PASS |
 | 69602 | ☑ | B–H PASS | 8 faktů; 7 jazyků; opraveny 4 překladové vady a CS/master nesoulad; doplněny polohy Moravské Sahary a Slavína; důl Vlasta zůstává bez obhajitelného pinu | A/C PASS |
 | 69603 | ☑ | B–H PASS | 5 faktů; 7 jazyků; opraveny překladové nepřesnosti fr/it; všechny master texty nad 350 zn.; 5 doložených poloh | A/C PASS |
 | 69604 | ☑ | B–H PASS | 6 faktů; 7 jazyků; všechny master texty nad 350 zn.; opraven upřesňující popis adresy památníku; 6 poloh | A/C PASS |
@@ -168,12 +168,12 @@ Tyto položky vycházejí z úvodního průzkumu a předchozího částečného 
 
 - **69701 Kyjov — A částečně doplněno:** nové `fact_005` renesanční zámeček / Vlastivědné muzeum a `fact_006` kostel Nanebevzetí Panny Marie uloženy a read-back ověřeny v sedmi jazycích; obě české master délky nad 350 znaků, ID shodná, CS/master shoda. Další A kandidát – židovská obec, zaniklá synagoga a památník – je potvrzený, ale dosud neuložený; zůstává otevřený.
 
-- **Checkpoint 7. 12. 2026 — aktuální pokračování A/C:** lokální B–H pro 69633 již bylo hotové v předchozím checkpointu; nebylo znovu otevíráno. V tomto běhu byl opraven C překryv Baťova kanálu v 69665, doplněna NPP Váté písky v 69681 a v 69701 doplněny dva A-prioritní cíle (Vlastivědné muzeum v renesančním zámečku a kostel Nanebevzetí Panny Marie). Všechny změny byly načteny zpět a ověřeny v sedmi jazycích. Další otevřený krok A: doplnit nebo rozhodnout o samostatném faktu pro židovskou obec, zaniklou synagogu a památník v Kyjově; poté pokračovat dalšími potvrzenými A kandidáty a dokončit průřezovou kontrolu C. **Blok zůstává AUDIT OPEN; žádný finální PASS.**
+- **Historický checkpoint 7. 12. 2026 — stav před finálním uzavřením A/C:** lokální B–H pro 69633 již bylo hotové v předchozím checkpointu; nebylo znovu otevíráno. V tomto běhu byl opraven C překryv Baťova kanálu v 69665, doplněna NPP Váté písky v 69681 a v 69701 doplněny dva A-prioritní cíle (Vlastivědné muzeum v renesančním zámečku a kostel Nanebevzetí Panny Marie). Všechny změny byly načteny zpět a ověřeny v sedmi jazycích. Další otevřený krok A: doplnit nebo rozhodnout o samostatném faktu pro židovskou obec, zaniklou synagogu a památník v Kyjově; poté pokračovat dalšími potvrzenými A kandidáty a dokončit průřezovou kontrolu C. **V době tohoto checkpointu byl blok AUDIT OPEN; konečný stav je uveden v závěrečném oddílu.**
 
 ### Aktualizace společné kontroly C — 7. 12. 2026
 
 - **69665 Petrov / Baťův kanál — C nález opraven a ověřen:** historický příběh kanálu zůstává v 69662; 69665 nyní popisuje pouze přístav Petrov, jeho kapacitu 47 plavidel a návštěvnickou funkci. Všech sedm jazyků aktualizováno a read-back ověřil `fact_003`, synchronizaci cs/master a délku českého masteru 636 znaků. `status=placeholder`, `data_version=1` beze změny. Zdroj pro aktuální prodloužení do Hodonína: https://rvc.gov.cz/aktuality/plavba-z-otrokovic-az-do-hodonina-je-volna-plavebni-komora-rohatec-sudomerice-i-nove-rozsirene-pristaviste-v-hodonine-jsou-v-pro.
-- Ostatní společné kontroly A/C zůstávají otevřené; tento dílčí nález neznamená uzavření kontroly C za celý blok.
+- V době tohoto dílčího checkpointu ostatní kontroly A/C ještě nebyly uzavřeny; konečné výsledky jsou uvedeny v závěrečném oddílu.
 
 ## První databázový průchod — strukturální checkpoint
 
@@ -273,11 +273,11 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 - **Přírodní park Strážnické Pomoraví:** přibližně 31 km², téměř polovina plochy zasahuje do katastru Rohatce a park pokračuje směrem ke Strážnici. V Rohatci je popsán pouze místní říční a lužní kontext; samotný park musí mít jediné primární PSČ.
 - **Moravská Sahara:** samostatný historicko-krajinářský fakt je umístěn v 69602 Ratíškovice; v 69601 není duplikován.
 
-## Dosavadní podklady a otevřené kroky
+## Dosavadní podklady a historické kroky před finálním uzavřením
 - V `data/czechia/audits/` nebyl nalezen existující tahák pro tento rozsah; tento soubor je jediný kanonický tahák pro 69501–69701.
 - V `data/czechia/rework_notes/` existují podklady pro 69611–69619 a 69621; využít jako kontext, nikoli jako náhradu kontroly aktuální DB.
-- Další krok: lokální B–H jsou dokončeny pro všech 51 PSČ. Nyní začíná společný geografický a turistický audit A/C za celý blok 69501–69701; po jeho uzavření teprve vznikne finální verdikt.
-- **Aktuální checkpoint:** lokální kontroly B–H dokončeny pro všech 51 PSČ v bloku 69501–69701: 69501, 69601–69606, 69611–69619, 69621, 69631–69639, 69641–69642, 69647–69651, 69655, 69661–69667, 69671–69674, 69676, 69681, 69683–69685 a 69701. Tyto výsledky nejsou finálním PASS celého auditu; společné kontroly A/C za celý blok 69501–69701 zůstávají otevřené. Další fáze: společné kontroly A/C pro celý blok 69501–69701. `sequence.json` beze změny; žádné nové publikování neproběhlo.
+- Historický další krok v době zápisu: lokální B–H byly dokončeny a společný geografický a turistický audit A/C měl následovat. Tento krok je již uzavřen ve finálním oddílu níže.
+- **Historický checkpoint před finálním uzavřením:** lokální kontroly B–H dokončeny pro všech 51 PSČ v bloku 69501–69701: 69501, 69601–69606, 69611–69619, 69621, 69631–69639, 69641–69642, 69647–69651, 69655, 69661–69667, 69671–69674, 69676, 69681, 69683–69685 a 69701. Tyto výsledky nejsou finálním PASS celého auditu; společné kontroly A/C za celý blok 69501–69701 zůstávají otevřené. Následující společná kontrola A/C byla dokončena a její výsledky jsou v závěrečném oddílu. `sequence.json` beze změny; žádné nové publikování neproběhlo.
 
 ## FINÁLNÍ UZAVŘENÍ AUDITU — 7. 12. 2026
 
