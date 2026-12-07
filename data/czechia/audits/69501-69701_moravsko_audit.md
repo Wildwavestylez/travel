@@ -292,7 +292,7 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 - **69662 Strážnice — fact_011:** doplněn přírodní park Strážnické Pomoraví a samostatná PP Osypané břehy; text rozlišuje park a maloplošné chráněné území a nezdvojuje je jako totožný předmět ochrany. Zdroje: Obec Rohatec – Příroda (https://www.rohatec.cz/obec/priroda/); AOPK – Osypané břehy (https://webgis.nature.cz/aopkrest/mzchu/2067).
 - **69632 Ždánice — fact_009:** doplněn Ždánický les a naučná stezka (10,5 km, otevřena 1996, výchozí bod Ždánice). Poloha zůstává null, protože pro liniovou trasu nebyl bez dalšího geodetického ověření použit jediný zavádějící bod.
 
-Všechny čtyři nové fakty mají český master a překlady cs,de,en,es,fr,it,nl. Read-back po jednotlivých PSČ potvrdil u každého nový fact ID právě jednou v masteru a ve všech sedmi jazycích, shodu translations.cs s masterem, shodné počty jazykových položek, žádné prázdné titulky/texty, žádná duplicitní ID a žádné kontrolované chyby struktury. Délky českých masterů: 69701 = 778, 69649 = 917, 69662 = 778, 69632 = 830 znaků. Status zůstal placeholder, data_version=1; nebyla spuštěna publikace ani změna mapové vrstvy.
+Všechny čtyři nové fakty mají český master a překlady cs,de,en,es,fr,it,nl. Read-back po jednotlivých PSČ potvrdil u každého nový fact ID právě jednou v masteru a ve všech sedmi jazycích, shodu translations.cs s masterem, shodné počty jazykových položek, žádné prázdné titulky/texty, žádná duplicitní ID a žádné kontrolované chyby struktury. Délky českých masterů: 69701 = 778, 69649 = 917, 69662 = 778, 69632 = 830 znaků. Po samostatném výslovném pokynu uživatele byla 7. 12. 2026 provedena publikace všech 51 záznamů jako `data_version=5`, `status=published`; přesný read-back potvrdil 51/51 a 0 výjimek.
 
 ### Uzavřené kontroly C — primární přiřazení a duplicity
 - **Baťův kanál:** hlavní historický příběh zůstává v 69662; 69665 popisuje pouze přístav Petrov a jeho současnou rekreační funkci; 69501 popisuje samostatnou novou etapu prodloužení do Hodonína v roce 2026. Výklopník zůstává samostatně v 69666.
@@ -320,7 +320,10 @@ Při finálním zápisu čtyř nových faktů byly čtyři jednotlivé SQL poža
 - **A–H: PASS, 51/51 PSČ.**
 - **Nové fakty v závěrečné fázi: 4; všech 4 v sedmi jazycích a read-back ověřeno.**
 - sequence.json beze změny; žádné nové PSČ ani žádné duplicitní přiřazení.
-- Žádný status nebyl v závěrečné fázi povýšen na published; čtyři upravené řádky zůstaly placeholder, data_version=1.
-- V5 publikace, export mapových bodů, Dropbox záloha a read-only lock nebyly součástí tohoto pokynu a nebyly provedeny.
+- **V5 publikace dokončena:** přesně 51/51 existujících řádků změněno na `data_version=5`, `status=published`; cílený read-back potvrdil 51 unikátních PSČ a 0 výjimek.
+- **Datový obsah při publikaci:** 312 faktů; v `explorer_map_points` je 285 navázaných bodů napříč všemi 51 PSČ. Zbývající fakta nemají mapový bod, protože nemají publikovatelnou polohu; jejich obsah nebyl při publikaci měněn.
+- **Dropbox záloha BLOKOVÁNA / NEPROVEDENA:** v projektu není existující dedikovaná backup Edge Function pro tento přesný rozsah. Ověřená `travel-backup-validated` podporuje cílený export, ale její kód vytváří JSON části, mapové body, validační schéma a manifest — nikoli požadovaný restore SQL — a ukládá do `/TRAVEL_BACKUP/DATABASE`, nikoli do auditní cesty `/Apps/TRAVEL-Backup-Kalsped/TRAVEL_BACKUP/AUDITED/`. Podle promptu nebyl nahrazen neověřeným endpointem ani improvizovaným exportem. Záloha tedy zůstává otevřeným krokem; publikace není tímto dotčena.
+- Read-only lock nebyl požadován ani aktivován.
+- `sequence.json` beze změny; nebyla provedena synchronizace do Neonu ani změna aplikačního kódu.
 
 **Finální verdikt: AUDIT PASS — obsahové a geografické kontroly A–H uzavřeny pro všech 51 PSČ; zaznamenána jedna procedurální odchylka od QUERY_LIMITS, bez zjištěné datové vady.**
