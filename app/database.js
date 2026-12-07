@@ -75,7 +75,7 @@ async function getAustriaIndex(){
     if(!Array.isArray(data.records)||data.count!==data.records.length)throw Error('Rakouský database_index.json má neplatný počet záznamů.');
     const map=new Map();
     for(const item of data.records){
-      if(!item||typeof item.postcode!=='string'||!/^\\d{4}$/.test(item.postcode)||map.has(item.postcode))throw Error('Rakouský database_index.json obsahuje neplatné nebo duplicitní PSČ.');
+      if(!item||typeof item.postcode!=='string'||!/^\d{4}$/.test(item.postcode)||map.has(item.postcode))throw Error('Rakouský database_index.json obsahuje neplatné nebo duplicitní PSČ.');
       if(!['placeholder','validated','published'].includes(item.status))throw Error('Rakouský database_index.json obsahuje neplatný stav záznamu.');
       map.set(item.postcode,item);
     }
