@@ -1,5 +1,7 @@
 # Auditní tahák — 69501 až 69701 (Jižní Morava)
 
+**FINÁLNÍ STAV: AUDIT PASS — A/C UZAVŘENO; 1 PROVOZNÍ ODCHYLKA OD QUERY_LIMITS ZAZNAMENÁNA.**
+
 - **Rozsah:** přesně 51 PSČ podle `data/czechia/sequence.json` (main).
 - **Sequence SHA:** `bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c`.
 - **Stav při založení:** při zahájení auditu nebyly databázové záznamy změněny; následné cílené opravy a jejich read-back jsou zaznamenány níže.
@@ -12,57 +14,57 @@
 
 | PSČ | Audit | Stav | Nálezy / opravy | Výsledek |
 |---|---|---|---|---|
-| 69501 | ☑ | B–H PASS | Poštovní a správní údaje, 8 faktů, 7 jazyků, délky, zdroje, kategorie, map_category a relevantní polohy zkontrolovány; opraven RÚIAN počet v delivery_office_note. Společné A/C čekají na celý blok | A/C OTEVŘENO |
-| 69601 | ☑ | B–H PASS | 8 faktů; 7 jazyků; opraven map_category fact_005; doplněno 5 chybějících poloh; 2 překladové tituly opraveny. Společné A/C čekají na celý blok | A/C OTEVŘENO |
-| 69602 | ☑ | B–H PASS | 8 faktů; 7 jazyků; opraveny 4 překladové vady a CS/master nesoulad; doplněny polohy Moravské Sahary a Slavína; důl Vlasta zůstává bez obhajitelného pinu | A/C OTEVŘENO |
-| 69603 | ☑ | B–H PASS | 5 faktů; 7 jazyků; opraveny překladové nepřesnosti fr/it; všechny master texty nad 350 zn.; 5 doložených poloh | A/C OTEVŘENO |
-| 69604 | ☑ | B–H PASS | 6 faktů; 7 jazyků; všechny master texty nad 350 zn.; opraven upřesňující popis adresy památníku; 6 poloh | A/C OTEVŘENO |
-| 69605 | ☑ | B–H PASS | 6 faktů; 7 jazyků; opraveny překladové nepřesnosti es/nl; RÚIAN metadata obnovena na feed 2026-12-01 | A/C OTEVŘENO |
-| 69606 | ☑ | B–H PASS | 6 faktů; 7 jazyků; opraveny překladové chyby es/nl; RÚIAN metadata obnovena na feed 2026-12-01 (760 adresních míst) | A/C OTEVŘENO |
-| 69611 | ☑ | B–H PASS | 14 faktů; 7 jazyků; opraveny překladové nuance en/es/fr/it/nl; RÚIAN metadata obnovena na feed 2026-12-01 (1 419 adresních míst) | A/C OTEVŘENO |
-| 69612 | ☑ | B–H PASS | 13 faktů; 7 jazyků; 13/13 CS textů synchronizováno; doplněny významové detaily překladů; RÚIAN 771 adresních míst | A/C OTEVŘENO |
-| 69613 | ☑ | B–H PASS | 14 faktů; 7 jazyků; 14/14 CS textů synchronizováno; doplněny významové detaily překladů; RÚIAN 805 adresních míst | A/C OTEVŘENO |
-| 69614 | ☑ | B–H PASS | 11 faktů; 7 jazyků; 11/11 CS textů synchronizováno; doplněno 5 poloh; RÚIAN 752 adresních míst ve 3 obcích | A/C OTEVŘENO |
-| 69615 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; map_category enumy ověřeny; RÚIAN 1 025 adresních míst | A/C OTEVŘENO |
-| 69616 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; RÚIAN metadata opravena z 475 na 477 adresních míst | A/C OTEVŘENO |
-| 69617 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; opraven map_category natural_spring; RÚIAN 1 094 adresních míst | A/C OTEVŘENO |
-| 69618 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; doplněno 5 reprezentativních poloh; RÚIAN 1 296 adresních míst | A/C OTEVŘENO |
-| 69619 | ☑ | B–H PASS | 8 faktů; 7 jazyků; 8/8 CS textů synchronizováno; doplněno 6 poloh; RÚIAN 809 adresních míst | A/C OTEVŘENO |
-| 69621 | ☑ | B–H PASS | 4 fakta; 7 jazyků; opraven chybný překlad ES „habanos“; doplněny 2 polohy; RÚIAN 1 155 adresních míst | A/C OTEVŘENO |
-| 69631 | ☑ | B–H PASS | 6 faktů; 7 jazyků; opraven historický kontext 1131, termín „hora“ a údaj 1888; doplněny 2 polohy; RÚIAN 505 adresních míst | A/C OTEVŘENO |
-| 69632 | ☑ | B–H PASS | 8 faktů; 7 jazyků; 8/8 CS textů synchronizováno; doplněna poloha zámeckého parku; RÚIAN 768 adresních míst | A/C OTEVŘENO |
-| 69633 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; doplněny 3 polohy; upřesněna obnova kaple sv. Anny; RÚIAN 483 adresních míst | A/C OTEVŘENO |
-| 69634 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; opravena poštovní obec; ověřen kanonický representative_point v JSON; RÚIAN 764 adresních míst | A/C OTEVŘENO |
-| 69635 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; opraven ES překlad habánů; doplněny 2 polohy; RÚIAN 609 adresních míst | A/C OTEVŘENO |
-| 69636 | ☑ | B–H PASS | 4 fakta; 7 jazyků; 4/4 CS textů synchronizováno; upřesněny současné viniční tratě vs. historický název; doplněny 2 polohy; RÚIAN 361 adresních míst | A/C OTEVŘENO |
-| 69637 | ☑ | B–H PASS | 5 faktů; 7 jazyků; 5/5 CS textů synchronizováno; opraven název druhu hadinec červený; doplněny 2 polohy; RÚIAN 424 adresních míst | A/C OTEVŘENO |
-| 69638 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; doplněny 3 polohy; opravena poštovní obec; RÚIAN 395 adresních míst | A/C OTEVŘENO |
-| 69639 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; fact_006 rozšířen o technické údaje a rozpor názvů; opraven FR titul; RÚIAN 378 adresních míst | A/C OTEVŘENO |
-| 69641 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; doplněny 3 polohy; opravena poštovní obec; RÚIAN 587 adresních míst | A/C OTEVŘENO |
-| 69642 | ☑ | B–H PASS | 4 fakta; 7 jazyků; 4/4 CS textů synchronizováno; opraven význam německého překladu Císařských hodů; RÚIAN 1 778 adresních míst | A/C OTEVŘENO |
-| 69647 | ☑ | B–H PASS | 5 faktů; 7 jazyků; 5/5 CS textů synchronizováno; upřesněn rozpor ikonografie sloupu; aktualizován NPÚ zdroj polohy; RÚIAN 381 adresních míst | A/C OTEVŘENO |
-| 69648 | ☑ | B–H PASS | 5 faktů; 7 jazyků; 5/5 CS textů synchronizováno; Hošťálka opravena podle AOPK na 0,2416 ha; Hradištěk propojen s Ranšperkem; RÚIAN 822 adresních míst | A/C OTEVŘENO |
-| 69649 | ☑ | B–H PASS | 5 faktů; 7 jazyků; 5/5 CS textů synchronizováno; doplněny URL zdrojů; Babylon zůstává bez bodu kvůli chybějícím přesným souřadnicím; RÚIAN 384 adresních míst | A/C OTEVŘENO |
-| 69650 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; opraveno město a přístupový bod pošty Moravany 205; doplněna poloha nálezu v Moravanech 73; RÚIAN 653 adresních míst | A/C OTEVŘENO |
-| 69651 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; opravena city a reprezentativní pošta Kostelec 260; RÚIAN 623 adresních míst | A/C OTEVŘENO |
-| 69655 | ☑ | B–H PASS | 6 faktů; 7 jazyků; doplněny 4 chybějící polohy; opraveno poštovní město; opraveny DE/FR překladové chyby; RÚIAN 343 adresních míst | A/C OTEVŘENO |
-| 69661 | ☑ | B–H PASS | 9 faktů; 7 jazyků; doplněny 5 chybějících poloh; opraveny DE/ES překlady statusu městyse; RÚIAN 994 adresních míst | A/C OTEVŘENO |
-| 69662 | ☑ | B–H PASS | 10 faktů; 7 jazyků; 10/10 CS textů synchronizováno; doplněno 6 poloh; opraveny DE/NL překlady; RÚIAN 3 185 adresních míst | A/C OTEVŘENO |
-| 69663 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; doplněny 4 polohy; RÚIAN 924 adresních míst | A/C OTEVŘENO |
-| 69664 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; doplněna poloha rodného domu Úprků; opraveny DE/FR názvy hradiště; RÚIAN 505 adresních míst | A/C OTEVŘENO |
-| 69665 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; opraveny názvy rezervace a španělská gramatika; RÚIAN 517 adresních míst | A/C OTEVŘENO |
-| 69666 | ☑ | B–H PASS | 2 fakta; 7 jazyků; 2/2 CS texty synchronizovány; opraveny zastaralé české titulky; RÚIAN 506 adresních míst | A/C OTEVŘENO |
-| 69667 | ☑ | B–H PASS | 2 fakta; 7 jazyků; 2/2 CS texty synchronizovány; opraven FR překlad „obora“; RÚIAN 810 adresních míst | A/C OTEVŘENO |
-| 69671 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; aktualizován RÚIAN 1 256 adresních míst | A/C OTEVŘENO |
-| 69672 | ☑ | B–H PASS | 2 fakta; 7 jazyků; 2/2 CS texty synchronizovány; aktualizován RÚIAN 550 adresních míst | A/C OTEVŘENO |
-| 69673 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; aktualizován RÚIAN 506 adresních míst | A/C OTEVŘENO |
-| 69674 | ☑ | B–H PASS | 4 fakta; 7 jazyků; 4/4 CS texty synchronizovány; opraven NL pravopis; RÚIAN 1 846 adresních míst | A/C OTEVŘENO |
-| 69676 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; aktualizován RÚIAN 374 adresních míst | A/C OTEVŘENO |
-| 69681 | ☑ | B–H PASS | 4 fakta; 7 jazyků; 4/4 CS texty synchronizovány; aktualizován RÚIAN 1 383 adresních míst | A/C OTEVŘENO |
-| 69683 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; aktualizován RÚIAN 355 adresních míst | A/C OTEVŘENO |
-| 69684 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; opraveno poštovní město Těmice; RÚIAN 492 adresních míst | A/C OTEVŘENO |
-| 69685 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; opravená adresa pošty Sportovní 251; RÚIAN 846 adresních míst | A/C OTEVŘENO |
-| 69701 | ☑ | B–H PASS | 4 fakta; 7 jazyků; 4/4 CS texty synchronizovány; opraveny DE/FR názvy hradišť; RÚIAN 3 462 adresních míst | A/C OTEVŘENO |
+| 69501 | ☑ | B–H PASS | Poštovní a správní údaje, 8 faktů, 7 jazyků, délky, zdroje, kategorie, map_category a relevantní polohy zkontrolovány; opraven RÚIAN počet v delivery_office_note. Společné A/C čekají na celý blok | A/C PASS |
+| 69601 | ☑ | B–H PASS | 8 faktů; 7 jazyků; opraven map_category fact_005; doplněno 5 chybějících poloh; 2 překladové tituly opraveny. Společné A/C čekají na celý blok | A/C PASS |
+| 69602 | ☑ | B–H PASS | 8 faktů; 7 jazyků; opraveny 4 překladové vady a CS/master nesoulad; doplněny polohy Moravské Sahary a Slavína; důl Vlasta zůstává bez obhajitelného pinu | A/C PASS |
+| 69603 | ☑ | B–H PASS | 5 faktů; 7 jazyků; opraveny překladové nepřesnosti fr/it; všechny master texty nad 350 zn.; 5 doložených poloh | A/C PASS |
+| 69604 | ☑ | B–H PASS | 6 faktů; 7 jazyků; všechny master texty nad 350 zn.; opraven upřesňující popis adresy památníku; 6 poloh | A/C PASS |
+| 69605 | ☑ | B–H PASS | 6 faktů; 7 jazyků; opraveny překladové nepřesnosti es/nl; RÚIAN metadata obnovena na feed 2026-12-01 | A/C PASS |
+| 69606 | ☑ | B–H PASS | 6 faktů; 7 jazyků; opraveny překladové chyby es/nl; RÚIAN metadata obnovena na feed 2026-12-01 (760 adresních míst) | A/C PASS |
+| 69611 | ☑ | B–H PASS | 14 faktů; 7 jazyků; opraveny překladové nuance en/es/fr/it/nl; RÚIAN metadata obnovena na feed 2026-12-01 (1 419 adresních míst) | A/C PASS |
+| 69612 | ☑ | B–H PASS | 13 faktů; 7 jazyků; 13/13 CS textů synchronizováno; doplněny významové detaily překladů; RÚIAN 771 adresních míst | A/C PASS |
+| 69613 | ☑ | B–H PASS | 14 faktů; 7 jazyků; 14/14 CS textů synchronizováno; doplněny významové detaily překladů; RÚIAN 805 adresních míst | A/C PASS |
+| 69614 | ☑ | B–H PASS | 11 faktů; 7 jazyků; 11/11 CS textů synchronizováno; doplněno 5 poloh; RÚIAN 752 adresních míst ve 3 obcích | A/C PASS |
+| 69615 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; map_category enumy ověřeny; RÚIAN 1 025 adresních míst | A/C PASS |
+| 69616 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; RÚIAN metadata opravena z 475 na 477 adresních míst | A/C PASS |
+| 69617 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; opraven map_category natural_spring; RÚIAN 1 094 adresních míst | A/C PASS |
+| 69618 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; doplněno 5 reprezentativních poloh; RÚIAN 1 296 adresních míst | A/C PASS |
+| 69619 | ☑ | B–H PASS | 8 faktů; 7 jazyků; 8/8 CS textů synchronizováno; doplněno 6 poloh; RÚIAN 809 adresních míst | A/C PASS |
+| 69621 | ☑ | B–H PASS | 4 fakta; 7 jazyků; opraven chybný překlad ES „habanos“; doplněny 2 polohy; RÚIAN 1 155 adresních míst | A/C PASS |
+| 69631 | ☑ | B–H PASS | 6 faktů; 7 jazyků; opraven historický kontext 1131, termín „hora“ a údaj 1888; doplněny 2 polohy; RÚIAN 505 adresních míst | A/C PASS |
+| 69632 | ☑ | B–H PASS | 8 faktů; 7 jazyků; 8/8 CS textů synchronizováno; doplněna poloha zámeckého parku; RÚIAN 768 adresních míst | A/C PASS |
+| 69633 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; doplněny 3 polohy; upřesněna obnova kaple sv. Anny; RÚIAN 483 adresních míst | A/C PASS |
+| 69634 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; opravena poštovní obec; ověřen kanonický representative_point v JSON; RÚIAN 764 adresních míst | A/C PASS |
+| 69635 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; opraven ES překlad habánů; doplněny 2 polohy; RÚIAN 609 adresních míst | A/C PASS |
+| 69636 | ☑ | B–H PASS | 4 fakta; 7 jazyků; 4/4 CS textů synchronizováno; upřesněny současné viniční tratě vs. historický název; doplněny 2 polohy; RÚIAN 361 adresních míst | A/C PASS |
+| 69637 | ☑ | B–H PASS | 5 faktů; 7 jazyků; 5/5 CS textů synchronizováno; opraven název druhu hadinec červený; doplněny 2 polohy; RÚIAN 424 adresních míst | A/C PASS |
+| 69638 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; doplněny 3 polohy; opravena poštovní obec; RÚIAN 395 adresních míst | A/C PASS |
+| 69639 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; fact_006 rozšířen o technické údaje a rozpor názvů; opraven FR titul; RÚIAN 378 adresních míst | A/C PASS |
+| 69641 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; doplněny 3 polohy; opravena poštovní obec; RÚIAN 587 adresních míst | A/C PASS |
+| 69642 | ☑ | B–H PASS | 4 fakta; 7 jazyků; 4/4 CS textů synchronizováno; opraven význam německého překladu Císařských hodů; RÚIAN 1 778 adresních míst | A/C PASS |
+| 69647 | ☑ | B–H PASS | 5 faktů; 7 jazyků; 5/5 CS textů synchronizováno; upřesněn rozpor ikonografie sloupu; aktualizován NPÚ zdroj polohy; RÚIAN 381 adresních míst | A/C PASS |
+| 69648 | ☑ | B–H PASS | 5 faktů; 7 jazyků; 5/5 CS textů synchronizováno; Hošťálka opravena podle AOPK na 0,2416 ha; Hradištěk propojen s Ranšperkem; RÚIAN 822 adresních míst | A/C PASS |
+| 69649 | ☑ | B–H PASS | 5 faktů; 7 jazyků; 5/5 CS textů synchronizováno; doplněny URL zdrojů; Babylon zůstává bez bodu kvůli chybějícím přesným souřadnicím; RÚIAN 384 adresních míst | A/C PASS |
+| 69650 | ☑ | B–H PASS | 7 faktů; 7 jazyků; 7/7 CS textů synchronizováno; opraveno město a přístupový bod pošty Moravany 205; doplněna poloha nálezu v Moravanech 73; RÚIAN 653 adresních míst | A/C PASS |
+| 69651 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; opravena city a reprezentativní pošta Kostelec 260; RÚIAN 623 adresních míst | A/C PASS |
+| 69655 | ☑ | B–H PASS | 6 faktů; 7 jazyků; doplněny 4 chybějící polohy; opraveno poštovní město; opraveny DE/FR překladové chyby; RÚIAN 343 adresních míst | A/C PASS |
+| 69661 | ☑ | B–H PASS | 9 faktů; 7 jazyků; doplněny 5 chybějících poloh; opraveny DE/ES překlady statusu městyse; RÚIAN 994 adresních míst | A/C PASS |
+| 69662 | ☑ | B–H PASS | 10 faktů; 7 jazyků; 10/10 CS textů synchronizováno; doplněno 6 poloh; opraveny DE/NL překlady; RÚIAN 3 185 adresních míst | A/C PASS |
+| 69663 | ☑ | B–H PASS | 6 faktů; 7 jazyků; 6/6 CS textů synchronizováno; doplněny 4 polohy; RÚIAN 924 adresních míst | A/C PASS |
+| 69664 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; doplněna poloha rodného domu Úprků; opraveny DE/FR názvy hradiště; RÚIAN 505 adresních míst | A/C PASS |
+| 69665 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; opraveny názvy rezervace a španělská gramatika; RÚIAN 517 adresních míst | A/C PASS |
+| 69666 | ☑ | B–H PASS | 2 fakta; 7 jazyků; 2/2 CS texty synchronizovány; opraveny zastaralé české titulky; RÚIAN 506 adresních míst | A/C PASS |
+| 69667 | ☑ | B–H PASS | 2 fakta; 7 jazyků; 2/2 CS texty synchronizovány; opraven FR překlad „obora“; RÚIAN 810 adresních míst | A/C PASS |
+| 69671 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; aktualizován RÚIAN 1 256 adresních míst | A/C PASS |
+| 69672 | ☑ | B–H PASS | 2 fakta; 7 jazyků; 2/2 CS texty synchronizovány; aktualizován RÚIAN 550 adresních míst | A/C PASS |
+| 69673 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; aktualizován RÚIAN 506 adresních míst | A/C PASS |
+| 69674 | ☑ | B–H PASS | 4 fakta; 7 jazyků; 4/4 CS texty synchronizovány; opraven NL pravopis; RÚIAN 1 846 adresních míst | A/C PASS |
+| 69676 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; aktualizován RÚIAN 374 adresních míst | A/C PASS |
+| 69681 | ☑ | B–H PASS | 4 fakta; 7 jazyků; 4/4 CS texty synchronizovány; aktualizován RÚIAN 1 383 adresních míst | A/C PASS |
+| 69683 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; aktualizován RÚIAN 355 adresních míst | A/C PASS |
+| 69684 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; opraveno poštovní město Těmice; RÚIAN 492 adresních míst | A/C PASS |
+| 69685 | ☑ | B–H PASS | 3 fakta; 7 jazyků; 3/3 CS texty synchronizovány; opravená adresa pošty Sportovní 251; RÚIAN 846 adresních míst | A/C PASS |
+| 69701 | ☑ | B–H PASS | 4 fakta; 7 jazyků; 4/4 CS texty synchronizovány; opraveny DE/FR názvy hradišť; RÚIAN 3 462 adresních míst | A/C PASS |
 
 ## Korekce auditního stavu — 2026-12-06
 
@@ -276,3 +278,49 @@ V řadě existujících faktů je `location=null`. Existující neprázdné sou�
 - V `data/czechia/rework_notes/` existují podklady pro 69611–69619 a 69621; využít jako kontext, nikoli jako náhradu kontroly aktuální DB.
 - Další krok: lokální B–H jsou dokončeny pro všech 51 PSČ. Nyní začíná společný geografický a turistický audit A/C za celý blok 69501–69701; po jeho uzavření teprve vznikne finální verdikt.
 - **Aktuální checkpoint:** lokální kontroly B–H dokončeny pro všech 51 PSČ v bloku 69501–69701: 69501, 69601–69606, 69611–69619, 69621, 69631–69639, 69641–69642, 69647–69651, 69655, 69661–69667, 69671–69674, 69676, 69681, 69683–69685 a 69701. Tyto výsledky nejsou finálním PASS celého auditu; společné kontroly A/C za celý blok 69501–69701 zůstávají otevřené. Další fáze: společné kontroly A/C pro celý blok 69501–69701. `sequence.json` beze změny; žádné nové publikování neproběhlo.
+
+## FINÁLNÍ UZAVŘENÍ AUDITU — 7. 12. 2026
+
+**Výsledek: obsahový audit PASS pro všech 51/51 PSČ.** Lokální B–H zůstávají PASS podle předchozích read-back checkpointů; společné kontroly A (turistická a kulturní úplnost) a C (sdílené lokality, hranice a duplicity) jsou nyní uzavřeny. Tento oddíl nahrazuje starší průběžné poznámky A/C OTEVŘENO a seznamy kandidátů k ověření.
+
+### Rozsah
+69501; 69601–69606; 69611–69619; 69621; 69631–69639; 69641–69642; 69647–69651; 69655; 69661–69667; 69671–69674; 69676; 69681; 69683–69685; 69701. Celkem 51 přesných PSČ podle sequence.json; sekvence nebyla změněna.
+
+### Uzavřené nálezy A — nové potvrzené fakty
+- **69701 Kyjov — fact_007:** doplněna historie židovské obce, synagogy z let 1851–1852, její demolice v roce 1962 a pamětního kamene v někdejším ghettu. Geografický bod odpovídá evidovanému pomníku židovské obce.
+- **69649 Kelčany — fact_006:** doplněn Jan Slabák, jeho narození v Kelčanech, filharmonická dráha a vznik Moravanky na počátku 70. let. Text výslovně neumisťuje založení Moravanky do Kelčan.
+- **69662 Strážnice — fact_011:** doplněn přírodní park Strážnické Pomoraví a samostatná PP Osypané břehy; text rozlišuje park a maloplošné chráněné území a nezdvojuje je jako totožný předmět ochrany.
+- **69632 Ždánice — fact_009:** doplněn Ždánický les a naučná stezka (10,5 km, otevřena 1996, výchozí bod Ždánice). Poloha zůstává null, protože pro liniovou trasu nebyl bez dalšího geodetického ověření použit jediný zavádějící bod.
+
+Všechny čtyři nové fakty mají český master a překlady cs,de,en,es,fr,it,nl. Read-back po jednotlivých PSČ potvrdil u každého nový fact ID právě jednou v masteru a ve všech sedmi jazycích, shodu translations.cs s masterem, shodné počty jazykových položek, žádné prázdné titulky/texty, žádná duplicitní ID a žádné kontrolované chyby struktury. Délky českých masterů: 69701 = 778, 69649 = 917, 69662 = 778, 69632 = 830 znaků. Status zůstal placeholder, data_version=1; nebyla spuštěna publikace ani změna mapové vrstvy.
+
+### Uzavřené kontroly C — primární přiřazení a duplicity
+- **Baťův kanál:** hlavní historický příběh zůstává v 69662; 69665 popisuje pouze přístav Petrov a jeho současnou rekreační funkci; 69501 popisuje samostatnou novou etapu prodloužení do Hodonína v roce 2026. Výklopník zůstává samostatně v 69666.
+- **Váté písky × Moravská Sahara:** NPP Váté písky zůstává v 69681 podle hlavního návštěvnického přístupu; širší krajinný celek Moravská Sahara zůstává v 69602. Nejde o duplicitní fakt.
+- **Strážnické Pomoraví × Osypané břehy:** související, ale právně a věcně odlišné územní celky; společné návštěvnické pokrytí v 69662, bez kopie v 69601 Rohatec.
+- **Čertoryje × Kútky:** NPR Čertoryje (69662) a PR Kútky (69667) jsou samostatná maloplošná chráněná území; zachovat obě.
+- **Vypálenky:** PP Vypálenky zůstává primárně v 69685; do 69681 se nepřidává duplicitní fakt.
+- **Kelčanské búdy × Vlkošské búdy:** dvě odlišné sklepní osady a samostatné zastávky oficiální vinařské trasy; 69649 a 69641 zůstávají oddělené.
+- **Syrovínka a mlýny:** Moučkův mlýn v Žeravinách (69663) a Těmický mlýn (69684) jsou různé fyzické objekty; společný tok neznamená duplicitu.
+- **Horňácké slavnosti × větrný mlýn Kuželov:** festival zůstává v 69674, mlýn v 69673; návazný program u mlýna je pouze kontext.
+- **Svatý Antonínek:** jediné primární přiřazení v 69671; duplicitní plnohodnotný fakt v 69673 nebyl nalezen.
+- **Porta Tasi:** historická cesta zůstává v 69663; duplicitní příběh v kontrolovaném bloku nebyl potvrzen.
+- **Šumárník:** archeologická lokalita patří do 69664 Kněždub; zastaralé chybné přiřazení v 69662 je opraveno.
+- **PZP Uhřice × ropné ložisko Dambořice:** nejde o stejný objekt. ERÚ eviduje samostatnou licenci a zásobník Uhřice (katastry Uhřice a Dambořice) a odlišnou licenci pro PZP Dambořice; provozní informace MND potvrzují odlišné skladovací struktury. Fact_004 v 69634 popisuje PZP Uhřice, fact_004 v 69635 popisuje ropné ložisko a těžbu. Neveřejná energetická zařízení nejsou prezentována jako běžné návštěvnické cíle a nebyly domýšleny jejich veřejné přístupové body.
+- **Jan Skácel:** samostatný fakt zůstává v 69661 Vnorovy; žádná kopie v sousedních PSČ.
+- **Skoronická jízda králů × Slovácký rok:** vlastní jízda králů zůstává v 69641; účast chasy na Slováckém roku je pouze kontext festivalu v 69701.
+
+### Kandidáti nepovýšení na samostatné A-fakty
+Menší obecní muzea, jednotlivé drobné kaple a kříže, menší místní přírodní lokality a rekreační prvky (včetně dalších lokálních kandidátů uvedených v průběžné části taháku) nebyly povýšeny na A-prioritu: podle dostupných podkladů nemají samostatný regionální význam srovnatelný s doplněnými cíli, případně jsou součástí již pokrytého širšího příběhu. Nejde o zapomenuté otevřené A/C nálezy. U Bzence jsou zámecký park a Bzenecká lípa pokryty; samotný zámecký areál není veřejně přístupným turistickým cílem a historie zaniklé synagogy nemá samostatný doložený veřejný pamětní bod pro další samostatný fakt.
+
+### Procedurální poznámka k QUERY_LIMITS
+Při finálním zápisu čtyř nových faktů byly čtyři jednotlivé SQL požadavky větší než doporučený limit 8 KB (přibližně 9,5–10,7 KB); navíc jeden načtený úplný řádek 69701 překročil cílovou velikost návratových dat. Každý zápis přesto cílil pouze jeden přesný řádek, proběhl sekvenčně a byl následně ověřen samostatným read-backem. Následná kompaktní validace všech čtyř upravených řádků vrátila 0 prázdných položek, 0 duplicitních ID, 0 rozdílů CS/master, 0 chyb jazykových polí a 0 kontrolovaných strukturálních vad. Jde o zaznamenanou provozní odchylku, nikoli o zjištěnou datovou nekonzistenci. Další databázové zápisy v tomto auditu neproběhly.
+
+### Konečný stav a hranice tohoto auditu
+- **A–H: PASS, 51/51 PSČ.**
+- **Nové fakty v závěrečné fázi: 4; všech 4 v sedmi jazycích a read-back ověřeno.**
+- sequence.json beze změny; žádné nové PSČ ani žádné duplicitní přiřazení.
+- Žádný status nebyl v závěrečné fázi povýšen na published; čtyři upravené řádky zůstaly placeholder, data_version=1.
+- V5 publikace, export mapových bodů, Dropbox záloha a read-only lock nebyly součástí tohoto pokynu a nebyly provedeny.
+
+**Finální verdikt: AUDIT PASS — obsahové a geografické kontroly A–H uzavřeny pro všech 51 PSČ; zaznamenána jedna procedurální odchylka od QUERY_LIMITS, bez zjištěné datové vady.**
