@@ -393,3 +393,19 @@
 - Kanonické poštovní údaje: Liběšice, okres Litoměřice, Ústecký kraj; district null. Status `validated`, `data_version=1`, ID 9545 zachováno.
 
 **41146 PASS — obsah, překlady, polohy, správní údaje i technická konzistence uzavřeny.** Další PSČ dle sequence.json: **41147**.
+
+
+### 41147 — Polepy / Vrutice — PASS
+
+**Supabase ID 9546.** Zkontrolována všechna 4 fakta a všech sedm jazykových verzí: kaple Rozeslání svatých apoštolů v Polepech, kaple sv. Antonína Paduánského ve Vrutici, secesní vodárenská stanice a muzeum a venkovský dům čp. 24 z roku 1802. Obsah pokrývá hlavní doložené místní dominanty a technický příběh vodovodu pro Litoměřice. Další drobné chráněné objekty (např. socha sv. Floriána) nebyly přidávány jako samostatná fakta, protože audit nepožaduje katalog všech památek.
+
+**Provedené opravy:**
+- Španělský překlad fact_001 obsahoval gramaticky chybný název „la Envío“. Opraven titul i text na přirozené „la capilla del Envío de los Santos Apóstoles“; cílený read-back potvrzen.
+- Do root `content.sources` doplněn chybějící zdroj Wikimedia Commons, který je použit jako `fact_002.location.source`. Read-back potvrdil registraci URL.
+- Geografická kontrola RÚIAN: 41147 zahrnuje Polepy a Vrutici (330 adresních míst). Svařenice do 41147 nepatří; inventář je přiřazuje k 41301. Obsah nebyl svévolně rozšiřován mimo doložené PSČ.
+
+**Mapové body:** 4/4 existujících faktů mají odpovídající samostatné body; všechny čtyři byly načteny pod `postal_id=9546`. Žádný fakt nemá prázdnou polohu.
+
+**Závěrečný read-back:** 4 master fakta; všech 7 jazyků má 4/4 položek. Opravený španělský překlad i vazba zdroje ověřeny. ID 9546, `status='validated'` a `data_version=1` zachovány.
+
+**41147 PASS — obsah, překlady, zdroje, geografické přiřazení a mapové body uzavřeny.** Další PSČ dle sequence.json: **41148**.
