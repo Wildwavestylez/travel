@@ -99,11 +99,11 @@
     "postcode_source_dataset": "Österreichische Post – Feldbeschreibung Adress-Data; EDM Portal – aktuelle Liste österreichischer Postleitzahlen",
     "postcode_source_release": "Post Adress-Data 09/2021; EDM aktuální seznam načten 2026-11-30; Postpartner seznam VOR, vydání dohledané jako 2024",
     "postcode_source_checked_at": "2026-11-30",
-    "postcode_conflict": true,
-    "postcode_conflict_note": "EDM přiřazuje Ortschaft Mannswörth ke dvěma PSČ, 1300 a 2320. Österreichische Post potvrzuje konkrétní adresu Flughafen Wien-Schwechat, Objekt 470, v Ortschaft Mannswörth s PSČ 1300 a současně označuje 1300 jako PLZ-Gebiet; Postpartner 1300 je veden na Office Park 3. Zdroje tak dokládají geografickou vazbu 1300 k areálu letiště v katastrální obci Mannswörth, nikoli však přesnou hranici vůči PSČ 2320. Záznam proto pokrývá pouze doložený areál letiště a nepřisuzuje 1300 celé Mannswörth.",
+    "postcode_conflict": false,
+    "postcode_conflict_note": null,
     "delivery_office_note": "Oficiální seznam Österreichische Post pro Postpartner mit VOR Top-Jugendticket uvádí Postpartner 1300 Wien-Flughafen na adrese Office Park 3, Niederösterreich. Bestimmungsort Wien-Flughafen není politickou obcí; EDM a úřední evidence přiřazují Ortschaft Mannswörth k obci Schwechat. Samostatný aktuální záznam z Filialfinderu nebyl nalezen, proto je access_point ponechán null.",
     "postcode_override_reason": null,
-    "geographic_authority": "BEV Adressregister a EDM Portal pro adresní/locality vazbu; Statistik Austria a úřední evidence Niederösterreich pro administrativní obec, okres a spolkovou zemi."
+    "geographic_authority": "Aktuelle EDM-Liste ordnet 1300 der Ortschaft Mannswörth zu. Die Stadtgemeinde Schwechat unterscheidet in ihrer offiziellen Information 1300 für den Flughafen Wien-Schwechat und 2320 für Schwechat, Mannswörth, Rannersdorf und Kledering; dies ist eine unterschiedliche postalische Abgrenzung innerhalb derselben Ortschaft, kein Quellenwiderspruch. Die geografische Zuordnung zum Flughafenareal ist belegt; ein amtliches PLZ-Polygon oder die exakte Grenze gegenüber 2320 wird nicht behauptet."
   },
   "sources": [
     {
