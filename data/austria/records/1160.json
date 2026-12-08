@@ -188,17 +188,17 @@
   "photo": null,
   "verification": {
     "plz_source": "Österreichische Post – offizieller Filialen-Webdruck (22.03.2022) führt die Filiale 1160 an Neulerchenfelder Straße 63, 1160 Wien; weitere eigenständige Filialcodes 1163, 1165 und 1166 sind gesondert aufgeführt. Dies belegt die postalische Zuordnung der Filiale, nicht eine PLZ-Polygon-Grenze.",
-    "geographic_test_data": false,
+    "geographic_test_data": true,
     "access_point_verified": false,
     "postcode_authority": "Österreichische Post",
-    "postcode_source_dataset": "Postfilialen mit Post-Webdruck",
-    "postcode_source_release": "22.03.2022",
-    "postcode_source_checked_at": "2026-11-30",
+    "postcode_source_dataset": "Postfilialen mit Post-Webdruck; EDM – aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+    "postcode_source_release": "22.03.2022; EDM aktuelle Liste, online geprüft 2026-12-08",
+    "postcode_source_checked_at": "2026-12-08",
     "postcode_conflict": false,
     "postcode_conflict_note": null,
     "delivery_office_note": "Die Post-Unterlagen vom 22.03.2022 führen die Filiale 1160 an Neulerchenfelder Straße 63, Wien. Der historische Filialnachweis belegt die Zuordnung und die damalige Anschrift; ein aktueller Betriebsstatus wurde damit nicht bestätigt.",
     "postcode_override_reason": null,
-    "geographic_authority": "Stadt Wien und Statistik Austria: Ottakring ist der 16. Gemeindebezirk der Statutarstadt Wien. Es wird keine exakte PLZ-Polygonabgrenzung behauptet."
+    "geographic_authority": "Aktuelle EDM-Liste der österreichischen Adressierungs-Postleitzahlen (online geprüft 08.12.2026) ordnet 1160 ausschließlich Wien,Ottakring zu. Die geografische Zuordnung ist auf Ebene der Ortschafts-/Gemeindezuordnung geprüft; ein amtliches PLZ-Polygon wird nicht behauptet."
   },
   "sources": [
     {
@@ -269,6 +269,11 @@
     {
       "title": "Stadt Wien – Geschichte und Entwicklung des Brunnenviertels",
       "url": "https://presse.wien.gv.at/presse/2003/04/02/buergerbeteiligung-im-brunnenviertel",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&show=all&ubastyle_lang=de",
       "type": "official"
     }
   ],
