@@ -187,17 +187,17 @@
   "photo": null,
   "verification": {
     "plz_source": "Österreichische Post – offizieller Filialen-Webdruck (22.03.2022) führt die Filiale 1150 an Europaplatz 3; zusätzlich führt die Postfilialenübersicht die 1150-Filiale mit dieser Adresse. Das belegt die postalische Zuordnung der Filiale, nicht die Polygon-Grenze des Zustellgebiets.",
-    "geographic_test_data": false,
+    "geographic_test_data": true,
     "access_point_verified": false,
     "postcode_authority": "Österreichische Post",
-    "postcode_source_dataset": "Postfilialen mit Post-Webdruck; Post Express International Schwerpunktfilialen",
-    "postcode_source_release": "22.03.2022; abgerufen 2026-11-30",
-    "postcode_source_checked_at": "2026-11-30",
+    "postcode_source_dataset": "Postfilialen mit Post-Webdruck; Post Express International Schwerpunktfilialen; EDM – aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+    "postcode_source_release": "22.03.2022; abgerufen 2026-11-30; EDM aktuelle Liste, online geprüft 2026-12-08",
+    "postcode_source_checked_at": "2026-12-08",
     "postcode_conflict": false,
     "postcode_conflict_note": null,
     "delivery_office_note": "Die Post-Unterlagen führen die Filiale 1150 an Europaplatz 3, 1150 Wien. Der ältere Filialen-Webdruck belegt die damalige physische Zuordnung; ein aktueller Betriebsstatus wurde damit nicht bestätigt.",
     "postcode_override_reason": null,
-    "geographic_authority": "Stadt Wien und Statistik Austria: Rudolfsheim-Fünfhaus ist der 15. Gemeindebezirk der Statutarstadt Wien. Es wird keine exakte PLZ-Polygonabgrenzung behauptet."
+    "geographic_authority": "Aktuelle EDM-Liste der österreichischen Adressierungs-Postleitzahlen (online geprüft 08.12.2026) ordnet 1150 ausschließlich Wien,Rudolfsheim-Fünfhaus zu. Die geografische Zuordnung ist auf Ebene der Ortschafts-/Gemeindezuordnung geprüft; ein amtliches PLZ-Polygon wird nicht behauptet."
   },
   "sources": [
     {
@@ -278,6 +278,11 @@
     {
       "title": "Österreichische Post – Post Express International Schwerpunktfilialen",
       "url": "https://assets.post.at/-/media/Dokumente/De/Geschaeftlich/Versenden/Paket/Post-Express-International-Schwerpunktfilialen.pdf",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&show=all&ubastyle_lang=de",
       "type": "official"
     }
   ],
