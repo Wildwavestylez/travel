@@ -192,17 +192,17 @@
   "photo": null,
   "verification": {
     "plz_source": "Österreichische Post, offizieller seznam Filialen mit Post-Webdruck (22.03.2022), uvádí pobočku 1140 na Felbigergasse 37, 1140 Wien; další adresy poboček 1142 a 1143 jsou uvedeny odděleně. Jde o doklad adresní vazby poštovního místa, nikoli polygonové hranice PSČ.",
-    "geographic_test_data": false,
+    "geographic_test_data": true,
     "access_point_verified": false,
     "postcode_authority": "Österreichische Post",
-    "postcode_source_dataset": "Postfilialen mit Post-Webdruck",
-    "postcode_source_release": "22.03.2022",
-    "postcode_source_checked_at": "2026-11-30",
+    "postcode_source_dataset": "Postfilialen mit Post-Webdruck; EDM – aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+    "postcode_source_release": "22.03.2022; EDM aktuelle Liste, online geprüft 2026-12-08",
+    "postcode_source_checked_at": "2026-12-08",
     "postcode_conflict": false,
     "postcode_conflict_note": null,
     "delivery_office_note": "Seznam Österreichische Post uvádí pobočku 1140 na Felbigergasse 37, Wien. Zdroj je z března 2022; aktuální provozní stav nebyl tímto dokumentem potvrzen.",
     "postcode_override_reason": null,
-    "geographic_authority": "Statistik Austria / Stadt Wien; správní metadata odpovídají městskému obvodu Penzing ve statutárním městě Wien. Přesná polygonová hranice PSČ nebyla tvrzena."
+    "geographic_authority": "Aktuelle EDM-Liste der österreichischen Adressierungs-Postleitzahlen (online geprüft 08.12.2026) ordnet 1140 Purkersdorf, Mauerbach, Weidlingbach und Wien,Penzing zu. Der Datensatz enthält bislang nur Penzinger Fakten. Welche konkreten Adressen und relevanten Orte in den drei weiteren Ortszuordnungen tatsächlich PLZ 1140 tragen, ist ohne BEV-Adresspunktprüfung offen; geografische Vollständigkeit daher REWORK REQUIRED. Ein PLZ-Polygon wird nicht behauptet."
   },
   "sources": [
     {
@@ -313,6 +313,11 @@
     {
       "title": "Ernst Fuchs Museum – Offizielle Website und Standort",
       "url": "https://ernstfuchsmuseum.at/",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&show=all&ubastyle_lang=de",
       "type": "official"
     }
   ],
