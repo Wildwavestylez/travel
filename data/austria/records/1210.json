@@ -143,14 +143,14 @@
     "geographic_test_data": true,
     "access_point_verified": false,
     "postcode_authority": "Österreichische Post; RTR als unabhängiges Kontrollinventar.",
-    "postcode_source_dataset": "Österreichische Post – PLZ-/Filialverzeichnisse; EDM – aktuelle Liste Österreichische Postleitzahlen",
-    "postcode_source_release": "Österreichische Post Filialverzeichnis 22.03.2022; Grossfilialen 09/2025; EDM aktuell geprüft 30.11.2026",
-    "postcode_source_checked_at": "2026-11-30",
+    "postcode_source_dataset": "Österreichische Post – PLZ-/Filialverzeichnisse; EDM – aktuelle Liste Österreichische Postleitzahlen; EDM – aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+    "postcode_source_release": "Österreichische Post Filialverzeichnis 22.03.2022; Grossfilialen 09/2025; EDM aktuell geprüft 30.11.2026; EDM aktuelle Liste, online geprüft 2026-12-08",
+    "postcode_source_checked_at": "2026-12-08",
     "postcode_conflict": false,
     "postcode_conflict_note": null,
     "delivery_office_note": "Die Österreichische Post führt die Postfiliale 1210 unter Bahnsteiggasse 17–23, 1210 Wien, im offiziellen Verzeichnis „Postfilialen mit PWD“ (Stand 22.03.2022); das Grossfilialen-Verzeichnis 09/2025 bestätigt die Adresse als PA 1210 Wien. Die politische Gemeinde ist Wien; die genaue postalische Gebietsausdehnung wird nicht als Polygon behauptet.",
     "postcode_override_reason": null,
-    "geographic_authority": "BEV Adressregister für amtliche Adressen und Gemeindezuordnung; Statistik Austria und Stadt Wien für administrative Einheiten."
+    "geographic_authority": "Aktuelle EDM-Liste der österreichischen Adressierungs-Postleitzahlen (online geprüft 08.12.2026) ordnet 1210 Wien,Floridsdorf und Langenzersdorf zu. Die bestehenden Fakten konzentrieren sich auf Floridsdorf; konkrete 1210-Adressbereiche in Langenzersdorf sind noch nicht adresspunktbasiert abgegrenzt. Geografische Vollständigkeit daher REWORK REQUIRED; ein PLZ-Polygon wird nicht behauptet."
   },
   "sources": [
     {
@@ -221,6 +221,11 @@
     {
       "title": "BEV – Österreichisches Adressregister",
       "url": "https://www.bev.gv.at/Themen/Adressregister.html",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&show=all&ubastyle_lang=de",
       "type": "official"
     }
   ],
