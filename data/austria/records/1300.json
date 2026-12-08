@@ -34,20 +34,21 @@
     {
       "id": "fact_002",
       "title": "Letištní věž vysoká 109 metrů",
-      "text": "Nová řídicí věž byla otevřena v roce 2005 a dosahuje výšky 109 metrů. Letiště ji ve své jubilejní chronologii označuje za nejvyšší letištní věž v Evropě. Její výška i poloha z ní udělaly výrazný orientační bod celého areálu.",
+      "text": "Nová řídicí věž byla otevřena v roce 2005 a dosahuje výšky přibližně 109 metrů. Její výška a poloha z ní udělaly výrazný orientační bod celého letištního areálu.",
       "category": "architecture_and_urbanism",
       "priority": "B",
       "sources": [
-        "https://viennaairport.com/70Jahre"
+        "https://www.viennaairport.com/jart/prj3/va/uploads/data-uploads/Konzern/Investor%20Relations/Geschaeftsberichte/GB_2005_de.pdf",
+        "https://eaip.austrocontrol.at/lo/251031/PART_3/AD_2/PRI/AD_2_LOWW/LO_AD_2_LOWW_en.pdf"
       ],
       "map_category": "architecture",
       "location": {
         "name": "Flughafen Wien – řídicí věž",
-        "lat": 48.1191,
-        "lon": 16.5622,
+        "lat": 48.1225833333,
+        "lon": 16.5616944444,
         "type": "building",
-        "accuracy": "approximate",
-        "source": "https://viennaairport.com/70Jahre"
+        "accuracy": "exact",
+        "source": "https://eaip.austrocontrol.at/lo/251031/PART_3/AD_2/PRI/AD_2_LOWW/LO_AD_2_LOWW_en.pdf"
       }
     },
     {
@@ -138,6 +139,16 @@
     {
       "title": "Wasserbuch Niederösterreich – Flughafen Wien AG, KG Mannswörth",
       "url": "https://wis.noe.gv.at/wbo_wb_auszug.aspx?ANL_ID=N231166R3&ATTR=Y&GIS=wbo_wb_search.WWW_GIS_URL_INTERNET&PICTURE=Y&STYLE=wbext&TREE=N",
+      "type": "official"
+    },
+    {
+      "title": "Flughafen Wien – Geschäftsbericht 2005: Flugsicherungsturm",
+      "url": "https://www.viennaairport.com/jart/prj3/va/uploads/data-uploads/Konzern/Investor%20Relations/Geschaeftsberichte/GB_2005_de.pdf",
+      "type": "official"
+    },
+    {
+      "title": "Austro Control – AIP Austria LOWW AD 2.10: TWR LOWW",
+      "url": "https://eaip.austrocontrol.at/lo/251031/PART_3/AD_2/PRI/AD_2_LOWW/LO_AD_2_LOWW_en.pdf",
       "type": "official"
     }
   ],
