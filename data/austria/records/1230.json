@@ -142,6 +142,82 @@
         "accuracy": "area_representative",
         "source": "https://www.wien.gv.at/pdf/ma23/bezirke-in-zahlen-23-2024.pdf"
       }
+    },
+    {
+      "id": "fact_007",
+      "category": "culture_and_industry",
+      "priority": "B",
+      "map_category": "technical_heritage",
+      "location": {
+        "name": "Aquädukt Liesing – mostní oblouk I. vídeňského vysokohorského vodovodu",
+        "lat": 48.1362,
+        "lon": 16.27287,
+        "type": "bridge",
+        "accuracy": "exact",
+        "source": "https://mapcarta.com/W589693823"
+      },
+      "sources": [
+        "https://www.wien.gv.at/pdf/ma45/liesingbach-renaturierung-broschuere.pdf",
+        "https://mapcarta.com/W589693823"
+      ]
+    },
+    {
+      "id": "fact_008",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "castle",
+      "location": {
+        "name": "Schloss Rodaun",
+        "address": "Willergasse 53, 1230 Wien, Österreich",
+        "lat": 48.13135,
+        "lon": 16.25519,
+        "type": "castle",
+        "accuracy": "approximate",
+        "source": "https://www.alleburgen.de/bd.php?id=23945"
+      },
+      "sources": [
+        "https://www.wien.gv.at/kultur/kulturgut-burgen-rodaun",
+        "https://www.alleburgen.de/bd.php?id=23945"
+      ]
+    },
+    {
+      "id": "fact_009",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "castle",
+      "location": {
+        "name": "Schloss Liesing",
+        "address": "Perchtoldsdorfer Straße 6, 1230 Wien, Österreich",
+        "lat": 48.133748,
+        "lon": 16.279923,
+        "type": "castle",
+        "accuracy": "approximate",
+        "source": "https://commons.wikimedia.org/wiki/File:Schloss_Liesing.JPG"
+      },
+      "sources": [
+        "https://www.wien.gv.at/kultur/kulturgut-burgen-liesing",
+        "https://commons.wikimedia.org/wiki/File:Schloss_Liesing.JPG"
+      ]
+    },
+    {
+      "id": "fact_010",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "castle",
+      "location": {
+        "name": "Schloss Erlaa",
+        "address": "Erlaaer Straße 54, 1230 Wien, Österreich",
+        "lat": 48.14759,
+        "lon": 16.30666,
+        "type": "castle",
+        "accuracy": "approximate",
+        "source": "https://mapcarta.com/de/W29483649"
+      },
+      "sources": [
+        "https://www.wien.gv.at/kultur/kulturgut-burgen-erlaa",
+        "https://www.alleburgen.de/bd.php?id=23978",
+        "https://mapcarta.com/de/W29483649"
+      ]
     }
   ],
   "photo": null,
@@ -279,6 +355,26 @@
           "id": "fact_006",
           "title": "Osm historických obcí a průmyslový vzestup jižního okraje Vídně",
           "text": "Dnešní 23. vídeňský obvod vznikl spojením osmi dříve samostatných obcí: Atzgersdorfu, Erlaa, Inzersdorfu, Kalksburgu, Liesingu, Maueru, Rodaunu a Siebenhirtenu. Samotný Liesing byl roku 1905 povýšen na město. Zásadní proměnu oblasti urychlilo otevření jižní železniční tratě v roce 1841, které přivedlo do tehdejších venkovských sídel nové pracovní příležitosti a podpořilo průmysl. Podél Liesingbachu kdysi fungovalo více než třináct mlýnů a v Atzgersdorfu a Inzersdorfu postupně vznikaly továrny a průmyslové provozy. Z někdejších zemědělských a mlýnských sídel se tak během 19. a 20. století stala významná dělnická a průmyslová předměstí Vídně."
+        },
+        {
+          "id": "fact_007",
+          "title": "Aquädukt Liesing: technická památka prvního vídeňského vysokohorského vodovodu",
+          "text": "Kamenný akvadukt v Liesingu je součástí první vídeňské vysokohorské vodovodní soustavy, která přiváděla do města pramenitou vodu z oblasti Raxu a Schneebergu. Stavba vodovodu probíhala v letech 1870–1873 a představovala zásadní modernizační projekt tehdejší Vídně. Dochovaný oblouk přes údolí Liesingbachu připomíná technické řešení, díky němuž mohla kvalitní horská voda překonávat terénní překážky na cestě do metropole."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schloss Rodaun: středověké šlechtické sídlo dochované v pozdějším zámku",
+          "text": "Rodaunské sídlo je doloženo už ve 12. století; roku 1398 se v pramenech objevuje označení „vest Radaun“. Části středověkého hradu se zachovaly v dnešní nepravidelné zámecké stavbě, která byla výrazně přestavována od 16. do 20. století. Zámek obklopuje park a někdejší hospodářské zázemí. Na terase před areálem stojí barokní Bergkirche, která mohla navazovat na starší hradní kapli."
+        },
+        {
+          "id": "fact_009",
+          "title": "Schloss Liesing: středověké panské sídlo, které se proměnilo v městský ústav",
+          "text": "Panské sídlo v Liesingu je doloženo od 12. století a od 14. století přecházelo mezi zeměpanskými a šlechtickými držiteli. V 16. století získalo mimo jiné vstupní část upravenou pro padací most a další přestavby následovaly v 18. století. Roku 1876 přešel zámek do majetku města Vídně. Jeho dnešní podoba je výrazně pozměněná a historická stavba slouží jako zařízení sociální péče."
+        },
+        {
+          "id": "fact_010",
+          "title": "Schloss Erlaa: barokní zámek s kořeny ve středověkém šlechtickém sídle",
+          "text": "V historické tradici se kolem roku 1114 objevuje šlechtic Heinrich von Erla; rodina je v písemných pramenech doložena až do období kolem roku 1300. Dnešní zámek mohl stát na místě středověkého sídla. Existoval už v 17. století a v 18. století prošel přestavbou za rodů Seilernů a Starhembergů. Starhembergové nechali vytvořit také francouzský park, který dotváří zámecký areál."
         }
       ]
     },
@@ -314,6 +410,26 @@
           "id": "fact_006",
           "title": "Acht historische Gemeinden und der industrielle Aufstieg am Wiener Stadtrand",
           "text": "Der heutige 23. Wiener Gemeindebezirk entstand aus acht ehemals selbstständigen Gemeinden: Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun und Siebenhirten. Liesing selbst wurde 1905 zur Stadt erhoben. Die Eröffnung der Südbahnstrecke 1841 beschleunigte den Wandel und brachte neue Arbeitsmöglichkeiten in die damaligen ländlichen Orte. Entlang des Liesingbachs waren einst mehr als dreizehn Mühlen in Betrieb; in Atzgersdorf und Inzersdorf entstanden nach und nach Fabriken und Industriebetriebe. So wurden aus landwirtschaftlich und durch Mühlen geprägten Siedlungen im 19. und 20. Jahrhundert bedeutende Arbeiter- und Industrievororte Wiens."
+        },
+        {
+          "id": "fact_007",
+          "title": "Aquädukt Liesing: technisches Denkmal der I. Wiener Hochquellenleitung",
+          "text": "Das steinerne Aquädukt in Liesing gehört zur I. Wiener Hochquellenleitung, die Quellwasser aus dem Gebiet von Rax und Schneeberg in die Stadt brachte. Die Wasserleitung wurde zwischen 1870 und 1873 errichtet und war ein zentrales Modernisierungsprojekt des damaligen Wien. Der erhaltene Bogen über das Liesingbachtal erinnert an die Ingenieurleistung, mit der das Gefälle und die Geländehindernisse auf dem Weg des Gebirgswassers in die Hauptstadt überwunden wurden."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schloss Rodaun: ein mittelalterlicher Adelssitz im späteren Schlossbau",
+          "text": "Der Herrensitz von Rodaun ist bereits im 12. Jahrhundert belegt; 1398 erscheint in den Quellen die Bezeichnung „vest Radaun“. Bauteile der mittelalterlichen Burg sind im heutigen unregelmäßigen Schlossbau erhalten, der vom 16. bis zum 20. Jahrhundert stark verändert wurde. Das Schloss ist von einem Park und ehemaligen Wirtschaftsbereichen umgeben. Die barocke Bergkirche auf der vorgelagerten Terrasse könnte auf eine ältere Burgkapelle zurückgehen."
+        },
+        {
+          "id": "fact_009",
+          "title": "Schloss Liesing: ein mittelalterlicher Herrensitz im Wandel zur städtischen Einrichtung",
+          "text": "Der Herrensitz in Liesing ist seit dem 12. Jahrhundert belegt und ging ab dem 14. Jahrhundert zwischen landesfürstlichen und adeligen Besitzern über. Im 16. Jahrhundert erhielt er unter anderem eine für eine Zugbrücke eingerichtete Toranlage; weitere Umbauten folgten im 18. Jahrhundert. 1876 kam das Schloss in den Besitz der Stadt Wien. Der stark veränderte historische Bau wird heute als Pflegeeinrichtung genutzt."
+        },
+        {
+          "id": "fact_010",
+          "title": "Schloss Erlaa: Barockschloss mit Wurzeln in einem mittelalterlichen Adelssitz",
+          "text": "In einer auf etwa 1114 datierten Überlieferung erscheint ein Adeliger namens Heinrich von Erla; die Familie ist bis um 1300 urkundlich nachweisbar. Das heutige Schloss könnte am Platz des mittelalterlichen Sitzes stehen. Es bestand bereits im 17. Jahrhundert und wurde im 18. Jahrhundert unter den Familien Seilern und Starhemberg umgebaut. Die Starhembergs ließen auch den französischen Park anlegen, der die Schlossanlage ergänzt."
         }
       ]
     },
@@ -349,6 +465,26 @@
           "id": "fact_006",
           "title": "Eight historic villages and the industrial rise of Vienna’s southern outskirts",
           "text": "Today’s 23rd Vienna district was formed from eight formerly independent municipalities: Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun and Siebenhirten. Liesing itself was granted town status in 1905. The opening of the Southern Railway in 1841 accelerated change and brought new jobs to what had been rural settlements. More than thirteen mills once operated along Liesing Brook, while factories and industrial plants gradually appeared in Atzgersdorf and Inzersdorf. During the 19th and 20th centuries, agricultural and mill villages were transformed into important working-class and industrial suburbs of Vienna."
+        },
+        {
+          "id": "fact_007",
+          "title": "Liesing Aqueduct: an engineering landmark of Vienna’s first mountain spring water pipeline",
+          "text": "The stone aqueduct in Liesing is part of the First Vienna Mountain Spring Pipeline, which brought spring water from the Rax and Schneeberg region into the city. The water supply system was built between 1870 and 1873 and was a major modernisation project for Vienna. The surviving arch across the Liesingbach valley recalls the engineering that carried clean mountain water over difficult terrain on its way to the capital."
+        },
+        {
+          "id": "fact_008",
+          "title": "Rodaun Castle: a medieval aristocratic seat preserved within a later palace",
+          "text": "The Rodaun estate is documented from the twelfth century; in 1398 the sources refer to a “vest Radaun”. Parts of the medieval castle survive within the irregular present-day palace, which was substantially altered between the sixteenth and twentieth centuries. The building is surrounded by a park and former service grounds. The Baroque Bergkirche on a terrace in front of the complex may stand on the site of an earlier castle chapel."
+        },
+        {
+          "id": "fact_009",
+          "title": "Liesing Palace: a medieval manor transformed into a municipal care facility",
+          "text": "The manor in Liesing is documented from the twelfth century and passed between princely and aristocratic owners from the fourteenth century onwards. In the sixteenth century it acquired, among other features, a gateway designed for a drawbridge; further alterations followed in the eighteenth century. The City of Vienna acquired the palace in 1876. The heavily remodelled historic building is now used as a care facility."
+        },
+        {
+          "id": "fact_010",
+          "title": "Erlaa Palace: a Baroque residence with roots in a medieval manor",
+          "text": "A tradition dated to around 1114 mentions a nobleman named Heinrich von Erla; the family is documented in written sources until around 1300. The present palace may stand on the site of the medieval manor. It already existed in the seventeenth century and was remodelled in the eighteenth century under the Seilern and Starhemberg families. The Starhembergs also created the French-style garden that forms part of the estate."
         }
       ]
     },
@@ -384,6 +520,26 @@
           "id": "fact_006",
           "title": "Ocho pueblos históricos y el auge industrial del sur de Viena",
           "text": "El actual distrito 23 de Viena se formó a partir de ocho municipios antes independientes: Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun y Siebenhirten. Liesing obtuvo la categoría de ciudad en 1905. La apertura del ferrocarril del Sur en 1841 aceleró la transformación y llevó nuevas oportunidades laborales a los antiguos pueblos rurales. A lo largo del arroyo Liesingbach funcionaron en otro tiempo más de trece molinos, mientras que en Atzgersdorf e Inzersdorf fueron apareciendo fábricas e instalaciones industriales. Durante los siglos XIX y XX, los pueblos agrícolas y molineros se transformaron en importantes suburbios obreros e industriales de Viena."
+        },
+        {
+          "id": "fact_007",
+          "title": "Acueducto de Liesing: patrimonio técnico del primer sistema vienés de agua de manantial de montaña",
+          "text": "El acueducto de piedra de Liesing forma parte de la Primera conducción vienesa de agua de manantial de montaña, que llevaba a la ciudad agua de las fuentes de la región de Rax y Schneeberg. La conducción se construyó entre 1870 y 1873 y fue un proyecto clave de modernización de Viena. El arco conservado sobre el valle del Liesingbach recuerda la ingeniería que permitió salvar los desniveles para llevar agua de montaña hasta la capital."
+        },
+        {
+          "id": "fact_008",
+          "title": "Castillo de Rodaun: una residencia medieval conservada en un palacio posterior",
+          "text": "La residencia señorial de Rodaun está documentada desde el siglo XII; en 1398 las fuentes mencionan una «vest Radaun». Partes del castillo medieval se conservan en el actual palacio de planta irregular, muy transformado entre los siglos XVI y XX. El edificio está rodeado por un parque y antiguas dependencias agrícolas. La iglesia barroca de Bergkirche, en una terraza frente al conjunto, podría ocupar el lugar de una antigua capilla del castillo."
+        },
+        {
+          "id": "fact_009",
+          "title": "Palacio de Liesing: una residencia señorial medieval transformada en centro municipal de cuidados",
+          "text": "La residencia señorial de Liesing está documentada desde el siglo XII y, a partir del siglo XIV, pasó por manos de los gobernantes territoriales y de distintas familias nobles. En el siglo XVI recibió, entre otros elementos, una entrada preparada para un puente levadizo; hubo nuevas reformas en el siglo XVIII. La ciudad de Viena adquirió el palacio en 1876. El edificio histórico, muy transformado, se utiliza hoy como centro de cuidados."
+        },
+        {
+          "id": "fact_010",
+          "title": "Palacio de Erlaa: residencia barroca con raíces en una mansión medieval",
+          "text": "Una tradición fechada hacia 1114 menciona a un noble llamado Heinrich von Erla; la familia aparece en documentos hasta aproximadamente 1300. El palacio actual podría ocupar el emplazamiento de la residencia medieval. Ya existía en el siglo XVII y fue remodelado en el XVIII bajo las familias Seilern y Starhemberg. Los Starhemberg también crearon el jardín de estilo francés que completa el conjunto."
         }
       ]
     },
@@ -419,6 +575,26 @@
           "id": "fact_006",
           "title": "Huit communes historiques et l’essor industriel au sud de Vienne",
           "text": "Le 23e arrondissement actuel de Vienne est issu de huit communes autrefois indépendantes : Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun et Siebenhirten. Liesing a elle-même obtenu le statut de ville en 1905. L’ouverture de la ligne du chemin de fer du Sud en 1841 a accéléré la transformation et apporté de nouveaux emplois aux anciens villages ruraux. Plus de treize moulins fonctionnaient autrefois le long du Liesingbach, tandis que des usines et des sites industriels se développaient à Atzgersdorf et Inzersdorf. Aux XIXe et XXe siècles, ces villages agricoles et meuniers sont ainsi devenus d’importantes banlieues ouvrières et industrielles de Vienne."
+        },
+        {
+          "id": "fact_007",
+          "title": "Aqueduc de Liesing : patrimoine technique de la première conduite viennoise d’eau de source alpine",
+          "text": "L’aqueduc en pierre de Liesing fait partie de la première conduite viennoise d’eau de source alpine, qui acheminait vers la ville l’eau des sources de la région du Rax et du Schneeberg. La conduite fut construite entre 1870 et 1873 et constitua un grand projet de modernisation de Vienne. L’arche conservée au-dessus de la vallée du Liesingbach témoigne de l’ingénierie qui permettait de franchir les obstacles du terrain pour amener l’eau de montagne jusqu’à la capitale."
+        },
+        {
+          "id": "fact_008",
+          "title": "Château de Rodaun : une résidence médiévale conservée dans un palais plus récent",
+          "text": "La résidence seigneuriale de Rodaun est attestée dès le XIIe siècle ; en 1398, les sources mentionnent une « vest Radaun ». Des éléments du château médiéval subsistent dans le palais actuel, de plan irrégulier et profondément remanié entre le XVIe et le XXe siècle. Le bâtiment est entouré d’un parc et d’anciennes dépendances. L’église baroque Bergkirche, sur une terrasse en avant du domaine, pourrait occuper l’emplacement d’une ancienne chapelle castrale."
+        },
+        {
+          "id": "fact_009",
+          "title": "Château de Liesing : un manoir médiéval devenu établissement municipal de soins",
+          "text": "Le manoir de Liesing est attesté depuis le XIIe siècle et passa, à partir du XIVe siècle, entre les mains des princes territoriaux et de familles nobles. Au XVIe siècle, il reçut notamment une porte conçue pour un pont-levis ; d’autres transformations eurent lieu au XVIIIe siècle. La Ville de Vienne acquit le château en 1876. Le bâtiment historique, profondément remanié, est aujourd’hui utilisé comme établissement de soins."
+        },
+        {
+          "id": "fact_010",
+          "title": "Château d’Erlaa : une résidence baroque aux origines médiévales",
+          "text": "Une tradition datée d’environ 1114 mentionne un noble nommé Heinrich von Erla ; sa famille apparaît dans les sources écrites jusqu’aux environs de 1300. Le château actuel pourrait occuper l’emplacement de la résidence médiévale. Il existait déjà au XVIIe siècle et fut remanié au XVIIIe siècle sous les familles Seilern et Starhemberg. Les Starhemberg firent également aménager le jardin à la française qui complète le domaine."
         }
       ]
     },
@@ -454,6 +630,26 @@
           "id": "fact_006",
           "title": "Otto comuni storici e l’ascesa industriale della periferia meridionale di Vienna",
           "text": "L’attuale 23º distretto di Vienna nacque dall’unione di otto comuni un tempo indipendenti: Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun e Siebenhirten. Liesing ottenne lo status di città nel 1905. L’apertura della ferrovia meridionale nel 1841 accelerò la trasformazione e portò nuove opportunità di lavoro negli antichi insediamenti rurali. Lungo il Liesingbach erano attivi un tempo più di tredici mulini, mentre ad Atzgersdorf e Inzersdorf sorsero gradualmente fabbriche e impianti industriali. Nel XIX e XX secolo, i villaggi agricoli e molitori si trasformarono così in importanti sobborghi operai e industriali di Vienna."
+        },
+        {
+          "id": "fact_007",
+          "title": "Acquedotto di Liesing: patrimonio tecnico della prima condotta viennese di acqua sorgiva alpina",
+          "text": "L’acquedotto in pietra di Liesing fa parte della Prima condotta viennese di acqua sorgiva alpina, che portava in città l’acqua delle sorgenti della regione del Rax e dello Schneeberg. L’opera fu costruita tra il 1870 e il 1873 e rappresentò un importante progetto di modernizzazione di Vienna. L’arco conservato sopra la valle del Liesingbach ricorda l’ingegneria che consentì di superare gli ostacoli del terreno per condurre l’acqua di montagna fino alla capitale."
+        },
+        {
+          "id": "fact_008",
+          "title": "Castello di Rodaun: una residenza medievale conservata nel palazzo successivo",
+          "text": "La residenza signorile di Rodaun è documentata dal XII secolo; nel 1398 le fonti citano una «vest Radaun». Parti del castello medievale sono conservate nell’attuale palazzo dalla pianta irregolare, profondamente trasformato tra il XVI e il XX secolo. L’edificio è circondato da un parco e da antiche strutture di servizio. La chiesa barocca Bergkirche, su una terrazza antistante, potrebbe sorgere sul luogo di una precedente cappella del castello."
+        },
+        {
+          "id": "fact_009",
+          "title": "Castello di Liesing: una residenza signorile medievale trasformata in struttura comunale di assistenza",
+          "text": "La residenza signorile di Liesing è documentata dal XII secolo e dal XIV secolo passò tra principi territoriali e famiglie nobili. Nel XVI secolo fu dotata, tra l’altro, di un ingresso predisposto per un ponte levatoio; seguirono ulteriori modifiche nel XVIII secolo. Nel 1876 il castello passò alla città di Vienna. L’edificio storico, profondamente trasformato, è oggi utilizzato come struttura di assistenza."
+        },
+        {
+          "id": "fact_010",
+          "title": "Castello di Erlaa: residenza barocca con origini in una signoria medievale",
+          "text": "Una tradizione datata intorno al 1114 cita un nobile chiamato Heinrich von Erla; la famiglia è documentata nelle fonti scritte fino al 1300 circa. L’attuale castello potrebbe sorgere sul sito della residenza medievale. Esisteva già nel XVII secolo e fu ristrutturato nel XVIII sotto le famiglie Seilern e Starhemberg. Gli Starhemberg fecero realizzare anche il giardino alla francese che completa il complesso."
         }
       ]
     },
@@ -489,6 +685,26 @@
           "id": "fact_006",
           "title": "Acht historische gemeenten en de industriële opkomst van zuidelijk Wenen",
           "text": "Het huidige 23e Weense district ontstond uit acht vroeger zelfstandige gemeenten: Atzgersdorf, Erlaa, Inzersdorf, Kalksburg, Liesing, Mauer, Rodaun en Siebenhirten. Liesing zelf kreeg in 1905 stadsrechten. De opening van de Südbahn in 1841 versnelde de verandering en bracht nieuwe werkgelegenheid naar de toenmalige landelijke dorpen. Langs de Liesingbach waren ooit meer dan dertien molens actief; in Atzgersdorf en Inzersdorf verschenen geleidelijk fabrieken en industriële bedrijven. In de negentiende en twintigste eeuw veranderden landbouw- en molendorpen zo in belangrijke arbeiders- en industrievoorsteden van Wenen."
+        },
+        {
+          "id": "fact_007",
+          "title": "Het aquaduct van Liesing: technisch erfgoed van de eerste Weense bergbronwaterleiding",
+          "text": "Het stenen aquaduct in Liesing maakt deel uit van de Eerste Weense hoogbronwaterleiding, die bronwater uit het gebied van de Rax en de Schneeberg naar de stad bracht. De waterleiding werd tussen 1870 en 1873 aangelegd en was een belangrijk moderniseringsproject voor Wenen. De bewaard gebleven boog over het dal van de Liesingbach herinnert aan de techniek waarmee hoogteverschillen en andere terreinhindernissen werden overbrugd om bergwater naar de hoofdstad te voeren."
+        },
+        {
+          "id": "fact_008",
+          "title": "Schloss Rodaun: een middeleeuwse adellijke residentie in een later kasteelgebouw",
+          "text": "De adellijke residentie van Rodaun wordt al in de twaalfde eeuw vermeld; in 1398 spreken de bronnen van een „vest Radaun”. Delen van het middeleeuwse kasteel zijn bewaard gebleven in het huidige, onregelmatige paleisgebouw, dat tussen de zestiende en twintigste eeuw ingrijpend werd verbouwd. Het gebouw wordt omgeven door een park en voormalige dienstgebouwen. De barokke Bergkirche op het terras vóór het complex kan teruggaan op een oudere kasteelkapel."
+        },
+        {
+          "id": "fact_009",
+          "title": "Schloss Liesing: een middeleeuws landhuis dat een stedelijke zorginstelling werd",
+          "text": "Het landhuis in Liesing wordt sinds de twaalfde eeuw vermeld en kwam vanaf de veertiende eeuw in handen van landsheren en verschillende adellijke families. In de zestiende eeuw kreeg het onder meer een poort die op een ophaalbrug was voorbereid; in de achttiende eeuw volgden verdere verbouwingen. In 1876 werd het kasteel eigendom van de stad Wenen. Het sterk gewijzigde historische gebouw wordt tegenwoordig gebruikt als zorginstelling."
+        },
+        {
+          "id": "fact_010",
+          "title": "Schloss Erlaa: een barok paleis met wortels in een middeleeuws adellijk landgoed",
+          "text": "Een traditie uit ongeveer 1114 noemt een edelman met de naam Heinrich von Erla; de familie komt tot rond 1300 in schriftelijke bronnen voor. Het huidige paleis kan op de plek van de middeleeuwse residentie staan. Het bestond al in de zeventiende eeuw en werd in de achttiende eeuw verbouwd onder de families Seilern en Starhemberg. De Starhembergs lieten ook de Franse tuin aanleggen die het landgoed compleet maakt."
         }
       ]
     }
