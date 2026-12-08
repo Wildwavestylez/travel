@@ -135,6 +135,63 @@
         "accuracy": "approximate",
         "source": "https://presse.wien.gv.at/2005/11/11/jubilaeumsfeier-70-jahre-bezirksmuseum-floridsdorf"
       }
+    },
+    {
+      "id": "fact_007",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "religious_site",
+      "location": {
+        "name": "Pfarrkirche Stammersdorf – hl. Nikolaus",
+        "address": "Clessgasse, 1210 Wien, Österreich",
+        "lat": 48.30289,
+        "lon": 16.411,
+        "type": "church",
+        "accuracy": "exact",
+        "source": "https://www.wikidata.org/wiki/Q2083230"
+      },
+      "sources": [
+        "https://www.wien.gv.at/freizeit/stadtwanderweg5",
+        "https://www.wikidata.org/wiki/Q2083230"
+      ]
+    },
+    {
+      "id": "fact_008",
+      "category": "local_story",
+      "priority": "B",
+      "map_category": "local_culture",
+      "location": {
+        "name": "Stammersdorfer Kellergasse – historická sklepní ulička",
+        "lat": 48.30888,
+        "lon": 16.40206,
+        "type": "historic_street",
+        "accuracy": "approximate",
+        "source": "https://wien.worldplaces.me/de/review/18532964-stammersdorfer-kellergasse.html"
+      },
+      "sources": [
+        "https://www.wien.gv.at/freizeit/stadtwanderweg5",
+        "https://presse.wien.gv.at/presse/2008/10/31/ma-49-herbstzeit-ist-wanderzeit-in-wien",
+        "https://wien.worldplaces.me/de/review/18532964-stammersdorfer-kellergasse.html"
+      ]
+    },
+    {
+      "id": "fact_009",
+      "category": "heritage_and_monuments",
+      "priority": "B",
+      "map_category": "castle",
+      "location": {
+        "name": "Magdalenenhof am Bisamberg",
+        "address": "Senderstraße 127, 1210 Wien, Österreich",
+        "lat": 48.312283,
+        "lon": 16.382435,
+        "type": "historic_estate",
+        "accuracy": "approximate",
+        "source": "https://seminar-location.info/seminarraum/berggasthof-magdalenenhof"
+      },
+      "sources": [
+        "https://www.wien.gv.at/freizeit/stadtwanderweg5",
+        "https://seminar-location.info/seminarraum/berggasthof-magdalenenhof"
+      ]
     }
   ],
   "photo": null,
@@ -267,6 +324,21 @@
           "id": "fact_006",
           "title": "Mautner-Schlössl – domov Bezirksmusea Floridsdorf",
           "text": "Floridsdorfské okresní muzeum bylo otevřeno v roce 1935. Po válečném poškození původních výstavních prostor a poválečné obnově se jeho sídlem stalo Mautner-Schlössl na Prager Straße 33. Místní muzeum uchovává dokumenty a předměty vztahující se k dějinám, každodennímu životu a proměnám 21. vídeňského obvodu."
+        },
+        {
+          "id": "fact_007",
+          "title": "Stammersdorfský kostel sv. Mikuláše: románská strážní stavba u někdejšího hradu",
+          "text": "Farní kostel sv. Mikuláše vznikl ve 12. století jako románská stavba na vyvýšenině severně od hlavní ulice starého Stammersdorfu. Podle městského turistického průvodce šlo o opevněný kostel spojený s někdejším hradem. Jeho poloha i jednoduché historické jádro připomínají dobu, kdy Stammersdorf býval samostatnou vinařskou obcí na severním okraji Vídně."
+        },
+        {
+          "id": "fact_008",
+          "title": "Stammersdorfské sklepní uličky: vinařské dědictví na severním okraji Vídně",
+          "text": "Stammersdorfer Kellergasse a Krottenhofgasse patří podle města Vídně k nejstarším a nejhezčím sklepním uličkám ve městě. Jejich lisovny a vinné sklepy připomínají dobu, kdy Stammersdorf žil především vinohradnictvím a vinařstvím. Dodnes tvoří charakteristickou součást místní kulturní krajiny a navazují na tradici heurigerů – vídeňských vinařských hostinců, kde se podává místní víno."
+        },
+        {
+          "id": "fact_009",
+          "title": "Magdalenenhof: bývalý dvorský statek založený roku 1501",
+          "text": "Magdalenenhof na Bisambergu založil roku 1501 klášter Schottenstift. Od roku 1926 patří městu Vídni a jeho zemědělské i vinohradnické plochy spravuje městský lesnický a zemědělský podnik ekologickým způsobem. Historický dvůr leží na trase městské turistické stezky přes Bisamberg a připomíná dlouhou tradici hospodaření na severním okraji Vídně."
         }
       ]
     },
@@ -302,6 +374,21 @@
           "id": "fact_006",
           "title": "Mautner-Schlössl – Sitz des Bezirksmuseums Floridsdorf",
           "text": "Das Bezirksmuseum Floridsdorf wurde 1935 eröffnet. Nach Kriegsschäden an den ursprünglichen Ausstellungsräumen und dem Wiederaufbau in der Nachkriegszeit zog das Museum in das Mautner-Schlössl in der Prager Straße 33. Es bewahrt Dokumente und Objekte zur Geschichte und zum Alltag des 21. Wiener Bezirks."
+        },
+        {
+          "id": "fact_007",
+          "title": "Stammersdorfer Pfarrkirche St. Nikolaus: romanischer Wehrbau bei einer ehemaligen Burg",
+          "text": "Die Pfarrkirche St. Nikolaus entstand im 12. Jahrhundert als romanischer Bau auf einer Anhöhe nördlich der Hauptstraße des alten Stammersdorf. Laut dem Stadtwanderweg der Stadt Wien war sie eine Wehrkirche in Verbindung mit einer Burg. Ihre Lage und der historische Kern erinnern an die Zeit, als Stammersdorf noch eine eigenständige Weinbaugemeinde am nördlichen Rand Wiens war."
+        },
+        {
+          "id": "fact_008",
+          "title": "Stammersdorfer Kellergassen: Weinbautradition am nördlichen Stadtrand",
+          "text": "Die Stammersdorfer Kellergasse und die Krottenhofgasse zählen laut Stadt Wien zu den schönsten und ältesten Kellergassen der Stadt. Ihre Presshäuser und Weinkeller erinnern an die Zeit, in der Stammersdorf vor allem vom Weinbau geprägt war. Bis heute bilden sie einen charakteristischen Teil der lokalen Kulturlandschaft und stehen in Verbindung mit der Heurigen-Tradition – den Wiener Weinschenken mit regionalem Wein."
+        },
+        {
+          "id": "fact_009",
+          "title": "Magdalenenhof: ein ehemaliger Wirtschaftshof aus dem Jahr 1501",
+          "text": "Der Magdalenenhof am Bisamberg wurde 1501 vom Schottenstift gegründet. Seit 1926 gehört er der Stadt Wien; die stadteigenen Acker- und Weinbauflächen werden vom Forst- und Landwirtschaftsbetrieb der Stadt biologisch bewirtschaftet. Der historische Hof liegt am Stadtwanderweg über den Bisamberg und erinnert an die lange landwirtschaftliche Tradition am nördlichen Stadtrand Wiens."
         }
       ]
     },
@@ -337,6 +424,21 @@
           "id": "fact_006",
           "title": "Mautner-Schlössl – home of the Floridsdorf District Museum",
           "text": "The Floridsdorf District Museum opened in 1935. After the original exhibition rooms were damaged during the war and the museum was re-established after the war, it moved to Mautner-Schlössl at Prager Straße 33. The museum preserves documents and objects relating to the history and everyday life of Vienna’s 21st district."
+        },
+        {
+          "id": "fact_007",
+          "title": "Stammersdorf’s Church of St Nicholas: a Romanesque fortified church beside a former castle",
+          "text": "The parish church of St Nicholas was built in the twelfth century in the Romanesque style on a rise north of the main street of old Stammersdorf. According to the City of Vienna’s hiking guide, it served as a fortified church associated with a former castle. Its position and historic fabric recall the period when Stammersdorf was an independent wine-growing village on Vienna’s northern edge."
+        },
+        {
+          "id": "fact_008",
+          "title": "Stammersdorf’s cellar lanes: a wine-growing heritage on Vienna’s northern edge",
+          "text": "According to the City of Vienna, Stammersdorfer Kellergasse and Krottenhofgasse are among the city’s oldest and most attractive cellar lanes. Their wine cellars and press houses recall the period when Stammersdorf was shaped primarily by viticulture. They remain a distinctive part of the local cultural landscape and are closely linked to the Heuriger tradition: Viennese wine taverns serving local vintages."
+        },
+        {
+          "id": "fact_009",
+          "title": "Magdalenenhof: a former estate founded in 1501",
+          "text": "Magdalenenhof on the Bisamberg was established by Schottenstift Abbey in 1501. It has belonged to the City of Vienna since 1926, and the city’s arable and vineyard land is managed organically by its forestry and agricultural service. The historic estate lies along the city hiking route across the Bisamberg and recalls the long farming tradition on Vienna’s northern outskirts."
         }
       ]
     },
@@ -372,6 +474,21 @@
           "id": "fact_006",
           "title": "Mautner-Schlössl: sede del Museo del Distrito de Floridsdorf",
           "text": "El Museo del Distrito de Floridsdorf abrió en 1935. Tras los daños de guerra sufridos por sus primeras salas y su reorganización en la posguerra, se trasladó al Mautner-Schlössl, en Prager Straße 33. El museo conserva documentos y objetos sobre la historia y la vida cotidiana del distrito 21 de Viena."
+        },
+        {
+          "id": "fact_007",
+          "title": "Iglesia de San Nicolás de Stammersdorf: templo románico fortificado junto a un antiguo castillo",
+          "text": "La iglesia parroquial de San Nicolás se construyó en el siglo XII en estilo románico, sobre una elevación al norte de la calle principal del antiguo Stammersdorf. Según la ruta de senderismo de la ciudad de Viena, fue una iglesia fortificada vinculada a un antiguo castillo. Su emplazamiento y su núcleo histórico recuerdan la época en que Stammersdorf era una localidad vitícola independiente al norte de Viena."
+        },
+        {
+          "id": "fact_008",
+          "title": "Las callejuelas de bodegas de Stammersdorf: patrimonio vitícola al norte de Viena",
+          "text": "Según la ciudad de Viena, Stammersdorfer Kellergasse y Krottenhofgasse figuran entre las callejuelas de bodegas más antiguas y bellas de la ciudad. Sus bodegas y antiguas prensas recuerdan la época en que Stammersdorf estaba marcado sobre todo por la viticultura. Siguen siendo una parte característica del paisaje cultural local y están vinculadas a la tradición de los Heuriger, tabernas vienesas que sirven vino de la zona."
+        },
+        {
+          "id": "fact_009",
+          "title": "Magdalenenhof: una antigua finca fundada en 1501",
+          "text": "Magdalenenhof, en el Bisamberg, fue fundado en 1501 por la abadía de Schottenstift. Desde 1926 pertenece a la ciudad de Viena, y sus tierras agrícolas y viñedos municipales se gestionan de forma ecológica. La finca histórica se encuentra en la ruta de senderismo urbana que cruza el Bisamberg y recuerda la larga tradición agrícola de las afueras septentrionales de Viena."
         }
       ]
     },
@@ -407,6 +524,21 @@
           "id": "fact_006",
           "title": "Mautner-Schlössl : siège du musée du district de Floridsdorf",
           "text": "Le musée du district de Floridsdorf fut inauguré en 1935. Après les dégâts de guerre subis par ses premières salles et sa réorganisation après-guerre, il s’installa au Mautner-Schlössl, Prager Straße 33. Il conserve des documents et objets relatifs à l’histoire et à la vie quotidienne du 21e arrondissement de Vienne."
+        },
+        {
+          "id": "fact_007",
+          "title": "Église Saint-Nicolas de Stammersdorf : édifice roman fortifié près d’un ancien château",
+          "text": "L’église paroissiale Saint-Nicolas fut construite au XIIe siècle dans le style roman, sur une hauteur au nord de la rue principale de l’ancien Stammersdorf. Selon l’itinéraire de randonnée de la Ville de Vienne, elle servait d’église fortifiée liée à un ancien château. Son emplacement et son noyau historique rappellent l’époque où Stammersdorf était un village viticole indépendant au nord de Vienne."
+        },
+        {
+          "id": "fact_008",
+          "title": "Les ruelles de caves de Stammersdorf : un patrimoine viticole au nord de Vienne",
+          "text": "Selon la Ville de Vienne, la Stammersdorfer Kellergasse et la Krottenhofgasse comptent parmi les plus anciennes et les plus belles ruelles de caves de la capitale. Leurs caves et anciens pressoirs rappellent l’époque où Stammersdorf vivait principalement de la viticulture. Elles restent un élément caractéristique du paysage culturel local et sont liées à la tradition des Heuriger, tavernes viennoises servant le vin du cru."
+        },
+        {
+          "id": "fact_009",
+          "title": "Magdalenenhof : un ancien domaine fondé en 1501",
+          "text": "Le Magdalenenhof, sur le Bisamberg, fut fondé en 1501 par l’abbaye de Schottenstift. Il appartient à la Ville de Vienne depuis 1926 ; les terres agricoles et les vignobles municipaux y sont exploités selon des méthodes biologiques. Ce domaine historique se trouve sur le parcours de randonnée urbain du Bisamberg et rappelle la longue tradition agricole de la périphérie nord de Vienne."
         }
       ]
     },
@@ -442,6 +574,21 @@
           "id": "fact_006",
           "title": "Mautner-Schlössl: sede del Museo distrettuale di Floridsdorf",
           "text": "Il Museo distrettuale di Floridsdorf fu inaugurato nel 1935. Dopo i danni di guerra alle sale originarie e la riorganizzazione nel dopoguerra, si trasferì al Mautner-Schlössl in Prager Straße 33. Il museo conserva documenti e oggetti sulla storia e sulla vita quotidiana del 21º distretto di Vienna."
+        },
+        {
+          "id": "fact_007",
+          "title": "Chiesa di San Nicola a Stammersdorf: edificio romanico fortificato presso un antico castello",
+          "text": "La chiesa parrocchiale di San Nicola fu costruita nel XII secolo in stile romanico su un’altura a nord della strada principale dell’antico Stammersdorf. Secondo l’itinerario escursionistico della città di Vienna, era una chiesa fortificata collegata a un castello scomparso. La posizione e il nucleo storico ricordano il periodo in cui Stammersdorf era un villaggio viticolo indipendente a nord di Vienna."
+        },
+        {
+          "id": "fact_008",
+          "title": "Le vie delle cantine di Stammersdorf: patrimonio viticolo nella periferia nord di Vienna",
+          "text": "Secondo la città di Vienna, Stammersdorfer Kellergasse e Krottenhofgasse sono tra le vie delle cantine più antiche e belle della capitale. Le cantine e gli antichi locali di spremitura ricordano il periodo in cui Stammersdorf era soprattutto una zona viticola. Restano una parte caratteristica del paesaggio culturale locale e sono legate alla tradizione degli Heuriger, le tipiche osterie viennesi che servono vino del territorio."
+        },
+        {
+          "id": "fact_009",
+          "title": "Magdalenenhof: una tenuta storica fondata nel 1501",
+          "text": "Il Magdalenenhof sul Bisamberg fu fondato nel 1501 dall’abbazia di Schottenstift. Dal 1926 appartiene alla città di Vienna; i terreni agricoli e i vigneti comunali sono gestiti con metodi biologici. La tenuta storica si trova lungo il percorso escursionistico cittadino sul Bisamberg e ricorda la lunga tradizione agricola della periferia settentrionale di Vienna."
         }
       ]
     },
@@ -477,6 +624,21 @@
           "id": "fact_006",
           "title": "Mautner-Schlössl: thuisbasis van het Bezirksmuseum Floridsdorf",
           "text": "Het Bezirksmuseum Floridsdorf opende in 1935. Nadat de oorspronkelijke tentoonstellingsruimten in de oorlog beschadigd waren en het museum na de oorlog opnieuw was ingericht, verhuisde het naar het Mautner-Schlössl aan de Prager Straße 33. Het museum bewaart documenten en voorwerpen over de geschiedenis en het dagelijks leven in het 21e Weense district."
+        },
+        {
+          "id": "fact_007",
+          "title": "Sint-Nicolaaskerk in Stammersdorf: romaanse versterkte kerk bij een voormalig kasteel",
+          "text": "De parochiekerk van Sint-Nicolaas werd in de twaalfde eeuw in romaanse stijl gebouwd op een verhoging ten noorden van de hoofdstraat van het oude Stammersdorf. Volgens de wandelroute van de stad Wenen was het een versterkte kerk die bij een voormalig kasteel hoorde. De ligging en het historische karakter herinneren aan de tijd dat Stammersdorf een zelfstandige wijndorp aan de noordrand van Wenen was."
+        },
+        {
+          "id": "fact_008",
+          "title": "De wijnkelderstraatjes van Stammersdorf: wijnbouwerfgoed aan de noordrand van Wenen",
+          "text": "Volgens de stad Wenen behoren de Stammersdorfer Kellergasse en de Krottenhofgasse tot de oudste en mooiste kelderstraatjes van de stad. De wijnkelders en voormalige pershuizen herinneren aan de tijd waarin de wijnbouw het dorp Stammersdorf bepaalde. Ze vormen nog steeds een karakteristiek onderdeel van het lokale cultuurlandschap en horen bij de Heuriger-traditie: Weense wijnlokalen waar plaatselijke wijn wordt geschonken."
+        },
+        {
+          "id": "fact_009",
+          "title": "Magdalenenhof: een historisch landgoed gesticht in 1501",
+          "text": "De Magdalenenhof op de Bisamberg werd in 1501 gesticht door de abdij Schottenstift. Sinds 1926 is het eigendom van de stad Wenen; de gemeentelijke akkers en wijngaarden worden biologisch beheerd door de stedelijke bos- en landbouwdienst. Het historische landgoed ligt aan de stedelijke wandelroute over de Bisamberg en herinnert aan de lange landbouwtraditie aan de noordrand van Wenen."
         }
       ]
     }
