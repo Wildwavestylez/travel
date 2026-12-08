@@ -147,17 +147,17 @@
   "photo": null,
   "verification": {
     "plz_source": "Österreichische Post, Postfilialen mit Post-Webdruck (22.03.2022), uvádí Filiale 1130 na Hietzinger Hauptstraße 1a, 1130 Wien; aktuální stav ověřit v oficiálním Filialfinderu. Zdroj dokládá adresní vazbu pobočky a PSČ, nikoli polygonovou hranici PSČ.",
-    "geographic_test_data": false,
+    "geographic_test_data": true,
     "access_point_verified": false,
     "postcode_authority": "Österreichische Post",
-    "postcode_source_dataset": "Postfilialen mit Post-Webdruck",
-    "postcode_source_release": "22.03.2022",
-    "postcode_source_checked_at": "2026-11-29",
+    "postcode_source_dataset": "Postfilialen mit Post-Webdruck; EDM – aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+    "postcode_source_release": "22.03.2022; EDM aktuelle Liste, online geprüft 2026-12-08",
+    "postcode_source_checked_at": "2026-12-08",
     "postcode_conflict": false,
     "postcode_conflict_note": null,
     "delivery_office_note": "Oficiální seznam poboček s Post-Webdruck uvádí Filiale 1130, Hietzinger Hauptstraße 1a, Wien. Starší datový výpis; aktuální provozní status není tímto dokládán.",
     "postcode_override_reason": null,
-    "geographic_authority": "Statistik Austria / Stadt Wien; správní údaje odpovídají městskému obvodu Hietzing ve statutárním městě Wien. Nebyl tvrzen ani rekonstruován oficiální polygon PSČ."
+    "geographic_authority": "Aktuelle EDM-Liste der österreichischen Adressierungs-Postleitzahlen (online geprüft 08.12.2026) ordnet 1130 ausschließlich Wien,Hietzing zu. Die geografische Zuordnung ist auf Ebene der Ortschafts-/Gemeindezuordnung geprüft; ein amtliches PLZ-Polygon wird nicht behauptet."
   },
   "sources": [
     {
@@ -228,6 +228,11 @@
     {
       "title": "Österreichische Post – Postfilialen mit Post-Webdruck (2022)",
       "url": "https://www.post.at/p/a/post.at/-/media/Dokumente/De/Privat/Filialen/Filialen-mit-Post-Webdruck-22032022.pdf",
+      "type": "official"
+    },
+    {
+      "title": "EDM – Aktuelle Liste österreichischer Adressierungs-Postleitzahlen",
+      "url": "https://edm.gv.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&show=all&ubastyle_lang=de",
       "type": "official"
     }
   ],
