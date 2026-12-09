@@ -332,3 +332,48 @@ Cílem běžného reworku není vést s uživatelem průběžnou konzultaci kaž
 
 ### Praktická zásada
 **Rešerše a redakční rozhodování probíhají na pozadí; uživatel dostává hotový výsledek, nikoli jednotlivé mezikroky. Jedno PSČ → jeden kompletní JSON → jedna cílená databázová operace → stručný report → další PSČ.**
+
+
+## Obnova práce po vyčerpání kontextu nebo technickém přerušení (POVINNÉ)
+
+Tato pravidla zajišťují pokračování mezi chaty. Muse může podle svého prostředí otevřít nový chat ChatGPT; hlavní asistent musí být schopen navázat pouze z trvalých projektových instrukcí a ověřeného stavu databáze.
+
+### Před zahájením každého PSČ
+1. Načti `data/czechia/WORKFLOW_CHECKPOINT.md` a ověř poslední potvrzené PSČ a stav.
+2. Zkontroluj aktuální `sequence.json`; pořadí nikdy neodvozuj pouze z paměti konverzace.
+3. Před zahájením práce zapiš do checkpointu aktuální PSČ a fázi `REWORK_IN_PROGRESS`, přesný další krok a poslední bezpečně potvrzený stav.
+4. Checkpoint je stručný navigační záznam, nikoli kopie obsahu. Nikdy do něj nevkládej celý JSON, `facts[]), překlady ani tajné údaje.
+
+### Povinné aktualizace checkpointu
+Aktualizuj jediný soubor `data/czechia/WORKFLOW_CHECKPOINT.md` při těchto bezpečných milnících:
+- před zahájením PSČ: `REWORK_IN_PROGRESS`;
+- po dokončení obsahu, ale před úspěšným Supabase zápisem: stále `REWORK_IN_PROGRESS`, s poznámkou, že zápis čeká;
+- po Supabase zápisu a cíleném read-backu PASS: `SUPABASE_VALIDATED`;
+- po výslovném pokynu Muse `CONTINUE TO NEON): `NEON_PUBLICATION_PENDING`, včetně přesného PSČ a potvrzení autorizace;
+- po Neon zápisu a cíleném read-backu PASS: `PUBLISHED`;
+- při blokátoru: `BLOCKED`, s konkrétním problémem a bezpečným dalším krokem.
+
+Checkpoint vždy obsahuje: aktuální PSČ; poslední plně publikované PSČ; fázi; poslední úspěšně potvrzenou operaci; stav Supabase read-backu; stav Neon read-backu; stav a přesné PSČ Muse autorizace; přesný další krok; další očekávané PSČ pouze pokud bylo ověřeno podle `sequence.json`. Pokud údaj není známý, napiš `UNKNOWN`, neodhaduj jej.
+
+### Obnova v novém chatu
+Nový chat musí nejprve načíst:
+- `data/czechia/WORKFLOW_CHECKPOINT.md`;
+- `data/czechia/prompt_rework.md`;
+- `data/czechia/prompt_muse.md`;
+- `data/czechia/Prompt_neon.md`;
+- aktuální `data/czechia/sequence.json` pouze pro ověření pořadí.
+
+Poté ověř skutečný stav pouze přesného řádku v databázi, který odpovídá aktuálnímu PSČ:
+- **Přerušení během tvorby, před potvrzeným Supabase validated:** považuj rozpracovaný obsah za nedokončený a začni celé aktuální PSČ znovu podle tohoto promptu. Neopírej se o neověřené fragmenty z předchozí konverzace.
+- **Supabase validated a read-back PASS, Neon ještě není publikován:** neprováděj zbytečně nový rework. Načti přesný validovaný řádek a pokračuj pouze po platném pokynu Muse podle `Prompt_neon.md`.
+- **Neon zápis mohl proběhnout, ale potvrzení chybí:** nejprve proveď cílený read-back přesného PSČ a source ID v Neonu. Pokud existuje správný V5/published záznam, ověř jej podle `Prompt_neon.md`; pokud je operace nejednoznačná nebo kolizní, zastav. Nikdy nevkládej podruhé naslepo.
+- **PUBLISHED:** ověř publikaci cíleným read-backem, pak pokračuj dalším PSČ pouze podle Muse a `sequence.json`.
+
+Databáze je autoritativní pro to, co bylo skutečně uloženo. Checkpoint a text předání jsou navigační pomůcky, nikoli důkaz zápisu.
+
+### Restart při vyčerpání tokenů během tvorby
+Pokud Muse oznámí, že původní chat skončil kvůli vyčerpání kontextu během tvorby PSČ, nový chat má začít celé dané PSČ znovu od začátku podle tohoto promptu. Výjimkou je pouze situace, kdy checkpoint i cílený Supabase read-back jednoznačně potvrzují, že celý rework již byl dokončen a stav je `validated`; pak se pokračuje publikační branou a nikoli opakováním reworku.
+
+### Technický zásek bez potvrzení limitu
+Pomalé načítání, zamrznutí nebo timeout samo o sobě neznamená vyčerpání tokenů. Pokud původní chat odpovídá, pokračuj v něm. Pokud je nedostupný, otevři nový chat (Muse) a použij pravidla obnovy výše. Nikdy nepovažuj přerušenou operaci za úspěšnou bez cíleného read-backu.
+
