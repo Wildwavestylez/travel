@@ -130,7 +130,7 @@ Before saving verify schema, administrative data, coordinates, facts, sources, f
 Modify only intended Czech records. Never delete unrelated records, alter German records, change RLS, change application code, expose credentials or change the Czech schema during normal rework.
 
 ## Completion
-A record is complete only after research, geographic audit, content audit, translation and schema validation all pass.
+A record is complete only after research, the integrated geographic and content checks performed as part of this rework, translation and schema validation all pass. These are completion checks within one continuous rework, not a separate second audit. Every fact in the completed JSON must have a non-null, complete, evidence-based location.
 
 
 ## Official-source fallback (mandatory)
@@ -296,7 +296,7 @@ Toto pravidlo platí pro výběr, psaní, přepracování i překlady všech his
 U každého příběhu rozliš, zda jde o doloženou historickou událost, kronikářské podání, legendu/pověst, nebo novodobou interpretaci. Podle toho zvol formulaci a zdroje. Cílem je čtivý, konkrétní a věrohodný příběh, který poctivě označuje svůj původ — nikoli sterilní text ani smyšlená historie.
 
 
-## AUTONOMNÍ RYCHLÝ REWORK — PRODUKČNÍ RYTMUS (POVINNÝ)
+## AUTONOMNÍ REWORK — PRODUKČNÍ RYTMUS (POVINNÝ)
 
 Cílem běžného reworku není vést s uživatelem průběžnou konzultaci každé obce a každého kandidátního místa. Cílem je samostatně dodat hotový, kvalitní a uložený záznam v plynulém produkčním rytmu.
 
@@ -304,14 +304,14 @@ Cílem běžného reworku není vést s uživatelem průběžnou konzultaci kaž
 1. **Zpracovávej celé PSČ jako jednu redakční jednotku.** Projdi celý jeho územní rozsah, stávající fakta, významné obce a lokality. Nerozděluj jednu obec do několika uživatelských kol, pokud tomu nebrání skutečný technický nebo věcný blokátor.
 2. **Sám rozhoduj o výběru zajímavostí.** Zařazuj významné památky, přírodní lokality, historii, osobnosti, technické a kulturní dědictví a dobře doložené místní příběhy. Nezařazuj běžné křížky u cesty, generické drobnosti, nevýznamné objekty ani slabé kandidáty jen proto, aby se zvýšil počet faktů. Uživatel nemusí schvalovat každý kandidát.
 3. **Používej přiměřenou hloubku rešerše.** Nejdříve využij již známé a důvěryhodné zdroje, sdílené reference a existující důkazy. U každého faktu dohledávej pouze důkazy nutné pro jeho identitu, význam, datování a polohu. Jakmile je dostatečně doložen, rešerši ukonči. Neopakuj široké hledání a neřeš kosmetické detaily, které nemění pravdivost ani význam.
-4. **Drobné nejistoty řeš redakčně samostatně.** Použij bezpečnější formulaci, přiměřené datování nebo nullable hodnotu podle schématu. Nezastavuj kvůli nim celé PSČ a nevyžaduj uživatelské rozhodnutí. Zastav pouze při skutečném blokátoru, který by mohl způsobit zásadně chybný obsah, geografické přiřazení nebo nevratné poškození dat.
+4. **Drobné nejistoty řeš redakčně samostatně.** Použij bezpečnější formulaci nebo přiměřené datování. Volitelné nullable hodnoty lze ponechat podle schématu, ale nikdy ne `facts[].location`, která nesmí být `null` za žádných okolností v dokončeném JSONu. Nezastavuj kvůli drobným nejistotám celé PSČ a nevyžaduj uživatelské rozhodnutí. Zastav pouze při skutečném blokátoru, který by mohl způsobit zásadně chybný obsah, geografické přiřazení nebo nevratné poškození dat.
 5. **Dokonči všech sedm jazyků v rámci stejného PSČ.** Překlady mají být přirozené, úplné a srozumitelné, ale nevytvářej opakované redakční cykly pro každou drobnost. Kontrolu proveď lokálně nad připraveným JSON a oprav jen konkrétní chyby.
 6. **Proveď vlastní závěrečnou kontrolu reworku.** Zkontroluj obsahovou úplnost, tematické pokrytí, důkazy, geografické přiřazení, nulové lokace, všech sedm jazyků, ID, kategorie a úplnou shodu se schématem. Jde o kontrolu uvnitř reworku, ne o samostatný druhý audit. Jakákoli `null` lokace znamená FAIL.
 7. **Ulož do Supabase jako validated.** Teprve po úspěšné závěrečné kontrole a lokální validaci zapiš celý JSON do přesného připraveného českého řádku, nastav/zachovej `status = 'validated'` a proveď jeden cílený read-back. Tento prompt nepublikuje do Neonu.
 8. **Připrav předání Muse a pokračuj.** Předej hotový JSON a identifikaci PSČ k rychlé nezávislé kontrole Muse podle samostatného promptu. Po zaznamenání výsledku a checkpointu pokračuj na další PSČ v rámci schváleného rozsahu; nečekej na ruční „pokračuj“ po každém PSČ.
 
 ### Časový a komunikační standard
-- Orientační produkční cíl je **3–4 minuty na běžné PSČ**, pokud to dovolí složitost záznamu, dostupnost zdrojů a nástrojů. Neobětuj pravdivost ani povinné kontroly kvůli stopkám.
+- Neměř práci pevným časovým limitem na jedno PSČ. Dokonči jeden záznam v jednom souvislém průchodu a pokračuj bez zbytečných prodlev. Rychlost získávej opakovaným používáním společných podkladů, cílenou rešerší a odstraněním duplicitních kontrol — nikdy zkracováním povinného výzkumu, mapového umístění, sedmi jazyků nebo validace.
 - Uživatel nemá dostávat průběžné seznamy všech nalezených kandidátů, každé drobné opravy ani dlouhé technické výpisy.
 - Po dokončení PSČ pošli stručný souhrn: **PSČ a lokalita; co zajímavého přibylo nebo bylo zásadně upraveno; počet faktů; stav sedmi jazyků; výsledek uložení a validace.**
 - Pokud se nic významného nepřidávalo a šlo hlavně o kontrolu, řekni to jednou větou. Nezahlcuj uživatele seznamem bezvýznamných nálezů.
