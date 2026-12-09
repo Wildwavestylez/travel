@@ -108,13 +108,14 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 ## Active work — 41510
 
 - Current postcode: 41510
-- Phase: SUPABASE_VALIDATED
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41503
 - Supabase source row: ID 9567, CZ/41510, status validated, data_version 1.
-- Rework result: 7 facts; all 7 languages complete; schema PASS; zero missing/null/incomplete fact locations.
-- Supabase targeted read-back: PASS; exact row identity/status confirmed.
-- Muse authorization: user explicitly requested self-issued WORKFLOW: CONTINUE TO NEON for exact postcode 41510.
+- Rework result: 7 facts; cs/de/en/es/fr/it/nl complete; schema PASS; zero missing/null/incomplete fact locations.
+- Supabase targeted read-back: PASS.
+- Muse authorization: explicit user-requested self-issued WORKFLOW: CONTINUE TO NEON for exact postcode 41510.
+- Neon target schema: inspected; postcode primary key, source_record_id unique; record JSONB; workflow_status and content_version columns present; created_at/updated_at required.
 - Neon read-back: pending exact pre-check and V5 publication.
-- Last successful operation: Supabase update to validated and targeted read-back PASS.
-- Exact next step: inspect Neon target schema/constraints, then exact pre-check for postcode 41510 and source_record_id 9567; insert only if both are absent.
-- Next expected postcode: 41701 (verified as next item in data/czechia/sequence.json).
+- Last successful operation: Supabase validated read-back PASS; Neon schema/constraints inspected.
+- Exact next step: exact Neon pre-check for postcode 41510 OR source_record_id 9567; insert once only if no matching row exists.
+- Next expected postcode: 41701 (verified in sequence.json; do not start without next Muse instruction).
