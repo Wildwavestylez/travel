@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 41119
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41118
+- Phase: PUBLISHED
+- Last fully published postcode: 41119
 - Target Supabase row: ID 9536; country_code CZ; postal_code 41119; status validated; data_version 1
 - Supabase 41119 exact-row read-back: PASS (one row, ID 9536, CZ/41119, status validated, data_version 1, 23 unique facts, seven language sets 23/23, full schema PASS, 0 null/incomplete locations, 0 unresolved fact/location source links). Rework completed 2026-12-09; added verified coverage for František Bayer, the unfinished St John of Nepomuk church, Mšené's chapels and public monuments, spa railway/stone-quarry heritage, Brníkov and Vrbice village landmarks, Ječovice school/Pleva/steam mill, Martiněves Hostinský memorial and mills, Radešín and Pohořice war memorials, Míšeňská apples, and Charvatce's silk factory and painter Zázvorka. Corrected Otakar Hostinský's birth year to 1847. Postal access point verified; Neon publication not authorized or run.
 - Sequence: Ústecký kraj – řada 41xxx; previous 41118; current 41119; next 41120. Process only the postcode explicitly assigned by Muse.
@@ -41,6 +41,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - After PUBLISHED, follow Muse's next-postcode instruction; do not select or begin the next postcode autonomously.
 - Do not modify schema, Content Standard, sequence, database schema, RLS or indexes as part of checkpoint maintenance.
 - Keep this file short and do not store record content.
+
+- 41119: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9536; JSONB equality and source timestamp preservation PASS.
 
 ## Publication history
 
