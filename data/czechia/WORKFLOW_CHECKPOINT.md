@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41184
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 41183
+- Phase: PUBLISHED
+- Last fully published postcode: 41184
 - Target Supabase row: ID 9559; country_code CZ; postal_code 41184; status validated; data_version 1.
 - Sequence: previous 41183; current 41184; next 41185.
 - Rework: 10 facts; 7 languages PASS; schema PASS; all fact locations complete.
 - Supabase targeted read-back: PASS.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON for 41184.
-- Neon pre-check: no row for 41184 at initial check; exact recheck pending before insert.
-- Exact next step: V5 publication, one insert if still absent, targeted Neon read-back.
+- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
+- Exact next step: start 41185 according to sequence.json.
 
 ## Allowed phase values
 
@@ -46,6 +46,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41181: sources differ on the first written mention of Brozany (1216 in a municipal newsletter; 1276 on the municipal history page). Published record left unchanged; user decision required before any correction.
 
 - 41172: existing V5/published row confirmed in Neon Production; source_record_id 9553; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved; 10 facts; 7 languages; 0 location issues; 2026-12-09. Previous checkpoint phase was stale; no INSERT or UPDATE performed.
+
+- 41184: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9559; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 10 facts; 7 languages; 2026-12-09.
 
 ## Publication history
 
