@@ -4,17 +4,17 @@
 
 ## Current state
 
-- Current postcode: 41184
-- Phase: BLOCKED
-- Last fully published postcode: 41183
-- Target Supabase row: ID 9559; country_code CZ; postal_code 41184; status validated; data_version 1; 11 facts.
-- Sequence: previous 41183; current 41184; next 41185.
-- Supabase targeted read-back: PASS; schema PASS; 7 languages PASS; 0 incomplete locations.
-- Neon exact row: existing source_record_id 9559; workflow_status published; content_version 5; 10 facts.
-- Neon read-back: PASS; full JSONB equality FAIL (published 10-fact record differs from current validated 11-fact Supabase content).
-- Publication action: HOLD; no INSERT or UPDATE performed.
-- Exact blocker: existing published Neon row predates/does not match expanded Supabase content. Await explicit user decision before any in-place update or reversion.
-- Exact next step: resolve 41184 publication mismatch; do not begin 41185 until authorized.
+- Current postcode: 41185
+- Phase: SUPABASE_VALIDATED
+- Last fully published postcode: 41184
+- Target Supabase row: ID 9560; country_code CZ; postal_code 41185; status validated; data_version 1.
+- Sequence: previous 41184; current 41185; next 41186.
+- RÚIAN inventory: exact 41185 row found; 431 address points; municipality Horní Beřkovice.
+- Rework: 8 facts; 7 languages PASS; schema PASS; all fact locations complete.
+- Supabase targeted read-back: PASS; exact row ID 9560 confirmed.
+- Neon pre-check: no row for 41185; publication authorization pending.
+- Postal access point: Balíkovna 41185, Podřipská 82, Horní Beřkovice; ČSÚ/RÚIAN/official postal cross-check.
+- Exact next step: Muse authorization, then V5 publication only for 41185.
 
 ## Allowed phase values
 
