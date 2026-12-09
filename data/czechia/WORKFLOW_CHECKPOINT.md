@@ -4,19 +4,18 @@
 
 ## Current state
 
-- Current postcode: 41722
+- Current postcode: 41723
 - Phase: PUBLISHED
-- Last fully published postcode: 41722.
-- Supabase target: ID 9575; country_code CZ; postal_code 41722; status validated; data_version 1.
-- Sequence: previous 41713; current 41722; next 41723 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
-- Area: Háj u Duchcova and Domaslavice, Ústecký kraj, okres Teplice; exact postcode confirmed in RÚIAN reference.
-- Rework PASS: 9 facts; all 7 language sets complete and ID/order aligned; schema PASS; all 9 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
-- Coverage: Hana Benešová birthplace in the protected Most–Moldava railway heritage; St Leonard chapel; Domaslavické údolí Nature Monument; medieval Háj and Osek monastery history; Gisela II/Bihl/Hana/1. máj mine history and the unrealized plan to demolish the village; František Jaroš; Jan Zelenka-Hajský; 1674 Domaslavice pilgrim rest stone; Karl Marx memorial.
-- Supabase targeted read-back: PASS for exact row ID 9575; status validated; 9 facts; 7 language sets; 0 location issues; schema PASS.
-- Neon exact pre-check: 0 rows for postcode 41722 or source_record_id 9575.
-- Neon publication: exactly one V5 INSERT for postcode 41722 and source_record_id 9575; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 9 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; timestamps match. Publication COMPLETE.
-
+- Last fully published postcode: 41723.
+- Supabase target: ID 9576; country_code CZ; postal_code 41723; status validated; data_version 1.
+- Sequence: previous 41722; current 41723; next 41724 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
+- Area: Košťany and Střelná, Ústecký kraj, okres Teplice; exact postcode confirmed in the current RÚIAN reference inventory.
+- Rework PASS: 8 facts; all 7 language sets complete and ID/order aligned; schema PASS; all 8 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
+- Coverage: Košťany glassmaking and Osram magnesium glass; Střelná hunting lodge; 1730 criminal case linked to Ludmila Emerlingová; Hampus settlement history; mining, lost northern district and railway station; 1783 Hampuš memorial cross restored in 2017; demolished Church of the Elevation of the Holy Cross and lost St John of Nepomuk statue; Czech-language school history and 1925 school building.
+- Supabase targeted read-back: PASS for exact row ID 9576; status validated; 8 facts; 7 language sets; 0 location issues; schema PASS.
+- Neon exact pre-check: 0 rows for postcode 41723 or source_record_id 9576.
+- Neon publication: exactly one V5 INSERT for postcode 41723 and source_record_id 9576; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 8 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; timestamps match. Publication COMPLETE.
 ## Allowed phase values
 
 - IDLE
@@ -42,6 +41,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
+- 41723: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9576; workflow_status published; content_version 5; 8 facts; 7 languages; 8 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41722: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9575; workflow_status published; content_version 5; 9 facts; 7 languages; 9 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41713: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9574; workflow_status published; content_version 5; 6 facts; 7 languages; 6 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41712: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9573; workflow_status published; content_version 5; 11 facts; 7 languages; 11 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
