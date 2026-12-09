@@ -10,7 +10,7 @@
 - Supabase target: ID 9574; country_code CZ; postal_code 41713; status validated; data_version 1.
 - Sequence: previous 41712; current 41713; next 41722 (verified in sequence.json).
 - RÚIAN reference: 120 address points; municipality Modlany; municipality part Modlany; feed updated 2026-12-01; downloaded 2026-12-03.
-- Rework PASS: 6 facts; all 7 language sets complete and ID/order aligned; schema/local structure checks PASS; all 6 fact locations complete; 0 null/missing/incomplete locations.
+- Rework PASS: 6 facts; all 7 language sets complete and ID/order aligned; schema PASS; all 6 fact locations complete; 0 null/missing/incomplete locations.
 - Coverage: St Apollinaris church and medieval predecessor; Kateřina mine and 1963 disaster; 2026 church-tower time capsule; St John of Nepomuk statue; 1902 Doblhoff III mining disaster; medieval Modlany/Kyšperk history and municipal coat of arms.
 - Supabase targeted read-back: PASS for exact row ID 9574; status validated; 6 facts; 7 language sets; 0 location issues.
 - Neon exact pre-check: 0 rows for postcode 41713 or source_record_id 9574.
