@@ -5,18 +5,18 @@
 ## Current state
 
 - Current postcode: 41712
-- Phase: REWORK_IN_PROGRESS
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41705.
-- Supabase target: ID 9573; country_code CZ; postal_code 41712; status placeholder; data_version 1.
+- Supabase target: ID 9573; country_code CZ; postal_code 41712; status validated; data_version 1.
 - Sequence: previous 41705; current 41712; next 41713 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
 - RÚIAN reference: 859 address points; municipality Proboštov; municipality parts Proboštov and Přítkov; CSV SHA c1ba740d99660070e71719d8ebc35edbb3461007.
-- Existing source content: 6 facts; 4 facts have missing locations; facts 5 and 6 have populated locations. All seven translations already exist in the source record but require rework alignment and completion.
-- Neon exact postcode pre-check: zero rows for postcode 41712. Exact source ID 9573 collision pre-check: zero rows.
-- Administrative context: serving Partner post office 41712 is at nám. Svobody 700, Proboštov; municipality Proboštov, district Teplice, Ústecký kraj.
-- Last confirmed operation: targeted Supabase source row 9573 read; Neon postcode and source ID pre-check returned zero rows.
-- Supabase read-back: pending rework. Neon read-back: not applicable.
-- User authorization: explicit instruction to rework and, after full PASS, continue to Neon for exact postcode 41712.
-- Next step: research, repair all locations, add verified missing stories, complete seven languages, validate schema, update only Supabase row 9573, targeted read-back; then publish one V5 record if all gates pass.
+- Rework PASS: 11 facts; all 7 language sets complete and ID/order aligned; schema enums and structure PASS; all 11 fact locations complete; 0 null/missing/incomplete locations; every fact source is present in root sources.
+- Repaired original coverage: medieval Proboštov and church/rectory; St Anthony chapel; Přítkov historic core; Vápenka quarry; Proboštovský pond. The conflicting first-attestation references were normalized to centuries only (12th vs 14th century).
+- New verified coverage: industrial growth and railway halt; bilingual school history; memorial sites for the world wars and Nazi occupation; protected oak on Na Pěnkavce; local-born graphic artist and geographer František Josef Havelka.
+- Supabase targeted read-back: PASS for exact row ID 9573; status validated; 11 facts; 7 language sets; 0 location issues; all fact source URLs present in root sources.
+- User authorization: explicit instruction to continue to Neon for exact postcode 41712 after full PASS.
+- Neon exact pre-check: 0 rows for postcode 41712 or source_record_id 9573; target schema and unique constraints previously confirmed.
+- Next step: exactly one V5/published INSERT for postcode 41712; then targeted Neon read-back and exact JSONB source-to-target equality check. No other postcode authorized.
 
 ## Allowed phase values
 
