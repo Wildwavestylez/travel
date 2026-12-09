@@ -4,16 +4,13 @@
 
 ## Current state
 
-- Current postcode: 41147
-- Phase: PUBLISHED
+- Current postcode: 41148
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41147
-- Target Supabase row: ID 9546; country_code CZ; postal_code 41147; status validated; data_version 1.
-- Sequence: previous 41146; published 41147; next 41148.
-- Supabase validation: PASS; recursive schema PASS; 7 facts; all 7 language sets 7/7; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; targeted read-back and exact content equality PASS.
-- Neon Production: one INSERT for exact postcode 41147/source_record_id 9546; workflow_status published; content_version 5; record.postcode 41147; 7 facts; all 7 languages 7/7; exact JSONB equality PASS; targeted read-back PASS; source timestamps preserved.
-- Publication status: PUBLISHED; no duplicate or conflicting row.
-- Geographic audit: RÚIAN 2026-12-01; 330 address points in parts Polepy and Vrutice. Municipality-level sites physically in Encovany, Hrušovany and other non-41147 parts were excluded.
-- Exact next step: begin 41148 according to sequence.json.
+- Target Supabase row: ID 9547; country_code CZ; postal_code 41148; status validated; data_version 1.
+- Sequence: previous 41147; current 41148; next 41155.
+- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded from main (manifest feed updated 2026-12-01). Research and content work pending.
+- Neon pre-check: no row found for postcode 41148 or source_record_id 9547.
 
 ## Allowed phase values
 
