@@ -5,16 +5,16 @@
 ## Current state
 
 - Current postcode: 41131
-- Phase: NEON_PUBLICATION_PENDING
+- Phase: BLOCKED
 - Last fully published postcode: 41121
 - Target Supabase row: ID 9539; country_code CZ; postal_code 41131; status validated; data_version 1.
-- Sequence: previous 41121; current 41131; next 41132.
-- Supabase targeted read-back: PASS; exact content equality PASS; 7 facts; all 7 language sets 7/7; 0 incomplete locations.
-- Muse authorization: CONTINUE TO NEON explicitly issued for exact postcode 41131.
-- Neon Production target: Europe Explorer / neondb.public.czechia_cap_records; default branch production.
-- Neon schema inspection: PASS; required columns, primary key, source ID uniqueness and lifecycle checks confirmed.
-- Neon collision check: PASS; zero rows for postcode 41131 or source_record_id 9539.
-- Exact next step: one insert-only V5/published row preserving source ID and timestamps, followed by targeted Neon read-back and full JSONB equality.
+- Sequence: previous 41121; current 41131; next 41132. Do not advance while blocked.
+- Intended rework validation reported 7 facts and seven language sets 7/7, but a subsequent fresh targeted Supabase read shows only 5 facts (fact_001–fact_005) and all seven language sets 5/5. The intended two additions are not present in the current authoritative source row.
+- Neon Production contains exactly one row for postcode 41131/source_record_id 9539: workflow_status published, content_version 5, record.postcode 41131. Its current content has 5 facts and seven language sets 5/5; exact JSONB equality with the current Supabase row is PASS. This does not satisfy the intended 7-fact rework and is not accepted as completed publication.
+- One Neon INSERT was executed; never repeat it. No overwrite, update or deletion was performed.
+- Trigger inspection shows only the existing map-point sync and updated_at triggers applicable to the table; no trigger named for the 41131 postcode range was found.
+- Neon publication status: BLOCKED pending investigation of the discrepancy between the intended 7-fact rework/read-back and the current 5-fact Supabase source. Do not alter Neon or repeat the INSERT.
+- Exact safe next step: investigate why the intended Supabase content did not remain persisted; verify the exact current Supabase row before any further write. After the source row is safely corrected and read-back confirms 7 facts/7 languages, separately resolve the existing Neon V5 row without destructive overwrite or duplicate insert. Await explicit safe repair instructions.
 
 ## Allowed phase values
 
