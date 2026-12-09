@@ -6,7 +6,7 @@
 
 - Current postcode: 41724
 - Phase: PUBLISHED
-- Last fully published postcode: 41723.
+- Last fully published postcode: 41724.
 - Supabase target: ID 9577; country_code CZ; postal_code 41724; status validated; data_version 1.
 - Sequence: previous 41723; current 41724; next 41725 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
 - Area: Jeníkov and Oldřichov, Ústecký kraj, okres Teplice; RÚIAN reference row: 322 address points, municipality Jeníkov, municipal parts Jeníkov and Oldřichov.
