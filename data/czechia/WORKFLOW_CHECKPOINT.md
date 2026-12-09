@@ -4,22 +4,18 @@
 
 ## Current state
 
-- Current postcode: 41704
-- Phase: PUBLISHED
+- Current postcode: 41705
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41704.
-- Supabase target: ID 9571; country_code CZ; postal_code 41704; status validated; data_version 1.
-- Sequence: previous 41703; current 41704; next 41705 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
-- RÚIAN reference: 575 address points; municipality Hrob; parts Hrob, Křižanov, Mlýny and Verneřice; feed updated 2026-12-01 and downloaded 2026-12-03.
-- Serving post office 41704: Pošta Partner Hrob, U Radnice 234, Hrob; county Teplice; Ústecký kraj; verified with city and RIS/ČSÚ records.
-- Rework PASS: 8 facts; all 7 language sets complete and ID/order aligned; schema/self-check PASS; all 8 fact locations complete; 0 null/missing/incomplete locations.
-- Repaired locations: foundations of the demolished Protestant church in Hrob; chapel of Staré Verneřice (historical approximate locality pin).
-- New verified coverage: damaged 1735 Křižanov chapel; protected stone Křižanov railway viaduct; Baroque fountain and sculpture ensemble on Tržní Square. Existing 5 facts reviewed.
-- Supabase targeted read-back: PASS for exact row ID 9571; status validated; 8 facts; 7 language sets; 0 location issues; all fact source URLs present; no duplicate root sources.
-- User authorization: explicit instruction to continue automatically to Neon for exact postcode 41704 if all checks PASS.
-- Neon exact pre-check: 0 rows for postcode 41704 and source_record_id 9571; schema and unique constraints confirmed.
-- Neon INSERT: exactly one V5/published row inserted for postcode 41704 and source_record_id 9571; source timestamps copied.
-- Neon targeted read-back: exactly one matching row; workflow_status published; content_version 5; record.postcode 41704; 8 facts; 7 language sets with 8 facts each; 8 complete locations; source timestamps match.
-- Full JSONB source-to-target equality: PASS using one additional authorized read-only retrieval of Supabase row ID 9571 and exact Neon read-back. Neon record is identical to Supabase content; source timestamps match. Publication COMPLETE. Do not begin 41705 automatically.
+- Supabase target: ID 9572; country_code CZ; postal_code 41705; status placeholder; data_version 1.
+- Sequence: previous 41704; current 41705; next 41712 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
+- RÚIAN reference: 1,125 address points; municipality Osek; parts Osek, Dlouhá Louka and Hrad Osek; inventory CSV SHA c1ba740d99660070e71719d8ebc35edbb3461007.
+- Neon exact postcode pre-check: zero rows. Exact source ID 9572 collision pre-check pending.
+- Rework in progress. Existing source content has 4 facts; targeted source row retrieved. All retained/new facts require complete, verified locations and all seven languages.
+- Last confirmed operation: exact Supabase source row read; Neon postcode collision pre-check returned zero rows.
+- Supabase read-back: pending rework. Neon read-back: not applicable.
+- Muse authorization: user explicitly authorized WORKFLOW: CONTINUE TO NEON for exact postcode 41705, conditional on full PASS.
+- Next step: complete research and rework, validate schema and seven languages, write validated content to Supabase, then targeted read-back; publish only if all gates pass and Neon collision policy allows it.
 
 ## Allowed phase values
 
