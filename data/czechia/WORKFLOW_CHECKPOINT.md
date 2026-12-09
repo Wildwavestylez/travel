@@ -11,8 +11,8 @@
 - Geographic reference: RÚIAN nationwide inventory updated 2026-12-01; 41113 has 546 address points, municipality Třebenice, municipality part Třebenice
 - Sequence: Ústecký kraj – řada 41xxx; previous 41112; current 41113; next 41114
 - Rework instruction: Muse explicitly authorized rework for exact postcode 41113 (2026-12-09)
-- Rework started (2026-12-09): exact row 9530 confirmed for 41113. Existing record contains 5 facts and seven aligned language sets. Broad discovery and thematic audit are in progress; new heritage and local-history candidates are being verified individually with municipal, NPÚ, specialist, archival and other reliable sources.
-- Neon remains untouched during this rework. Next action: complete fact selection and individual map locations, prepare all seven languages, validate, update only row 9530 in Supabase, then targeted read-back.
+- Rework restarted from the beginning (2026-12-09, new conversation): exact row 9530 confirmed for 41113. Supabase currently reports status `validated`, but the checkpoint remains `REWORK_IN_PROGRESS` and records that discovery/thematic audit were unfinished. Treat all existing content as unverified working material; do not rely on prior-chat research or facts as completed. Do not downgrade the database status. Complete fresh research, rebuild the record, then update only this exact row after full validation.
+- Neon remains untouched during this rework. Confirmed sequence position: 41112 → 41113 → 41114. Next action: fresh discovery and verification for 41113, then rebuild all facts/locations and seven languages, validate, update only row 9530 in Supabase, then targeted read-back.
 
 ## Allowed phase values
 
