@@ -5,12 +5,13 @@
 ## Current state
 
 - Current postcode: 41172
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41171
 - Target Supabase row: ID 9553; country_code CZ; postal_code 41172; status validated; data_version 1.
 - Sequence: previous 41171; current 41172; next 41173.
-- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded. Research pending.
-- Neon pre-check: pending.
+- Rework: complete; 10 facts; 7 languages PASS; all fact locations complete; schema PASS.
+- Supabase targeted read-back: PASS; exact row ID 9553 confirmed.
+- Neon pre-check: no row for 41172; publication authorization pending.
 
 ## Allowed phase values
 
