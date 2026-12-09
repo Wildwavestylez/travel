@@ -33,40 +33,23 @@ Do not redownload or reprocess the nationwide RÚIAN archive when the committed 
 
 If the files are unavailable, unreadable or stale, state that explicitly and follow the official fallback process in the Content Standard. Absence from the inventory is a discrepancy to investigate, not automatic proof that a postcode is invalid. Never modify the shared inventory during ordinary rework.
 
-## Production storage — mandatory
+## Pracovní úložiště reworku — Supabase (POVINNÉ)
 
-This workflow is for Czech records only. Work exclusively with the intended Czech postcode record; German records and the German dataset are out of scope.
+Supabase zůstává pracovním úložištěm pro rozpracovaný a dokončený český rework. Neon je samostatné cílové produkční úložiště a jeho publikaci řeší výhradně oddělený publikační prompt. Tento rework prompt nikdy neprovádí zápis do Neonu.
 
-**Save the completed Czech JSON into the already prepared Supabase record. Do not save it as a standalone production JSON file in the GitHub repository.**
+- Pracovní tabulka: `public.postal_codes`.
+- Český identifikátor země: `country_code = 'CZ'`.
+- JSON záznam: existující JSONB sloupec `content`.
+- Vyhledej připravený řádek podle přesného pětimístného PSČ a před zápisem potvrď `country_code = 'CZ'`.
+- Aktualizuj pouze tento existující řádek; zachovej jeho identitu a nesouvisející metadata.
+- Nevytvářej duplicitní řádky, nové tabulky ani nové databázové struktury.
+- Pokud řádek chybí, je nejednoznačný nebo nemá `country_code = 'CZ'`, zastav zápis a oznam konkrétní problém.
+- Nikdy neupravuj ani nepřepisuj německé řádky `country_code = 'DE'`.
+- Před uložením validuj celý JSON podle `data/czechia/schema.json` a závazných obsahových pravidel.
+- Po uložení načti zpět pouze tentýž cílový řádek a ověř PSČ, `country_code` a celý uložený obsah.
+- Po úspěšném reworku nastav/zachovej pracovní stav `status = 'validated'`. Tento stav znamená, že rework prošel vlastní kontrolou a čeká na nezávislou kontrolu Muse; **neznamená publikaci v Neonu**.
 
-- Production table: `public.postal_codes`.
-- Czech country discriminator: `country_code = 'CZ'`.
-- JSON record payload: existing JSONB column `content`.
-- Find the pre-created row by the exact five-digit postcode and confirm that its `country_code` is `CZ` before writing.
-- Update that existing prepared row; preserve its row identity and unrelated metadata.
-- Do not create duplicate rows or new tables. Create a row only if the user explicitly requests it and the approved workflow permits it.
-- If the target row is missing, ambiguous, or does not have `country_code = 'CZ'`, stop and report the issue instead of guessing.
-- Never read-modify-write or otherwise alter rows where `country_code = 'DE'`. Never change a row's country identifier.
-- Do not change database structure, RLS, application code, or the Czech schema during ordinary rework.
-- Validate the complete JSON against `data/czechia/schema.json` before saving.
-- After saving, read the same row back and verify the postcode, `country_code`, and stored `content`.
-
-The repository holds the Czech rules, schema and shared reference inventory. Supabase is the production storage for prepared Czech postcode JSON records.
-
-## Neon import — zásada bez vytváření větví (POVINNÉ)
-
-Toto pravidlo platí pro obnovu/import auditovaných českých PSČ ze záloh Supabase/Dropbox do Neon Europe Explorer.
-
-1. **Nevytvářej Neon branches pro běžný import ani obnovu.** Nevytvářej chráněné (`protected`) ani nechráněné větve, snapshot branches či dočasné rollback větve. Vytváření větví může mít kvótní i finanční dopad. Větev lze vytvořit pouze tehdy, když si ji uživatel výslovně vyžádá a předem odsouhlasí případné náklady/limity.
-2. **Importuj do existující cílové větve Production.** Před zápisem ověř projekt, větev, databázi, tabulku a skutečné schéma. Nepřepínej se automaticky na jinou větev a nevytvářej novou databázi ani tabulky.
-3. **Před importem ověř přesný rozsah a kolize.** Načti ověřený `backup.json`, ověř jeho manifest/hash a seznam zdrojových ID. V cílové tabulce zkontroluj pouze přesná cílová PSČ a zdrojová ID. Pokud existuje jakákoli kolize nebo nejasná identita, zastav a nic nezapisuj.
-4. **Použij pouze insert-only postup.** Vkládej jen chybějící záznamy. Nikdy automaticky neprováděj UPDATE, DELETE, TRUNCATE, DROP, upsert ani přepis existujících řádků. Konfliktní řádky nesmí být tiše nahrazeny obsahem zálohy.
-5. **Dávkuj střídmě a transakčně.** Použij malé, přiměřené dávky a `ON CONFLICT DO NOTHING` pouze jako dodatečnou pojistku, nikoli jako náhradu předimportní kontroly kolizí. Zápisy prováděj sekvenčně; při chybě nejprve ověř skutečný stav, nikdy neopakuj dávku naslepo.
-6. **Po importu proveď read-back.** Ověř přesný počet PSČ, stav a verzi publikace, počet faktů, všech sedm jazyků, geografické polohy a administrativní údaje. Pro každý importovaný řádek proveď hluboké porovnání JSONB proti zdrojovému JSON; očekávaný výsledek je nulový počet rozdílů.
-7. **Zachovej původní zálohu.** Import nesmí měnit ani mazat Dropbox backup. GitHub dokumentaci a auditní registr aktualizuj až po úspěšném read-backu.
-8. **Žádné automatické ochranné mechanismy navíc.** Nezakládej větve, ochrany větví, databázové snapshoty ani další placené prostředky, pokud nejsou součástí výslovně schváleného postupu uživatele.
-
-**Výchozí režim:** ověřená záloha → kontrola přesného cíle a kolizí → insert-only do existující Production → hluboký read-back → dokumentace. **Žádná nová Neon větev.**
+**Rozdělení odpovědnosti:** tento prompt končí uloženým a ověřeným JSONem v Supabase ve stavu `validated`, připraveným k předání Muse. Muse nemá databázový přístup. Po jeho schválení navazuje samostatný publikační prompt, který řeší V5, `published` a zápis do Neon Production.
 
 ---
 
@@ -104,10 +87,11 @@ Tato pravidla platí pro každou práci s produkční databází, nejen pro audi
 
 **Zásada:** přesně vybrat → jednou načíst → zpracovat lokálně → zapsat pouze změnu → ověřit pouze změněnou položku. Pokud nástroj neumí dodržet přesný rozsah, zastav se; nikdy nenahrazuj bezpečný dotaz plošným čtením.
 
-## Workflow
-**READ → RESEARCH → LOCAL SIGNIFICANCE CHECK → DEFINE STORIES → GEOGRAPHIC CHECK → AUDIT → REMOVE/KEEP/ADD → TRANSLATE → VALIDATE → SAVE → NEXT**
+## Workflow — jeden kompletní rework v jednom průchodu
 
-Treat the existing record as working material, not as truth.
+**READ → RESEARCH → DISCOVERY → SELECT/VERIFY FACTS → WRITE → GEOGRAPHICALLY PLACE → TRANSLATE (7 LANGUAGES) → FINAL CONTENT & MAP-READINESS CHECK → SCHEMA VALIDATION → SAVE TO SUPABASE AS VALIDATED → READ-BACK → HAND OFF TO MUSE → NEXT**
+
+Treat the existing record as working material, not as truth. Rework includes its own závěrečnou kontrolu. Do not start a second independent full audit after rework. Muse performs a separate, lightweight independent review using its own prompt; publication to Neon is handled by a separate publication prompt.
 
 ## Re-research — systematic discovery before writing
 
@@ -239,44 +223,50 @@ Pole `sequence` v `data/czechia/sequence.json` je kanonický úplný seznam vše
 PSČ s vlastním doručovacím obvodem, která jsou výslovně uvedena v `sequence`, patří do rozsahu projektu stejně jako ostatní položky, i když jejich území není rozepsáno v `localities` nebo nejsou součástí běžné číselné řady. Prázdné `localities` znamená pouze to, že seznam lokalit není v tomto souboru specifikován; neznamená to, že PSČ nemá vlastní územní/doručovací rozsah. Při reworku musí být skutečný rozsah ověřen samostatně podle Content Standardu. Nevymýšlej lokality ani nepřebírej území sousedního PSČ.
 
 
-## NEPŘEKROČITELNÉ PRAVIDLO STAVŮ A UKLÁDÁNÍ — HOTOVÁ PRÁCE NIKDY DO DRAFT
+## Závazné pravidlo pracovního stavu — žádný hotový rework v DRAFT
 
-Toto pravidlo je závazné pro každé české PSČ a má přednost před jakoukoli nejednoznačnou formulací v tomto promptu nebo neformálním pracovním postupu.
+Toto pravidlo platí pro každý český rework a má přednost před jakoukoli nejednoznačnou formulací v promptu.
 
-**Hotový rework PSČ se MUSÍ uložit přímo se stavem `status = 'validated'`. Hotový finální audit se MUSÍ uložit přímo se stavem `status = 'published'`. Hotový záznam se NIKDY nesmí ponechat ve stavu `draft` ani do něj přesunout.**
+- Rozpracovaný záznam ponech ve stávajícím pracovním stavu. Nikdy nepřesouvej hotový obsah do `draft` jako odkladiště.
+- Jakmile je celý rework dokončen, prošel níže uvedenou závěrečnou kontrolou, validací schématu a úspěšným read-backem v Supabase, musí být pracovní záznam ve stavu `status = 'validated'`.
+- `validated` znamená: obsahový rework je dokončen, mapově připraven a připraven k nezávislé rychlé kontrole Muse. Neznamená `published` a neznamená, že byl záznam vložen do Neonu.
+- Tento prompt nikdy nenastavuje `status = 'published'`, nikdy nepřevádí záznam na V5 kvůli publikaci a nikdy nezapisuje do Neonu. To provádí pouze samostatný publikační prompt po výsledku Muse PASS.
+- Při skutečném blokátoru neoznačuj záznam za hotový ani za `validated`. Uveď přesný důvod a bezpečně pokračuj dalšími nezávislými kroky/PSČ.
+- Nikdy nesnižuj již dokončený stav `validated` nebo `published` na `draft`.
 
-- **Dokončený rework → ihned `validated`.** Jakmile je obsah PSČ dokončen, zapsán do existujícího řádku Supabase a prošel příslušnou validací reworku, ulož/zachovej záznam jako `validated`.
-- **Dokončený finální audit → ihned `published`.** Jakmile je finální audit daného záznamu nebo příslušné sekce dokončen a úspěšně prošel, ulož/zachovej auditovaný záznam jako `published`.
-- **`draft` není odkladiště, mezistanice, záložní stav ani místo pro hotovou práci čekající na pozdější kontrolu.** Hotový obsah PSČ do `draft` nikdy neukládej, ani když chybí pole, fakt, překlad, souřadnice, zdroj, metadata nebo jiný požadavek.
-- Chybějící nebo nevyřešená informace sama o sobě **není důvodem** změnit cílový stav na `draft`. Dokonči vše, co lze odpovědně ověřit; skutečně nedostupné volitelné či nullable údaje reprezentuj přesně podle schématu a podstatné nevyřešené problémy výslovně zaznamenej/nahlas. Nikdy si informace nevymýšlej.
-- Pokud povinná podmínka skutečně brání dokončení nebo validaci, nesmíš nepravdivě tvrdit, že je rework či audit hotový. Uveď konkrétní blokátor a ponech záznam v jeho stávajícím nedokončeném stavu; nepřesouvej jej do `draft` jako náhradní řešení. Pokud je to možné, pokračuj dalšími PSČ.
-- Při běžném reworku, překladu, obohacení ani auditu nikdy nesnižuj již dokončený záznam ze stavu `validated` nebo `published` do `draft`.
-- Po každém zápisu ověř skutečný uložený stav v databázi. Samotný úspěšný zápis obsahu bez potvrzení požadovaného stavu neznamená dokončení operace.
-
-**Povinný životní cyklus: rozpracovaná práce zůstává ve svém stávajícím pracovním stavu → hotový rework = `validated` → dokončený a úspěšný finální audit = `published`. Pro hotovou práci neexistuje cesta do `draft`.**
-
-Toto pravidlo platí pro veškerý český rework a audit. Jde o provozní požadavek, nikoli o povolení měnit databázové schéma, RLS nebo aplikační logiku.
+**Životní cyklus:** rework v Supabase → vlastní závěrečná kontrola → `validated` → nezávislá rychlá kontrola Muse → samostatný publikační proces → Neon Production V5 / `published`.
 
 ---
 
-## Závazné doplnění: geografické umístění faktů na mapě
+## NEPŘEKROČITELNÉ PRAVIDLO: ŽÁDNÉ NULL LOKACE
 
-**Každý dokončený fakt musí mít použitelnou a geograficky smysluplnou lokaci. `location: null` není běžný způsob, jak obejít dohledání polohy.** Poloha nemusí být geodeticky přesná; musí ale návštěvníkovi ukázat správné místo nebo rozumnou orientační oblast.
+**`facts[].location` nesmí být u žádného faktu v dokončeném JSONu `null`. Toto je absolutní podmínka dokončení, nikoli doporučení, preference ani pouhý auditní nález. Přes toto pravidlo nejede vlak.**
 
-Použij tuto hierarchii:
+Každý fakt, který zůstane ve výsledném JSONu, musí mít úplnou, použitelnou a geograficky smysluplnou lokaci vyplněnou podle schématu: `name`, `lat`, `lon`, `type`, `accuracy`, `source`.
+
+Použij tuto závaznou hierarchii:
 
 1. **Konkrétní objekt:** ověřený bod budovy, památníku, muzea, mostu, nádraží apod.
-2. **Rozlehlá lokalita:** reprezentativní bod uvnitř parku, lesa, areálu, rezervace, jezera či jiné lokality.
-3. **Historický objekt nebo událost bez přesné polohy:** doložený přibližný bod; pokud není dostupný, vhodný veřejný orientační bod v obci (náměstí, náves, radnice nebo jiné jasně pojmenované centrum). V textu nesmíš tvrdit, že se událost stala přesně na orientačním bodě.
+2. **Rozlehlá lokalita:** doložený reprezentativní bod uvnitř parku, lesa, areálu, rezervace, jezera či jiné lokality.
+3. **Historický objekt nebo událost bez přesné polohy:** doložený přibližný bod; pokud není dostupný, vhodný veřejný orientační bod v obci (náměstí, náves, radnice nebo jiné jasně pojmenované centrum). V textu nikdy netvrď, že se událost stala přesně na orientačním bodě.
 4. **Příběh o obci nebo městské části:** reprezentativní veřejné centrum dané lokality.
 5. **Doprava a infrastruktura:** konkrétní stanice, zastávka, terminál nebo související infrastrukturní bod.
-6. **Téma bez jediného přirozeného bodu:** nejvhodnější veřejný orientační bod v místě, se kterým je příběh skutečně spojen.
+6. **Téma bez jediného přirozeného bodu:** nejvhodnější doložený veřejný orientační bod v místě, se kterým je příběh skutečně spojen.
 
-Pro každou lokaci vyplň správně `name`, `lat`, `lon`, `type`, `accuracy`, `source` podle schématu. `accuracy` musí odpovídat skutečnosti: `exact`, `approximate`, `area_representative` nebo `historical_approximate`. Zdroj musí doložit polohu použitého bodu; obsahové zdroje samostatně dokládají příběh. Nevydávej orientační bod za přesnou polohu objektu.
+`accuracy` musí pravdivě odpovídat skutečnosti: `exact`, `approximate`, `area_representative` nebo `historical_approximate`. Zdroj musí podporovat polohu použitého bodu; obsahové zdroje samostatně dokládají příběh. Orientační bod nikdy nevydávej za přesnou polohu objektu.
 
-**Pokud po použití celé hierarchie nelze určit ani obhajitelný orientační bod, fakt není mapově dokončený.** Nezapisuj jej jako hotový s `location: null` a netvrď, že celý rework prošel. Uveď konkrétní chybějící důkaz nebo překážku a pokračuj ostatními bezpečnými částmi. Souřadnice nikdy nevymýšlej ani neodhaduj bez geografické opory.
+**Pokud ani po použití celé hierarchie nelze doložit žádnou obhajitelnou lokaci, fakt do výsledného JSONu nezařazuj.** Nevyplňuj `null`, nevymýšlej souřadnice, nepoužívej náhodný střed obce bez geografické opory a nepředstírej, že je fakt mapově připraven. Pokud jde o natolik zásadní téma, že jeho vynechání znemožňuje obsahově dokončit PSČ, označ konkrétní blokátor a PSČ nesmí získat stav `validated`.
 
-Při auditu považuj každou `null` lokaci za prioritní nález. Nejprve se ji pokus doplnit podle této hierarchie; ponechání `null` vyžaduje doložený důvod a znamená, že daný fakt/záznam nemůže získat čistý map-ready PASS.
+### Povinná závěrečná kontrola lokací
+
+Před uložením:
+- projdi každý objekt v `facts[]`;
+- ověř, že `location` existuje, není `null` a obsahuje všechna povinná pole;
+- ověř datové typy a rozsah souřadnic;
+- ověř, že zvolený bod odpovídá názvu a tématu faktu;
+- ověř, že `accuracy` odpovídá skutečné přesnosti a `source` dokládá polohu.
+
+Jediný výskyt `facts[].location = null`, chybějící lokace nebo neúplné lokace znamená **FAIL** celé závěrečné validace. Záznam se nesmí označit jako dokončený ani uložit jako `validated`, dokud není vada opravena nebo daný fakt z výsledného JSONu odstraněn.
 
 ## Závazné redakční pravidlo — legendy, kroniky a přiměřená přesnost letopočtů
 
@@ -316,8 +306,9 @@ Cílem běžného reworku není vést s uživatelem průběžnou konzultaci kaž
 3. **Používej přiměřenou hloubku rešerše.** Nejdříve využij již známé a důvěryhodné zdroje, sdílené reference a existující důkazy. U každého faktu dohledávej pouze důkazy nutné pro jeho identitu, význam, datování a polohu. Jakmile je dostatečně doložen, rešerši ukonči. Neopakuj široké hledání a neřeš kosmetické detaily, které nemění pravdivost ani význam.
 4. **Drobné nejistoty řeš redakčně samostatně.** Použij bezpečnější formulaci, přiměřené datování nebo nullable hodnotu podle schématu. Nezastavuj kvůli nim celé PSČ a nevyžaduj uživatelské rozhodnutí. Zastav pouze při skutečném blokátoru, který by mohl způsobit zásadně chybný obsah, geografické přiřazení nebo nevratné poškození dat.
 5. **Dokonči všech sedm jazyků v rámci stejného PSČ.** Překlady mají být přirozené, úplné a srozumitelné, ale nevytvářej opakované redakční cykly pro každou drobnost. Kontrolu proveď lokálně nad připraveným JSON a oprav jen konkrétní chyby.
-6. **Ukládej po dokončení PSČ.** Připrav celý JSON, validuj jej, proveď cílený zápis do existujícího českého řádku a jeden kompaktní read-back. Neprováděj zbytečné mezizápisy po jednotlivých větách nebo obcích.
-7. **Pokračuj automaticky na další PSČ.** Po úspěšném dokončení a checkpointu přejdi na další položku v závazné sequence. Nečekej na potvrzení uživatele po každém PSČ. Pokračuj, dokud nenarazíš na skutečný blokátor, limit běhu nebo dokud uživatel práci nezastaví.
+6. **Proveď vlastní závěrečnou kontrolu reworku.** Zkontroluj obsahovou úplnost, tematické pokrytí, důkazy, geografické přiřazení, nulové lokace, všech sedm jazyků, ID, kategorie a úplnou shodu se schématem. Jde o kontrolu uvnitř reworku, ne o samostatný druhý audit. Jakákoli `null` lokace znamená FAIL.
+7. **Ulož do Supabase jako validated.** Teprve po úspěšné závěrečné kontrole a lokální validaci zapiš celý JSON do přesného připraveného českého řádku, nastav/zachovej `status = 'validated'` a proveď jeden cílený read-back. Tento prompt nepublikuje do Neonu.
+8. **Připrav předání Muse a pokračuj.** Předej hotový JSON a identifikaci PSČ k rychlé nezávislé kontrole Muse podle samostatného promptu. Po zaznamenání výsledku a checkpointu pokračuj na další PSČ v rámci schváleného rozsahu; nečekej na ruční „pokračuj“ po každém PSČ.
 
 ### Časový a komunikační standard
 - Orientační produkční cíl je **3–4 minuty na běžné PSČ**, pokud to dovolí složitost záznamu, dostupnost zdrojů a nástrojů. Neobětuj pravdivost ani povinné kontroly kvůli stopkám.
