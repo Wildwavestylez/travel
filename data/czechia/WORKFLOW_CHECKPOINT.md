@@ -4,15 +4,16 @@
 
 ## Current state
 
-- Current postcode: 41185
-- Phase: REWORK_IN_PROGRESS
-- Last fully published postcode: 41184
-- Target Supabase row: pending exact targeted read.
-- Sequence: previous 41184; current 41185; next pending verification.
-- RÚIAN inventory: exact 41185 row found; 41185,431,Horní Beřkovice,Horní Beřkovice,,.
-- Neon pre-check: pending exact postcode/source ID check.
-- Rework started: next sequence item confirmed as Horní Beřkovice; source row and content discovery pending.
-- Exact next step: read exact Supabase row and research/rework 41185.
+- Current postcode: 41184
+- Phase: SUPABASE_VALIDATED
+- Last fully published postcode: 41183
+- Target Supabase row: ID 9559; country_code CZ; postal_code 41184; status validated; data_version 1.
+- Sequence: previous 41183; current 41184; next 41185.
+- Rework: 11 facts; 7 languages PASS; schema PASS; all fact locations complete.
+- Supabase targeted read-back: PASS; exact row ID 9559 confirmed.
+- Neon pre-check: no row for 41184; publication authorization pending.
+- Postal access point: official branch and RÚIAN address point verified.
+- Exact next step: Muse authorization, then V5 publication only for 41184.
 
 ## Allowed phase values
 
