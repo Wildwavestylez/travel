@@ -4,16 +4,15 @@
 
 ## Current state
 
-- Current postcode: 41187
-- Phase: PUBLISHED
+- Current postcode: 41201
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41187
-- Target Supabase row: ID 9562; country_code CZ; postal_code 41187; status validated; data_version 1.
-- Sequence: previous 41186; current 41187; next 41201.
-- Rework: 11 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41187.
-- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
-- Exact next step: start 41201 according to sequence.json.
+- Target Supabase row: pending exact targeted read.
+- Sequence: previous 41187; current 41201; next 41301.
+- RÚIAN inventory: exact 41201 row found; 41201,7363,Bohušovice nad Ohří; Brňany; Býčkovice; Chudoslavice; Hlinná; Hrobce; Kamýk; Křešice; Libochovany; Libotenice; Liběšice; Litoměřice; Lovečkovice; Malíč; Michalovice; Miřejovice; Mlékojedy; Oleško; Ploskovice; Polepy; Staňkovice; Terezín; Travčice; Trnovany; Třebušín; Velké Žernoseky; Žitenice,Brňany; Býčkovice; Chudoslavice; Dolní Nezly; Dolní Týnec; Hlinná; Horní Nezly; Horní Týnec; Hrdly; Jeleč; Kamýk; Kotelice; Kundratice; Lbín; Lhotsko; Libotenice; Litoměřice-Město; Malíč; Maškovice; Michalovice; Miřejovice; Mlékojedy; Myštice; Nová Vesnička; Nové Kopisty; Nučničky; Náčkovice; Okna; Oleško; Podviní; Pokratice; Počaply; Předměstí; Rohatce; Sedlec; Skalice; Starý Mlýnec; Staňkovice; Terezín; Tlučeň; Travčice; Trnovany; Těchobuzice; Třeboutice; Třebušín; Velké Žernoseky; Velký Újezd; Vinné; Za nemocnicí; České Kopisty; Řepnice; Řepčice,,.
+- Neon pre-check: pending exact postcode/source ID check.
+- Rework started: next sequence item confirmed as Bohušovice nad Ohří, Brňany, Býčkovice, Chudoslavice, Hlinná, Hrobce, Kamýk, Křešice, Libochovany, Libotenice, Liběšice, Litoměřice, Lovečkovice, Malíč, Michalovice, Miřejovice, Mlékojedy, Oleško, Ploskovice, Polepy, Staňkovice, Terezín, Travčice, Trnovany, Třebušín, Velké Žernoseky, Žitenice; source row and content discovery pending.
+- Exact next step: read exact Supabase row and research/rework 41201.
 
 ## Allowed phase values
 
