@@ -5,13 +5,14 @@
 ## Current state
 
 - Current postcode: 41142
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41141
+- Phase: PUBLISHED
+- Last fully published postcode: 41142
 - Target Supabase row: ID 9543; country_code CZ; postal_code 41142; status validated; data_version 1.
-- Sequence: previous 41141; current 41142; next 41145.
-- Supabase targeted read-back: PASS; exact content equality PASS; recursive schema validation PASS; 8 facts; all 7 language sets 8/8; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; CS/master match PASS.
-- Rework additions: documented the eight-part Baroque sculptural programme, the 2026 restoration and fundraising, and the St Anne statue's original place by Zimmer's Inn and 1974 transfer to the park. Representative place changed to the chateau courtyard.
-- Exact next step: V5 Neon publication for 41142 only, followed by targeted read-back and JSONB equality.
+- Sequence: previous 41141; published 41142; next 41145.
+- Supabase validation: PASS; schema PASS; 8 facts; all 7 language sets 8/8; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; targeted read-back and exact content equality PASS.
+- Neon Production: one INSERT for exact postcode 41142/source_record_id 9543; workflow_status published; content_version 5; record.postcode 41142; 8 facts; all 7 languages 8/8; exact JSONB equality PASS; targeted read-back PASS; source timestamps preserved.
+- Publication status: PUBLISHED; no duplicate or conflicting row.
+- Exact next step: begin 41145 according to sequence.json.
 
 ## Allowed phase values
 
@@ -40,6 +41,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41120: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9537; workflow_status published; content_version 5; complete JSONB source-to-target equality PASS.
 
 ## Publication history
+
+- 41142: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9543; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved; 2026-12-09.
 
 - 41141: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9542; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved; 2026-12-09.
 
