@@ -45,6 +45,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 
 - 41181: sources differ on the first written mention of Brozany (1216 in a municipal newsletter; 1276 on the municipal history page). Published record left unchanged; user decision required before any correction.
 
+- 41172: existing V5/published row confirmed in Neon Production; source_record_id 9553; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved; 10 facts; 7 languages; 0 location issues; 2026-12-09. Previous checkpoint phase was stale; no INSERT or UPDATE performed.
+
 ## Publication history
 
 - 41172: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9553; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 10 facts; 7 languages; 2026-12-09.
