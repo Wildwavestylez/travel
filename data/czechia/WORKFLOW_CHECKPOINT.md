@@ -4,11 +4,12 @@
 
 ## Current state
 
-- Current postcode: 41141
-- Phase: PUBLISHED
+- Current postcode: 41142
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41141
-- Target Supabase row: ID 9542; country_code CZ; postal_code 41141; status validated; data_version 1.
-- Sequence: previous 41133; current 41141; next 41142. 41134 is not present after 41133 in sequence.json and was not started.
+- Target Supabase row: ID 9543; country_code CZ; postal_code 41142; status validated; data_version 1.
+- Sequence: previous 41141; current 41142; next 41143.
+- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded from main (manifest feed updated 2026-12-01). Research and content work pending. 41134 is not present after 41133 in sequence.json and was not started.
 - Supabase targeted read-back: PASS; exact content equality PASS; recursive schema validation PASS; 8 facts; all 7 language sets 8/8; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; CS/master match PASS.
 - Rework additions: updated current 2026 bell restoration story (origin unconfirmed; possible Přísečnice stated as hypothesis only); representative point moved to Žitenice Castle. Confirmed Skalice belongs to PSČ 41201 and excluded it from 41141 facts.
 - Neon Production: one INSERT for exact postcode 41141/source_record_id 9542; workflow_status published; content_version 5; record.postcode 41141; 8 facts; all 7 languages 8/8; exact JSONB equality PASS; targeted read-back PASS; source timestamps preserved.
