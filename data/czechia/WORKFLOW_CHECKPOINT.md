@@ -10,7 +10,7 @@
 - Target Supabase row: ID 9530; country_code CZ; postal_code 41113; status validated; data_version 1
 - Neon Production: project Europe Explorer (`dry-rain-69965329`), default branch `production`, database `neondb`, table `public.czechia_cap_records`
 - Publication: exact source row 9530 inserted as postcode 41113; `source_record_id=9530`; `content_version=5`; `workflow_status=published`.
-- Mandatory Neon targeted read-back: exactly one matching row; postcode and record.postcode 41113; source_record_id 9530; V5/published metadata correct; JSONB MD5 identical to Supabase source (`459db26ea22ac28d8954c265b33b9aa1)); 11 facts; cs/de/en/es/fr/it/nl each 11. All checks PASS (2026-12-09).
+- Mandatory Neon targeted read-back: exactly one matching row; postcode and record.postcode 41113; source_record_id 9530; V5/published metadata correct; JSONB MD5 identical to Supabase source (`459db26ea22ac28d8954c265b33b9aa1`); 11 facts; cs/de/en/es/fr/it/nl each 11. All checks PASS (2026-12-09).
 - Geographic reference: RÚIAN nationwide inventory updated 2026-12-01; 41113 has 546 address points, municipality/municipal part Třebenice. Official Česká pošta confirms branch 41113 at Sokolská 87, Třebenice.
 - Sequence: Ústecký kraj – řada 41xxx; previous 41112; published 41113; next 41114. Wait for Muse's explicit instruction before processing another postcode.
 
