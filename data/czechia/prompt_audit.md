@@ -28,26 +28,27 @@ Převezmi všechny dokončené kontroly z taháku jako hotové. Neopakuj je kvů
 
 ## 3. Povinné kontrolní oblasti
 
-### A. Zásadní turistická úplnost — jednou za celé území
+### A. Turistická úplnost a zásadní opomenutí
 
-Prohlédni auditované území jako celek a ověř, zda nechybí skutečně zásadní:
-- památky a stavby s celostátním nebo mezinárodním významem či dominanty daného regionu;
-- historické události a dějinné zlomy;
-- osobnosti zásadního významu, například prezidenti, panovníci, významní vynálezci, objevitelé, spisovatelé, malíři a další osobnosti s významným historickým nebo kulturním dopadem.
+Audit není druhý kompletní rework, ale musí aktivně hledat zásadní obsahové mezery, které první rešerše přehlédla. Posuzuj každé auditované území jako celek i jeho důležité obce a lokality.
 
-Příklady měřítka: Karlův most, Špilberk, chrám sv. Barbory, významné bitvy a zásadní osobnosti českých dějin.
-
-Nehledej vyčerpávající katalog všech chráněných objektů. Samotná památková ochrana, lokální zajímavost nebo existence drobné stavby nestačí. Nevyžaduj další kůlny, drobné kapličky, běžné stezky ani marginální příběhy. Jakmile jsou hlavní dominanty a zásadní příběhy pokryté, tuto kontrolu uzavři. **Toto výběrové omezení platí pouze pro audit, nikdy pro rework.**
+- Prověř, zda nechybí významné památky, dominanty, historické a architektonické objekty, muzea a sbírky, technické a průmyslové dědictví, přírodní lokality, paměťová místa, významné události, osobnosti, tradice nebo místní příběhy.
+- Neomezuj se pouze na památky celostátního či mezinárodního významu. Zařaď také zásadní regionální a místní místa, pokud jsou skutečně hodnotná, doložitelná a patří do koncepce Europe Exploreru.
+- Porovnej existující fakta s důvěryhodnými turistickými, městskými, památkovými, muzejními, přírodovědnými a vlastivědnými zdroji. Neopakuj bezdůvodně již dokončenou rešerši; cíleně hledej pravděpodobné mezery a kandidáty, které v obsahu chybí.
+- U každého významného kandidáta rozhodni: je už pokryt existujícím faktem, patří do jiného PSČ, nebo skutečně chybí? Nevytvářej duplicity.
+- Pokud najdeš zásadní chybějící místo či příběh, doplň jej podle `prompt_rework.md`: ověř zdroje, vytvoř samostatný fakt, přiřaď platnou mapovou kategorii, použitelnou lokaci a všech sedm jazyků.
+- Neplň databázi drobnostmi ani kvótami. Rozhoduj podle skutečné významnosti a kvality, nikoli podle počtu faktů.
 
 ### B. PSČ a správní údaje
 
-Ověř:
-- správné PSČ a jeho geografickou příslušnost;
-- `city` podle pravidla sídla obsluhující pošty;
-- okres a kraj podle stejného pravidla;
-- `district` pouze jako relevantní a doloženou část obce/města podle pravidel projektu.
+Ověř konzistenci a věcnou správnost:
+- PSČ a jeho přibližný geografický rozsah;
+- `city`, `district`, `county` a `state` podle jednotných pravidel projektu;
+- návaznost na sequence a relevantní obce/lokality.
 
-U velkých měst kontroluj správné městské části. Nezapisuj každou samotu nebo malou osadu jako městskou část. Použij definice a zdroje stanovené českým Content Standardem a reworkem; nevytvářej vlastní pravidla.
+Město, okres a kraj jsou důležité pro vyhledávání, SEO landing pages, navigaci a jednotnost JSON záznamů; zachovej je. Používej ověřené oficiální a projektové podklady. Není však cílem auditu rekonstruovat doručovací obvod po jednotlivých ulicích nebo rozhodovat, zda konkrétní památku obsluhuje pošta A či B. Pokud je geografická vazba lokality na dané PSČ rozumná a doložitelná, drobná nejistota na hranici ulice nebo domu není důvodem k přesunu faktu ani k blokaci auditu.
+
+Zásah proveď při skutečně chybné obci či administrativním zařazení nebo při materiálním geografickém rozporu. Zachovej stabilní a obhajitelné přiřazení faktů.
 
 ### C. Duplicity a přiřazení faktů mezi PSČ
 
@@ -70,19 +71,15 @@ Zkontroluj všech sedm jazyků: `cs, de, en, es, fr, it, nl`.
 Oprav chyby, které mění význam nebo prokazatelně poškozují překlad. Správné a srozumitelné překlady nepřepisuj kvůli stylistickým alternativám, drobným nuancím nebo osobní preferenci.
 
 
-### E2. Délka českého master textu a návaznost překladů
+### E2. Kvalita a úplnost českého master textu
 
-U každého faktu kontroluj z hlediska délky **výhradně český master text** v `facts[].text` / odpovídající český text faktu. Jedinou délkovou hranicí tohoto auditu je **350 znaků včetně mezer**.
+Neprováděj mechanickou kontrolu minimálního počtu znaků. Žádná pevná minimální ani maximální délka českého textu se v auditu nevynucuje.
 
-- **Český text s délkou 350 a více znaků:** z hlediska délky jej ponech beze změny. Nezkracuj ho, nestanovuj žádnou horní hranici a neupravuj jeho překlady jen proto, že jsou v jiném jazyce kratší nebo delší.
-- **Český text kratší než 350 znaků:** pouze toto je délkový nález. Český text vhodně doplň nebo přepracuj alespoň na 350 znaků pomocí konkrétních, relevantních a ověřitelných informací. Zachovej původní význam a věcnou přesnost; nepřidávej výplň, opakování ani neověřené podrobnosti.
-- Po opravě českého textu uprav odpovídající překlady ve všech požadovaných jazycích (`de, en, es, fr, it, nl`) tak, aby přesně odpovídaly opravenému českému master textu. Každý překlad formuluj přirozeně a idiomaticky; nepřekládej mechanicky a nenatahuj text na žádný počet znaků.
-- **Délku cizojazyčných textů podle počtu znaků nekontroluj, neoznačuj jako chybu, nedoplňuj ani nezkracuj.** Cizojazyčný text může mít méně než 350 znaků; samo o sobě to není závada a nesmí to vyvolat žádnou úpravu.
-- Pro české ani přeložené texty nestanovuj žádnou horní délkovou hranici.
-- Pokud český text kratší než 350 znaků nelze odpovědně doplnit ověřenými informacemi, označ konkrétní fakt `REVIEW REQUIRED` a pokračuj.
-- Po úpravě znovu spočítej český text a ověř pouze to, že má alespoň 350 znaků. Překlady kontroluj z hlediska významu a úplnosti, nikoli délky.
+- Posuď, zda text jasně identifikuje místo nebo téma, vysvětluje jeho význam a obsahuje podstatné ověřené informace.
+- Krátký, ale úplný a srozumitelný text není chyba. Dlouhý text není automaticky kvalitní.
+- Pokud text postrádá zásadní kontext nebo konkrétní informaci, doplň ji pouze na základě důvěryhodných zdrojů; nepřidávej výplň.
+- Po významné úpravě českého master textu aktualizuj všech šest překladů a ověř jejich významovou shodu a přirozenost.
 
-Toto pravidlo platí pouze pro audit. Nemění požadavky českého rework promptu ani Content Standardu.
 ### F. JSON, databáze a technická konzistence
 
 Ověř:
@@ -130,9 +127,20 @@ Pokud dostupný nástroj neumí bezpečně omezit dotaz na přesný seznam PSČ 
 
 **AJV a další samostatné validační běhy nejsou požadované.** Nespouštěj AJV, neinstaluj kvůli auditu balíčky a nevyžaduj žádné tokeny, hesla, přístupové klíče ani nové validační prostředí. Pokud už byly základní strukturální a databázové kontroly provedeny, nepouštěj je znovu. Ověř pouze konkrétní opravenou položku načtením zpět a pokračuj.
 
-### G. Souřadnice — žádná plošná kontrola
+### G. Lokace a mapová připravenost — prioritní kontrola
 
-Existující neprázdné souřadnice ani polohy znovu neověřuj, nepřeměřuj a nepřesouvej. Jediná výjimka: pokud u faktu najdeš `facts[].location = null`, pokus se doplnit polohu přesně podle hierarchie a pravidel v aktuálním `prompt_rework.md` a Content Standardu. Pokud ji nelze odpovědně určit, ponech `null` a stručně zaznamenej důvod. Nevymýšlej polohu. Ostatní souřadnicové údaje ponech beze změny.
+**Null lokace je prioritní auditní nález.** Cílem je, aby každý významný fakt určený pro mapu měl použitelný geografický bod. Neprováděj plošné přeměřování všech existujících neprázdných souřadnic; zaměř se na chybějící, neplatné nebo zjevně nepoužitelné polohy.
+
+U každého `facts[].location = null`:
+1. Zjisti, zda existuje konkrétní objekt nebo místo, ke kterému se fakt vztahuje.
+2. Pokud přesný bod není dostupný, použij hierarchii v aktuálním `prompt_rework.md`: reprezentativní bod rozlehlé lokality, doložený přibližný bod nebo vhodný veřejný orientační bod v příslušné obci/lokalitě.
+3. Vyplň všechna požadovaná pole polohy podle schématu a uveď zdroj, který podporuje polohu zvoleného bodu.
+4. Rozliš `exact`, `approximate`, `area_representative` a `historical_approximate` podle skutečné míry přesnosti. Orientační bod nesmí být vydáván za přesné místo historické události.
+5. Souřadnice nikdy nevymýšlej. Pokud nelze doložit ani smysluplný orientační bod, zaznamenej konkrétní důvod jako `REVIEW REQUIRED`.
+
+U existujících neprázdných lokací ověř pouze zjevnou neplatnost (chybějící souřadnici, nesprávný datový typ, souřadnice mimo relevantní oblast nebo rozpor s názvem místa). Správné existující body bez konkrétního důvodu nepřeměřuj ani nepřesouvej.
+
+**Záznam s nevyřešenou `null` lokací nemůže získat čistý map-ready `PASS`.** Pokud se polohu nepodaří odpovědně určit, jasně ji vykazuj jako otevřenou vadu; neoznačuj ji za vyřešenou jen proto, že schéma nullable hodnotu technicky dovoluje.
 
 ### H. Zjevné věcné vady
 
