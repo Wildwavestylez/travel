@@ -4,16 +4,15 @@
 
 ## Current state
 
-- Current postcode: 41185
-- Phase: PUBLISHED
+- Current postcode: 41186
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41185
-- Target Supabase row: ID 9560; country_code CZ; postal_code 41185; status validated; data_version 1.
-- Sequence: previous 41184; current 41185; next 41186.
-- Rework: 8 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41185.
-- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
-- Exact next step: start 41186 according to sequence.json.
+- Target Supabase row: pending exact targeted read.
+- Sequence: previous 41185; current 41186; next 41187.
+- RÚIAN inventory: exact 41186 row found; 41186,281,Bechlín,Bechlín,,.
+- Neon pre-check: pending exact postcode/source ID check.
+- Rework started: next sequence item confirmed as Bechlín; source row and content discovery pending.
+- Exact next step: read exact Supabase row and research/rework 41186.
 
 ## Allowed phase values
 
