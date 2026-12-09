@@ -40,3 +40,11 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 ## Recovery rule
 
 A new chat must read this checkpoint and the relevant prompts, then verify the exact active postcode in Supabase and Neon when publication may have started. The checkpoint guides recovery; database read-back decides what actually happened.
+
+
+## PSČ 41113 — rework completed (2026-12-09)
+- Restarted from scratch after confirming exact Supabase row ID 9530 (CZ / 41113); prior content treated as working material, not trusted completion.
+- RÚIAN nationwide reference: 546 address points; one municipality/municipal part: Třebenice. Post office 41113 independently confirmed by Česká pošta at Sokolská 87, Třebenice. RÚIAN feed updated 2026-12-01 and downloaded 2026-12-03.
+- Fresh scope review and evidence refresh: 10 retained facts were checked for required fields, source support and locations; added the 2025 RAF memorial park fact with municipality publication and specialist memorial register location coordinates. The prior 20-fact set was reduced to 11 because the old translations covered only the first 10; all seven language sets were completed to exactly 11 aligned facts.
+- Supabase update was restricted to exact row 9530 / CZ / 41113. Final targeted read-back: status validated; 11 facts; location null 0; missing/incomplete locations 0; cs/de/en/es/fr/it/nl each 11; translation IDs aligned; required fields, fact enums, source links and structural checks PASS. No Neon operation performed.
+- Final state: REWORK_COMPLETE / validated. Next action only if requested: separate Neon publication workflow under data/czechia/Prompt_neon.md.
