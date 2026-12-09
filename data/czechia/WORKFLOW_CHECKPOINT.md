@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41701
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41510
-- Target Supabase row: ID 9566; country_code CZ; postal_code 41503; status validated; data_version 1.
-- Sequence: previous 41501; current 41503; next 41510.
-- Rework: 6 facts; 7 languages PASS; schema/self-check PASS; all 6 fact locations complete; 2 new verified facts added (Fourcault technology; trolleybus history).
-- Supabase targeted read-back: PASS.
-- Muse authorization: user explicitly authorized WORKFLOW: CONTINUE TO NEON for 41503; authorization applied to this exact postcode.
-- Neon Production: after auth recovery, one exact INSERT PASS; exact targeted read-back PASS; JSONB source-to-target equality PASS; source_record_id 9566; workflow_status published; content_version 5; source timestamps preserved.
-- Exact next step: wait for Muse's next instruction for 41510; do not begin the next postcode autonomously.
+- Target Supabase row: ID 9568; country_code CZ; postal_code 41701; status validated; data_version 1.
+- Sequence: previous 41510; current 41701; next 41702.
+- Rework: 9 facts; 7 languages PASS; schema/self-check PASS; all 9 fact locations complete; 1 prior null location repaired; 4 new verified facts added (Modrodům, Husův vrch, Myslivna Barvář, úvraťové nádraží).
+- Supabase targeted read-back: PASS for exact row ID 9568; status validated; 9 facts; 7 language sets; 0 location issues.
+- Authorization: user explicitly instructed automatic WORKFLOW: CONTINUE TO NEON for exact postcode 41701.
+- Neon: publication pending; pre-check previously found no row for postcode 41701 or source_record_id 9568; re-check exact target and table schema before insert.
+- Exact next step: inspect Neon target schema, repeat exact collision pre-check, then insert only 41701 as V5/published and verify exact read-back.
 
 ## Allowed phase values
 
@@ -124,11 +124,11 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 
 ## Active work - 41701
 - Current postcode: 41701
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41510
-- Supabase target: ID 9568; country_code CZ; postal_code 41701; current status placeholder; data_version 1.
+- Supabase target: ID 9568; country_code CZ; postal_code 41701; status validated; data_version 1.
 - Neon pre-check: no row found for postcode 41701 or source_record_id 9568.
 - Sequence: previous 41510; current 41701; next 41702 (verified in sequence.json).
 - RUIAN reference row: 778 address points; municipalities Dubi; municipality parts Bystřice, Běhánky, Dubí; feed refreshed 2026-12-01.
-- Rework in progress; no Supabase or Neon writes yet.
-- Exact next step: complete research/rework, validate all locations/languages/schema, then write and read back only Supabase row 9568.
+- Rework PASS: 9 facts; all 7 languages complete; schema/self-check PASS; 1 null location found and repaired; 0 incomplete locations.
+- Supabase targeted read-back PASS; all 9 facts and 7 language sets present; 0 location issues. User directly authorized WORKFLOW: CONTINUE TO NEON for 41701. Exact next step: inspect Neon schema, repeat exact collision pre-check, then V5 insert and targeted read-back.
