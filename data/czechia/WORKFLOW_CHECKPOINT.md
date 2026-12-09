@@ -4,16 +4,15 @@
 
 ## Current state
 
-- Current postcode: 41183
-- Phase: PUBLISHED
+- Current postcode: 41184
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41183
-- Target Supabase row: ID 9558; country_code CZ; postal_code 41183; status validated; data_version 1.
-- Sequence: previous 41182; current 41183; next 41184.
-- Rework: 7 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41183.
-- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
-- Exact next step: start 41184 according to sequence.json.
+- Target Supabase row: ID 9559; country_code CZ; postal_code 41184; status validated; data_version 1.
+- Sequence: previous 41183; current 41184; next 41185.
+- RÚIAN inventory: exact 41184 row found; 392 address points; municipality Straškov-Vodochody; parts Straškov and Vodochody.
+- Neon pre-check: no row for postcode 41184 (recheck required immediately before any publication).
+- Rework started: exact source row and sequence confirmed; content discovery/research pending.
+- Exact next step: complete full rework, validation and targeted Supabase read-back for 41184.
 
 ## Allowed phase values
 
