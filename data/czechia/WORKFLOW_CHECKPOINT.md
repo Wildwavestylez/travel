@@ -5,13 +5,15 @@
 ## Current state
 
 - Current postcode: 41141
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41133
+- Phase: PUBLISHED
+- Last fully published postcode: 41141
 - Target Supabase row: ID 9542; country_code CZ; postal_code 41141; status validated; data_version 1.
 - Sequence: previous 41133; current 41141; next 41142. 41134 is not present after 41133 in sequence.json and was not started.
 - Supabase targeted read-back: PASS; exact content equality PASS; recursive schema validation PASS; 8 facts; all 7 language sets 8/8; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; CS/master match PASS.
 - Rework additions: updated current 2026 bell restoration story (origin unconfirmed; possible Přísečnice stated as hypothesis only); representative point moved to Žitenice Castle. Confirmed Skalice belongs to PSČ 41201 and excluded it from 41141 facts.
-- Exact next step: Muse publication gate / V5 Neon publication for 41141 only.
+- Neon Production: one INSERT for exact postcode 41141/source_record_id 9542; workflow_status published; content_version 5; record.postcode 41141; 8 facts; all 7 languages 8/8; exact JSONB equality PASS; targeted read-back PASS; source timestamps preserved.
+- Publication status: PUBLISHED; no duplicate or conflicting row.
+- Exact next step: proceed to 41142 according to sequence.json.
 - Supabase targeted read-back: PASS; exact content equality PASS; recursive schema validation PASS; 8 facts; all 7 language sets 8/8; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; CS/master match PASS.
 - Rework additions: Franz Kutscher biography corrected against Austrian and Czech parliamentary records; his lost memorial plaque in the St John Nepomuk chapel; Litochovice First World War memorial documented with municipal chronicle and 2019 newsletter. Representative place changed to St Matthew church.
 - Neon Production: one INSERT for exact postcode 41133/source_record_id 9541; workflow_status published; content_version 5; record.postcode 41133; 8 facts; all 7 languages 8/8; exact JSONB equality PASS; targeted read-back PASS; source timestamps preserved.
@@ -57,6 +59,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41120: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9537; workflow_status published; content_version 5; complete JSONB source-to-target equality PASS.
 
 ## Publication history
+
+- 41141: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9542; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved; 2026-12-09.
 
 - 41133: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9541; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved; 2026-12-09.
 
