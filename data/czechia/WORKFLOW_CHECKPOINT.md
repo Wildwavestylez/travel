@@ -5,14 +5,14 @@
 ## Current state
 
 - Current postcode: 41201
-- Phase: SUPABASE_VALIDATED
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41187
 - Target Supabase row: ID 9563; country_code CZ; postal_code 41201; status validated; data_version 1.
 - Sequence: previous 41187; current 41201; next 41202.
 - RÚIAN inventory: exact 41201 row found; 7,363 address points; 27 municipalities; 54 municipality parts.
 - Rework: 20 facts; 7 languages PASS; schema PASS; all fact locations complete.
 - Supabase targeted read-back: PASS; exact row ID 9563 confirmed.
-- Neon pre-check: no row for 41201; publication authorization pending.
+- Neon pre-check: exact postcode and source ID query returned no rows; Muse authorization received; V5 insert authorized.
 - Postal access point: Czech Post Litoměřice 1, Na Valech 722/18; official post-office address and RÚIAN location verified.
 - Exact next step: Muse authorization, then V5 publication only for 41201.
 
