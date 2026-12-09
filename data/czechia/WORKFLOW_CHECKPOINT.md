@@ -4,23 +4,20 @@
 
 ## Current state
 
-- Current postcode: 41703
-- Phase: PUBLISHED
-- Last fully published postcode: 41702.
-- Supabase target: ID 9570; country_code CZ; postal_code 41703; status validated; data_version 1.
-- Sequence: previous 41702; current 41703; next 41704 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
-- RÚIAN reference: 817 address points; municipality Dubí; parts Bystřice, Mstišov and Pozorka; feed updated 2026-12-01 and downloaded 2026-12-03.
-- Serving partner post office 41703: Mírová 122/16, Pozorka, Dubí; county Teplice; Ústecký kraj; verified with Česká pošta and ČSÚ RSO.
-- Rework PASS: 6 facts; all 7 language sets complete and ID/order aligned; schema/self-check PASS; all 6 fact locations complete; 0 null/missing/incomplete locations.
-- New verified coverage: Pozorka memorial to victims of both world wars; Bystřice industrial history including Inwald glassworks and Jaroslav mine. Existing four facts retained and reviewed.
-- Supabase targeted read-back: PASS for exact row ID 9570; status validated; 6 facts; 7 language sets; 0 location issues; duplicate root sources removed.
-- User authorization: explicit instruction to continue automatically to Neon for exact postcode 41703 if all checks PASS.
-- Neon exact pre-check: no row found for postcode 41703; no collision detected.
-- Neon schema and constraints inspected; required V5 columns and insert-only mapping confirmed.
-- Exact Neon collision pre-check immediately before insert: 0 rows for postcode 41703 OR source_record_id 9570.
-- Neon Production: exactly one V5 INSERT PASS for postcode 41703 and source_record_id 9570; workflow_status published; content_version 5.
-- Neon targeted read-back: PASS; exactly one row; record.postcode MATCH; SQL and local JSONB equality PASS; 6 facts; all 7 language sets; 0 incomplete locations; source created_at and updated_at preserved exactly.
-- Publication complete. Next expected postcode 41704; wait for user instruction and do not begin it automatically.
+- Current postcode: 41704
+- Phase: SUPABASE_VALIDATED
+- Last fully published postcode: 41703.
+- Supabase target: ID 9571; country_code CZ; postal_code 41704; status validated; data_version 1.
+- Sequence: previous 41703; current 41704; next 41705 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
+- RÚIAN reference: 575 address points; municipality Hrob; parts Hrob, Křižanov, Mlýny and Verneřice; feed updated 2026-12-01 and downloaded 2026-12-03.
+- Serving post office 41704: Pošta Partner Hrob, U Radnice 234, Hrob; county Teplice; Ústecký kraj; verified with city and RIS/ČSÚ records.
+- Rework PASS: 8 facts; all 7 language sets complete and ID/order aligned; schema/self-check PASS; all 8 fact locations complete; 0 null/missing/incomplete locations.
+- Repaired locations: foundations of the demolished Protestant church in Hrob; chapel of Staré Verneřice (historical approximate locality pin).
+- New verified coverage: damaged 1735 Křižanov chapel; protected stone Křižanov railway viaduct; Baroque fountain and sculpture ensemble on Tržní Square. Existing 5 facts reviewed.
+- Supabase targeted read-back: PASS for exact row ID 9571; status validated; 8 facts; 7 language sets; 0 location issues; all fact source URLs present; no duplicate root sources.
+- User authorization: explicit instruction to continue automatically to Neon for exact postcode 41704 if all checks PASS.
+- Neon exact pre-check: 0 rows for postcode 41704 and source_record_id 9571.
+- Exact next step: inspect/confirm Neon schema, repeat exact collision pre-check, then insert one V5 published row and perform mandatory targeted read-back. Do not begin 41705 automatically.
 
 ## Allowed phase values
 
