@@ -5,13 +5,16 @@
 ## Current state
 
 - Current postcode: 41724
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41723.
-- Supabase target: ID 9577; country_code CZ; postal_code 41724; status placeholder; data_version 1.
+- Supabase target: ID 9577; country_code CZ; postal_code 41724; status validated; data_version 1.
 - Sequence: previous 41723; current 41724; next 41725 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
-- Area: Jeníkov and Oldřichov, Ústecký kraj, okres Teplice; RÚIAN reference row: 322 address points, municipalities Jeníkov, municipal parts Jeníkov and Oldřichov.
+- Area: Jeníkov and Oldřichov, Ústecký kraj, okres Teplice; RÚIAN reference row: 322 address points, municipality Jeníkov, municipal parts Jeníkov and Oldřichov.
+- Rework PASS: 9 facts; all 7 language sets complete and ID/order aligned; schema PASS; all 9 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
+- Coverage: Lake Barbora; late-Baroque Church of St Peter and St Paul; wooden cemetery sculptures; Jeníkov's St Anne's Chapel; Baroque bridge with St Leonard niche; Pfeifer industrial complex and Oldřichov heritage; vanished settlements Kocourkov and Hajniště/Hegeholz.
+- Supabase targeted read-back: PASS for exact row ID 9577; status validated; 9 facts; 7 language sets; 0 location issues; schema PASS.
 - Neon exact pre-check: 0 rows for postcode 41724 or source_record_id 9577.
-- Rework in progress; next step: research missing local heritage, verify each candidate, complete seven languages and locations, validate schema, update Supabase, targeted read-back.
+- Neon publication: not yet performed; awaiting exact publication gate instruction.
 ## Allowed phase values
 
 - IDLE
