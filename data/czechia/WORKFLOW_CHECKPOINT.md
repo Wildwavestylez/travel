@@ -5,13 +5,13 @@
 ## Current state
 
 - Current postcode: 41116
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41115
+- Phase: PUBLISHED
+- Last fully published postcode: 41116
 - Target Supabase row: ID 9533; country_code CZ; postal_code 41116; status validated; data_version 1
 - Sequence: Ústecký kraj – řada 41xxx; previous 41115; current 41116; next 41117. Process only the postcode explicitly assigned by Muse.
 - Rework for 41116 started 2026-12-09 after Muse instruction WORKFLOW: PUBLISHED for 41115. Sequence confirms 41116 immediately follows 41115; the RÚIAN inventory lists 232 address points in the municipality of Klapý.
 - Last fully published postcode 41115: Neon V5/published and exact targeted read-back PASS; source_record_id 9532.
-- Supabase 41116 exact-row read-back: PASS (one row, ID 9533, country CZ, postcode 41116, status validated, data_version 1, 8 facts, seven language sets 8/8, full schema PASS, 0 null/missing/incomplete locations, 0 unresolved location-source links). Rework completed 2026-12-09; three verified additions: archaeological remains of the fortified Podhradí settlement beneath Házmburk; the local Klepý naming legend, clearly marked as folklore; and Klapý-born scholar Jan Horák. Neon read-back: NOT RUN. Muse authorization: rework 41116 explicitly given; no Neon publication authorization.
+- Supabase 41116 exact-row read-back: PASS (one row, ID 9533, country CZ, postcode 41116, status validated, data_version 1, 8 facts, seven language sets 8/8, full schema PASS, 0 null/missing/incomplete locations, 0 unresolved location-source links). Rework completed 2026-12-09; three verified additions: archaeological remains of the fortified Podhradí settlement beneath Házmburk; the local Klepý naming legend, clearly marked as folklore; and Klapý-born scholar Jan Horák. Neon V5 publication: COMPLETE on 2026-12-09; exact targeted read-back PASS; source_record_id 9533; workflow_status published; content_version 5; JSONB equality PASS; source timestamps preserved. Muse authorization: CONTINUE TO NEON for exact postcode 41116.
 
 ## Allowed phase values
 
@@ -40,4 +40,5 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 
 - 41112: last fully published postcode before the 41113 workflow.
 - 41113: rework completed, Supabase validated, V5 published to Neon Production, and exact Neon read-back passed on 2026-12-09.
-\n- 41115: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9532.\n
+\n- 41115: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9532.
+- 41116: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9533; JSONB equality and source timestamp preservation PASS.
