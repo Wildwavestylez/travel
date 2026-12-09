@@ -3,15 +3,13 @@
 ## Purpose
 Rework existing Czech postcode records into the current Czechia production standard. This is a full research and editorial rework, not a mechanical conversion.
 
-Use only:
+The two controlling Czechia-specific documents are:
 1. `data/czechia/schema.json`
 2. `data/czechia/CONTENT_STANDARD.md`
 
+Also apply the shared editorial requirements in `data/REWORK_QUALITY_STANDARD.md`. The shared document supplements the Czechia-specific rules; it does not replace them or override Czech postal geography, location requirements, schema, storage, lifecycle or batch boundaries. If instructions conflict, the Czechia-specific schema and Content Standard govern their respective subject areas, except for the explicit stricter `facts[].location` completion rule stated later in this prompt.
+
 **Czechia is isolated from Germany. Never use German records as content sources or merge their data into Czech records.**
-
-## Shared TRAVEL editorial standard — mandatory
-
-Apply `data/REWORK_QUALITY_STANDARD.md` to every record in addition to this country's schema, Country Profile and Content Standard. It standardizes story depth, research synthesis, evidence, translation quality, autonomous one-record completion and strict respect for the user's batch boundary. It does not replace or override any country-specific postal, geographic, storage, schema or lifecycle rule. In a conflict, follow the applicable national documents and schema.
 
 ## Mandatory postcode and administrative geography
 
