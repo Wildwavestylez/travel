@@ -4,16 +4,16 @@
 
 ## Current state
 
-- Current postcode: 41101
-- Phase: PUBLISHED
-- Last confirmed operation: Neon Production V5 insert and exact-row read-back passed for 41101 (2026-12-09)
+- Current postcode: 41103
+- Phase: REWORK_IN_PROGRESS
+- Last confirmed operation: Started rework for 41103 after confirming 41101 is published (2026-12-09)
 - Last fully published postcode: 41101
 - Supabase targeted read-back: PASS (source row ID 9525; status validated; data_version 1; exact JSONB equality; 5 facts; 7 languages; 0 null/missing locations)
 - Neon targeted read-back: PASS (one exact row; source_record_id 9525; workflow_status published; content_version 5; record.postcode match; complete JSONB equality; 5 facts; 7 languages)
 - Muse authorization: CONTINUE TO NEON explicitly received and completed for exact postcode 41101 (2026-12-09)
 - Muse-authorized postcode: 41101
 - Next expected postcode: UNKNOWN (must be checked after publication and according to Muse)
-- Exact next action: Wait for Muse's next exact-postcode instruction from sequence.json. Do not guess or begin another postcode.
+- Exact next action: Complete research, rework and targeted Supabase validation for exact postcode 41103; do not publish to Neon without separate Muse authorization.
 
 ## Allowed phase values
 
