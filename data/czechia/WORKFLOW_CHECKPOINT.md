@@ -5,12 +5,12 @@
 ## Current state
 
 - Current postcode: 41171
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41164
 - Target Supabase row: ID 9552; country_code CZ; postal_code 41171; status validated; data_version 1.
 - Sequence: previous 41164; current 41171; next 41172.
-- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded. Research pending.
-- Neon pre-check: pending.
+- Rework complete: 5 facts; all 7 languages aligned; all locations complete; schema PASS; targeted Supabase read-back PASS. Added the 2024 Bronze Age knife find documented in the 2025 specialist journal; repaired sequential fact IDs; verified Chodouny 20 postal access point.
+- Neon pre-check: no row found for postcode 41171 or source_record_id 9552.
 
 ## Allowed phase values
 
