@@ -4,15 +4,17 @@
 
 ## Current state
 
-- Current postcode: 41117
-- Phase: PUBLISHED
+- Current postcode: 41118
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41117
-- Target Supabase row: ID 9534; country_code CZ; postal_code 41117; status validated; data_version 1
-- Sequence: Ústecký kraj – řada 41xxx; previous 41116; current 41117; next 41118. Process only the postcode explicitly assigned by Muse.
+- Target Supabase row: ID 9535; country_code CZ; postal_code 41118; status validated; data_version 1
+- Sequence: Ústecký kraj – řada 41xxx; previous 41117; current 41118; next 41119. Process only the postcode explicitly assigned by Muse.
 - Rework for 41116 started 2026-12-09 after Muse instruction WORKFLOW: PUBLISHED for 41115. Sequence confirms 41116 immediately follows 41115; the RÚIAN inventory lists 232 address points in the municipality of Klapý.
 - Last fully published postcode 41115: Neon V5/published and exact targeted read-back PASS; source_record_id 9532.
 - Supabase 41116 exact-row read-back: PASS (one row, ID 9533, country CZ, postcode 41116, status validated, data_version 1, 8 facts, seven language sets 8/8, full schema PASS, 0 null/missing/incomplete locations, 0 unresolved location-source links). Rework completed 2026-12-09; three verified additions: archaeological remains of the fortified Podhradí settlement beneath Házmburk; the local Klepý naming legend, clearly marked as folklore; and Klapý-born scholar Jan Horák. Neon V5 publication: COMPLETE on 2026-12-09; exact targeted read-back PASS; source_record_id 9533; workflow_status published; content_version 5; JSONB equality PASS; source timestamps preserved. Muse authorization: CONTINUE TO NEON for exact postcode 41116.
 - Supabase 41117 exact-row read-back: PASS (one row, ID 9534, country CZ, postcode 41117, status validated, data_version 1, 14 facts, seven language sets 14/14, full schema PASS, 0 null/missing/incomplete locations). Rework completed 2026-12-09; five verified additions: Mariánský sloup; the unusual 1761 statue of St John Nepomuk by Bartoloměj Eder; the Baroque cemetery church of St Lawrence; the 1921 First World War memorial and Jan Hus statue in the town park; and the St Wenceslas statue with its recovered 1880 time capsule. Existing Jewish heritage fact expanded to cover the former quarter, synagogue and cemetery. Neon V5 publication: COMPLETE on 2026-12-09; one exact insert; source_record_id 9534; workflow_status published; content_version 5; record.postcode MATCH; complete JSONB source-to-target equality PASS; targeted Neon read-back PASS; original source created_at/updated_at preserved.
+
+- Supabase 41118 exact-row read-back: PASS (one row, ID 9535, country CZ, postcode 41118, status validated, data_version 1, 11 unique facts, seven language sets 11/11 with matching IDs/order, schema structural validation PASS, 0 null/incomplete locations). Rework completed 2026-12-09; four verified additions: Baroque hospital in Děkanská Street; cemetery Church of Our Lady of the Snows and its ossuary; Baroque sculptural works by Bartoloměj Eder; and the 1521 wayside shrine, with its Templar interpretation explicitly treated as local tradition rather than fact. Neon publication not authorized or run.
 
 ## Allowed phase values
 
@@ -42,4 +44,5 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41112: last fully published postcode before the 41113 workflow.
 - 41113: rework completed, Supabase validated, V5 published to Neon Production, and exact Neon read-back passed on 2026-12-09.
 \n- 41115: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9532.
+- 41117: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9534; JSONB equality and source timestamp preservation PASS.
 - 41116: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9533; JSONB equality and source timestamp preservation PASS.
