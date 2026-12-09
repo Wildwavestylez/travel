@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41701
-- Phase: SUPABASE_VALIDATED
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41510
 - Target Supabase row: ID 9568; country_code CZ; postal_code 41701; status validated; data_version 1.
 - Sequence: previous 41510; current 41701; next 41702.
 - Rework: 9 facts; 7 languages PASS; schema/self-check PASS; all 9 fact locations complete; 1 prior null location repaired; 4 new verified facts added (Modrodům, Husův vrch, Myslivna Barvář, úvraťové nádraží).
 - Supabase targeted read-back: PASS for exact row ID 9568; status validated; 9 facts; 7 language sets; 0 location issues.
 - Authorization: user explicitly instructed automatic WORKFLOW: CONTINUE TO NEON for exact postcode 41701.
-- Neon: publication pending; pre-check previously found no row for postcode 41701 or source_record_id 9568; re-check exact target and table schema before insert.
-- Exact next step: inspect Neon target schema, repeat exact collision pre-check, then insert only 41701 as V5/published and verify exact read-back.
+- Neon: target schema and constraints verified; immediate exact pre-check found zero rows for postcode 41701 or source_record_id 9568. Insert-only publication is authorized by the user's explicit instruction.
+- Exact next step: insert only 41701 as V5/published, preserve source timestamps, and verify exact JSONB equality by targeted Neon read-back.
 
 ## Allowed phase values
 
