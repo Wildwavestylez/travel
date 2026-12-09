@@ -5,16 +5,17 @@
 ## Current state
 
 - Current postcode: 41112
-- Phase: BLOCKED
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41111
 - Target Supabase row: ID 9529; country_code CZ; postal_code 41112; database status remains validated; data_version 1
 - Geographic reference: RÚIAN nationwide inventory updated 2026-12-01; 41112 has 373 address points, municipality Čížkovice, municipality part Čížkovice
 - Sequence: Ústecký kraj – řada 41xxx; previous 41111; current 41112; next 41113
 - Rework instruction: Muse explicitly authorized rework for exact postcode 41112 (2026-12-09)
-- Recovery finding (2026-12-09): prior interrupted run did not persist a rework update. Exact Supabase read-back confirms the pre-existing 4-fact record is still present. Structural schema validation PASS; seven-language structure and fact-ID alignment PASS; locations currently 0 null, 0 missing and 0 incomplete. These checks do not complete the required two-phase content research/rework.
-- Blocker: official municipal and NPÚ research surfaced omitted independent heritage items (including the listed bell tower and individual sculptures). Complete candidate verification, map placement, editorial updates and translations before any targeted Supabase update.
+- Rework completed (2026-12-09): added five individually researched heritage facts to the existing record: the Baroque bell tower and four separate saint sculptures (St Anthony of Padua, St Wenceslas, St Joseph, St Jude Thaddeus). Municipal history and NPÚ evidence support the group and individual object positions; map pins use approximate accuracy where the register gives relative placement rather than precise coordinates.
+- Final validation (2026-12-09): 9 facts; all 7 languages (cs, de, en, es, fr, it, nl) contain 9 aligned translations; JSON Schema PASS; locations 0 null, 0 missing, 0 incomplete.
+- Supabase: exact targeted read-back PASS for row ID 9529, country_code CZ, postcode 41112, status validated, data_version 1. No other row changed.
 - Neon: untouched for 41112; no publication authorization.
-- Exact next action: finish the two-phase research and candidate selection for Čížkovice, update the existing row only, validate all seven translations and schema, then targeted read-back; report and wait.
+- Exact next action: wait for explicit Muse authorization before any Neon publication; do not start 41113.
 
 ## Allowed phase values
 
