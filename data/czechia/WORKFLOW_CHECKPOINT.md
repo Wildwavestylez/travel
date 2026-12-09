@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 41704
-- Phase: BLOCKED
-- Last fully published postcode: 41703.
+- Phase: PUBLISHED
+- Last fully published postcode: 41704.
 - Supabase target: ID 9571; country_code CZ; postal_code 41704; status validated; data_version 1.
 - Sequence: previous 41703; current 41704; next 41705 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
 - RÚIAN reference: 575 address points; municipality Hrob; parts Hrob, Křižanov, Mlýny and Verneřice; feed updated 2026-12-01 and downloaded 2026-12-03.
@@ -19,7 +19,7 @@
 - Neon exact pre-check: 0 rows for postcode 41704 and source_record_id 9571; schema and unique constraints confirmed.
 - Neon INSERT: exactly one V5/published row inserted for postcode 41704 and source_record_id 9571; source timestamps copied.
 - Neon targeted read-back: exactly one matching row; workflow_status published; content_version 5; record.postcode 41704; 8 facts; 7 language sets with 8 facts each; 8 complete locations; source timestamps match.
-- Publication remains BLOCKED pending exact full JSONB source-to-target equality verification. Do not retry INSERT, do not overwrite; first resume with a safe equality check using the already-authorized source snapshot if available, otherwise request a fresh one-time read-only source retrieval. Do not begin 41705 automatically.
+- Full JSONB source-to-target equality: PASS using one additional authorized read-only retrieval of Supabase row ID 9571 and exact Neon read-back. Neon record is identical to Supabase content; source timestamps match. Publication COMPLETE. Do not begin 41705 automatically.
 
 ## Allowed phase values
 
@@ -155,4 +155,4 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - User authorization: explicit instruction to continue automatically to Neon for exact postcode 41702 if all checks PASS.
 - Neon Production: one exact V5 INSERT PASS; targeted read-back PASS; JSONB source-to-target equality PASS; source_record_id 9569; workflow_status published; content_version 5; source timestamps preserved exactly.
 
-- 41704: one V5 INSERT completed after exact collision check; targeted Neon read-back confirms source_record_id 9571, published, content_version 5, 8 facts, 7 languages, 8 complete locations, and source timestamps. Full JSONB equality not yet independently verified; keep workflow BLOCKED and never retry INSERT. 2026-12-10.
+- 41704: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9571; workflow_status published; content_version 5; 8 facts; 7 languages; 8 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
