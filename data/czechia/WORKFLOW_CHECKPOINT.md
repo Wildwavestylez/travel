@@ -5,15 +5,16 @@
 ## Current state
 
 - Current postcode: 41112
-- Phase: REWORK_IN_PROGRESS
-- Last confirmed operation: prior postcode 41111 is published; exact sequence confirms 41112 follows 41111 (2026-12-09)
+- Phase: BLOCKED
 - Last fully published postcode: 41111
-- Target Supabase row: ID 9529; country_code CZ; postal_code 41112; existing status validated; data_version 1
+- Target Supabase row: ID 9529; country_code CZ; postal_code 41112; database status remains validated; data_version 1
 - Geographic reference: RÚIAN nationwide inventory updated 2026-12-01; 41112 has 373 address points, municipality Čížkovice, municipality part Čížkovice
 - Sequence: Ústecký kraj – řada 41xxx; previous 41111; current 41112; next 41113
 - Rework instruction: Muse explicitly authorized rework for exact postcode 41112 (2026-12-09)
-- Neon: untouched for 41112; no publication authorization
-- Exact next action: complete research, seven-language rework, local schema/content validation, one targeted Supabase update and exact-row read-back; then report and wait.
+- Recovery finding (2026-12-09): prior interrupted run did not persist a rework update. Exact Supabase read-back confirms the pre-existing 4-fact record is still present. Structural schema validation PASS; seven-language structure and fact-ID alignment PASS; locations currently 0 null, 0 missing and 0 incomplete. These checks do not complete the required two-phase content research/rework.
+- Blocker: official municipal and NPÚ research surfaced omitted independent heritage items (including the listed bell tower and individual sculptures). Complete candidate verification, map placement, editorial updates and translations before any targeted Supabase update.
+- Neon: untouched for 41112; no publication authorization.
+- Exact next action: finish the two-phase research and candidate selection for Čížkovice, update the existing row only, validate all seven translations and schema, then targeted read-back; report and wait.
 
 ## Allowed phase values
 
