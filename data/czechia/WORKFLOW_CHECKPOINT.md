@@ -4,16 +4,15 @@
 
 ## Current state
 
-- Current postcode: 41174
-- Phase: PUBLISHED
+- Current postcode: 41181
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41174
-- Target Supabase row: ID 9555; country_code CZ; postal_code 41174; status validated; data_version 1.
-- Sequence: previous 41173; current 41174; next 41181.
-- Rework: 7 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41174.
-- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
-- Exact next step: start 41181 according to sequence.json.
+- Target Supabase row: ID 9556; country_code CZ; postal_code 41181; status validated; data_version 1.
+- Sequence: previous 41174; current 41181; next 41182.
+- RÚIAN inventory: exact 41181 row found; 450 address points; municipality/part Brozany nad Ohří.
+- Neon pre-check: no row for postcode 41181.
+- Rework started: exact source row and sequence confirmed; content discovery/research pending.
+- Exact next step: complete full rework, validation and targeted Supabase read-back for 41181.
 
 ## Allowed phase values
 
