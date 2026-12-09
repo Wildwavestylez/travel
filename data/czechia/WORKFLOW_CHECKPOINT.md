@@ -132,3 +132,17 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - RUIAN reference row: 778 address points; municipalities Dubi; municipality parts Bystřice, Běhánky, Dubí; feed refreshed 2026-12-01.
 - Rework PASS: 9 facts; all 7 languages complete; schema/self-check PASS; 1 null location found and repaired; 0 incomplete locations.
 - Supabase targeted read-back PASS; all 9 facts and 7 language sets present; 0 location issues. User directly authorized WORKFLOW: CONTINUE TO NEON for 41701. Exact next step: inspect Neon schema, repeat exact collision pre-check, then V5 insert and targeted read-back.
+
+
+## Active work - 41702
+- Current postcode: 41702
+- Phase: REWORK_IN_PROGRESS
+- Last fully published postcode: 41701
+- Supabase target: ID 9569; country_code CZ; postal_code 41702; status placeholder; data_version 1.
+- Neon exact pre-check: no row found for postcode 41702.
+- Sequence: previous 41701; current 41702; next 41703 (verified in sequence.json).
+- RÚIAN reference row: 745 address points; municipality Dubí; parts Bystřice, Běhánky, Drahůnky, Dubí; source feed updated 2026-12-01 and downloaded 2026-12-03.
+- Official postal outlet 41702: Lípová 38/1, Běhánky, Dubí; county Teplice; Ústecký kraj. Postal office and address independently confirmed by Česká pošta and ČSÚ RSO.
+- Existing content: 4 facts; fact_003 Rudolfova huť has location null and must be repaired. Candidate omission Stalag IV-C verified on official Dubí tourism site at GPS 50.6682883, 13.8053647.
+- Research in progress; no Supabase or Neon writes yet.
+- Exact next step: finish candidate review and location verification, translate additions to all seven languages, validate schema and complete locations, then update only Supabase row 9569.
