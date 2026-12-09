@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41701
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 41510
+- Phase: PUBLISHED
+- Last fully published postcode: 41701
 - Target Supabase row: ID 9568; country_code CZ; postal_code 41701; status validated; data_version 1.
 - Sequence: previous 41510; current 41701; next 41702.
 - Rework: 9 facts; 7 languages PASS; schema/self-check PASS; all 9 fact locations complete; 1 prior null location repaired; 4 new verified facts added (Modrodům, Husův vrch, Myslivna Barvář, úvraťové nádraží).
 - Supabase targeted read-back: PASS for exact row ID 9568; status validated; 9 facts; 7 language sets; 0 location issues.
 - Authorization: user explicitly instructed automatic WORKFLOW: CONTINUE TO NEON for exact postcode 41701.
-- Neon: target schema and constraints verified; immediate exact pre-check found zero rows for postcode 41701 or source_record_id 9568. Insert-only publication is authorized by the user's explicit instruction.
-- Exact next step: insert only 41701 as V5/published, preserve source timestamps, and verify exact JSONB equality by targeted Neon read-back.
+- Neon Production: one exact V5 INSERT PASS; targeted read-back PASS; JSONB source-to-target equality PASS; source_record_id 9568; workflow_status published; content_version 5; source timestamps preserved exactly (database timestamp equality PASS).
+- Exact next step: wait for user/Muse instruction; next expected postcode 41702 is verified in sequence.json; do not begin it automatically.
 
 ## Allowed phase values
 
@@ -125,7 +125,7 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 ## Active work - 41701
 - Current postcode: 41701
 - Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41510
+- Last fully published postcode: 41701
 - Supabase target: ID 9568; country_code CZ; postal_code 41701; status validated; data_version 1.
 - Neon pre-check: no row found for postcode 41701 or source_record_id 9568.
 - Sequence: previous 41510; current 41701; next 41702 (verified in sequence.json).
