@@ -5,12 +5,13 @@
 ## Current state
 
 - Current postcode: 41148
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41147
+- Phase: PUBLISHED
+- Last fully published postcode: 41148
 - Target Supabase row: ID 9547; country_code CZ; postal_code 41148; status validated; data_version 1.
 - Sequence: previous 41147; current 41148; next 41155.
-- Rework complete: 8 facts; all 7 languages aligned; all locations complete; schema PASS; targeted Supabase read-back PASS. New verified local story: Vincenc Zahradník. Access point confirmed at Pošta Partner, Nádražní 84.
-- Neon pre-check: no row found for postcode 41148 or source_record_id 9547. Awaiting V5 publication.
+- Rework: 8 facts; all 7 languages; all locations complete; schema PASS; targeted Supabase read-back PASS.
+- Neon: one V5 insert; targeted read-back PASS; JSONB equality and source timestamp preservation PASS; workflow_status published.
+- Next assigned postcode: 41155 (per sequence.json).
 
 ## Allowed phase values
 
