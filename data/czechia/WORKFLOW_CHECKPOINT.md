@@ -5,18 +5,18 @@
 ## Current state
 
 - Current postcode: 41712
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 41705.
+- Phase: PUBLISHED
+- Last fully published postcode: 41712.
 - Supabase target: ID 9573; country_code CZ; postal_code 41712; status validated; data_version 1.
-- Sequence: previous 41705; current 41712; next 41713 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
+- Sequence: previous 41705; current 41712; next 41713 (verified in sequence.json).
 - RÚIAN reference: 859 address points; municipality Proboštov; municipality parts Proboštov and Přítkov; CSV SHA c1ba740d99660070e71719d8ebc35edbb3461007.
 - Rework PASS: 11 facts; all 7 language sets complete and ID/order aligned; schema enums and structure PASS; all 11 fact locations complete; 0 null/missing/incomplete locations; every fact source is present in root sources.
-- Repaired original coverage: medieval Proboštov and church/rectory; St Anthony chapel; Přítkov historic core; Vápenka quarry; Proboštovský pond. The conflicting first-attestation references were normalized to centuries only (12th vs 14th century).
+- Repaired original coverage: medieval Proboštov and church/rectory; St Anthony chapel; Přítkov historic core; Vápenka quarry; Proboštovský pond. Conflicting first-attestation references normalized to centuries only (12th vs 14th century).
 - New verified coverage: industrial growth and railway halt; bilingual school history; memorial sites for the world wars and Nazi occupation; protected oak on Na Pěnkavce; local-born graphic artist and geographer František Josef Havelka.
 - Supabase targeted read-back: PASS for exact row ID 9573; status validated; 11 facts; 7 language sets; 0 location issues; all fact source URLs present in root sources.
-- User authorization: explicit instruction to continue to Neon for exact postcode 41712 after full PASS.
-- Neon exact pre-check: 0 rows for postcode 41712 or source_record_id 9573; target schema and unique constraints previously confirmed.
-- Next step: exactly one V5/published INSERT for postcode 41712; then targeted Neon read-back and exact JSONB source-to-target equality check. No other postcode authorized.
+- Neon exact pre-check: 0 rows for postcode 41712 or source_record_id 9573.
+- Neon publication: exactly one V5 INSERT for postcode 41712 and source_record_id 9573; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 11 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; timestamps match. Publication COMPLETE.
 
 ## Allowed phase values
 
@@ -71,6 +71,9 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41503: V5 published to Neon Production after authentication recovery; exactly one INSERT; targeted read-back PASS; source_record_id 9566; workflow_status published; content_version 5; JSONB source-to-target equality PASS; source timestamps preserved; 6 facts; 7 languages; 0 location issues; 2026-12-09.
 
 ## Publication history
+
+- 41712: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9573; workflow_status published; content_version 5; 11 facts; 7 languages; 11 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
+
 
 - 41705: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9572; workflow_status published; content_version 5; 11 facts; 7 languages; 11 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 
