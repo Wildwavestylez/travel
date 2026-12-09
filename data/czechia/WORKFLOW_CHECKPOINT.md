@@ -5,14 +5,15 @@
 ## Current state
 
 - Current postcode: 41183
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41182
 - Target Supabase row: ID 9558; country_code CZ; postal_code 41183; status validated; data_version 1.
 - Sequence: previous 41182; current 41183; next 41184.
-- RÚIAN inventory: exact 41183 row found; 326 address points; municipalities/parts Hrobce and Židovice.
-- Neon pre-check: no row for postcode 41183.
-- Rework started: exact source row and sequence confirmed; content discovery/research pending.
-- Exact next step: complete full rework, validation and targeted Supabase read-back for 41183.
+- Rework: 7 facts; 7 languages PASS; schema PASS; all fact locations complete.
+- Supabase targeted read-back: PASS; exact row ID 9558 confirmed.
+- Neon pre-check: no row for 41183; publication authorization pending.
+- Postal access point: official branch and RÚIAN address point verified.
+- Exact next step: Muse authorization, then V5 publication only for 41183.
 
 ## Allowed phase values
 
