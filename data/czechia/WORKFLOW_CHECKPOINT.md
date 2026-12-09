@@ -4,16 +4,15 @@
 
 ## Current state
 
-- Current postcode: 41172
-- Phase: PUBLISHED
+- Current postcode: 41173
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41172
-- Target Supabase row: ID 9553; country_code CZ; postal_code 41172; status validated; data_version 1.
-- Sequence: previous 41171; current 41172; next 41173.
-- Rework: 10 facts; 7 languages PASS; schema PASS; all locations complete.
-- Supabase targeted read-back: PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41172.
-- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
-- Exact next step: start 41173 according to sequence.json.
+- Target Supabase row: ID 9554; country_code CZ; postal_code 41173; status validated; data_version 1.
+- Sequence: previous 41172; current 41173; next 41174.
+- RÚIAN inventory: exact 41173 row found; 112 address points; municipality Štětí; locality Chcebuz.
+- Neon pre-check: no row for postcode 41173 and no source_record_id 9554.
+- Rework started: exact source row and sequence confirmed; content discovery/research pending.
+- Exact next step: complete full rework, validation and targeted Supabase read-back for 41173.
 
 ## Allowed phase values
 
