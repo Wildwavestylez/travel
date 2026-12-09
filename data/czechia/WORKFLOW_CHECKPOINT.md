@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41146
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41145
+- Phase: PUBLISHED
+- Last fully published postcode: 41146
 - Target Supabase row: ID 9545; country_code CZ; postal_code 41146; status validated; data_version 1.
-- Sequence: previous 41145; current 41146; next 41147.
-- Supabase targeted read-back: PASS; exact content equality PASS; recursive schema validation PASS; 7 facts; all 7 language sets 7/7; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; CS/master match PASS.
-- Rework additions: Modrá kaplička south of Liběšice and the First World War memorial beside the church. Updated the church complex’s six Baroque sculptures and clarified the separate park statue of St Procopius and Art Nouveau greenhouse.
-- Legacy cleanup: removed non-schema root field municipality and corrected fact_004 location type from historic_site to historic_estate.
+- Sequence: previous 41145; published 41146; next 41147.
+- Supabase validation: PASS; recursive schema PASS; 7 facts; all 7 language sets 7/7; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; targeted read-back and exact content equality PASS.
+- Neon Production: one INSERT for exact postcode 41146/source_record_id 9545; workflow_status published; content_version 5; record.postcode 41146; 7 facts; all 7 languages 7/7; exact JSONB equality PASS; targeted read-back PASS; source timestamps preserved.
+- Publication status: PUBLISHED; no duplicate or conflicting row.
 - Geographic audit: RÚIAN 2026-12-01; 206 address places in one municipality/one part, Liběšice.
-- Exact next step: check Neon collision for 41146; if no row exists, V5 publication for 41146 only, followed by targeted read-back and JSONB equality.
+- Exact next step: begin 41147 according to sequence.json.
 
 ## Allowed phase values
 
@@ -42,6 +42,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41120: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9537; workflow_status published; content_version 5; complete JSONB source-to-target equality PASS.
 
 ## Publication history
+
+- 41146: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9545; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved; 2026-12-09.
 
 - 41145: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9544; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved; 2026-12-09.
 
