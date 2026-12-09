@@ -95,7 +95,7 @@ Při přiřazení faktu postupuj přiměřeně:
 4. Pokud je geografická vazba zřejmá na úrovni obce/lokality a pochybnost se týká pouze hranice ulice, sousedního domu nebo provozního obvodu pošty, zvol nejlépe podložené primární PSČ a pokračuj. Taková mikropřesnost není podmínkou zařazení.
 5. U rozsáhlých, liniových, přírodních nebo historických lokalit zvol jedno primární PSČ podle reprezentativní polohy, hlavní části, vstupu nebo nejsilnější místní souvislosti. Neděl ani neduplikuj jeden fakt jen proto, že lokalita zasahuje do více PSČ.
 
-Město, okres a kraj zůstávají důležitými a jednotnými administrativními údaji pro vyhledávání, SEO landing pages a navigaci. Udržuj je podle ověřených oficiálních/projektových podkladů. Neodvozuj je z toho, která pošta fakticky doručuje na konkrétní adresu.
+Město, okres a kraj zůstávají důležitými a jednotnými administrativními údaji pro vyhledávání, SEO landing pages a navigaci. Zachovej jejich dosavadní definici podle oddílu 6.1: `city` vychází z obce sídla příslušné pošty pro dané PSČ a `county`/`state` z její správní příslušnosti. Tuto administrativní identifikaci stanovuj na úrovni PSČ; neprováděj kvůli každé jednotlivé památce nové zjišťování, která pošta obsluhuje její ulici či dům.
 
 **Mapová lokace je samostatná povinná vlastnost.** Každý dokončený fakt musí mít smysluplný bod podle hierarchie v příslušném rework promptu. Použij přesnou polohu, reprezentativní bod rozlehlé lokality nebo doložený orientační bod. Pokud nelze určit ani obhajitelný orientační bod, fakt není mapově dokončený a musí být vykázán jako otevřený problém; nevymýšlej souřadnice a neoznačuj záznam za plně dokončený.
 
