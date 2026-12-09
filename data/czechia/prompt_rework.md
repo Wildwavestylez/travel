@@ -240,7 +240,7 @@ Toto pravidlo platí pro každý český rework a má přednost před jakoukoli 
 - Rozpracovaný záznam ponech ve stávajícím pracovním stavu. Nikdy nepřesouvej hotový obsah do `draft` jako odkladiště.
 - Jakmile je celý rework dokončen, prošel níže uvedenou závěrečnou kontrolou, validací schématu a úspěšným read-backem v Supabase, musí být pracovní záznam ve stavu `status = 'validated'`.
 - `validated` znamená: obsahový rework je dokončen, mapově připraven, prošel vlastní kontrolou asistenta a uložený obsah byl potvrzen cíleným read-backem ze Supabase. Neznamená `published` a neznamená, že byl záznam vložen do Neonu.
-- Tento prompt nikdy nenastavuje `status = 'published'`, nikdy nepřevádí záznam na V5 kvůli publikaci a nikdy nezapisuje do Neonu. To provádí pouze samostatný publikační prompt podle svého zadání; výsledek Muse PASS není podmínkou.
+- Tento prompt nikdy nenastavuje `status = 'published'`, nikdy nepřevádí záznam na V5 kvůli publikaci a nikdy nezapisuje do Neonu. To provádí pouze samostatný publikační prompt podle svého zadání; schválení Muse není podmínkou.
 - Při skutečném blokátoru neoznačuj záznam za hotový ani za `validated`. Uveď přesný důvod a bezpečně pokračuj dalšími nezávislými kroky/PSČ.
 - Nikdy nesnižuj již dokončený stav `validated` nebo `published` na `draft`.
 
