@@ -57,9 +57,9 @@ Supabase zůstává pracovním úložištěm pro rozpracovaný a dokončený če
 - Nikdy neupravuj ani nepřepisuj německé řádky `country_code = 'DE'`.
 - Před uložením validuj celý JSON podle `data/czechia/schema.json` a závazných obsahových pravidel.
 - Po uložení načti zpět pouze tentýž cílový řádek a ověř PSČ, `country_code` a celý uložený obsah.
-- Po úspěšném reworku nastav/zachovej pracovní stav `status = 'validated'`. Tento stav znamená, že rework prošel vlastní kontrolou a čeká na nezávislou kontrolu Muse; **neznamená publikaci v Neonu**.
+- Po úspěšném reworku nastav/zachovej pracovní stav `status = 'validated'`. Tento stav znamená, že asistent dokončil vlastní obsahovou, geografickou, jazykovou a schématickou kontrolu a následný read-back v Supabase potvrdil uložený obsah; **neznamená publikaci v Neonu**.
 
-**Rozdělení odpovědnosti:** tento prompt končí uloženým a ověřeným JSONem v Supabase ve stavu `validated`, připraveným k předání Muse. Muse nemá databázový přístup. Po jeho schválení navazuje samostatný publikační prompt, který řeší V5, `published` a zápis do Neon Production.
+**Rozdělení odpovědnosti:** tento prompt končí uloženým a ověřeným JSONem v Supabase ve stavu `validated`. Za rework, vlastní kontrolu i ověření read-backu odpovídá asistent. Muse nemá přístup k Supabase ani Neonu, nevidí skutečný uložený JSON a není auditorem ani schvalovací branou. Je pouze českým připomínačem postupu: podporuje pokračování na další PSČ a upozorní na zastavení práce podle informací, které dostane. Publikaci V5 / `published` do Neon Production řeší výhradně samostatný publikační prompt.
 
 ---
 
@@ -99,9 +99,9 @@ Tato pravidla platí pro každou práci s produkční databází, nejen pro audi
 
 ## Workflow — jeden kompletní rework v jednom průchodu
 
-**READ → RESEARCH → DISCOVERY → SELECT/VERIFY FACTS → WRITE → GEOGRAPHICALLY PLACE → TRANSLATE (7 LANGUAGES) → FINAL CONTENT & MAP-READINESS CHECK → SCHEMA VALIDATION → SAVE TO SUPABASE AS VALIDATED → READ-BACK → HAND OFF TO MUSE → NEXT**
+**READ → RESEARCH → DISCOVERY → SELECT/VERIFY FACTS → WRITE → GEOGRAPHICALLY PLACE → TRANSLATE (7 LANGUAGES) → SELF-CHECK → SCHEMA VALIDATION → SAVE TO SUPABASE AS VALIDATED → READ-BACK → REPORT & CHECKPOINT → NEXT**
 
-Treat the existing record as working material, not as truth. Rework includes its own závěrečnou kontrolu. Do not start a second independent full audit after rework. Muse performs a separate, lightweight independent review using its own prompt; publication to Neon is handled by a separate publication prompt.
+Treat the existing record as working material, not as truth. Rework includes its own závěrečnou kontrolu. Do not start a second independent full audit after rework. The assistant is responsible for an honest self-check and targeted Supabase read-back. Muse is only a progress prompter and does not review or approve the data. Publication to Neon is handled separately by the publication prompt.
 
 ## Re-research — systematic discovery before writing
 
@@ -239,12 +239,12 @@ Toto pravidlo platí pro každý český rework a má přednost před jakoukoli 
 
 - Rozpracovaný záznam ponech ve stávajícím pracovním stavu. Nikdy nepřesouvej hotový obsah do `draft` jako odkladiště.
 - Jakmile je celý rework dokončen, prošel níže uvedenou závěrečnou kontrolou, validací schématu a úspěšným read-backem v Supabase, musí být pracovní záznam ve stavu `status = 'validated'`.
-- `validated` znamená: obsahový rework je dokončen, mapově připraven a připraven k nezávislé rychlé kontrole Muse. Neznamená `published` a neznamená, že byl záznam vložen do Neonu.
-- Tento prompt nikdy nenastavuje `status = 'published'`, nikdy nepřevádí záznam na V5 kvůli publikaci a nikdy nezapisuje do Neonu. To provádí pouze samostatný publikační prompt po výsledku Muse PASS.
+- `validated` znamená: obsahový rework je dokončen, mapově připraven, prošel vlastní kontrolou asistenta a uložený obsah byl potvrzen cíleným read-backem ze Supabase. Neznamená `published` a neznamená, že byl záznam vložen do Neonu.
+- Tento prompt nikdy nenastavuje `status = 'published'`, nikdy nepřevádí záznam na V5 kvůli publikaci a nikdy nezapisuje do Neonu. To provádí pouze samostatný publikační prompt podle svého zadání; výsledek Muse PASS není podmínkou.
 - Při skutečném blokátoru neoznačuj záznam za hotový ani za `validated`. Uveď přesný důvod a bezpečně pokračuj dalšími nezávislými kroky/PSČ.
 - Nikdy nesnižuj již dokončený stav `validated` nebo `published` na `draft`.
 
-**Životní cyklus:** rework v Supabase → vlastní závěrečná kontrola → `validated` → nezávislá rychlá kontrola Muse → samostatný publikační proces → Neon Production V5 / `published`.
+**Životní cyklus:** rework jednoho PSČ → vlastní závěrečná kontrola asistenta → zápis do Supabase → cílený read-back → `validated` → stručný report a checkpoint → další PSČ. Publikace do Neon Production V5 / `published` je samostatný, oddělený proces.
 
 ---
 
@@ -320,7 +320,7 @@ Cílem běžného reworku není vést s uživatelem průběžnou konzultaci kaž
 5. **Dokonči všech sedm jazyků v rámci stejného PSČ.** Překlady mají být přirozené, úplné a srozumitelné, ale nevytvářej opakované redakční cykly pro každou drobnost. Kontrolu proveď lokálně nad připraveným JSON a oprav jen konkrétní chyby.
 6. **Proveď vlastní závěrečnou kontrolu reworku.** Zkontroluj obsahovou úplnost, tematické pokrytí, důkazy, geografické přiřazení, nulové lokace, všech sedm jazyků, ID, kategorie a úplnou shodu se schématem. Jde o kontrolu uvnitř reworku, ne o samostatný druhý audit. Jakákoli `null` lokace znamená FAIL.
 7. **Ulož do Supabase jako validated.** Teprve po úspěšné závěrečné kontrole a lokální validaci zapiš celý JSON do přesného připraveného českého řádku, nastav/zachovej `status = 'validated'` a proveď jeden cílený read-back. Tento prompt nepublikuje do Neonu.
-8. **Připrav předání Muse a pokračuj.** Předej hotový JSON a identifikaci PSČ k rychlé nezávislé kontrole Muse podle samostatného promptu. Po zaznamenání výsledku a checkpointu pokračuj na další PSČ v rámci schváleného rozsahu; nečekej na ruční „pokračuj“ po každém PSČ.
+8. **Uzavři PSČ reportem a checkpointem a pokračuj.** Po úspěšném read-backu zaznamenej dokončené PSČ, počet faktů, stav všech sedmi jazyků, výsledek vlastní kontroly a potvrzení Supabase read-backu. Stručně oznam například: „PSČ XXXXX je hotové — vlastní kontrola PASS, Supabase read-back PASS, stav validated.“ Muse může dostat pouze informaci o postupu, aby připomněla další PSČ; nepředávej jí JSON k auditu, nečekej na její kontrolu ani schválení. Pokračuj na další PSČ v rámci uživatelem schváleného rozsahu; nečekej na ruční „pokračuj“ po každém PSČ.
 
 ### Časový a komunikační standard
 - Neměř práci pevným časovým limitem na jedno PSČ. Dokonči jeden záznam v jednom souvislém průchodu a pokračuj bez zbytečných prodlev. Rychlost získávej opakovaným používáním společných podkladů, cílenou rešerší a odstraněním duplicitních kontrol — nikdy zkracováním povinného výzkumu, mapového umístění, sedmi jazyků nebo validace.
