@@ -4,15 +4,13 @@
 
 ## Current state
 
-- Current postcode: 41113
-- Phase: PUBLISHED
+- Current postcode: 41114
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41113
-- Target Supabase row: ID 9530; country_code CZ; postal_code 41113; status validated; data_version 1
-- Neon Production: project Europe Explorer (`dry-rain-69965329`), default branch `production`, database `neondb`, table `public.czechia_cap_records`
-- Publication: exact source row 9530 inserted as postcode 41113; `source_record_id=9530`; `content_version=5`; `workflow_status=published`.
-- Mandatory Neon targeted read-back: exactly one matching row; postcode and record.postcode 41113; source_record_id 9530; V5/published metadata correct; JSONB MD5 identical to Supabase source (`459db26ea22ac28d8954c265b33b9aa1`); 11 facts; cs/de/en/es/fr/it/nl each 11. All checks PASS (2026-12-09).
-- Geographic reference: RÚIAN nationwide inventory updated 2026-12-01; 41113 has 546 address points, municipality/municipal part Třebenice. Official Česká pošta confirms branch 41113 at Sokolská 87, Třebenice.
-- Sequence: Ústecký kraj – řada 41xxx; previous 41112; published 41113; next 41114. Wait for Muse's explicit instruction before processing another postcode.
+- Target Supabase row: ID 9531; country_code CZ; postal_code 41114; status validated; data_version 1
+- Sequence: Ústecký kraj – řada 41xxx; previous 41113; current 41114; next 41115. Process only the postcode explicitly assigned by Muse.
+- Rework started 2026-12-09. Existing validated source row was read before edits; it contains 3 facts and 7 language sets. No database changes have yet been made for 41114.
+- Reference inventory: RÚIAN nationwide address-point CSV feed updated 2026-12-01; 41114 is associated with Vlastislav. Geographic scope must be confirmed against the source row and reference data before finalizing content.
 
 ## Allowed phase values
 
@@ -39,6 +37,5 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 
 ## Publication history
 
-- 41112: last fully published postcode before this workflow.
-- 41113: rework completed and Supabase row 9530 validated on 2026-12-09. Fresh scope review retained 10 verified facts and added the 2025 RAF memorial park fact; all seven language sets completed to 11 aligned facts. The previous 20-fact content was reduced to 11 because the old translations covered only the first 10.
-- 41113: V5 publication completed on 2026-12-09. One insert into Neon Production; exact targeted read-back confirmed all required fields and source-to-target JSONB equality. No other postcode or country was touched.
+- 41112: last fully published postcode before the 41113 workflow.
+- 41113: rework completed, Supabase validated, V5 published to Neon Production, and exact Neon read-back passed on 2026-12-09.
