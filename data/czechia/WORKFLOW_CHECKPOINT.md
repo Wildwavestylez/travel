@@ -4,9 +4,9 @@
 
 ## Current state
 
-- Current postcode: 41503
-- Phase: PUBLISHED
-- Last fully published postcode: 41503
+- Current postcode: 41701
+- Phase: REWORK_IN_PROGRESS
+- Last fully published postcode: 41510
 - Target Supabase row: ID 9566; country_code CZ; postal_code 41503; status validated; data_version 1.
 - Sequence: previous 41501; current 41503; next 41510.
 - Rework: 6 facts; 7 languages PASS; schema/self-check PASS; all 6 fact locations complete; 2 new verified facts added (Fourcault technology; trolleybus history).
@@ -121,3 +121,14 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - Last successful operation: Neon V5 published read-back PASS.
 - Exact next step: wait for Muse/user instruction; do not begin another postcode automatically.
 - Next expected postcode: 41701 (verified as next item in data/czechia/sequence.json).
+
+## Active work - 41701
+- Current postcode: 41701
+- Phase: REWORK_IN_PROGRESS
+- Last fully published postcode: 41510
+- Supabase target: ID 9568; country_code CZ; postal_code 41701; current status placeholder; data_version 1.
+- Neon pre-check: no row found for postcode 41701 or source_record_id 9568.
+- Sequence: previous 41510; current 41701; next 41702 (verified in sequence.json).
+- RUIAN reference row: 778 address points; municipalities Dubi; municipality parts Bystřice, Běhánky, Dubí; feed refreshed 2026-12-01.
+- Rework in progress; no Supabase or Neon writes yet.
+- Exact next step: complete research/rework, validate all locations/languages/schema, then write and read back only Supabase row 9568.
