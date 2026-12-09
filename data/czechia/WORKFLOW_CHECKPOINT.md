@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41182
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41181
+- Phase: PUBLISHED
+- Last fully published postcode: 41182
 - Target Supabase row: ID 9557; country_code CZ; postal_code 41182; status validated; data_version 1.
 - Sequence: previous 41181; current 41182; next 41183.
 - Rework: 8 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS; exact row ID 9557 confirmed.
-- Neon pre-check: no row for 41182; publication authorization pending.
-- Postal access point: Pošta Partner Balíkovna Doksany 108; official branch and RÚIAN address point verified.
-- Exact next step: Muse authorization, then V5 publication only for 41182.
+- Supabase targeted read-back: PASS.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41182.
+- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
+- Exact next step: start 41183 according to sequence.json.
 
 ## Allowed phase values
 
@@ -41,6 +41,10 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41119: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9536; JSONB equality and source timestamp preservation PASS.
 - 41120: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9537; workflow_status published; content_version 5; complete JSONB source-to-target equality PASS.
 
+## Publication review notes
+
+- 41181: sources differ on the first written mention of Brozany (1216 in a municipal newsletter; 1276 on the municipal history page). Published record left unchanged; user decision required before any correction.
+
 ## Publication history
 
 - 41172: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9553; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 10 facts; 7 languages; 2026-12-09.
@@ -50,6 +54,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41174: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9555; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 7 facts; 7 languages; 2026-12-09.
 
 - 41181: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9556; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 9 facts; 7 languages; 2026-12-09.
+
+- 41182: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9557; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 8 facts; 7 languages; 2026-12-09.
 
 - 41147: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9546; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved; 2026-12-09.
 
