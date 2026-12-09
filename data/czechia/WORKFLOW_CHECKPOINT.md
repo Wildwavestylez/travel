@@ -4,19 +4,19 @@
 
 ## Current state
 
-- Current postcode: 41705
-- Phase: PUBLISHED
+- Current postcode: 41712
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41705.
-- Supabase target: ID 9572; country_code CZ; postal_code 41705; status validated; data_version 1.
-- Sequence: previous 41704; current 41705; next 41712 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
-- RÚIAN reference: 1,125 address points; municipality Osek; parts Osek, Dlouhá Louka and Hrad Osek; inventory CSV SHA c1ba740d99660070e71719d8ebc35edbb3461007.
-- Rework PASS: 11 facts; all 7 language sets complete and ID/order aligned; schema enums and structure PASS; all 11 fact locations complete; 0 null/missing/incomplete locations; every fact source is present in root sources.
-- New verified coverage: Nelson III memorial and mining disaster; lost mining town of Hrdlovka and its resettlement to Osek; Salesiova výšina; Vlčí důl reserve; Ore Mountains railway exhibition; St Valentine statue; Prince Joseph de Saxe sarcophagus. Existing 4 facts retained and reviewed; disputed exact castle tower date normalized to 13th century in all languages.
-- Supabase targeted read-back: PASS for exact row ID 9572; status validated; 11 facts; 7 language sets; 0 location issues; all fact source URLs present.
-- User authorization: explicit instruction to continue to Neon for exact postcode 41705 after full PASS.
-- Neon exact pre-check: 0 rows for postcode 41705 or source_record_id 9572; target schema and unique constraints confirmed.
-- Neon publication: exactly one V5 INSERT for postcode 41705 and source_record_id 9572; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 11 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; timestamps match. Publication COMPLETE.
+- Supabase target: ID 9573; country_code CZ; postal_code 41712; status placeholder; data_version 1.
+- Sequence: previous 41705; current 41712; next 41713 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
+- RÚIAN reference: 859 address points; municipality Proboštov; municipality parts Proboštov and Přítkov; CSV SHA c1ba740d99660070e71719d8ebc35edbb3461007.
+- Existing source content: 6 facts; 4 facts have missing locations; facts 5 and 6 have populated locations. All seven translations already exist in the source record but require rework alignment and completion.
+- Neon exact postcode pre-check: zero rows for postcode 41712. Exact source ID 9573 collision pre-check: zero rows.
+- Administrative context: serving Partner post office 41712 is at nám. Svobody 700, Proboštov; municipality Proboštov, district Teplice, Ústecký kraj.
+- Last confirmed operation: targeted Supabase source row 9573 read; Neon postcode and source ID pre-check returned zero rows.
+- Supabase read-back: pending rework. Neon read-back: not applicable.
+- User authorization: explicit instruction to rework and, after full PASS, continue to Neon for exact postcode 41712.
+- Next step: research, repair all locations, add verified missing stories, complete seven languages, validate schema, update only Supabase row 9573, targeted read-back; then publish one V5 record if all gates pass.
 
 ## Allowed phase values
 
