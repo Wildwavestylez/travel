@@ -4,16 +4,16 @@
 
 ## Current state
 
-- Current postcode: 41301
-- Phase: PUBLISHED
+- Current postcode: 41501
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41301
-- Target Supabase row: ID 9564; country_code CZ; postal_code 41301; status validated; data_version 1.
-- Sequence: previous 41201; current 41301; next 41501.
-- Rework: 16 facts; 7 languages PASS; schema PASS; all fact locations complete.
+- Target Supabase row: ID 9565; country_code CZ; postal_code 41501; status validated; data_version 1.
+- Sequence: previous 41301; current 41501; next 41503.
+- Rework: 25 facts; 7 languages PASS; schema/self-check PASS; all 25 fact locations complete; 10 new verified facts added.
 - Supabase targeted read-back: PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41301.
-- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
-- Exact next step: start 41501 according to sequence.json.
+- Muse authorization: pending; rework report PASS for 41501.
+- Neon Production: exact pre-write check PASS; no postcode or source_record_id collision; no row inserted yet.
+- Exact next step: publish only 41501 using Prompt_neon.md after Muse CONTINUE TO NEON.
 
 ## Allowed phase values
 
