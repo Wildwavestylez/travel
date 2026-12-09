@@ -4,14 +4,13 @@
 
 ## Current state
 
-- Current postcode: 41162
-- Phase: PUBLISHED
+- Current postcode: 41164
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41162
-- Target Supabase row: ID 9550; country_code CZ; postal_code 41162; status validated; data_version 1.
-- Sequence: previous 41156; current 41162; next 41164.
-- Rework: 4 facts; all 7 languages; all locations complete; schema PASS; targeted Supabase read-back PASS.
-- Neon: one V5 insert; targeted read-back PASS; JSONB equality and source timestamp preservation PASS; workflow_status published.
-- Next assigned postcode: 41164 (per sequence.json).
+- Target Supabase row: ID 9551; country_code CZ; postal_code 41164; status validated; data_version 1.
+- Sequence: previous 41162; current 41164; next 41166.
+- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded. Research pending.
+- Neon pre-check: pending.
 
 ## Allowed phase values
 
