@@ -5,17 +5,16 @@
 ## Current state
 
 - Current postcode: 41131
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41121
 - Target Supabase row: ID 9539; country_code CZ; postal_code 41131; status validated; data_version 1.
 - Sequence: previous 41121; current 41131; next 41132 (verified from sequence.json main).
 - RÚIAN reference: 274 address points; municipality Velemín; municipality parts Bílý Újezd and Velemín; feed updated 2026-12-01.
-- Postal access point: Pošta Partner Velemín 41131, Velemín č.p. 90, okres Litoměřice, Ústecký kraj.
-- Rework content prepared: 7 facts; all 7 language sets 7/7 with matching IDs/order; local schema validation PASS; 0 null/missing/incomplete fact locations; 0 missing fact-source links; 0 duplicate root sources.
+- Rework complete: 7 facts; all 7 language sets 7/7 with matching IDs/order; local schema validation PASS; 0 null/missing/incomplete fact locations; 0 missing fact-source links; 0 duplicate root sources.
 - Newly covered: protected former coaching inn at Velemín 1 with 2025 building-history evidence; late 19th-century railway construction, German-speaking local history, 1938–1945 annexation, post-war expulsion and resettlement.
-- Scope is restricted to Velemín and Bílý Újezd address-point area. Oparno, Milešov and other parts of the municipality are excluded from 41131.
-- Supabase content write: PENDING. Neon publication: NOT AUTHORIZED / NOT STARTED.
-- Exact next step: update only Supabase row ID 9539, then targeted read-back and full content equality.
+- Supabase targeted read-back: PASS; exact source row ID 9539; status validated; data_version 1; complete content equality PASS; 7 facts; 7 language sets 7/7; 0 incomplete locations.
+- Neon publication: not started. User's conditional authorization applies to exact postcode 41131; issue Muse CONTINUE TO NEON and follow Prompt_neon.md.
+- Exact next step: inspect Neon target and collision state, convert this exact validated row to V5, insert published, then targeted read-back and full JSONB equality.
 
 ## Allowed phase values
 
