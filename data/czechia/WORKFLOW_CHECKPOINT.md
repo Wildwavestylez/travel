@@ -5,12 +5,14 @@
 ## Current state
 
 - Current postcode: 41147
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41146
 - Target Supabase row: ID 9546; country_code CZ; postal_code 41147; status validated; data_version 1.
 - Sequence: previous 41146; current 41147; next 41148.
-- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded from main (manifest feed updated 2026-12-01). Research and content work pending.
-- Neon pre-check: no row found for postcode 41147 or source_record_id 9546.
+- Supabase targeted read-back: PASS; exact content equality PASS; recursive schema validation PASS; 7 facts; all 7 language sets 7/7; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; CS/master match PASS.
+- Rework additions: Polepy WWI memorial restored to its original purpose in 2024; protected Polepy farmstead No. 29 with 1830 half-timbered dwelling and hop-drying features; Vrutice spring, 1869 inn, 1882 school and western wayside shrine. Updated the Waterworks Museum fact with the restored St Florian statue.
+- Geographic audit: RÚIAN 2026-12-01; 330 address points in parts Polepy and Vrutice. Municipality-level sites physically in Encovany, Hrušovany and other non-41147 parts were excluded.
+- Exact next step: check Neon collision for 41147; if no row exists, V5 publication for 41147 only, followed by targeted read-back and JSONB equality.
 
 ## Allowed phase values
 
