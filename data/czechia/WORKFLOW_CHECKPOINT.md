@@ -4,16 +4,13 @@
 
 ## Current state
 
-- Current postcode: 41145
-- Phase: PUBLISHED
+- Current postcode: 41146
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41145
-- Target Supabase row: ID 9544; country_code CZ; postal_code 41145; status validated; data_version 1.
-- Sequence: previous 41142; published 41145; next 41146.
-- Supabase validation: PASS; recursive schema PASS; 30 facts; all 7 language sets 30/30; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; targeted read-back and exact content equality PASS.
-- Neon Production: one INSERT for exact postcode 41145/source_record_id 9544; workflow_status published; content_version 5; record.postcode 41145; 30 facts; all 7 languages 30/30; exact JSONB equality PASS; targeted read-back PASS; source timestamps preserved.
-- Publication status: PUBLISHED; no duplicate or conflicting row.
-- Geographic audit: RÚIAN 2026-12-01; 8 municipalities / 51 parts. Liběšice centre (41146) and Polepy centre (different postcode) excluded; only RÚIAN-assigned parts retained.
-- Exact next step: begin 41146 according to sequence.json.
+- Target Supabase row: ID 9545; country_code CZ; postal_code 41146; status validated; data_version 1.
+- Sequence: previous 41145; current 41146; next 41147.
+- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded from main (manifest feed updated 2026-12-01). Research and content work pending.
+- Neon pre-check: no row found for postcode 41146 or source_record_id 9545.
 
 ## Allowed phase values
 
