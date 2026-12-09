@@ -5,7 +5,7 @@
 ## Current state
 
 - Current postcode: 41724
-- Phase: NEON_PUBLICATION_PENDING
+- Phase: PUBLISHED
 - Last fully published postcode: 41723.
 - Supabase target: ID 9577; country_code CZ; postal_code 41724; status validated; data_version 1.
 - Sequence: previous 41723; current 41724; next 41725 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
@@ -15,7 +15,9 @@
 - Supabase targeted read-back: PASS for exact row ID 9577; status validated; 9 facts; 7 language sets; 0 location issues; schema PASS.
 - Neon exact pre-check: 0 rows for postcode 41724 or source_record_id 9577.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued in this conversation for exact postcode 41724 after all rework gates passed.
-- Neon publication: pending; exact target pre-check returned 0 rows for postcode 41724 or source_record_id 9577.
+- Neon exact pre-check: 0 rows for postcode 41724 or source_record_id 9577.
+- Neon publication: exactly one V5 INSERT for postcode 41724 and source_record_id 9577; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 9 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; timestamps match. Publication COMPLETE.
 ## Allowed phase values
 
 - IDLE
@@ -41,6 +43,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
+- 41724: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9577; workflow_status published; content_version 5; 9 facts; 7 languages; 9 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41723: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9576; workflow_status published; content_version 5; 8 facts; 7 languages; 8 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41722: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9575; workflow_status published; content_version 5; 9 facts; 7 languages; 9 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41713: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9574; workflow_status published; content_version 5; 6 facts; 7 languages; 6 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
