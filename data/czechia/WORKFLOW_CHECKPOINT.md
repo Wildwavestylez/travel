@@ -5,12 +5,14 @@
 ## Current state
 
 - Current postcode: 41114
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41113
 - Target Supabase row: ID 9531; country_code CZ; postal_code 41114; status validated; data_version 1
 - Sequence: Ústecký kraj – řada 41xxx; previous 41113; current 41114; next 41115. Process only the postcode explicitly assigned by Muse.
-- Rework started 2026-12-09. Existing validated source row was read before edits; it contains 3 facts and 7 language sets. No database changes have yet been made for 41114.
-- Reference inventory: RÚIAN nationwide address-point CSV feed updated 2026-12-01; 41114 is associated with Vlastislav. Geographic scope must be confirmed against the source row and reference data before finalizing content.
+- Rework and targeted Supabase read-back completed 2026-12-09. Final record contains 11 facts; all 7 language sets contain 11 matching fact IDs. Schema and location checks passed; no unresolved source references.
+- RÚIAN nationwide address-point CSV feed updated 2026-12-01; 41114 is associated with Vlastislav. Supabase is validated; Neon publication has not been run.
+- Supabase read-back: PASS. Neon read-back: NOT RUN. Muse publication authorization for 41114: NOT RECEIVED.
+- Next action: wait for Muse's publication instruction, then use only `data/czechia/Prompt_neon.md`. Do not start 41115 before 41114 is published and Muse assigns the next code.
 
 ## Allowed phase values
 
