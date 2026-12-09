@@ -5,7 +5,7 @@
 ## Current state
 
 - Current postcode: 41703
-- Phase: NEON_PUBLICATION_PENDING
+- Phase: PUBLISHED
 - Last fully published postcode: 41702.
 - Supabase target: ID 9570; country_code CZ; postal_code 41703; status validated; data_version 1.
 - Sequence: previous 41702; current 41703; next 41704 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
@@ -18,7 +18,9 @@
 - Neon exact pre-check: no row found for postcode 41703; no collision detected.
 - Neon schema and constraints inspected; required V5 columns and insert-only mapping confirmed.
 - Exact Neon collision pre-check immediately before insert: 0 rows for postcode 41703 OR source_record_id 9570.
-- Exact next step: one insert-only V5 publication for 41703, then mandatory targeted read-back. Do not begin 41704 automatically.
+- Neon Production: exactly one V5 INSERT PASS for postcode 41703 and source_record_id 9570; workflow_status published; content_version 5.
+- Neon targeted read-back: PASS; exactly one row; record.postcode MATCH; SQL and local JSONB equality PASS; 6 facts; all 7 language sets; 0 incomplete locations; source created_at and updated_at preserved exactly.
+- Publication complete. Next expected postcode 41704; wait for user instruction and do not begin it automatically.
 
 ## Allowed phase values
 
