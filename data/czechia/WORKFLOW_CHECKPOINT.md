@@ -5,12 +5,12 @@
 ## Current state
 
 - Current postcode: 41164
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41162
 - Target Supabase row: ID 9551; country_code CZ; postal_code 41164; status validated; data_version 1.
 - Sequence: previous 41162; current 41164; next 41166.
-- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded. Research pending.
-- Neon pre-check: pending.
+- Rework complete: 5 facts; all 7 languages aligned; all locations complete; schema PASS; targeted Supabase read-back PASS. Added Kryštof Semš and Semšův hop; reconciled conflicting dates by using mid-19th century. Access point Hlavní 47 verified.
+- Neon pre-check: no row found for postcode 41164 or source_record_id 9551.
 
 ## Allowed phase values
 
