@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41503
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41501
-- Target Supabase row: ID 9565; country_code CZ; postal_code 41501; status validated; data_version 1.
+- Target Supabase row: ID 9566; country_code CZ; postal_code 41503; status validated; data_version 1.
 - Sequence: previous 41501; current 41503; next 41510.
-- Rework: 25 facts; 7 languages PASS; schema/self-check PASS; all 25 fact locations complete; 10 new verified facts added.
+- Rework: 6 facts; 7 languages PASS; schema/self-check PASS; all 6 fact locations complete; 2 new verified facts added (Fourcault technology; trolleybus history).
 - Supabase targeted read-back: PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41501.
-- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly; source_record_id 9565; workflow_status published; content_version 5.
-- Exact next step: rework 41503; Supabase source row ID 9566 exists with status validated but only 4 existing facts; content review and expansion required. Neon postcode/source-ID pre-check clear; no row exists. RÚIAN inventory confirms 1,001 address points, municipality Teplice, municipality part Řetenice.
+- Muse authorization: user explicitly authorized WORKFLOW: CONTINUE TO NEON for 41503 on PASS; Neon pre-check pending.
+- Neon Production: 41503 pre-check pending; no write performed.
+- Exact next step: inspect Prompt_neon.md and verify exact Neon postcode/source_record_id collision state for 41503 / source_record_id 9566; if both clear, publish one V5 INSERT and verify exact JSONB equality.
 
 ## Allowed phase values
 
@@ -40,6 +40,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 
 - 41119: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9536; JSONB equality and source timestamp preservation PASS.
 - 41120: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9537; workflow_status published; content_version 5; complete JSONB source-to-target equality PASS.
+
+- 41503: Supabase rework validated; 6 facts; 7 languages; 0 location issues; exact targeted read-back PASS; Neon pre-check pending; 2026-12-09.
 
 ## Publication review notes
 
