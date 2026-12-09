@@ -9,8 +9,8 @@
 - Last fully published postcode: 41183
 - Target Supabase row: ID 9559; country_code CZ; postal_code 41184; status validated; data_version 1.
 - Sequence: previous 41183; current 41184; next 41185.
-- RÚIAN inventory: exact 41184 row found; 392 address points; municipality Straškov-Vodochody; parts Straškov and Vodochody.
-- Neon pre-check: no row for postcode 41184 (recheck required immediately before any publication).
+- RÚIAN inventory: exact 41184 row confirmed; postcode covers Straškov and Vodochody.
+- Neon pre-check: no row for postcode 41184.
 - Rework started: exact source row and sequence confirmed; content discovery/research pending.
 - Exact next step: complete full rework, validation and targeted Supabase read-back for 41184.
 
