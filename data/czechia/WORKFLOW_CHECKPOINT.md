@@ -5,9 +5,10 @@
 ## Current state
 
 - Current postcode: 41119
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41118
 - Target Supabase row: ID 9536; country_code CZ; postal_code 41119; status validated; data_version 1
+- Supabase 41119 exact-row read-back: PASS (one row, ID 9536, CZ/41119, status validated, data_version 1, 23 unique facts, seven language sets 23/23, full schema PASS, 0 null/incomplete locations, 0 unresolved fact/location source links). Rework completed 2026-12-09; added verified coverage for František Bayer, the unfinished St John of Nepomuk church, Mšené's chapels and public monuments, spa railway/stone-quarry heritage, Brníkov and Vrbice village landmarks, Ječovice school/Pleva/steam mill, Martiněves Hostinský memorial and mills, Radešín and Pohořice war memorials, Míšeňská apples, and Charvatce's silk factory and painter Zázvorka. Corrected Otakar Hostinský's birth year to 1847. Postal access point verified; Neon publication not authorized or run.
 - Sequence: Ústecký kraj – řada 41xxx; previous 41118; current 41119; next 41120. Process only the postcode explicitly assigned by Muse.
 - 41119 rework started 2026-12-09. Exact RÚIAN reference inventory: 1,096 address points; municipalities Martiněves and Mšené-lázně; nine municipality parts. Exact Supabase source row ID 9536, CZ/41119, validated, data_version 1; current source content has 11 facts. Supabase update/read-back not yet run; Neon not authorized.
 - Sequence: Ústecký kraj – řada 41xxx; previous 41117; current 41118; next 41119. Process only the postcode explicitly assigned by Muse.
