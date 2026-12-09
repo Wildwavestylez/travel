@@ -7,11 +7,11 @@
 - Current postcode: 41115
 - Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41114
-- Target Supabase row: ID UNKNOWN; country_code CZ; postal_code 41115; status UNKNOWN; data_version UNKNOWN
+- Target Supabase row: ID 9532; country_code CZ; postal_code 41115; status validated; data_version 1
 - Sequence: Ústecký kraj – řada 41xxx; previous 41114; current 41115; next 41116. Process only the postcode explicitly assigned by Muse.
 - Rework for 41115 started 2026-12-09 after Muse instruction WORKFLOW: PUBLISHED for 41114. Sequence confirms 41115 immediately follows 41114; RÚIAN inventory associates it with Chodovlice, Dlažkovice, Děčany, Jenčice, Lkáň, Podsedice, Sedlec, Třebenice and Třebívlice.
 - Last fully published postcode 41114: Neon V5/published and exact targeted read-back PASS; source_record_id 9531.
-- Supabase 41115 exact-row read and rework status: pending verification. Neon read-back for 41115: NOT RUN. Muse authorization: rework 41115 explicitly given; no Neon publication authorization.
+- Supabase 41115 exact-row read: PASS (one row, ID 9532, status validated, data_version 1, 15 existing facts, seven language sets 15/15, locations complete). Rework research and thematic gap audit in progress. Neon read-back for 41115: NOT RUN. Muse authorization: rework 41115 explicitly given; no Neon publication authorization.
 
 ## Allowed phase values
 
