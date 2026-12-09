@@ -5,12 +5,13 @@
 ## Current state
 
 - Current postcode: 41156
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41155
+- Phase: PUBLISHED
+- Last fully published postcode: 41156
 - Target Supabase row: ID 9549; country_code CZ; postal_code 41156; status validated; data_version 1.
 - Sequence: previous 41155; current 41156; next 41162.
-- Rework complete: 8 facts; all 7 languages aligned; all locations complete; schema PASS; targeted Supabase read-back PASS. Added Citomín archaeological site and former North Bohemian share brewery; expanded Košvanec station story; verified access point Husovo náměstí 42.
-- Neon pre-check: no row found for postcode 41156 or source_record_id 9549.
+- Rework: 8 facts; all 7 languages; all locations complete; schema PASS; targeted Supabase read-back PASS.
+- Neon: one V5 insert; targeted read-back PASS; JSONB equality and source timestamp preservation PASS; workflow_status published.
+- Next assigned postcode: 41162 (per sequence.json).
 
 ## Allowed phase values
 
