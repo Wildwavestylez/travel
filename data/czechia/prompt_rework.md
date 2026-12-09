@@ -25,6 +25,18 @@ For every record, preserve a consistent and defensible geographic structure: `po
 - Keep one primary postcode per fact and avoid unjustified duplication across records. If a feature spans several postcode areas, choose one defensible primary association and keep it stable.
 - Do not invent administrative values or expand the project sequence. If a material geographic conflict cannot be resolved, record the specific blocker; do not turn minor postal-boundary uncertainty into a full stop.
 
+### Exact meaning of Czech administrative fields — preserve the national standard
+
+For every postcode, the administrative fields describe the municipality in which the physical post office serving that postcode is located. They do **not** list all municipalities in the delivery area:
+
+- `city` = the official name of the single municipality where the relevant post office is physically located. Do not substitute the postcode name, the largest municipality in its delivery area or a list of served settlements.
+- `district` = the relevant part of that same municipality (municipal part, municipal district, quarter or locality), only when supported and useful; otherwise use `null`. Never put another municipality or settlement from the delivery area here.
+- `county` = the district (okres) of the municipality where the post office is located.
+- `state` = the region (kraj) of the municipality where the post office is located.
+- `district_type` may be used only with one of the values allowed by `schema.json`; it must describe the value in `district`.
+
+Verify the serving post office and its physical location with an appropriate official postal source; verify its address and administrative affiliation with RÚIAN/ČÚZK and the relevant ČSÚ administrative data. The research scope for facts remains the full relevant postcode area, including all served municipalities and settlements. Keep this distinction clear: administrative fields identify the post-office municipality, while facts and their own locations may concern any relevant place in the postcode's geographic scope. The representative place and representative point are separate fields and must identify the same single, verified place.
+
 ## Shared RÚIAN reference inventory (mandatory)
 
 Before reworking a postcode, read `data/czechia/reference/README.md` and load `data/czechia/reference/ruian_postcodes.csv` from the repository's current `main` branch. Use this CSV as the default and direct nationwide RÚIAN geographic reference. Find the exact five-digit postcode and use only the fields actually present in the CSV: `address_points`, `municipalities`, `municipality_parts`, `city_districts` and `prague_districts` (along with the postcode key). Use `ruian_import_manifest.json` to identify the source feed and data refresh timestamp. The CSV does not provide `validity_dates`; never infer or fabricate them. For any field not present in the CSV, follow the official-source fallback process below.
@@ -141,7 +153,7 @@ A missing, empty, inaccessible or incomplete local reference file must not repea
 
 Do not treat these sources or code lists as interchangeable. In particular, postcode existence/territorial designation, postcode type, RÚIAN address geography and delivery-post-office records are separate checks. Use each source only for claims it actually supports.
 
-For every externally verified value, record the exact official source URL and the date checked. Keep source validity/reference dates separate from the check date. The CSV can support only fields it actually contains. Never infer missing `validity_dates`, a postcode type, or any other missing field from a neighboring postcode or unrelated list. If official online verification also fails, mark only that field as unverified/pending, state what is missing, leave it unset as permitted by the schema, and continue the remaining safe work. Carry the blocker and its last-known status into the next work window so the same failed attempts are not repeated without reason.
+For every externally verified value, record the exact official source URL and the date checked. Keep source validity/reference dates separate from the check date. The CSV can support only fields it actually contains. Never infer missing `validity_dates`, a postcode type, or any other missing field from a neighboring postcode or unrelated list. If official online verification also fails, mark only that field as unverified/pending, state what is missing, leave it unset as permitted by the schema, and continue the remaining safe work. This fallback applies only to fields for which the schema permits omission or null. It never creates an exception to the absolute `facts[].location` rule below: a fact without a complete, defensible location must be removed from the completed JSON, or the postcode must remain blocked if the missing fact is essential. Carry the blocker and its last-known status into the next work window so the same failed attempts are not repeated without reason.
 ---
 ## Povinný dodatek — rozšířená turistická rešerše a dvoufázový postup
 
@@ -241,6 +253,8 @@ Toto pravidlo platí pro každý český rework a má přednost před jakoukoli 
 ## NEPŘEKROČITELNÉ PRAVIDLO: ŽÁDNÉ NULL LOKACE
 
 **`facts[].location` nesmí být u žádného faktu v dokončeném JSONu `null`. Toto je absolutní podmínka dokončení, nikoli doporučení, preference ani pouhý auditní nález. Přes toto pravidlo nejede vlak.**
+
+**Pravidlo přednosti:** tento požadavek je pro samotný rework závazným přísnějším provozním pravidlem. Má přednost před obecnými větami v `CONTENT_STANDARD.md` a popisy v `schema.json`, které připouštějí `location: null` nebo vynechání polohy. Tyto podklady zůstávají beze změny; jejich obecná nullable možnost se při dokončování českého reworku nepoužije. Schéma se stále validuje beze změny a žádná jiná povolená nullable pole tímto pravidlem dotčena nejsou.
 
 Každý fakt, který zůstane ve výsledném JSONu, musí mít úplnou, použitelnou a geograficky smysluplnou lokaci vyplněnou podle schématu: `name`, `lat`, `lon`, `type`, `accuracy`, `source`.
 
