@@ -5,7 +5,7 @@
 ## Current state
 
 - Current postcode: 41724
-- Phase: SUPABASE_VALIDATED
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41723.
 - Supabase target: ID 9577; country_code CZ; postal_code 41724; status validated; data_version 1.
 - Sequence: previous 41723; current 41724; next 41725 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
@@ -14,7 +14,8 @@
 - Coverage: Lake Barbora; late-Baroque Church of St Peter and St Paul; wooden cemetery sculptures; Jeníkov's St Anne's Chapel; Baroque bridge with St Leonard niche; Pfeifer industrial complex and Oldřichov heritage; vanished settlements Kocourkov and Hajniště/Hegeholz.
 - Supabase targeted read-back: PASS for exact row ID 9577; status validated; 9 facts; 7 language sets; 0 location issues; schema PASS.
 - Neon exact pre-check: 0 rows for postcode 41724 or source_record_id 9577.
-- Neon publication: not yet performed; awaiting exact publication gate instruction.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued in this conversation for exact postcode 41724 after all rework gates passed.
+- Neon publication: pending; exact target pre-check returned 0 rows for postcode 41724 or source_record_id 9577.
 ## Allowed phase values
 
 - IDLE
