@@ -5,13 +5,13 @@
 ## Current state
 
 - Current postcode: 41115
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41114
+- Phase: PUBLISHED
+- Last fully published postcode: 41115
 - Target Supabase row: ID 9532; country_code CZ; postal_code 41115; status validated; data_version 1
 - Sequence: Ústecký kraj – řada 41xxx; previous 41114; current 41115; next 41116. Process only the postcode explicitly assigned by Muse.
 - Rework for 41115 started 2026-12-09 after Muse instruction WORKFLOW: PUBLISHED for 41114. Sequence confirms 41115 immediately follows 41114; RÚIAN inventory associates it with Chodovlice, Dlažkovice, Děčany, Jenčice, Lkáň, Podsedice, Sedlec, Třebenice and Třebívlice.
 - Last fully published postcode 41114: Neon V5/published and exact targeted read-back PASS; source_record_id 9531.
-- Supabase 41115 exact-row read-back: PASS (one row, ID 9532, country CZ, postcode 41115, status validated, data_version 1, 16 facts, seven language sets 16/16, schema PASS, 0 null/missing/incomplete locations). Rework completed 2026-12-09; one verified omitted monument added: Baroque Chapel of St John of Nepomuk with balustrade in Třebívlice. Thematic candidate Muzeum českého granátu was excluded because its physical address is 41113, not 41115. Neon read-back for 41115: NOT RUN. Muse authorization: rework 41115 explicitly given; no Neon publication authorization.
+- Supabase 41115 exact-row read-back: PASS (one row, ID 9532, country CZ, postcode 41115, status validated, data_version 1, 16 facts, seven language sets 16/16, schema PASS, 0 null/missing/incomplete locations). Rework completed 2026-12-09; one verified omitted monument added: Baroque Chapel of St John of Nepomuk with balustrade in Třebívlice. Thematic candidate Muzeum českého granátu was excluded because its physical address is 41113, not 41115. Neon V5 publication completed 2026-12-09: one insert into neondb.public.czechia_cap_records; source_record_id 9532; workflow_status published; content_version 5; exact JSONB equality and targeted read-back PASS; created_at and updated_at preserved.
 
 ## Allowed phase values
 
@@ -40,3 +40,4 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 
 - 41112: last fully published postcode before the 41113 workflow.
 - 41113: rework completed, Supabase validated, V5 published to Neon Production, and exact Neon read-back passed on 2026-12-09.
+\n- 41115: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9532.\n
