@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41503
-- Phase: SUPABASE_VALIDATED
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41501
 - Target Supabase row: ID 9566; country_code CZ; postal_code 41503; status validated; data_version 1.
 - Sequence: previous 41501; current 41503; next 41510.
 - Rework: 6 facts; 7 languages PASS; schema/self-check PASS; all 6 fact locations complete; 2 new verified facts added (Fourcault technology; trolleybus history).
 - Supabase targeted read-back: PASS.
-- Muse authorization: user explicitly authorized WORKFLOW: CONTINUE TO NEON for 41503 on PASS; Neon pre-check pending.
-- Neon Production: 41503 pre-check pending; no write performed.
-- Exact next step: inspect Prompt_neon.md and verify exact Neon postcode/source_record_id collision state for 41503 / source_record_id 9566; if both clear, publish one V5 INSERT and verify exact JSONB equality.
+- Muse authorization: user explicitly authorized WORKFLOW: CONTINUE TO NEON for 41503; authorization applied to this exact postcode.
+- Neon Production: exact postcode and source_record_id pre-check clear; table columns and constraints verified; one V5 INSERT pending.
+- Exact next step: insert one V5/published row for 41503 / source_record_id 9566 using the complete Supabase content and original timestamps; verify exact targeted read-back and JSONB equality.
 
 ## Allowed phase values
 
