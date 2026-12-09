@@ -192,3 +192,14 @@ After a successful report, wait for Muse's next instruction. Muse will identify 
 ## Core rule
 
 **Muse authorizes the exact postcode. The main assistant reads its validated Supabase row, prepares V5 metadata, inserts one published record into Neon Production, verifies the exact row by read-back, reports completion to Muse, and waits for Muse to assign the next postcode from sequence.json.**
+
+## Obnova nového chatu a nejednoznačný výsledek zápisu
+
+Pokud tento prompt spouští nový chat po vyčerpání kontextu, nepředpokládej, že předchozí Neon operace selhala nebo uspěla. Nejprve načti `data/czechia/WORKFLOW_CHECKPOINT.md`, ověř výslovný pokyn Muse pro přesné PSČ a poté proveď cílené kontroly popsané v tomto promptu.
+
+- Pokud Supabase přesný řádek stále potvrzuje jako `validated` a Muse autorizovala toto PSČ, pokračuj od publikačního kroku.
+- Pokud Neon zápis mohl být proveden před ukončením původního chatu, proveď nejprve přesný Neon read-back podle sekce 4 a 6. Správný existující V5/published záznam ověř a neduplikuj.
+- Pokud přesný Neon záznam chybí a žádná kolize neexistuje, proveď jeden bezpečný insert podle tohoto promptu.
+- Pokud je stav nejednoznačný, existuje kolize nebo chybí přesná autorizace Muse, zastav a vrať `PUBLICATION: BLOCKED`.
+- Po potvrzeném Neon read-backu aktualizuj `WORKFLOW_CHECKPOINT.md` na `PUBLISHED` ještě před oznámením dokončení Muse. Pokud se aktualizace checkpointu nepodaří, databázový read-back zůstává důkazem publikace; nový chat jej musí znovu ověřit.
+
