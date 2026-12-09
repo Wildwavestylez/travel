@@ -5,11 +5,13 @@
 ## Current state
 
 - Current postcode: 41133
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41132
 - Target Supabase row: ID 9541; country_code CZ; postal_code 41133; status validated; data_version 1.
 - Sequence: previous 41132; current 41133; next 41134.
-- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded from main (manifest feed updated 2026-12-01). Research and content work pending.
+- Supabase targeted read-back: PASS; exact content equality PASS; recursive schema validation PASS; 8 facts; all 7 language sets 8/8; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; CS/master match PASS.
+- Rework additions: Franz Kutscher biography corrected against Austrian and Czech parliamentary records; his lost memorial plaque in the St John Nepomuk chapel; Litochovice First World War memorial documented with municipal chronicle and 2019 newsletter. Representative place changed to St Matthew church.
+- Exact next step: Muse publication gate / V5 Neon publication for 41133 only.
 - Supabase targeted read-back: PASS; exact content equality PASS; recursive schema validation PASS; 7 facts; all 7 language sets 7/7; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; access point verified.
 - Rework additions: Milešovka meteorological observatory and its long measurement history; Milešov manor farmyard and its 18th/19th-century development plus 1975 Páni kluci film location. Church fact enriched with NPÚ-documented 17th-century bell tower and its 1983 collapse.
 - Muse authorization: self-issued WORKFLOW: CONTINUE TO NEON under the user's explicit conditional instruction; exact postcode 41132 only.
