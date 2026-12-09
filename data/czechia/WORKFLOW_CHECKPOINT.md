@@ -4,17 +4,17 @@
 
 ## Current state
 
-- Current postcode: 41131
-- Phase: BLOCKED
-- Last fully published postcode: 41121
+- Current postcode: 41132
+- Phase: PUBLISHED
+- Last fully published postcode: 41131
 - Target Supabase row: ID 9539; country_code CZ; postal_code 41131; status validated; data_version 1.
-- Sequence: previous 41121; current 41131; next 41132. Do not advance while blocked.
+- Sequence: previous 41121; published 41131; next 41132.
 - Supabase targeted read-back: PASS; exact content equality PASS; schema PASS; 7 facts; all 7 language sets 7/7; 0 null/missing/incomplete locations; 0 missing fact/location source links; 0 duplicate root sources; access point verified.
 - Rework additions confirmed in Supabase: protected former coaching inn at Velemín 1; Velemín/Bílý Újezd population and language history including late-19th-century railway construction, German-language schooling, 1938–1945 annexation, post-war expulsion and resettlement. Existing Mannstein hill story retained.
-- Neon Production contains exactly one row for postcode 41131/source_record_id 9539: workflow_status published, content_version 5, record.postcode 41131. Its current record has 5 facts and all seven language sets 5/5; exact JSONB equality against the current 7-fact Supabase source is FAIL. created_at preserved; updated_at no longer matches after source rework.
-- One Neon INSERT already exists from the earlier publication attempt; never repeat it. No Neon overwrite, update or deletion has been performed.
-- Neon publication status: BLOCKED because the existing published V5 row contains the older 5-fact record and conflicts with the current validated 7-fact Supabase source. Prompt_neon.md forbids automatic overwrite or destructive upsert.
-- Exact safe next step: await explicit safe repair instructions for the existing Neon V5 conflict. Do not alter Neon, repeat INSERT, or start 41132.
+- Neon Production exact existing row updated in place: one UPDATE, no INSERT/DELETE/duplicate. Exactly one row for postcode 41131/source_record_id 9539; workflow_status published; content_version 5; record.postcode 41131; 7 facts; all seven language sets 7/7; exact JSONB equality PASS; created_at preserved; updated_at synchronized to Supabase.
+- Existing V5 row was safely updated in place under explicit user authorization. No new INSERT, duplicate, or DELETE.
+- Neon publication status: PUBLISHED; UPDATE PASS; targeted read-back PASS; JSONB equality PASS.
+- Exact next step: begin rework of 41132; do not skip sequence.
 
 ## Allowed phase values
 
@@ -43,6 +43,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41120: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9537; workflow_status published; content_version 5; complete JSONB source-to-target equality PASS.
 
 ## Publication history
+
+- 41131: existing Neon V5 row updated in place after explicit user authorization; UPDATE PASS; exact targeted read-back PASS; JSONB equality PASS; source_record_id 9539; created_at preserved; published 2026-12-09.
 
 - 41112: last fully published postcode before the 41113 workflow.
 - 41113: rework completed, Supabase validated, V5 published to Neon Production, and exact Neon read-back passed on 2026-12-09.
