@@ -5,14 +5,16 @@
 ## Current state
 
 - Current postcode: 41186
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41185
-- Target Supabase row: pending exact targeted read.
+- Target Supabase row: ID 9561; country_code CZ; postal_code 41186; status validated; data_version 1.
 - Sequence: previous 41185; current 41186; next 41187.
-- RÚIAN inventory: exact 41186 row found; 41186,281,Bechlín,Bechlín,,.
-- Neon pre-check: pending exact postcode/source ID check.
-- Rework started: next sequence item confirmed as Bechlín; source row and content discovery pending.
-- Exact next step: read exact Supabase row and research/rework 41186.
+- RÚIAN inventory: exact 41186 row found; 281 address points; municipality Bechlín.
+- Rework: 7 facts; 7 languages PASS; schema PASS; all fact locations complete.
+- Supabase targeted read-back: PASS; exact row ID 9561 confirmed.
+- Neon pre-check: no row for 41186; publication authorization pending.
+- Postal access point: Pošta Balíkovna 41186, Bechlín 85; official post-office page and RÚIAN address point verified.
+- Exact next step: Muse authorization, then V5 publication only for 41186.
 
 ## Allowed phase values
 
