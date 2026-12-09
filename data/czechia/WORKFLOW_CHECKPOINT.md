@@ -4,16 +4,16 @@
 
 ## Current state
 
-- Current postcode: UNKNOWN
-- Phase: IDLE
-- Last confirmed operation: NONE
-- Supabase targeted read-back: UNKNOWN
-- Muse authorization for Neon: NONE
-- Muse-authorized postcode: NONE
-- Neon write/read-back: UNKNOWN
-- Last fully published postcode: UNKNOWN
+- Current postcode: 41002
+- Phase: PUBLISHED
+- Last confirmed operation: Neon Production insert and exact-row read-back passed (2026-12-09)
+- Supabase targeted read-back: PASS (source row ID 9524, status validated)
+- Muse authorization for Neon: CONTINUE TO NEON received for 41002
+- Muse-authorized postcode: 41002
+- Neon write/read-back: PASS (one exact row; JSONB equality confirmed)
+- Last fully published postcode: 41002
 - Next expected postcode: UNKNOWN (must be checked against data/czechia/sequence.json)
-- Exact next action: Read sequence.json and identify the next eligible Czech postcode; do not guess.
+- Exact next action: Wait for Muse's next exact-postcode instruction; do not guess or begin another postcode.
 
 ## Allowed phase values
 
