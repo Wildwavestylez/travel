@@ -5,16 +5,15 @@
 ## Current state
 
 - Current postcode: 41185
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41184
+- Phase: PUBLISHED
+- Last fully published postcode: 41185
 - Target Supabase row: ID 9560; country_code CZ; postal_code 41185; status validated; data_version 1.
 - Sequence: previous 41184; current 41185; next 41186.
-- RÚIAN inventory: exact 41185 row found; 431 address points; municipality Horní Beřkovice.
 - Rework: 8 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS; exact row ID 9560 confirmed.
-- Neon pre-check: no row for 41185; publication authorization pending.
-- Postal access point: Balíkovna 41185, Podřipská 82, Horní Beřkovice; ČSÚ/RÚIAN/official postal cross-check.
-- Exact next step: Muse authorization, then V5 publication only for 41185.
+- Supabase targeted read-back: PASS.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41185.
+- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
+- Exact next step: start 41186 according to sequence.json.
 
 ## Allowed phase values
 
@@ -51,6 +50,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41184: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9559; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 10 facts; 7 languages; 2026-12-09.
 
 - 41184: Supabase rework validated (11 facts, 7 languages, all locations complete), but existing Neon V5/published row has 10 facts and JSONB mismatch; HOLD, no write; awaiting user decision.
+
+- 41185: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9560; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 8 facts; 7 languages; 2026-12-09.
 
 ## Publication history
 
