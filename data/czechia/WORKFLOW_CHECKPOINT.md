@@ -4,18 +4,18 @@
 
 ## Current state
 
-- Current postcode: 41713
+- Current postcode: 41722
 - Phase: PUBLISHED
-- Last fully published postcode: 41713.
-- Supabase target: ID 9574; country_code CZ; postal_code 41713; status validated; data_version 1.
-- Sequence: previous 41712; current 41713; next 41722 (verified in sequence.json).
-- RÚIAN reference: 120 address points; municipality Modlany; municipality part Modlany; feed updated 2026-12-01; downloaded 2026-12-03.
-- Rework PASS: 6 facts; all 7 language sets complete and ID/order aligned; schema PASS; all 6 fact locations complete; 0 null/missing/incomplete locations.
-- Coverage: St Apollinaris church and medieval predecessor; Kateřina mine and 1963 disaster; 2026 church-tower time capsule; St John of Nepomuk statue; 1902 Doblhoff III mining disaster; medieval Modlany/Kyšperk history and municipal coat of arms.
-- Supabase targeted read-back: PASS for exact row ID 9574; status validated; 6 facts; 7 language sets; 0 location issues.
-- Neon exact pre-check: 0 rows for postcode 41713 or source_record_id 9574.
-- Neon publication: exactly one V5 INSERT for postcode 41713 and source_record_id 9574; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 6 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; timestamps match. Publication COMPLETE.
+- Last fully published postcode: 41722.
+- Supabase target: ID 9575; country_code CZ; postal_code 41722; status validated; data_version 1.
+- Sequence: previous 41713; current 41722; next 41723 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
+- Area: Háj u Duchcova and Domaslavice, Ústecký kraj, okres Teplice; exact postcode confirmed in RÚIAN reference.
+- Rework PASS: 9 facts; all 7 language sets complete and ID/order aligned; schema PASS; all 9 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
+- Coverage: Hana Benešová birthplace in the protected Most–Moldava railway heritage; St Leonard chapel; Domaslavické údolí Nature Monument; medieval Háj and Osek monastery history; Gisela II/Bihl/Hana/1. máj mine history and the unrealized plan to demolish the village; František Jaroš; Jan Zelenka-Hajský; 1674 Domaslavice pilgrim rest stone; Karl Marx memorial.
+- Supabase targeted read-back: PASS for exact row ID 9575; status validated; 9 facts; 7 language sets; 0 location issues; schema PASS.
+- Neon exact pre-check: 0 rows for postcode 41722 or source_record_id 9575.
+- Neon publication: exactly one V5 INSERT for postcode 41722 and source_record_id 9575; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 9 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; timestamps match. Publication COMPLETE.
 
 ## Allowed phase values
 
@@ -42,6 +42,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
+- 41722: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9575; workflow_status published; content_version 5; 9 facts; 7 languages; 9 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41713: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9574; workflow_status published; content_version 5; 6 facts; 7 languages; 6 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41712: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9573; workflow_status published; content_version 5; 11 facts; 7 languages; 11 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41705: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9572; workflow_status published; content_version 5; 11 facts; 7 languages; 11 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
