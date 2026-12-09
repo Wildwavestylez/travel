@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41174
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41173
+- Phase: PUBLISHED
+- Last fully published postcode: 41174
 - Target Supabase row: ID 9555; country_code CZ; postal_code 41174; status validated; data_version 1.
 - Sequence: previous 41173; current 41174; next 41181.
 - Rework: 7 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS; exact row ID 9555 confirmed.
-- Neon pre-check: no row for 41174; publication authorization pending.
-- Postal access point: Pošta Partner Snědovice 99, official branch and RÚIAN address point verified.
-- Exact next step: Muse authorization, then V5 publication only for 41174.
+- Supabase targeted read-back: PASS.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41174.
+- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
+- Exact next step: start 41181 according to sequence.json.
 
 ## Allowed phase values
 
@@ -46,6 +46,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41172: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9553; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 10 facts; 7 languages; 2026-12-09.
 
 - 41173: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9554; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 7 facts; 7 languages; 2026-12-09.
+
+- 41174: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9555; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 7 facts; 7 languages; 2026-12-09.
 
 - 41147: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9546; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved; 2026-12-09.
 
