@@ -4,18 +4,14 @@
 
 ## Current state
 
-- Current postcode: 41723
-- Phase: PUBLISHED
+- Current postcode: 41724
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41723.
-- Supabase target: ID 9576; country_code CZ; postal_code 41723; status validated; data_version 1.
-- Sequence: previous 41722; current 41723; next 41724 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
-- Area: Košťany and Střelná, Ústecký kraj, okres Teplice; exact postcode confirmed in the current RÚIAN reference inventory.
-- Rework PASS: 8 facts; all 7 language sets complete and ID/order aligned; schema PASS; all 8 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
-- Coverage: Košťany glassmaking and Osram magnesium glass; Střelná hunting lodge; 1730 criminal case linked to Ludmila Emerlingová; Hampus settlement history; mining, lost northern district and railway station; 1783 Hampuš memorial cross restored in 2017; demolished Church of the Elevation of the Holy Cross and lost St John of Nepomuk statue; Czech-language school history and 1925 school building.
-- Supabase targeted read-back: PASS for exact row ID 9576; status validated; 8 facts; 7 language sets; 0 location issues; schema PASS.
-- Neon exact pre-check: 0 rows for postcode 41723 or source_record_id 9576.
-- Neon publication: exactly one V5 INSERT for postcode 41723 and source_record_id 9576; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 8 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; timestamps match. Publication COMPLETE.
+- Supabase target: ID 9577; country_code CZ; postal_code 41724; status placeholder; data_version 1.
+- Sequence: previous 41723; current 41724; next 41725 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
+- Area: Jeníkov and Oldřichov, Ústecký kraj, okres Teplice; RÚIAN reference row: 322 address points, municipalities Jeníkov, municipal parts Jeníkov and Oldřichov.
+- Neon exact pre-check: 0 rows for postcode 41724 or source_record_id 9577.
+- Rework in progress; next step: research missing local heritage, verify each candidate, complete seven languages and locations, validate schema, update Supabase, targeted read-back.
 ## Allowed phase values
 
 - IDLE
