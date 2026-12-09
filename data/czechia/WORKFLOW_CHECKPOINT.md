@@ -4,16 +4,15 @@
 
 ## Current state
 
-- Current postcode: 41173
-- Phase: PUBLISHED
+- Current postcode: 41174
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41173
-- Target Supabase row: ID 9554; country_code CZ; postal_code 41173; status validated; data_version 1.
-- Sequence: previous 41172; current 41173; next 41174.
-- Rework: 7 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41173.
-- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
-- Exact next step: start 41174 according to sequence.json.
+- Target Supabase row: ID 9555; country_code CZ; postal_code 41174; status validated; data_version 1.
+- Sequence: previous 41173; current 41174; next 41181.
+- RÚIAN inventory: exact 41174 row found; 91 address points; municipality/part Snědovice.
+- Neon pre-check: no row for postcode 41174.
+- Rework started: exact source row and sequence confirmed; content discovery/research pending.
+- Exact next step: complete full rework, validation and targeted Supabase read-back for 41174.
 
 ## Allowed phase values
 
