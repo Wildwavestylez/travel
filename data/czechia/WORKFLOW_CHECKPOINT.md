@@ -5,16 +5,15 @@
 ## Current state
 
 - Current postcode: 41201
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 41187
+- Phase: PUBLISHED
+- Last fully published postcode: 41201
 - Target Supabase row: ID 9563; country_code CZ; postal_code 41201; status validated; data_version 1.
 - Sequence: previous 41187; current 41201; next 41202.
-- RÚIAN inventory: exact 41201 row found; 7,363 address points; 27 municipalities; 54 municipality parts.
 - Rework: 20 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS; exact row ID 9563 confirmed.
-- Neon pre-check: exact postcode and source ID query returned no rows; Muse authorization received; V5 insert authorized.
-- Postal access point: Czech Post Litoměřice 1, Na Valech 722/18; official post-office address and RÚIAN location verified.
-- Exact next step: Muse authorization, then V5 publication only for 41201.
+- Supabase targeted read-back: PASS.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41201.
+- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
+- Exact next step: start 41202 according to sequence.json.
 
 ## Allowed phase values
 
@@ -57,6 +56,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41186: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9561; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 7 facts; 7 languages; 2026-12-09.
 
 - 41187: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9562; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 11 facts; 7 languages; 2026-12-09.
+
+- 41201: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9563; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 20 facts; 7 languages; 2026-12-09.
 
 ## Publication history
 
