@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41111
-- Phase: REWORK_IN_PROGRESS
-- Last confirmed operation: exact Supabase source row 41111 identified (row ID 9528; status validated; data_version 1); RÚIAN inventory and discovery research loaded (2026-12-09)
+- Phase: SUPABASE_VALIDATED
+- Last confirmed operation: rework saved and exact Supabase read-back passed for 41111 (2026-12-09)
 - Last fully published postcode: 41108
-- Supabase targeted read-back: PASS (source row ID 9527; status validated; data_version 1; 16 facts; all 7 languages 16/16; 0 null locations; 0 missing location source links)
-- Neon targeted read-back: PASS (exactly one row; source_record_id 9527; workflow_status published; content_version 5; record.postcode 41108; 16 facts; all 7 languages; JSONB source-to-target equality)
-- Muse instruction: rework 41111 received after 41108 publication (2026-12-09)
-- Muse-authorized postcode: rework 41111 only; Neon publication not authorized
+- Supabase targeted read-back: PASS (source row ID 9528; status validated; data_version 1; 6 facts; all 7 languages 6/6; 0 null/missing/incomplete locations; 0 missing fact or location source links)
+- Neon targeted read-back: NOT RUN for 41111; publication not authorized
+- Muse instruction: rework 41111 received after 41108 publication (2026-12-09); awaiting separate CONTINUE TO NEON authorization
+- Muse-authorized postcode: 41111 rework only; Neon publication not yet authorized
 - Next expected postcode: 41111 (according to sequence.json)
-- Exact next action: complete rework, seven translations, schema validation, targeted Supabase update and read-back for exact 41111 only; do not write to Neon or start 41112.
+- Exact next action: send concise PASS report and wait for explicit CONTINUE TO NEON for exact postcode 41111. Do not publish or start 41112.
 
 ## Allowed phase values
 
