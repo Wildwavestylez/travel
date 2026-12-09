@@ -4,10 +4,12 @@
 
 ## Current state
 
-- Current postcode: 41118
-- Phase: PUBLISHED
+- Current postcode: 41119
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41118
-- Target Supabase row: ID 9535; country_code CZ; postal_code 41118; status validated; data_version 1
+- Target Supabase row: ID 9536; country_code CZ; postal_code 41119; status validated; data_version 1
+- Sequence: Ústecký kraj – řada 41xxx; previous 41118; current 41119; next 41120. Process only the postcode explicitly assigned by Muse.
+- 41119 rework started 2026-12-09. Exact RÚIAN reference inventory: 1,096 address points; municipalities Martiněves and Mšené-lázně; nine municipality parts. Exact Supabase source row ID 9536, CZ/41119, validated, data_version 1; current source content has 11 facts. Supabase update/read-back not yet run; Neon not authorized.
 - Sequence: Ústecký kraj – řada 41xxx; previous 41117; current 41118; next 41119. Process only the postcode explicitly assigned by Muse.
 - Rework for 41116 started 2026-12-09 after Muse instruction WORKFLOW: PUBLISHED for 41115. Sequence confirms 41116 immediately follows 41115; the RÚIAN inventory lists 232 address points in the municipality of Klapý.
 - Last fully published postcode 41115: Neon V5/published and exact targeted read-back PASS; source_record_id 9532.
