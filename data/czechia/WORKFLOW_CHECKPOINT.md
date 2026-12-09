@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41184
-- Phase: SUPABASE_VALIDATED
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41183
 - Target Supabase row: ID 9559; country_code CZ; postal_code 41184; status validated; data_version 1.
 - Sequence: previous 41183; current 41184; next 41185.
 - Rework: 10 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS; exact row ID 9559 confirmed.
-- Neon pre-check: no row for 41184; publication authorization pending.
-- Postal access point: Pošta Straškov-Vodochody, Straškov 2; official government address and RÚIAN cross-check verified.
-- Exact next step: Muse authorization, then V5 publication only for 41184.
+- Supabase targeted read-back: PASS.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41184.
+- Neon pre-check: no row for 41184 at initial check; exact recheck pending before insert.
+- Exact next step: V5 publication, one insert if still absent, targeted Neon read-back.
 
 ## Allowed phase values
 
