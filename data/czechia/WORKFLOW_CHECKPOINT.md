@@ -5,14 +5,16 @@
 ## Current state
 
 - Current postcode: 41187
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41186
-- Target Supabase row: pending exact targeted read.
+- Target Supabase row: ID 9562; country_code CZ; postal_code 41187; status validated; data_version 1.
 - Sequence: previous 41186; current 41187; next 41201.
-- RÚIAN inventory: exact 41187 row found; 41187,338,Krabčice,Krabčice; Rovné,,.
-- Neon pre-check: pending exact postcode/source ID check.
-- Rework started: next sequence item confirmed as Krabčice; source row and content discovery pending.
-- Exact next step: read exact Supabase row and research/rework 41187.
+- RÚIAN inventory: exact 41187 row found; 338 address points; municipalities/parts Krabčice and Rovné.
+- Rework: 11 facts; 7 languages PASS; schema PASS; all fact locations complete.
+- Supabase targeted read-back: PASS; exact row ID 9562 confirmed.
+- Neon pre-check: no row for 41187; publication authorization pending.
+- Postal access point: Pošta Partner 41187, Rovné 67; official postal branch and RÚIAN address point verified.
+- Exact next step: Muse authorization, then V5 publication only for 41187.
 
 ## Allowed phase values
 
