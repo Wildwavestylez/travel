@@ -13,8 +13,17 @@ Use only:
 
 Apply `data/REWORK_QUALITY_STANDARD.md` to every record in addition to this country's schema, Country Profile and Content Standard. It standardizes story depth, research synthesis, evidence, translation quality, autonomous one-record completion and strict respect for the user's batch boundary. It does not replace or override any country-specific postal, geographic, storage, schema or lifecycle rule. In a conflict, follow the applicable national documents and schema.
 
-## Mandatory postcode authority
-For every reworked record, apply the authority hierarchy in `data/czechia/CONTENT_STANDARD.md`. ČSÚ is authoritative for official postcode registration (code list 0028); the shared RÚIAN inventory is the default nationwide reference for geographic postcode-to-address-point assignment; administrative fields must be checked against the appropriate official ČSÚ/RÚIAN data. Routine retrieval of code list 0029 is not required. If a specific conflict makes the territorial or organisational nature of a postcode material, verify that classification individually from an official source; do not let it automatically change sequence membership or existing content. Do not describe ČSÚ as the geographic address-point authority. Never change a postcode merely because a search result, map, directory or changed delivery office displays a different code. Record discrepancies separately and correct only after source-specific verification.
+## Mandatory postcode and administrative geography
+
+For every record, preserve a consistent and defensible geographic structure: `postcode`, `city`, `district`, `county`, `state` and the representative/access points required by the schema.
+
+- Use the official project sources and existing verified administrative data to establish the postcode's broad geographic scope and its municipality/district/county/region context.
+- `city`, district, county and state remain important for search, SEO landing pages, navigation and consistent JSON records. Do not remove, rename or casually reinterpret these fields.
+- The postcode is an organizational and geographic reference for associating relevant places and stories. It is not a demand to reconstruct the delivery boundary house by house.
+- Use the RÚIAN inventory and authoritative sources to understand the approximate area, municipalities and localities associated with the postcode. Resolve meaningful conflicts or uncertain administrative assignments, but do not investigate whether an individual street segment, building or attraction is served by post office A rather than post office B.
+- A landmark or story may be assigned to the most plausible relevant postcode using its actual locality, representative position, main entrance, known address or strongest local association. A one-building difference in postal service is not a reason to delay, split or move an otherwise sensible assignment.
+- Keep one primary postcode per fact and avoid unjustified duplication across records. If a feature spans several postcode areas, choose one defensible primary association and keep it stable.
+- Do not invent administrative values or expand the project sequence. If a material geographic conflict cannot be resolved, record the specific blocker; do not turn minor postal-boundary uncertainty into a full stop.
 
 ## Shared RÚIAN reference inventory (mandatory)
 
@@ -100,24 +109,29 @@ Tato pravidla platí pro každou práci s produkční databází, nejen pro audi
 
 Treat the existing record as working material, not as truth.
 
-## Re-research
-For each Czech postcode:
-- identify the post office that serves the postcode and verify the municipality in which that post office physically stands;
-- set `city` to exactly that one post-office municipality; never list all municipalities, villages or settlements covered by the postal district in administrative fields;
-- set `county` and `state` from the official administrative affiliation of that post-office municipality, not from the location of another settlement in the postal district;
-- set `district` only to a documented local part/quarter within the post-office municipality when relevant; otherwise use `null`;
-- keep the research and fact scope across the entire geographic area served by the postcode, including all municipalities, villages and settlements in that postal district; this administrative naming rule does not narrow the content scope;
-- verify representative and access coordinates;
-- research defining historical, cultural, industrial, natural and local stories across the full postcode/postal-district area;
-- check important people, companies, products, transport, military history, archaeology and hidden gems where relevant;
-- check meaningful surroundings without duplicating facts assigned to another postcode.
+## Re-research — systematic discovery before writing
+
+For each Czech postcode, perform a structured discovery pass before editing the JSON. Do not treat the existing record or the first search results as a complete inventory.
+
+1. **Establish the geographic frame.** Identify the main municipality/localities and the approximate postcode area using the existing record, sequence, shared RÚIAN inventory and reliable geographic sources. Preserve `city`, `district`, `county` and `state` consistently. Do not spend time reconstructing street-by-street delivery boundaries.
+2. **Build a candidate inventory before drafting.** Search the relevant municipality and localities across official tourism sources, municipal and regional websites, heritage registers, museums, nature-protection authorities, transport/technical heritage sources and credible local-history resources.
+3. **Check the important subject groups systematically.** Consider castles and manor houses; religious and historic buildings; historic centres and architecture; museums and collections; monuments and memorials; archaeology; protected nature, geology and viewpoints; parks and gardens; technical and industrial heritage; transport infrastructure; significant events and people; local traditions, crafts, food heritage, legends and distinctive stories; and other genuinely notable visitor or place-based attractions. Apply the inclusion/exclusion rules in the Content Standard.
+4. **Identify omissions, not just confirmations.** Compare the candidate inventory with the existing facts. Explicitly ask what a knowledgeable local tourism editor would consider essential and what a visitor would reasonably expect to find on the map. Do not stop after finding a few obvious attractions.
+5. **Verify each selected candidate.** Confirm its identity, significance, relevant facts and source support. Find a defensible map location using the location hierarchy. Assign one primary postcode based on the broad geographic association; do not perform house-by-house postal-service investigations.
+6. **Record coverage internally.** For each relevant subject group, note whether it produced verified candidates, was checked with no relevant result, or remains unresolved. Do not put these working notes into the production JSON. A material unresolved candidate or location must be resolved or clearly reported as a blocker.
+7. **Only then edit and translate the JSON.** Keep strong verified facts, remove weak/duplicated/unsupported material, add missing defining stories, assign exactly one valid map category and a usable location to every fact, then complete all seven languages and validate the whole record once.
+
+Research efficiency does not mean shallow research. Reuse verified sources and avoid repeating identical searches, but do not omit a material research category merely to save tool calls.
 
 ## Geographic truth — postcode is an organizational aid, not a content boundary
-Postcodes are used to organize and index TRAVEL facts. They do not restrict the real-world extent of a landmark or story. Every fact receives exactly one primary postcode assignment, but a bridge, park, large complex, trail, linear structure or other feature may extend across several postcode areas.
 
-For a feature spanning more than one postcode, choose the single most plausible assignment using its principal/representative location, main section, primary entrance, verified address or strongest local association. Do not force the whole feature to fit inside one postcode boundary. Continue to verify concrete addresses and address points through RÚIAN/ČÚZK as required by the Czech Content Standard; RÚIAN verifies address-level postcode and territorial relationships, while the editorial assignment of a large or linear feature is made using the best-supported representative association.
+Postcodes organize and index TRAVEL facts; they are not strict content boundaries and do not require house-by-house reconstruction of delivery areas. Every fact receives exactly one primary postcode assignment.
 
-Once an assignment has been reasonably supported and closed, treat it as stable and locked. Do not move or re-audit it merely because the feature also touches another postcode. Reopen it only if concrete new evidence demonstrates that the original assignment was wrong. Do not duplicate the same attraction or continuous story across postcode records.
+For a landmark, story or feature spanning several postcode areas, choose the most plausible primary assignment using its municipality/locality, representative position, main section, entrance, known physical address or strongest local association. The assignment must be geographically sensible and supported by available evidence, but it does not need to prove which delivery office serves the exact building or the neighbouring street.
+
+Keep the administrative structure (`city`, `district`, `county`, `state`) consistent and useful for search, SEO pages and navigation. Use official references to establish the broad geographic and administrative context. Investigate a specific postcode conflict only when it materially changes which locality or record should own the fact. Do not let a marginal boundary question delay a clear, defensible assignment.
+
+Once a reasonable primary assignment is supported, keep it stable. Do not move or duplicate a fact merely because the place also touches another postcode. Reopen it only when concrete evidence shows the original assignment is materially wrong.
 
 ## Editorial rework
 Keep verified strong facts. Remove generic, duplicated, weak or unsupported facts. Add missing defining stories. Do not preserve the old fact count as a quota.
@@ -199,22 +213,16 @@ Před uložením proveď čtenářský test v každém jazyce: pochopí člověk
 Jde o běžnou součást psaní a překladu, nikoli o volitelnou dodatečnou redakční fázi. Základní validace musí potvrdit, že tímto testem prošlo všech sedm jazykových verzí.
 
 
-## Povinný dodatek — ochrana geografického PSČ před záměnou s poštovní adresou instituce
+## Geografické přiřazení faktů — přiměřená přesnost bez poštovní mikrosprávy
 
-Při každém reworku bez výjimky dodrž oddíl 3.5 českého Content Standardu. PSČ uvedené na webu památky, synagogy, muzea, firmy, úřadu nebo jiné instituce není samo o sobě důkazem geografického PSČ její fyzické polohy. Může jít o korespondenční adresu, P.O. BOX, poštovní přihrádku, podatelnu, organizační PSČ nebo údaj poštovní pobočky.
+Přiřazení památky nebo příběhu musí být geograficky rozumné a doložitelné, ale nesmí se změnit v detailní audit doručovacích obvodů.
 
-- Nejdříve ověř skutečnou fyzickou polohu objektu a jeho adresní místo v RÚIAN; geografické přiřazení faktu odvozuj od tohoto ověření, nikoli automaticky od PSČ uvedeného na webu instituce.
-- Rozlišuj fyzickou/návštěvnickou adresu od korespondenční, fakturační, sídelní adresy organizace a P.O. BOX. Pokud účel adresy není jasný, údaj nepovažuj za rozhodující.
-- Existence pošty, přepážek, příjmu a výdeje zásilek, dalších poštovních služeb nebo P.O. BOX pro velké zákazníky nedokazuje, že okolní objekty geograficky patří do PSČ této pošty.
-- Aktuální sequence.json je závazný rozsah kandidátních PSČ. PSČ nalezené mimo sequence je pouze podnět k prověření; nikdy je automaticky nepřidávej a kvůli němu nepřesouvej fakta, nerozděluj záznamy ani nepřepisuj existující obsah.
-- Pokud web instituce uvádí jiné PSČ než RÚIAN pro její skutečné adresní místo, nejprve prověř účel webového údaje. Zachovej geografické přiřazení podložené RÚIAN; nevyřešený rozpor zaznamenej a změnu zastav.
-- Nevyvozuj závěr o celé městské oblasti z jedné pošty nebo jedné instituce. Stejný postup používej v Praze, Brně, Ostravě, Plzni i všech ostatních městech.
-- Změna sequence.json je samostatný zásah, který vyžaduje doložený oficiální geografický důvod a výslovné schválení. Běžný rework sequence nemění.
-
-Před jakoukoli změnou sporného PSČ ověř: skutečnou fyzickou polohu; konkrétní adresní místo v RÚIAN; účel PSČ uvedeného institucí; zda nejde o poštovní/korespondenční údaj; a soulad s aktuální sequence. Pokud něco z toho chybí, PSČ ani sequence neměň, rozpor zaznamenej a pokračuj jen v bezpečné části práce.
-
-**Nikdy nerozbourej existující geografické přiřazení ani obsah na základě jediného PSČ nalezeného na webu instituce.**
-
+- PSČ uvedené na webu instituce může být korespondenční nebo organizační údaj. Nepřebírej ho automaticky jako geografický důkaz.
+- Pokud je k dispozici skutečná fyzická adresa objektu a její ověření snadno a přímo rozhodne mezi dvěma relevantními PSČ, použij RÚIAN/ČÚZK nebo jiný příslušný autoritativní zdroj.
+- Neprováděj rutinní rozbor jednotlivých ulic, adresních bodů a hranic doručování jen proto, abys rozhodl, zda památka leží o jeden dům vedle. Pokud je obec, lokalita a širší přiřazení zřejmé, zvol nejlépe podložené PSČ a pokračuj.
+- Poštovní pobočka ani její provozní obvod není automaticky hranicí turistického obsahu. Nezkoumej, která pobočka fakticky doručuje na konkrétní adresu, pokud to není nezbytné k vyřešení skutečného geografického rozporu.
+- Nález jiného PSČ mimo `sequence.json` není oprávněním rozšiřovat sequence, přesouvat fakta ani rozdělovat záznamy. Změny rozsahu jsou samostatné rozhodnutí.
+- Každý fakt musí mít jedno primární PSČ. Zachovej stabilní přiřazení a zabraň duplicitám. Při nejistotě zvol obhajitelnou geografickou vazbu; skutečný materiální rozpor zaznamenej jako blocker.
 
 ## Povinná mapová klasifikace faktů
 
@@ -253,32 +261,22 @@ Toto pravidlo platí pro veškerý český rework a audit. Jde o provozní poža
 
 ## Závazné doplnění: geografické umístění faktů na mapě
 
-Toto pravidlo upřesňuje a nahrazuje všechna starší ustanovení tohoto dokumentu, která by vedla k použití `location: null` pouze kvůli chybějící přesné souřadnici.
+**Každý dokončený fakt musí mít použitelnou a geograficky smysluplnou lokaci. `location: null` není běžný způsob, jak obejít dohledání polohy.** Poloha nemusí být geodeticky přesná; musí ale návštěvníkovi ukázat správné místo nebo rozumnou orientační oblast.
 
-**Cíl: každé smysluplně lokalizovatelné faktum musí dostat použitelný mapový bod.** Nevyžadujeme geodetickou přesnost ani souřadnice přesně na centimetr. Přibližný, ale geograficky smysluplný bod je lepší než prázdná poloha a skrytý pin. `location: null` je až poslední možnost, nikoli běžná reakce na chybějící přesnou polohu.
+Použij tuto hierarchii:
 
-Použij následující hierarchii:
+1. **Konkrétní objekt:** ověřený bod budovy, památníku, muzea, mostu, nádraží apod.
+2. **Rozlehlá lokalita:** reprezentativní bod uvnitř parku, lesa, areálu, rezervace, jezera či jiné lokality.
+3. **Historický objekt nebo událost bez přesné polohy:** doložený přibližný bod; pokud není dostupný, vhodný veřejný orientační bod v obci (náměstí, náves, radnice nebo jiné jasně pojmenované centrum). V textu nesmíš tvrdit, že se událost stala přesně na orientačním bodě.
+4. **Příběh o obci nebo městské části:** reprezentativní veřejné centrum dané lokality.
+5. **Doprava a infrastruktura:** konkrétní stanice, zastávka, terminál nebo související infrastrukturní bod.
+6. **Téma bez jediného přirozeného bodu:** nejvhodnější veřejný orientační bod v místě, se kterým je příběh skutečně spojen.
 
-1. **Konkrétní objekt nebo místo:** umísti pin na skutečnou polohu objektu (budova, památník, muzeum, most, nádraží apod.).
-2. **Rozlehlá lokalita:** zvol reprezentativní bod uvnitř skutečného území lokality. U parku, lesa, areálu, přírodní rezervace, jezera nebo rozsáhlého komplexu nemusí být bod na jediné přesně určené atrakci; může ležet například na cestě, u vstupu, u vyhlídky nebo na jiném vhodném místě uvnitř území. Důležité je, aby pin ležel v lokalitě a rozumně ji zastupoval.
-3. **Historický objekt nebo událost s neznámou přesnou polohou:** použij doloženou přibližnou polohu, pokud ji lze určit. Pokud ne, umísti orientační pin do centra historické obce nebo její veřejné orientační místo: náves, náměstí, radnici, obecní/městský úřad, případně informační centrum nebo jiný zásadní veřejný bod. Takový pin označ jako přibližný/historicky přibližný podle skutečné povahy nejistoty; nesmí předstírat, že historický objekt či událost stály přesně na tomto bodě.
-4. **Historie obce nebo městské části:** použij její náves, hlavní náměstí, radnici, úřad městské části nebo jiné jasné veřejné centrum, které čtenáři pomůže místo na mapě najít.
-5. **Doprava a infrastruktura:** použij příslušné nádraží, zastávku, terminál, dopravní uzel nebo konkrétní infrastrukturní bod, ke kterému se informace tematicky vztahuje.
-6. **Další místní téma bez jediného bodu:** vyber nejvhodnější veřejný orientační bod v místě, se kterým je příběh skutečně spojen. Pokud je fakt o oblasti PSČ jako celku, lze použít `representative_point` podle pravidel pro `postal_area`.
+Pro každou lokaci vyplň správně `name`, `lat`, `lon`, `type`, `accuracy`, `source` podle schématu. `accuracy` musí odpovídat skutečnosti: `exact`, `approximate`, `area_representative` nebo `historical_approximate`. Zdroj musí doložit polohu použitého bodu; obsahové zdroje samostatně dokládají příběh. Nevydávej orientační bod za přesnou polohu objektu.
 
-### Přesnost, typ a zdroj
+**Pokud po použití celé hierarchie nelze určit ani obhajitelný orientační bod, fakt není mapově dokončený.** Nezapisuj jej jako hotový s `location: null` a netvrď, že celý rework prošel. Uveď konkrétní chybějící důkaz nebo překážku a pokračuj ostatními bezpečnými částmi. Souřadnice nikdy nevymýšlej ani neodhaduj bez geografické opory.
 
-- Zvol `accuracy` podle skutečné přesnosti: `exact` jen pro ověřenou polohu konkrétního objektu; `approximate` pro přibližný bod; `area_representative` pro reprezentativní bod rozlehlé lokality; `historical_approximate` pro nejistou historickou polohu. Používej pouze hodnoty povolené aktuálním schématem.
-- `name` má popisovat skutečný bod, na kterém pin leží (například název náměstí, radnice, zastávky nebo reprezentativního místa), nikoli předstírat přesné umístění samotného faktu.
-- `type` vybírej podle skutečného fyzického typu zvoleného bodu a podle povoleného českého slovníku `location_types.json`/schématu.
-- `source` musí podporovat polohu použitého bodu nebo umožnit její nezávislé ověření. U orientačního bodu stačí doložit existenci a polohu tohoto bodu; zdroj nemusí dokazovat, že se historická událost odehrála přesně tam. Obsahové zdroje nadále samostatně dokládají samotný příběh.
-- Přibližný pin je orientační pomůcka pro mapu. Text faktu nesmí tvrdit, že se událost nebo objekt nacházely přesně v bodě, který byl zvolen pouze jako orientační náhrada.
-- Nekopíruj automaticky `representative_point` ani `access_point`; použij je jen tehdy, když skutečně odpovídají zvolenému pravidlu pro daný fakt.
-- Pokud lze určit alespoň smysluplnou oblast nebo veřejný orientační bod, `location` nesmí být `null` jen kvůli chybějící přesné poloze. `null` použij pouze tehdy, když nelze odpovědně určit ani konkrétní, přibližný, reprezentativní či orientační bod.
-
-**Při tvorbě i reworku aktivně hledej použitelný bod pro mapu. Při auditu považuj `null` za nález, který je nutné zkusit vyřešit touto hierarchií; ponech jej pouze po doložení, proč není možné určit žádný smysluplný bod.**
-
----
+Při auditu považuj každou `null` lokaci za prioritní nález. Nejprve se ji pokus doplnit podle této hierarchie; ponechání `null` vyžaduje doložený důvod a znamená, že daný fakt/záznam nemůže získat čistý map-ready PASS.
 
 ## Závazné redakční pravidlo — legendy, kroniky a přiměřená přesnost letopočtů
 
