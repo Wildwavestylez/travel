@@ -4,16 +4,16 @@
 
 ## Current state
 
-- Current postcode: 41002
-- Phase: PUBLISHED
-- Last confirmed operation: Neon Production insert and exact-row read-back passed (2026-12-09)
-- Supabase targeted read-back: PASS (source row ID 9524, status validated)
-- Muse authorization for Neon: CONTINUE TO NEON received for 41002
-- Muse-authorized postcode: 41002
-- Neon write/read-back: PASS (one exact row; JSONB equality confirmed)
+- Current postcode: 41101
+- Phase: REWORK_IN_PROGRESS
+- Last confirmed operation: Neon Production insert and exact-row read-back passed for 41002 (2026-12-09)
 - Last fully published postcode: 41002
-- Next expected postcode: UNKNOWN (must be checked against data/czechia/sequence.json)
-- Exact next action: Wait for Muse's next exact-postcode instruction; do not guess or begin another postcode.
+- Supabase targeted read-back: PASS for existing CZ row 41101 (source row ID 9525, status validated, data_version 1); rework update not yet performed
+- Neon read-back for 41101: NOT CHECKED (not part of rework)
+- Muse authorization: User explicitly instructed rework of 41101 according to sequence/checkpoint; separate Neon publication authorization not present
+- Muse-authorized postcode: NONE for Neon
+- Next expected postcode: UNKNOWN (must be checked after this postcode is published and according to Muse)
+- Exact next action: Complete full rework for 41101 under data/czechia/prompt_rework.md; validate all seven languages and schema, write only the existing Supabase row, then perform one targeted read-back. Do not write to Neon.
 
 ## Allowed phase values
 
