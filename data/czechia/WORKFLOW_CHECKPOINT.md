@@ -5,17 +5,17 @@
 ## Current state
 
 - Current postcode: 41705
-- Phase: REWORK_IN_PROGRESS
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41704.
-- Supabase target: ID 9572; country_code CZ; postal_code 41705; status placeholder; data_version 1.
+- Supabase target: ID 9572; country_code CZ; postal_code 41705; status validated; data_version 1.
 - Sequence: previous 41704; current 41705; next 41712 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
 - RÚIAN reference: 1,125 address points; municipality Osek; parts Osek, Dlouhá Louka and Hrad Osek; inventory CSV SHA c1ba740d99660070e71719d8ebc35edbb3461007.
-- Neon exact postcode pre-check: zero rows. Exact source ID 9572 collision pre-check pending.
-- Rework in progress. Existing source content has 4 facts; targeted source row retrieved. All retained/new facts require complete, verified locations and all seven languages.
-- Last confirmed operation: exact Supabase source row read; Neon postcode collision pre-check returned zero rows.
-- Supabase read-back: pending rework. Neon read-back: not applicable.
-- Muse authorization: user explicitly authorized WORKFLOW: CONTINUE TO NEON for exact postcode 41705, conditional on full PASS.
-- Next step: complete research and rework, validate schema and seven languages, write validated content to Supabase, then targeted read-back; publish only if all gates pass and Neon collision policy allows it.
+- Rework PASS: 11 facts; all 7 language sets complete and ID/order aligned; schema enums and structure PASS; all 11 fact locations complete; 0 null/missing/incomplete locations; every fact source is present in root sources.
+- New verified coverage: Nelson III memorial and mining disaster; lost mining town of Hrdlovka and its resettlement to Osek; Salesiova výšina; Vlčí důl reserve; Ore Mountains railway exhibition; St Valentine statue; Prince Joseph de Saxe sarcophagus. Existing 4 facts retained and reviewed; disputed exact castle tower date normalized to 13th century in all languages.
+- Supabase targeted read-back: PASS for exact row ID 9572; status validated; 11 facts; 7 language sets; 0 location issues; all fact source URLs present.
+- User authorization: explicit instruction to continue to Neon for exact postcode 41705 after full PASS.
+- Neon exact pre-check: 0 rows for postcode 41705 or source_record_id 9572; target schema and unique constraints confirmed.
+- Next step: exactly one V5/published INSERT for postcode 41705; then targeted Neon read-back and exact JSONB source-to-target equality check. No other postcode authorized.
 
 ## Allowed phase values
 
