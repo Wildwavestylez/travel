@@ -5,7 +5,7 @@
 ## Current state
 
 - Current postcode: 41704
-- Phase: SUPABASE_VALIDATED
+- Phase: BLOCKED
 - Last fully published postcode: 41703.
 - Supabase target: ID 9571; country_code CZ; postal_code 41704; status validated; data_version 1.
 - Sequence: previous 41703; current 41704; next 41705 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
