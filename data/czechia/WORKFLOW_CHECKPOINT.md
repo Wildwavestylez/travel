@@ -5,12 +5,13 @@
 ## Current state
 
 - Current postcode: 41155
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41148
+- Phase: PUBLISHED
+- Last fully published postcode: 41155
 - Target Supabase row: ID 9548; country_code CZ; postal_code 41155; status validated; data_version 1.
 - Sequence: previous 41148; current 41155; next 41156.
-- Rework complete: 12 facts; all 7 languages aligned; all locations complete; schema PASS; targeted Supabase read-back PASS. Added memorial at Park terezínských dětí; removed unsupported casualty totals; verified access point Máchova 178.
-- Neon pre-check: no row found for postcode 41155 or source_record_id 9548.
+- Rework: 12 facts; all 7 languages; all locations complete; schema PASS; targeted Supabase read-back PASS.
+- Neon: one V5 insert; targeted read-back PASS; JSONB equality and source timestamp preservation PASS; workflow_status published.
+- Next assigned postcode: 41156 (per sequence.json).
 
 ## Allowed phase values
 
