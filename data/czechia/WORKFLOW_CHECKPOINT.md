@@ -4,11 +4,12 @@
 
 ## Current state
 
-- Current postcode: 41132
-- Phase: PUBLISHED
+- Current postcode: 41133
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41132
-- Target Supabase row: ID 9540; country_code CZ; postal_code 41132; status validated; data_version 1.
-- Sequence: previous 41131; current 41132; next 41133.
+- Target Supabase row: ID 9541; country_code CZ; postal_code 41133; status validated; data_version 1.
+- Sequence: previous 41132; current 41133; next 41134.
+- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded from main (manifest feed updated 2026-12-01). Research and content work pending.
 - Supabase targeted read-back: PASS; exact content equality PASS; recursive schema validation PASS; 7 facts; all 7 language sets 7/7; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; access point verified.
 - Rework additions: Milešovka meteorological observatory and its long measurement history; Milešov manor farmyard and its 18th/19th-century development plus 1975 Páni kluci film location. Church fact enriched with NPÚ-documented 17th-century bell tower and its 1983 collapse.
 - Muse authorization: self-issued WORKFLOW: CONTINUE TO NEON under the user's explicit conditional instruction; exact postcode 41132 only.
