@@ -5,14 +5,15 @@
 ## Current state
 
 - Current postcode: 41182
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41181
 - Target Supabase row: ID 9557; country_code CZ; postal_code 41182; status validated; data_version 1.
 - Sequence: previous 41181; current 41182; next 41183.
-- RÚIAN inventory: exact 41182 row found; 180 address points; municipality/part Doksany.
-- Neon pre-check: no row for postcode 41182.
-- Rework started: exact source row and sequence confirmed; content discovery/research pending.
-- Exact next step: complete full rework, validation and targeted Supabase read-back for 41182.
+- Rework: 8 facts; 7 languages PASS; schema PASS; all fact locations complete.
+- Supabase targeted read-back: PASS; exact row ID 9557 confirmed.
+- Neon pre-check: no row for 41182; publication authorization pending.
+- Postal access point: Pošta Partner Balíkovna Doksany 108; official branch and RÚIAN address point verified.
+- Exact next step: Muse authorization, then V5 publication only for 41182.
 
 ## Allowed phase values
 
