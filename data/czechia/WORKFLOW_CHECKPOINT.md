@@ -4,16 +4,16 @@
 
 ## Current state
 
-- Current postcode: 41501
-- Phase: PUBLISHED
+- Current postcode: 41503
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41501
 - Target Supabase row: ID 9565; country_code CZ; postal_code 41501; status validated; data_version 1.
-- Sequence: previous 41301; current 41501; next 41503.
+- Sequence: previous 41501; current 41503; next 41510.
 - Rework: 25 facts; 7 languages PASS; schema/self-check PASS; all 25 fact locations complete; 10 new verified facts added.
 - Supabase targeted read-back: PASS.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON for 41501.
 - Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly; source_record_id 9565; workflow_status published; content_version 5.
-- Exact next step: start 41503 according to sequence.json.
+- Exact next step: rework 41503; Supabase source row ID 9566 exists with status validated but only 4 existing facts; content review and expansion required. Neon postcode/source-ID pre-check clear; no row exists. RÚIAN inventory confirms 1,001 address points, municipality Teplice, municipality part Řetenice.
 
 ## Allowed phase values
 
