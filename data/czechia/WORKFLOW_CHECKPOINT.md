@@ -4,16 +4,16 @@
 
 ## Current state
 
-- Current postcode: 41111
-- Phase: PUBLISHED
-- Last confirmed operation: V5 publication and exact Neon Production read-back passed for 41111 (2026-12-09)
+- Current postcode: 41112
+- Phase: REWORK_IN_PROGRESS
+- Last confirmed operation: prior postcode 41111 is published; exact sequence confirms 41112 follows 41111 (2026-12-09)
 - Last fully published postcode: 41111
-- Supabase targeted read-back: PASS (source row ID 9528; status validated; data_version 1; 6 facts; all 7 languages 6/6; no null/incomplete locations or missing sources)
-- Neon target: neondb.public.czechia_cap_records
-- Neon targeted read-back: PASS (exactly one row; source_record_id 9528; workflow_status published; content_version 5; record.postcode 41111; JSONB source-to-target equality PASS; 6 facts; all 7 languages 6/6)
-- Muse authorization: CONTINUE TO NEON for exact postcode 41111 received (2026-12-09)
-- Next expected postcode: 41112 (sequence.json)
-- Exact next action: report 41111 publication complete and wait for Muse's explicit instruction before starting another postcode.
+- Target Supabase row: ID 9529; country_code CZ; postal_code 41112; existing status validated; data_version 1
+- Geographic reference: RÚIAN nationwide inventory updated 2026-12-01; 41112 has 373 address points, municipality Čížkovice, municipality part Čížkovice
+- Sequence: Ústecký kraj – řada 41xxx; previous 41111; current 41112; next 41113
+- Rework instruction: Muse explicitly authorized rework for exact postcode 41112 (2026-12-09)
+- Neon: untouched for 41112; no publication authorization
+- Exact next action: complete research, seven-language rework, local schema/content validation, one targeted Supabase update and exact-row read-back; then report and wait.
 
 ## Allowed phase values
 
