@@ -5,12 +5,12 @@
 ## Current state
 
 - Current postcode: 41162
-- Phase: REWORK_IN_PROGRESS
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41156
 - Target Supabase row: ID 9550; country_code CZ; postal_code 41162; status validated; data_version 1.
 - Sequence: previous 41156; current 41162; next 41164.
-- Rework started: exact source row and sequence confirmed; shared RÚIAN inventory loaded. Research pending.
-- Neon pre-check: pending.
+- Rework complete: 4 facts; all 7 languages aligned; all locations complete; schema PASS; targeted Supabase read-back PASS. Added verified story of the former St James chapel, now converted to a garage; access point Sukorady 5 verified.
+- Neon pre-check: no row found for postcode 41162 or source_record_id 9550.
 
 ## Allowed phase values
 
