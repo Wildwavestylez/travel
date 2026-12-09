@@ -5,16 +5,16 @@
 ## Current state
 
 - Current postcode: 41131
-- Phase: SUPABASE_VALIDATED
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41121
 - Target Supabase row: ID 9539; country_code CZ; postal_code 41131; status validated; data_version 1.
-- Sequence: previous 41121; current 41131; next 41132 (verified from sequence.json main).
-- RÚIAN reference: 274 address points; municipality Velemín; municipality parts Bílý Újezd and Velemín; feed updated 2026-12-01.
-- Rework complete: 7 facts; all 7 language sets 7/7 with matching IDs/order; local schema validation PASS; 0 null/missing/incomplete fact locations; 0 missing fact-source links; 0 duplicate root sources.
-- Newly covered: protected former coaching inn at Velemín 1 with 2025 building-history evidence; late 19th-century railway construction, German-speaking local history, 1938–1945 annexation, post-war expulsion and resettlement.
-- Supabase targeted read-back: PASS; exact source row ID 9539; status validated; data_version 1; complete content equality PASS; 7 facts; 7 language sets 7/7; 0 incomplete locations.
-- Neon publication: not started. User's conditional authorization applies to exact postcode 41131; issue Muse CONTINUE TO NEON and follow Prompt_neon.md.
-- Exact next step: inspect Neon target and collision state, convert this exact validated row to V5, insert published, then targeted read-back and full JSONB equality.
+- Sequence: previous 41121; current 41131; next 41132.
+- Supabase targeted read-back: PASS; exact content equality PASS; 7 facts; all 7 language sets 7/7; 0 incomplete locations.
+- Muse authorization: CONTINUE TO NEON explicitly issued for exact postcode 41131.
+- Neon Production target: Europe Explorer / neondb.public.czechia_cap_records; default branch production.
+- Neon schema inspection: PASS; required columns, primary key, source ID uniqueness and lifecycle checks confirmed.
+- Neon collision check: PASS; zero rows for postcode 41131 or source_record_id 9539.
+- Exact next step: one insert-only V5/published row preserving source ID and timestamps, followed by targeted Neon read-back and full JSONB equality.
 
 ## Allowed phase values
 
