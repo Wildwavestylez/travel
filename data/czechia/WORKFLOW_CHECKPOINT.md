@@ -5,15 +5,16 @@
 ## Current state
 
 - Current postcode: 41184
-- Phase: SUPABASE_VALIDATED
+- Phase: BLOCKED
 - Last fully published postcode: 41183
-- Target Supabase row: ID 9559; country_code CZ; postal_code 41184; status validated; data_version 1.
+- Target Supabase row: ID 9559; country_code CZ; postal_code 41184; status validated; data_version 1; 11 facts.
 - Sequence: previous 41183; current 41184; next 41185.
-- Rework: 11 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS; exact row ID 9559 confirmed.
-- Neon pre-check: no row for 41184; publication authorization pending.
-- Postal access point: official branch and RÚIAN address point verified.
-- Exact next step: Muse authorization, then V5 publication only for 41184.
+- Supabase targeted read-back: PASS; schema PASS; 7 languages PASS; 0 incomplete locations.
+- Neon exact row: existing source_record_id 9559; workflow_status published; content_version 5; 10 facts.
+- Neon read-back: PASS; full JSONB equality FAIL (published 10-fact record differs from current validated 11-fact Supabase content).
+- Publication action: HOLD; no INSERT or UPDATE performed.
+- Exact blocker: existing published Neon row predates/does not match expanded Supabase content. Await explicit user decision before any in-place update or reversion.
+- Exact next step: resolve 41184 publication mismatch; do not begin 41185 until authorized.
 
 ## Allowed phase values
 
@@ -48,6 +49,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41172: existing V5/published row confirmed in Neon Production; source_record_id 9553; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved; 10 facts; 7 languages; 0 location issues; 2026-12-09. Previous checkpoint phase was stale; no INSERT or UPDATE performed.
 
 - 41184: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9559; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 10 facts; 7 languages; 2026-12-09.
+
+- 41184: Supabase rework validated (11 facts, 7 languages, all locations complete), but existing Neon V5/published row has 10 facts and JSONB mismatch; HOLD, no write; awaiting user decision.
 
 ## Publication history
 
