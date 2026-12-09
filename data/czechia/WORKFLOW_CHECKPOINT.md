@@ -5,16 +5,15 @@
 ## Current state
 
 - Current postcode: 41187
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41186
+- Phase: PUBLISHED
+- Last fully published postcode: 41187
 - Target Supabase row: ID 9562; country_code CZ; postal_code 41187; status validated; data_version 1.
 - Sequence: previous 41186; current 41187; next 41201.
-- RÚIAN inventory: exact 41187 row found; 338 address points; municipalities/parts Krabčice and Rovné.
 - Rework: 11 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS; exact row ID 9562 confirmed.
-- Neon pre-check: no row for 41187; publication authorization pending.
-- Postal access point: Pošta Partner 41187, Rovné 67; official postal branch and RÚIAN address point verified.
-- Exact next step: Muse authorization, then V5 publication only for 41187.
+- Supabase targeted read-back: PASS.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41187.
+- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
+- Exact next step: start 41201 according to sequence.json.
 
 ## Allowed phase values
 
@@ -55,6 +54,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41185: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9560; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 8 facts; 7 languages; 2026-12-09.
 
 - 41186: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9561; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 7 facts; 7 languages; 2026-12-09.
+
+- 41187: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9562; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 11 facts; 7 languages; 2026-12-09.
 
 ## Publication history
 
