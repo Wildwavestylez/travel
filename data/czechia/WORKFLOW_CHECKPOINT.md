@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 41705
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 41704.
+- Phase: PUBLISHED
+- Last fully published postcode: 41705.
 - Supabase target: ID 9572; country_code CZ; postal_code 41705; status validated; data_version 1.
 - Sequence: previous 41704; current 41705; next 41712 (verified in sequence.json; sequence SHA bdb5b335597fdc22ff1cc1e5362e6c6c19733f2c).
 - RÚIAN reference: 1,125 address points; municipality Osek; parts Osek, Dlouhá Louka and Hrad Osek; inventory CSV SHA c1ba740d99660070e71719d8ebc35edbb3461007.
@@ -15,7 +15,8 @@
 - Supabase targeted read-back: PASS for exact row ID 9572; status validated; 11 facts; 7 language sets; 0 location issues; all fact source URLs present.
 - User authorization: explicit instruction to continue to Neon for exact postcode 41705 after full PASS.
 - Neon exact pre-check: 0 rows for postcode 41705 or source_record_id 9572; target schema and unique constraints confirmed.
-- Next step: exactly one V5/published INSERT for postcode 41705; then targeted Neon read-back and exact JSONB source-to-target equality check. No other postcode authorized.
+- Neon publication: exactly one V5 INSERT for postcode 41705 and source_record_id 9572; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 11 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; timestamps match. Publication COMPLETE.
 
 ## Allowed phase values
 
@@ -70,6 +71,9 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41503: V5 published to Neon Production after authentication recovery; exactly one INSERT; targeted read-back PASS; source_record_id 9566; workflow_status published; content_version 5; JSONB source-to-target equality PASS; source timestamps preserved; 6 facts; 7 languages; 0 location issues; 2026-12-09.
 
 ## Publication history
+
+- 41705: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9572; workflow_status published; content_version 5; 11 facts; 7 languages; 11 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
+
 
 - 41172: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9553; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 10 facts; 7 languages; 2026-12-09.
 
