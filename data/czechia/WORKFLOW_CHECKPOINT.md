@@ -4,14 +4,14 @@
 
 ## Current state
 
-- Current postcode: 41115
-- Phase: PUBLISHED
+- Current postcode: 41116
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 41115
-- Target Supabase row: ID 9532; country_code CZ; postal_code 41115; status validated; data_version 1
-- Sequence: Ústecký kraj – řada 41xxx; previous 41114; current 41115; next 41116. Process only the postcode explicitly assigned by Muse.
-- Rework for 41115 started 2026-12-09 after Muse instruction WORKFLOW: PUBLISHED for 41114. Sequence confirms 41115 immediately follows 41114; RÚIAN inventory associates it with Chodovlice, Dlažkovice, Děčany, Jenčice, Lkáň, Podsedice, Sedlec, Třebenice and Třebívlice.
-- Last fully published postcode 41114: Neon V5/published and exact targeted read-back PASS; source_record_id 9531.
-- Supabase 41115 exact-row read-back: PASS (one row, ID 9532, country CZ, postcode 41115, status validated, data_version 1, 16 facts, seven language sets 16/16, schema PASS, 0 null/missing/incomplete locations). Rework completed 2026-12-09; one verified omitted monument added: Baroque Chapel of St John of Nepomuk with balustrade in Třebívlice. Thematic candidate Muzeum českého granátu was excluded because its physical address is 41113, not 41115. Neon V5 publication completed 2026-12-09: one insert into neondb.public.czechia_cap_records; source_record_id 9532; workflow_status published; content_version 5; exact JSONB equality and targeted read-back PASS; created_at and updated_at preserved.
+- Target Supabase row: ID 9533; country_code CZ; postal_code 41116; status validated; data_version 1
+- Sequence: Ústecký kraj – řada 41xxx; previous 41115; current 41116; next 41117. Process only the postcode explicitly assigned by Muse.
+- Rework for 41116 started 2026-12-09 after Muse instruction WORKFLOW: PUBLISHED for 41115. Sequence confirms 41116 immediately follows 41115; the RÚIAN inventory lists 232 address points in the municipality of Klapý.
+- Last fully published postcode 41115: Neon V5/published and exact targeted read-back PASS; source_record_id 9532.
+- Supabase 41116 exact-row read-back: PASS (one row, ID 9533, country CZ, postcode 41116, status validated, data_version 1, 8 facts, seven language sets 8/8, full schema PASS, 0 null/missing/incomplete locations, 0 unresolved location-source links). Rework completed 2026-12-09; three verified additions: archaeological remains of the fortified Podhradí settlement beneath Házmburk; the local Klepý naming legend, clearly marked as folklore; and Klapý-born scholar Jan Horák. Neon read-back: NOT RUN. Muse authorization: rework 41116 explicitly given; no Neon publication authorization.
 
 ## Allowed phase values
 
