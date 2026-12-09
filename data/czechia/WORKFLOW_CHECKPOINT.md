@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41503
-- Phase: NEON_PUBLICATION_PENDING
+- Phase: BLOCKED
 - Last fully published postcode: 41501
 - Target Supabase row: ID 9566; country_code CZ; postal_code 41503; status validated; data_version 1.
 - Sequence: previous 41501; current 41503; next 41510.
 - Rework: 6 facts; 7 languages PASS; schema/self-check PASS; all 6 fact locations complete; 2 new verified facts added (Fourcault technology; trolleybus history).
 - Supabase targeted read-back: PASS.
 - Muse authorization: user explicitly authorized WORKFLOW: CONTINUE TO NEON for 41503; authorization applied to this exact postcode.
-- Neon Production: exact postcode and source_record_id pre-check clear; table columns and constraints verified; one V5 INSERT pending.
-- Exact next step: insert one V5/published row for 41503 / source_record_id 9566 using the complete Supabase content and original timestamps; verify exact targeted read-back and JSONB equality.
+- Neon Production: INSERT not executed; Neon tool returned HTTP 401 authentication failure. Exact post-failure check for postcode 41503 / source_record_id 9566 returned zero rows.
+- Exact next step: restore Neon connector authentication; then re-read the exact validated Supabase source and re-check the exact Neon postcode/source ID before one insert. Do not start 41510.
 
 ## Allowed phase values
 
@@ -41,7 +41,7 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41119: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9536; JSONB equality and source timestamp preservation PASS.
 - 41120: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9537; workflow_status published; content_version 5; complete JSONB source-to-target equality PASS.
 
-- 41503: Supabase rework validated; 6 facts; 7 languages; 0 location issues; exact targeted read-back PASS; Neon pre-check pending; 2026-12-09.
+- 41503: Supabase rework validated; 6 facts; 7 languages; 0 location issues; exact targeted read-back PASS. Neon pre-check clear; INSERT blocked by HTTP 401 authentication; post-failure exact target check confirms no row; no publication; 2026-12-09.
 
 ## Publication review notes
 
