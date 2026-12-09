@@ -4,16 +4,15 @@
 
 ## Current state
 
-- Current postcode: 41181
-- Phase: PUBLISHED
+- Current postcode: 41182
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41181
-- Target Supabase row: ID 9556; country_code CZ; postal_code 41181; status validated; data_version 1.
-- Sequence: previous 41174; current 41181; next 41182.
-- Rework: 9 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41181.
-- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
-- Exact next step: start 41182 according to sequence.json.
+- Target Supabase row: ID 9557; country_code CZ; postal_code 41182; status validated; data_version 1.
+- Sequence: previous 41181; current 41182; next 41183.
+- RÚIAN inventory: exact 41182 row found; 180 address points; municipality/part Doksany.
+- Neon pre-check: no row for postcode 41182.
+- Rework started: exact source row and sequence confirmed; content discovery/research pending.
+- Exact next step: complete full rework, validation and targeted Supabase read-back for 41182.
 
 ## Allowed phase values
 
