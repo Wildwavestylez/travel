@@ -5,14 +5,16 @@
 ## Current state
 
 - Current postcode: 41132
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 41131
+- Phase: PUBLISHED
+- Last fully published postcode: 41132
 - Target Supabase row: ID 9540; country_code CZ; postal_code 41132; status validated; data_version 1.
 - Sequence: previous 41131; current 41132; next 41133.
 - Supabase targeted read-back: PASS; exact content equality PASS; recursive schema validation PASS; 7 facts; all 7 language sets 7/7; 0 null/missing/incomplete locations; 0 unlinked fact/location sources; 0 duplicate root sources; access point verified.
 - Rework additions: Milešovka meteorological observatory and its long measurement history; Milešov manor farmyard and its 18th/19th-century development plus 1975 Páni kluci film location. Church fact enriched with NPÚ-documented 17th-century bell tower and its 1983 collapse.
 - Muse authorization: self-issued WORKFLOW: CONTINUE TO NEON under the user's explicit conditional instruction; exact postcode 41132 only.
-- Exact next step: inspect exact Neon target and perform V5 publication only if eligible; then targeted read-back and JSONB equality.
+- Neon Production: one INSERT for exact postcode 41132/source_record_id 9540; workflow_status published; content_version 5; record.postcode 41132; 7 facts; all 7 languages 7/7; exact JSONB equality PASS; targeted read-back PASS; source timestamps preserved.
+- Publication status: PUBLISHED; no duplicate or conflicting row.
+- Exact next step: proceed to 41133 according to sequence.json.
 - Supabase targeted read-back: PASS; exact content equality PASS; schema PASS; 7 facts; all 7 language sets 7/7; 0 null/missing/incomplete locations; 0 missing fact/location source links; 0 duplicate root sources; access point verified.
 - Rework additions confirmed in Supabase: protected former coaching inn at Velemín 1; Velemín/Bílý Újezd population and language history including late-19th-century railway construction, German-language schooling, 1938–1945 annexation, post-war expulsion and resettlement. Existing Mannstein hill story retained.
 - Neon Production exact existing row updated in place: one UPDATE, no INSERT/DELETE/duplicate. Exactly one row for postcode 41131/source_record_id 9539; workflow_status published; content_version 5; record.postcode 41131; 7 facts; all seven language sets 7/7; exact JSONB equality PASS; created_at preserved; updated_at synchronized to Supabase.
@@ -47,6 +49,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41120: V5 published to Neon Production; exact targeted read-back PASS on 2026-12-09; source_record_id 9537; workflow_status published; content_version 5; complete JSONB source-to-target equality PASS.
 
 ## Publication history
+
+- 41132: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9540; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved; 2026-12-09.
 
 - 41131: existing Neon V5 row updated in place after explicit user authorization; UPDATE PASS; exact targeted read-back PASS; JSONB equality PASS; source_record_id 9539; created_at preserved; published 2026-12-09.
 
