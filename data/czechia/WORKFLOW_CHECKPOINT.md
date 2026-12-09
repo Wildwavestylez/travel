@@ -4,20 +4,20 @@
 
 ## Current state
 
-- Current postcode: 41724
+- Current postcode: 41725
 - Phase: PUBLISHED
-- Last fully published postcode: 41724.
-- Supabase target: ID 9577; country_code CZ; postal_code 41724; status validated; data_version 1.
-- Sequence: previous 41723; current 41724; next 41725 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
-- Area: Jeníkov and Oldřichov, Ústecký kraj, okres Teplice; RÚIAN reference row: 322 address points, municipality Jeníkov, municipal parts Jeníkov and Oldřichov.
-- Rework PASS: 9 facts; all 7 language sets complete and ID/order aligned; schema PASS; all 9 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
-- Coverage: Lake Barbora; late-Baroque Church of St Peter and St Paul; wooden cemetery sculptures; Jeníkov's St Anne's Chapel; Baroque bridge with St Leonard niche; Pfeifer industrial complex and Oldřichov heritage; vanished settlements Kocourkov and Hajniště/Hegeholz.
-- Supabase targeted read-back: PASS for exact row ID 9577; status validated; 9 facts; 7 language sets; 0 location issues; schema PASS.
-- Neon exact pre-check: 0 rows for postcode 41724 or source_record_id 9577.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued in this conversation for exact postcode 41724 after all rework gates passed.
-- Neon exact pre-check: 0 rows for postcode 41724 or source_record_id 9577.
-- Neon publication: exactly one V5 INSERT for postcode 41724 and source_record_id 9577; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 9 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; timestamps match. Publication COMPLETE.
+- Last fully published postcode: 41725.
+- Supabase target: ID 9578; country_code CZ; postal_code 41725; status validated; data_version 1.
+- Sequence: previous 41724; current 41725; next 41731 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
+- Area: Lahošť, Ústecký kraj, okres Teplice; RÚIAN reference row: 205 address points, municipality and municipal part Lahošť.
+- Rework PASS: 8 facts; all 7 language sets complete and ID/order aligned; schema PASS; all 8 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
+- Coverage: Duchcov Treasure and Giant Spring; historic water tower and vanished mill; Velká Vápenka quarry lake; St John of Nepomuk niche chapel; Chapel of the Virgin Mary; three historic bridges over Bouřlivec; composer and organ builder Jan Lohelius Oehlschlägel; medieval and Waldstein-era local history.
+- Supabase targeted read-back: PASS for exact row ID 9578; status validated; 8 facts; 7 language sets; 0 location issues; schema PASS.
+- Neon exact pre-check: 0 rows for postcode 41725 or source_record_id 9578.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued in this conversation for exact postcode 41725 after all rework gates passed.
+- Neon exact pre-check: 0 rows for postcode 41725 or source_record_id 9578.
+- Neon publication: exactly one V5 INSERT for postcode 41725 and source_record_id 9578; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 8 facts; 7 languages; 0 location issues; exact full JSONB source-to-target equality PASS; source timestamps match to microsecond precision. Publication COMPLETE.
 ## Allowed phase values
 
 - IDLE
@@ -43,6 +43,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
+- 41725: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9578; workflow_status published; content_version 5; 8 facts; 7 languages; 8 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41724: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9577; workflow_status published; content_version 5; 9 facts; 7 languages; 9 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41723: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9576; workflow_status published; content_version 5; 8 facts; 7 languages; 8 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41722: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9575; workflow_status published; content_version 5; 9 facts; 7 languages; 9 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
