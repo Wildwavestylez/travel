@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41501
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41301
+- Phase: PUBLISHED
+- Last fully published postcode: 41501
 - Target Supabase row: ID 9565; country_code CZ; postal_code 41501; status validated; data_version 1.
 - Sequence: previous 41301; current 41501; next 41503.
 - Rework: 25 facts; 7 languages PASS; schema/self-check PASS; all 25 fact locations complete; 10 new verified facts added.
 - Supabase targeted read-back: PASS.
-- Muse authorization: pending; rework report PASS for 41501.
-- Neon Production: exact pre-write check PASS; no postcode or source_record_id collision; no row inserted yet.
-- Exact next step: publish only 41501 using Prompt_neon.md after Muse CONTINUE TO NEON.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41501.
+- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly; source_record_id 9565; workflow_status published; content_version 5.
+- Exact next step: start 41503 according to sequence.json.
 
 ## Allowed phase values
 
@@ -60,6 +60,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - 41201: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9563; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 20 facts; 7 languages; 2026-12-09.
 
 - 41301: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9564; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 16 facts; 7 languages; 2026-12-09.
+
+- 41501: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9565; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 25 facts; 7 languages; 0 location issues; 2026-12-09.
 
 ## Publication history
 
