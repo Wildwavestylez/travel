@@ -136,7 +136,7 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 
 ## Active work - 41702
 - Current postcode: 41702
-- Phase: SUPABASE_VALIDATED
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41701
 - Supabase target: ID 9569; country_code CZ; postal_code 41702; status placeholder; data_version 1.
 - Neon exact pre-check: no row found for postcode 41702.
@@ -147,4 +147,5 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - Rework PASS: 5 facts; 7 language sets complete; schema/self-check PASS; one null location found in fact_003 and repaired; 0 incomplete locations remain.
 - Supabase targeted read-back: PASS for exact row ID 9569; status validated; 5 facts; 7 language sets; 0 location issues.
 - User authorization: explicit instruction to continue automatically to Neon for exact postcode 41702 if all checks PASS.
-- Exact next step: inspect Neon target schema and exact collision pre-check, then insert only 41702 as V5/published and verify exact read-back.
+- Neon target schema and constraints verified; immediate exact pre-check found zero rows for postcode 41702 or source_record_id 9569.
+- Exact next step: read exact validated Supabase source, insert only 41702 as V5/published with original timestamps, and verify exact Neon read-back.
