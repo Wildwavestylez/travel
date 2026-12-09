@@ -86,15 +86,23 @@ Stávající českou geografickou sekvenci považuj za výchozí správnou, poku
 
 ### 3.3 Geografické ověření zajímavostí
 
-Při přiřazování faktu ke konkrétnímu PSČ nejprve zjisti skutečnou polohu objektu nebo místa. Pokud má ověřenou adresu, vyhledej odpovídající adresní místo v RÚIAN a zkontroluj jeho PSČ a územní příslušnost. Nepřiřazuj PSČ pouze podle názvu obce, okresu, kraje, poštovní pobočky ani odhadu.
+Každý fakt musí být geograficky přiřazen k jednomu primárnímu PSČ a musí mít použitelnou mapovou lokaci. PSČ slouží k organizaci, vyhledávání a geografickému členění obsahu Europe Exploreru; není cílem rekonstruovat doručovací obvody po jednotlivých ulicích a domech.
 
-Pokud místo nemá vlastní adresní bod nebo přesnou adresu (například zaniklý provoz, archeologické naleziště, historická událost nebo přírodní lokalita), zajímavost kvůli tomu nevyřazuj. Zachovej ji v obsahu. Pokud lze doložit alespoň přibližnou polohu, použij ji podle pravidel geografické lokalizace; pokud ji nelze spolehlivě určit, ponech pole location jako null. **Nezaváděj kvůli tomu nové povinné pole, nový stav ani zvláštní značku v JSON.** Případy bez dostatečně ověřené geografické vazby se dohledají a posoudí samostatně při finálním geografickém auditu. Do té doby jim svévolně nepřiřazuj PSČ.
+Při přiřazení faktu postupuj přiměřeně:
+1. Urči skutečnou obec, lokalitu nebo širší oblast, se kterou je místo či příběh spojeno.
+2. Využij `sequence.json`, existující ověřené administrativní údaje, sdílený RÚIAN inventář a důvěryhodné geografické zdroje k určení rozumného rozsahu PSČ.
+3. Pokud má objekt známou fyzickou adresu a existuje skutečný rozpor, který může změnit jeho primární přiřazení, ověř adresní místo v RÚIAN/ČÚZK.
+4. Pokud je geografická vazba zřejmá na úrovni obce/lokality a pochybnost se týká pouze hranice ulice, sousedního domu nebo provozního obvodu pošty, zvol nejlépe podložené primární PSČ a pokračuj. Taková mikropřesnost není podmínkou zařazení.
+5. U rozsáhlých, liniových, přírodních nebo historických lokalit zvol jedno primární PSČ podle reprezentativní polohy, hlavní části, vstupu nebo nejsilnější místní souvislosti. Neděl ani neduplikuj jeden fakt jen proto, že lokalita zasahuje do více PSČ.
 
-Při rozporu mezi zdroji zachovej faktum a jeho doložený obsah, ale nepředstírej potvrzené geografické přiřazení. Rozpor prověř podle účelu jednotlivých zdrojů a případně jej odlož k samostatnému auditu. Opravu proveď až po ověření.
+Město, okres a kraj zůstávají důležitými a jednotnými administrativními údaji pro vyhledávání, SEO landing pages a navigaci. Udržuj je podle ověřených oficiálních/projektových podkladů. Neodvozuj je z toho, která pošta fakticky doručuje na konkrétní adresu.
 
-Budoucí Europe Explorer má umožnit uživateli nahlásit chybu nebo problém. Hlášení je podnět ke kontrole, nikoli automaticky potvrzená oprava.
+**Mapová lokace je samostatná povinná vlastnost.** Každý dokončený fakt musí mít smysluplný bod podle hierarchie v příslušném rework promptu. Použij přesnou polohu, reprezentativní bod rozlehlé lokality nebo doložený orientační bod. Pokud nelze určit ani obhajitelný orientační bod, fakt není mapově dokončený a musí být vykázán jako otevřený problém; nevymýšlej souřadnice a neoznačuj záznam za plně dokončený.
 
-Eviduj dostupný zdroj a datum ověření podle možností současné struktury. Nezaváděj složitou povinnou provenienci tam, kde potřebné údaje nejsou dostupné.
+Při rozporu mezi zdroji rozliš jejich účel a kompetenci. PSČ z korespondenční adresy instituce samo o sobě nepřebíjí geografické přiřazení. Nevyřešený materiální rozpor zaznamenej a nepředstírej jistotu. Drobná nejistota na hranici domu či ulice však nesmí blokovat jinak rozumné a doložitelné přiřazení.
+
+Eviduj dostupný zdroj a datum ověření podle možností současné struktury. Nezaváděj nová povinná pole ani nové hodnoty schématu.
+
 ## 3.4 Produkční ukládání českých PSČ do Supabase
 
 Tato část se vztahuje výhradně na česká data projektu TRAVEL. Při tvorbě, reworku, auditu nebo ukládání českého PSČ pracuj pouze s českým záznamem; německé záznamy ani německý dataset nejsou součástí tohoto workflow.
@@ -940,47 +948,16 @@ Pokud je některá odpověď záporná, text není vyhovující a musí být opr
 
 ## 3.5 Rozlišení geografického PSČ a poštovní / korespondenční adresy instituce
 
-Toto pravidlo je závazné pro tvorbu, rework i audit všech českých PSČ. Jeho účelem je zabránit záměně geografického přiřazení adresního místa s PSČ uvedeným institucí pro korespondenci, doručování nebo kontakt s poštou.
+PSČ uvedené na webu památky, muzea, firmy, úřadu nebo jiné instituce může být fyzickou, korespondenční, fakturační či organizační adresou. Samo o sobě proto nemusí dokazovat geografické přiřazení objektu. Toto rozlišení je důležité, ale nesmí se změnit v rutinní mikrosprávu poštovních obvodů.
 
-**PSČ uvedené na webu památky, synagogy, muzea, firmy, úřadu nebo jiné instituce samo o sobě nedokazuje, že její fyzická poloha geograficky patří do tohoto PSČ.** Může jít o korespondenční adresu, P.O. BOX, poštovní přihrádku, podatelnu, zvláštní organizační PSČ nebo jiný poštovní údaj. Takový údaj nikdy automaticky nepřepisuje geografické přiřazení.
+- Pokud údaj zjevně označuje korespondenční adresu, P.O. BOX, sídlo organizace nebo poštovní pobočku, nepoužívej jej automaticky jako geografické PSČ fyzického objektu.
+- Pokud je skutečná fyzická adresa objektu známá a její PSČ může rozhodnout mezi dvěma relevantními primárními záznamy, ověř ji v RÚIAN/ČÚZK.
+- **Neověřuj rutinně každou ulici, každý adresní bod ani jednotlivé domy jen proto, abys určil, zda památka spadá pod poštu A nebo B.** Pokud obec/lokalita a rozumná geografická vazba na PSČ dávají smysl, postačí obhajitelné primární přiřazení.
+- Provozní obvod pošty, existence přepážky, P.O. BOX ani doručovací praxe samy o sobě neurčují turistické hranice obsahu.
+- Při skutečném rozporu zachovej doložený obsah, zjisti účel jednotlivých adresních údajů a oprav přiřazení pouze tehdy, když existuje konkrétní důkaz. Nevyvozuj závěr o celém městě z jedné adresy.
+- `sequence.json` je závazný rozsah projektu. Nález jiného PSČ není oprávněním automaticky rozšířit sequence, rozdělit záznam nebo přesunout fakta. Změna rozsahu vyžaduje samostatné doložené rozhodnutí.
 
-### Povinný postup při rozporu nebo podezřelém PSČ
-
-1. **Nejdříve ověř fyzickou polohu objektu.** Zjisti skutečnou adresu návštěvnického vstupu nebo fyzického sídla objektu. U památky bez běžné adresy ověř její skutečnou polohu jiným důvěryhodným zdrojem.
-2. **Ověř adresní místo v RÚIAN.** Pokud objekt má adresu, najdi odpovídající adresní místo a zjisti PSČ evidované pro toto místo. To je výchozí geografický důkaz pro přiřazení faktu.
-3. **Údaj na webu instituce posuzuj podle jeho účelu.** Rozliš fyzickou adresu od korespondenční adresy, adresy sídla organizace, fakturační adresy, P.O. BOX a adresy poštovní pobočky. Pokud web účel adresy neupřesňuje, nepovažuj jeho PSČ za rozhodující.
-4. **Poštovní pobočka není územní hranice.** Skutečnost, že v dané lokalitě existuje pošta, přepážky pro příjem a výdej zásilek, služby pro zákazníky nebo P.O. BOX pro velké klienty, sama o sobě nedokazuje, že okolní adresní místa náleží do PSČ této pošty. Provozní nebo organizační funkce pošty nesmí změnit geografické přiřazení objektu.
-5. **Nevytvářej nové PSČ ani neupravuj sequence na základě jediného nálezu.** PSČ nalezené na webu instituce, v katalogu, mapě, adresáři nebo u poštovní pobočky, které není v aktuální projektové sequence, je pouze podnětem k prověření. Nesmí automaticky vést k přidání PSČ, rozdělení obsahu, přesunu faktů ani změně existujícího záznamu.
-6. **Při rozporu zachovej ověřenou geografickou vazbu.** Pokud RÚIAN přiřazuje skutečné adresní místo objektu k PSČ A, zatímco web instituce uvádí PSČ B, nepřesouvej objekt do B jen podle webového údaje. Prověř, zda B není korespondenční nebo organizační údaj. Pokud rozpor nelze spolehlivě vysvětlit, označ jej v pracovních poznámkách jako nevyřešený a neprováděj změnu.
-7. **Použij více zdrojů podle jejich kompetence.** RÚIAN/ČÚZK ověřuje geografickou vazbu adresního místa; ČSÚ oficiální evidenci PSČ; Česká pošta provozní a poštovní služby v rozsahu své působnosti; web instituce může potvrdit její vlastní adresu a návštěvnické informace, nikoli sám o sobě geografické hranice PSČ.
-
-### Ochrana sequence a existujícího obsahu
-
-- Aktuální sequence.json je závazný projektový rozsah kandidátních PSČ. Běžný rework ani rešerše nesmí sequence svévolně rozšiřovat, zužovat, přeuspořádávat nebo nahrazovat.
-- Nález jiného PSČ mimo sequence se zaznamená jako podnět k samostatnému ověření. Změna sequence je samostatné rozhodnutí a vyžaduje doložený oficiální geografický důvod a výslovné schválení.
-- Neprováděj hromadné přesuny faktů, změny názvů, rozdělování záznamů ani přepis existujících textů jen proto, že některý zdroj uvádí jiné PSČ.
-- Jednotlivý rozpor není důkazem, že je chybná celá sequence nebo celý městský blok. Nepřenášej závěr z jedné adresy na jiné adresy ve stejném městě.
-- Stejný postup platí ve všech městech a regionech Česka, včetně Prahy, Brna, Ostravy, Plzně a menších měst. Nevyvozuj obecná pravidla z jediné pošty nebo jediné instituce.
-
-### Povinný test před přiřazením každého sporného faktu
-
-Před změnou PSČ si odpověz:
-1. Znám skutečnou fyzickou polohu objektu, nikoli jen jeho korespondenční adresu?
-2. Ověřil jsem konkrétní adresní místo a jeho PSČ v RÚIAN, pokud je adresní místo evidováno?
-3. Vím, jaký účel má PSČ uvedené na webu instituce?
-4. Nezaměňuji PSČ pošty, P.O. BOX nebo organizační adresu s geografickým PSČ objektu?
-5. Je navrhovaná změna v souladu s aktuální sequence a doložena zdroji příslušnými pro daný údaj?
-
-Pokud některá odpověď chybí, **PSČ ani sequence neměň**. Zachovej bezpečně doložený obsah, rozpor uveď v pracovních poznámkách a pokračuj pouze v činnostech, které nejsou na tomto neověřeném údaji závislé.
-
-
-### 3.0.2 Úplná shoda sequence a groups
-
-V `data/czechia/sequence.json` je pole `sequence` kanonickým úplným seznamem projektových PSČ. Pole `groups` slouží k členění a navigaci, nikoli k definování odlišného rozsahu. Každé PSČ z `sequence` musí být uvedeno právě jednou také v některé skupině `groups`; žádná skupina nesmí obsahovat kód mimo `sequence`. Před každým pracovním blokem a auditem porovnej počet, unikátnost i přesnou množinu obou seznamů. Musí platit: `count = sequence.length = součet položek groups`, bez duplicit a bez rozdílových položek. Při nesouladu práci s dotčeným rozsahem zastav a rozpor nahlas; neodvozuj, která část se má automaticky přepsat.
-
-PSČ s vlastním doručovacím obvodem uvedená v `sequence` jsou plnohodnotnou součástí projektového rozsahu, i když leží mimo běžné číselné řady nebo jejich `localities` nejsou rozepsány. Prázdné `localities` není důkazem neexistence územního rozsahu. Konkrétní obce a lokality se při reworku zjišťují samostatně podle geografických pravidel tohoto standardu a důvěryhodných zdrojů; nesmějí se domýšlet ani přebírat od jiného PSČ.
-
----
+**Praktický test:** Je zřejmé, ke které obci/lokalitě památka nebo příběh patří a jaké PSČ je pro něj nejrozumnější primární zařazení? Pokud ano, přiřaď jej a pokračuj. Detailní kontrolu RÚIAN proveď pouze tehdy, když může vyřešit skutečný a významný geografický rozpor.
 
 ## Závazné doplnění: geografické umístění faktů na mapě
 
