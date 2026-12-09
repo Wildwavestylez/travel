@@ -5,14 +5,14 @@
 ## Current state
 
 - Current postcode: 41113
-- Phase: REWORK_IN_PROGRESS
-- Last fully published postcode: 41112
-- Target Supabase row: ID 9530; country_code CZ; postal_code 41113; existing database status validated; data_version 1
-- Geographic reference: RÚIAN nationwide inventory updated 2026-12-01; 41113 has 546 address points, municipality Třebenice, municipality part Třebenice
-- Sequence: Ústecký kraj – řada 41xxx; previous 41112; current 41113; next 41114
-- Rework instruction: Muse explicitly authorized rework for exact postcode 41113 (2026-12-09)
-- Rework restarted from the beginning (2026-12-09, new conversation): exact row 9530 confirmed for 41113. Supabase currently reports status `validated`, but the checkpoint remains `REWORK_IN_PROGRESS` and records that discovery/thematic audit were unfinished. Treat all existing content as unverified working material; do not rely on prior-chat research or facts as completed. Do not downgrade the database status. Fresh discovery is underway from primary and specialist sources. Scope check: the official RÚIAN export dated 2026-12-01 lists 546 address points for 41113 in the municipal part Třebenice; do not automatically include Medvědice or other municipal parts, nor nearby Košťálov/Jenčice. Candidate themes newly verified include the Czech Garnet Museum/former Lutheran church, Třebenický Gradual, Czech school history, Baroque square, cemetery chapel and 1576 bell, fruit-processing history, Švestková dráha, rectory memorial history, Holocaust/war memorials, and the 2025 RAF memorial park. No Supabase content update has been made yet. Complete fresh fact and location audit, rebuild all seven languages, validate, then update only this exact row.
-- Neon remains untouched during this rework. Confirmed sequence position: 41112 → 41113 → 41114. Next action: fresh discovery and verification for 41113, then rebuild all facts/locations and seven languages, validate, update only row 9530 in Supabase, then targeted read-back.
+- Phase: PUBLISHED
+- Last fully published postcode: 41113
+- Target Supabase row: ID 9530; country_code CZ; postal_code 41113; status validated; data_version 1
+- Neon Production: project Europe Explorer (`dry-rain-69965329`), default branch `production`, database `neondb`, table `public.czechia_cap_records`
+- Publication: exact source row 9530 inserted as postcode 41113; `source_record_id=9530`; `content_version=5`; `workflow_status=published`.
+- Mandatory Neon targeted read-back: exactly one matching row; postcode and record.postcode 41113; source_record_id 9530; V5/published metadata correct; JSONB MD5 identical to Supabase source (`459db26ea22ac28d8954c265b33b9aa1)); 11 facts; cs/de/en/es/fr/it/nl each 11. All checks PASS (2026-12-09).
+- Geographic reference: RÚIAN nationwide inventory updated 2026-12-01; 41113 has 546 address points, municipality/municipal part Třebenice. Official Česká pošta confirms branch 41113 at Sokolská 87, Třebenice.
+- Sequence: Ústecký kraj – řada 41xxx; previous 41112; published 41113; next 41114. Wait for Muse's explicit instruction before processing another postcode.
 
 ## Allowed phase values
 
@@ -37,14 +37,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - Do not modify schema, Content Standard, sequence, database schema, RLS or indexes as part of checkpoint maintenance.
 - Keep this file short and do not store record content.
 
-## Recovery rule
+## Publication history
 
-A new chat must read this checkpoint and the relevant prompts, then verify the exact active postcode in Supabase and Neon when publication may have started. The checkpoint guides recovery; database read-back decides what actually happened.
-
-
-## PSČ 41113 — rework completed (2026-12-09)
-- Restarted from scratch after confirming exact Supabase row ID 9530 (CZ / 41113); prior content treated as working material, not trusted completion.
-- RÚIAN nationwide reference: 546 address points; one municipality/municipal part: Třebenice. Post office 41113 independently confirmed by Česká pošta at Sokolská 87, Třebenice. RÚIAN feed updated 2026-12-01 and downloaded 2026-12-03.
-- Fresh scope review and evidence refresh: 10 retained facts were checked for required fields, source support and locations; added the 2025 RAF memorial park fact with municipality publication and specialist memorial register location coordinates. The prior 20-fact set was reduced to 11 because the old translations covered only the first 10; all seven language sets were completed to exactly 11 aligned facts.
-- Supabase update was restricted to exact row 9530 / CZ / 41113. Final targeted read-back: status validated; 11 facts; location null 0; missing/incomplete locations 0; cs/de/en/es/fr/it/nl each 11; translation IDs aligned; required fields, fact enums, source links and structural checks PASS. No Neon operation performed.
-- Final state: REWORK_COMPLETE / validated. Next action only if requested: separate Neon publication workflow under data/czechia/Prompt_neon.md.
+- 41112: last fully published postcode before this workflow.
+- 41113: rework completed and Supabase row 9530 validated on 2026-12-09. Fresh scope review retained 10 verified facts and added the 2025 RAF memorial park fact; all seven language sets completed to 11 aligned facts. The previous 20-fact content was reduced to 11 because the old translations covered only the first 10.
+- 41113: V5 publication completed on 2026-12-09. One insert into Neon Production; exact targeted read-back confirmed all required fields and source-to-target JSONB equality. No other postcode or country was touched.
