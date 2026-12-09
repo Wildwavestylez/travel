@@ -8,12 +8,12 @@
 - Phase: PUBLISHED
 - Last fully published postcode: 41201
 - Target Supabase row: ID 9563; country_code CZ; postal_code 41201; status validated; data_version 1.
-- Sequence: previous 41187; current 41201; next 41202.
+- Sequence: previous 41187; current 41201; next 41301.
 - Rework: 20 facts; 7 languages PASS; schema PASS; all fact locations complete.
 - Supabase targeted read-back: PASS.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON for 41201.
 - Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
-- Exact next step: start 41202 according to sequence.json.
+- Exact next step: start 41301 according to sequence.json.
 
 ## Allowed phase values
 
