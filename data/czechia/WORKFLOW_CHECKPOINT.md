@@ -5,15 +5,15 @@
 ## Current state
 
 - Current postcode: 41173
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41172
+- Phase: PUBLISHED
+- Last fully published postcode: 41173
 - Target Supabase row: ID 9554; country_code CZ; postal_code 41173; status validated; data_version 1.
 - Sequence: previous 41172; current 41173; next 41174.
 - Rework: 7 facts; 7 languages PASS; schema PASS; all fact locations complete.
-- Supabase targeted read-back: PASS; exact row ID 9554 confirmed.
-- Neon pre-check: no row for 41173; publication authorization pending.
-- Postal-office note: former 41173 Chcebuz post office closed 2023; current delivery-office role not independently confirmed; optional access_point remains null.
-- Exact next step: Muse authorization, then V5 publication only for 41173.
+- Supabase targeted read-back: PASS.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON for 41173.
+- Neon Production: V5 INSERT PASS; exact targeted read-back PASS; JSONB equality PASS; source timestamps preserved exactly.
+- Exact next step: start 41174 according to sequence.json.
 
 ## Allowed phase values
 
@@ -44,6 +44,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 ## Publication history
 
 - 41172: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9553; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 10 facts; 7 languages; 2026-12-09.
+
+- 41173: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9554; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved exactly; 7 facts; 7 languages; 2026-12-09.
 
 - 41147: V5 published to Neon Production; one INSERT; exact targeted read-back PASS; source_record_id 9546; workflow_status published; content_version 5; full JSONB equality PASS; source timestamps preserved; 2026-12-09.
 
