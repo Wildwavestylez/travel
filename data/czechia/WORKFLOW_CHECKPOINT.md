@@ -5,14 +5,14 @@
 ## Current state
 
 - Current postcode: 41117
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 41116
+- Phase: PUBLISHED
+- Last fully published postcode: 41117
 - Target Supabase row: ID 9534; country_code CZ; postal_code 41117; status validated; data_version 1
 - Sequence: Ústecký kraj – řada 41xxx; previous 41116; current 41117; next 41118. Process only the postcode explicitly assigned by Muse.
 - Rework for 41116 started 2026-12-09 after Muse instruction WORKFLOW: PUBLISHED for 41115. Sequence confirms 41116 immediately follows 41115; the RÚIAN inventory lists 232 address points in the municipality of Klapý.
 - Last fully published postcode 41115: Neon V5/published and exact targeted read-back PASS; source_record_id 9532.
 - Supabase 41116 exact-row read-back: PASS (one row, ID 9533, country CZ, postcode 41116, status validated, data_version 1, 8 facts, seven language sets 8/8, full schema PASS, 0 null/missing/incomplete locations, 0 unresolved location-source links). Rework completed 2026-12-09; three verified additions: archaeological remains of the fortified Podhradí settlement beneath Házmburk; the local Klepý naming legend, clearly marked as folklore; and Klapý-born scholar Jan Horák. Neon V5 publication: COMPLETE on 2026-12-09; exact targeted read-back PASS; source_record_id 9533; workflow_status published; content_version 5; JSONB equality PASS; source timestamps preserved. Muse authorization: CONTINUE TO NEON for exact postcode 41116.
-- Supabase 41117 exact-row read-back: PASS (one row, ID 9534, country CZ, postcode 41117, status validated, data_version 1, 14 facts, seven language sets 14/14, full schema PASS, 0 null/missing/incomplete locations). Rework completed 2026-12-09; five verified additions: Mariánský sloup; the unusual 1761 statue of St John Nepomuk by Bartoloměj Eder; the Baroque cemetery church of St Lawrence; the 1921 First World War memorial and Jan Hus statue in the town park; and the St Wenceslas statue with its recovered 1880 time capsule. Existing Jewish heritage fact expanded to cover the former quarter, synagogue and cemetery. Neon read-back: NOT RUN; Muse publication authorization: NOT GIVEN.
+- Supabase 41117 exact-row read-back: PASS (one row, ID 9534, country CZ, postcode 41117, status validated, data_version 1, 14 facts, seven language sets 14/14, full schema PASS, 0 null/missing/incomplete locations). Rework completed 2026-12-09; five verified additions: Mariánský sloup; the unusual 1761 statue of St John Nepomuk by Bartoloměj Eder; the Baroque cemetery church of St Lawrence; the 1921 First World War memorial and Jan Hus statue in the town park; and the St Wenceslas statue with its recovered 1880 time capsule. Existing Jewish heritage fact expanded to cover the former quarter, synagogue and cemetery. Neon V5 publication: COMPLETE on 2026-12-09; one exact insert; source_record_id 9534; workflow_status published; content_version 5; record.postcode MATCH; complete JSONB source-to-target equality PASS; targeted Neon read-back PASS; original source created_at/updated_at preserved.
 
 ## Allowed phase values
 
