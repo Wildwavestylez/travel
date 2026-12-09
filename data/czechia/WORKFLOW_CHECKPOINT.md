@@ -16,8 +16,10 @@
 - New verified coverage: damaged 1735 Křižanov chapel; protected stone Křižanov railway viaduct; Baroque fountain and sculpture ensemble on Tržní Square. Existing 5 facts reviewed.
 - Supabase targeted read-back: PASS for exact row ID 9571; status validated; 8 facts; 7 language sets; 0 location issues; all fact source URLs present; no duplicate root sources.
 - User authorization: explicit instruction to continue automatically to Neon for exact postcode 41704 if all checks PASS.
-- Neon exact pre-check: 0 rows for postcode 41704 and source_record_id 9571.
-- Exact next step: inspect/confirm Neon schema, repeat exact collision pre-check, then insert one V5 published row and perform mandatory targeted read-back. Do not begin 41705 automatically.
+- Neon exact pre-check: 0 rows for postcode 41704 and source_record_id 9571; schema and unique constraints confirmed.
+- Neon INSERT: exactly one V5/published row inserted for postcode 41704 and source_record_id 9571; source timestamps copied.
+- Neon targeted read-back: exactly one matching row; workflow_status published; content_version 5; record.postcode 41704; 8 facts; 7 language sets with 8 facts each; 8 complete locations; source timestamps match.
+- Publication remains BLOCKED pending exact full JSONB source-to-target equality verification. Do not retry INSERT, do not overwrite; first resume with a safe equality check using the already-authorized source snapshot if available, otherwise request a fresh one-time read-only source retrieval. Do not begin 41705 automatically.
 
 ## Allowed phase values
 
@@ -152,3 +154,5 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - Supabase targeted read-back: PASS for exact row ID 9569; status validated; 5 facts; 7 language sets; 0 location issues.
 - User authorization: explicit instruction to continue automatically to Neon for exact postcode 41702 if all checks PASS.
 - Neon Production: one exact V5 INSERT PASS; targeted read-back PASS; JSONB source-to-target equality PASS; source_record_id 9569; workflow_status published; content_version 5; source timestamps preserved exactly.
+
+- 41704: one V5 INSERT completed after exact collision check; targeted Neon read-back confirms source_record_id 9571, published, content_version 5, 8 facts, 7 languages, 8 complete locations, and source timestamps. Full JSONB equality not yet independently verified; keep workflow BLOCKED and never retry INSERT. 2026-12-10.
