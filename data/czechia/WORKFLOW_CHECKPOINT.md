@@ -6,7 +6,7 @@
 
 - Current postcode: 41701
 - Phase: PUBLISHED
-- Last fully published postcode: 41701
+- Last fully published postcode: 41702
 - Target Supabase row: ID 9568; country_code CZ; postal_code 41701; status validated; data_version 1.
 - Sequence: previous 41510; current 41701; next 41702.
 - Rework: 9 facts; 7 languages PASS; schema/self-check PASS; all 9 fact locations complete; 1 prior null location repaired; 4 new verified facts added (Modrodům, Husův vrch, Myslivna Barvář, úvraťové nádraží).
@@ -136,8 +136,8 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 
 ## Active work - 41702
 - Current postcode: 41702
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 41701
+- Phase: PUBLISHED
+- Last fully published postcode: 41702
 - Supabase target: ID 9569; country_code CZ; postal_code 41702; status placeholder; data_version 1.
 - Neon exact pre-check: no row found for postcode 41702.
 - Sequence: previous 41701; current 41702; next 41703 (verified in sequence.json).
@@ -147,5 +147,4 @@ These checkpoint labels do not replace Supabase `status = validated` or Neon `wo
 - Rework PASS: 5 facts; 7 language sets complete; schema/self-check PASS; one null location found in fact_003 and repaired; 0 incomplete locations remain.
 - Supabase targeted read-back: PASS for exact row ID 9569; status validated; 5 facts; 7 language sets; 0 location issues.
 - User authorization: explicit instruction to continue automatically to Neon for exact postcode 41702 if all checks PASS.
-- Neon target schema and constraints verified; immediate exact pre-check found zero rows for postcode 41702 or source_record_id 9569.
-- Exact next step: read exact validated Supabase source, insert only 41702 as V5/published with original timestamps, and verify exact Neon read-back.
+- Neon Production: one exact V5 INSERT PASS; targeted read-back PASS; JSONB source-to-target equality PASS; source_record_id 9569; workflow_status published; content_version 5; source timestamps preserved exactly.
