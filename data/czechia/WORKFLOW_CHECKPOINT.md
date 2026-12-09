@@ -9,12 +9,12 @@
 - Last fully published postcode: 41121
 - Target Supabase row: ID 9539; country_code CZ; postal_code 41131; status validated; data_version 1.
 - Sequence: previous 41121; current 41131; next 41132. Do not advance while blocked.
-- Intended rework validation reported 7 facts and seven language sets 7/7, but a subsequent fresh targeted Supabase read shows only 5 facts (fact_001–fact_005) and all seven language sets 5/5. The intended two additions are not present in the current authoritative source row.
-- Neon Production contains exactly one row for postcode 41131/source_record_id 9539: workflow_status published, content_version 5, record.postcode 41131. Its current content has 5 facts and seven language sets 5/5; exact JSONB equality with the current Supabase row is PASS. This does not satisfy the intended 7-fact rework and is not accepted as completed publication.
-- One Neon INSERT was executed; never repeat it. No overwrite, update or deletion was performed.
-- Trigger inspection shows only the existing map-point sync and updated_at triggers applicable to the table; no trigger named for the 41131 postcode range was found.
-- Neon publication status: BLOCKED pending investigation of the discrepancy between the intended 7-fact rework/read-back and the current 5-fact Supabase source. Do not alter Neon or repeat the INSERT.
-- Exact safe next step: investigate why the intended Supabase content did not remain persisted; verify the exact current Supabase row before any further write. After the source row is safely corrected and read-back confirms 7 facts/7 languages, separately resolve the existing Neon V5 row without destructive overwrite or duplicate insert. Await explicit safe repair instructions.
+- Supabase targeted read-back: PASS; exact content equality PASS; schema PASS; 7 facts; all 7 language sets 7/7; 0 null/missing/incomplete locations; 0 missing fact/location source links; 0 duplicate root sources; access point verified.
+- Rework additions confirmed in Supabase: protected former coaching inn at Velemín 1; Velemín/Bílý Újezd population and language history including late-19th-century railway construction, German-language schooling, 1938–1945 annexation, post-war expulsion and resettlement. Existing Mannstein hill story retained.
+- Neon Production contains exactly one row for postcode 41131/source_record_id 9539: workflow_status published, content_version 5, record.postcode 41131. Its current record has 5 facts and all seven language sets 5/5; exact JSONB equality against the current 7-fact Supabase source is FAIL. created_at preserved; updated_at no longer matches after source rework.
+- One Neon INSERT already exists from the earlier publication attempt; never repeat it. No Neon overwrite, update or deletion has been performed.
+- Neon publication status: BLOCKED because the existing published V5 row contains the older 5-fact record and conflicts with the current validated 7-fact Supabase source. Prompt_neon.md forbids automatic overwrite or destructive upsert.
+- Exact safe next step: await explicit safe repair instructions for the existing Neon V5 conflict. Do not alter Neon, repeat INSERT, or start 41132.
 
 ## Allowed phase values
 
