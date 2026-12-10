@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46827
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 46826.
-- Supabase target: ID 9722; country_code CZ; postal_code 46827; city Nová Ves nad Nisou; status validated; 8 facts; 7 languages; 8/8 complete locations; 19 sources; schema, enum, source, translation and targeted Supabase read-back PASS.
-- Neon pre-publication read: zero rows for postcode 46827 or source_record_id 9722. No Neon write has been performed yet.
-- Muse publication gate: CONTINUE TO NEON for exact postcode 46827 only; next sequence item 46833.
+- Current postcode: 46833
+- Phase: READY
+- Last fully published postcode: 46827.
+- Supabase target: ID pending lookup; next sequence item verified directly from sequence.json.
+- Previous postcode 46827: source_record_id 9722; 8 facts; 7 languages; 8/8 complete locations; 19 sources; Supabase schema/read-back PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision.
+- Sequence: previous 46827; current 46833; next 46841.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
 - Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
@@ -284,3 +284,4 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46826: one V5 INSERT; source_record_id 9721; 7 facts; 7 languages; 7/7 complete locations; 19 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - RÚIAN 2026-11-30 inventory for 46827: 420 address points in Nová Ves nad Nisou; source release 20261130_OB_ADR_csv.zip.
 - WORKFLOW SUPABASE_VALIDATED 46827: source_record_id 9722; 8 facts; 7 languages; 8/8 complete locations; 19 sources; full schema and targeted Supabase read-back PASS; no Neon row at pre-publication check. 2026-12-10.
+- WORKFLOW PUBLISHED 46827: one V5 INSERT; source_record_id 9722; 8 facts; 7 languages; 8/8 complete locations; 19 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
