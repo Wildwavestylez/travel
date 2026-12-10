@@ -5,9 +5,9 @@
 ## Current state
 
 - Current postcode: 41771
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 41765.
-- Supabase target: ID 9590; country_code CZ; postal_code 41771; status validated; data_version 1.
+- Phase: PUBLISHED
+- Last fully published postcode: 41771.
+- Supabase target: ID 9590; country_code CZ; postal_code 41771; status validated; data_version 1; updated_at 2026-12-10 01:58:57.888282+00.
 - Sequence: previous 41765; current 41771; next 41772 (verified in sequence.json; exact occurrence and order confirmed).
 - Area: Zabrušany, Ústecký kraj, okres Teplice. RÚIAN inventory identifies address points in the municipal parts Zabrušany, Všechlapy, Želénky, Štěrbina and Straky. Post office 41771 is at Zabrušany 1; district remains null because the official address does not establish a narrower municipal-part assignment.
 - Rework PASS: 12 facts; all 7 language sets complete and ID/order aligned; all 12 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
@@ -15,7 +15,8 @@
 - Geographical quality: fact_002 mound position reconstructed from academic study, recorded as historical_approximate; Všechlapy and Straky historical sites with unverified exact locations use area-representative points and are explicitly marked as such.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 41771 under the user's instruction.
 - Neon exact pre-check: 0 rows for postcode 41771 or source_record_id 9590.
-- Neon target schema inspected: required V5 columns and constraints confirmed; postcode PK and source_record_id unique.
+- Neon publication: exactly one V5 INSERT for postcode 41771 and source_record_id 9590; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 12 facts; 7 languages; 12 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
 
 ## Allowed phase values
 
