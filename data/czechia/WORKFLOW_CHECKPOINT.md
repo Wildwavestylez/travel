@@ -7,14 +7,14 @@
 - Current postcode: 43114
 - Phase: PUBLISHED
 - Last fully published postcode: 43114.
-- Supabase target: ID 9598; country_code CZ; postal_code 43004; status validated; data_version 1; existing content has 3 facts; rework in progress.
+- Supabase target: ID 9602; country_code CZ; postal_code 43114; status validated; data_version 1; updated_at 2026-12-10 02:53:21.982306+00; 9 facts.
 - Sequence: previous 43111; current 43114; next 43115 (verified in sequence.json; exact occurrence and order confirmed).
-- Postal administration: Czech Post office 43003 (Chomutov 3), Jiráskova 5338, Chomutov; district null; county Chomutov; state Ústecký kraj. RÚIAN inventory 2026-11-30 confirms 2,509 address points in Chomutov.
+- Postal administration: Czech Post office 43114 (Strupčice); district null; county Chomutov; state Ústecký kraj.
 - Supabase target: ID 9602; country_code CZ; postal_code 43114; status validated; data_version 1; updated_at 2026-12-10 02:53:21.982306+00; 9 facts.
 - RÚIAN 2026-11-30 inventory: 418 address points; municipality Strupčice; parts Hošnice, Okořín, Strupčice and Sušany.
 - Rework PASS: 9 facts; all 7 language sets complete and ID/order aligned; all 9 fact locations complete; 0 null/missing/incomplete locations; controlled enums and required schema keys PASS; targeted Supabase read-back PASS.
-- Research scope: Chomutov 43004; RÚIAN 2026-11-30 inventory: 552 address points, municipality Chomutov, municipality part Chomutov. City street register identifies Březenecká, Březový vrch, Borová, Dřínovská, Kundratická, Kamenná, Písečná, Zahradní and other streets as 43004.
-- Coverage: Chomutovské experimenty and maisonette housing; post-war planned replacement city and Březenecká master plan; Písečná and Zahradní urban expansion; Miroslav Houra's 1982 glass mosaic at Krystal; former cinema Kolčugino/Evropa and local cultural-centre initiative.
+- RÚIAN 2026-11-30 batch scope: 43004 – 552 addresses in Chomutov; 43101 – 529 in Spořice; 43102 – 281 in Málkov (Lideň, Vysoká, Zelená); 43111 – 4,371 across Jirkov, Otvice, Pesvice, Vrskmaň, Vysoká Pec and Všestudy; 43114 – 418 in Strupčice (Hošnice, Okořín, Strupčice, Sušany).
+- Batch coverage: 43004 – Březenecká experimental housing, 1965 master plan, mosaic at Krystal, cinema Evropa; 43101 – Spořice church, Christ the Saviour column, wartime history and archaeology; 43102 – Lideň and Vysoká chapels, Zelená monuments, lime tree and Skřivánčí vrch lookout; 43111 – Jirkov, Březenec, Jindřišská, Vinařice, Otvice, Všestudy, Drmaly, Pyšná, Nový Žeberk, Pesvice and Zaječice.
 - Coverage: Strupčice church and lapidarium; Hošnice statues, Trinity column, crucifix and restored Pürkner cross; Okořín Trinity column; Sušany St Mark church and sculpture; mining history and Strupčice brickworks.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43114 after rework PASS and Supabase read-back.
 - Neon publication: exactly one V5 INSERT for postcode 43114 and source_record_id 9602; workflow_status published; content_version 5; source timestamps preserved.
