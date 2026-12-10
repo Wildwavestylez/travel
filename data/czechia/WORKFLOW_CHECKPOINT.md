@@ -4,13 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46844
-- Phase: SUPABASE_VALIDATED; Muse publication gate pending.
-- Last fully published postcode: 46843.
-- Supabase target: ID 9726; country_code CZ; postal_code 46844; city Josefův Důl; status validated; 11 facts; 7 languages; 11/11 complete locations; 28 sources; schema/self-check/targeted read-back PASS. RÚIAN inventory: 1,034 address points across Josefův Důl and Lučany nad Nisou; municipality parts Antonínov, Dolní Maxov, Horní Maxov, Josefův Důl and Karlov.
-- Neon pre-publication check: Production compute reachable on 2026-12-10; exact checks for postcode 46844 and source_record_id 9726 returned zero rows.
-- Next step: Muse CONTINUE TO NEON for this exact postcode; then V5 INSERT and targeted Neon read-back according to Prompt_neon.md.
-- Sequence: previous 46843; current 46844; next 46845.
+- Current postcode: 46845
+- Phase: READY_FOR_REWORK.
+- Last fully published postcode: 46844.
+- Latest publication: 46844; Supabase ID 9726; one V5 INSERT; 11 facts; 7 languages; 11/11 complete locations; 28 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision.
+- Next step: verify the exact existing Supabase row and Neon collision state for 46845, then perform its full rework according to prompt_rework.md.
+- Sequence: previous 46844; current 46845; next 46846.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
 - Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
@@ -296,3 +295,4 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SUPABASE_VALIDATED 46843: source_record_id 9725; 8 facts; 7 languages; 8/8 complete locations; 20 sources; full schema and targeted Supabase read-back PASS; no Neon row at pre-publication check. 2026-12-10.
 - WORKFLOW PUBLISHED 46843: one V5 INSERT; source_record_id 9725; 8 facts; 7 languages; 8/8 complete locations; 20 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - WORKFLOW SUPABASE_VALIDATED 46844: source_record_id 9726; 11 facts; 7 languages; 11/11 complete locations; 28 sources; full schema/self-check and targeted Supabase read-back PASS; no Neon row at pre-publication check. 2026-12-10.
+- WORKFLOW PUBLISHED 46844: one V5 INSERT; source_record_id 9726; 11 facts; 7 languages; 11/11 complete locations; 28 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
