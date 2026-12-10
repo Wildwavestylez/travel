@@ -4,8 +4,8 @@
 
 ## Current state
 
-- Current postcode: 50303
-- Phase: PUBLISHED — 50303 Smiřice and surrounding municipalities reworked and published; next 50304.
+- Current postcode: 50304
+- Phase: PUBLISHED — 50304 Černožice reworked and published; next 50305.
 - 46849 Kořenov: explicit user-approved UPDATE-in-place completed; existing Neon V5 row retained (no INSERT/DELETE), source_record_id 9731; 6 facts, 7 languages, 6/6 complete locations, 16 sources; exact JSONB source-to-target equality PASS; workflow_status published; content_version 5; created_at preserved; updated_at synchronized to Supabase.
 - Supabase: ID 9731; status validated; 6 facts; 7 languages; current additional facts include Riedelova přádelna bavlny and Drážní vodárna Kořenov.
 - Neon: exactly one row; source_record_id 9731; workflow_status published; content_version 5; 6 facts; JSONB equality PASS after approved UPDATE-in-place. 46850: exactly one row; source_record_id 9732; workflow_status published; content_version 5; 6 facts; JSONB equality PASS.
@@ -64,7 +64,7 @@
 - 50008 Hradec Králové / Nový Hradec Králové: Supabase ID 9782; reworked from 4 to 5 facts; 7 languages; 5/5 complete locations; 21 sources; production schema validation PASS (`fact_001`–`fact_005`); RÚIAN 20261130 inventory 1,289 address points in Nový Hradec Králové and Třebeš; locations completed for historical settlement, St Anthony church and demolished Zámeček; added Observatory and Planetarium; Supabase read-back PASS; no Neon pre-insert row; exactly one V5 INSERT; Neon targeted read-back PASS; exact JSONB equality PASS; created_at and updated_at match source; workflow_status published; content_version 5.
 - 50006 Hradec Králové / Třebeš: Supabase ID 9781; reworked from 4 to 7 facts; 7 languages; 7/7 complete locations; 24 sources; production schema validation PASS (`fact_001`–`fact_007`); RÚIAN 20261130 inventory 479 address points across Moravské Předměstí, Nový Hradec Králové and Třebeš; two archaeological locations completed; added St John the Baptist church, Brentani Chapel and Třebeš cross/bell tower; Supabase read-back PASS; no Neon pre-insert row; exactly one V5 INSERT; Neon targeted read-back PASS; exact JSONB equality PASS; created_at and updated_at match source; workflow_status published; content_version 5.
 - 50004 Hradec Králové / Kukleny / Plačice: Supabase ID 9780; 9 facts; 7 languages; 9/9 complete locations; 10 sources; production schema shape/enums and IDs `fact_001`–`fact_009` PASS; Supabase location completion and read-back PASS; Neon precheck empty; exactly one V5 INSERT; Neon targeted read-back exactly one row; exact JSONB equality PASS; created_at and updated_at match source; workflow_status published; content_version 5. RÚIAN 142 address points.
-- Sequence: previous 50302; current 50303; next 50304; 50002, 50003, 50004, 50006 and 50008 completed (5/5 published); 50009, 50011, 50012, 50301, 50302 and 50303 published; current batch progress 4/5 (50012, 50301, 50302, 50303); next 50304.
+- Sequence: previous 50303; current 50304; next 50305; 50002, 50003, 50004, 50006 and 50008 completed (5/5 published); 50009, 50011, 50012, 50301, 50302, 50303 and 50304 published; current batch progress 5/5 (50012, 50301, 50302, 50303, 50304); next batch begins 50305.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -383,3 +383,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - RÚIAN 2026-11-30 inventory for 50303: 2,479 address points across 14 municipalities and 20 municipal parts; representative post office Smiřice 50303.
 - WORKFLOW SUPABASE_VALIDATED 50303: source_record_id 9788; 10 facts; 7 languages; 10/10 complete locations; 22 sources; full schema-shape/enum/ID validation PASS (`fact_001`–`fact_010`); targeted Supabase read-back PASS. 2026-12-10.
 - WORKFLOW PUBLISHED 50303: one V5 INSERT; source_record_id 9788; 10 facts; 7 languages; 10/10 complete locations; 22 sources; full schema-shape/enum/ID validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; created_at and updated_at preserved to microsecond precision; workflow_status published; content_version 5. 2026-12-10.
+
+- RÚIAN 2026-11-30 inventory for 50304: 305 address points in Černožice; representative post office Černožice 50304.
+- WORKFLOW SUPABASE_VALIDATED 50304: source_record_id 9789; 10 facts; 7 languages; 10/10 complete locations; 29 sources; full schema-shape/enum/ID validation PASS (`fact_001`–`fact_010`); targeted Supabase read-back PASS. 2026-12-10.
+- WORKFLOW PUBLISHED 50304: one V5 INSERT; source_record_id 9789; 10 facts; 7 languages; 10/10 complete locations; 29 sources; full schema-shape/enum/ID validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; created_at and updated_at preserved to microsecond precision; workflow_status published; content_version 5. 2026-12-10.
