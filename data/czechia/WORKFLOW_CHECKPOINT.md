@@ -4,7 +4,7 @@
 
 ## Current state
 
-- Current postcode: 43922
+- Current postcode: 43923
 - Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 43922.
 - Supabase target: ID 9657; country_code CZ; postal_code 43923; status placeholder; data_version 1; content empty; rework not yet started.
