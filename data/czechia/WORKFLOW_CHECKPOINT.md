@@ -42,6 +42,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
+- 43003: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9597; workflow_status published; content_version 5; 6 facts; 7 languages; 6 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
+
 - 43001: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9596; workflow_status published; content_version 5; 15 facts; 7 languages; 15 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
 
