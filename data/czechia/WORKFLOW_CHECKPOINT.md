@@ -4,20 +4,20 @@
 
 ## Current state
 
-- Current postcode: 43114
-- Phase: PUBLISHED
+- Current postcode: 43115
+- Phase: SUPABASE_VALIDATED
 - Last fully published postcode: 43114.
 - Supabase target: ID 9602; country_code CZ; postal_code 43114; status validated; data_version 1; updated_at 2026-12-10 02:53:21.982306+00; 9 facts.
-- Sequence: previous 43111; current 43114; next 43115 (verified in sequence.json; exact occurrence and order confirmed).
-- Postal administration: Czech Post office 43114 (Strupčice); district null; county Chomutov; state Ústecký kraj.
-- RÚIAN 2026-11-30 inventory: 418 address points; municipality Strupčice; parts Hošnice, Okořín, Strupčice and Sušany.
-- Rework PASS: 9 facts; all 7 language sets complete and ID/order aligned; all 9 fact locations complete; 0 null/missing/incomplete locations; controlled enums and required schema keys PASS; targeted Supabase read-back PASS.
+- Sequence: previous 43114; current 43115; next 43121 (verified in sequence.json; exact occurrence and order confirmed).
+- Postal administration: 43115 – Vrskmaň; district null; county Chomutov; state Ústecký kraj. Previous local collection point is discontinued; access point remains unverified/null.
+- RÚIAN 2026-11-30 inventory: 83 address points; municipality/part Vrskmaň.
+- Rework PASS: 43115 – 6 facts; all 7 language sets complete and ID/order aligned; all 6 fact locations complete; 0 null/missing/incomplete locations; schema PASS; targeted Supabase read-back PASS.
 - RÚIAN 2026-11-30 batch scope: 43004 – 552 addresses in Chomutov; 43101 – 529 in Spořice; 43102 – 281 in Málkov (Lideň, Vysoká, Zelená); 43111 – 4,371 across Jirkov, Otvice, Pesvice, Vrskmaň, Vysoká Pec and Všestudy; 43114 – 418 in Strupčice (Hošnice, Okořín, Strupčice, Sušany).
 - Batch coverage: 43004 – Březenecká experimental housing, 1965 master plan, mosaic at Krystal, cinema Evropa; 43101 – Spořice church, Christ the Saviour column, wartime history and archaeology; 43102 – Lideň and Vysoká chapels, Zelená monuments, lime tree and Skřivánčí vrch lookout; 43111 – Jirkov, Březenec, Jindřišská, Vinařice, Otvice, Všestudy, Drmaly, Pyšná, Nový Žeberk, Pesvice and Zaječice.
-- Coverage: Strupčice church and lapidarium; Hošnice statues, Trinity column, crucifix and restored Pürkner cross; Okořín Trinity column; Sušany St Mark church and sculpture; mining history and Strupčice brickworks.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43114 after rework PASS and Supabase read-back.
-- Neon publication: exactly one V5 INSERT for postcode 43114 and source_record_id 9602; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 9 facts; 7 languages; 9 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
+- Coverage: Vrskmaň history and name changes; relocated crosses and sculptures from vanished Kyjice; park geopark; coal mining and survival of the village; railway and wartime bombing; historical school and post office.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43115 after rework PASS and Supabase read-back.
+- Neon publication: pending for 43115; no write performed yet.
+- Neon targeted read-back: pending for 43115.
 
 ## Allowed phase values
 
