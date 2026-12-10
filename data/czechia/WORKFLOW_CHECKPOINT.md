@@ -4,18 +4,18 @@
 
 ## Current state
 
-- Current postcode: 41781
+- Current postcode: 41801
 - Phase: PUBLISHED
-- Last fully published postcode: 41781.
-- Supabase target: ID 9592; country_code CZ; postal_code 41781; status validated; data_version 1; updated_at 2026-12-10 02:08:24.203012+00.
-- Sequence: previous 41772; current 41781; next 41801 (verified in sequence.json; exact occurrence and order confirmed).
-- Administrative scope: Moldava, Ústecký kraj, okres Teplice. RÚIAN inventory 2026-11-30 confirms 340 address points across municipal parts Moldava and Nové Město. Official Pošta Partner 41781 is at Moldava 113; city/county/state verified; district remains null.
-- Rework PASS: 8 facts; all 7 language sets complete and ID/order aligned; all 8 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
-- Coverage: Moldava's medieval glassmaking and salt-route history; cross-border Moldava mountain railway and protected station; Church of the Visitation and historic cemetery; František Koubek border memorial; Nové Město's medieval customs route and cotton-spinning manufactory; Buky na Bouřňáku; clarinetist Josef Beer born in vanished Pastviny; Grünwaldské vřesoviště nature reserve.
-- Geographical quality: fact_005 uses a historical_approximate point for Nové Město; fact_007 uses a historical_approximate point for vanished Pastviny; fact_008 uses an approximate point for Grünwaldské vřesoviště.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 41781 under the user's instruction after rework PASS and Supabase read-back.
-- Neon publication: exactly one V5 INSERT for postcode 41781 and source_record_id 9592; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 8 facts; 7 languages; 8 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
+- Last fully published postcode: 41801.
+- Supabase target: ID 9593; country_code CZ; postal_code 41801; status validated; data_version 1; updated_at 2026-12-10 02:15:56.725826+00.
+- Sequence: previous 41781; current 41801; next 41804 (verified in sequence.json; exact occurrence and order confirmed).
+- Administrative scope: Bílina, Ústecký kraj, okres Teplice. RÚIAN inventory 2026-11-30 confirms 3,295 address points across six municipal parts: Bílina, Chudeřice, Mostecké Předměstí, Pražské Předměstí, Teplické Předměstí and Újezdské Předměstí. City/county/state verified; district remains null.
+- Rework PASS: 12 facts; all 7 language sets complete and ID/order aligned; all 12 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
+- Coverage: Přemyslid hillfort and chateau; Church of Saints Peter and Paul; Bílina mineral springs, export history and Bremsberg cableway; Forest Café pavilion; Art Nouveau town hall and Mírové Square; Church of the Annunciation in Újezd; corrected industrial context of the Chudeřice water tower; Celtic archaeology in Chudeřice; medieval town walls and Hussite Bastion; Bořeň nature reserve; vanished Bořeň alpine garden; Bílina's Jewish community and former synagogue.
+- Geographical quality: fact_008 uses an area-representative point for Chudeřice because individual Celtic findspots are not precisely consolidated; fact_010 uses an area-representative point for the Bořeň reserve on the Bílina side; fact_011 uses an approximate point for the remains of the vanished garden.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 41801 under the user's instruction after rework PASS and Supabase read-back.
+- Neon publication: exactly one V5 INSERT for postcode 41801 and source_record_id 9593; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 12 facts; 7 languages; 12 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
 
 ## Allowed phase values
 
@@ -41,6 +41,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- 41801: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9593; workflow_status published; content_version 5; 12 facts; 7 languages; 12 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 
 - 41781: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9592; workflow_status published; content_version 5; 8 facts; 7 languages; 8 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 
