@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46348
+- Current postcode: 46352
 - Phase: READY
-- Last fully published postcode: 46346.
-- Supabase target: ID 9698; country_code CZ; postal_code 46346; city Příšovice; status validated; 9 facts; 7 languages; 9/9 complete locations; 25 sources; schema, content, translations, source references and Supabase read-back PASS.
+- Last fully published postcode: 46348.
+- Supabase target: ID 9699; country_code CZ; postal_code 46348; city Cetenov; status validated; 10 facts; 7 languages; 10/10 complete locations; 26 sources; schema, content, translations, source references and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46346; current 46348; next 46352; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); active batch: 46348, 46352, 46353, 46362, 46365 (0/5 published).
+- Sequence: previous 46348; current 46352; next 46353; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); active batch: 46348, 46352, 46353, 46362, 46365 (1/5 published).
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -230,3 +230,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46345: one V5 INSERT; source_record_id 9697; 11 facts; 7 languages; 11/11 complete locations; 31 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - RÚIAN 2026-11-30 inventory for 46346: 436 address points across Příšovice; Svijany municipalities and official municipality parts Příšovice; Svijany; source release 20261130_OB_ADR_csv.zip.
 - WORKFLOW PUBLISHED 46346: one V5 INSERT; source_record_id 9698; 9 facts; 7 languages; 9/9 complete locations; 25 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
+- RÚIAN 2026-11-30 inventory for 46348: 669 address points across Cetenov; Hlavice; Všelibice municipalities and official municipality parts Benešovice; Budíkov; Březová; Cetenov; Dehtáry; Doleček; Hlavice; Hrubý Lesnov; Lesnovek; Lísky; Malčice; Nantiškov; Nesvačily; Přibyslavice; Roveň; Vrtky; Vystrkov; Vápno; Všelibice; source release 20261130_OB_ADR_csv.zip.
+- WORKFLOW PUBLISHED 46348: one V5 INSERT; source_record_id 9699; 10 facts; 7 languages; 10/10 complete locations; 26 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
