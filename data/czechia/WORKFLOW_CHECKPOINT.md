@@ -7,8 +7,9 @@
 - Current postcode: 46847
 - Phase: REWORK_IN_PROGRESS.
 - Last fully published postcode: 46846.
-- Supabase target: ID 9729; country_code CZ; postal_code 46847; city Zlatá Olešnice; status placeholder; empty content; data_version 1.
-- RÚIAN 2026-11-30 inventory: 411 address points in municipality Zlatá Olešnice; municipality parts Lhotka, Stanový and Zlatá Olešnice.
+- Latest publications 46845 and 46846 remain single V5 INSERTs each. Their fact IDs were normalized in place to the required fact_001… pattern in both Supabase and Neon using UPDATE only; no additional INSERTs. Full schema-shape/enum/ID validation now PASS; 7-language alignment, complete locations, exact JSONB equality and Neon read-back PASS.
+- Supabase target for current postcode: ID 9729; country_code CZ; postal_code 46847; city Zlatá Olešnice; status placeholder; empty content; data_version 1.
+- RÚIAN 2026-11-30 inventory: 411 address points in municipality Zlatá Olešnice; municipality parts Lhotka, Stanový and Zlatá Olešnice. Návarov is outside this postal-code inventory and is not to be included.
 - Neon pre-rework check: no row for postcode 46847.
 - Next step: verify the serving post office and geographic scope; research, seven-language record, schema validation, Supabase update/read-back, then Muse publication gate.
 - Sequence: previous 46846; current 46847; next 46848.
@@ -302,3 +303,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46845: one V5 INSERT; source_record_id 9727; 8 facts; 7 languages; 8/8 complete locations; 21 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - WORKFLOW SUPABASE_VALIDATED 46846: source_record_id 9728; 6 facts; 7 languages; 6/6 complete locations; 14 sources; schema/self-check and targeted Supabase read-back PASS; no Neon row at pre-rework check. 2026-12-10.
 - WORKFLOW PUBLISHED 46846: one V5 INSERT; source_record_id 9728; 6 facts; 7 languages; 6/6 complete locations; 14 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
+- WORKFLOW SCHEMA_ID_CORRECTION 46845: Supabase ID 9727 and existing Neon V5 row updated in place only; all fact IDs and all 7 translation IDs normalized to fact_001…fact_008; full schema-shape/enum/ID validation PASS; exact JSONB equality and Neon read-back PASS; no additional INSERT. 2026-12-10.
+- WORKFLOW SCHEMA_ID_CORRECTION 46846: Supabase ID 9728 and existing Neon V5 row updated in place only; all fact IDs and all 7 translation IDs normalized to fact_001…fact_006; full schema-shape/enum/ID validation PASS; exact JSONB equality and Neon read-back PASS; no additional INSERT. 2026-12-10.
