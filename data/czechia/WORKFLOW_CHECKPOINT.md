@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46803
+- Current postcode: 46804
 - Phase: READY
-- Last fully published postcode: 46802.
-- Supabase target: ID 9712; country_code CZ; postal_code 46802; city Rychnov u Jablonce nad Nisou; district null; status validated; 9 facts; 7 languages; 9/9 complete locations; 15 sources; schema, content, translations, source references and Supabase read-back PASS.
+- Last fully published postcode: 46803.
+- Supabase target: ID 9713; country_code CZ; postal_code 46803; city Rádlo; district null; status validated; 9 facts; 7 languages; 9/9 complete locations; 16 sources; schema, content, translations, source references and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46802; current 46803; next 46804; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); active batch: 46605, 46606, 46801, 46802, 46803 (4/5 published).
+- Sequence: previous 46803; current 46804; next 46805; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published).
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -259,3 +259,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46801: one V5 INSERT; source_record_id 9711; 8 facts; 7 languages; 8/8 complete locations; 16 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. Physical serving branch Jablonec nad Nisou 1 at Liberecká 32/2; RÚIAN postcode area includes Kokonín and Maršovice. 2026-12-10.
 - RÚIAN 2026-11-30 inventory for 46802: 1127 address points across Dalešice; Klíčnov; Kopanina; Pelíkovice; Pulečný; Rychnov u Jablonce nad Nisou; source release 20261130_OB_ADR_csv.zip.
 - WORKFLOW PUBLISHED 46802: one V5 INSERT; source_record_id 9712; 9 facts; 7 languages; 9/9 complete locations; 15 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. Physical serving branch Rychnov u Jablonce nad Nisou, Údolní 66. 2026-12-10.
+- RÚIAN 2026-11-30 inventory for 46803: 427 address points across Milíře; Rádlo; source release 20261130_OB_ADR_csv.zip.
+- WORKFLOW PUBLISHED 46803: one V5 INSERT; source_record_id 9713; 9 facts; 7 languages; 9/9 complete locations; 16 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. Physical serving branch Pošta Rádlo at Rádlo 121. 2026-12-10.
