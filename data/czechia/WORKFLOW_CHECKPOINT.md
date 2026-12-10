@@ -5,17 +5,17 @@
 ## Current state
 
 - Current postcode: 43003
-- Phase: REWORK_IN_PROGRESS
-- Last fully published postcode: 43001.
-- Supabase target: ID 9597; country_code CZ; postal_code 43003; status validated; data_version 1; updated_at 2026-12-04 11:41:50.454204+00; existing content has 4 facts and will be reworked.
+- Phase: PUBLISHED
+- Last fully published postcode: 43003.
+- Supabase target: ID 9597; country_code CZ; postal_code 43003; status validated; data_version 1; created_at 2026-11-13 15:59:36.393514+00; updated_at 2026-12-10 02:35:55.740792+00; 6 facts.
 - Sequence: previous 43001; current 43003; next 43004 (verified in sequence.json; exact occurrence and order confirmed).
 - Postal administration: Czech Post office 43003 (Chomutov 3), Jiráskova 5338, Chomutov; district null; county Chomutov; state Ústecký kraj. RÚIAN inventory 2026-11-30 confirms 2,509 address points in Chomutov.
-- Supabase preflight: exact CZ row 9597 exists, content postcode matches, status validated; 4 existing facts. Neon preflight: no row for postcode 43003 or source_record_id 9597. Rework not yet started.
-- Existing coverage to review: St Barbara's Church, Horní Ves cemetery, Chomutov railway depot of the National Technical Museum, Jitřenka glass mosaic.
-- Rework scope: Chomutov 43003 only; verify each existing/new fact independently and require complete non-null locations.
-- Muse authorization: pending for 43003; issue only after rework PASS and Supabase read-back.
-- Neon publication: not started for 43003.
-- Neon targeted read-back: not applicable yet for 43003.
+- Supabase read-back: exact CZ row 9597; content postcode 43003; status validated; 6 facts; all 7 language arrays complete and aligned; 6 complete locations; zero incomplete locations; schema checks PASS.
+- Coverage: St Barbara's Church; Horní Ves cemetery and railway workers' burial ground; Chomutov NTM railway depot; Jitřenka glass mosaic; medieval Horní Ves and its early crafts; Milosrdenství/Gabriela coal mine beneath Domovinka.
+- Geographic quality: all 6 facts have complete, independently supported map locations; zero null/missing/incomplete locations. Mýtná historic core uses historical_approximate accuracy; Domovinka mine uses an approximate point.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43003 after rework PASS and Supabase read-back.
+- Neon publication: exactly one V5 INSERT for postcode 43003 and source_record_id 9597; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 6 facts; 7 languages; 6 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
 
 ## Allowed phase values
 
