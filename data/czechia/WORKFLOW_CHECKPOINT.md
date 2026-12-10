@@ -7,6 +7,7 @@
 - Current postcode: 46849
 - Phase: WORKFLOW_HOLD — do not publish or overwrite Neon automatically.
 - Last fully published postcode: 46848.
+- Completed batch 46844–46848: 5/5 PUBLISHED; each has exactly one Neon row, workflow_status published, content_version 5, exact JSONB source-to-target equality PASS, corrected fact IDs valid where applicable.
 - Supabase target: ID 9731; country_code CZ; postal_code 46849; city Kořenov; status validated; expanded to 6 facts; 7 languages; 6/6 complete locations; 16 sources; full schema-shape/enum/ID validation PASS; targeted Supabase read-back PASS.
 - RÚIAN 2026-11-30 inventory: 270 address points in municipality part Kořenov.
 - Serving post office 46849 verified by Česká pošta at Kořenov 480; municipality also lists a Partner outlet at Dolní Kořenov 905.
