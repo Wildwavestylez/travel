@@ -5,17 +5,18 @@
 ## Current state
 
 - Current postcode: 43004
-- Phase: REWORK_IN_PROGRESS
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 43003.
 - Supabase target: ID 9598; country_code CZ; postal_code 43004; status validated; data_version 1; existing content has 3 facts; rework in progress.
 - Sequence: previous 43003; current 43004; next 43101 (verified in sequence.json; exact occurrence and order confirmed).
 - Postal administration: Czech Post office 43003 (Chomutov 3), Jiráskova 5338, Chomutov; district null; county Chomutov; state Ústecký kraj. RÚIAN inventory 2026-11-30 confirms 2,509 address points in Chomutov.
-- Supabase preflight: exact CZ row 9598 exists, content postcode matches, status validated; 3 existing facts. Neon preflight: no row for postcode 43004 or source_record_id 9598.
+- Supabase target: ID 9598; country_code CZ; postal_code 43004; status validated; data_version 1; updated_at 2026-12-10 02:42:50.393909+00; 6 facts.
+- Rework PASS: 6 facts; all 7 language sets complete and ID/order aligned; all 6 fact locations complete; 0 null/missing/incomplete locations; controlled enums and required schema keys PASS; targeted Supabase read-back PASS.
 - Research scope: Chomutov 43004; RÚIAN 2026-11-30 inventory: 552 address points, municipality Chomutov, municipality part Chomutov. City street register identifies Březenecká, Březový vrch, Borová, Dřínovská, Kundratická, Kamenná, Písečná, Zahradní and other streets as 43004.
-- Existing facts to verify: Chomutovské experimenty; post-war planned replacement city; Písečná and Zahradní urban expansion. Candidate additions: Březenecká 1965 master plan; Miroslav Houra's 1982 mosaic at Krystal; former cinema Kolčugino/Evropa.
-- Muse authorization: pending for 43004; issue only after rework PASS and Supabase read-back.
-- Neon publication: not started for 43004.
-- Neon targeted read-back: pending for 43004.
+- Coverage: Chomutovské experimenty and maisonette housing; post-war planned replacement city and Březenecká master plan; Písečná and Zahradní urban expansion; Miroslav Houra's 1982 glass mosaic at Krystal; former cinema Kolčugino/Evropa and local cultural-centre initiative.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43004 after rework PASS and Supabase read-back.
+- Neon publication: pending; exact target absence to be rechecked immediately before insert.
+- Neon targeted read-back: pending.
 
 ## Allowed phase values
 
