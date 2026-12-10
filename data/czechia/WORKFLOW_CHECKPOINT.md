@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46342
+- Current postcode: 46343
 - Phase: READY
-- Last fully published postcode: 46334.
-- Supabase target: ID 9693; country_code CZ; postal_code 46334; city Hrádek nad Nisou; status validated; 10 facts; 7 languages; 10/10 complete locations; 34 sources; schema and Supabase read-back PASS.
+- Last fully published postcode: 46342.
+- Supabase target: ID 9694; country_code CZ; postal_code 46342; city Hodkovice nad Mohelkou; status validated; 9 facts; 7 languages; 9/9 complete locations; 30 sources; schema and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46334; current 46342; next 46343; completed active batch: 46303, 46311, 46312, 46331, 46334 (5/5 published); next batch begins 46342.
+- Sequence: previous 46342; current 46343; next 46344; completed current batch items: 46342; active batch: 46342, 46343, 46344, 46345, 46346 (1/5 published).
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -220,3 +220,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46331: one V5 INSERT; source_record_id 9692; 11 facts; 7 languages; 11/11 complete locations; 38 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - RÚIAN 2026-11-30 inventory for 46334: 2530 address points across Chotyně; Hrádek nad Nisou municipalities and Chotyně; Dolní Sedlo; Dolní Suchá; Donín; Grabštejn; Horní Sedlo; Hrádek nad Nisou; Loučná; Oldřichov na Hranicích; Uhelná; Václavice official municipality parts; source release 20261130_OB_ADR_csv.zip.
 - WORKFLOW PUBLISHED 46334: one V5 INSERT; source_record_id 9693; 10 facts; 7 languages; 10/10 complete locations; 34 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
+- RÚIAN 2026-11-30 inventory for 46342: 1453 address points across Bílá; Frýdštejn; Hodkovice nad Mohelkou municipalities and Anděl Strážce; Bezděčín; Bohdánkov; Frýdštejn; Hodkovice nad Mohelkou; Horky; Jílové; Kaškovice; Kocourov; Kohoutovice; Ondříkovice; Petrašovice; Radoňovice; Roudný; Sestroňovice; Vesec; Voděrady; Záskalí; Žďárek official municipality parts; source release 20261130_OB_ADR_csv.zip.
+- WORKFLOW PUBLISHED 46342: one V5 INSERT; source_record_id 9694; 9 facts; 7 languages; 9/9 complete locations; 30 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
