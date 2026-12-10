@@ -4,20 +4,20 @@
 
 ## Current state
 
-- Current postcode: 43143
-- Phase: PUBLISHED
+- Current postcode: 43144
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 43143.
 - Supabase target: ID 9607; country_code CZ; postal_code 43143; status validated; data_version 4; 6 facts.
-- Sequence: previous 43141; current 43143; next 43144 (verified in sequence.json; exact occurrence and order confirmed).
+- Sequence: previous 43143; current 43144; next 43145 (batch scope: 43144, 43145, 43151, 43153, 43154; next after batch: 43155).
 - Postal administration: Czech Post branch 43143 at Hrušovany č.p. 15; district null; county Chomutov; state Ústecký kraj.
 - RÚIAN 2026-11-30 inventory: 117 address points; municipality Hrušovany; parts Hrušovany and Vysočany.
 - Rework PASS: 43143 – 6 facts; all 7 language sets complete and ID/order aligned; all 6 fact locations complete; 0 null/missing/incomplete locations; schema PASS; targeted Supabase read-back PASS.
 - RÚIAN 2026-11-30 batch scope: 43004 – 552 addresses in Chomutov; 43101 – 529 in Spořice; 43102 – 281 in Málkov (Lideň, Vysoká, Zelená); 43111 – 4,371 across Jirkov, Otvice, Pesvice, Vrskmaň, Vysoká Pec and Všestudy; 43114 – 418 in Strupčice (Hošnice, Okořín, Strupčice, Sušany).
 - Batch coverage: 43004 – Březenecká experimental housing, 1965 master plan, mosaic at Krystal, cinema Evropa; 43101 – Spořice church, Christ the Saviour column, wartime history and archaeology; 43102 – Lideň and Vysoká chapels, Zelená monuments, lime tree and Skřivánčí vrch lookout; 43111 – Jirkov, Březenec, Jindřišská, Vinařice, Otvice, Všestudy, Drmaly, Pyšná, Nový Žeberk, Pesvice and Zaječice.
 - Coverage: Hrušovany medieval and early modern history, vanished castle and church, St Roch statue, Hans Kudlich memorial and 1675 wayside shrine; Vysočany lost settlement, St Wenceslas church and 1795 Marian column.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43143 after rework PASS and Supabase read-back.
-- Neon publication: exactly one V5 INSERT for postcode 43143 and source_record_id 9607; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 6 facts; 7 languages; 6 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
+- Muse authorization: pending for exact postcode 43144; rework in progress.
+- Neon publication: pending; no writes for current batch yet.
+- Neon targeted read-back: pending for current batch.
 
 ## Allowed phase values
 
