@@ -5,11 +5,12 @@
 ## Current state
 
 - Current postcode: 46849
-- Phase: READY_FOR_REWORK.
+- Phase: REWORK_IN_PROGRESS.
 - Last fully published postcode: 46848.
-- Latest publication: 46848; Supabase ID 9730; one V5 INSERT; 6 facts; 7 languages; 6/6 complete locations; 13 sources; full schema-shape/enum/ID validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision.
-- Completed batch: 46844–46848, all PUBLISHED. Fact IDs in 46844, 46845 and 46846 were corrected in place with UPDATE only; no extra INSERTs. All three corrections passed full schema validation and exact Neon JSONB read-back.
-- Next step: verify the exact existing Supabase row and Neon collision state for 46849, then perform its full rework according to prompt_rework.md.
+- Supabase target: ID 9731; country_code CZ; postal_code 46849; city Kořenov; status placeholder; empty content; data_version 1.
+- RÚIAN 2026-11-30 inventory: 270 address points in municipality Kořenov; current CSV row identifies the Kořenov settlement scope.
+- Neon pre-rework check: no row for postcode 46849.
+- Next step: verify the exact RÚIAN parts and serving post office; research, seven-language record, schema validation, Supabase update/read-back, then Muse publication gate.
 - Sequence: previous 46848; current 46849; next 46850.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
 - Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
