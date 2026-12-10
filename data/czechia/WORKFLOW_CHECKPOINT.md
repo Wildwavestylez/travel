@@ -10,7 +10,6 @@
 - Supabase target: ID 9602; country_code CZ; postal_code 43114; status validated; data_version 1; updated_at 2026-12-10 02:53:21.982306+00; 9 facts.
 - Sequence: previous 43111; current 43114; next 43115 (verified in sequence.json; exact occurrence and order confirmed).
 - Postal administration: Czech Post office 43114 (Strupčice); district null; county Chomutov; state Ústecký kraj.
-- Supabase target: ID 9602; country_code CZ; postal_code 43114; status validated; data_version 1; updated_at 2026-12-10 02:53:21.982306+00; 9 facts.
 - RÚIAN 2026-11-30 inventory: 418 address points; municipality Strupčice; parts Hošnice, Okořín, Strupčice and Sušany.
 - Rework PASS: 9 facts; all 7 language sets complete and ID/order aligned; all 9 fact locations complete; 0 null/missing/incomplete locations; controlled enums and required schema keys PASS; targeted Supabase read-back PASS.
 - RÚIAN 2026-11-30 batch scope: 43004 – 552 addresses in Chomutov; 43101 – 529 in Spořice; 43102 – 281 in Málkov (Lideň, Vysoká, Zelená); 43111 – 4,371 across Jirkov, Otvice, Pesvice, Vrskmaň, Vysoká Pec and Všestudy; 43114 – 418 in Strupčice (Hošnice, Okořín, Strupčice, Sušany).
