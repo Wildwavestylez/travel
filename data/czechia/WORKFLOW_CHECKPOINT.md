@@ -15,7 +15,7 @@
 - Supabase targeted read-back: PASS for exact row ID 9579; status validated; 8 facts; 7 language sets; 0 location issues; schema PASS.
 - Neon exact pre-check: 0 rows for postcode 41731 or source_record_id 9579.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued in this conversation for exact postcode 41731 after all rework gates passed.
-- Neon exact pre-check: 0 rows for postcode 41725 or source_record_id 9578.
+- Neon exact pre-check: 0 rows for postcode 41731 or source_record_id 9579.
 - Neon publication: exactly one V5 INSERT for postcode 41731 and source_record_id 9579; workflow_status published; content_version 5; source timestamps preserved.
 - Neon targeted read-back: exactly one matching row; 8 facts; 7 languages; 8 complete locations; exact full JSONB source-to-target equality PASS; source timestamps match to microsecond precision. Publication COMPLETE.
 ## Allowed phase values
