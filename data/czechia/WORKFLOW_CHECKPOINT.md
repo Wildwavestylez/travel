@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46811
+- Current postcode: 46812
 - Phase: READY
-- Last fully published postcode: 46804.
-- Supabase target: ID 9714; country_code CZ; postal_code 46804; city Jablonec nad Nisou; district Proseč nad Nisou; status validated; 6 facts; 7 languages; 6/6 complete locations; 10 sources; schema, content, translations, source references and Supabase read-back PASS.
+- Last fully published postcode: 46811.
+- Supabase target: ID 9715; country_code CZ; postal_code 46811; city Janov nad Nisou; status validated; 8 facts; 7 languages; 8/8 complete locations; 31 sources; schema, content, translations, source references and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46804; current 46811; next 46812; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); active batch: 46804, 46811, 46812, 46821, 46822, 46824 (1/5 published).
+- Sequence: previous 46811; current 46812; next 46821; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); active batch: 46804, 46811, 46812, 46821, 46822 (2/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -263,3 +263,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46803: one V5 INSERT; source_record_id 9713; 9 facts; 7 languages; 9/9 complete locations; 16 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. Physical serving branch Pošta Rádlo at Rádlo 121. 2026-12-10.
 - RÚIAN 2026-11-30 inventory for 46804: 473 address points across Proseč nad Nisou; source release 20261130_OB_ADR_csv.zip.
 - WORKFLOW PUBLISHED 46804: one V5 INSERT; source_record_id 9714; 6 facts; 7 languages; 6/6 complete locations; 10 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. Physical serving branch Jablonec nad Nisou 7 at Prosečská 192, Proseč nad Nisou. 2026-12-10.
+- RÚIAN 2026-11-30 inventory for 46811: 939 address points across Hrabětice; Hraničná; Janov nad Nisou; Loučná nad Nisou; source release 20261130_OB_ADR_csv.zip.
+- WORKFLOW PUBLISHED 46811: one V5 INSERT; source_record_id 9715; 8 facts; 7 languages; 8/8 complete locations; 31 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
