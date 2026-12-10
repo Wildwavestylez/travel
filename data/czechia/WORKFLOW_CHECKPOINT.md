@@ -5,11 +5,11 @@
 ## Current state
 
 - Current postcode: 43984
-- Phase: PUBLISHED
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 43983.
-- Supabase target: ID 9673; country_code CZ; postal_code 43983; status validated; data_version 1; 9 facts; 7 languages; 9/9 complete locations; full schema.json validation and targeted Supabase read-back PASS.
-- Sequence: previous 43983; current 43984; next 43985 (completed batches: 43191, 43201, 43401, 43501, 43502; 43511, 43513, 43521, 43522, 43524; 43526, 43532, 43533, 43542, 43543; 43545, 43546, 43547, 43601, 43603; 43801, 43901, 43902, 43903, 43904; 43905, 43906, 43907, 43908, 43909; 43914, 43915, 43921, 43922, 43923; 43924, 43926, 43931, 43942, 43949; completed batch: 43963, 43965, 43967, 43968, 43969; active batch: 43983, 43984, 43985, 43986, 43987). 43511, 43513, 43521, 43522, 43524, 43526, 43532, 43533, 43542, 43543, 43545, 43546, 43547, 43601, 43801, 43901, 43902, 43903, 43904, 43905, 43906, 43907, 43908, 43909, 43914, 43915, 43921, 43922, 43923, 43924, 43926, 43931, 43942, 43949, 43963, 43965, 43967, 43968 and 43971 rework and V5 publication verified; 43910 is not present in sequence.json; 43972 rework and V5 publication verified; 43975 rework and V5 publication verified; 43981 rework and V5 publication verified; 43982 rework and V5 publication verified; 43983 rework and V5 publication verified; continue with 43984.
-- Postal administration: Česká pošta / Balíkovna 43983, Náměstí 1; city Lubenec; district null; county Louny; state Ústecký kraj. RÚIAN 43983: 420 address points in Lubenec.
+- Supabase target: ID 9674; country_code CZ; postal_code 43984; status placeholder; data_version 1; content empty; rework not yet started.
+- Sequence: previous 43983; current 43984; next 43985 (completed batches: 43191, 43201, 43401, 43501, 43502; 43511, 43513, 43521, 43522, 43524; 43526, 43532, 43533, 43542, 43543; 43545, 43546, 43547, 43601, 43603; 43801, 43901, 43902, 43903, 43904; 43905, 43906, 43907, 43908, 43909; 43914, 43915, 43921, 43922, 43923; 43924, 43926, 43931, 43942, 43949; completed batch: 43963, 43965, 43967, 43968, 43969; active batch: 43983, 43984, 43985, 43986, 43987). 43511, 43513, 43521, 43522, 43524, 43526, 43532, 43533, 43542, 43543, 43545, 43546, 43547, 43601, 43801, 43901, 43902, 43903, 43904, 43905, 43906, 43907, 43908, 43909, 43914, 43915, 43921, 43922, 43923, 43924, 43926, 43931, 43942, 43949, 43963, 43965, 43967, 43968 and 43971 rework and V5 publication verified; 43910 is not present in sequence.json; 43972 rework and V5 publication verified; 43975 rework and V5 publication verified; 43981 rework and V5 publication verified; 43982 rework and V5 publication verified; 43983 rework and V5 publication verified; 43984 rework in progress.
+- Postal administration: Česká pošta / Balíkovna 43984, Blatno 63; city Blatno; district null; county Louny; state Ústecký kraj. RÚIAN 43984: 169 address points in Blatno.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43521: 309 address points in Obrnice; source release 20261130_OB_ADR_csv.zip.
@@ -180,3 +180,4 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - RÚIAN 2026-11-30 inventory for 43981: 585 address points in Kryry; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43982: 530 address points in Vroutek; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43983: 420 address points in Lubenec; source release 20261130_OB_ADR_csv.zip.
+- RÚIAN 2026-11-30 inventory for 43984: 169 address points in Blatno; source release 20261130_OB_ADR_csv.zip.
