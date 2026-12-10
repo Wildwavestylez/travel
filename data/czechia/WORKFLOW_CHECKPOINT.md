@@ -5,19 +5,19 @@
 ## Current state
 
 - Current postcode: 41757
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 41754.
-- Last confirmed operation: Supabase targeted read-back PASS for exact row ID 9585; 4 facts; 7 languages; 0 location issues; Neon exact pre-check returned 0 rows.
+- Phase: PUBLISHED
+- Last fully published postcode: 41757.
+- Last confirmed operation: Neon exact read-back PASS for postcode 41757/source_record_id 9585; V5 published; 4 facts; 7 languages; 0 location issues; exact full JSONB equality and source timestamps match.
 - Supabase target: ID 9585; country_code CZ; postal_code 41757; status validated; data_version 1; rework complete with 4 facts, 7 aligned languages, 4 complete locations, 0 location issues; schema/enum/translation checks PASS; targeted Supabase read-back PASS.
-- Sequence: previous 41754; current 41757; next: UNKNOWN until 41757 is published and sequence.json is rechecked.
-- Area: Hrobčice, Ústecký kraj, okres Teplice. Supabase source row ID 9585 exists with status validated and 3 facts; Neon exact pre-check found 0 rows for postcode 41757 and source_record_id 9585. Rework is in progress per explicit user instruction.
+- Sequence: previous 41754; current 41757; next 41761 (verified in sequence.json; exact occurrence and order confirmed).
+- Area: Hrobčice, Ústecký kraj, okres Teplice. RÚIAN inventory 2026-12-01: 115 address points, municipality Hrobčice, municipality part Hrobčice.
 - Rework PASS: 14 facts; all 7 language sets complete and ID/order aligned; schema/structural and enum checks PASS; all 14 fact locations complete; 0 null/missing/incomplete locations; every fact has an allowed map_category.
 - Coverage: Kostomlaty castle and Sukoslav naming history; St Lawrence's Church; Marian chapel and spring; château; Josefův kámen; Březina educational trail and nature reserve; former town status and historic settlement layout; Neolithic and Únětice archaeological finds; Bronze Age hoard from Pařez; Baroque St John Nepomuk statue; protected Baroque rectory; memorials to both world wars.
 - Supabase targeted read-back: PASS for exact row ID 9584; status validated; 14 facts; 7 language sets; 0 location issues; schema, category, location-type, source and translation alignment checks PASS.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 41757 after all rework gates passed.
 - Neon exact pre-check: 0 rows for postcode 41757 or source_record_id 9585.
-- Neon publication: V5 insert pending; exact postcode 41757 authorized.
-- Neon targeted read-back: NOT APPLICABLE; no Neon row exists yet.
+- Neon publication: exactly one V5 INSERT for postcode 41757 and source_record_id 9585; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 4 facts; 7 languages; complete locations; exact full JSONB source-to-target equality PASS; source timestamps match.
 
 ## Allowed phase values
 
@@ -44,6 +44,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
+- 41757: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9585; workflow_status published; content_version 5; 4 facts; 7 languages; 4 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41754: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9584; workflow_status published; content_version 5; 14 facts; 7 languages; 14 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41753: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9583; workflow_status published; content_version 5; 10 facts; 7 languages; 10 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41752: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9582; workflow_status published; content_version 5; 7 facts; 7 languages; 7 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
