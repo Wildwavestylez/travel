@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46805
+- Current postcode: 46811
 - Phase: READY
 - Last fully published postcode: 46804.
 - Supabase target: ID 9714; country_code CZ; postal_code 46804; city Jablonec nad Nisou; district Proseč nad Nisou; status validated; 6 facts; 7 languages; 6/6 complete locations; 10 sources; schema, content, translations, source references and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46804; current 46805; next 46806; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); active batch: 46804, 46805, 46806, 46807, 46808 (1/5 published).
+- Sequence: previous 46804; current 46811; next 46812; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); active batch: 46804, 46811, 46812, 46821, 46822, 46824 (1/5 published).
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
