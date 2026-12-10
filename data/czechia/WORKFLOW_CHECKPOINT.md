@@ -4,20 +4,20 @@
 
 ## Current state
 
-- Current postcode: 41731
+- Current postcode: 41741
 - Phase: PUBLISHED
-- Last fully published postcode: 41731.
-- Supabase target: ID 9579; country_code CZ; postal_code 41731; status validated; data_version 1.
-- Sequence: previous 41725; current 41731; next 41741 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
-- Area: Novosedlice, Ústecký kraj, okres Teplice; RÚIAN reference row: 581 address points, municipality and municipal part Novosedlice.
-- Rework PASS: 8 facts; all 7 language sets complete and ID/order aligned; schema PASS; all 8 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
-- Coverage: St Valentine pilgrimage church and bell tower; Swiss Mill and Louisa Radziwill park; Purkert paper mill and local factories; railway and Teplice electric narrow-gauge tram; historical place names and Thirty Years' War; Baroque wayside shrine by cemetery; Anna/Bruno and Karl coal mines; historic school and Czech-language education movement.
-- Supabase targeted read-back: PASS for exact row ID 9579; status validated; 8 facts; 7 language sets; 0 location issues; schema PASS.
+- Last fully published postcode: 41741.
+- Supabase target: ID 9580; country_code CZ; postal_code 41741; status validated; data_version 1.
+- Sequence: previous 41731; current 41741; next 41742 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
+- Area: Krupka, Ústecký kraj, okres Teplice; RÚIAN reference row: 1,311 address points; parts Bohosudov, Fojtovice, Horní Krupka, Krupka and Vrchoslav.
+- Rework PASS: 12 facts; all 7 language sets complete and ID/order aligned; schema/structural checks PASS; all 12 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
+- Coverage: UNESCO mining landscape; Starý Martin adit and Lukáš vein; Krupka Castle; Komáří hůrka cableway; St Wolfgang chapel and Great Pinka; urban heritage zone; St Anne, Assumption and Holy Spirit churches; Horní Krupka and Ferdinand Arlt; former tollhouse at Vrchoslav.
+- Supabase targeted read-back: PASS for exact row ID 9580; status validated; 12 facts; 7 language sets; 0 location issues; structural/schema checks PASS.
+- Neon exact pre-check: 0 rows for postcode 41741 or source_record_id 9580.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly self-issued in this conversation for exact postcode 41741 after all rework gates passed.
 - Neon exact pre-check: 0 rows for postcode 41731 or source_record_id 9579.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued in this conversation for exact postcode 41731 after all rework gates passed.
-- Neon exact pre-check: 0 rows for postcode 41731 or source_record_id 9579.
-- Neon publication: exactly one V5 INSERT for postcode 41731 and source_record_id 9579; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 8 facts; 7 languages; 8 complete locations; exact full JSONB source-to-target equality PASS; source timestamps match to microsecond precision. Publication COMPLETE.
+- Neon publication: exactly one V5 INSERT for postcode 41741 and source_record_id 9580; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 12 facts; 7 languages; 12 complete locations; exact full JSONB source-to-target equality PASS; source timestamps match to microsecond precision. Publication COMPLETE.
 ## Allowed phase values
 
 - IDLE
@@ -43,6 +43,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
+- 41741: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9580; workflow_status published; content_version 5; 12 facts; 7 languages; 12 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41731: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9579; workflow_status published; content_version 5; 8 facts; 7 languages; 8 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41725: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9578; workflow_status published; content_version 5; 8 facts; 7 languages; 8 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41724: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9577; workflow_status published; content_version 5; 9 facts; 7 languages; 9 complete locations; source timestamps preserved; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
