@@ -4,18 +4,18 @@
 
 ## Current state
 
-- Current postcode: 41901
+- Current postcode: 43001
 - Phase: PUBLISHED
-- Last fully published postcode: 41901.
-- Supabase target: ID 9595; country_code CZ; postal_code 41901; status validated; data_version 1; updated_at 2026-12-10 02:26:03.135918+00.
-- Sequence: previous 41804; current 41901; next 43001 (verified in sequence.json; exact occurrence and order confirmed).
-- Postal administration: Czech Post office 41901 at Osecká 1531, Duchcov; district null; county Teplice; state Ústecký kraj. Geographic scope: municipalities Duchcov and Mikulov. RÚIAN inventory 2026-11-30 confirms 1,607 address points across the two municipal parts Duchcov and Mikulov.
-- Rework PASS: 13 facts; all 7 language sets complete and ID/order aligned; all 13 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
-- Coverage: Duchcov Chateau and Casanova; Annunciation church and Reiner fresco pavilion; medieval town and fortifications; Mikulov silver mining and Lehnschafter mine; St Nicholas Church; Mikulov railway tunnel and Moldava mountain railway; Buky na Bouřňáku nature monument; Duchcov Viaduct and the 1931 hunger march; St Barbara's Chapel and Casanova burial tradition; Art Nouveau Evangelical Church and Owl Tower; HIKO / Children's Vehicle Factory industrial heritage.
-- Geographical quality: new viaduct fact points to the relocated memorial in the chateau park, not the original bridge location; the St Barbara chapel and Owl Tower use verified GPS points; the former HIKO/TDV factory uses an approximate representative point for its historic industrial site. Existing Mikulov tunnel location type normalized to railway_heritage_site.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 41901 under the user's instruction after rework PASS and Supabase read-back.
-- Neon publication: exactly one V5 INSERT for postcode 41901 and source_record_id 9595; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 13 facts; 7 languages; 13 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
+- Last fully published postcode: 43001.
+- Supabase target: ID 9596; country_code CZ; postal_code 43001; status validated; data_version 1; updated_at 2026-12-10 02:31:18.590460+00.
+- Sequence: previous 41901; current 43001; next 43003 (verified in sequence.json; exact occurrence and order confirmed; groups contain all 2,677 sequence postcodes exactly once).
+- Postal administration: Czech Post office 43001 (Chomutov 1), Nádražní 5443, Chomutov; district null; county Chomutov; state Ústecký kraj. Geographic scope: 12 municipalities (Blatno, Bílence, Chomutov, Hora Svatého Šebestiána, Hrušovany, Křimov, Málkov, Místo, Nezabylice, Všehrdy, Údlice and Černovice). RÚIAN inventory 2026-11-30 confirms 4,433 address points.
+- Rework PASS: 15 facts; all 7 language sets complete and ID/order aligned; all 15 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
+- Coverage: Chomutov historic centre and Teutonic Order history; St Catherine's Church; Jesuit complex and St Ignatius; Kamencové Lake and former alum-shale mine; Zoopark and Kaštanka; Bezruč Valley and Kamenička dam; Hasištejn Castle; Květnov pilgrimage church; Křimov–Reitzenhain mountain railway; Town Tower and Church of the Assumption; Holy Trinity Column; Hausberk archaeological remains; Hradiště u Černovic fossil site; Slanisko u Škrle saline habitat; Křimov Reservoir.
+- Geographic quality: all 15 facts have independent, evidence-based map locations; Zoopark, Bezruč Valley/Kamenička, former railway alignment, Hausberk, Hradiště, Slanisko and Křimov Reservoir use defensible approximate points where appropriate. Waterworks access restrictions are reflected in the text.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 43001 after rework PASS and Supabase read-back.
+- Neon publication: exactly one V5 INSERT for postcode 43001 and source_record_id 9596; workflow_status published; content_version 5; source timestamps preserved to microsecond precision.
+- Neon targeted read-back: exactly one matching row; 15 facts; 7 languages; 15 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
 
 ## Allowed phase values
 
@@ -41,6 +41,9 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- 43001: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9596; workflow_status published; content_version 5; 15 facts; 7 languages; 15 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
+
 
 - 41901: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9595; workflow_status published; content_version 5; 13 facts; 7 languages; 13 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
