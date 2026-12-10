@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 43115
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 43114.
+- Phase: PUBLISHED
+- Last fully published postcode: 43115.
 - Supabase target: ID 9602; country_code CZ; postal_code 43114; status validated; data_version 1; updated_at 2026-12-10 02:53:21.982306+00; 9 facts.
 - Sequence: previous 43114; current 43115; next 43121 (verified in sequence.json; exact occurrence and order confirmed).
 - Postal administration: 43115 – Vrskmaň; district null; county Chomutov; state Ústecký kraj. Previous local collection point is discontinued; access point remains unverified/null.
@@ -16,8 +16,8 @@
 - Batch coverage: 43004 – Březenecká experimental housing, 1965 master plan, mosaic at Krystal, cinema Evropa; 43101 – Spořice church, Christ the Saviour column, wartime history and archaeology; 43102 – Lideň and Vysoká chapels, Zelená monuments, lime tree and Skřivánčí vrch lookout; 43111 – Jirkov, Březenec, Jindřišská, Vinařice, Otvice, Všestudy, Drmaly, Pyšná, Nový Žeberk, Pesvice and Zaječice.
 - Coverage: Vrskmaň history and name changes; relocated crosses and sculptures from vanished Kyjice; park geopark; coal mining and survival of the village; railway and wartime bombing; historical school and post office.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43115 after rework PASS and Supabase read-back.
-- Neon publication: pending for 43115; no write performed yet.
-- Neon targeted read-back: pending for 43115.
+- Neon publication: exactly one V5 INSERT for postcode 43115 and source_record_id 9603; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 6 facts; 7 languages; 6 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
 
 ## Allowed phase values
 
@@ -43,6 +43,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- 43115: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9603; workflow_status published; content_version 5; 6 facts; 7 languages; 6 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
 - 43114: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9602; workflow_status published; content_version 5; 9 facts; 7 languages; 9 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
