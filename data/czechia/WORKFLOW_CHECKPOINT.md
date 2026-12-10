@@ -4,17 +4,18 @@
 
 ## Current state
 
-- Current postcode: 46851
-- Phase: PUBLISHED — 46849 and 46850 verified; next 46851.
+- Current postcode: 46861
+- Phase: PUBLISHED — 46849, 46850 and 46851 verified; next 46861.
 - 46849 Kořenov: explicit user-approved UPDATE-in-place completed; existing Neon V5 row retained (no INSERT/DELETE), source_record_id 9731; 6 facts, 7 languages, 6/6 complete locations, 16 sources; exact JSONB source-to-target equality PASS; workflow_status published; content_version 5; created_at preserved; updated_at synchronized to Supabase.
 - Supabase: ID 9731; status validated; 6 facts; 7 languages; current additional facts include Riedelova přádelna bavlny and Drážní vodárna Kořenov.
 - Neon: exactly one row; source_record_id 9731; workflow_status published; content_version 5; 6 facts; JSONB equality PASS after approved UPDATE-in-place. 46850: exactly one row; source_record_id 9732; workflow_status published; content_version 5; 6 facts; JSONB equality PASS.
 - Publication 46849 verified by targeted Neon read-back after explicit user-approved UPDATE-in-place. No new INSERT, no duplicate, no DELETE; created_at preserved.
-- Boundary follow-up for 46850: verify the exact postal-code assignment of Kostel Narození sv. Jana Křtitele in Horní Polubný before deciding inclusion; earlier note placed it under 46849 but this requires authoritative RÚIAN/ČSÚ reconciliation.
+- Boundary resolution for 46850: Horní Polubný is assigned to Polubný / PSČ 46850 by ČSÚ 0028 and RÚIAN/ČSÚ iRSO address evidence; older local tourism pages show 46849, discrepancy recorded and resolved in favour of ČSÚ/RÚIAN.
 - 46850: Supabase ID 9732; 6 facts; 7 languages; 6/6 complete locations; 18 sources; schema ID pattern ^fact_[0-9]{3}$ and full structural validation PASS; Supabase targeted read-back PASS; exactly one V5 INSERT; Neon targeted read-back PASS; exact JSONB equality PASS; timestamps preserved; workflow_status published; content_version 5.
-- Sequence resumes at 46851 after verified publication of 46850.
+- 46851 Smržovka: Supabase ID 9733; 7 facts; 7 languages; 7/7 complete locations; 18 sources; full schema-shape/enum/ID validation PASS (`fact_001`–`fact_007`); Supabase targeted read-back PASS; exactly one V5 INSERT; Neon targeted read-back PASS; exact JSONB equality PASS; created_at and updated_at match source; workflow_status published; content_version 5.
+- Sequence resumes at 46861 after verified publication of 46851.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46850; current 46851; next 46861; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
+- Sequence: previous 46851; current 46861; next 46862; completed batch: 46849–46851 (3/5), 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
