@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46604
+- Current postcode: 46605
 - Phase: READY
-- Last fully published postcode: 46602.
-- Supabase target: ID 9707; country_code CZ; postal_code 46602; city Jablonec nad Nisou; status validated; 7 facts; 7 languages; 7/7 complete locations; 25 sources; schema, content, translations, source references and Supabase read-back PASS.
+- Last fully published postcode: 46604.
+- Supabase target: ID 9708; country_code CZ; postal_code 46604; city Jablonec nad Nisou; district Rýnovice (physical post office location); status validated; 8 facts; 7 languages; 8/8 complete locations; 17 sources; schema, content, translations, source references and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46602; current 46604; next 46605; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); active batch: 46373, 46401, 46601, 46602, 46604 (4/5 published; 46604 pending).
+- Sequence: previous 46604; current 46605; next 46606; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); active batch: 46605, 46606, 46801, 46802, 46803 (0/5 published).
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -249,3 +249,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46601: one V5 INSERT; source_record_id 9706; 11 facts; 7 languages; 11/11 complete locations; 33 sources; schema/self-check/Supabase read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - RÚIAN 2026-11-30 inventory for 46602: 960 address points across Jablonec nad Nisou; Jablonecké Paseky; Jindřichov; Mšeno nad Nisou; source release 20261130_OB_ADR_csv.zip.
 - WORKFLOW PUBLISHED 46602: already present at verification; no new write performed; source_record_id 9707; 7 facts; 7 languages; 7/7 complete locations; 25 sources; Supabase status validated; exactly one Neon row; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved. 2026-12-10.
+- RÚIAN 2026-11-30 inventory for 46604: 864 address points in Jablonec nad Nisou – Mšeno nad Nisou; source release 20261130_OB_ADR_csv.zip.
+- WORKFLOW PUBLISHED 46604: one V5 INSERT; source_record_id 9708; 8 facts; 7 languages; 8/8 complete locations; 17 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. Physical serving branch Jablonec nad Nisou 4 is at Želivského 5050/2 in Rýnovice; RÚIAN postcode area remains Mšeno nad Nisou. 2026-12-10.
