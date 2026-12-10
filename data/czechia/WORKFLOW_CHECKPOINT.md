@@ -5,7 +5,7 @@
 ## Current state
 
 - Current postcode: 47128
-- Phase: PUBLISHED — 47112–47121 published and read-back verified; next 47123.
+- Phase: PUBLISHED — 47117, 47118, 47121, 47123 and 47124 re-verified in Supabase/Neon (one matching V5 row each; exact JSONB hash PASS); 47125–47126 verified; 47127 approved same-source UPDATE-in-place completed; next 47128.
 - 46849 Kořenov: explicit user-approved UPDATE-in-place completed; existing Neon V5 row retained (no INSERT/DELETE), source_record_id 9731; 6 facts, 7 languages, 6/6 complete locations, 16 sources; exact JSONB source-to-target equality PASS; workflow_status published; content_version 5; created_at preserved; updated_at synchronized to Supabase.
 - Supabase: ID 9731; status validated; 6 facts; 7 languages; current additional facts include Riedelova přádelna bavlny and Drážní vodárna Kořenov.
 - Neon: exactly one row; source_record_id 9731; workflow_status published; content_version 5; 6 facts; JSONB equality PASS after approved UPDATE-in-place. 46850: exactly one row; source_record_id 9732; workflow_status published; content_version 5; 6 facts; JSONB equality PASS.
