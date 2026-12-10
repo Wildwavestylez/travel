@@ -4,15 +4,13 @@
 
 ## Current state
 
-- Current postcode: 46847
-- Phase: SUPABASE_VALIDATED; Muse publication gate pending.
-- Last fully published postcode: 46846.
-- Supabase target: ID 9729; country_code CZ; postal_code 46847; city Zlatá Olešnice; status validated; 8 facts; 7 languages; 8/8 complete locations; 8 sources; full schema-shape/enum/ID validation PASS; targeted Supabase read-back PASS.
-- RÚIAN 2026-11-30 inventory: 411 address points in municipality Zlatá Olešnice; municipality parts Lhotka, Stanový and Zlatá Olešnice. Návarov is outside this postcode inventory; its address records use 46822.
-- Serving post office 46847 verified by Česká pošta at Zlatá Olešnice 196.
-- Neon pre-publication check: no row for postcode 46847; exact pre-insert collision check to be repeated immediately before V5 INSERT.
-- Next step: Muse CONTINUE TO NEON for this exact postcode; then V5 INSERT and targeted Neon read-back according to Prompt_neon.md.
-- Sequence: previous 46846; current 46847; next 46848.
+- Current postcode: 46848
+- Phase: READY_FOR_REWORK.
+- Last fully published postcode: 46847.
+- Latest publication: 46847; Supabase ID 9729; one V5 INSERT; 8 facts; 7 languages; 8/8 complete locations; 8 sources; full schema-shape/enum/ID validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision.
+- Current geographic scope just completed: Zlatá Olešnice postal area 46847 (411 RÚIAN address points; Lhotka, Stanový, Zlatá Olešnice; Návarov excluded as 46822).
+- Next step: verify the exact existing Supabase row and Neon collision state for 46848, then perform its full rework according to prompt_rework.md.
+- Sequence: previous 46847; current 46848; next 46849.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
 - Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
@@ -306,3 +304,4 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SCHEMA_ID_CORRECTION 46845: Supabase ID 9727 and existing Neon V5 row updated in place only; all fact IDs and all 7 translation IDs normalized to fact_001…fact_008; full schema-shape/enum/ID validation PASS; exact JSONB equality and Neon read-back PASS; no additional INSERT. 2026-12-10.
 - WORKFLOW SCHEMA_ID_CORRECTION 46846: Supabase ID 9728 and existing Neon V5 row updated in place only; all fact IDs and all 7 translation IDs normalized to fact_001…fact_006; full schema-shape/enum/ID validation PASS; exact JSONB equality and Neon read-back PASS; no additional INSERT. 2026-12-10.
 - WORKFLOW SUPABASE_VALIDATED 46847: source_record_id 9729; 8 facts; 7 languages; 8/8 complete locations; 8 sources; full schema-shape/enum/ID validation PASS; targeted Supabase read-back PASS; post office 46847 confirmed at Zlatá Olešnice 196; Návarov excluded because its addresses use 46822. 2026-12-10.
+- WORKFLOW PUBLISHED 46847: one V5 INSERT; source_record_id 9729; 8 facts; 7 languages; 8/8 complete locations; 8 sources; full schema-shape/enum/ID validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
