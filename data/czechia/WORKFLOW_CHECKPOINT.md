@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 43114
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 43111.
+- Phase: PUBLISHED
+- Last fully published postcode: 43114.
 - Supabase target: ID 9598; country_code CZ; postal_code 43004; status validated; data_version 1; existing content has 3 facts; rework in progress.
 - Sequence: previous 43111; current 43114; next 43115 (verified in sequence.json; exact occurrence and order confirmed).
 - Postal administration: Czech Post office 43003 (Chomutov 3), Jiráskova 5338, Chomutov; district null; county Chomutov; state Ústecký kraj. RÚIAN inventory 2026-11-30 confirms 2,509 address points in Chomutov.
@@ -17,8 +17,8 @@
 - Coverage: Chomutovské experimenty and maisonette housing; post-war planned replacement city and Březenecká master plan; Písečná and Zahradní urban expansion; Miroslav Houra's 1982 glass mosaic at Krystal; former cinema Kolčugino/Evropa and local cultural-centre initiative.
 - Coverage: Strupčice church and lapidarium; Hošnice statues, Trinity column, crucifix and restored Pürkner cross; Okořín Trinity column; Sušany St Mark church and sculpture; mining history and Strupčice brickworks.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43114 after rework PASS and Supabase read-back.
-- Neon publication: pending; exact target absence to be rechecked immediately before insert.
-- Neon targeted read-back: pending.
+- Neon publication: exactly one V5 INSERT for postcode 43114 and source_record_id 9602; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 9 facts; 7 languages; 9 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
 
 ## Allowed phase values
 
@@ -44,6 +44,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- 43114: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9602; workflow_status published; content_version 5; 9 facts; 7 languages; 9 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
 - 43111: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9601; workflow_status published; content_version 5; 12 facts; 7 languages; 12 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
