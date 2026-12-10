@@ -8,7 +8,7 @@
 - Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 43513.
 - Supabase target: ID 9630; country_code CZ; postal_code 43521; status validated; data_version 1; 7 facts; 7 languages; 7/7 complete locations; full schema validation and targeted Supabase read-back PASS.
-- Sequence: previous 43513; current 43521; next 43522 (completed batch: 43191, 43201, 43401, 43501, 43502; active batch: 43511, 43513, 43521, 43522, 43524). 43511 and 43513 rework and V5 publication passed; 43521 rework in progress.
+- Sequence: previous 43513; current 43521; next 43522 (completed batch: 43191, 43201, 43401, 43501, 43502; active batch: 43511, 43513, 43521, 43522, 43524). 43511 and 43513 rework and V5 publication passed; 43521 rework PASS; WORKFLOW: CONTINUE TO NEON.
 - Postal administration: Česká pošta 43521 Obrnice, Mírová 171, Obrnice; district null; county Most; state Ústecký kraj. Postal office serves Obrnice and České Zlatníky; Chanov excluded.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
