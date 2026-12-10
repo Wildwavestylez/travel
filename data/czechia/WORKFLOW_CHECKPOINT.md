@@ -5,12 +5,14 @@
 ## Current state
 
 - Current postcode: 46849
-- Phase: REWORK_IN_PROGRESS.
+- Phase: SUPABASE_VALIDATED; Muse publication gate pending.
 - Last fully published postcode: 46848.
-- Supabase target: ID 9731; country_code CZ; postal_code 46849; city Kořenov; status placeholder; empty content; data_version 1.
-- RÚIAN 2026-11-30 inventory: 270 address points in municipality Kořenov; current CSV row identifies the Kořenov settlement scope.
-- Neon pre-rework check: no row for postcode 46849.
-- Next step: verify the exact RÚIAN parts and serving post office; research, seven-language record, schema validation, Supabase update/read-back, then Muse publication gate.
+- Supabase target: ID 9731; country_code CZ; postal_code 46849; city Kořenov; status validated; 4 facts; 7 languages; 4/4 complete locations; 12 sources; full schema-shape/enum/ID validation PASS; targeted Supabase read-back PASS.
+- RÚIAN 2026-11-30 inventory: 270 address points in municipality part Kořenov.
+- Serving post office 46849 verified by Česká pošta at Kořenov 480; municipality also lists a Partner outlet at Dolní Kořenov 905.
+- Geographic scope: include Kořenov only; Polubný, Příchovice, Rejdice and Jizerka have separate postal codes. Tesařovská chapel and Polubný attractions belong to 46850, not this record.
+- Neon pre-publication check: no row for postcode 46849; exact pre-insert collision check to be repeated immediately before V5 INSERT.
+- Next step: Muse CONTINUE TO NEON for this exact postcode; then V5 INSERT and targeted Neon read-back according to Prompt_neon.md.
 - Sequence: previous 46848; current 46849; next 46850.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
 - Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
@@ -309,3 +311,4 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SUPABASE_VALIDATED 46848: source_record_id 9730; 6 facts; 7 languages; 6/6 complete locations; 13 sources; full schema-shape/enum/ID validation PASS; targeted Supabase read-back PASS; RÚIAN 383 address points in Příchovice and Rejdice; former Příchovice collection point recorded as closed from 2023-07-01. 2026-12-10.
 - WORKFLOW SCHEMA_ID_CORRECTION 46844: Supabase ID 9726 and existing Neon V5 row updated in place only; all 11 fact IDs and all 7 translation IDs normalized to fact_001…fact_011; full schema-shape/enum/ID validation PASS; exact JSONB equality and Neon read-back PASS; no additional INSERT. 2026-12-10.
 - WORKFLOW PUBLISHED 46848: one V5 INSERT; source_record_id 9730; 6 facts; 7 languages; 6/6 complete locations; 13 sources; full schema-shape/enum/ID validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
+- WORKFLOW SUPABASE_VALIDATED 46849: source_record_id 9731; 4 facts; 7 languages; 4/4 complete locations; 12 sources; full schema-shape/enum/ID validation PASS; targeted Supabase read-back PASS; RÚIAN 270 address points in the Kořenov municipality part; official post office 46849 at Kořenov 480 confirmed. 2026-12-10.
