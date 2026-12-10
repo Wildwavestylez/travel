@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 43143
-- Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 43141.
+- Phase: PUBLISHED
+- Last fully published postcode: 43143.
 - Supabase target: ID 9607; country_code CZ; postal_code 43143; status validated; data_version 4; 6 facts.
 - Sequence: previous 43141; current 43143; next 43144 (verified in sequence.json; exact occurrence and order confirmed).
 - Postal administration: Czech Post branch 43143 at Hrušovany č.p. 15; district null; county Chomutov; state Ústecký kraj.
@@ -16,8 +16,8 @@
 - Batch coverage: 43004 – Březenecká experimental housing, 1965 master plan, mosaic at Krystal, cinema Evropa; 43101 – Spořice church, Christ the Saviour column, wartime history and archaeology; 43102 – Lideň and Vysoká chapels, Zelená monuments, lime tree and Skřivánčí vrch lookout; 43111 – Jirkov, Březenec, Jindřišská, Vinařice, Otvice, Všestudy, Drmaly, Pyšná, Nový Žeberk, Pesvice and Zaječice.
 - Coverage: Hrušovany medieval and early modern history, vanished castle and church, St Roch statue, Hans Kudlich memorial and 1675 wayside shrine; Vysočany lost settlement, St Wenceslas church and 1795 Marian column.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43143 after rework PASS and Supabase read-back.
-- Neon publication: pending for 43143; no write performed yet.
-- Neon targeted read-back: pending for 43143.
+- Neon publication: exactly one V5 INSERT for postcode 43143 and source_record_id 9607; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 6 facts; 7 languages; 6 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
 
 ## Allowed phase values
 
@@ -43,6 +43,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- 43143: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9607; workflow_status published; content_version 5; 6 facts; 7 languages; 6 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
 - 43141: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9606; workflow_status published; content_version 5; 7 facts; 7 languages; 7 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
