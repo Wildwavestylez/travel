@@ -4,18 +4,18 @@
 
 ## Current state
 
-- Current postcode: 41804
+- Current postcode: 41901
 - Phase: PUBLISHED
-- Last fully published postcode: 41804.
-- Supabase target: ID 9594; country_code CZ; postal_code 41804; status validated; data_version 1; updated_at 2026-12-10 02:21:26.044533+00.
-- Sequence: previous 41801; current 41804; next 41901 (verified in sequence.json; exact occurrence and order confirmed).
-- Postal administration: Bílina (historical delivery office Bílina 4), district Teplické Předměstí; county Teplice; state Ústecký kraj. Geographic scope: municipalities Hrobčice, Lukov, Měrunice and Světec. RÚIAN inventory 2026-11-30 confirms 814 address points across 13 municipal parts: Chotějovice, Chouč, Kučlín, Lukov, Mirošovice, Mrzlice, Mukov, Měrunice, Razice, Tvrdín, Červený Újezd, Štěpánov and Žichov.
-- Rework PASS: 14 facts; all 7 language sets complete and ID/order aligned; all 14 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
-- Coverage: Mukov Church of St Procopius; Mrzlice Church of St James; Chouč Church of St Catherine; Mirošovice Church of St Lawrence; medieval Měrunice and Žichov settlements and fortifications; Granátka garnet mining; Lukov and Štěpánov history; relocated Chotějovice and the 1911 denar hoard; Měrunice Church of St Stanislaus and memorial trees; Mirošovice Renaissance chateau; Světec Romanesque church and former convent; Mukov memorial to US airmen; Trupelník fossil reserve; Hradišťanská louka and Celtic hillfort ramparts.
-- Geographical quality: fact_005 uses an area-representative point in Žichov for the linked medieval settlement story; fact_008 uses the representative centre of present-day Chotějovice as an orientation point for the relocated-village story. Trupelník and Hradišťanská louka use AOPK representative points; all other fact locations are exact or approximate verified object points. Legacy fact_006 map_category normalized to the controlled value nature.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 41804 under the user's instruction after rework PASS and Supabase read-back.
-- Neon publication: exactly one V5 INSERT for postcode 41804 and source_record_id 9594; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 14 facts; 7 languages; 14 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
+- Last fully published postcode: 41901.
+- Supabase target: ID 9595; country_code CZ; postal_code 41901; status validated; data_version 1; updated_at 2026-12-10 02:26:03.135918+00.
+- Sequence: previous 41804; current 41901; next 43001 (verified in sequence.json; exact occurrence and order confirmed).
+- Postal administration: Czech Post office 41901 at Osecká 1531, Duchcov; district null; county Teplice; state Ústecký kraj. Geographic scope: municipalities Duchcov and Mikulov. RÚIAN inventory 2026-11-30 confirms 1,607 address points across the two municipal parts Duchcov and Mikulov.
+- Rework PASS: 13 facts; all 7 language sets complete and ID/order aligned; all 13 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
+- Coverage: Duchcov Chateau and Casanova; Annunciation church and Reiner fresco pavilion; medieval town and fortifications; Mikulov silver mining and Lehnschafter mine; St Nicholas Church; Mikulov railway tunnel and Moldava mountain railway; Buky na Bouřňáku nature monument; Duchcov Viaduct and the 1931 hunger march; St Barbara's Chapel and Casanova burial tradition; Art Nouveau Evangelical Church and Owl Tower; HIKO / Children's Vehicle Factory industrial heritage.
+- Geographical quality: new viaduct fact points to the relocated memorial in the chateau park, not the original bridge location; the St Barbara chapel and Owl Tower use verified GPS points; the former HIKO/TDV factory uses an approximate representative point for its historic industrial site. Existing Mikulov tunnel location type normalized to railway_heritage_site.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 41901 under the user's instruction after rework PASS and Supabase read-back.
+- Neon publication: exactly one V5 INSERT for postcode 41901 and source_record_id 9595; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 13 facts; 7 languages; 13 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
 
 ## Allowed phase values
 
@@ -41,6 +41,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- 41901: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9595; workflow_status published; content_version 5; 13 facts; 7 languages; 13 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
 - 41804: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9594; workflow_status published; content_version 5; 14 facts; 7 languages; 14 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
