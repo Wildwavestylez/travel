@@ -5,9 +5,9 @@
 ## Current state
 
 - Current postcode: 43942
-- Phase: PUBLISHED
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 43931.
-- Supabase target: ID 9660; country_code CZ; postal_code 43931; status validated; data_version 1; 6 facts; 7 languages; 6/6 complete locations; full schema.json validation and targeted Supabase read-back PASS.
+- Supabase target: ID 9661; country_code CZ; postal_code 43942; status placeholder; data_version 1; content empty; rework not yet started.
 - Sequence: previous 43931; current 43942; next 43949 (completed batches: 43191, 43201, 43401, 43501, 43502; 43511, 43513, 43521, 43522, 43524; 43526, 43532, 43533, 43542, 43543; 43545, 43546, 43547, 43601, 43603; 43801, 43901, 43902, 43903, 43904; 43905, 43906, 43907, 43908, 43909; 43914, 43915, 43921, 43922, 43923; active batch: 43924, 43926, 43931, 43942, 43949). 43511, 43513, 43521, 43522, 43524, 43526, 43532, 43533, 43542, 43543, 43545, 43546, 43547, 43601, 43603, 43801, 43901, 43902, 43903, 43904, 43905, 43906, 43907, 43908, 43909, 43914, 43915, 43921, 43922, 43923, 43924, 43926 and 43931 rework and V5 publication verified; 43910 is not present in sequence.json; continue with 43942.
 - Postal administration: Česká pošta / Balíkovna 43931, Měcholupy; city Měcholupy; district null; county Louny; state Ústecký kraj. RÚIAN 43931: 173 address points in Měcholupy.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
