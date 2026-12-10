@@ -4,8 +4,8 @@
 
 ## Current state
 
-- Current postcode: 47001
-- Phase: PUBLISHED — 46849, 46850, 46851, 46861 and 46871 verified; next 47001.
+- Current postcode: 47103
+- Phase: PUBLISHED — batch 47001, 47002, 47006, 47101 and 47102 verified; next 47103.
 - 46849 Kořenov: explicit user-approved UPDATE-in-place completed; existing Neon V5 row retained (no INSERT/DELETE), source_record_id 9731; 6 facts, 7 languages, 6/6 complete locations, 16 sources; exact JSONB source-to-target equality PASS; workflow_status published; content_version 5; created_at preserved; updated_at synchronized to Supabase.
 - Supabase: ID 9731; status validated; 6 facts; 7 languages; current additional facts include Riedelova přádelna bavlny and Drážní vodárna Kořenov.
 - Neon: exactly one row; source_record_id 9731; workflow_status published; content_version 5; 6 facts; JSONB equality PASS after approved UPDATE-in-place. 46850: exactly one row; source_record_id 9732; workflow_status published; content_version 5; 6 facts; JSONB equality PASS.
@@ -15,9 +15,14 @@
 - 46851 Smržovka: Supabase ID 9733; 7 facts; 7 languages; 7/7 complete locations; 18 sources; full schema-shape/enum/ID validation PASS (`fact_001`–`fact_007`); Supabase targeted read-back PASS; exactly one V5 INSERT; Neon targeted read-back PASS; exact JSONB equality PASS; created_at and updated_at match source; workflow_status published; content_version 5.
 - 46861 Desná: Supabase ID 9734; 6 facts; 7 languages; 6/6 complete locations; 13 sources; schema ID/shape/enum and translation validation PASS; Supabase read-back PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published.
 - 46871 Lučany nad Nisou: Supabase ID 9735; 6 facts; 7 languages; 6/6 complete locations; 16 sources; schema ID/shape/enum and translation validation PASS; Supabase read-back PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published. Excluded Slovanka and Horní Maxov church from this PSČ because those addresses are 46844, not 46871.
-- Sequence resumes at 47001 after verified publication of 46871.
+- Sequence resumes at 47103 after verified publication of 47102.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46871; current 47001; next 47002; completed batch: 46849, 46850, 46851, 46861, 46871 (5/5), 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
+- 47001 Česká Lípa: Supabase ID 9736; 7 facts; 7 languages; 7/7 complete locations; 14 sources; schema ID/shape/enum and translation validation PASS; Muse gate PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published.
+- 47002 Česká Lípa 2: Supabase ID 9737; 6 facts; 7 languages; 6/6 complete locations; 10 sources; schema ID/shape/enum and translation validation PASS; Muse gate PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published.
+- 47006 Česká Lípa 6: Supabase ID 9738; 4 facts; 7 languages; 4/4 complete locations; 10 sources; schema ID/shape/enum and translation validation PASS; Muse gate PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published.
+- 47101 Zahrádky: Supabase ID 9739; 7 facts; 7 languages; 7/7 complete locations; 17 sources; schema ID/shape/enum and translation validation PASS; Muse gate PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published.
+- 47102 Stvolínky: Supabase ID 9740; 7 facts; 7 languages; 7/7 complete locations; 17 sources; schema ID/shape/enum and translation validation PASS; Muse gate PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published.
+- Sequence: previous 47102; current 47103; next 47104; completed batch 47001, 47002, 47006, 47101, 47102 (5/5), 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
