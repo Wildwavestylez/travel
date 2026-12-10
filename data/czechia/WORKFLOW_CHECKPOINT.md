@@ -4,8 +4,8 @@
 
 ## Current state
 
-- Current postcode: 43401
-- Phase: PUBLISHED
+- Current postcode: 43501
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 43401.
 - Supabase target: ID 9625; country_code CZ; postal_code 43401; status validated; data_version 1; 23 facts; 7 languages; 23/23 complete locations; targeted Supabase read-back and schema PASS.
 - Sequence: previous 43201; current 43401; next 43501 (active user-authorized batch: 43191, 43201, 43401, 43501, 43502). BLOCKED: existing Neon V5 row for 43401 has 21 facts; expanded Supabase source has 23. Do not overwrite Neon or begin 43501 without user decision.
