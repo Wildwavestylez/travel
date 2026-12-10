@@ -4,19 +4,20 @@
 
 ## Current state
 
-- Current postcode: 41742
+- Current postcode: 41752
 - Phase: PUBLISHED
-- Last fully published postcode: 41742.
-- Supabase target: ID 9581; country_code CZ; postal_code 41742; status validated; data_version 1.
-- Sequence: previous 41741; current 41742; next 41752 (verified in sequence.json; sequence/groups exact-set and uniqueness checks PASS).
-- Area: Krupka, Ústecký kraj, okres Teplice; RÚIAN reference row: 2,046 address points; parts Bohosudov, Krupka, Maršov, Nové Modlany, Soběchleby and Unčín.
-- Rework PASS: 15 facts; all 7 language sets complete and ID/order aligned; schema/structural checks PASS; all 15 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
-- Coverage: pilgrimage basilica and Jesuit school; Prokopka death-march memorial; lower cableway station; Calvary and Holy Sepulchre chapel; Kotelní pond and Hálka trail; Soběchleby chapel; Jesuit residence and Old Monastery; Starý Dvůr; St Procopius statue in Maršov; Nové Modlany workers' colony; Soběchleby brewery and textile manufactory; Herta Lindner memorial; Kozí dráha railway stop.
-- Supabase targeted read-back: PASS for exact row ID 9581; status validated; 15 facts; 7 language sets; 0 location issues; structural/schema checks PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly self-issued in this conversation for exact postcode 41742 after all rework gates passed.
-- Neon exact pre-check: 0 rows for postcode 41742 or source_record_id 9581.
-- Neon publication: exactly one V5 INSERT for postcode 41742 and source_record_id 9581; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 15 facts; 7 languages; 15 complete locations; exact full JSONB source-to-target equality PASS; source timestamps match to microsecond precision. Publication COMPLETE.
+- Last fully published postcode: 41752.
+- Supabase target: ID 9582; country_code CZ; postal_code 41752; status validated; data_version 1.
+- Sequence: previous 41742; current 41752; next 41753 (verified in sequence.json; exact occurrence and order confirmed).
+- Area: Hostomice nad Bílinou, Ústecký kraj, okres Teplice; RÚIAN reference row: 280 address points in the single municipality part Hostomice.
+- Rework PASS: 7 facts; all 7 language sets complete and ID/order aligned; schema/structural checks PASS; all 7 fact locations complete; 0 null/missing/incomplete locations; every fact has one allowed map_category.
+- Coverage: Husův vrch protected steppe and spring pheasant's-eye; Late Bronze Age settlement and distinctive Hostomice bronze buttons; paleontological finds from mining and brickmaking; corrected first documented written mention (15th century) and local Hussite participation at Želenice; 19th-century glassworks, brickyards and open-cast coal mining; demolished square chapel (1912–1944); railway stop and line 131 history.
+- Supabase targeted read-back: PASS for exact row ID 9582; status validated; 7 facts; 7 language sets; 0 location issues; schema and enum checks PASS.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly self-issued in this conversation for exact postcode 41752 after all rework gates passed.
+- Neon exact pre-check: 0 rows for postcode 41752 or source_record_id 9582.
+- Neon publication: exactly one V5 INSERT for postcode 41752 and source_record_id 9582; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 7 facts; 7 languages; 7 complete locations; exact full JSONB source-to-target equality PASS; source timestamps match to microsecond precision. Publication COMPLETE.
+
 ## Allowed phase values
 
 - IDLE
@@ -42,6 +43,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
+- 41752: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9582; workflow_status published; content_version 5; 7 facts; 7 languages; 7 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41742: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9581; workflow_status published; content_version 5; 15 facts; 7 languages; 15 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41741: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9580; workflow_status published; content_version 5; 12 facts; 7 languages; 12 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41731: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9579; workflow_status published; content_version 5; 8 facts; 7 languages; 8 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
