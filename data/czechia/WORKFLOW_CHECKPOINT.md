@@ -4,8 +4,8 @@
 
 ## Current state
 
-- Current postcode: 47155
-- Phase: PUBLISHED — 47154 Cvikov independently validated and published; next 47155.
+- Current postcode: 47156
+- Phase: PUBLISHED — 47155 Kunratice u Cvikova validated and published; next 47156.
 - 46849 Kořenov: explicit user-approved UPDATE-in-place completed; existing Neon V5 row retained (no INSERT/DELETE), source_record_id 9731; 6 facts, 7 languages, 6/6 complete locations, 16 sources; exact JSONB source-to-target equality PASS; workflow_status published; content_version 5; created_at preserved; updated_at synchronized to Supabase.
 - Supabase: ID 9731; status validated; 6 facts; 7 languages; current additional facts include Riedelova přádelna bavlny and Drážní vodárna Kořenov.
 - Neon: exactly one row; source_record_id 9731; workflow_status published; content_version 5; 6 facts; JSONB equality PASS after approved UPDATE-in-place. 46850: exactly one row; source_record_id 9732; workflow_status published; content_version 5; 6 facts; JSONB equality PASS.
@@ -46,7 +46,8 @@
 - 47107 Žandov: Supabase ID 9745; 6 facts; 7 languages; 6/6 complete locations; 14 sources; schema ID/shape/enum and translation validation PASS; Muse gate PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published.
 - 47153 Svojkov: Supabase ID 9766; validated; 7 facts; 7 languages; 7/7 complete locations; 20 sources; schema ID/shape/enum/location/source/translation/verification validation PASS; exactly one matching Neon row, source_record_id 9766; workflow_status published; content_version 5; exact JSONB equality PASS; created_at and updated_at match source; no new INSERT or UPDATE.
 - 47154 Cvikov / Cvikov I / Cvikov II / Drnovec: Supabase ID 9767; 7 facts; 7 languages; 7/7 complete locations; 18 sources; schema ID/shape/enum/location/source/translation/verification validation PASS; Supabase exact JSONB read-back PASS; no Neon row at pre-insert check; exactly one V5 INSERT; Neon targeted read-back PASS; exact JSONB equality PASS; created_at and updated_at match source; workflow_status published; content_version 5.
-- Sequence: previous 47154; current 47155; next 47156; 47103, 47104, 47105, 47106, 47107 (5/5 published); 47108 and 47111 verified already published; 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
+- 47155 Kunratice u Cvikova: Supabase ID 9768; 8 facts; 7 languages; 8/8 complete locations; 18 sources; schema ID/shape/enum/location/source/translation/verification validation PASS; Supabase exact JSONB read-back PASS; no Neon row at pre-insert check; exactly one V5 INSERT; Neon targeted read-back PASS; exact JSONB equality PASS; created_at and updated_at match source; workflow_status published; content_version 5.
+- Sequence: previous 47155; current 47156; next 47157; batch 47152–47155 verified 4/5; 47103, 47104, 47105, 47106, 47107 (5/5 published); 47108 and 47111 verified already published; 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
