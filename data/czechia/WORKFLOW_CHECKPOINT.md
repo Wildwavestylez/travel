@@ -4,13 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46846
-- Phase: SUPABASE_VALIDATED; Muse publication gate pending.
-- Last fully published postcode: 46845.
-- Supabase target: ID 9728; country_code CZ; postal_code 46846; city Plavy; status validated; 6 facts; 7 languages; 6/6 complete locations; 14 sources; schema/self-check/targeted read-back PASS. RÚIAN inventory: 361 address points in municipality Plavy; municipality parts Haratice and Plavy.
-- Neon pre-publication check: no row for postcode 46846; exact pre-insert collision check to be repeated immediately before V5 INSERT.
-- Next step: Muse CONTINUE TO NEON for this exact postcode; then V5 INSERT and targeted Neon read-back according to Prompt_neon.md.
-- Sequence: previous 46845; current 46846; next 46847.
+- Current postcode: 46847
+- Phase: READY_FOR_REWORK.
+- Last fully published postcode: 46846.
+- Latest publication: 46846; Supabase ID 9728; one V5 INSERT; 6 facts; 7 languages; 6/6 complete locations; 14 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision.
+- Next step: verify the exact existing Supabase row and Neon collision state for 46847, then perform its full rework according to prompt_rework.md.
+- Sequence: previous 46846; current 46847; next 46848.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
 - Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
@@ -300,3 +299,4 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SUPABASE_VALIDATED 46845: source_record_id 9727; 8 facts; 7 languages; 8/8 complete locations; 21 sources; schema/self-check and targeted Supabase read-back PASS; no Neon row at pre-rework check; corrected source URL verified. 2026-12-10.
 - WORKFLOW PUBLISHED 46845: one V5 INSERT; source_record_id 9727; 8 facts; 7 languages; 8/8 complete locations; 21 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - WORKFLOW SUPABASE_VALIDATED 46846: source_record_id 9728; 6 facts; 7 languages; 6/6 complete locations; 14 sources; schema/self-check and targeted Supabase read-back PASS; no Neon row at pre-rework check. 2026-12-10.
+- WORKFLOW PUBLISHED 46846: one V5 INSERT; source_record_id 9728; 6 facts; 7 languages; 6/6 complete locations; 14 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
