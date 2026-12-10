@@ -4,20 +4,20 @@
 
 ## Current state
 
-- Current postcode: 43121
+- Current postcode: 43132
 - Phase: SUPABASE_VALIDATED
-- Last fully published postcode: 43115.
-- Supabase target: ID 9604; country_code CZ; postal_code 43121; status validated; data_version 3; 8 facts.
-- Sequence: previous 43115; current 43121; next 43132 (verified in sequence.json; exact occurrence and order confirmed).
-- Postal administration: Czech Post Partner 43121 at Boleboř č.p. 57; district null; county Chomutov; state Ústecký kraj.
-- RÚIAN 2026-11-30 inventory: 269 address points; municipality Boleboř; parts Boleboř, Orasín and Svahová.
-- Rework PASS: 43121 – 8 facts; all 7 language sets complete and ID/order aligned; all 8 fact locations complete; 0 null/missing/incomplete locations; schema PASS; targeted Supabase read-back PASS.
+- Last fully published postcode: 43121.
+- Supabase target: ID 9605; country_code CZ; postal_code 43132; status validated; data_version 2; 7 facts.
+- Sequence: previous 43121; current 43132; next 43141 (verified in sequence.json; exact occurrence and order confirmed).
+- Postal administration: Czech Post collection point 43132 at Kalek č.p. 24; district null; county Chomutov; state Ústecký kraj.
+- RÚIAN 2026-11-30 inventory: 184 address points; municipality Kalek; parts Jindřichova Ves, Kalek and Načetín.
+- Rework PASS: 43132 – 7 facts; all 7 language sets complete and ID/order aligned; all 7 fact locations complete; 0 null/missing/incomplete locations; schema PASS; targeted Supabase read-back PASS.
 - RÚIAN 2026-11-30 batch scope: 43004 – 552 addresses in Chomutov; 43101 – 529 in Spořice; 43102 – 281 in Málkov (Lideň, Vysoká, Zelená); 43111 – 4,371 across Jirkov, Otvice, Pesvice, Vrskmaň, Vysoká Pec and Všestudy; 43114 – 418 in Strupčice (Hošnice, Okořín, Strupčice, Sušany).
 - Batch coverage: 43004 – Březenecká experimental housing, 1965 master plan, mosaic at Krystal, cinema Evropa; 43101 – Spořice church, Christ the Saviour column, wartime history and archaeology; 43102 – Lideň and Vysoká chapels, Zelená monuments, lime tree and Skřivánčí vrch lookout; 43111 – Jirkov, Březenec, Jindřišská, Vinařice, Otvice, Všestudy, Drmaly, Pyšná, Nový Žeberk, Pesvice and Zaječice.
-- Coverage: Boleboř’s timber-framed houses and lost church; Orasín crafts, mills and chapel; Svahová mining and chapel; St Donatus statue; Helenčiny waterfalls and Kočičí skála.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43121 after rework PASS and Supabase read-back.
-- Neon publication: pending for 43121; no write performed yet.
-- Neon targeted read-back: pending for 43121.
+- Coverage: Kalek church and chapel; Načetín ore mining, nail factory, St Hubert chapel and WWII labour-camp history; Jindřichova Ves chapel and settlement history; Gabrielina Huť and protected beech/maple woodland.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43132 after rework PASS and Supabase read-back.
+- Neon publication: pending for 43132; no write performed yet.
+- Neon targeted read-back: pending for 43132.
 
 ## Allowed phase values
 
@@ -43,6 +43,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- 43121: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9604; workflow_status published; content_version 5; 8 facts; 7 languages; 8 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
 - 43115: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9603; workflow_status published; content_version 5; 6 facts; 7 languages; 6 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
