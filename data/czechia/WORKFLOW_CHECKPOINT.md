@@ -5,13 +5,13 @@
 ## Current state
 
 - Current postcode: 46847
-- Phase: REWORK_IN_PROGRESS.
+- Phase: SUPABASE_VALIDATED; Muse publication gate pending.
 - Last fully published postcode: 46846.
-- Latest publications 46845 and 46846 remain single V5 INSERTs each. Their fact IDs were normalized in place to the required fact_001… pattern in both Supabase and Neon using UPDATE only; no additional INSERTs. Full schema-shape/enum/ID validation now PASS; 7-language alignment, complete locations, exact JSONB equality and Neon read-back PASS.
-- Supabase target for current postcode: ID 9729; country_code CZ; postal_code 46847; city Zlatá Olešnice; status placeholder; empty content; data_version 1.
-- RÚIAN 2026-11-30 inventory: 411 address points in municipality Zlatá Olešnice; municipality parts Lhotka, Stanový and Zlatá Olešnice. Návarov is outside this postal-code inventory and is not to be included.
-- Neon pre-rework check: no row for postcode 46847.
-- Next step: verify the serving post office and geographic scope; research, seven-language record, schema validation, Supabase update/read-back, then Muse publication gate.
+- Supabase target: ID 9729; country_code CZ; postal_code 46847; city Zlatá Olešnice; status validated; 8 facts; 7 languages; 8/8 complete locations; 8 sources; full schema-shape/enum/ID validation PASS; targeted Supabase read-back PASS.
+- RÚIAN 2026-11-30 inventory: 411 address points in municipality Zlatá Olešnice; municipality parts Lhotka, Stanový and Zlatá Olešnice. Návarov is outside this postcode inventory; its address records use 46822.
+- Serving post office 46847 verified by Česká pošta at Zlatá Olešnice 196.
+- Neon pre-publication check: no row for postcode 46847; exact pre-insert collision check to be repeated immediately before V5 INSERT.
+- Next step: Muse CONTINUE TO NEON for this exact postcode; then V5 INSERT and targeted Neon read-back according to Prompt_neon.md.
 - Sequence: previous 46846; current 46847; next 46848.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
 - Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
@@ -305,3 +305,4 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46846: one V5 INSERT; source_record_id 9728; 6 facts; 7 languages; 6/6 complete locations; 14 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - WORKFLOW SCHEMA_ID_CORRECTION 46845: Supabase ID 9727 and existing Neon V5 row updated in place only; all fact IDs and all 7 translation IDs normalized to fact_001…fact_008; full schema-shape/enum/ID validation PASS; exact JSONB equality and Neon read-back PASS; no additional INSERT. 2026-12-10.
 - WORKFLOW SCHEMA_ID_CORRECTION 46846: Supabase ID 9728 and existing Neon V5 row updated in place only; all fact IDs and all 7 translation IDs normalized to fact_001…fact_006; full schema-shape/enum/ID validation PASS; exact JSONB equality and Neon read-back PASS; no additional INSERT. 2026-12-10.
+- WORKFLOW SUPABASE_VALIDATED 46847: source_record_id 9729; 8 facts; 7 languages; 8/8 complete locations; 8 sources; full schema-shape/enum/ID validation PASS; targeted Supabase read-back PASS; post office 46847 confirmed at Zlatá Olešnice 196; Návarov excluded because its addresses use 46822. 2026-12-10.
