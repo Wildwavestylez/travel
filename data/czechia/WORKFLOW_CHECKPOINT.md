@@ -5,17 +5,18 @@
 ## Current state
 
 - Current postcode: 41763
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 41762.
-- Last confirmed operation: Supabase targeted read-back PASS for postcode 41763/source row ID 9588; status validated; 9 facts; 7 aligned language sets; 9 complete fact locations; JSON Schema validation PASS; 0 location issues.
-- Supabase target: ID 9588; country_code CZ; postal_code 41763; status validated; data_version 1.
+- Phase: PUBLISHED
+- Last fully published postcode: 41763.
+- Last confirmed operation: Neon exact read-back PASS for postcode 41763/source_record_id 9588; V5 published; 9 facts; 7 languages; 9 complete locations; exact full JSONB equality and source timestamps match.
+- Supabase target: ID 9588; country_code CZ; postal_code 41763; status validated; data_version 1; rework complete with 9 facts, 7 aligned languages, 9 complete locations, 0 location issues; schema/enum/translation checks PASS.
 - Sequence: previous 41762; current 41763; next 41765 (verified in sequence.json; exact occurrence and order confirmed).
 - Area: Žalany, Ústecký kraj, okres Teplice. RÚIAN inventory feed 2026-12-01: 185 address points; municipality/municipality part Žalany. Česká pošta confirms serving outlet 41763 at Pražská 48, Žalany.
 - Rework PASS: 9 facts; all 7 language sets complete and ID/order aligned; all 9 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
 - Coverage: Chapel of Saints Fabian and Sebastian; Victory Christ column; Havel Žalanský-Phaëthon; farmstead No. 17; prehistoric settlement and Slavic cemetery; farmstead No. 101; medieval/early modern village history and 1646 storm; Lovosice–Teplice railway and Žalany stops; Žalany's institutional link to the Teplice Jewish religious community. Lelov-only Chapel of St Adalbert, farmstead No. 3 and Joseph II memorial excluded from this postcode.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 41763 under the user's instruction.
 - Neon exact pre-check: 0 rows for postcode 41763 or source_record_id 9588.
-- Neon target schema inspected: required V5 columns and constraints confirmed; postcode PK and source_record_id unique.
+- Neon publication: exactly one V5 INSERT for postcode 41763 and source_record_id 9588; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 9 facts; 7 languages; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
 
 ## Allowed phase values
 
