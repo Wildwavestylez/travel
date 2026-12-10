@@ -4,20 +4,20 @@
 
 ## Current state
 
-- Current postcode: 43144
+- Current postcode: 43151
 - Phase: REWORK_IN_PROGRESS
-- Last fully published postcode: 43143.
-- Supabase target: ID 9607; country_code CZ; postal_code 43143; status validated; data_version 4; 6 facts.
-- Sequence: previous 43143; current 43144; next 43145 (batch scope: 43144, 43145, 43151, 43153, 43154; next after batch: 43155).
-- Postal administration: Czech Post branch 43143 at Hrušovany č.p. 15; district null; county Chomutov; state Ústecký kraj.
-- RÚIAN 2026-11-30 inventory: 117 address points; municipality Hrušovany; parts Hrušovany and Vysočany.
-- Rework PASS: 43143 – 6 facts; all 7 language sets complete and ID/order aligned; all 6 fact locations complete; 0 null/missing/incomplete locations; schema PASS; targeted Supabase read-back PASS.
+- Last fully published postcode: 43145.
+- Supabase target: ID 9610; country_code CZ; postal_code 43151; status validated; rework in progress.
+- Sequence: previous 43145; current 43151; next 43153 (batch scope: 43144, 43145, 43151, 43153, 43154; next after batch: 43155).
+- Postal administration: Czech Post branch Klášterec nad Ohří 1; district Miřetice u Klášterce nad Ohří; county Chomutov; state Ústecký kraj.
+- RÚIAN 2026-11-30 inventory: 4,056 address points; municipalities Domašín, Klášterec nad Ohří, Okounov, Perštejn and Stráž nad Ohří; parts Ciboušov, Domašín, Hradiště, Klášterec nad Ohří, Klášterecká Jeseň, Kotvina, Krupice, Lestkov, Louchov, Lužný, Mikulovice, Miřetice, Nová Víska, Okounov, Oslovice, Petlery, Rašovice, Rájov, Smilov, Suchý Důl, Vernéřov, Vykmanov, Údolíčko, Útočiště, Černýš and Šumná.
+- Rework PASS: 43144 – 7 facts; 7 language sets aligned; 7/7 complete locations; schema and Supabase read-back PASS. 43145 – 6 facts; 7 language sets aligned; 6/6 complete locations; schema and Supabase read-back PASS.
 - RÚIAN 2026-11-30 batch scope: 43004 – 552 addresses in Chomutov; 43101 – 529 in Spořice; 43102 – 281 in Málkov (Lideň, Vysoká, Zelená); 43111 – 4,371 across Jirkov, Otvice, Pesvice, Vrskmaň, Vysoká Pec and Všestudy; 43114 – 418 in Strupčice (Hošnice, Okořín, Strupčice, Sušany).
 - Batch coverage: 43004 – Březenecká experimental housing, 1965 master plan, mosaic at Krystal, cinema Evropa; 43101 – Spořice church, Christ the Saviour column, wartime history and archaeology; 43102 – Lideň and Vysoká chapels, Zelená monuments, lime tree and Skřivánčí vrch lookout; 43111 – Jirkov, Březenec, Jindřišská, Vinařice, Otvice, Všestudy, Drmaly, Pyšná, Nový Žeberk, Pesvice and Zaječice.
-- Coverage: Hrušovany medieval and early modern history, vanished castle and church, St Roch statue, Hans Kudlich memorial and 1675 wayside shrine; Vysočany lost settlement, St Wenceslas church and 1795 Marian column.
-- Muse authorization: pending for exact postcode 43144; rework in progress.
-- Neon publication: pending; no writes for current batch yet.
-- Neon targeted read-back: pending for current batch.
+- Coverage: 43144 Droužkovice – fortified church, Generálské stones, Marian chapel, Pražská pole reserve, reservoirs and archaeological settlement continuity; 43145 Březno – early settlement, medieval fortress, market rights, Marian pilgrimage, 1813 allied headquarters, baroque church, transferred chapel, death-march cemetery, town square and Sirius mine.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON issued and completed for 43144 and 43145 after individual PASS gates.
+- Neon publication: exactly one V5 INSERT each for 43144 (source_record_id 9608) and 43145 (source_record_id 9609); both published, content_version 5; source timestamps preserved.
+- Neon targeted read-back: 43144 and 43145 each returned exactly one row; exact JSONB equality and created_at/updated_at equality PASS; 7 languages; all fact locations complete.
 
 ## Allowed phase values
 
@@ -43,6 +43,9 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- 43145: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9609; workflow_status published; content_version 5; 6 facts; 7 languages; 6 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
+- 43144: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9608; workflow_status published; content_version 5; 7 facts; 7 languages; 7 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
 - 43143: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9607; workflow_status published; content_version 5; 6 facts; 7 languages; 6 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
