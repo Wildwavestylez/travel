@@ -4,19 +4,19 @@
 
 ## Current state
 
-- Current postcode: 41753
+- Current postcode: 41754
 - Phase: PUBLISHED
-- Last fully published postcode: 41753.
-- Supabase target: ID 9583; country_code CZ; postal_code 41753; status validated; data_version 1.
-- Sequence: previous 41752; current 41753; next 41754 (verified in sequence.json; exact occurrence and order confirmed).
-- Area: Světec, Ústecký kraj, okres Teplice; RÚIAN reference row: 155 address points in two parts of municipality: Světec and Úpoř.
-- Rework PASS: 10 facts; all 7 language sets complete and ID/order aligned; schema/structural and enum checks PASS; all 10 fact locations complete; 0 null/missing/incomplete locations; every fact has an allowed map_category.
-- Coverage: Vojtěch Preissig and his memorial; St James's Church and the Canons of the Holy Sepulchre convent; Světec chateau; chapel in Úpoř; Florentini–Patria mining history; Migration Period elite woman's grave; Baroque Pietà column and St John Nepomuk statue; Světec railway station and line 131; 1943 prisoner-of-war camp in the Sokol gymnasium; historic rectory attributed to Octavian Broggio.
-- Supabase targeted read-back: PASS for exact row ID 9583; status validated; 10 facts; 7 language sets; 0 location issues; schema, category, location-type and translation alignment checks PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly self-issued in this conversation for exact postcode 41753 after all rework gates passed.
-- Neon exact pre-check: 0 rows for postcode 41753 or source_record_id 9583.
-- Neon publication: exactly one V5 INSERT for postcode 41753 and source_record_id 9583; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 10 facts; 7 languages; 10 complete locations; exact full JSONB source-to-target equality PASS; source timestamps match to microsecond precision. Publication COMPLETE.
+- Last fully published postcode: 41754.
+- Supabase target: ID 9584; country_code CZ; postal_code 41754; status validated; data_version 1.
+- Sequence: previous 41753; current 41754; next 41757 (verified in sequence.json; exact occurrence and order confirmed).
+- Area: Kostomlaty pod Milešovkou, Ústecký kraj, okres Teplice; RÚIAN reference row: 436 address points, all assigned to the municipality part Kostomlaty pod Milešovkou. Hlince is not included in this postcode's RÚIAN row.
+- Rework PASS: 14 facts; all 7 language sets complete and ID/order aligned; schema/structural and enum checks PASS; all 14 fact locations complete; 0 null/missing/incomplete locations; every fact has an allowed map_category.
+- Coverage: Kostomlaty castle and Sukoslav naming history; St Lawrence's Church; Marian chapel and spring; château; Josefův kámen; Březina educational trail and nature reserve; former town status and historic settlement layout; Neolithic and Únětice archaeological finds; Bronze Age hoard from Pařez; Baroque St John Nepomuk statue; protected Baroque rectory; memorials to both world wars.
+- Supabase targeted read-back: PASS for exact row ID 9584; status validated; 14 facts; 7 language sets; 0 location issues; schema, category, location-type, source and translation alignment checks PASS.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly self-issued in this conversation for exact postcode 41754 after all rework gates passed.
+- Neon exact pre-check: 0 rows for postcode 41754 or source_record_id 9584.
+- Neon publication: exactly one V5 INSERT for postcode 41754 and source_record_id 9584; workflow_status published; content_version 5; source timestamps preserved.
+- Neon targeted read-back: exactly one matching row; 14 facts; 7 languages; exact full JSONB source-to-target equality PASS; source timestamps match to microsecond precision. Publication COMPLETE.
 
 ## Allowed phase values
 
@@ -43,6 +43,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
+- 41754: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9584; workflow_status published; content_version 5; 14 facts; 7 languages; 14 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41753: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9583; workflow_status published; content_version 5; 10 facts; 7 languages; 10 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41752: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9582; workflow_status published; content_version 5; 7 facts; 7 languages; 7 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
 - 41742: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9581; workflow_status published; content_version 5; 15 facts; 7 languages; 15 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality Supabase→Neon PASS. Checkpoint PUBLISHED. 2026-12-10.
