@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46331
+- Current postcode: 46334
 - Phase: READY
-- Last fully published postcode: 46312.
-- Supabase target: ID 9691; country_code CZ; postal_code 46312; city Liberec; district Liberec XXIII-Doubí; status validated; 10 facts; 7 languages; 10/10 complete locations; 28 sources; schema and Supabase read-back PASS.
+- Last fully published postcode: 46331.
+- Supabase target: ID 9692; country_code CZ; postal_code 46331; city Chrastava; status validated; 11 facts; 7 languages; 11/11 complete locations; 38 sources; schema and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46312; current 46331; next 46334; completed active batch items: 46303, 46311, 46312; active batch: 46303, 46311, 46312, 46331, 46334 (3/5 published).
+- Sequence: previous 46331; current 46334; next 46342; completed active batch items: 46303, 46311, 46312, 46331; active batch: 46303, 46311, 46312, 46331, 46334 (4/5 published).
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -216,3 +216,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46311: one V5 INSERT; source_record_id 9690; 6 facts; 7 languages; 6/6 complete locations; 17 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - RÚIAN 2026-11-30 inventory for 46312: 2971 address points across Dlouhý Most; Jeřmanice; Liberec; Šimonovice municipalities and Dlouhý Most; Jeřmanice; Liberec XXIII-Doubí; Liberec XXIV-Pilínkov; Liberec XXV-Vesec; Liberec XXVIII-Hluboká; Minkovice; Rašovka; Šimonovice official municipality parts; source release 20261130_OB_ADR_csv.zip.
 - WORKFLOW PUBLISHED 46312: one V5 INSERT; source_record_id 9691; 10 facts; 7 languages; 10/10 complete locations; 28 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
+- RÚIAN 2026-11-30 inventory for 46331: 3491 address points across Bílý Kostel nad Nisou; Chrastava; Frýdlant; Mníšek; Nová Ves; Oldřichov v Hájích municipalities and Albrechtice u Frýdlantu; Andělská Hora; Bílý Kostel nad Nisou; Chrastava; Dolní Chrastava; Dolní Vítkov; Filipka; Fojtka; Horní Chrastava; Horní Vítkov; Mlýnice; Mníšek; Nová Ves; Nová Víska; Oldřichov v Hájích; Panenská Hůrka; Pekařka; Růžek; Vysoká; Víska official municipality parts; source release 20261130_OB_ADR_csv.zip.
+- WORKFLOW PUBLISHED 46331: one V5 INSERT; source_record_id 9692; 11 facts; 7 languages; 11/11 complete locations; 38 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
