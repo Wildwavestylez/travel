@@ -5,14 +5,14 @@
 ## Current state
 
 - Current postcode: 46849
-- Phase: WORKFLOW: HOLD.
-- Hold reason: the existing Neon V5 publication for 46849 has 4 facts, while the current Supabase source row ID 9731 has expanded to 6 facts. Supabase updated_at is 2026-12-10 18:43:48.977052+00; Neon updated_at is 2026-12-10 18:41:22.323361+00. The two JSONB records do not match.
+- Phase: PUBLISHED.
+- 46849 Kořenov: explicit user-approved UPDATE-in-place completed; existing Neon V5 row retained (no INSERT/DELETE), source_record_id 9731; 6 facts, 7 languages, 6/6 complete locations, 16 sources; exact JSONB source-to-target equality PASS; workflow_status published; content_version 5; created_at preserved; updated_at synchronized to Supabase.
 - Supabase: ID 9731; status validated; 6 facts; 7 languages; current additional facts include Riedelova přádelna bavlny and Drážní vodárna Kořenov.
-- Neon: exactly one existing row; source_record_id 9731; workflow_status published; content_version 5; 4 facts.
-- No Supabase or Neon write was made during the hold investigation. Do not overwrite automatically and do not create another INSERT. Await explicit user approval; if approved, update the existing Neon row in place only, then perform exact JSONB read-back.
-- A further verified candidate landmark, Kostel Narození sv. Jana Křtitele in Horní Polubný (official municipal address PSČ 46849), is not yet in the current 6-fact Supabase record. Do not add it until the hold is resolved and the current source version is authorized.
-- 46850 has not been processed or written; its Supabase target remains placeholder and Neon has no row.
-- Sequence is paused at 46849; next after resolution is 46850.
+- Neon: exactly one row; source_record_id 9731; workflow_status published; content_version 5; 6 facts; JSONB equality PASS after approved UPDATE-in-place.
+- Publication 46849 verified by targeted Neon read-back after explicit user-approved UPDATE-in-place. No new INSERT, no duplicate, no DELETE; created_at preserved.
+- Boundary follow-up for 46850: verify the exact postal-code assignment of Kostel Narození sv. Jana Křtitele in Horní Polubný before deciding inclusion; earlier note placed it under 46849 but this requires authoritative RÚIAN/ČSÚ reconciliation.
+- 46850 is next in sequence; re-check current Supabase source and Neon collision before rework/publication.
+- Sequence resumes at 46850 after verified publication of 46849.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
 - Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
