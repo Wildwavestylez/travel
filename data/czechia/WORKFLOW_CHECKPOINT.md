@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46822
+- Current postcode: 46824
 - Phase: READY
-- Last fully published postcode: 46821.
-- Supabase target: ID 9717; country_code CZ; postal_code 46821; city Pěnčín; status validated; 7 facts; 7 languages; 7/7 complete locations; 32 sources; schema, content, translations, source references and Supabase read-back PASS.
+- Last fully published postcode: 46822.
+- Supabase target: ID 9718; country_code CZ; postal_code 46822; city Železný Brod; status validated; 9 facts; 7 languages; 9/9 complete locations; 38 sources; schema, content, translations, source references and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46821; current 46822; next 46824; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); active batch: 46804, 46811, 46812, 46821, 46822 (4/5 published); next batch begins 46824.
+- Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -269,3 +269,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46812: one V5 INSERT; source_record_id 9716; 8 facts; 7 languages; 8/8 complete locations; 31 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - RÚIAN 2026-11-30 inventory for 46821: 846 address points across Maršovice; Nová Ves nad Nisou; Pěnčín; municipal parts: Alšovice; Bratříkov; Dolní Černá Studnice; Horní Černá Studnice; Jistebsko; Krásná; Pěnčín; Čížkovice 1.díl; source release 20261130_OB_ADR_csv.zip.
 - WORKFLOW PUBLISHED 46821: one V5 INSERT; source_record_id 9717; 7 facts; 7 languages; 7/7 complete locations; 32 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
+- RÚIAN 2026-11-30 inventory for 46822: 3987 address points across Frýdštejn; Jílové u Držkova; Koberovy; Loužnice; Líšný; Malá Skála; Radčice; Skuhrov; Vlastiboř; Zlatá Olešnice; Železný Brod; municipal parts: Besedice; Bobov; Borek; Bzí; Chloudov; Chlístov; Hamštejn; Horská Kamenice; Hrubá Horka; Huntířov; Jirkov; Jílové u Držkova; Koberovy; Křížky; Labe; Libentiny; Loužnice; Líšný 1.díl; Líšný 2.díl; Malá Horka; Malá Skála; Michovka; Mukařov; Návarov; Pelechov; Prosíčka; Radčice; Skuhrov; Slapy; Sněhov; Splzov; Střevelná; Těpeře; Veselí; Vlastiboř; Vranové 1.díl; Vranové 2.díl; Vrát; Zbirohy; Záborčí; Železný Brod; Želeč; source release 20261130_OB_ADR_csv.zip.
+- WORKFLOW PUBLISHED 46822: one V5 INSERT; source_record_id 9718; 9 facts; 7 languages; 9/9 complete locations; 38 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
