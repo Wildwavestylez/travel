@@ -5,10 +5,10 @@
 ## Current state
 
 - Current postcode: 46841
-- Phase: READY
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 46833.
-- Supabase target: ID pending lookup; next sequence item verified directly from sequence.json.
-- Previous postcode 46833: source_record_id 9723; 7 facts; 7 languages; 7/7 complete locations; 19 sources; Supabase schema/read-back PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision.
+- Supabase target: ID 9724; country_code CZ; postal_code 46841; city Tanvald; status placeholder; content empty; no Neon row. RÚIAN inventory: 1,336 address points in Tanvald, Šumburk nad Desnou and Žďár.
+- Next step: full research, seven-language record, schema validation, Supabase update and targeted read-back; then Muse publication gate for this exact postcode.
 - Sequence: previous 46833; current 46841; next 46843.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
 - Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
