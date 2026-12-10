@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46345
+- Current postcode: 46346
 - Phase: READY
-- Last fully published postcode: 46344.
-- Supabase target: ID 9696; country_code CZ; postal_code 46344; city Radimovice; status validated; 9 facts; 7 languages; 9/9 complete locations; 33 sources; schema and Supabase read-back PASS.
+- Last fully published postcode: 46345.
+- Supabase target: ID 9697; country_code CZ; postal_code 46345; city Kobyly; status validated; 11 facts; 7 languages; 11/11 complete locations; 31 sources; schema, content, translations, source references and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46344; current 46345; next 46346; completed current batch items: 46342, 46343, 46344; active batch: 46342, 46343, 46344, 46345, 46346 (3/5 published).
+- Sequence: previous 46345; current 46346; next 46348; completed current batch items: 46342, 46343, 46344, 46345; active batch: 46342, 46343, 46344, 46345, 46346 (4/5 published).
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -226,3 +226,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46343: one V5 INSERT; source_record_id 9695; 8 facts; 7 languages; 8/8 complete locations; 24 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - RÚIAN 2026-11-30 inventory for 46344: 842 address points across Paceřice; Pěnčín; Radimovice; Sychrov; Vlastibořice; Žďárek municipalities and Husa; Jivina; Kamení; Paceřice; Radimovice; Radostín; Sedlejovice; Sedlíšťka; Slavíkov; Sychrov; Třtí; Vlastibořice; Vrchovina; Zásada; Červenice; Žďárek official municipality parts; source release 20261130_OB_ADR_csv.zip.
 - WORKFLOW PUBLISHED 46344: one V5 INSERT; source_record_id 9696; 9 facts; 7 languages; 9/9 complete locations; 33 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
+- RÚIAN 2026-11-30 inventory for 46345: 1064 address points across Kobyly; Lažany; Pěnčín; Soběslavice; Svijanský Újezd; Čtveřín municipalities and official municipality parts Albrechtice; Doubí; Havlovice; Jirsko 2.díl; Kobyly; Lažany; Močítka; Padařovice; Pěnčín; Radvanice; Sedlisko; Soběslavice; Střížovice; Svijanský Újezd; Vitanovice; Vorklebice; Čtveřín; source release 20261130_OB_ADR_csv.zip.
+- WORKFLOW PUBLISHED 46345: one V5 INSERT; source_record_id 9697; 11 facts; 7 languages; 11/11 complete locations; 31 sources; Supabase schema/self-check/read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
