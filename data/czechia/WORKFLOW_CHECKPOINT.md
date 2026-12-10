@@ -4,13 +4,13 @@
 
 ## Current state
 
-- Current postcode: 43183
-- Phase: PUBLISHED
+- Current postcode: 43184
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 43183.
-- Supabase target: ID 9620; country_code CZ; postal_code 43183; status validated; data_version 3; 18 facts; targeted Supabase read-back PASS.
-- Sequence: previous 43182; current 43183; next 43184 (active user-authorized batch: 43163, 43182, 43183, 43184, 43186; do not begin 43191).
-- Postal administration: Czech Post Výsluní 14 pickup point (not a full-service branch; supervising branch Chomutov 2); district null; county Chomutov; state Ústecký kraj.
-- RÚIAN 2026-11-30 inventory: 238 address points; municipality Výsluní; official parts Kýšovice, Sobětice, Třebíška, Volyně, Výsluní and Úbočí.
+- Supabase target: ID 9621; country_code CZ; postal_code 43184; status validated; data_version 2; 12 existing facts (rework input).
+- Sequence: previous 43183; current 43184; next 43186 (active user-authorized batch: 43163, 43182, 43183, 43184, 43186; do not begin 43191).
+- Postal administration: Czech Post Měděnec 212 pickup point (not a full-service branch); district null; county Chomutov; state Ústecký kraj.
+- RÚIAN 2026-11-30 inventory: 262 address points; municipality Měděnec; official parts Měděnec, Horní Halže, Kamenné, Kotlina and Mýtinka; Dolní Halže excluded as a historical vanished settlement, not a current official part.
 - RÚIAN 2026-11-30 completed batch: 43144 – 376 addresses; 43145 – 349; 43151 – 4,056; 43153 – 72; 43154 – 166; total 5,019 address points.
 - Rework PASS: 43144 – 7 facts; 7 language sets aligned; 7/7 complete locations; schema and Supabase read-back PASS. 43145 – 6 facts; 7 language sets aligned; 6/6 complete locations; schema and Supabase read-back PASS. 43151 – 15 facts; 7 language sets aligned; 15/15 complete locations; schema and Supabase read-back PASS. 43153 – 5 facts; 7 language sets aligned; 5/5 complete locations; schema and Supabase read-back PASS. 43154 – 4 facts; 7 language sets aligned; 4/4 complete locations; schema and Supabase read-back PASS. 43155 – 7 facts; 7 language sets aligned; 7/7 complete locations; schema and Supabase read-back PASS. 43156 – 9 facts; 7 language sets aligned; 9/9 complete locations; schema and Supabase read-back PASS. 43157 – 6 facts; 7 language sets aligned; 6/6 complete locations; schema and Supabase read-back PASS. 43158 – 9 facts; 7 language sets aligned; 9/9 complete locations; schema and Supabase read-back PASS. 43159 – 6 facts; 7 language sets aligned; 6/6 complete locations; schema and Supabase read-back PASS. 43163 – 12 facts; 7 language sets aligned; 12/12 complete locations; schema and Supabase read-back PASS. 43182 – 18 facts; 7 language sets aligned; 18/18 complete locations; schema and Supabase read-back PASS. 43183 – 18 facts; 7 language sets aligned; 18/18 complete locations; schema and Supabase read-back PASS.
 - RÚIAN 2026-11-30 current batch: 43163 – 318 addresses in Perštejn and Ondřejov; 43182 – 122 addresses in Hora Svatého Šebestiána; 43183 – 238 addresses across Kýšovice, Sobětice, Třebíška, Volyně, Výsluní and Úbočí. 43155 – 313 addresses; 43156 – 225; 43157 – 42; 43158 – 154; 43159 – 326; total 1,060 address points. 43004 – 552 addresses in Chomutov; 43101 – 529 in Spořice; 43102 – 281 in Málkov (Lideň, Vysoká, Zelená); 43111 – 4,371 across Jirkov, Otvice, Pesvice, Vrskmaň, Vysoká Pec and Všestudy; 43114 – 418 in Strupčice (Hošnice, Okořín, Strupčice, Sušany).
