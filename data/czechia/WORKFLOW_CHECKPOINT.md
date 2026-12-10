@@ -4,19 +4,19 @@
 
 ## Current state
 
-- Current postcode: 43102
-- Phase: NEON_PUBLICATION_PENDING
-- Last fully published postcode: 43101.
+- Current postcode: 43111
+- Phase: REWORK_IN_PROGRESS
+- Last fully published postcode: 43102.
 - Supabase target: ID 9598; country_code CZ; postal_code 43004; status validated; data_version 1; existing content has 3 facts; rework in progress.
-- Sequence: previous 43101; current 43102; next 43111 (verified in sequence.json; exact occurrence and order confirmed).
+- Sequence: previous 43102; current 43111; next 43114 (verified in sequence.json; exact occurrence and order confirmed).
 - Postal administration: Czech Post office 43003 (Chomutov 3), Jiráskova 5338, Chomutov; district null; county Chomutov; state Ústecký kraj. RÚIAN inventory 2026-11-30 confirms 2,509 address points in Chomutov.
-- Supabase target: ID 9600; country_code CZ; postal_code 43102; status validated; data_version 1; updated_at 2026-12-10 02:47:39.983244+00; 10 facts.
-- Rework PASS: 10 facts; all 7 language sets complete and ID/order aligned; all 10 fact locations complete; 0 null/missing/incomplete locations; controlled enums and required schema keys PASS; targeted Supabase read-back PASS.
+- Supabase target: ID 9601; country_code CZ; postal_code 43111; status to be checked; rework pending.
+- Supabase preflight for 43111 pending; Neon exact target preflight pending.
 - Research scope: Chomutov 43004; RÚIAN 2026-11-30 inventory: 552 address points, municipality Chomutov, municipality part Chomutov. City street register identifies Březenecká, Březový vrch, Borová, Dřínovská, Kundratická, Kamenná, Písečná, Zahradní and other streets as 43004.
 - Coverage: Chomutovské experimenty and maisonette housing; post-war planned replacement city and Březenecká master plan; Písečná and Zahradní urban expansion; Miroslav Houra's 1982 glass mosaic at Krystal; former cinema Kolčugino/Evropa and local cultural-centre initiative.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43102 after rework PASS and Supabase read-back.
-- Neon publication: pending; exact target absence to be rechecked immediately before insert.
-- Neon targeted read-back: pending.
+- Muse authorization: pending for 43111; issue only after rework PASS and Supabase read-back.
+- Neon publication: pending for 43111.
+- Neon targeted read-back: pending for 43111.
 
 ## Allowed phase values
 
@@ -42,6 +42,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- 43102: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9600; workflow_status published; content_version 5; 10 facts; 7 languages; 10 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
 - 43101: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9599; workflow_status published; content_version 5; 5 facts; 7 languages; 5 complete locations; source timestamps preserved; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
 
