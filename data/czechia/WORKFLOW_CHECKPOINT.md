@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46601
+- Current postcode: 46602
 - Phase: READY
-- Last fully published postcode: 46401.
-- Supabase target: ID 9705; country_code CZ; postal_code 46401; city Frýdlant; status validated; 12 facts; 7 languages; 12/12 complete locations; 34 sources; schema, content, translations, source references and Supabase read-back PASS.
+- Last fully published postcode: 46601.
+- Supabase target: ID 9706; country_code CZ; postal_code 46601; city Jablonec nad Nisou; status validated; 11 facts; 7 languages; 11/11 complete locations; 33 sources; schema, content, translations, source references and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46401; current 46601; next 46602; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); active batch: 46373, 46401, 46601, 46602, 46604 (2/5 published).
+- Sequence: previous 46601; current 46602; next 46604; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); active batch: 46373, 46401, 46601, 46602, 46604 (3/5 published).
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -245,3 +245,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 46373: one V5 INSERT; source_record_id 9704; 12 facts; 7 languages; 12/12 complete locations; 33 sources; schema/self-check/Supabase read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
 - RÚIAN 2026-11-30 inventory for 46401: 4307 address points across Bulovka; Dolní Řasnice; Dětřichov; Frýdlant; Heřmanice; Horní Řasnice; Krásný Les; Kunratice; Raspenava; Višňová municipalities and Arnoltice; Bulovka; Dolní Oldřiš; Dolní Řasnice; Dětřichov; Frýdlant; Heřmanice; Horní Řasnice; Krásný Les; Kunratice; Minkovice; Poustka; Předlánce; Raspenava; Srbská; Višňová; Víska; Větrov official municipality parts; source release 20261130_OB_ADR_csv.zip.
 - WORKFLOW PUBLISHED 46401: one V5 INSERT; source_record_id 9705; 12 facts; 7 languages; 12/12 complete locations; 34 sources; schema/self-check/Supabase read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
+- RÚIAN 2026-11-30 inventory for 46601: 3540 address points across Jablonec nad Nisou municipalities and Jablonec nad Nisou official municipality parts; source release 20261130_OB_ADR_csv.zip.
+- WORKFLOW PUBLISHED 46601: one V5 INSERT; source_record_id 9706; 11 facts; 7 languages; 11/11 complete locations; 33 sources; schema/self-check/Supabase read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
