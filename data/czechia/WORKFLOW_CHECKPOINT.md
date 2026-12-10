@@ -5,18 +5,20 @@
 ## Current state
 
 - Current postcode: 43111
-- Phase: REWORK_IN_PROGRESS
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 43102.
 - Supabase target: ID 9598; country_code CZ; postal_code 43004; status validated; data_version 1; existing content has 3 facts; rework in progress.
 - Sequence: previous 43102; current 43111; next 43114 (verified in sequence.json; exact occurrence and order confirmed).
 - Postal administration: Czech Post office 43003 (Chomutov 3), Jiráskova 5338, Chomutov; district null; county Chomutov; state Ústecký kraj. RÚIAN inventory 2026-11-30 confirms 2,509 address points in Chomutov.
-- Supabase target: ID 9601; country_code CZ; postal_code 43111; status to be checked; rework pending.
-- Supabase preflight for 43111 pending; Neon exact target preflight pending.
+- Supabase target: ID 9601; country_code CZ; postal_code 43111; status validated; data_version 1; updated_at 2026-12-10 02:50:52.484157+00; 12 facts.
+- RÚIAN 2026-11-30 inventory: 4,371 address points; municipalities Jirkov, Otvice, Pesvice, Vrskmaň, Vysoká Pec and Všestudy; parts Březenec, Drmaly, Jindřišská, Jirkov, Otvice, Pesvice, Pyšná, Vinařice, Všestudy, Zaječice and Červený Hrádek.
+- Rework PASS: 12 facts; all 7 language sets complete and ID/order aligned; all 12 fact locations complete; 0 null/missing/incomplete locations; controlled enums and required schema keys PASS; targeted Supabase read-back PASS.
 - Research scope: Chomutov 43004; RÚIAN 2026-11-30 inventory: 552 address points, municipality Chomutov, municipality part Chomutov. City street register identifies Březenecká, Březový vrch, Borová, Dřínovská, Kundratická, Kamenná, Písečná, Zahradní and other streets as 43004.
 - Coverage: Chomutovské experimenty and maisonette housing; post-war planned replacement city and Březenecká master plan; Písečná and Zahradní urban expansion; Miroslav Houra's 1982 glass mosaic at Krystal; former cinema Kolčugino/Evropa and local cultural-centre initiative.
-- Muse authorization: pending for 43111; issue only after rework PASS and Supabase read-back.
-- Neon publication: pending for 43111.
-- Neon targeted read-back: pending for 43111.
+- Coverage: Jirkov history, medieval cellars, St Giles church and tower, Červený Hrádek, Březenec/Neustein, Jindřišská, Vinařice and Karel Kludský, Otvice, Všestudy, Drmaly, Pyšná, Nový Žeberk, Pesvice and Zaječice.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON issued for exact postcode 43111 after rework PASS and Supabase read-back.
+- Neon publication: pending; exact target absence to be rechecked immediately before insert.
+- Neon targeted read-back: pending.
 
 ## Allowed phase values
 
