@@ -4,8 +4,8 @@
 
 ## Current state
 
-- Current postcode: 47153
-- Phase: PUBLISHED — 47152 Sloup v Čechách independently verified; next 47153.
+- Current postcode: 47154
+- Phase: PUBLISHED — 47153 Svojkov independently verified; next 47154.
 - 46849 Kořenov: explicit user-approved UPDATE-in-place completed; existing Neon V5 row retained (no INSERT/DELETE), source_record_id 9731; 6 facts, 7 languages, 6/6 complete locations, 16 sources; exact JSONB source-to-target equality PASS; workflow_status published; content_version 5; created_at preserved; updated_at synchronized to Supabase.
 - Supabase: ID 9731; status validated; 6 facts; 7 languages; current additional facts include Riedelova přádelna bavlny and Drážní vodárna Kořenov.
 - Neon: exactly one row; source_record_id 9731; workflow_status published; content_version 5; 6 facts; JSONB equality PASS after approved UPDATE-in-place. 46850: exactly one row; source_record_id 9732; workflow_status published; content_version 5; 6 facts; JSONB equality PASS.
@@ -44,7 +44,8 @@
 - 47105 Valteřice (Žandov): Supabase ID 9743; 6 facts; 7 languages; 6/6 complete locations; 13 sources; schema ID/shape/enum and translation validation PASS; Muse gate PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published. No staffed post office found in Valteřice; city field uses Žandov as nearest physical branch and district Valteřice, documented in verification.
 - 47106 Horní Police: Supabase ID 9744; 7 facts; 7 languages; 7/7 complete locations; 15 sources; schema ID/shape/enum and translation validation PASS; Muse gate PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published.
 - 47107 Žandov: Supabase ID 9745; 6 facts; 7 languages; 6/6 complete locations; 14 sources; schema ID/shape/enum and translation validation PASS; Muse gate PASS; exactly one V5 INSERT; Neon read-back PASS; exact JSONB equality PASS; timestamps match source; published.
-- Sequence: previous 47152; current 47153; next 47154; 47103, 47104, 47105, 47106, 47107 (5/5 published); 47108 and 47111 verified already published; 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
+- 47153 Svojkov: Supabase ID 9766; validated; 7 facts; 7 languages; 7/7 complete locations; 20 sources; schema ID/shape/enum/location/source/translation/verification validation PASS; exactly one matching Neon row, source_record_id 9766; workflow_status published; content_version 5; exact JSONB equality PASS; created_at and updated_at match source; no new INSERT or UPDATE.
+- Sequence: previous 47153; current 47154; next 47155; 47103, 47104, 47105, 47106, 47107 (5/5 published); 47108 and 47111 verified already published; 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
