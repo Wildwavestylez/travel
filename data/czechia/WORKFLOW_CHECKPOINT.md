@@ -5,9 +5,10 @@
 ## Current state
 
 - Current postcode: 46824
-- Phase: READY
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 46822.
-- Supabase target: ID 9718; country_code CZ; postal_code 46822; city Železný Brod; status validated; 9 facts; 7 languages; 9/9 complete locations; 38 sources; schema, content, translations, source references and Supabase read-back PASS.
+- Supabase target: ID 9719; country_code CZ; postal_code 46824; city Držkov; status placeholder; content empty; no Neon row. RÚIAN inventory: 268 address points in Držkov.
+- Next step: complete full research, seven-language record, schema validation, Supabase update and targeted read-back for 46824; then issue the Muse publication gate for this exact postcode.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
 - Sequence: previous 46822; current 46824; next 46825; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); completed batch: 46373, 46401, 46601, 46602, 46604 (5/5 published); completed batch: 46605, 46606, 46801, 46802, 46803 (5/5 published); completed batch: 46804, 46811, 46812, 46821, 46822 (5/5 published); next batch begins 46824.
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
