@@ -4,18 +4,18 @@
 
 ## Current state
 
-- Current postcode: 43001
-- Phase: PUBLISHED
+- Current postcode: 43003
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 43001.
-- Supabase target: ID 9596; country_code CZ; postal_code 43001; status validated; data_version 1; updated_at 2026-12-10 02:31:18.590460+00.
-- Sequence: previous 41901; current 43001; next 43003 (verified in sequence.json; exact occurrence and order confirmed; groups contain all 2,677 sequence postcodes exactly once).
-- Postal administration: Czech Post office 43001 (Chomutov 1), Nádražní 5443, Chomutov; district null; county Chomutov; state Ústecký kraj. Geographic scope: 12 municipalities (Blatno, Bílence, Chomutov, Hora Svatého Šebestiána, Hrušovany, Křimov, Málkov, Místo, Nezabylice, Všehrdy, Údlice and Černovice). RÚIAN inventory 2026-11-30 confirms 4,433 address points.
-- Rework PASS: 15 facts; all 7 language sets complete and ID/order aligned; all 15 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
-- Coverage: Chomutov historic centre and Teutonic Order history; St Catherine's Church; Jesuit complex and St Ignatius; Kamencové Lake and former alum-shale mine; Zoopark and Kaštanka; Bezruč Valley and Kamenička dam; Hasištejn Castle; Květnov pilgrimage church; Křimov–Reitzenhain mountain railway; Town Tower and Church of the Assumption; Holy Trinity Column; Hausberk archaeological remains; Hradiště u Černovic fossil site; Slanisko u Škrle saline habitat; Křimov Reservoir.
-- Geographic quality: all 15 facts have independent, evidence-based map locations; Zoopark, Bezruč Valley/Kamenička, former railway alignment, Hausberk, Hradiště, Slanisko and Křimov Reservoir use defensible approximate points where appropriate. Waterworks access restrictions are reflected in the text.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 43001 after rework PASS and Supabase read-back.
-- Neon publication: exactly one V5 INSERT for postcode 43001 and source_record_id 9596; workflow_status published; content_version 5; source timestamps preserved to microsecond precision.
-- Neon targeted read-back: exactly one matching row; 15 facts; 7 languages; 15 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
+- Supabase target: ID 9597; country_code CZ; postal_code 43003; status validated; data_version 1; updated_at 2026-12-04 11:41:50.454204+00; existing content has 4 facts and will be reworked.
+- Sequence: previous 43001; current 43003; next 43004 (verified in sequence.json; exact occurrence and order confirmed).
+- Postal administration: Czech Post office 43003 (Chomutov 3), Jiráskova 5338, Chomutov; district null; county Chomutov; state Ústecký kraj. RÚIAN inventory 2026-11-30 confirms 2,509 address points in Chomutov.
+- Supabase preflight: exact CZ row 9597 exists, content postcode matches, status validated; 4 existing facts. Neon preflight: no row for postcode 43003 or source_record_id 9597. Rework not yet started.
+- Existing coverage to review: St Barbara's Church, Horní Ves cemetery, Chomutov railway depot of the National Technical Museum, Jitřenka glass mosaic.
+- Rework scope: Chomutov 43003 only; verify each existing/new fact independently and require complete non-null locations.
+- Muse authorization: pending for 43003; issue only after rework PASS and Supabase read-back.
+- Neon publication: not started for 43003.
+- Neon targeted read-back: not applicable yet for 43003.
 
 ## Allowed phase values
 
