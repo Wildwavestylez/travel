@@ -4,7 +4,7 @@
 
 ## Current state
 
-- Current postcode: 47163
+- Current postcode: 50006
 - Phase: PUBLISHED — 50004 Hradec Králové (Kukleny / Plačice) validated and published; next 50006.
 - 46849 Kořenov: explicit user-approved UPDATE-in-place completed; existing Neon V5 row retained (no INSERT/DELETE), source_record_id 9731; 6 facts, 7 languages, 6/6 complete locations, 16 sources; exact JSONB source-to-target equality PASS; workflow_status published; content_version 5; created_at preserved; updated_at synchronized to Supabase.
 - Supabase: ID 9731; status validated; 6 facts; 7 languages; current additional facts include Riedelova přádelna bavlny and Drážní vodárna Kořenov.
