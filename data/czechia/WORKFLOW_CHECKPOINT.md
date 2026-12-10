@@ -4,12 +4,12 @@
 
 ## Current state
 
-- Current postcode: 46373
+- Current postcode: 46401
 - Phase: READY
-- Last fully published postcode: 46365.
-- Supabase target: ID 9703; country_code CZ; postal_code 46365; city Nové Město pod Smrkem; status validated; 13 facts; 7 languages; 13/13 complete locations; 28 sources; schema, content, translations, source references and Supabase read-back PASS.
+- Last fully published postcode: 46373.
+- Supabase target: ID 9704; country_code CZ; postal_code 46373; city Habartice; status validated; 12 facts; 7 languages; 12/12 complete locations; 33 sources; schema, content, translations, source references and Supabase read-back PASS.
 - Neon recovery: compute reachable on 2026-12-10; exact pre-insert read confirmed no row for postcode 46001 or source_record_id 9681. One V5 INSERT completed for Supabase ID 9681; full Neon read-back and exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microseconds.
-- Sequence: previous 46365; current 46373; next 46374; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published).
+- Sequence: previous 46373; current 46401; next 46601; completed batch: 46342, 46343, 46344, 46345, 46346 (5/5 published); completed batch: 46348, 46352, 46353, 46362, 46365 (5/5 published); active batch: 46373, 46401, 46601, 46602, 46604 (1/5 published).
 - Postal administration: Česká pošta / Pošta Partner 43985, Petrohrad 146; city Petrohrad; district null; county Louny; state Ústecký kraj. RÚIAN 43985: 244 address points across Petrohrad and Černčice.
 - RÚIAN 2026-11-30 inventory: 8,408 address points; 16 municipalities and 34 official municipality parts across the 43401 service area; source release 20261130_OB_ADR_csv.zip.
 - RÚIAN 2026-11-30 inventory for 43513: 481 address points in Meziboří; source release 20261130_OB_ADR_csv.zip.
@@ -241,3 +241,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - RÚIAN 2026-11-30 inventory for 46365: 1473 address points across Jindřichovice pod Smrkem; Nové Město pod Smrkem municipalities and Dětřichovec; Hajniště; Jindřichovice pod Smrkem; Ludvíkov pod Smrkem; Nové Město pod Smrkem official municipality parts; source release 20261130_OB_ADR_csv.zip.
 - Postal administration 46365: address post office is Nové Město pod Smrkem, Mírové náměstí 274 (50.9259692, 15.2300533). Jindřichovice pod Smrkem has a separate post office 46366; the 46365 RÚIAN area nevertheless includes address points in Jindřichovice pod Smrkem and Nové Město pod Smrkem.
 - WORKFLOW PUBLISHED 46365: one V5 INSERT; source_record_id 9703; 13 facts; 7 languages; 13/13 complete locations; 28 sources; schema/self-check/Supabase read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
+- RÚIAN 2026-11-30 inventory for 46373: 580 address points across Habartice; Pertoltice; Višňová; Černousy municipalities and Andělka; Boleslav; Dolní Pertoltice; Filipovka; Habartice; Horní Pertoltice; Háj; Loučná; Saň; Ves; Černousy official municipality parts; source release 20261130_OB_ADR_csv.zip.
+- WORKFLOW PUBLISHED 46373: one V5 INSERT; source_record_id 9704; 12 facts; 7 languages; 12/12 complete locations; 33 sources; schema/self-check/Supabase read-back PASS; Neon targeted read-back PASS; exact JSONB equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision. 2026-12-10.
