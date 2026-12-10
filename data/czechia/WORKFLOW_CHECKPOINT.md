@@ -4,11 +4,11 @@
 
 ## Current state
 
-- Current postcode: 43159
-- Phase: PUBLISHED
+- Current postcode: 43163
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 43159.
-- Supabase target: ID 9617; country_code CZ; postal_code 43159; status validated; data_version 4; 6 facts.
-- Sequence: previous 43158; current 43159; next 43163 (user-authorized batch 43155–43159 complete; do not begin 43163 without new instruction).
+- Supabase target: ID 9618; country_code CZ; postal_code 43163; status validated; data_version 5; 8 existing facts (rework input; not yet validated in this run).
+- Sequence: previous 43159; current 43163; next 43191 (active user-authorized batch: 43163, 43182, 43183, 43184, 43186; do not begin 43191).
 - Postal administration: Czech Post Pošta Partner Vysoká Pec; district null; county Chomutov; state Ústecký kraj.
 - RÚIAN 2026-11-30 inventory: 326 address points; municipality Vysoká Pec; part Vysoká Pec only; Drmaly, Pyšná and Podhůří excluded.
 - RÚIAN 2026-11-30 completed batch: 43144 – 376 addresses; 43145 – 349; 43151 – 4,056; 43153 – 72; 43154 – 166; total 5,019 address points.
@@ -18,6 +18,7 @@
 - Coverage: 43144 Droužkovice – fortified church, Generálské stones, Marian chapel, Pražská pole reserve, reservoirs and archaeological settlement continuity; 43145 Březno – early settlement, medieval fortress, market rights, Marian pilgrimage, 1813 allied headquarters, baroque church, transferred chapel, death-march cemetery, town square and Sirius mine; 43151 – Klášterec, Vernéřov, Mikulovice, Klášterecká Jeseň, Lestkov/Egerberk, Šumná/Šumburk, Louchov, Petlery, Domašín, Nová Víska, Okounov, Ciboušov and protected natural sites; 43155 Radonice – royal market-town privileges, Nativity church, Losy château/town hall, sugar factory, coal mining, railway, Marian column, historic town gates and walls, brewery, baths, hospital and Bedřich Bernau memorial; 43156 Mašťov – castle, cistercian foundation, two historic churches, Mladot burial chapel, Jewish cemetery and returned tombstones, Konice settlement, sculptor Jakub Eberle, 1625 plague and the Winter King’s visit; 43157 Chbany – Nechranice reservoir and resettlement, prehistoric crossroads, Waldsassen/Cistercian links, 1714 Marian niche chapel, 1715 Marian column, 1867 village-green chapel and the Hussite-era borderland story; 43158 Místo and Vysoká Jedle – Hasištejn, Kokrháč–Hasištejn protected area, Placz mining town and guilds, Trinity church and 1724 column, Margarettenheim sanatorium, Vysoká Jedle chapel and lace-making, lost Pietà column, Seven Years’ War anecdote and post-war resettlement; 43159 Vysoká Pec – Karel mine and surviving winding tower, Hovězí skály natural monument, disputed high-furnace etymology, match factory and factory in former mill, post-war population change and the lost watermill at No. 39.
 - Muse authorization: WORKFLOW: CONTINUE TO NEON issued and completed for 43144, 43145, 43151, 43153, 43154, 43155, 43156, 43157, 43158 and 43159 after individual PASS gates.
 - Neon publication: exactly one V5 INSERT each for 43144 (source_record_id 9608), 43145 (source_record_id 9609), 43151 (source_record_id 9610), 43153 (source_record_id 9611), 43154 (source_record_id 9612) and 43155 (source_record_id 9613) and 43156 (source_record_id 9614) and 43157 (source_record_id 9615) and 43158 (source_record_id 9616) and 43159 (source_record_id 9617); all published, content_version 5; source timestamps preserved.
+- Current batch in progress: 43163, 43182, 43183, 43184, 43186; exact order verified against sequence and groups. Next after batch: 43191; do not begin without new instruction.
 - Last batch summary (43155–43159): 5/5 published; 37 facts; 259 language variants; 37/37 complete locations; 1,060 RÚIAN address points; one V5 INSERT per postcode; exact JSONB and microsecond timestamp equality PASS.
 - Neon targeted read-back: all ten exact postcodes returned exactly one row each; exact JSONB equality and created_at/updated_at equality PASS; 7 languages; all fact locations complete.
 
