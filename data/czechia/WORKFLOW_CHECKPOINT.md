@@ -4,19 +4,20 @@
 
 ## Current state
 
-- Current postcode: 41754
-- Phase: PUBLISHED
+- Current postcode: 41757
+- Phase: REWORK_IN_PROGRESS
 - Last fully published postcode: 41754.
-- Supabase target: ID 9584; country_code CZ; postal_code 41754; status validated; data_version 1.
-- Sequence: previous 41753; current 41754; next 41757 (verified in sequence.json; exact occurrence and order confirmed).
-- Area: Kostomlaty pod Milešovkou, Ústecký kraj, okres Teplice; RÚIAN reference row: 436 address points, all assigned to the municipality part Kostomlaty pod Milešovkou. Hlince is not included in this postcode's RÚIAN row.
+- Last confirmed operation: Neon read-only exact pre-check for 41757 returned 0 rows. Supabase source row 9585 exists; 3 facts; 7 translations; 0 location issues.
+- Supabase target: ID 9585; country_code CZ; postal_code 41757; status validated; data_version 1 (existing source row; rework pending).
+- Sequence: previous 41754; current 41757; next: UNKNOWN until 41757 is published and sequence.json is rechecked.
+- Area: Hrobčice, Ústecký kraj, okres Teplice. Supabase source row ID 9585 exists with status validated and 3 facts; Neon exact pre-check found 0 rows for postcode 41757 and source_record_id 9585. Rework is in progress per explicit user instruction.
 - Rework PASS: 14 facts; all 7 language sets complete and ID/order aligned; schema/structural and enum checks PASS; all 14 fact locations complete; 0 null/missing/incomplete locations; every fact has an allowed map_category.
 - Coverage: Kostomlaty castle and Sukoslav naming history; St Lawrence's Church; Marian chapel and spring; château; Josefův kámen; Březina educational trail and nature reserve; former town status and historic settlement layout; Neolithic and Únětice archaeological finds; Bronze Age hoard from Pařez; Baroque St John Nepomuk statue; protected Baroque rectory; memorials to both world wars.
 - Supabase targeted read-back: PASS for exact row ID 9584; status validated; 14 facts; 7 language sets; 0 location issues; schema, category, location-type, source and translation alignment checks PASS.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly self-issued in this conversation for exact postcode 41754 after all rework gates passed.
-- Neon exact pre-check: 0 rows for postcode 41754 or source_record_id 9584.
-- Neon publication: exactly one V5 INSERT for postcode 41754 and source_record_id 9584; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 14 facts; 7 languages; exact full JSONB source-to-target equality PASS; source timestamps match to microsecond precision. Publication COMPLETE.
+- Muse authorization: pending rework report for exact postcode 41757; no publication authorization yet.
+- Neon exact pre-check: 0 rows for postcode 41757 or source_record_id 9585.
+- Neon publication: not started; wait for explicit publication gate after rework PASS.
+- Neon targeted read-back: NOT APPLICABLE; no Neon row exists yet.
 
 ## Allowed phase values
 
