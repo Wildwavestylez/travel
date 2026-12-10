@@ -4,19 +4,18 @@
 
 ## Current state
 
-- Current postcode: 41771
-- Phase: PUBLISHED
+- Current postcode: 41772
+- Phase: NEON_PUBLICATION_PENDING
 - Last fully published postcode: 41771.
-- Supabase target: ID 9590; country_code CZ; postal_code 41771; status validated; data_version 1; updated_at 2026-12-10 01:58:57.888282+00.
-- Sequence: previous 41765; current 41771; next 41772 (verified in sequence.json; exact occurrence and order confirmed).
-- Area: Zabrušany, Ústecký kraj, okres Teplice. RÚIAN inventory identifies address points in the municipal parts Zabrušany, Všechlapy, Želénky, Štěrbina and Straky. Post office 41771 is at Zabrušany 1; district remains null because the official address does not establish a narrower municipal-part assignment.
-- Rework PASS: 12 facts; all 7 language sets complete and ID/order aligned; all 12 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
-- Coverage: Švédské šance hillfort; Liščí vršek/Fuchshübel burial mound; historic Zabrušany and the Hermann mine, including the archaeological cemetery disrupted by extraction; Želénky manor farm and former fortress; Želénky chapel; Štěrbina chapel; Všechlapy Reservoir; Všechlapy fortress history; vanished Všechlapy chapel; vanished Marian chapel in Straky; early medieval burial near the Všechlapy Reservoir; Baroque Pietà group at the Zabrušany church.
-- Geographical quality: fact_002 mound position reconstructed from academic study, recorded as historical_approximate; Všechlapy and Straky historical sites with unverified exact locations use area-representative points and are explicitly marked as such.
-- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 41771 under the user's instruction.
-- Neon exact pre-check: 0 rows for postcode 41771 or source_record_id 9590.
-- Neon publication: exactly one V5 INSERT for postcode 41771 and source_record_id 9590; workflow_status published; content_version 5; source timestamps preserved.
-- Neon targeted read-back: exactly one matching row; 12 facts; 7 languages; 12 complete locations; exact full JSONB source-to-target equality PASS; created_at and updated_at equality PASS.
+- Supabase target: ID 9591; country_code CZ; postal_code 41772; status validated; data_version 1; updated_at 2026-12-10 02:03:39.720319+00.
+- Sequence: previous 41771; current 41772; next 41781 (verified in sequence.json; exact occurrence and order confirmed).
+- Administrative scope: Ledvice, Ústecký kraj, okres Teplice. RÚIAN inventory 2026-11-30 confirms 149 address points in the municipal part Ledvice. Official post office 41772 is at Mírová 422/42, Ledvice; city/county/state verified; district remains null.
+- Rework PASS: 7 facts; all 7 language sets complete and ID/order aligned; all 7 fact locations complete; 0 null/missing/incomplete locations; schema and controlled enums PASS.
+- Coverage: medieval-to-modern development and destruction of old Ledvice; Eleonora mine and surviving workers' colony Nová čtvrť; lost Neo-Romanesque Church of the Holy Trinity; 1947 resistance memorial; municipal cemetery and wartime graves; first telephone connection in Bohemia (Ledvice–Duchcov, 1881); G. Bihl & Co. porcelain works and export history.
+- Geographical quality: fact_002 and fact_006 use a clearly labelled area-representative point for the historical mining/telephone locality; fact_007 uses a historical_approximate point for the vanished porcelain works in old Ledvice.
+- Muse authorization: WORKFLOW: CONTINUE TO NEON explicitly issued for exact postcode 41772 under the user's instruction after rework PASS and Supabase read-back.
+- Neon exact pre-check: 0 rows for postcode 41772 or source_record_id 9591.
+- Neon target schema inspected: required V5 columns and constraints confirmed; postcode PK and source_record_id unique.
 
 ## Allowed phase values
 
