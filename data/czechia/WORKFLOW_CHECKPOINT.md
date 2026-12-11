@@ -5,8 +5,8 @@
 WORKFLOW PUBLISHED 50733: Supabase ID 9843; pre-insert collision 0; one V5 INSERT; Neon read-back exactly one row; 7 facts; 7 languages; 7/7 complete locations; JSONB equality PASS; MD5 659a85486412473a3aa6312b09871f5d; timestamps match source.
 ## Current state
 
-- Current postcode: 50733
-- Phase: PUBLISHED — 50733; sequence index 1308/2677; next sequence item 50734 (awaiting explicit Muse/user instruction; do not begin automatically).
+- Current postcode: 50734
+- Phase: SUPABASE_VALIDATED — 50734; sequence index 1309/2677; next sequence item 50742 (verified from sequence.json; do not begin automatically).
 - Supabase target 50733: ID 9843; rework PASS; 7 facts (fact_001–fact_007), 7 languages with identical IDs/order, 7/7 complete locations, 0 null; 16 sources, all fact source URLs resolve; production schema PASS; targeted Supabase read-back PASS; MD5 659a85486412473a3aa6312b09871f5d; status validated; created_at preserved; Neon untouched.
 - Supabase target 50734: ID 9844; country_code CZ; status validated; 6 facts (fact_001–fact_006); all 7 language sets contain 6 aligned facts; 6/6 complete non-null locations; 13 registered sources; production schema validation PASS; targeted Supabase read-back exactly one row PASS; MD5 099d978a423b3c7fc0841c6d41b42d55; created_at preserved; Neon untouched; waiting for explicit `WORKFLOW: CONTINUE TO NEON` for 50734.
 - RÚIAN reference 50734: 134 address points; municipality Žlunice; municipality part Žlunice; source feed updated 2026-12-01. Serving post office 50734 verified by Česká pošta at Žlunice č. p. 138; okres Jičín, Královéhradecký kraj.
