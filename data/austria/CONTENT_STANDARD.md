@@ -8,7 +8,12 @@ Závazný kontrakt tvoří společně:
 1. `schema.json` — struktura záznamu, povinná pole, datové typy a řízené hodnoty.
 2. `COUNTRY_PROFILE.md` — rakouské poštovní, geografické, správní a zdrojové reálie.
 3. `CONTENT_STANDARD.md` — společná metodika obsahu, rešerše, důkazů, geografie, redakce a překladů.
-4. `prompt_rework.md` a `prompt_audit.md` — provozní pokyny pro aplikaci standardu.
+4. `prompt_rework.md` — úplný rework včetně závěrečného self-checku; samostatná auditní fáze se nepoužívá.
+5. `prompt_muse.md`, `Prompt_neon.md` a `WORKFLOW_CHECKPOINT.md` — koordinace, přesná autorizace a úsporná publikace do Neonu.
+
+`prompt_audit.md` je zachován pouze jako kompatibilní archivní soubor a je výslovně označen jako RETIRED. Nesmí být použit jako samostatná překážka mezi reworkem a publikací.
+
+**Datový tok:** GitHub je kanonický pracovní/redakční archiv; Muse pouze koordinuje; Neon je produkční databáze. Supabase se pro Rakousko nepoužívá. Rework probíhá po jednom PSČ, standardní dávka je pět PSČ a po páté potvrzené publikaci se workflow zastaví.
 
 Při rozporu mezi dokumenty práci v dotčené oblasti zastav a rozpor vyřeš. Nepřidávej svévolně nová pole, enum hodnoty, jazyky, stavy ani alternativní struktury záznamu.
 
@@ -563,7 +568,7 @@ Použij následující hierarchii:
 - `source` musí podporovat polohu použitého bodu nebo umožnit její nezávislé ověření. U orientačního bodu stačí doložit existenci a polohu tohoto bodu; zdroj nemusí dokazovat, že se historická událost odehrála přesně tam. Obsahové zdroje nadále samostatně dokládají samotný příběh.
 - Přibližný pin je orientační pomůcka pro mapu. Text faktu nesmí tvrdit, že se událost nebo objekt nacházely přesně v bodě, který byl zvolen pouze jako orientační náhrada.
 - Nekopíruj automaticky `representative_point` ani `access_point`; použij je jen tehdy, když skutečně odpovídají zvolenému pravidlu pro daný fakt.
-- Pokud lze určit alespoň smysluplnou oblast nebo veřejný orientační bod, `location` nesmí být `null` jen kvůli chybějící přesné poloze. `null` použij pouze tehdy, když nelze odpovědně určit ani konkrétní, přibližný, reprezentativní či orientační bod.
+- Pokud lze určit alespoň smysluplnou oblast nebo veřejný orientační bod, `location` nesmí být `null` jen kvůli chybějící přesné poloze. `null` použij pouze tehdy, když nelze odpovědně určit ani konkrétní, přibližný, reprezentativní či orientační bod. Pro produkční rework však platí přísnější publikační podmínka: každý fakt musí mít úplnou nenulovou lokaci; pokud ji nelze odpovědně stanovit ani po rozumném ověření, celý záznam zůstává BLOCKED a nesmí být označen jako `validated`.
 
 **Při tvorbě i reworku aktivně hledej použitelný bod pro mapu. Při auditu považuj `null` za nález, který je nutné zkusit vyřešit touto hierarchií; ponech jej pouze po doložení, proč není možné určit žádný smysluplný bod.**
 
