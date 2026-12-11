@@ -8,6 +8,10 @@ Use this prompt together with the current:
 1. `data/slovakia/schema.json`
 2. `data/slovakia/COUNTRY_PROFILE.md`
 3. `data/slovakia/CONTENT_STANDARD.md`
+4. `data/slovakia/prompt_muse.md` — report-based workflow coordination only.
+5. `data/slovakia/WORKFLOW_CHECKPOINT.md` — rolling cross-session checkpoint.
+
+At the start of a work session, read the Muse prompt and checkpoint. The checkpoint coordinates the active work and does not replace this prompt, the canonical sequence, the record JSON or any audit-scope ledger. Muse receives only a concise status report, never JSON or `facts[]`; it does not perform research, audit records or access/write databases. Slovakia has no Supabase stage.
 
 The schema defines the exact record structure, required fields, data types, enums and nullability. The Country Profile defines Slovak postal, geographic and administrative meaning. The Content Standard is binding for research, evidence, editorial quality, locations, translations and preservation. This prompt turns those requirements into an efficient operational workflow.
 
@@ -164,6 +168,14 @@ These rules reduce repeated work and rate-limit failures without reducing eviden
 - At handoff, state the last completed postcode, the next eligible postcode in sequence order and any blocked items. Use the project's existing progress mechanism; do not create a parallel tracker if one already exists.
 
 A new chat or model is a continuation of the same work, not a reason to restart completed records.
+### 5.3 Muse and cross-session checkpoint
+
+- Before starting or resuming a postcode, read `data/slovakia/WORKFLOW_CHECKPOINT.md` and the current `sequence.json`; confirm the exact active/next postcode from persisted record status and sequence order.
+- At safe milestones, update the single rolling checkpoint with only the exact postcode, confirmed phase, result and next action. Do not store record content, facts, translations or research notes there.
+- After a successful record save, report the concise rework result to Muse. Muse may confirm `REWORK COMPLETE` only from the declared report; the record remains `validated` and awaits the separate final audit.
+- Muse cannot authorize publication. Final audit, V5 publication, Neon synchronization and Dropbox backup remain separate stages under `prompt_audit.md` and require the explicit user authorization defined there.
+- If checkpoint, record status, sequence or audit ledger conflict, stop and resolve the exact inconsistency before proceeding.
+
 ## 6. One-pass workflow for each postcode
 
 Use this sequence once per record:
