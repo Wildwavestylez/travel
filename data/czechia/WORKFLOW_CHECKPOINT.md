@@ -8,15 +8,15 @@
 - Phase: SUPABASE_VALIDATED — 50703 (Vysoké Veselí postal area)
 - Last fully published postcode: 50702 (Neon V5; source_record_id 9827; verified).
 - Supabase source: ID 9828; country CZ; postcode 50703; status validated.
-- Facts: 8; complete locations: 8/8; null/incomplete locations: 0.
-- Languages: cs, de, en, es, fr, it, nl (8 translated facts in each).
-- Content coverage: original 4 facts reviewed; added Marian statue, roadside crucifix, iron bell tower and timber house no. 63; updated cemetery memorial history and postal-area metadata.
-- RÚIAN reference: 119 address points; 1 municipality (Žeretice); 1 municipality part (Žeretice); feed updated 2026-12-01 (archive 20261130_OB_ADR_csv.zip).
-- Production schema validation: PASS; sequential IDs fact_001–fact_008; category/map-category/location enums, location completeness, source references and seven translation sets checked.
-- Supabase targeted read-back: PASS; exactly one source row; all 8 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
-- Final Supabase content MD5: 55914c371cf526afeb00b4694c3952ed.
-- Final Supabase content MD5: 4ba3bb5500f350ea58a7b71036b53ab9.\n- Neon: 50702 remains last published; exact pre-rework check for 50703 / source_record_id 9828 returned zero rows. No Neon write for 50703.
-- Next sequence postcode: 50703 (current; rework in progress).
+- Facts: 23; complete locations: 23/23; null/incomplete locations: 0.
+- Languages: cs, de, en, es, fr, it, nl (23 translated facts in each).
+- Content coverage: expanded from 15 to 23 facts; added Vysoké Veselí baroque sculpture heritage, Hrobičany 1839 crucifix and archaeological landscape, protected areas Veselský háj and Javorka–Cidlina, Volanice 1423 Hussite history, and registered Nepomuk columns in Sběř and Velešice.
+- RÚIAN reference: 1,154 address points; 8 municipalities; 13 municipality parts; feed updated 2026-12-01 (archive 20261130_OB_ADR_csv.zip).
+- Production schema validation: PASS; sequential IDs fact_001–fact_023; category/map-category/priority enums, location types and accuracy, location completeness, source references and seven translation sets checked.
+- Supabase targeted read-back: PASS; exactly one source row; all 23 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
+- Final Supabase content MD5: 4ba3bb5500f350ea58a7b71036b53ab9.
+- Neon: 50702 remains last published; exact pre-rework check for 50703 / source_record_id 9828 returned zero rows. No Neon write for 50703.
+- Next sequence postcode: 50704 (not started; awaiting next instruction).
 
 ## Allowed phase values
 
@@ -46,7 +46,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SUPABASE_VALIDATED 50703: source_record_id 9828; expanded from 15 to 23 facts; 7 languages with 23 each; 23/23 complete locations; zero null/incomplete locations; added verified heritage, archaeological, nature and local-history coverage; RÚIAN 1,154 address points across 8 municipalities and 13 municipality parts; full schema/ID/location/source/translation validation PASS; targeted Supabase read-back PASS; content MD5 4ba3bb5500f350ea58a7b71036b53ab9. Exact Neon check for postcode 50703 or source_record_id 9828 returned zero rows; no Neon write. 2026-12-11.
 
 
-- WORKFLOW SUPABASE_VALIDATED 50702: source_record_id 9827; 8 facts; 7 languages; 8/8 complete locations; 18 record-level sources; RÚIAN 119 address points in one municipality/part; full schema/ID/translation/location/source-reference validation PASS; targeted Supabase read-back PASS; content MD5 55914c371cf526afeb00b4694c3952ed. 2026-12-11.\n- WORKFLOW PUBLISHED 50702: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50702 or source_record_id 9827; source_record_id 9827; 8 facts; 7 languages; 8/8 complete locations; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS; record.postcode MATCH; workflow_status published; content_version 5; created_at and updated_at preserved to microsecond precision. 2026-12-11.
+- WORKFLOW SUPABASE_VALIDATED 50702: source_record_id 9827; 8 facts; 7 languages; 8/8 complete locations; 18 record-level sources; RÚIAN 119 address points in one municipality/part; full schema/ID/translation/location/source-reference validation PASS; targeted Supabase read-back PASS; content MD5 55914c371cf526afeb00b4694c3952ed. 2026-12-11.
+- WORKFLOW PUBLISHED 50702: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50702 or source_record_id 9827; source_record_id 9827; 8 facts; 7 languages; 8/8 complete locations; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS; record.postcode MATCH; workflow_status published; content_version 5; created_at and updated_at preserved to microsecond precision. 2026-12-11.
 
 - WORKFLOW PUBLISHED 50601: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50601 or source_record_id 9826; source_record_id 9826; 19 facts; 7 languages; 19/19 complete locations; production schema/ID/translation validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS; created_at and updated_at preserved to microsecond precision; workflow_status published; content_version 5. 2026-12-11.
 
