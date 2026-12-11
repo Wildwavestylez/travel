@@ -4,8 +4,9 @@
 
 ## Current state
 
-- Current postcode: 50732
-- Phase: PUBLISHED — 50732; sequence index 1307/2677; predecessor 50731 PUBLISHED; next sequence item 50733 (awaiting next Muse instruction).
+- Current postcode: 50733
+- Phase: REWORK_IN_PROGRESS — 50733; sequence index 1308/2677; predecessor 50732 PUBLISHED; next sequence item 50734.
+- Supabase target 50733: exactly one CZ placeholder row ID 9843; original content empty (0 facts, 0 translations, 0 map points); RÚIAN reference inventory (feed 2026-12-01) records 143 address points across municipalities Jičíněves and Vršce, municipality parts Labouň and Vršce; serving office Pošta Partner Vršce, č.p. 91; research and rework in progress.
 - Last fully published postcode: 50732; Supabase source_record_id 9842; Neon Production row exactly one, workflow_status published, content_version 5, record.postcode 50732, 11 facts (targeted read-back checked 2026-12-11).
 - Supabase target 50732: exactly one row ID 9842; country_code CZ; status validated; 11 facts; all 7 language sets contain 11 aligned facts; 11/11 complete locations; 0 null; created_at 2026-11-13 16:17:30.701065+00 preserved; updated_at 2026-12-11 07:47:34.95237+00; content MD5 39072e37c3be344dad1be614ae0e38ce; data_version remains 1 until Neon publication.
 - RÚIAN reference 50732: 1,376 address points; 7 municipalities (Budčeves, Běchary, Cholenice, Kopidlno, Slavhostice, Údrnice, Židovice); 13 municipality parts (Budčeves, Bílsko, Běchary, Běchárky, Cholenice, Drahoraz, Kopidlno, Ledkov, Mlýnec, Nečas, Pševes, Slavhostice, Židovice); source feed updated 2026-12-01.
