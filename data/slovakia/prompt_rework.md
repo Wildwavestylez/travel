@@ -173,8 +173,10 @@ A new chat or model is a continuation of the same work, not a reason to restart 
 ### 5.3 Muse and cross-session checkpoint
 
 - Before starting or resuming a postcode, read `data/slovakia/WORKFLOW_CHECKPOINT.md` and the current `sequence.json`; confirm the exact active/next postcode from persisted record status and sequence order.
+- Before beginning an eligible `placeholder` record, update the checkpoint to `REWORK_IN_PROGRESS` with the exact postcode and sequence index. If any blocker prevents completion, set `BLOCKED` with the precise issue and safe next action.
 - At safe milestones, update the single rolling checkpoint with only the exact postcode, confirmed phase, result and next action. Do not store record content, facts, translations or research notes there.
 - After a successful record save and index read-back, report the concise rework result to Muse. If every required condition is PASS, Muse issues `WORKFLOW: CONTINUE TO NEON` for this exact postcode; the record remains `validated` until the publication prompt completes.
+- Once the exact GitHub record and matching index entry have been saved and read back, update the checkpoint to `GITHUB_VALIDATED` before sending the report to Muse. Do not start Neon publication until Muse responds with the exact `WORKFLOW: CONTINUE TO NEON` instruction.
 - Muse is the workflow gate for publication. The exact `WORKFLOW: CONTINUE TO NEON` instruction authorizes the main assistant to perform V5 publication for that exact postcode using `data/slovakia/Prompt_neon.md`. Do not add a separate audit, Dropbox backup or Supabase stage to this workflow.
 - If the checkpoint, record status, sequence, GitHub record or Neon state conflict, stop and resolve the exact inconsistency before proceeding.
 
