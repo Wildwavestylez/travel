@@ -28,6 +28,8 @@ Apply `data/REWORK_QUALITY_STANDARD.md` to every record in addition to this coun
 
 Rework existing Slovak geographic PSČ records into the current Slovak production standard. This is a complete research and editorial rework, not a mechanical conversion or a translation-only pass.
 
+**Complete-rework rule — no published/V5 exemptions:** Rework every postcode in the user-authorized sequence from the beginning, including records whose GitHub JSON or `database_index.json` already says `published` and/or `data_version = 5`. Those labels describe the previous lifecycle state; they are not evidence that the content already meets the current standard and must never be used to skip a record or reduce the rework scope. Perform the full research, editorial, geographic, source, location, translation and schema process for every record. After successful rework, save the GitHub working record and matching index entry as `validated` (while preserving the existing `data_version` until the authorized Neon publication step). Do not leave a substantively reworked record marked `published` merely because it was published before.
+
 - Work only on the intended Slovak JSON record in `Wildwavestylez/travel`.
 - The canonical identity is the exact five-digit `postcode` and its file path `data/slovakia/records/{postcode}.json`; do not add a `country_code` field.
 - Update the existing JSON file for its exact postcode; do not create duplicate files or new postcode records during ordinary rework.
@@ -466,7 +468,7 @@ Jediná `location: null`, chybějící lokace nebo neúplný location objekt zna
 Perform one final basic validation pass after the editorial, geographic and translation work. Confirm:
 
 - the postcode is a verified geographic Slovak PSČ;
-- the completed content record is saved with `status = 'validated'` (or remains `published only if it was not substantively changed`;
+- the completed content record is saved with `status = 'validated'` for every reworked record, including records previously marked `published`; never retain the old `published` status after a full rework. Preserve the existing `data_version` until the Muse-authorized V5 Neon publication.
 - `city` identifies a defensible representative municipality for the geographic PSČ;
 - `district`, `county` and `state` correspond to that same representative municipality;
 - the full defensible PSČ area, not just the representative municipality, was researched;
