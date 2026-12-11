@@ -8,7 +8,7 @@ The binding production contract consists of:
 1. `schema.json` — record structure, required fields, data types and controlled values.
 2. `COUNTRY_PROFILE.md` — Slovak postal, geographic and administrative meanings.
 3. `CONTENT_STANDARD.md` — the research, evidence and editorial rules in this document.
-4. `prompt_rework.md` and `prompt_audit.md` — operational instructions that must implement this standard without weakening it.
+4. `prompt_rework.md`, `prompt_muse.md` and `Prompt_neon.md` — the active rework, workflow-coordination and Neon-publication instructions that implement this standard without weakening it.
 
 Every new or reworked record MUST comply with the current schema and this standard. If they conflict, stop and resolve the document-level conflict; do not silently work around it. Do not add fields, enums, categories, languages, lifecycle states or undocumented content patterns ad hoc.
 
@@ -701,7 +701,7 @@ Never trade accuracy for speed, completeness for a fact quota, geographic truth 
 
 ## 31. Production lifecycle, publication and version integrity
 
-This section defines the Slovak record lifecycle and is binding on the Slovak rework and audit prompts. It does not change the editorial or geographic meaning of a fact.
+This section defines the Slovak record lifecycle and is binding on the Slovak rework, Muse and Neon-publication prompts. It does not change the editorial or geographic meaning of a fact.
 
 ### 31.1 Canonical storage
 
@@ -715,10 +715,10 @@ This section defines the Slovak record lifecycle and is binding on the Slovak re
 Every Slovak record has a schema-defined `status`:
 
 - `placeholder`: an intentionally empty geographic postcode record. It contains only `postcode` and `status`, plus optional `data_version`. It contains no content fields and is not eligible for map display.
-- `validated`: a complete record whose per-record rework and schema validation are finished, but whose separate final audit is still pending. It is not eligible for map display.
-- `published`: a record that has successfully passed the applicable final audit. It is eligible for map display.
+- `validated`: a complete record whose per-record rework, self-check, schema validation, GitHub JSON save/read-back and matching Database Viewer index update/read-back are finished. It is waiting for Muse's exact `WORKFLOW: CONTINUE TO NEON` instruction and is not eligible for map display.
+- `published`: a record that has completed Muse-authorized V5 publication to Neon, passed targeted Neon read-back, and has its GitHub archive and Database Viewer index finalized. It is eligible for map display.
 
-The map must display only records whose status is exactly `published`. It must never expose placeholders or records waiting for audit.
+The map must display only records whose status is exactly `published`. It must never expose placeholders or records waiting for Muse/Neon publication.
 
 Never use `draft`. A placeholder is not a place to store partially written content. A content record becomes `validated` only when its full required content, geographic layer, sources and all seven languages are complete and schema-valid.
 
@@ -726,34 +726,23 @@ Never use `draft`. A placeholder is not a place to store partially written conte
 
 - Empty geographic record → `placeholder`.
 - Completed rework → `validated`.
-- Successful final audit → `published`.
-- If a published record is explicitly reopened and materially changed, return it to `validated` until the changed record passes audit again.
+- Muse-authorized V5 Neon publication and successful targeted read-back plus GitHub archive/index finalization → `published`.
+- If a published record is explicitly reopened and materially changed, return it to `validated` until the changed record completes the same Muse-to-Neon workflow again.
 - Do not change a status merely for cosmetic edits that do not affect the published facts or geographic data.
-- An unresolved material audit defect prevents publication; keep the affected record `validated` and report the reason.
+- Any unresolved material rework, geographic, schema, translation or storage defect prevents the Muse publication gate; keep the affected record `validated` only if the saved record is complete, otherwise keep it blocked and report the reason.
 - Preserve record IDs, fact IDs, sources, assignments and unrelated content.
 
 ### 31.4 Manual data-version control
 
 `data_version` is independent of `status`.
 
-- Rework and audit must preserve the existing `data_version` exactly.
+- Rework must preserve the existing `data_version` exactly.
 - Do not automatically set, increment, reset or otherwise change a data version when a record becomes `validated` or `published`.
-- The data version may be changed only after the complete requested audit scope has passed and only on the user's explicit instruction.
+- Set `data_version = 5` only during `Prompt_neon.md` after Muse has issued `WORKFLOW: CONTINUE TO NEON` for that exact postcode.
 - If the user has not specified a version change, leave the field unchanged (or absent/null where no value has yet been assigned).
 - A status transition is not a version transition.
 
-### 31.5 Final Dropbox backup
+### 31.5 Backup boundary
 
-Dropbox is the final backup archive for Slovak records. It is not used for production reads or writes.
-
-- Create the backup only after the complete requested audit is finished and all user-authorized status/version changes have been completed.
-- The backup is the final operation of the workflow; do not create it before the audit or before an explicitly requested data-version change.
-- Back up the exact audited scope as standalone JSON files and include a manifest listing the scope, postcode count, filenames, each file's SHA-256 hash, the source GitHub commit/blob identifiers, statuses, data versions and backup timestamp.
-- Use a new timestamped backup folder. Never overwrite an earlier backup.
-- Read the uploaded files back from Dropbox and verify the manifest, file count and hashes against the final GitHub files. A successful upload response alone is not proof of a completed backup.
-- If the established TRAVEL backup folder cannot be identified, ask the user where the Slovak archive should be stored. Do not guess a Dropbox path.
-- Do not create SQL dumps or Supabase restore files for Slovakia; GitHub JSON files are the production records.
-- Do not lock or make GitHub files read-only. Normal GitHub editability remains unchanged.
-
-A backup is complete only after Dropbox read-back verification succeeds. Report its exact folder and verification result separately from the audit and publication result.
+Dropbox backup is not part of the active Slovak postcode workflow. Do not create a backup, export, SQL dump or additional archive as part of ordinary rework or Muse-to-Neon publication. Perform a separate backup only if the user explicitly requests one.
 
