@@ -235,7 +235,7 @@
         "validated",
         "published"
       ],
-      "description": "Production lifecycle state. placeholder = intentionally empty geographic Austrian PLZ record containing only postcode and status (plus optional data_version); validated = complete reworked content waiting for the separate final audit; published = successfully audited, V5-prepared and approved record eligible for map display. The map and production consumers must load published records only. This lifecycle value applies only to the individual postcode record; it does not describe, delay or qualify the readiness of the canonical sequence.json inventory, which is already populated with 2,234 production entries (1010–9992)."
+      "description": "Production lifecycle state. placeholder = intentionally empty geographic Austrian PLZ record containing only postcode and status (plus optional data_version); validated = complete reworked content whose record-level self-check and GitHub read-back passed, awaiting exact Muse authorization for publication; published = V5-prepared record whose Neon write/read-back and GitHub archive/index finalization passed, eligible for map display. The map and production consumers must load published records only. This lifecycle value applies only to the individual postcode record; it does not describe, delay or qualify the readiness of the canonical sequence.json inventory, which is already populated with 2,234 production entries (1010–9992)."
     },
     "data_version": {
       "type": [
