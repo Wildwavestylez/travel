@@ -20,7 +20,7 @@
 
 - WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
 
-- WORKFLOW SUPABASE VALIDATED 50715: 15 facts; 15/15 complete locations; zero null/incomplete; all seven language sets contain 15 facts; production schema validation PASS for IDs fact_001–fact_015; all fact/location source references resolve to 32 sources; targeted Supabase read-back PASS; created_at preserved; content MD5 f9902b3d03a8530bebc612aaeddb38af. Neon untouched; await exact Muse instruction. 2026-12-11.
+- WORKFLOW SUPABASE VALIDATED 50715: 15 facts; 15/15 complete locations; zero null/incomplete; all seven language sets contain 15 facts; production schema validation PASS for IDs fact_001–fact_015; all fact/location source references resolve to 32 sources; targeted Supabase read-back PASS; created_at preserved; content MD5 fa87695446955f3338f044b2d3149d3d. Neon untouched; await exact Muse instruction. 2026-12-11.
 
 ## Allowed phase values
 
