@@ -4,19 +4,19 @@
 
 ## Current state
 
-- Current postcode: 50721
-- Phase: PUBLISHED — 50721 (Veliš; source row 9837; Supabase schema/read-back PASS; Neon V5/published exact read-back PASS).
+- Current postcode: 50722
+- Phase: REWORK_IN_PROGRESS — 50722 (Střevač and Batín; source row 9838; original Supabase status validated; Neon unchanged).
 - Last fully published postcode: 50721 (Neon V5; source_record_id 9837; verified).
-- Supabase source: ID 9837; country CZ; postcode 50721; status validated after rework.
-- Facts: 9; complete locations: 9/9; null/incomplete locations: 0.
-- Languages: cs, de, en, es, fr, it, nl (9 translated facts in each).
+- Supabase source: ID 9838; country CZ; postcode 50722; original status validated; original content contains 5 facts and 7 language sets of 5 facts each; all 5 facts lack complete location objects.
+- Original facts (50722): 5; original complete locations: 0/5; missing/null locations: 5/5.
+- Languages (original 50722): cs, de, en, es, fr, it, nl (5 translated facts in each).
 - Content coverage (50721): Veliš and Vesec history, church and Schlik mausoleum; archaeological distinction; three Vesec crosses; Veliš Marian pillar, St Wenceslas spring and Holy Trinity chapel; Karel Pařík and Jan Knob.
-- RÚIAN reference (50721): 96 address points; municipality Veliš; municipal parts Veliš and Vesec; cadastral areas Veliš u Jičína and Vesec u Jičína; feed updated 2026-12-01.
-- Production schema validation (50721): PASS; full recursive validation against data/czechia/schema.json; sequential IDs fact_001–fact_009; 9/9 complete locations; 18 record-level sources; all fact-source references resolve; seven translation sets aligned.
-- Supabase targeted read-back (50721): PASS; exactly one row ID 9837; status validated; 9 facts; 9/9 complete locations; all seven language sets aligned; created_at preserved; updated_at 2026-12-11 06:05:02.527394+00.
-- Supabase content MD5 (50721): b415c36f5aaf5569da9c08cc25ea41e9.
+- RÚIAN reference (50722): 114 address points; municipality Střevač; municipal parts Batín and Střevač; feed updated 2026-12-01.
+- Production schema validation (50722): pending.
+- Supabase targeted read-back (50722): pending; no write performed yet.
+- Supabase content MD5 (50722): pending.
 - WORKFLOW CHECKPOINT RECONCILIATION 50721: verified the main current-state Supabase targeted read-back fields against the live row (ID 9837): updated_at 2026-12-11 06:05:02.527394+00 and content MD5 b415c36f5aaf5569da9c08cc25ea41e9; 9 facts; 7 languages; status validated. Main block is synchronized with Supabase. Neon unchanged; no publication. 2026-12-11.
-- Neon: exactly one V5/published row for postcode 50721 and source_record_id 9837; targeted read-back PASS; exact JSONB equality PASS; created_at and updated_at preserved to microsecond precision. Last fully published postcode is 50721.
+- Neon: unchanged; no read or write performed for 50722. Last fully published postcode remains 50721.
 - 50715 original created_at and updated_at preserved exactly to microsecond precision: 2026-11-13 16:17:30.701065+00 and 2026-12-11 05:40:03.212342+00. Last fully published postcode is 50715.
 
 - WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
@@ -432,3 +432,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SUPABASE_VALIDATED 50721: source_record_id 9837; expanded from 6 to 9 facts; 9/9 complete locations, zero null/incomplete; all seven language sets contain 9 aligned facts; full recursive production schema validation PASS; 18 record-level sources and all fact/location references resolve; targeted Supabase read-back returned exactly one row, status validated; content MD5 17eeaa362d92421f713e6379ad120510; created_at preserved as 2026-11-13 16:17:30.701065+00; updated_at 2026-12-11 05:56:30.288579+00. Neon preflight had zero rows; no publication write; waiting for exact Muse authorization for 50721. 2026-12-11.
 
 - WORKFLOW FACT CORRECTION 50721: removed both conflicting exact years 1857 and 1884 from fact_008 and replaced the chronology with century-only wording (19th century) in the source fact and all seven language versions. No exact conflicting year remains in any fact_008 text. Production schema.json validation PASS; 9 facts; 9/9 complete locations; all seven language sets contain 9 aligned facts; targeted Supabase read-back PASS; original created_at preserved; new content MD5 b415c36f5aaf5569da9c08cc25ea41e9; updated_at 2026-12-11 06:05:02.527394+00. Neon unchanged; no publication. 2026-12-11.
+
+- WORKFLOW REWORK_IN_PROGRESS 50722: sequence index 1303/2677; previous 50721 PUBLISHED; next 50723; sequence/group set check PASS. Source row 9838, country CZ, original status validated; 5 original facts; all seven language sets contain 5 facts; 0/5 complete locations. RÚIAN feed updated 2026-12-01: 114 address points in municipality Střevač, municipal parts Batín and Střevač. Research/rework started; no Supabase write yet; Neon unchanged. 2026-12-11.
