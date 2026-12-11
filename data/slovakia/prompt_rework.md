@@ -305,9 +305,9 @@ Treat `access_point` as a limited compatibility field, not a tourism-content req
 
 ### 7.3 Fact-level location — explicit and meaningful
 
-For every Czech-original fact in the root `facts[]` array, include the `location` property. Use a complete Slovak-schema location object whenever a meaningful point can be established; use explicit `null` only as the genuine last resort and only where permitted by the schema.
+For every Czech-original fact in the root `facts[]` array, include a complete, non-null `location` object. The production rule prohibits `location: null` and missing location properties, even though the schema's structural nullability may allow them.
 
-Every non-null location must contain the exact required fields:
+Every location must contain the exact required fields:
 - `name` — the actual mapped object, feature or orientation point;
 - `lat`, `lon` — WGS84 coordinates;
 - `type` — one exact permitted value from the Slovak schema's `fact_location.type` enum;
@@ -329,7 +329,7 @@ Use this location hierarchy:
 
 The point must not mislead readers about the exact location of a historical event or object.
 
-**Null is the last resort.** If a specific, approximate, representative or orientation point can responsibly be established, `location` must not be `null`. Do not discard an otherwise valuable fact merely because its exact location is uncertain. Preserve the fact and represent uncertainty honestly.
+**There is no permitted NULL location in a completed production record.** Use the full localization hierarchy below. Exact coordinates are not required when a defensible approximate, historical, area-representative or orientation point can be documented. If no responsible point can be established after exhausting the hierarchy, remove the fact from the production JSON. If removing an essential subject would create a material content gap, keep the postcode blocked rather than validating an incomplete record.
 
 Never:
 - copy `representative_point` or `access_point` automatically into every fact;
@@ -402,6 +402,49 @@ Follow the exact Slovak schema for every field, required property, type, enum an
 
 Every fact-level source URL must resolve to exactly one matching top-level `sources[].url`, and that source must support the cited claim. Every non-null fact location must have the exact required structure and controlled values. Every translation must preserve the corresponding fact identity and order. Do not alter the shared record architecture.
 
+## NEPŘEKROČITELNÉ PRAVIDLO: ŽÁDNÉ NULL LOKACE
+
+**Každý fakt v dokončeném produkčním JSON musí mít úplný, použitelný a doložený objekt `facts[].location`. Hodnota `null` ani chybějící vlastnost `location` nejsou přípustné. Jde o absolutní podmínku dokončení, nikoli doporučení nebo auditní preferenci.**
+
+Toto pravidlo je závazným přísnějším produkčním pravidlem a má přednost před obecnou nullable možností ve Slovak schema, Content Standardu nebo starších pracovních poznámkách. JSON Schema se nemění; při reworku a auditu se však jeho technická možnost `null` pro `facts[].location` nesmí využít. Ostatní nullable pole, například `location.address`, `photo` nebo administrativní `district`, zůstávají řízena schématem.
+
+Každý zachovaný fakt musí mít úplnou lokaci podle slovenského schématu: `name`, `lat`, `lon`, `type`, `accuracy` a `source`; `address` se vyplní ověřenou fyzickou adresou, pokud existuje, jinak podle schématu `null`.
+
+### Povinná lokalizační hierarchie
+
+Při tvorbě, reworku i auditu aktivně hledej nejvhodnější odpovědný bod v tomto pořadí:
+
+1. skutečný fyzický objekt nebo místo, kterého se fakt týká;
+2. doložený bod v areálu nebo na lokalitě, pokud je objekt rozsáhlý;
+3. doložený přibližný nebo historický bod, s přesností odpovídající důkazům;
+4. smysluplný reprezentativní bod geografické oblasti, krajinného celku nebo souboru;
+5. veřejný orientační bod v příslušné obci či místní části, pokud jeho vztah k popisovanému tématu lze poctivě vysvětlit.
+
+Použij pouze typy a hodnoty `accuracy` povolené slovenským schématem. Název bodu musí jasně říkat, co bod skutečně označuje. Text faktu nesmí vydávat orientační nebo reprezentativní bod za přesnou polohu objektu či historické události. Lokalizační zdroj musí přímo podporovat identifikaci nebo geografické umístění zvoleného bodu.
+
+Nikdy nevymýšlej souřadnice, nepoužívej náhodný střed obce, automaticky nekopíruj `representative_point` ani `access_point` a nepoužívej bod mimo relevantní geografickou oblast jen proto, aby mapa zobrazila pin.
+
+### Co dělat, když polohu nelze odpovědně určit
+
+Pokud ani po použití celé hierarchie nelze doložit žádný smysluplný bod, **fakt do výsledného produkčního JSON nezařazuj**. Nevyplňuj `null`, nenechávej chybějící vlastnost a nevyráběj neúplný mapový záznam.
+
+- Je-li fakt vedlejší nebo jeho význam bezpečně pokrývají jiné ověřené fakty, odstraň jej z produkčního záznamu. Zachovej stabilní ID ostatních faktů; jejich ID nepřečíslovávej.
+- Je-li téma zásadní a jeho odstranění by způsobilo významnou obsahovou mezeru, označ konkrétní blokátor. PSČ nesmí získat `validated`, dokud není nalezen odpovědný mapový bod nebo vyřešena obsahová náhrada.
+- Nezaměňuj nedostatek přesné adresy za nemožnost lokalizace. Použij přiměřený bod z hierarchie a poctivě nastav `accuracy`.
+
+### Povinná závěrečná kontrola
+
+Před uložením projdi každý fakt v `facts[]` a ověř, že:
+- vlastnost `location` existuje a není `null`;
+- obsahuje všechna povinná pole podle slovenského schématu;
+- souřadnice jsou číselné a v platném rozsahu WGS84;
+- `type` a `accuracy` jsou povolené slovenským schématem;
+- název a bod odpovídají skutečnému tématu faktu;
+- `source` dokládá polohu;
+- přesnost není nadsazená a orientační bod není prezentován jako přesný objekt.
+
+Jediná `location: null`, chybějící lokace nebo neúplný location objekt znamená **FAIL**. Záznam se nesmí označit jako dokončený ani uložit jako `validated`, dokud není vada opravena nebo daný fakt odstraněn.
+
 ## 10. Basic validation, save and completion
 
 Perform one final basic validation pass after the editorial, geographic and translation work. Confirm:
@@ -418,8 +461,8 @@ Perform one final basic validation pass after the editorial, geographic and tran
 - `representative_place` and `representative_point` correspond;
 - `access_point` is treated only as secondary compatibility data and may equal the representative point;
 - every fact has an explicit `location` property and exactly one valid `map_category`;
-- every non-null location has valid WGS84 coordinates, name, type, accuracy and supporting location source;
-- `null` is retained only after applying the full fallback hierarchy;
+- every fact has a complete, non-null location with valid WGS84 coordinates, name, type, accuracy and supporting location source;
+- zero facts have `location: null` or a missing location property; facts without a defensible point are removed or remain a documented blocker if essential;
 - every fact-level source URL resolves to exactly one top-level `sources[].url`, and the registry source supports the cited claim;
 - the Czech original and all seven language versions are complete, aligned by fact ID/order and independently understandable;
 - IDs are unique and conform to the schema;
@@ -448,7 +491,7 @@ This exception applies only when a record is already editorially complete and th
 
 Preserve all existing editorial content, fact order, IDs and all seven translations exactly. Change only the authorized geographic metadata: fact-level `location` and any required `map_category`, plus postcode-level geographic fields only where the task explicitly authorizes them. Do not perform editorial discovery, rewrite facts or retranslate during a geographic-only pass.
 
-If a content or translation defect is noticed, record it for a separate editorial task; do not silently change it. The enrichment is complete only when every fact has a meaningful valid location or a justified permitted `null`, every fact has one valid map category, non-null locations are evidenced, and protected content remains unchanged.
+If a content or translation defect is noticed, record it for a separate editorial task; do not silently change it. The enrichment is complete only when every retained fact has a meaningful, valid, non-null location, every fact has one valid map category, all locations are evidenced, and protected content remains unchanged. If a fact cannot be responsibly located after the full hierarchy, remove it; if it is essential, block completion. No NULL exception is permitted.
 
 The ordinary two-pass editorial research process does not authorize changes to protected content during a geographic-only task.
 
