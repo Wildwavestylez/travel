@@ -122,6 +122,7 @@ Correct errors that change meaning or demonstrably damage a translation. Do not 
 
 Check:
 - the complete record validates against the current `data/slovakia/schema.json`;
+- every retained fact has a complete, non-null location; zero missing or NULL fact locations;
 - required fields, data types, permitted values, nullability and `additionalProperties` are respected;
 - postcode filename and JSON `postcode` match exactly;
 - every content record eligible for audit has `status = 'validated'` before audit;
@@ -137,15 +138,15 @@ Do not create or change `sequence.json`, schema, application code, RLS, permissi
 
 ### G. Coordinates — no blanket rechecking
 
-Do not re-verify, re-measure or move existing non-null coordinates or fact locations without a concrete defect. The main exception is `facts[].location = null`: use the location hierarchy in the current Slovak Content Standard and rework prompt to find a responsible map point.
+Do not re-verify, re-measure or move existing non-null coordinates or fact locations without a concrete defect. **Every `facts[].location = null` or missing location is a mandatory audit failure, never an intentional or acceptable state.**
 
+For each such fact, apply the full location hierarchy in the current Slovak Content Standard and rework prompt:
 - Prefer the actual physical location of the subject.
 - For an extended site, use a meaningful representative point within the site.
 - For an uncertain historical location, use a clearly identified approximate or public orientation point when justified.
 - Do not use the postcode representative point or access point automatically as a fact location.
-- Keep `null` only when no responsible specific, approximate, representative or orientation point can be established.
 
-Never invent coordinates. A fallback pin must not be described as the exact historic location. If an existing point is clearly outside the subject area, attached to the wrong object or otherwise demonstrably misleading, verify and correct that specific defect.
+If no responsible point can be established after exhausting the hierarchy, remove the fact from the production record. If the fact is essential and its removal would create a material content gap, the postcode cannot receive audit PASS or be published. Never preserve `null` as an intentional exception. Never invent coordinates. A fallback pin must not be described as the exact historic location. If an existing point is clearly outside the subject area, attached to the wrong object or otherwise demonstrably misleading, verify and correct that specific defect.
 
 ### H. Obvious factual defects and commercial neutrality
 
