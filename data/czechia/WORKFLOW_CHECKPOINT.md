@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 50711
-- Phase: SUPABASE_VALIDATED — 50711 (Valdice, Jičín district).
-- Last fully published postcode: 50707 (Neon V5; source_record_id 9832; verified).
+- Phase: PUBLISHED — 50711 (Valdice, Jičín district).
+- Last fully published postcode: 50711 (Neon V5; source_record_id 9833; verified).
 - Supabase source: ID 9833; country CZ; postcode 50711; status validated.
 - Facts: 7; complete locations: 7/7; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (7 translated facts in each).
@@ -14,7 +14,7 @@
 - RÚIAN reference: 215 address points; 1 municipality; 1 municipality part (Valdice); feed updated 2026-12-01.
 - Production schema validation: PASS; sequential IDs fact_001–fact_007; required fields, types, enums, locations, source registry and all seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row ID 9833; 7/7 complete locations; all seven languages aligned; all fact-level source URLs resolve to record-level sources.
-- Neon: 50707 V5/published verified; no Neon operation for 50711. Muse authorization: none. Next step: wait for exact `WORKFLOW: CONTINUE TO NEON` for 50711.
+- Neon: 50711 V5/published verified; exactly one V5 INSERT after immediate exact collision check returned zero rows for postcode 50711 or source_record_id 9833; targeted read-back returned exactly one row; exact JSONB equality and source timestamp equality PASS. Publication complete. Wait for Muse's next-postcode instruction; do not select or process another postcode automatically.
 - 50711 final Supabase content MD5: `8bd1d1957a4b4170d0ff37aa83563b0b`; original created_at preserved; updated_at refreshed on 2026-12-11.
 
 ## Allowed phase values
@@ -42,9 +42,12 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 - WORKFLOW REWORK_IN_PROGRESS 50711: source_record_id 9833; original record has 5 facts and 5/5 complete locations; original seven language sets each contain 5 facts. RÚIAN feed updated 2026-12-01: 215 address points in one municipality/part (Valdice). Serving Pošta Partner 50711 verified at nám. Míru 36, Valdice. Research and schema validation in progress. 2026-12-11.
 
-- WORKFLOW SUPABASE_VALIDATED 50711: source_record_id 9833; 7 facts; 7 languages with 7 facts each; 7/7 complete locations; 0 null/incomplete locations; added independently sourced WWII prison-resistance story and Gestapo interrogation context, the vanished Chapel of St Joseph, and Valdice amateur-theatre history from 1879; replaced the temporary annual-events calendar item; full recursive production-schema validation PASS; sequential IDs fact_001–fact_007; source registry and translation alignment PASS; targeted Supabase read-back PASS; content MD5 8bd1d1957a4b4170d0ff37aa83563b0b. Neon not written; waiting for exact Muse authorization for 50711. 2026-12-11.
+- WORKFLOW SUPABASE_VALIDATED 50711: source_record_id 9833; 7 facts; 7 languages with 7 facts each; 7/7 complete locations; 0 null/incomplete locations; added independently sourced WWII prison-resistance story and Gestapo interrogation context, the vanished Chapel of St Joseph, and Valdice amateur-theatre history from 1879; replaced the temporary annual-events calendar item; full recursive production-schema validation PASS; sequential IDs fact_001–fact_007; source registry and translation alignment PASS; targeted Supabase read-back PASS; content MD5 8bd1d1957a4b4170d0ff37aa83563b0b. 2026-12-11.
 
 ## Recent publication history
+
+- WORKFLOW PUBLISHED 50711: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50711 or source_record_id 9833; source_record_id 9833; 7 facts; 7 languages with 7 each; 7/7 complete locations; targeted Neon read-back returned exactly one row; exact JSONB source-to-target equality PASS; record.postcode MATCH; created_at and updated_at preserved exactly to microsecond precision; workflow_status published; content_version 5. Supabase content MD5 8bd1d1957a4b4170d0ff37aa83563b0b. 2026-12-11.
+
 
 - WORKFLOW PUBLISHED 50707: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50707 or source_record_id 9832; source_record_id 9832; 6 facts; 7 languages with 6 each; 6/6 complete locations; targeted Neon read-back returned exactly one row; exact JSONB source-to-target equality PASS; record.postcode MATCH; created_at and updated_at preserved to microsecond precision; workflow_status published; content_version 5. Supabase content MD5 702fbf01db8c03410b8df1e2cc26d233. 2026-12-11.
 - WORKFLOW SUPABASE_VALIDATED 50707: source_record_id 9832; expanded from 5 to 6 facts; 7 languages with 6 facts each; 6/6 complete locations; refreshed RÚIAN metadata to feed updated 2026-12-01 (142 address points, one municipality/part Úlibice); updated church rescue chronology through return of the restored Baroque cupola in November 2026; added D35 archaeological discoveries from 2025 and 2026; schema validation PASS; sequential IDs fact_001–fact_006; source registry and translation alignment PASS; targeted Supabase read-back PASS; content MD5 702fbf01db8c03410b8df1e2cc26d233. Neon not written; waiting for exact Muse authorization for 50707. 2026-12-11.
