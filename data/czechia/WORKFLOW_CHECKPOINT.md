@@ -1,21 +1,21 @@
 # CZECHIA — WORKFLOW CHECKPOINT
 
-> Rolling checkpoint for the single active Czech postcode workflow. Supabase and Neon remain authoritative for persisted records. Never store JSON, facts[], translations, credentials or research notes here.
+> Rolling checkpoint for the single active Czech postcode workflow. Supabase and Neon remain authoritative for persisted records. Never store JSON, facts[], translations, credentials or research notes.
 
 ## Current state
 
 - Current postcode: 50713
-- Phase: REWORK_IN_PROGRESS — 50713 (Železnice and associated RÚIAN localities).
+- Phase: SUPABASE_VALIDATED — 50713 (Železnice, Jičín district; six RÚIAN municipalities).
 - Last fully published postcode: 50712 (Neon V5; source_record_id 9834; verified).
-- Supabase source: ID 9835; country CZ; postcode 50713; original status validated; rework in progress.
-- Facts: 6; complete locations: 6/6; null/incomplete locations: 0.
-- Languages: cs, de, en, es, fr, it, nl (6 translated facts in each).
-- Content coverage: retained and verified the vanished Carthusian manor, St George's Church, timbered house no. 41, Mácha's qualified 1833 visit and local school/civic history; corrected manor demolition chronology using the 2010 Jičín museum catalogue; added the 1700 wayside shrine and documented the second historic shrine. Administrative scope is Radim only for postcode 50712.
-- RÚIAN reference: 104 address points; 1 municipality; 1 municipality part (Radim); feed updated 2026-12-01.
-- Production schema validation: PASS; sequential IDs fact_001–fact_006; required fields, types, enums, all locations, source registry and all seven translation sets checked.
-- Supabase targeted read-back: PASS; exactly one source row ID 9834; 6 facts; 6/6 complete locations; all seven languages aligned; all fact-level source URLs resolve to the 19-entry record-level registry.
-- Neon: 50712 V5/published verified. 50713 not published; no Neon write authorized. Next step: complete rework of 50713, validate schema and seven languages, update existing Supabase row, then wait for exact Muse authorization.
-- 50712 Supabase content MD5: `303dc992d3d7c6b2ae8edfb9b586fd17`; original created_at and updated_at preserved exactly in Neon. Publication verified 2026-12-11.
+- Supabase source: ID 9835; country CZ; postcode 50713; status validated.
+- Facts: 13; complete locations: 13/13; null/incomplete locations: 0.
+- Languages: cs, de, en, es, fr, it, nl (13 translated facts in each).
+- Content coverage: retained the original Železnice, Dřevěnice, Bradlecká Lhota, Studeňany, Tužín, Kyje and Soběraz material; added independently checked Bradlec Castle, Dřevěnice fortress and Baroque sculpture heritage, St Giles’ Church, and the 1866 battle / former school military hospital story.
+- RÚIAN reference: 1,271 address points; 6 municipalities; 16 municipality parts; feed updated 2026-12-01. The current canonical inventory does not include Dílce.
+- Production schema validation: PASS; sequential IDs fact_001–fact_013; required fields, types, enums, all locations, source registry and all seven translation sets checked.
+- Supabase targeted read-back: PASS; exactly one source row ID 9835; 13 facts; 13/13 complete locations; all seven languages aligned; all fact-level and location source URLs resolve to the 40-entry record-level registry.
+- Neon: 50712 V5/published verified. No Neon write for 50713. Muse authorization pending; wait for exact `WORKFLOW: CONTINUE TO NEON` for 50713.
+- 50713 original created_at preserved; updated_at refreshed on 2026-12-11. Last fully published postcode remains 50712.
 
 ## Allowed phase values
 
@@ -45,6 +45,9 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SUPABASE_VALIDATED 50711: source_record_id 9833; 7 facts; 7 languages with 7 facts each; 7/7 complete locations; 0 null/incomplete locations; added independently sourced WWII prison-resistance story and Gestapo interrogation context, the vanished Chapel of St Joseph, and Valdice amateur-theatre history from 1879; replaced the temporary annual-events calendar item; full recursive production-schema validation PASS; sequential IDs fact_001–fact_007; source registry and translation alignment PASS; targeted Supabase read-back PASS; content MD5 8bd1d1957a4b4170d0ff37aa83563b0b. 2026-12-11.
 
 ## Recent publication history
+
+- WORKFLOW SUPABASE_VALIDATED 50713: source_record_id 9835; expanded from 8 to 13 facts; 7 languages with 13 facts each; 13/13 complete locations; zero null/incomplete locations; added verified Bradlec Castle, Dřevěnice fortress and Baroque sculptures, St Giles’ Church, and the 1866 battle / military hospital story; RÚIAN 1,271 address points across 6 municipalities and 16 municipality parts, feed updated 2026-12-01; production schema validation PASS; sequential IDs fact_001–fact_013; 40 record-level sources and all fact/location references resolve; targeted Supabase read-back PASS; no Neon write; waiting for exact Muse authorization. 2026-12-11.
+
 
 - WORKFLOW PUBLISHED 50712: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50712 or source_record_id 9834; source_record_id 9834; 6 facts; 7 languages with 6 each; 6/6 complete locations; Neon targeted read-back returned exactly one row; exact JSONB source-to-target equality PASS; record.postcode MATCH; created_at and updated_at preserved exactly to microsecond precision; workflow_status published; content_version 5. 2026-12-11.
 
