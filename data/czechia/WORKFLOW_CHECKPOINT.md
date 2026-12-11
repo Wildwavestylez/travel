@@ -16,9 +16,9 @@ WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for
 
 ## Current state
 
-- Current postcode: 50759
-- Phase: PUBLISHED; sequence index 1319/2677; previous sequence item 50758 PUBLISHED; current item 50759. Supabase source ID 9853; status=validated; 6 facts; 7 aligned languages; 6/6 complete locations; 0 null; production schema PASS; targeted Supabase read-back PASS; sequential fact IDs PASS; MD5 ce9d9e5c41979e65f0673df5ebd13e1f. Neon Production publication verified: exactly one V5 INSERT after immediate exact collision check returned 0 rows; targeted Neon read-back exactly one row; workflow_status=published; content_version=5; JSONB source-to-target equality PASS; timestamp equality PASS to microsecond precision.
-- Last fully published postcode: 50759; next sequence item 50771. Do not begin the next postcode until Muse assigns it.
+- Current postcode: 50771
+- Phase: REWORK_IN_PROGRESS; sequence position 1320/2677 (zero-based sequence index 1319); previous sequence item 50759 PUBLISHED; current item 50771; next sequence item 50773. Supabase source ID 9854; country_code=CZ; status=placeholder; original content empty (0 facts, 0 language sets, 0 locations). RÚIAN reference inventory: 1,021 address points; municipalities Borek, Miletín, Rohoznice, Tetín, Vřesník, Úhlejov; municipality parts Bezník, Borek, Chroustov, Miletín, Rohoznice, Tetín, Vidoň, Vřesník, Úhlejov, Želejov; feed updated 2026-12-01. Research and full rework in progress; no Supabase write yet; Neon unchanged; no publication authorization. Next step: verify official postcode/serving post office and research the full geographic area, then validate and save to Supabase.
+- Last fully published postcode: 50759. No previously published records are to be reworked again.
 
 ## Allowed phase values
 
