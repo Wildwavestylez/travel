@@ -600,9 +600,9 @@ In working notes only, assign each relevant thematic group one status:
 
 A postcode's research is complete only when relevant groups have been checked and no material unresolved issue remains. “Checked — no relevant result” is a valid outcome. Do not add these working statuses to production JSON unless the schema is deliberately changed.
 
-## 28. Final pre-publication audit
+## 28. Final pre-publication self-check
 
-Before a record is declared complete, verify all areas below.
+The main assistant must complete this entire record-level self-check before saving the record as `validated` and reporting to Muse. This is part of rework, not a separate audit stage.
 
 ### 28.1 Postal and administrative correctness
 - Is the PSČ a real geographic code?
@@ -737,10 +737,10 @@ Never use `draft`. A placeholder is not a place to store partially written conte
 `data_version` is independent of `status`.
 
 - Rework must preserve the existing `data_version` exactly.
-- Do not automatically set, increment, reset or otherwise change a data version when a record becomes `validated` or `published`.
-- Set `data_version = 5` only during `Prompt_neon.md` after Muse has issued `WORKFLOW: CONTINUE TO NEON` for that exact postcode.
-- If the user has not specified a version change, leave the field unchanged (or absent/null where no value has yet been assigned).
-- A status transition is not a version transition.
+- Rework and the transition to `validated` must preserve the existing `data_version` exactly.
+- Set `data_version = 5` only inside `Prompt_neon.md` after Muse has issued `WORKFLOW: CONTINUE TO NEON` for that exact postcode. That exact Muse instruction is the workflow authorization for V5 publication.
+- Do not set or change `data_version` merely because a record was saved as `validated`.
+- A status transition is not automatically a version transition; V5 is applied only as part of the authorized Neon publication.
 
 ### 31.5 Backup boundary
 
