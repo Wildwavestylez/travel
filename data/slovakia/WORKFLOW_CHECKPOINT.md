@@ -7,6 +7,8 @@
 - Current postcode: not initialized
 - Phase: IDLE
 - Sequence index: not initialized
+- Standard batch size: 5 postcodes
+- Published postcodes in current batch: 0/5 (batch not initialized)
 - Previous published postcode: not initialized
 - Next sequence item: determine from current `data/slovakia/sequence.json` and persisted record/Neon status before starting
 - GitHub record status: not checked
@@ -31,7 +33,7 @@ These checkpoint labels do not replace GitHub JSON `status` values (`placeholder
 - Maintain this one file; do not create one checkpoint per postcode.
 - Update it at every safe milestone in `prompt_rework.md` and `Prompt_neon.md).
 - Before starting each postcode, read this checkpoint and the current `sequence.json`. Follow its single ordered `sequence[]) array exactly.
-- Process one postcode at a time. Never skip, sort independently, infer or invent sequence positions.
+- Standard batch size is five postcodes. Process one postcode at a time in the exact sequence order. After each confirmed PUBLISHED result, advance only one sequence item. Stop after the fifth published postcode in the current batch and wait for the user's next batch instruction. Never skip, sort independently, infer or invent sequence positions.
 - `REWORK_IN_PROGRESS): rework is underway; no completion claim.
 - `GITHUB_VALIDATED): full rework, all seven languages, all complete non-null fact locations, schema validation, exact GitHub record save/read-back and matching `database_index.json` update/read-back have passed. Neon has not yet been published.
 - `NEON_PUBLICATION_PENDING`: Muse has explicitly issued `WORKFLOW: CONTINUE TO NEON) for the exact postcode and publication is in progress.
