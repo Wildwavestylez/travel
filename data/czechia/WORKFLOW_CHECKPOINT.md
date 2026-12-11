@@ -4,18 +4,18 @@
 
 ## Current state
 
-- Current postcode: 50711
-- Phase: PUBLISHED — 50711 (Valdice, Jičín district).
+- Current postcode: 50712
+- Phase: REWORK_IN_PROGRESS — 50712 (Radim u Jičína, Jičín district).
 - Last fully published postcode: 50711 (Neon V5; source_record_id 9833; verified).
-- Supabase source: ID 9833; country CZ; postcode 50711; status validated.
-- Facts: 7; complete locations: 7/7; null/incomplete locations: 0.
-- Languages: cs, de, en, es, fr, it, nl (7 translated facts in each).
-- Content coverage: retained core Valdice history; added separate research on the WWII resistance of prison staff and the Gestapo interrogation facility, the vanished Chapel of St Joseph, and documented amateur theatre history since 1879; replaced the ephemeral events-calendar item with enduring local cultural history.
-- RÚIAN reference: 215 address points; 1 municipality; 1 municipality part (Valdice); feed updated 2026-12-01.
-- Production schema validation: PASS; sequential IDs fact_001–fact_007; required fields, types, enums, locations, source registry and all seven translation sets checked.
-- Supabase targeted read-back: PASS; exactly one source row ID 9833; 7/7 complete locations; all seven languages aligned; all fact-level source URLs resolve to record-level sources.
-- Neon: 50711 V5/published verified; exactly one V5 INSERT after immediate exact collision check returned zero rows for postcode 50711 or source_record_id 9833; targeted read-back returned exactly one row; exact JSONB equality and source timestamp equality PASS. Publication complete. Wait for Muse's next-postcode instruction; do not select or process another postcode automatically.
-- 50711 final Supabase content MD5: `8bd1d1957a4b4170d0ff37aa83563b0b`; original created_at preserved; updated_at refreshed on 2026-12-11.
+- Supabase source: ID 9834; country CZ; postcode 50712; status validated (original record awaiting rework).
+- Original facts: 5; original locations: 5/5 complete; 0 null/incomplete locations.
+- Original languages: cs, de, en, es, fr, it, nl (5 facts in each).
+- Research scope: Radim u Jičína only; sequence next after 50711. RÚIAN 104 address points in one municipality/part (Radim); feed updated 2026-12-01. Initial source review identified the vanished Carthusian manor, St George's church, timbered house no. 41, Mácha's qualified visit and local school/civic history; further discovery and individual verification in progress.
+- RÚIAN reference: 104 address points; 1 municipality; 1 municipality part (Radim); feed updated 2026-12-01.
+- Production schema validation: PENDING for 50712; will validate sequential fact IDs and all required fields/types/enums/locations/source registry/seven translation sets before saving.
+- Supabase original row read: PASS; exactly one source row ID 9834; original 5 facts and 5/5 complete locations; all seven languages each contain 5 facts.
+- Neon: 50711 V5/published verified. Exact check for 50712 or source_record_id 9834 returned zero rows; no Neon write for 50712. Muse authorization: none. Next step: complete rework in Supabase, schema validation and targeted read-back; then wait for exact `WORKFLOW: CONTINUE TO NEON` for 50712.
+- 50712 original Supabase row: source ID 9834; created_at preserved; current updated_at 2026-12-02. Last fully published postcode remains 50711.
 
 ## Allowed phase values
 
@@ -45,6 +45,9 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SUPABASE_VALIDATED 50711: source_record_id 9833; 7 facts; 7 languages with 7 facts each; 7/7 complete locations; 0 null/incomplete locations; added independently sourced WWII prison-resistance story and Gestapo interrogation context, the vanished Chapel of St Joseph, and Valdice amateur-theatre history from 1879; replaced the temporary annual-events calendar item; full recursive production-schema validation PASS; sequential IDs fact_001–fact_007; source registry and translation alignment PASS; targeted Supabase read-back PASS; content MD5 8bd1d1957a4b4170d0ff37aa83563b0b. 2026-12-11.
 
 ## Recent publication history
+
+- WORKFLOW REWORK_IN_PROGRESS 50712: sequence order after published 50711 confirmed; source_record_id 9834; original row validated, 5 facts, 5/5 complete locations, 7 language sets with 5 facts each; RÚIAN 104 address points in one municipality/part Radim (feed updated 2026-12-01); exact Neon check for postcode 50712 or source ID 9834 returned zero rows. Rework/research underway. 2026-12-11.
+
 
 - WORKFLOW PUBLISHED 50711: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50711 or source_record_id 9833; source_record_id 9833; 7 facts; 7 languages with 7 each; 7/7 complete locations; targeted Neon read-back returned exactly one row; exact JSONB source-to-target equality PASS; record.postcode MATCH; created_at and updated_at preserved exactly to microsecond precision; workflow_status published; content_version 5. Supabase content MD5 8bd1d1957a4b4170d0ff37aa83563b0b. 2026-12-11.
 
