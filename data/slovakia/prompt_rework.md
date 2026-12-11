@@ -11,7 +11,7 @@ Use this prompt together with the current:
 4. `data/slovakia/prompt_muse.md` — report-based workflow coordination only.
 5. `data/slovakia/WORKFLOW_CHECKPOINT.md` — rolling cross-session checkpoint.
 
-At the start of a work session, read the Muse prompt and checkpoint. The checkpoint coordinates the active work and does not replace this prompt, the canonical sequence or the record JSON. Muse receives only a concise status report, never JSON or `facts[]`; it does not perform research or access/write GitHub or Neon. Slovakia uses the GitHub JSON archive as its validated working store and Neon as its production destination; there is no Supabase stage and no separate audit stage.
+At the start of a work session, read the Muse prompt and checkpoint. The checkpoint coordinates the active work and does not replace this prompt, the canonical sequence or the record JSON. Muse receives only a concise status report, never JSON or `facts[]`; it does not perform research or access/write GitHub or Neon. Slovakia uses the GitHub JSON archive as its validated working store and Neon as its production destination; there is no Supabase stage or separate audit stage.
 
 The schema defines the exact record structure, required fields, data types, enums and nullability. The Country Profile defines Slovak postal, geographic and administrative meaning. The Content Standard is binding for research, evidence, editorial quality, locations, translations and preservation. This prompt turns those requirements into an efficient operational workflow.
 
@@ -175,7 +175,7 @@ A new chat or model is a continuation of the same work, not a reason to restart 
 - At safe milestones, update the single rolling checkpoint with only the exact postcode, confirmed phase, result and next action. Do not store record content, facts, translations or research notes there.
 - After a successful record save and index read-back, report the concise rework result to Muse. If every required condition is PASS, Muse issues `WORKFLOW: CONTINUE TO NEON` for this exact postcode; the record remains `validated` until the publication prompt completes.
 - Muse is the workflow gate for publication. The exact `WORKFLOW: CONTINUE TO NEON` instruction authorizes the main assistant to perform V5 publication for that exact postcode using `data/slovakia/Prompt_neon.md`. Do not add a separate audit, Dropbox backup or Supabase stage to this workflow.
-- If checkpoint, record status, sequence or audit ledger conflict, stop and resolve the exact inconsistency before proceeding.
+- If the checkpoint, record status, sequence, GitHub record or Neon state conflict, stop and resolve the exact inconsistency before proceeding.
 
 ## 6. One-pass workflow for each postcode
 
@@ -419,13 +419,13 @@ Every fact-level source URL must resolve to exactly one matching top-level `sour
 
 **Každý fakt v dokončeném produkčním JSON musí mít úplný, použitelný a doložený objekt `facts[].location`. Hodnota `null` ani chybějící vlastnost `location` nejsou přípustné. Jde o absolutní podmínku dokončení, nikoli doporučení nebo auditní preferenci.**
 
-Toto pravidlo je závazným přísnějším produkčním pravidlem a má přednost před obecnou nullable možností ve Slovak schema, Content Standardu nebo starších pracovních poznámkách. JSON Schema se nemění; při reworku a auditu se však jeho technická možnost `null` pro `facts[].location` nesmí využít. Ostatní nullable pole, například `location.address`, `photo` nebo administrativní `district`, zůstávají řízena schématem.
+Toto pravidlo je závazným přísnějším produkčním pravidlem a má přednost před obecnou nullable možností ve Slovak schema, Content Standardu nebo starších pracovních poznámkách. JSON Schema se nemění; při reworku a závěrečné vlastní kontrole se však jeho technická možnost `null` pro `facts[].location` nesmí využít. Ostatní nullable pole, například `location.address`, `photo` nebo administrativní `district`, zůstávají řízena schématem.
 
 Každý zachovaný fakt musí mít úplnou lokaci podle slovenského schématu: `name`, `lat`, `lon`, `type`, `accuracy` a `source`; `address` se vyplní ověřenou fyzickou adresou, pokud existuje, jinak podle schématu `null`.
 
 ### Povinná lokalizační hierarchie
 
-Při tvorbě, reworku i auditu aktivně hledej nejvhodnější odpovědný bod v tomto pořadí:
+Při tvorbě, reworku i závěrečné vlastní kontrole aktivně hledej nejvhodnější odpovědný bod v tomto pořadí:
 
 1. skutečný fyzický objekt nebo místo, kterého se fakt týká;
 2. doložený bod v areálu nebo na lokalitě, pokud je objekt rozsáhlý;
@@ -484,7 +484,7 @@ Perform one final basic validation pass after the editorial, geographic and tran
 - no undocumented properties have been added;
 - verification flags describe only checks actually performed.
 
-If a check fails, correct that specific issue and validate the correction. Do not restart the entire research or repeat unrelated checks. Do not run the separate section-wide final audit here.
+If a check fails, correct that specific issue and validate the correction. Do not restart the entire research or repeat unrelated checks. The complete record-level self-check is performed here; there is no separate section-wide audit stage.
 
 ### Mandatory GitHub save and verification
 
