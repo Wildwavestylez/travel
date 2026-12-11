@@ -26,13 +26,13 @@ WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for
 ## Current state
 
 - Last fully published postcode: 51204 Mříčná (Supabase ID 9867; Neon V5/published; 12 facts; 7 languages; 12/12 complete locations; content MD5 e5946e9c5274f616c64845d2f3643781).
-- Current postcode: 51204 Mříčná — publication complete; waiting for the next exact Muse instruction.
-- Phase: PUBLISHED.
-- Supabase source row ID: 9867; country_code CZ; status validated; 12 facts; 7 language sets (cs/de/en/es/fr/it/nl); 12/12 complete non-null locations.
-- Neon: exactly one row in neondb.public.czechia_cap_records; source_record_id 9867; workflow_status published; content_version 5; record.postcode 51204; complete JSONB equality with Supabase PASS.
-- Source timestamps preserved exactly including microseconds: created_at 2026-11-13 16:17:30.701065 UTC; updated_at 2026-12-11 13:12:11.488428 UTC.
-- Sequence position: 1333/2677; next postcode: 51206.
-- Next action: wait for Muse's next exact instruction. Do not start 51206 or reprocess any previously published postcode.
+- Current postcode: 51206 Benešov u Semil.
+- Phase: REWORK_IN_PROGRESS.
+- Supabase source row ID: 9868; country_code CZ; status placeholder; original content empty (0 facts, 0 language sets, 0 locations).
+- RÚIAN reference: official ČÚZK CSV feed updated 2026-12-01; 348 address points; municipalities Benešov u Semil, Semily and Slaná; municipality parts Benešov u Semil, Semily and Bořkov. Address-point allocation, not a continuous postal polygon.
+- Neon: untouched; no publication authorized or performed for 51206.
+- Sequence position: 1334/2677; previous 51204 PUBLISHED; next postcode 51211.
+- Next action: complete fact discovery and verification, seven-language record, production schema validation, then targeted Supabase update/read-back. Wait for exact WORKFLOW: CONTINUE TO NEON for 51206 before any Neon write.
 
 ## Allowed phase values
 
@@ -551,3 +551,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW REWORK PASS 51204: sequence position 1333/2677; previous 51203 PUBLISHED; next 51206. Supabase source row ID 9867, country_code CZ, postal_code 51204. Official ČÚZK RÚIAN nationwide address-point inventory (feed updated 2026-12-01; imported 2026-12-03) assigns 397 address points to 51204 across municipalities/municipal parts Mříčná and Peřimov. This is address-point allocation, not a single continuous postcode polygon; the ČSÚ RSO postcode geography is based on dominant building postcodes in statistical districts and may contain multiple/nested polygons. ČSÚ iSMS code list 0028 is valid; delivery office Mříčná, county Semily, Liberecký kraj. Reworked 12 individually sourced facts covering Mříčná and Peřimov history, church, Smiřično fortress, Jan Buchar, Václav Vrbata, St Wenceslas statue, protected vernacular buildings and minor monuments, Peřimov bridge, Jizera giant potholes, NPP Strážník/star quartz, and Lukšův Mill. Seven aligned language sets cs/de/en/es/fr/it/nl; 12/12 facts have complete non-null locations; IDs fact_001–fact_012 conform to production schema. Full schema.json validation PASS. Targeted Supabase read-back PASS: exactly one row ID 9867, status validated, 12 facts, 7 language sets, 12/12 complete locations, 0 invalid IDs, 0 unresolved source references, 0 translation alignment errors. Content MD5 e5946e9c5274f616c64845d2f3643781. Neon untouched; no publication performed. Await exact user authorization WORKFLOW: CONTINUE TO NEON for 51204. 2026-12-11.
 
 - WORKFLOW PUBLISHED 51204: exact user/Muse authorization received for 51204. Immediate pre-insert Neon Production collision query for `postcode='51204' OR source_record_id=9867` returned 0 rows. Exactly one insert-only V5 row created in `neondb.public.czechia_cap_records`; no upsert or overwrite. Targeted Neon read-back returned exactly one row: postcode 51204; source_record_id 9867; workflow_status published; content_version 5; record.postcode MATCH. Complete JSONB source-to-target equality PASS. Record contains 12 facts, seven language sets cs/de/en/es/fr/it/nl, 12/12 complete non-null locations. Supabase source remains validated; content MD5 e5946e9c5274f616c64845d2f3643781. Source timestamps preserved exactly including microseconds: created_at 2026-11-13 16:17:30.701065 UTC; updated_at 2026-12-11 13:12:11.488428 UTC. Neon targeted read-back PASS; publication COMPLETE. Sequence position 1333/2677; next 51206. Wait for the next explicit instruction; do not begin another postcode. 2026-12-11.
+
+- WORKFLOW REWORK_IN_PROGRESS 51206: sequence position 1334/2677; previous 51204 PUBLISHED; next 51211. Supabase source row ID 9868, country_code CZ, postal_code 51206, status placeholder; original content empty (0 facts, 0 language sets, 0 locations). Official committed ČÚZK RÚIAN inventory (feed updated 2026-12-01; commit c1ba740d99660070e71719d8ebc35edbb3461007) confirms 348 address points assigned across municipalities Benešov u Semil, Semily and Slaná; municipality parts Benešov u Semil, Semily and Bořkov. ČSÚ code list 0028 confirms official postcode 51206 Benešov u Semil; Česká pošta confirms serving outlet at Benešov u Semil č.p. 134. Research and fact selection underway; no Supabase write yet; Neon untouched. 2026-12-11.
