@@ -17,7 +17,7 @@ WORKFLOW REWORK_PASS 50742: Supabase ID 9845; 6 facts; 7 languages; 6/6 complete
 - Neon 50732: exact read-only check after Supabase validation for postcode 50732 OR source_record_id 9842 returned zero rows; no Neon write or publication authorized/performed.
 - Completed so far: rework completed with 11 individually sourced facts across the seven RÚIAN-served municipalities/parts; all seven language sets aligned; 11/11 complete non-null locations; production schema and enum validation PASS; fact/location source references PASS; targeted Supabase read-back PASS; no Neon write.
 - Neon 50733: pre-insert collision query for postcode 50733 OR source_record_id 9843 returned 0 rows; exactly one V5 INSERT; targeted read-back exactly one row; source_record_id 9843; workflow_status published; content_version 5; complete JSONB equality PASS; 7 facts; 7 languages; 7/7 complete locations; 0 null; MD5 659a85486412473a3aa6312b09871f5d matches Supabase; created_at and updated_at match source.
-- Exact next step: complete research and rework for 50742 only; verify the 100-address-point RÚIAN inventory, postcode/administrative context and every selected fact/location; validate production schema and seven languages; update only Supabase row ID 9845; perform targeted read-back; then wait for exact `WORKFLOW: CONTINUE TO NEON` authorization for 50742. Last fully published postcode remains 50734. Next sequence item after 50742 is 50743, not to be started automatically.
+- Exact next step: wait for the user's explicit `WORKFLOW: CONTINUE TO NEON` authorization for exactly 50742. Rework is complete and validated in Supabase; do not touch Neon and do not begin 50743. Last fully published postcode remains 50734.
 
 ## Allowed phase values
 
