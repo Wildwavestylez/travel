@@ -91,12 +91,14 @@ If the live table definition differs from this documented contract, stop and rep
 
 Query only `public.slovakia_cap_records` for the exact requested postcode. Do not scan or count the table.
 
+The Slovak Neon table has a unique primary key on `postcode`. This exact five-digit postcode is the stable identity of the row; unlike Czechia, Slovakia has no `source_record_id` column.
+
 Interpret the result:
 
 1. **No row exists:** the exact postcode is eligible for one insert.
-2. **Exactly one row exists with `workflow_status = 'placeholder'` and `record IS NULL'`:** this is an unused production placeholder. It may be updated for this exact postcode to the prepared V5 published payload. Preserve created_at`; update updated_at`.
-3. **Exactly one row already has `workflow_status = 'published'` and its complete `record` JSONB is identical to the prepared payload:** do not write again. Continue to the targeted read-back and treat it as already present only if every check passes.
-4. **Any other existing row** (including `validated`, non-null conflicting content, a different published payload, multiple/ambiguous results): stop. Do not overwrite, delete, reassign or merge the row.
+2. **Exactly one row exists and its key is the requested postcode:** this is the same postcode record. Update that exact row in place to the prepared V5 published payload, regardless of its previous `workflow_status` (`placeholder`, `validated` or `published`). Preserve `created_at`; update `updated_at`. This supports the normal initial publication and an explicitly reopened record.
+3. **Exactly one row already has `workflow_status = 'published'` and its complete `record` JSONB is identical to the prepared payload:** do not write again. Continue to targeted read-back and treat it as already present only if every check passes.
+4. **Multiple/ambiguous results, or a row whose key/content identity is inconsistent:** stop. Do not overwrite, delete, reassign or merge any other postcode.
 
 Never use an unscoped or broad upsert. Any update must be constrained to the exact requested postcode primary key. Never touch another postcode.
 
@@ -106,14 +108,14 @@ Only after all previous checks pass:
 
 - If no row exists, insert exactly one row into `neondb.public.slovakia_cap_records` with:
   - `postcode` = exact five-digit postcode;
-  - `workflow_status = 'published'`;
+  - `workflow_status` = `published`;
   - `record` = complete prepared V5 JSONB payload.
 - If exactly one row already exists for the same postcode, update only that exact primary-key row to `workflow_status = 'published'` and the complete prepared JSONB payload. Preserve `created_at`; update `updated_at`.
 - If the exact expected published row already exists, do not write it again.
 
 Use a single exact-row write. Do not publish any neighboring postcode or any other country. Do not modify the source record content beyond the two publication metadata fields. Do not create branches, snapshots, backups, exports, restore SQL, Dropbox files or read-only locks. Do not alter schema, indexes, RLS, triggers or database configuration.
 
-If the write times out or returns an ambiguous result, do not repeat it immediately. First read the exact target postcode from Neon to determine whether the write succeeded. Retry only if the exact row is confirmed absent or remains the exact eligible empty placeholder and the operation is safe.
+If the write times out or returns an ambiguous result, do not repeat it immediately. First read the exact target postcode from Neon to determine whether the write succeeded. Retry only if the exact row is confirmed absent or the exact same-postcode update is confirmed not to have persisted.
 
 ## 7. Mandatory targeted Neon read-back
 
