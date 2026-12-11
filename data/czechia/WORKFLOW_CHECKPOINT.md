@@ -30,13 +30,14 @@ WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for
 ## Current state
 
 - Last fully published postcode: 51206 Benešov u Semil (Supabase ID 9868; Neon V5/published; 11 facts; 7 languages; 11/11 complete locations; content MD5 80018d16cd2133e30c936e3a3203fa4f).
-- Current postcode: 51206 Benešov u Semil.
-- Phase: PUBLISHED (Neon V5 targeted read-back PASS; publication complete).
-- Supabase source row ID: 9868; country_code CZ; status validated; 11 facts; 7 language sets (cs/de/en/fr/es/it/nl); 11/11 complete non-null locations; 24 registered sources; content MD5 80018d16cd2133e30c936e3a3203fa4f.
-- RÚIAN reference: official ČÚZK CSV feed updated 2026-12-01; 348 address points; municipalities Benešov u Semil, Semily and Slaná; municipality parts Benešov u Semil, Semily and Bořkov. Address-point allocation, not a continuous postal polygon.
-- Neon: exactly one V5/published row; source_record_id 9868; JSONB equality PASS; source timestamps preserved exactly to microseconds.
-- Sequence position: 1334/2677; previous 51204 PUBLISHED; next postcode 51211.
-- Next action: wait for the next explicit user/Muse instruction. Do not begin 51211 automatically or reprocess any previously published postcode.
+- Current postcode: 51211 Vysoké nad Jizerou.
+- Phase: REWORK_IN_PROGRESS.
+- Supabase source row ID: 9869; country_code CZ; status placeholder; original content 0 facts, 0 language sets, 0 locations.
+- RÚIAN reference: official ČÚZK CSV feed updated 2026-12-01; 470 address points; municipality Vysoké nad Jizerou; municipality part Vysoké nad Jizerou; no city-district or Prague-district assignment. Address-point allocation, not a continuous postal polygon.
+- Serving outlet: Česká pošta Pošta Partner/Balíkovna 51211, Vysoké nad Jizerou č.p. 165; district Semily; Liberecký kraj; controlling post office Jablonec nad Nisou 1. Access point coordinates not independently verified.
+- Neon: untouched; no write or publication for 51211.
+- Sequence position: 1335/2677; previous 51206 PUBLISHED; next postcode 51212.
+- Next action: finish candidate verification and the 7-language record, validate against production schema, update only Supabase row 9869, then targeted read-back. Await exact user authorization before any Neon publication.
 
 ## Allowed phase values
 
