@@ -12,8 +12,14 @@ Pořadník výroby SEO landing pages pro Europe Explorer.
 
 ## Česká republika
 
-Seznam destinací doplníme společně. Pořadí bude zahrnovat stránku státu, kraje, města a samostatné stránky významných památek či lokalit. Památky budou zařazeny bezprostředně pod příslušné město nebo oblast.
+První společně potvrzené destinace v pořadí výroby:
 
 <!-- SEQUENCE_START -->
-<!-- Zatím nejsou přidány žádné výrobní položky. -->
+1. Lanškroun
+2. Moravská Třebová
+3. Polička
+4. Vysoké Mýto
+5. Hlinsko
+6. Holice
+7. Přelouč
 <!-- SEQUENCE_END -->
