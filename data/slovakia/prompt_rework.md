@@ -11,7 +11,7 @@ Use this prompt together with the current:
 4. `data/slovakia/prompt_muse.md` — report-based workflow coordination only.
 5. `data/slovakia/WORKFLOW_CHECKPOINT.md` — rolling cross-session checkpoint.
 
-At the start of a work session, read the Muse prompt and checkpoint. The checkpoint coordinates the active work and does not replace this prompt, the canonical sequence, the record JSON or any audit-scope ledger. Muse receives only a concise status report, never JSON or `facts[]`; it does not perform research, audit records or access/write databases. Slovakia has no Supabase stage.
+At the start of a work session, read the Muse prompt and checkpoint. The checkpoint coordinates the active work and does not replace this prompt, the canonical sequence or the record JSON. Muse receives only a concise status report, never JSON or `facts[]`; it does not perform research or access/write GitHub or Neon. Slovakia uses the GitHub JSON archive as its validated working store and Neon as its production destination; there is no Supabase stage and no separate audit stage.
 
 The schema defines the exact record structure, required fields, data types, enums and nullability. The Country Profile defines Slovak postal, geographic and administrative meaning. The Content Standard is binding for research, evidence, editorial quality, locations, translations and preservation. This prompt turns those requirements into an efficient operational workflow.
 
@@ -94,17 +94,17 @@ Do not let a website's contact postcode override stronger evidence about the phy
 Repository: `Wildwavestylez/travel`
 
 - Store each Slovak postcode as one standalone JSON file at `data/slovakia/records/{postcode}.json`, using the exact five-digit postcode without a space (for example, `81101.json`).
-- Production destination after final audit/publication: Neon project `Europe Explorer` (`dry-rain-69965329`), database `neondb`, table `public.slovakia_cap_records`.
+- Production destination after Muse-authorized publication: Neon project `Europe Explorer` (`dry-rain-69965329`), database `neondb`, table `public.slovakia_cap_records`.
 - Do not create, query, update or use Supabase rows for Slovak PSČ. Do not use `public.postal_codes`, `country_code = 'SK'` or a Supabase JSONB payload.
 - The JSON root must contain `postcode` and `status`. The only permitted lifecycle values are:
   - `placeholder` — a deliberately empty geographic postcode record. It contains only `postcode` and `status`, plus optional `data_version`. It contains no content fields and is not shown on the map.
-  - `validated` — the complete content rework has passed its record-level validation and is waiting for the separate final audit. It is not shown on the map.
-  - `published` — the record has passed the applicable final audit and is eligible for map display.
+  - `validated` — the complete content rework, self-check, schema validation, GitHub JSON save/read-back and matching `database_index.json` update/read-back have passed; the record is waiting for Muse's exact `CONTINUE TO NEON` instruction. It is not shown on the map.
+  - `published` — the exact record has completed Muse-authorized V5 publication to Neon, passed targeted Neon read-back, and its GitHub archive/index metadata are finalized. It is eligible for map display.
 - Never use `draft`. Never store a completed content record as `placeholder`.
 - A placeholder becomes `validated` only after the full content rework is complete, all seven languages and geographic fields are ready, and the complete JSON passes the Slovak schema.
-- Rework never sets a record to `published`. Only the separate successful final audit may do that.
-- If a previously published record is explicitly reopened and its content or geographic data is materially changed, set it back to `validated` until it passes the audit again. If no substantive change is made, preserve its existing status.
-- `data_version` is independent of `status`. Preserve its existing value exactly. Do not add, increment, reset or otherwise change it during rework. A version change is permitted only after the complete requested audit scope has passed and only on the user's explicit instruction.
+- Rework never sets a record to `published`. Only the separate Muse-authorized publication procedure in `data/slovakia/Prompt_neon.md` may do that.
+- If a previously published record is explicitly reopened and its content or geographic data is materially changed, set it back to `validated` until it completes the same rework, Muse gate and Neon publication workflow again. If no substantive change is made, preserve its existing status.
+- `data_version` is independent of `status`. Preserve its existing value exactly during rework. Do not add, increment, reset or otherwise change it during rework. Set it to integer 5 only inside `Prompt_neon.md`, after Muse has issued `WORKFLOW: CONTINUE TO NEON` for that exact postcode.
 - Europe Explorer reads Slovak production records directly from Neon and displays only rows with `workflow_status = 'published'` and JSON `record.status = 'published'`. `placeholder` and `validated` records are not production-visible.
 - Before creating a file, check whether the exact path already exists. For rework, fetch and preserve the existing file; update it rather than creating a duplicate or differently named copy.
 - Never overwrite an existing file without first fetching its current content and blob SHA.
@@ -115,7 +115,7 @@ Repository: `Wildwavestylez/travel`
 - A placeholder is the sole intentional exception to the full content requirements: it must remain empty and must validate against the placeholder branch of the schema. Never commit partial content under `validated`.
 - Do not modify Czech or German record storage or workflows.
 
-**Completion evidence:** a Slovak rework is saved when the GitHub archive create/update succeeds and returns a commit identifier. Neon is updated only after the separate final audit and explicit V5 + published authorization.
+**Completion evidence:** a Slovak rework is validated when the exact GitHub JSON save/read-back, schema/self-check, seven-language alignment, complete non-null fact locations and matching `database_index.json` update/read-back are confirmed. Neon publication begins only after Muse issues `WORKFLOW: CONTINUE TO NEON` for that exact postcode.
 
 If the target path is ambiguous, a filename conflict exists, or the existing file cannot be fetched, stop and report the exact issue. Never guess a path or silently create a second record.
 
@@ -157,12 +157,13 @@ These rules reduce repeated work and rate-limit failures without reducing eviden
 ### 5.2 Selecting the next record and lifecycle
 
 - Before selecting work, read the sequence and inspect the persisted status of records in sequence order.
-- Process the first eligible record in the canonical sequence: `placeholder` means rework has not yet been completed; `validated` means rework is complete and final audit is pending; `published` means the record has passed audit.
-- Skip `validated` and `published` records unless the user explicitly reopens them or a documented project-level change requires it. Never use `draft`.
+- Process the first eligible record in the canonical sequence: `placeholder` means rework has not yet been completed; `validated` means rework is complete and the record is waiting for Muse's `CONTINUE TO NEON` publication gate; `published` means the exact record has passed Neon read-back and GitHub archive/index finalization.
+- Skip `published` records unless the user explicitly reopens them or a documented project-level change requires it. If the next sequence item is already `validated`, complete its Muse/Neon publication gate before starting a later postcode. Never use `draft`.
 - Do not infer completion from the presence or number of facts. The persisted `status` is authoritative for lifecycle.
-- A successfully reworked record must be saved as `validated`; it is complete for the rework stage. Rework never sets `published`.
+- A successfully reworked record must be saved as `validated`; it is complete for the rework stage and ready for the Muse report. Rework never sets `published`.
 - If a sequence entry is blocked by a source or verification issue, preserve the exact reason and continue to the next eligible record only if the blocker is isolated and doing so does not compromise queue integrity or a shared prerequisite.
-- Process records continuously when instructed to continue; do not ask after every postcode whether to proceed.
+- Process one postcode at a time in canonical sequence order. The standard work batch is five postcodes; complete each postcode's Muse → Neon cycle before starting the next, and stop after the fifth published postcode until the user assigns/authorizes the next batch.
+- Process records continuously within the explicitly authorized five-postcode batch; do not ask after every postcode whether to proceed. Muse still controls each exact transition.
 - Save and confirm each record separately so an interruption does not lose completed work.
 - Reopen a completed record only when the user requests it, concrete new evidence appears, the record materially changes, or the schema/Content Standard changes in a way that affects it. Preserve the previous result and document why it was reopened.
 - At handoff, state the last completed postcode, the next eligible postcode in sequence order and any blocked items. Use the project's existing progress mechanism; do not create a parallel tracker if one already exists.
@@ -172,8 +173,8 @@ A new chat or model is a continuation of the same work, not a reason to restart 
 
 - Before starting or resuming a postcode, read `data/slovakia/WORKFLOW_CHECKPOINT.md` and the current `sequence.json`; confirm the exact active/next postcode from persisted record status and sequence order.
 - At safe milestones, update the single rolling checkpoint with only the exact postcode, confirmed phase, result and next action. Do not store record content, facts, translations or research notes there.
-- After a successful record save, report the concise rework result to Muse. Muse may confirm `REWORK COMPLETE` only from the declared report; the record remains `validated` and awaits the separate final audit.
-- Muse cannot authorize publication. Final audit, V5 publication, Neon synchronization and Dropbox backup remain separate stages under `prompt_audit.md` and require the explicit user authorization defined there.
+- After a successful record save and index read-back, report the concise rework result to Muse. If every required condition is PASS, Muse issues `WORKFLOW: CONTINUE TO NEON` for this exact postcode; the record remains `validated` until the publication prompt completes.
+- Muse is the workflow gate for publication. The exact `WORKFLOW: CONTINUE TO NEON` instruction authorizes the main assistant to perform V5 publication for that exact postcode using `data/slovakia/Prompt_neon.md`. Do not add a separate audit, Dropbox backup or Supabase stage to this workflow.
 - If checkpoint, record status, sequence or audit ledger conflict, stop and resolve the exact inconsistency before proceeding.
 
 ## 6. One-pass workflow for each postcode
@@ -182,7 +183,7 @@ Use this sequence once per record:
 
 **READ → POSTAL/ADMIN VERIFY → RESEARCH PASS 1 → RESEARCH PASS 2 → LOCAL SIGNIFICANCE CHECK → DEFINE STORIES → GEOGRAPHIC CHECK → EDIT/KEEP/REMOVE/ADD → TRANSLATE → VALIDATE → SAVE/CONFIRM → NEXT**
 
-Do not split the same record into repeated research rounds, separate language-by-language passes or multiple editorial audits.
+Do not split the same record into repeated research rounds, separate language-by-language passes or repeated editorial passes.
 
 ### 6.1 Read and assess the existing record
 
@@ -260,7 +261,7 @@ A nearby attraction does not belong to a PSČ merely because it appears in a sea
 
 Research the full delivery-area scope, but assign each fact to exactly one primary geographic PSČ. A bridge, park, route, river feature, industrial complex or other subject may cross postcode areas. Choose the most defensible primary assignment using its principal/representative location, main section, verified physical address, relevant access or strongest documented local association. Do not require the whole feature to fit inside one postcode. Once a reasonable assignment is supported and closed, treat it as stable. Reopen only on concrete new evidence that the original assignment was wrong. Do not duplicate the same attraction or continuous story across records.
 
-Do not perform a broad section-wide duplicate audit during ordinary per-record rework. Check enough neighbouring/project context to avoid an obvious known duplicate and to make a defensible primary assignment. The separate final audit handles systematic cross-record duplication and broader coverage.
+Do not perform a broad section-wide duplicate review during ordinary per-record rework. Check enough neighbouring/project context to avoid an obvious known duplicate and to make a defensible primary assignment. There is no separate section-wide audit stage in the active Slovak workflow.
 
 ### 6.5 Editorial rework
 
@@ -495,7 +496,7 @@ If a check fails, correct that specific issue and validate the correction. Do no
 - Include the schema-defined `status` field. Save completed rework as `validated`; preserve `data_version` unchanged. A successful GitHub archive write is the evidence that the rework has been saved.
 - If a required condition genuinely blocks completion, do not commit a partial or misleadingly complete production record. Preserve the exact blocker in the working handoff.
 
-Do not use Supabase for Slovak records. Do not write `validated` records to Neon. After final audit and explicit publication authorization, upsert the exact V5/published scope into Neon and verify it with one targeted batch read. Do not change the schema during ordinary rework, or change application code or shared architecture.
+Do not use Supabase for Slovak records. Do not write `validated` records to Neon. After Muse issues `WORKFLOW: CONTINUE TO NEON` for the exact postcode, use `data/slovakia/Prompt_neon.md` to publish only that record as V5/published and verify it with a targeted Neon read-back. Do not change the schema during ordinary rework or change application code or shared architecture.
 
 ## 11. Protected geographic-enrichment exception
 
@@ -507,15 +508,15 @@ If a content or translation defect is noticed, record it for a separate editoria
 
 The ordinary two-pass editorial research process does not authorize changes to protected content during a geographic-only task.
 
-## 12. Separate final audit
+## 12. Muse handoff and publication gate
 
-The final audit is a separate phase, performed only after the selected postcode section or work batch has been reworked. It checks cross-postcode duplication/overlap, consistency across completed records, broader postcode coverage and assignment issues.
+After the complete record-level self-check, schema validation, GitHub save/read-back and matching Database Viewer index update/read-back, send Muse only the concise status report defined in `data/slovakia/prompt_muse.md`. Never send JSON or `facts[]`.
 
-Do not run this section-wide audit during ordinary per-postcode rework, repeat it for each record or delay the next postcode because it has not yet happened. Use the separate Slovak audit prompt when it is available. Do not invent or substitute the Czech/German audit prompt as the Slovak operational document.
+Muse issues `WORKFLOW: HOLD` for any unresolved issue. Only when every required report field is PASS may Muse issue `WORKFLOW: CONTINUE TO NEON` for the exact postcode. The main assistant then follows `data/slovakia/Prompt_neon.md`. Do not insert a separate audit stage between rework and Neon publication.
 
 ## 13. Operating principle
 
-**Rework each eligible Slovak geographic PSČ once: establish that it is a genuine geographic code and select its representative municipality from defensible geographic evidence, research the full geographic area in one efficient two-pass phase, write and compare all seven languages together, complete the Slovak geographic layer, validate once, save the JSON as `validated` in `data/slovakia/records/{postcode}.json`, preserve `data_version`, retain the GitHub archive commit result, then move forward. After final audit, publish the exact V5/published scope to Neon with one batch verification. No map tiles or Explorer manifests. Keep the section-wide audit separate.**
+**Rework each eligible Slovak geographic PSČ once: establish that it is a genuine geographic code and select its representative municipality from defensible geographic evidence, research the full geographic area in one efficient two-pass phase, write and compare all seven languages together, complete the Slovak geographic layer, perform the complete record-level self-check, validate once, save the JSON as `validated` in `data/slovakia/records/{postcode}.json`, synchronize and verify the matching `database_index.json` entry, preserve `data_version`, and send Muse the concise report. After Muse's exact `CONTINUE TO NEON` instruction, publish only that postcode as V5/published to Neon and verify the exact row. No separate audit stage, no Supabase, no map tiles or Explorer manifests.**
 
 The administrative fields describe the representative municipality. The research scope remains the full defensible geographic PSČ area. Never confuse those two things.
 
