@@ -5,17 +5,19 @@
 ## Current state
 
 - Current postcode: 50705
-- Phase: SUPABASE_VALIDATED — 50705 (Konecchlumí postal area)
-- Last fully published postcode: 50704 (Neon V5; source_record_id 9829; verified).
+- Phase: PUBLISHED — 50705 (Konecchlumí postal area; Neon V5 verified).
+- Last fully published postcode: 50705 (Neon V5; source_record_id 9830; verified).
 - Supabase source: ID 9830; country CZ; postcode 50705; status validated.
+- Neon target: exactly one row; source_record_id 9830; workflow_status published; content_version 5.
 - Facts: 7; complete locations: 7/7; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (7 translated facts in each).
 - Content coverage: retained the four verified existing stories; added the Early Iron Age Hůra hillfort, the First World War memorial and the municipal-office memorials to Anna Benešová and the victims of 7 May 1945.
 - RÚIAN reference: 117 address points; 1 municipality; 1 municipality part (Konecchlumí); feed updated 2026-12-01.
 - Production schema validation: PASS; sequential IDs fact_001–fact_007; schema types, required fields, enums, location types/accuracy, source references and all seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row; all 7 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
+- Neon targeted read-back: PASS; exact source-to-target JSONB equality; postcode, source ID, published status and V5 match.
+- Source timestamps preserved exactly: created_at 2026-11-13 16:16:33.997295 UTC; updated_at 2026-12-11 04:15:14.247470 UTC.
 - Final Supabase content MD5: `75521f1fc7ba9c75f5bd33c21b1dc994` (MD5 of `content::text`, verified by targeted Supabase read-back on 2026-12-11).
-- Neon: no row for postcode 50705 or source_record_id 9830; no Neon write. Awaiting the exact instruction `WORKFLOW: CONTINUE TO NEON` for 50705.
 
 ## Allowed phase values
 
@@ -41,6 +43,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- WORKFLOW PUBLISHED 50705: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50705 or source_record_id 9830; source_record_id 9830; 7 facts; 7 languages with 7 each; 7/7 complete locations; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS; record.postcode MATCH; workflow_status published; content_version 5; source created_at and updated_at preserved exactly to microsecond precision (2026-11-13 16:16:33.997295 UTC / 2026-12-11 04:15:14.247470 UTC). Supabase content MD5 75521f1fc7ba9c75f5bd33c21b1dc994. 2026-12-11.
 
 - WORKFLOW SUPABASE_VALIDATED 50705: source_record_id 9830; reworked original 4 to 7 facts; 7 languages with 7 each; 7/7 complete locations; zero null/incomplete locations; added verified Hůra prehistoric hillfort, First World War memorial, and the municipal-office memorials to Anna Benešová and the victims of 7 May 1945; RÚIAN 117 address points in one municipality/part; full production schema/ID/location/source/translation validation PASS; targeted Supabase read-back PASS; content MD5 75521f1fc7ba9c75f5bd33c21b1dc994. Neon absent; no publication instruction or write. 2026-12-11.
 
