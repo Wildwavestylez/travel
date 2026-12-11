@@ -6,7 +6,7 @@
 
 - Current postcode: 50732
 - Phase: PUBLISHED — 50732; sequence index 1307/2677; predecessor 50731 PUBLISHED; next sequence item 50733 (awaiting next Muse instruction).
-- Last fully published postcode: 50731; Supabase source_record_id 9841; Neon Production row exactly one, workflow_status published, content_version 5, record.postcode 50731, 7 facts (targeted read-back checked 2026-12-11).
+- Last fully published postcode: 50732; Supabase source_record_id 9842; Neon Production row exactly one, workflow_status published, content_version 5, record.postcode 50732, 11 facts (targeted read-back checked 2026-12-11).
 - Supabase target 50732: exactly one row ID 9842; country_code CZ; status validated; 11 facts; all 7 language sets contain 11 aligned facts; 11/11 complete locations; 0 null; created_at 2026-11-13 16:17:30.701065+00 preserved; updated_at 2026-12-11 07:47:34.95237+00; content MD5 39072e37c3be344dad1be614ae0e38ce; data_version remains 1 until Neon publication.
 - RÚIAN reference 50732: 1,376 address points; 7 municipalities (Budčeves, Běchary, Cholenice, Kopidlno, Slavhostice, Údrnice, Židovice); 13 municipality parts (Budčeves, Bílsko, Běchary, Běchárky, Cholenice, Drahoraz, Kopidlno, Ledkov, Mlýnec, Nečas, Pševes, Slavhostice, Židovice); source feed updated 2026-12-01.
 - Serving post office 50732: Kopidlno, náměstí Hilmarovo 90; administrative municipality Kopidlno, okres Jičín, Královéhradecký kraj; official Česká pošta branch record checked.
