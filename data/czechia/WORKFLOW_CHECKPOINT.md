@@ -14,7 +14,7 @@ WORKFLOW REWORK PASS 50733: Supabase ID 9843; 7 facts; 7 languages; 7/7 complete
 - Serving post office 50732: Kopidlno, náměstí Hilmarovo 90; administrative municipality Kopidlno, okres Jičín, Královéhradecký kraj; official Česká pošta branch record checked.
 - Neon 50732: exact read-only check after Supabase validation for postcode 50732 OR source_record_id 9842 returned zero rows; no Neon write or publication authorized/performed.
 - Completed so far: rework completed with 11 individually sourced facts across the seven RÚIAN-served municipalities/parts; all seven language sets aligned; 11/11 complete non-null locations; production schema and enum validation PASS; fact/location source references PASS; targeted Supabase read-back PASS; no Neon write.
-- Exact next step: 50732 is fully published and read-back verified. Wait for Muse/user instruction identifying the next exact postcode from sequence.json; do not select or begin 50733 without that instruction.
+- Exact next step: 50733 rework is SUPABASE_VALIDATED. Wait for the user's explicit WORKFLOW: CONTINUE TO NEON instruction for exactly 50733; do not modify Neon or begin 50734 before that instruction.
 
 ## Allowed phase values
 
