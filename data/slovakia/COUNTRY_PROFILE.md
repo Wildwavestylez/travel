@@ -88,7 +88,7 @@ Do not:
 - use a broad regional or park centroid as though it were the exact location of a specific object;
 - invent coordinates or imply greater precision than the source supports.
 
-Use `null` only when no defensible location can be established under the Slovak Content Standard's location hierarchy. Do not discard an otherwise valuable and verified fact solely because its exact location is difficult to establish; preserve the fact and represent the location uncertainty honestly, as permitted by the schema and audit rules.
+A completed production fact must never have `location: null` or a missing `location` property. The Slovak production rule follows the stricter Czech TRAVEL methodology: use a defensible specific, approximate, historical, representative or orientation point. If no responsible point can be established after the full hierarchy, remove the fact from the production JSON. If the fact is essential and its removal would create a material content gap, block the postcode from `validated`. The schema's technical nullable allowance does not create a production exception.
 
 Store geographic location metadata only on the source-language fact. Do not duplicate it in translated fact objects.
 
