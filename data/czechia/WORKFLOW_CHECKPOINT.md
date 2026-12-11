@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 50721
-- Phase: SUPABASE_VALIDATED — 50721 (Veliš; source row 9837; schema PASS and exact targeted Supabase read-back PASS).
-- Last fully published postcode: 50715 (Neon V5; source_record_id 9836; verified).
+- Phase: PUBLISHED — 50721 (Veliš; source row 9837; Supabase schema/read-back PASS; Neon V5/published exact read-back PASS).
+- Last fully published postcode: 50721 (Neon V5; source_record_id 9837; verified).
 - Supabase source: ID 9837; country CZ; postcode 50721; status validated after rework.
 - Facts: 9; complete locations: 9/9; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (9 translated facts in each).
@@ -16,7 +16,7 @@
 - Supabase targeted read-back (50721): PASS; exactly one row ID 9837; status validated; 9 facts; 9/9 complete locations; all seven language sets aligned; created_at preserved; updated_at 2026-12-11 06:05:02.527394+00.
 - Supabase content MD5 (50721): b415c36f5aaf5569da9c08cc25ea41e9.
 - WORKFLOW CHECKPOINT RECONCILIATION 50721: verified the main current-state Supabase targeted read-back fields against the live row (ID 9837): updated_at 2026-12-11 06:05:02.527394+00 and content MD5 b415c36f5aaf5569da9c08cc25ea41e9; 9 facts; 7 languages; status validated. Main block is synchronized with Supabase. Neon unchanged; no publication. 2026-12-11.
-- Neon: targeted read-only preflight for postcode 50721 or source_record_id 9837 returned zero rows; no write authorized or attempted. Last fully published postcode remains 50715.
+- Neon: exactly one V5/published row for postcode 50721 and source_record_id 9837; targeted read-back PASS; exact JSONB equality PASS; created_at and updated_at preserved to microsecond precision. Last fully published postcode is 50721.
 - 50715 original created_at and updated_at preserved exactly to microsecond precision: 2026-11-13 16:17:30.701065+00 and 2026-12-11 05:40:03.212342+00. Last fully published postcode is 50715.
 
 - WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
@@ -51,6 +51,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SUPABASE_VALIDATED 50711: source_record_id 9833; 7 facts; 7 languages with 7 facts each; 7/7 complete locations; 0 null/incomplete locations; added independently sourced WWII prison-resistance story and Gestapo interrogation context, the vanished Chapel of St Joseph, and Valdice amateur-theatre history from 1879; replaced the temporary annual-events calendar item; full recursive production-schema validation PASS; sequential IDs fact_001–fact_007; source registry and translation alignment PASS; targeted Supabase read-back PASS; content MD5 8bd1d1957a4b4170d0ff37aa83563b0b. 2026-12-11.
 
 ## Recent publication history
+
+- WORKFLOW PUBLISHED 50721: exact pre-insert collision check immediately before write returned zero rows for postcode 50721 OR source_record_id 9837; exactly one insert into neondb.public.czechia_cap_records; source_record_id 9837; 9 facts; 7 languages; 9/9 complete locations; workflow_status published; content_version 5; record.postcode MATCH; exact JSONB source-to-target equality PASS; targeted Neon read-back returned exactly one row; SQL-level timestamp equality PASS to microsecond precision (created_at 2026-11-13 16:17:30.701065 UTC; updated_at 2026-12-11 06:05:02.527394 UTC). Supabase content MD5 b415c36f5aaf5569da9c08cc25ea41e9. 2026-12-11.
 
 - WORKFLOW PUBLISHED 50713: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50713 or source_record_id 9835; source_record_id 9835; 13 facts; 7 languages with 13 each; 13/13 complete locations; targeted Neon read-back returned exactly one row; exact JSONB source-to-target equality PASS; record.postcode MATCH; created_at and updated_at preserved exactly to microsecond precision; workflow_status published; content_version 5; Supabase content MD5 be4970d82a665bc89fb6ac4af47dd8d7. 2026-12-11.
 
