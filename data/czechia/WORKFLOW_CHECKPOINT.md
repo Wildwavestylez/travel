@@ -4,19 +4,18 @@
 
 ## Current state
 
-- Current postcode: 50704
-- Phase: PUBLISHED — 50704 (Třtěnice postal area)
+- Current postcode: 50705
+- Phase: SUPABASE_VALIDATED — 50705 (Konecchlumí postal area)
 - Last fully published postcode: 50704 (Neon V5; source_record_id 9829; verified).
-- Supabase source: ID 9829; country CZ; postcode 50704; status validated.
-- Facts: 6; complete locations: 6/6; null/incomplete locations: 0.
-- Languages: cs, de, en, es, fr, it, nl (6 translated facts in each).
-- Content coverage: reworked Třtěnice chapel, Trinity sculpture, local history and Jawa/MOPED community; added the 1922 First World War memorial and the 1895 volunteer fire brigade / open-air theatre story.
-- RÚIAN reference: 148 address points; 1 municipality; 1 municipality part (Třtěnice); feed updated 2026-12-01 (archive 20261130_OB_ADR_csv.zip).
-- Production schema validation: PASS; sequential IDs fact_001–fact_006; category/map-category/priority enums, location types and accuracy, location completeness, source references and seven translation sets checked.
-- Supabase targeted read-back: PASS; exactly one source row; all 6 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
-- Final Supabase content MD5: `97a7177ab6ad6615287762786b6b971c` (MD5 of `content::text`, verified by targeted Supabase read-back on 2026-12-11).
-- Neon: 50704 published as V5; source_record_id 9829; exact JSONB source-to-target equality PASS; targeted Neon read-back PASS; source timestamps preserved to microsecond precision.
-- Next sequence postcode: 50705 (not started; awaiting next instruction).
+- Supabase source: ID 9830; country CZ; postcode 50705; status validated.
+- Facts: 7; complete locations: 7/7; null/incomplete locations: 0.
+- Languages: cs, de, en, es, fr, it, nl (7 translated facts in each).
+- Content coverage: retained the four verified existing stories; added the Early Iron Age Hůra hillfort, the First World War memorial and the municipal-office memorials to Anna Benešová and the victims of 7 May 1945.
+- RÚIAN reference: 117 address points; 1 municipality; 1 municipality part (Konecchlumí); feed updated 2026-12-01.
+- Production schema validation: PASS; sequential IDs fact_001–fact_007; schema types, required fields, enums, location types/accuracy, source references and all seven translation sets checked.
+- Supabase targeted read-back: PASS; exactly one source row; all 7 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
+- Final Supabase content MD5: `75521f1fc7ba9c75f5bd33c21b1dc994` (MD5 of `content::text`, verified by targeted Supabase read-back on 2026-12-11).
+- Neon: no row for postcode 50705 or source_record_id 9830; no Neon write. Awaiting the exact instruction `WORKFLOW: CONTINUE TO NEON` for 50705.
 
 ## Allowed phase values
 
@@ -42,6 +41,9 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- WORKFLOW SUPABASE_VALIDATED 50705: source_record_id 9830; reworked original 4 to 7 facts; 7 languages with 7 each; 7/7 complete locations; zero null/incomplete locations; added verified Hůra prehistoric hillfort, First World War memorial, and the municipal-office memorials to Anna Benešová and the victims of 7 May 1945; RÚIAN 117 address points in one municipality/part; full production schema/ID/location/source/translation validation PASS; targeted Supabase read-back PASS; content MD5 75521f1fc7ba9c75f5bd33c21b1dc994. Neon absent; no publication instruction or write. 2026-12-11.
+
 
 - WORKFLOW PUBLISHED 50704: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50704 or source_record_id 9829; source_record_id 9829; 6 facts; 7 languages with 6 each; 6/6 complete locations; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS; record.postcode MATCH; workflow_status published; content_version 5; created_at and updated_at preserved exactly to microsecond precision. Supabase content MD5 `97a7177ab6ad6615287762786b6b971c`. 2026-12-11.
 
