@@ -13,8 +13,8 @@
 - Content coverage (50721): Veliš and Vesec history, church and Schlik mausoleum; archaeological distinction; three Vesec crosses; Veliš Marian pillar, St Wenceslas spring and Holy Trinity chapel; Karel Pařík and Jan Knob.
 - RÚIAN reference (50721): 96 address points; municipality Veliš; municipal parts Veliš and Vesec; cadastral areas Veliš u Jičína and Vesec u Jičína; feed updated 2026-12-01.
 - Production schema validation (50721): PASS; full recursive validation against data/czechia/schema.json; sequential IDs fact_001–fact_009; 9/9 complete locations; 18 record-level sources; all fact-source references resolve; seven translation sets aligned.
-- Supabase targeted read-back (50721): PASS; exactly one row ID 9837; status validated; 9 facts; 9/9 complete locations; all seven language sets aligned; created_at preserved; updated_at 2026-12-11 05:57:30.103202+00.
-- Supabase content MD5 (50721): c791659e8363c335f40136a5244d8e8b.
+- Supabase targeted read-back (50721): PASS; exactly one row ID 9837; status validated; 9 facts; 9/9 complete locations; all seven language sets aligned; created_at preserved; updated_at 2026-12-11 06:05:02.527394+00.
+- Supabase content MD5 (50721): b415c36f5aaf5569da9c08cc25ea41e9.
 - Neon: targeted read-only preflight for postcode 50721 or source_record_id 9837 returned zero rows; no write authorized or attempted. Last fully published postcode remains 50715.
 - 50715 original created_at and updated_at preserved exactly to microsecond precision: 2026-11-13 16:17:30.701065+00 and 2026-12-11 05:40:03.212342+00. Last fully published postcode is 50715.
 
