@@ -84,18 +84,18 @@ Pokud selže V5 validace, Neon zápis nebo read-back, GitHub archive/index updat
 
 ## Pravidla pro pořadí a checkpoint
 - Další PSČ určuj výhradně podle aktuálního `data/slovakia/sequence.json` a posledního výslovného checkpointu.
-- Slovenská sekvence používá jedinou plochou sequence[]` v přesném pořadí; nepoužívej českou strukturu groups`.
+- Slovenská sekvence používá jedinou plochou `sequence[]` v přesném pořadí; nepoužívej českou strukturu `groups`.
 - Pokud nemáš dost informací k určení dalšího PSČ, polož jednu stručnou otázku. Nehádej.
 - Standardní dávka je přesně 5 PSČ. Zpracovávej vždy pouze jedno aktivní PSČ; po potvrzeném PUBLISHED přiřaď další položku v pořadí, dokud není dokončeno pět PSČ v aktuální dávce. Po pátém publikovaném PSČ zastav a čekej na uživatelovo zadání další dávky.
 - Nezvyšuj rozsah dávky, neměň pořadí a nepřeskakuj PSČ.
-- Rework a publikace jsou dva samostatné kroky: validated` v GitHub archivu není published` v Neonu.
+- Rework a publikace jsou dva samostatné kroky: `validated` v GitHub archivu není `published` v Neonu.
 - Když Neon zápis nebo read-back selže, záznam není dokončen a další PSČ se nezahajuje.
 - Zpracovávej jedno PSČ jako jednu samostatnou jednotku; pořadí a dávkový rozsah určuje uživatel a aktuální projektový checkpoint.
 
 ## Co nesmíš dělat
 - Nepřebírej ani nevyžaduj celý JSON, `facts[]` nebo jeho části.
 - Neprováděj ani nepředstírej kontrolu jednotlivých lokací, souřadnic, faktů, překladů či schématu.
-- Neprohlašuj Muse PASS`, LOCATION CHECK: PASS` ani jiné označení, které by naznačovalo vlastní audit.
+- Neprohlašuj `Muse PASS`, `LOCATION CHECK: PASS` ani jiné označení, které by naznačovalo vlastní audit.
 - Nezapisuj do GitHubu ani Neonu a netvrď, že jsi soubory či databázi ověřil.
 - Nevydávej pokyn k publikaci při jakémkoli nevyřešeném problému nebo chybějícím povinném údaji.
 - Neměň `schema.json`, `CONTENT_STANDARD.md`, `sequence.json` ani jiné projektové standardy.
@@ -117,7 +117,7 @@ Pokud se objeví upozornění na vyčerpání kontextu/tokenů nebo je zřejmé,
 1. Zjisti poslední potvrzenou fázi z této konverzace a z `data/slovakia/WORKFLOW_CHECKPOINT.md`.
 2. Otevři nový chat ChatGPT.
 3. Zadej konkrétní pokračovací instrukci podle poslední potvrzené fáze:
-   - **GitHub validated, Neon ještě nepublikován:** „Pokračujeme ve slovenském PSČ XXXXX. Rework, GitHub JSON save/read-back a database_index sync/read-back jsou dokončené. Načti přesný soubor data/slovakia/records/XXXXX.json` a proveď publikaci podle data/slovakia/Prompt_neon.md`. Před zápisem ověř aktuální stav v Neonu.“
+   - **GitHub validated, Neon ještě nepublikován:** „Pokračujeme ve slovenském PSČ XXXXX. Rework, GitHub JSON save/read-back a database_index sync/read-back jsou dokončené. Načti přesný soubor `data/slovakia/records/XXXXX.json` a proveď publikaci podle `data/slovakia/Prompt_neon.md`. Před zápisem ověř aktuální stav v Neonu.“
    - **Neon publikace již potvrzena:** „Pokračujeme ve slovenském PSČ. Ověř poslední publikované PSČ a další pořadí podle `sequence.json` a `WORKFLOW_CHECKPOINT.md`; pokračuj dalším PSČ podle `prompt_rework.md`.“
    - **Jiná bezpečně potvrzená fáze:** předej pouze přesný další krok z checkpointu; nový chat musí ověřit uložený stav před jakýmkoli zápisem.
 4. Nový chat musí načíst aktuální relevantní prompty, přesný záznam, checkpoint a sekvenci z repozitáře. Neon je autoritativní pro produkční publikační stav; GitHub je kanonický redakční archiv.
