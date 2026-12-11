@@ -12,9 +12,9 @@ The main assistant performs every GitHub and Neon operation. Muse does not acces
 
 **Production destination:** Neon Europe Explorer / project `dry-rain-69965329` / database `neondb` / table `public.slovakia_cap_records`.
 
-**Target lifecycle:** JSON data_version = 5`, JSON `status = "published"`, Neon `workflow_status = "published"`.
+**Target lifecycle:** JSON `data_version = 5`, JSON `status = "published"`, Neon `workflow_status = "published"`.
 
-Slovakia has no Supabase working-store stage. Do not use Supabase. This is the Slovak equivalent of the Czech Prompt_neon.md`, adapted to the Slovak GitHub archive, schema and Neon table.
+Slovakia has no Supabase working-store stage. Do not use Supabase. This is the Slovak equivalent of the Czech `Prompt_neon.md`, adapted to the Slovak GitHub archive, schema and Neon table.
 
 ---
 
@@ -45,29 +45,29 @@ Muse's instruction is a workflow gate based on the assistant's report; it is not
 Read only `data/slovakia/records/{postcode}.json` for the exact authorized postcode.
 
 Confirm:
-- root postcode` exactly matches the requested five-digit postcode;
+- root `postcode` exactly matches the requested five-digit postcode;
 - root `status = "validated"`;
 - the record is complete and schema-valid against `data/slovakia/schema.json`;
 - all seven language sets are aligned;
-- every retained root facts[]` item has a complete non-null location;
+- every retained root `facts[]` item has a complete non-null location;
 - all source and location references required by the schema resolve;
-- data_version` is preserved as found until the V5 publication payload is prepared.
+- `data_version` is preserved as found until the V5 publication payload is prepared.
 
 Do not use `database_index.json` as the source of record content. It is only a derived lookup/display cache. Do not read unrelated postcode files.
 
-If the exact record is missing, duplicated, malformed, not validated`, or has any mismatch, stop and report the exact issue. Do not repair content inside this publication prompt.
+If the exact record is missing, duplicated, malformed, not `validated`, or has any mismatch, stop and report the exact issue. Do not repair content inside this publication prompt.
 
 ## 3. Prepare the V5 published record
 
 Create the publication payload by copying the complete exact GitHub record without rewriting, summarizing, translating, enriching, reordering or otherwise modifying its content.
 
 Change only these root metadata fields in the publication payload:
-- data_version = 5) (integer`;
-- status = "published"`.
+- `data_version = 5` (integer);
+- `status = "published"`.
 
-Preserve every other field, fact ID, fact order, source URL, location, translation and metadata exactly. Do not add a country_code`, source_record_id`, content_version` or any field not defined by the Slovak schema.
+Preserve every other field, fact ID, fact order, source URL, location, translation and metadata exactly. Do not add a `country_code`, `source_record_id`, `content_version` or any field not defined by the Slovak schema.
 
-Validate the complete resulting JSON against data/slovakia/schema.json`. Confirm the postcode remains exact and all fact locations remain complete and non-null.
+Validate the complete resulting JSON against `data/slovakia/schema.json`. Confirm the postcode remains exact and all fact locations remain complete and non-null.
 
 ## 4. Inspect the exact Neon target and table schema
 
@@ -83,7 +83,7 @@ The confirmed table columns are:
 - `created_at` — timestamp with time zone;
 - `updated_at` — timestamp with time zone.
 
-The confirmed allowed workflow_status` values are `placeholder`, validated` and published`. The table has a primary key on postcode`, requires five numeric characters, and checks that record.postcode` matches the row postcode. There is no source_record_id` or content_version` column in this Slovak table.
+The confirmed allowed `workflow_status` values are `placeholder`, `validated` and `published`. The table has a primary key on `postcode`, requires five numeric characters, and checks that `record.postcode` matches the row postcode. There is no `source_record_id` or `content_version` column in this Slovak table.
 
 If the live table definition differs from this documented contract, stop and report the exact difference. Do not alter the database schema, constraints, indexes, permissions or RLS.
 
@@ -105,10 +105,10 @@ Never use an unscoped or broad upsert. Any update must be constrained to the exa
 Only after all previous checks pass:
 
 - If no row exists, insert exactly one row into `neondb.public.slovakia_cap_records` with:
-  - postcode` = exact five-digit postcode;
+  - `postcode` = exact five-digit postcode;
   - `workflow_status = 'published'`;
-  - record` = complete prepared V5 JSONB payload.
-- If the exact row is an unused `placeholder` with `record IS NULL`, update only that exact postcode row to `workflow_status = 'published'` and the complete prepared JSONB payload. Preserve created_at`; update `updated_at`.
+  - `record` = complete prepared V5 JSONB payload.
+- If exactly one row already exists for the same postcode, update only that exact primary-key row to `workflow_status = 'published'` and the complete prepared JSONB payload. Preserve `created_at`; update `updated_at`.
 - If the exact expected published row already exists, do not write it again.
 
 Use a single exact-row write. Do not publish any neighboring postcode or any other country. Do not modify the source record content beyond the two publication metadata fields. Do not create branches, snapshots, backups, exports, restore SQL, Dropbox files or read-only locks. Do not alter schema, indexes, RLS, triggers or database configuration.
@@ -119,11 +119,11 @@ If the write times out or returns an ambiguous result, do not repeat it immediat
 
 After the write, read back only the exact target row. Verify:
 - exactly one row exists for the target postcode;
-- postcode` equals the requested five-digit postcode;
+- `postcode` equals the requested five-digit postcode;
 - `workflow_status = 'published'`;
-- JSON record.postcode` equals the target postcode;
+- JSON `record.postcode` equals the target postcode;
 - JSON `record.status = 'published'`;
-- JSON record.data_version = 5) (integer`;
+- JSON `record.data_version = 5` (integer);
 - the complete Neon `record` JSONB is identical to the prepared V5 GitHub publication payload;
 - the record contains all expected facts and all seven language sets;
 - every retained fact location is complete and non-null.
@@ -134,7 +134,7 @@ Perform comparisons locally on the exact GitHub source and Neon target already r
 
 If any check fails:
 - do not claim publication is complete;
-- do not update the GitHub record to published`;
+- do not update the GitHub record to `published`;
 - do not advance to the next postcode;
 - do not attempt destructive repair;
 - report the precise mismatch and stop for a safe next step.
@@ -144,19 +144,19 @@ If any check fails:
 Only after the Neon targeted read-back passes:
 
 1. Update the exact GitHub source file `data/slovakia/records/{postcode}.json` by changing only:
-   - data_version = 5`;
-   - status = "published"`.
+   - `data_version = 5`;
+   - `status = "published"`.
    Preserve every other field and value exactly.
 2. Fetch the current `data/slovakia/database_index.json` and its current blob SHA.
-3. Update only the matching postcode entry's status` to published`. Set city` from the verified canonical record. Preserve the sequence order and every other entry.
+3. Update only the matching postcode entry's `status` to `published`. Set `city` from the verified canonical record. Preserve the sequence order and every other entry.
 4. Read back the exact changed record and matching index entry. Confirm the GitHub record is published`, data_version = 5`, and the index has the correct city` and status`.
 5. If either GitHub write is ambiguous or fails, inspect the exact current file/entry before retrying. Never repeat an update blindly.
 
-Do not mark the workflow PUBLISHED until both Neon read-back and GitHub record/index confirmation pass. If Neon is published but GitHub finalization fails, set the checkpoint to BLOCKED`, preserve the Neon result, and resume only the missing GitHub finalization after verifying the exact persisted state.
+Do not mark the workflow PUBLISHED until both Neon read-back and GitHub record/index confirmation pass. If Neon is published but GitHub finalization fails, set the checkpoint to `BLOCKED`, preserve the Neon result, and resume only the missing GitHub finalization after verifying the exact persisted state.
 
 ## 9. Completion report to Muse
 
-Only after the Neon read-back and GitHub archive/index finalization both pass, send Muse a concise report. Never send Muse the JSON or any part of facts[]`.
+Only after the Neon read-back and GitHub archive/index finalization both pass, send Muse a concise report. Never send Muse the JSON or any part of `facts[]`.
 
 Use this format:
 
@@ -197,12 +197,12 @@ After a successful report, wait for Muse's next instruction. Muse will identify 
 
 ## Obnova nového chatu a nejednoznačný výsledek zápisu
 
-Pokud tento prompt spouští nový chat po vyčerpání kontextu, nepředpokládej, že předchozí Neon nebo GitHub operace selhala nebo uspěla. Nejprve načti data/slovakia/WORKFLOW_CHECKPOINT.md`, ověř výslovný pokyn Muse pro přesné PSČ a poté proveď cílené kontroly popsané v tomto promptu.
+Pokud tento prompt spouští nový chat po vyčerpání kontextu, nepředpokládej, že předchozí Neon nebo GitHub operace selhala nebo uspěla. Nejprve načti `data/slovakia/WORKFLOW_CHECKPOINT.md`, ověř výslovný pokyn Muse pro přesné PSČ a poté proveď cílené kontroly popsané v tomto promptu.
 
-- Pokud přesný GitHub záznam stále potvrzuje validated` a Muse autorizovala toto PSČ, pokračuj od publikačního kroku.
+- Pokud přesný GitHub záznam stále potvrzuje `validated` a Muse autorizovala toto PSČ, pokračuj od publikačního kroku.
 - Pokud Neon zápis mohl být proveden před ukončením původního chatu, proveď nejprve přesný Neon read-back. Správný existující V5/published záznam ověř a neduplikuj.
 - Pokud Neon publikace prošla, ale GitHub finalizace mohla být přerušena, načti přesný GitHub record a matching index entry; dokonči pouze chybějící aktualizaci.
 - Pokud přesný Neon záznam chybí a žádná kolize neexistuje, proveď jeden bezpečný insert podle tohoto promptu.
-- Pokud je stav nejednoznačný, existuje kolize nebo chybí přesná autorizace Muse, zastav a vrať PUBLICATION: BLOCKED`.
-- Po potvrzeném Neon read-backu a GitHub record/index finalizaci aktualizuj `WORKFLOW_CHECKPOINT.md` na PUBLISHED` ještě před oznámením dokončení Muse. Pokud se aktualizace checkpointu nepodaří, databázový read-back zůstává důkazem publikace; nový chat jej musí znovu ověřit.
+- Pokud je stav nejednoznačný, existuje kolize nebo chybí přesná autorizace Muse, zastav a vrať `PUBLICATION: BLOCKED`.
+- Po potvrzeném Neon read-backu a GitHub record/index finalizaci aktualizuj `WORKFLOW_CHECKPOINT.md` na `PUBLISHED` ještě před oznámením dokončení Muse. Pokud se aktualizace checkpointu nepodaří, databázový read-back zůstává důkazem publikace; nový chat jej musí znovu ověřit.
 
