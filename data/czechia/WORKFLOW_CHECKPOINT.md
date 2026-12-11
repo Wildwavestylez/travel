@@ -5,17 +5,17 @@
 ## Current state
 
 - Current postcode: 50707
-- Phase: REWORK_IN_PROGRESS — 50707 (Úlibice, Jičín district).
+- Phase: SUPABASE_VALIDATED — 50707 (Úlibice, Jičín district).
 - Last fully published postcode: 50706 (Neon V5; source_record_id 9831; verified).
-- Supabase source: ID 9832; country CZ; postcode 50707; original status validated; existing record rework in progress.
-- Facts: 5; complete locations: 5/5; null/incomplete locations: 0.
-- Languages: cs, de, en, es, fr, it, nl (5 translated facts in each).
-- Content coverage: retained four existing stories; updated the archaeological interpretation of Mokřice using the 2024 research published in 2025; added the two-manual Vocelka organ in St Mary Magdalene's Church.
-- RÚIAN reference: 283 address points; 1 municipality; 1 municipality part (Lužany); feed updated 2026-12-01.
-- Production schema validation: PASS; sequential IDs fact_001–fact_005; schema types, required fields, enums, complete locations, source references and all seven translation sets checked.
-- Supabase targeted read-back: PASS; exactly one source row; all 5 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
+- Supabase source: ID 9832; country CZ; postcode 50707; status validated.
+- Facts: 6; complete locations: 6/6; null/incomplete locations: 0.
+- Languages: cs, de, en, es, fr, it, nl (6 translated facts in each).
+- Content coverage: retained and refreshed the existing five stories; updated the Church of the Annunciation rescue story through the return of its restored Baroque cupola in November 2026; added the 2025 and 2026 D35 rescue-archaeology discoveries near Úlibice.
+- RÚIAN reference: 142 address points; 1 municipality; 1 municipality part (Úlibice); feed updated 2026-12-01.
+- Production schema validation: PASS; sequential IDs fact_001–fact_006; schema types, required fields, enums, complete locations, source references and all seven translation sets checked.
+- Supabase targeted read-back: PASS; exactly one source row ID 9832; all 6 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
 - Neon: 50706 V5/published verified; no Neon operation authorized or performed for 50707. Muse authorization: none. Next step: complete research, seven-language rework, schema validation and targeted Supabase read-back for 50707.
-- Final Supabase content MD5: `cd149edc63b201920f2cebba58f58f31` (MD5 of `content::text`, verified by targeted Supabase read-back on 2026-12-11).
+- Final Supabase content MD5: `702fbf01db8c03410b8df1e2cc26d233` (MD5 of `content::text`, verified by targeted Supabase read-back on 2026-12-11).
 
 ## Allowed phase values
 
@@ -42,6 +42,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
+- WORKFLOW SUPABASE_VALIDATED 50707: source_record_id 9832; expanded from 5 to 6 facts; 7 languages with 6 facts each; 6/6 complete locations; refreshed RÚIAN metadata to feed updated 2026-12-01 (142 address points, one municipality/part Úlibice); updated church rescue chronology through return of the restored Baroque cupola in November 2026; added D35 archaeological discoveries from 2025 and 2026; schema validation PASS; sequential IDs fact_001–fact_006; source registry and translation alignment PASS; targeted Supabase read-back PASS; content MD5 702fbf01db8c03410b8df1e2cc26d233. Neon not written; waiting for exact Muse authorization for 50707. 2026-12-11.
 - WORKFLOW PUBLISHED 50706: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50706 or source_record_id 9831; source_record_id 9831; 5 facts; 7 languages with 5 each; 5/5 complete locations; targeted Neon read-back PASS; exact JSONB source-to-target equality PASS; record.postcode MATCH; workflow_status published; content_version 5; created_at and updated_at preserved to microsecond precision (2026-11-13 16:16:33.997295 UTC / 2026-12-11 04:25:17.643889 UTC). Supabase content MD5 cd149edc63b201920f2cebba58f58f31. 2026-12-11.
 - WORKFLOW SUPABASE_VALIDATED 50706: source_record_id 9831; reworked original 4 facts to 5; 7 languages with 5 facts each; 5/5 complete locations; zero null/incomplete locations; expanded Mokřice with the 2024 archaeological research published in 2025 and added the Vocelka two-manual organ story; RÚIAN 283 address points in one municipality/part (Lužany), feed updated 2026-12-01; production schema validation PASS; sequential IDs fact_001–fact_005; source references and all translations PASS; targeted Supabase read-back PASS; content MD5 cd149edc63b201920f2cebba58f58f31. Neon absent/no write; waiting for exact publication instruction. 2026-12-11.
 
