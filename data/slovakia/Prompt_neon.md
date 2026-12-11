@@ -38,7 +38,9 @@ Before touching Neon or changing GitHub publication metadata, confirm all of the
 
 If any item is missing, unclear, stale or contradictory, **STOP**. Do not infer approval from a previous postcode, a general conversation or an earlier Muse instruction. Ask for the missing confirmation or return to rework.
 
-Muse's instruction is a workflow gate based on the assistant's report; it is not an independent data audit. The assistant remains responsible for the correctness of the publication.
+After the gate passes and before any Neon or publication-metadata write, update `data/slovakia/WORKFLOW_CHECKPOINT.md` to `NEON_PUBLICATION_PENDING` for this exact postcode. Record the Muse authorization and exact next action. If this checkpoint update fails, stop before writing.
+
+Muse's instruction is a workflow gate based on the assistant's report; it is not an independent verification of the data. The assistant remains responsible for the correctness of the publication.
 
 ## 2. Read and verify the exact GitHub source record
 
