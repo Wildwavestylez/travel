@@ -14,11 +14,9 @@ WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for
 
 ## Current state
 
-- Current postcode: 50754
-- Phase: PUBLISHED; sequence index 1317/2677; previous sequence item 50753 PUBLISHED; current item 50754. Supabase source ID 9851; exactly one V5 Neon row; workflow_status=published; content_version=5; 7 facts; 7 aligned languages; 7/7 complete locations; 0 null; JSONB equality PASS; targeted Neon read-back PASS; MD5 94d81e401044cc3b04058fd6445105c8.
-- Supabase target 50745: ID 9848; country_code CZ; status validated; 9 facts (fact_001–fact_009); all 7 language sets contain 9 aligned facts; 9/9 complete locations, 0 null; 18 registered sources; production schema PASS; targeted Supabase read-back PASS; MD5 86042995a99c262219ae2ff68392ed01; created_at 2026-11-13 16:17:30.701065+00; updated_at 2026-12-11 08:56:59.698028+00.
-- Neon target 50745: exactly one V5 row; source_record_id 9848; workflow_status published; content_version 5; 9 facts; 7 languages; 9/9 complete locations; JSONB equality PASS; MD5 86042995a99c262219ae2ff68392ed01; created_at and updated_at preserved exactly.
-- Last fully published postcode: 50754; next sequence item 50758. No rework or publication of prior records repeated.
+- Current postcode: 50759
+- Phase: SUPABASE_VALIDATED; sequence index 1319/2677; previous sequence item 50758 PUBLISHED; current item 50759. Supabase source ID 9853; status=validated; 6 facts; 7 aligned languages; 6/6 complete locations; 0 null; production schema PASS; targeted Supabase read-back PASS; sequential fact IDs PASS; MD5 ce9d9e5c41979e65f0673df5ebd13e1f. Neon unchanged; no publication authorization; awaiting exact WORKFLOW: CONTINUE TO NEON for 50759.
+- Last fully published postcode: 50758; next sequence item 50771. No prior records reworked or published again.
 
 ## Allowed phase values
 
@@ -470,3 +468,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 
 - WORKFLOW PUBLISHED 50754: Supabase source ID 9851; immediate pre-insert collision query for postcode 50754 OR source_record_id 9851 returned 0 rows; exactly one V5 INSERT into neondb.public.czechia_cap_records; Neon targeted read-back returned exactly one row; source_record_id 9851; workflow_status=published; content_version=5; record.postcode=50754; complete JSONB source-to-target equality PASS; 7 facts; all 7 language sets aligned; 7/7 complete locations; 0 null; MD5 94d81e401044cc3b04058fd6445105c8; created_at and updated_at preserved exactly to source timestamp precision (2026-11-13 16:17:30.701065+00; 2026-12-11 09:27:00.326325+00). Publication verified 2026-12-11.
+
+- WORKFLOW SUPABASE_VALIDATED 50759: source_record_id 9853; original empty placeholder reworked to 6 sourced facts covering Hrádek, the Hoffmann brickworks, railway arrival in 1871, local monuments/cultural landscape, the Šárovec place-name story and the 1895 volunteer fire brigade. Committed RÚIAN inventory (feed 2026-12-01): 91 address points in one municipality/part, Šárovcova Lhota. 6/6 complete non-null locations; seven aligned language sets cs/de/en/es/fr/it/nl with 6 facts each; sequential IDs fact_001–fact_006; 14 registered sources and all fact/location references resolve; production schema validation PASS; targeted Supabase read-back exactly one row, status validated, exact location and language checks PASS; MD5 ce9d9e5c41979e65f0673df5ebd13e1f; created_at preserved 2026-11-13 16:17:30.701065+00; updated_at 2026-12-11 09:56:26.914294+00. Neon unchanged; no Neon write or publication; awaiting exact WORKFLOW: CONTINUE TO NEON for 50759. 2026-12-11.
