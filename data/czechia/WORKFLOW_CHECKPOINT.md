@@ -2,19 +2,20 @@
 
 > Rolling checkpoint for the single active Czech postcode workflow. Supabase and Neon remain authoritative for persisted records. Never store JSON, facts[], translations, credentials or research notes.
 
-WORKFLOW REWORK PASS 50733: Supabase ID 9843; 7 facts; 7 languages; 7/7 complete locations; schema PASS; targeted read-back PASS; MD5 659a85486412473a3aa6312b09871f5d; status validated; no Neon writes.
+WORKFLOW PUBLISHED 50733: Supabase ID 9843; pre-insert collision 0; one V5 INSERT; Neon read-back exactly one row; 7 facts; 7 languages; 7/7 complete locations; JSONB equality PASS; MD5 659a85486412473a3aa6312b09871f5d; timestamps match source.
 ## Current state
 
 - Current postcode: 50733
-- Phase: SUPABASE_VALIDATED — 50733; sequence index 1308/2677; predecessor 50732 PUBLISHED; next sequence item 50734 (awaiting explicit WORKFLOW: CONTINUE TO NEON for 50733).
+- Phase: PUBLISHED — 50733; sequence index 1308/2677; next sequence item 50734 (awaiting explicit Muse/user instruction; do not begin automatically).
 - Supabase target 50733: ID 9843; rework PASS; 7 facts (fact_001–fact_007), 7 languages with identical IDs/order, 7/7 complete locations, 0 null; 16 sources, all fact source URLs resolve; production schema PASS; targeted Supabase read-back PASS; MD5 659a85486412473a3aa6312b09871f5d; status validated; created_at preserved; Neon untouched.
-- Last fully published postcode: 50732; Supabase source_record_id 9842; Neon Production row exactly one, workflow_status published, content_version 5, record.postcode 50732, 11 facts (targeted read-back checked 2026-12-11).
+- Last fully published postcode: 50733; Supabase source_record_id 9843; Neon Production row exactly one, workflow_status published, content_version 5, record.postcode 50733, 7 facts; JSONB equality and targeted read-back PASS (2026-12-11).
 - Supabase target 50732: exactly one row ID 9842; country_code CZ; status validated; 11 facts; all 7 language sets contain 11 aligned facts; 11/11 complete locations; 0 null; created_at 2026-11-13 16:17:30.701065+00 preserved; updated_at 2026-12-11 07:47:34.95237+00; content MD5 39072e37c3be344dad1be614ae0e38ce; data_version remains 1 until Neon publication.
 - RÚIAN reference 50732: 1,376 address points; 7 municipalities (Budčeves, Běchary, Cholenice, Kopidlno, Slavhostice, Údrnice, Židovice); 13 municipality parts (Budčeves, Bílsko, Běchary, Běchárky, Cholenice, Drahoraz, Kopidlno, Ledkov, Mlýnec, Nečas, Pševes, Slavhostice, Židovice); source feed updated 2026-12-01.
 - Serving post office 50732: Kopidlno, náměstí Hilmarovo 90; administrative municipality Kopidlno, okres Jičín, Královéhradecký kraj; official Česká pošta branch record checked.
 - Neon 50732: exact read-only check after Supabase validation for postcode 50732 OR source_record_id 9842 returned zero rows; no Neon write or publication authorized/performed.
 - Completed so far: rework completed with 11 individually sourced facts across the seven RÚIAN-served municipalities/parts; all seven language sets aligned; 11/11 complete non-null locations; production schema and enum validation PASS; fact/location source references PASS; targeted Supabase read-back PASS; no Neon write.
-- Exact next step: 50733 rework is SUPABASE_VALIDATED. Wait for the user's explicit WORKFLOW: CONTINUE TO NEON instruction for exactly 50733; do not modify Neon or begin 50734 before that instruction.
+- Neon 50733: pre-insert collision query for postcode 50733 OR source_record_id 9843 returned 0 rows; exactly one V5 INSERT; targeted read-back exactly one row; source_record_id 9843; workflow_status published; content_version 5; complete JSONB equality PASS; 7 facts; 7 languages; 7/7 complete locations; 0 null; MD5 659a85486412473a3aa6312b09871f5d matches Supabase; created_at and updated_at match source.
+- Exact next step: 50733 is fully published and read-back verified. Wait for Muse/user instruction identifying the next exact postcode from sequence.json; do not select or begin 50734 without that instruction.
 
 ## Allowed phase values
 
