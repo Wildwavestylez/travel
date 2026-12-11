@@ -5,14 +5,14 @@
 ## Current state
 
 - Current postcode: 50401
-- Phase: SUPABASE_VALIDATED — Nový Bydžov
+- Phase: PUBLISHED — Nový Bydžov
 - Supabase ID: 9825; country CZ; status validated.
 - Facts: 23; complete locations: 23/23; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (23 translated facts in each).
 - Production schema validation: PASS; sequential IDs fact_001–fact_023.
 - Supabase targeted read-back: PASS; exactly one source row.
 - Final Supabase content MD5: 1acdaee5bed892de40f1683a9b710f40.
-- Neon: unchanged; no publication or INSERT performed.
+- Neon: V5 published; exactly one INSERT after immediate exact collision check (zero matches for postcode 50401 and source_record_id 9825). Targeted Neon read-back PASS; JSONB source-to-target equality PASS; created_at and updated_at preserved.
 - Next sequence postcode: 50601.
 
 ## Allowed phase values
@@ -39,6 +39,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- WORKFLOW PUBLISHED 50401: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50401 or source_record_id 9825; source_record_id 9825; 23 facts; 7 languages; 23/23 complete locations; Supabase status validated; schema/ID/translation validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS (MD5 1acdaee5bed892de40f1683a9b710f40); created_at and updated_at preserved to microsecond precision; workflow_status published; content_version 5. 2026-12-11.
 
 - 43401: exactly one initial V5 INSERT; after subsequent research added the protected Moravěves chapel and Saběnice lost-sacred-heritage story to Supabase, user explicitly approved an in-place UPDATE of the existing row. Updated record to 23 facts; 7 languages; 23/23 complete locations. No new INSERT, duplicate or DELETE; created_at preserved. Targeted Neon read-back PASS; exact full JSONB equality and source timestamp equality PASS; source_record_id 9625; workflow_status published; content_version 5. 2026-12-10.
 - 43201: exactly one V5 INSERT; targeted Neon read-back PASS; source_record_id 9624; workflow_status published; content_version 5; 26 facts; 7 languages; 26 complete locations; source timestamps preserved to microsecond precision; exact full JSONB equality and timestamp equality PASS. Checkpoint PUBLISHED. 2026-12-10.
