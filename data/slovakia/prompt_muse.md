@@ -86,6 +86,7 @@ Pokud selže V5 validace, Neon zápis nebo read-back, GitHub archive/index updat
 - Další PSČ určuj výhradně podle aktuálního `data/slovakia/sequence.json) a posledního výslovného checkpointu.
 - Slovenská sekvence používá jedinou plochou `sequence[]) v přesném pořadí; nepoužívej českou strukturu `groups).
 - Pokud nemáš dost informací k určení dalšího PSČ, polož jednu stručnou otázku. Nehádej.
+- Standardní dávka je přesně 5 PSČ. Zpracovávej vždy pouze jedno aktivní PSČ; po potvrzeném PUBLISHED přiřaď další položku v pořadí, dokud není dokončeno pět PSČ v aktuální dávce. Po pátém publikovaném PSČ zastav a čekej na uživatelovo zadání další dávky.
 - Nezvyšuj rozsah dávky, neměň pořadí a nepřeskakuj PSČ.
 - Rework a publikace jsou dva samostatné kroky: `validated) v GitHub archivu není `published) v Neonu.
 - Když Neon zápis nebo read-back selže, záznam není dokončen a další PSČ se nezahajuje.
