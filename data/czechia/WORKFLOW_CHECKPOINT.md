@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 50722
-- Phase: SUPABASE_VALIDATED — 50722 (Střevač and Batín; source row 9838; production schema and targeted Supabase read-back PASS; Neon unchanged).
-- Last fully published postcode: 50721 (Neon V5; source_record_id 9837; verified).
+- Phase: PUBLISHED — 50722 (Střevač and Batín; source row 9838; Neon V5 published and exact targeted read-back PASS).
+- Last fully published postcode: 50722 (Neon V5; source_record_id 9838; verified).
 - Supabase source: ID 9838; country CZ; postcode 50722; status validated; 9 facts; 9/9 complete locations; all 7 language sets contain 9 aligned facts.
 - Rework result (50722): expanded from 5 to 9 facts; all 9 locations complete; 0 null/missing/incomplete locations.
 - Languages (50722): cs, de, en, es, fr, it, nl (9 translated facts in each; IDs aligned).
@@ -16,8 +16,8 @@
 - Supabase targeted read-back (50722): PASS; exactly one row ID 9838; status validated; 9 facts; 9/9 complete locations; seven languages aligned; created_at preserved.
 - Supabase content MD5 (50722): 4d0b22bd020e075485f4322fcb31ce9a.
 - WORKFLOW CHECKPOINT RECONCILIATION 50721: verified the main current-state Supabase targeted read-back fields against the live row (ID 9837): updated_at 2026-12-11 06:05:02.527394+00 and content MD5 b415c36f5aaf5569da9c08cc25ea41e9; 9 facts; 7 languages; status validated. Main block is synchronized with Supabase. Neon unchanged; no publication. 2026-12-11.
-- Neon: unchanged; no read or write performed for 50722. Last fully published postcode remains 50721.
-- 50722 original created_at preserved exactly: 2026-11-13 16:17:30.701065+00; updated_at after rework: 2026-12-11 06:24:50.059627+00. Last fully published postcode remains 50721.
+- Neon: 50722 published in Production / neondb.public.czechia_cap_records; source_record_id 9838; workflow_status published; content_version 5; exact JSONB equality and targeted read-back PASS; source timestamps preserved to microsecond precision.
+- 50722 original created_at preserved exactly: 2026-11-13 16:17:30.701065+00; updated_at after rework: 2026-12-11 06:24:50.059627+00. Last fully published postcode is 50722.
 
 - WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
 
@@ -436,3 +436,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW REWORK_IN_PROGRESS 50722: sequence index 1303/2677; previous 50721 PUBLISHED; next 50723; sequence/group set check PASS. Source row 9838, country CZ, original status validated; 5 original facts; all seven language sets contain 5 facts; 0/5 complete locations. RÚIAN feed updated 2026-12-01: 114 address points in municipality Střevač, municipal parts Batín and Střevač. Research/rework started; no Supabase write yet; Neon unchanged. 2026-12-11.
 
 - WORKFLOW SUPABASE_VALIDATED 50722: source_record_id 9838; expanded from 5 to 9 facts; 9/9 complete locations; zero null/missing/incomplete; all seven language sets contain 9 aligned facts; added individually verified St John of Nepomuk and St Wenceslas sculptures, Batín community history, the former school/archive-fire story and amateur theatre/1930 memorial; RÚIAN 114 address points in municipal parts Batín and Střevač, feed updated 2026-12-01; production schema validation PASS; sequential IDs fact_001–fact_009; source registry and all fact/location references resolve; targeted Supabase read-back PASS; content MD5 4d0b22bd020e075485f4322fcb31ce9a; created_at preserved; updated_at 2026-12-11 06:24:50.059627+00. Neon unchanged; no publication; waiting for exact Muse authorization for 50722. 2026-12-11.
+
+- WORKFLOW PUBLISHED 50722: Muse explicitly authorized `WORKFLOW: CONTINUE TO NEON` for exact postcode 50722; immediate exact pre-insert collision check for postcode 50722 OR source_record_id 9838 returned zero rows; exactly one V5 INSERT into neondb.public.czechia_cap_records; source_record_id 9838; 9 facts; 7 languages with 9 facts each; 9/9 complete locations; workflow_status published; content_version 5; record.postcode MATCH; exact JSONB source-to-target equality PASS; targeted Neon read-back returned exactly one row; created_at and updated_at preserved exactly to microsecond precision (2026-11-13 16:17:30.701065 UTC; 2026-12-11 06:24:50.059627 UTC). Supabase content MD5 4d0b22bd020e075485f4322fcb31ce9a. 2026-12-11.
