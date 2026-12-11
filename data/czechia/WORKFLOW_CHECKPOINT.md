@@ -14,7 +14,7 @@
 - RÚIAN reference: 148 address points; 1 municipality; 1 municipality part (Třtěnice); feed updated 2026-12-01 (archive 20261130_OB_ADR_csv.zip).
 - Production schema validation: PASS; sequential IDs fact_001–fact_006; category/map-category/priority enums, location types and accuracy, location completeness, source references and seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row; all 6 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
-- Final Supabase content MD5: updated 2026-12-11; targeted read-back confirms six facts and seven aligned translations.
+- Final Supabase content MD5: `97a7177ab6ad6615287762786b6b971c` (MD5 of `content::text`, verified by targeted Supabase read-back on 2026-12-11).
 - Neon: 50703 remains last published; 50704 not published and no Neon write performed.
 - Next sequence postcode: 50705 (not started; awaiting next instruction).
 
