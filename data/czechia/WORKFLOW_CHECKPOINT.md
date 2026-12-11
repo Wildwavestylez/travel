@@ -14,7 +14,7 @@
 - RÚIAN reference: 235 address points; 1 municipality and 1 municipality part (Libuň); feed updated 2026-12-01. Other municipal parts Březka, Jivany and Libunec are assigned to 50601 and excluded from 50715.
 - Production schema validation: PASS; sequential IDs fact_001–fact_015; required fields, types, enums, all 15 complete locations, 32-entry source registry and all seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row ID 9836; 15 facts; 15/15 complete locations; all seven languages aligned; all fact-level and location source URLs resolve to the 32-entry record-level registry; original created_at preserved.
-- Supabase content MD5 (50715): f9902b3d03a8530bebc612aaeddb38af (PostgreSQL md5(content::text), verified 2026-12-11).
+- Supabase content MD5 (50715): fa87695446955f3338f044b2d3149d3d (PostgreSQL md5(content::text), verified 2026-12-11).
 - Neon: 50713 V5/published verified. No Neon write for 50715; wait for exact `WORKFLOW: CONTINUE TO NEON` for 50715. No already-published record was reprocessed.
 - 50715 original created_at preserved; updated_at refreshed on 2026-12-11. Last fully published postcode remains 50713.
 
@@ -417,3 +417,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - RÚIAN 2026-11-30 inventory for 50365: 130 address points in the municipality and municipal part Kosičky. Official postal branch 50365 is Kosičky 1.
 
 - WORKFLOW PUBLISHED 50365: source_record_id 9823; exactly one V5 INSERT after exact pre-insert collision check returned zero rows for postcode 50365 or source_record_id 9823; 8 facts; 7 languages; 8/8 complete locations; production schema/ID/translation validation PASS; targeted Supabase and Neon read-backs PASS; exact JSONB source-to-target equality PASS (MD5 01f3e9f7874b933abbe427bfe77223ed); created_at and updated_at preserved to microsecond precision; workflow_status published; content_version 5. 2026-12-11.
+
+- WORKFLOW CORRECTION 50715: per the rework prompt's precision rule, removed the conflicting exact years for the church's Baroque alteration and expressed it only as the 18th century; removed both conflicting Burnatius death years and expressed it only as the 17th century. Updated Czech fact texts and all seven language versions. Production schema structure/IDs/locations PASS; 15 facts, 15/15 complete locations, 7 languages with 15 facts each; targeted Supabase read-back PASS; translations contain century-only wording and no conflicting years. New Supabase content MD5 fa87695446955f3338f044b2d3149d3d; created_at preserved; updated_at 2026-12-11 05:40:03.212342+00. Neon unchanged; no publication. 2026-12-11.
