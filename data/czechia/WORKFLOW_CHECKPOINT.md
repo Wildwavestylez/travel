@@ -14,6 +14,7 @@
 - RÚIAN reference: 1,271 address points; 6 municipalities; 16 municipality parts; feed updated 2026-12-01. The current canonical inventory does not include Dílce.
 - Production schema validation: PASS; sequential IDs fact_001–fact_013; required fields, types, enums, all locations, source registry and all seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row ID 9835; 13 facts; 13/13 complete locations; all seven languages aligned; all fact-level and location source URLs resolve to the 40-entry record-level registry.
+- Supabase content MD5 (50713): be4970d82a665bc89fb6ac4af47dd8d7 (PostgreSQL md5(content::text), verified 2026-12-11).
 - Neon: 50712 V5/published verified. No Neon write for 50713. Muse authorization pending; wait for exact `WORKFLOW: CONTINUE TO NEON` for 50713.
 - 50713 original created_at preserved; updated_at refreshed on 2026-12-11. Last fully published postcode remains 50712.
 
@@ -46,7 +47,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
-- WORKFLOW SUPABASE_VALIDATED 50713: source_record_id 9835; expanded from 8 to 13 facts; 7 languages with 13 facts each; 13/13 complete locations; zero null/incomplete locations; added verified Bradlec Castle, Dřevěnice fortress and Baroque sculptures, St Giles’ Church, and the 1866 battle / military hospital story; RÚIAN 1,271 address points across 6 municipalities and 16 municipality parts, feed updated 2026-12-01; production schema validation PASS; sequential IDs fact_001–fact_013; 40 record-level sources and all fact/location references resolve; targeted Supabase read-back PASS; no Neon write; waiting for exact Muse authorization. 2026-12-11.
+- WORKFLOW SUPABASE_VALIDATED 50713: source_record_id 9835; expanded from 8 to 13 facts; 7 languages with 13 facts each; 13/13 complete locations; zero null/incomplete locations; added verified Bradlec Castle, Dřevěnice fortress and Baroque sculptures, St Giles’ Church, and the 1866 battle / military hospital story; RÚIAN 1,271 address points across 6 municipalities and 16 municipality parts, feed updated 2026-12-01; production schema validation PASS; sequential IDs fact_001–fact_013; 40 record-level sources and all fact/location references resolve; targeted Supabase read-back PASS; content MD5 be4970d82a665bc89fb6ac4af47dd8d7; no Neon write; waiting for exact Muse authorization. 2026-12-11.
 
 
 - WORKFLOW PUBLISHED 50712: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50712 or source_record_id 9834; source_record_id 9834; 6 facts; 7 languages with 6 each; 6/6 complete locations; Neon targeted read-back returned exactly one row; exact JSONB source-to-target equality PASS; record.postcode MATCH; created_at and updated_at preserved exactly to microsecond precision; workflow_status published; content_version 5. 2026-12-11.
