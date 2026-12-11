@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 50715
-- Phase: SUPABASE_VALIDATED — 50715 (Libuň, Jičín district; source row 9836; rework and targeted read-back PASS).
-- Last fully published postcode: 50713 (Neon V5; source_record_id 9835; verified).
+- Phase: PUBLISHED — 50715 (Libuň; source row 9836; Neon V5/published and exact targeted read-back PASS).
+- Last fully published postcode: 50715 (Neon V5; source_record_id 9836; verified).
 - Supabase source: ID 9836; country CZ; postcode 50715; status validated.
 - Facts: 15; complete locations: 15/15; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (15 translated facts in each).
@@ -15,12 +15,12 @@
 - Production schema validation: PASS; sequential IDs fact_001–fact_015; required fields, types, enums, all 15 complete locations, 32-entry source registry and all seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row ID 9836; 15 facts; 15/15 complete locations; all seven languages aligned; all fact-level and location source URLs resolve to the 32-entry record-level registry; original created_at preserved.
 - Supabase content MD5 (50715): fa87695446955f3338f044b2d3149d3d (PostgreSQL md5(content::text), verified 2026-12-11).
-- Neon: 50713 V5/published verified. No Neon write for 50715; wait for exact `WORKFLOW: CONTINUE TO NEON` for 50715. No already-published record was reprocessed.
-- 50715 original created_at preserved; updated_at refreshed on 2026-12-11. Last fully published postcode remains 50713.
+- Neon: 50715 V5/published verified; exactly one row for postcode 50715 and source_record_id 9836; pre-insert collision check returned zero rows; targeted read-back PASS; JSONB source-to-target equality PASS. Earlier published records were not reprocessed.
+- 50715 original created_at and updated_at preserved exactly to microsecond precision: 2026-11-13 16:17:30.701065+00 and 2026-12-11 05:40:03.212342+00. Last fully published postcode is 50715.
 
 - WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
 
-- WORKFLOW SUPABASE VALIDATED 50715: 15 facts; 15/15 complete locations; zero null/incomplete; all seven language sets contain 15 facts; production schema validation PASS for IDs fact_001–fact_015; all fact/location source references resolve to 32 sources; targeted Supabase read-back PASS; created_at preserved; content MD5 fa87695446955f3338f044b2d3149d3d. Neon untouched; await exact Muse instruction. 2026-12-11.
+- WORKFLOW SUPABASE VALIDATED 50715: 15 facts; 15/15 complete locations; zero null/incomplete; all seven language sets contain 15 facts; production schema validation PASS for IDs fact_001–fact_015; all fact/location source references resolve to 32 sources; targeted Supabase read-back PASS; created_at preserved; content MD5 fa87695446955f3338f044b2d3149d3d. Neon V5/published after explicit Muse instruction; targeted Neon read-back verified. 2026-12-11.
 
 ## Allowed phase values
 
@@ -419,3 +419,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW PUBLISHED 50365: source_record_id 9823; exactly one V5 INSERT after exact pre-insert collision check returned zero rows for postcode 50365 or source_record_id 9823; 8 facts; 7 languages; 8/8 complete locations; production schema/ID/translation validation PASS; targeted Supabase and Neon read-backs PASS; exact JSONB source-to-target equality PASS (MD5 01f3e9f7874b933abbe427bfe77223ed); created_at and updated_at preserved to microsecond precision; workflow_status published; content_version 5. 2026-12-11.
 
 - WORKFLOW CORRECTION 50715: per the rework prompt's precision rule, removed the conflicting exact years for the church's Baroque alteration and expressed it only as the 18th century; removed both conflicting Burnatius death years and expressed it only as the 17th century. Updated Czech fact texts and all seven language versions. Production schema structure/IDs/locations PASS; 15 facts, 15/15 complete locations, 7 languages with 15 facts each; targeted Supabase read-back PASS; translations contain century-only wording and no conflicting years. New Supabase content MD5 fa87695446955f3338f044b2d3149d3d; created_at preserved; updated_at 2026-12-11 05:40:03.212342+00. Neon unchanged; no publication. 2026-12-11.
+
+- WORKFLOW PUBLISHED 50715: Muse explicitly authorized `WORKFLOW: CONTINUE TO NEON` for exact postcode 50715; immediate exact pre-insert collision check for postcode 50715 OR source_record_id 9836 returned zero rows; exactly one insert into `neondb.public.czechia_cap_records`; source_record_id 9836; workflow_status published; content_version 5; 15 facts; 7 languages; 15/15 complete locations; record.postcode MATCH; exact JSONB source-to-target equality PASS; source and target MD5 fa87695446955f3338f044b2d3149d3d; targeted Neon read-back returned exactly one row; created_at and updated_at preserved exactly to microsecond precision (2026-11-13 16:17:30.701065 UTC; 2026-12-11 05:40:03.212342 UTC). 2026-12-11.
