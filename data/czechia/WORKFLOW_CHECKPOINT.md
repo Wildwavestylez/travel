@@ -4,24 +4,15 @@
 
 ## Current state
 
-- Current postcode: 50722
-- Phase: PUBLISHED — 50722 (Střevač and Batín; source row 9838; Neon V5 published and exact targeted read-back PASS).
-- Last fully published postcode: 50722 (Neon V5; source_record_id 9838; verified).
-- Supabase source: ID 9838; country CZ; postcode 50722; status validated; 9 facts; 9/9 complete locations; all 7 language sets contain 9 aligned facts.
-- Rework result (50722): expanded from 5 to 9 facts; all 9 locations complete; 0 null/missing/incomplete locations.
-- Languages (50722): cs, de, en, es, fr, it, nl (9 translated facts in each; IDs aligned).
-- Content coverage (50722): Střevač and Batín; baroque granary and sculpture heritage; Na valech archaeology; Straník/Hussite history; Batín community history; former school, local theatre and memorial.
-- RÚIAN reference (50722): 114 address points; municipality Střevač; municipal parts Batín and Střevač; feed updated 2026-12-01.
-- Production schema validation (50722): PASS; full recursive validation against data/czechia/schema.json; sequential IDs fact_001–fact_009; 9/9 complete locations; all seven language sets aligned; all fact/location source references resolve.
-- Supabase targeted read-back (50722): PASS; exactly one row ID 9838; status validated; 9 facts; 9/9 complete locations; seven languages aligned; created_at preserved.
-- Supabase content MD5 (50722): 4d0b22bd020e075485f4322fcb31ce9a.
-- WORKFLOW CHECKPOINT RECONCILIATION 50721: verified the main current-state Supabase targeted read-back fields against the live row (ID 9837): updated_at 2026-12-11 06:05:02.527394+00 and content MD5 b415c36f5aaf5569da9c08cc25ea41e9; 9 facts; 7 languages; status validated. Main block is synchronized with Supabase. Neon unchanged; no publication. 2026-12-11.
-- Neon: 50722 published in Production / neondb.public.czechia_cap_records; source_record_id 9838; workflow_status published; content_version 5; exact JSONB equality and targeted read-back PASS; source timestamps preserved to microsecond precision.
-- 50722 original created_at preserved exactly: 2026-11-13 16:17:30.701065+00; updated_at after rework: 2026-12-11 06:24:50.059627+00. Last fully published postcode is 50722.
-
-- WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
-
-- WORKFLOW SUPABASE VALIDATED 50715: 15 facts; 15/15 complete locations; zero null/incomplete; all seven language sets contain 15 facts; production schema validation PASS for IDs fact_001–fact_015; all fact/location source references resolve to 32 sources; targeted Supabase read-back PASS; created_at preserved; content MD5 fa87695446955f3338f044b2d3149d3d. Neon V5/published after explicit Muse instruction; targeted Neon read-back verified. 2026-12-11.
+- Current postcode: 50732
+- Phase: REWORK_IN_PROGRESS — 50732; sequence index 1307/2677; predecessor 50731 PUBLISHED; next sequence item 50733.
+- Last fully published postcode: 50731; Supabase source_record_id 9841; Neon Production row exactly one, workflow_status published, content_version 5, record.postcode 50731, 7 facts (targeted read-back checked 2026-12-11).
+- Supabase target 50732: exactly one row ID 9842; country_code CZ; status placeholder; original content empty (0 facts, 0 language sets, 0 complete locations); created_at 2026-11-13 16:17:30.701065+00; updated_at 2026-11-15 18:06:26.410077+00.
+- RÚIAN reference 50732: 1,376 address points; 7 municipalities (Budčeves, Běchary, Cholenice, Kopidlno, Slavhostice, Údrnice, Židovice); 13 municipality parts (Budčeves, Bílsko, Běchary, Běchárky, Cholenice, Drahoraz, Kopidlno, Ledkov, Mlýnec, Nečas, Pševes, Slavhostice, Židovice); source feed updated 2026-12-01.
+- Serving post office 50732: Kopidlno, náměstí Hilmarovo 90; administrative municipality Kopidlno, okres Jičín, Královéhradecký kraj; official Česká pošta branch record checked.
+- Neon 50732: exact read-only check for postcode 50732 OR source_record_id 9842 returned zero rows; no Neon write or publication authorized/performed.
+- Completed so far: prompt/schema/content standard and shared RÚIAN reference loaded; sequence order and exact Supabase source row verified; post office and initial local heritage discovery underway.
+- Exact next step: finish candidate inventory and verify selected facts and their map locations; build seven aligned language sets; validate full JSON against production schema; update only Supabase row ID 9842, then targeted read-back; do not touch Neon without exact WORKFLOW: CONTINUE TO NEON for 50732.
 
 ## Allowed phase values
 
