@@ -89,6 +89,10 @@ The confirmed allowed `workflow_status` values are `placeholder`, `validated` an
 
 If the live table definition differs from this documented contract, stop and report the exact difference. Do not alter the database schema, constraints, indexes, permissions or RLS.
 
+## Rework refresh rule — previously published records
+
+This publication procedure also applies when the same postcode was already published in Neon, including an older V5 or pre-current-standard payload. The fact that the GitHub source or Neon row was previously marked `published` does not exempt it from complete rework. The source must first pass the full rework and arrive here as the exact Muse-authorized `validated` GitHub record. Compare the existing Neon row with the newly prepared V5 payload: if the row contains an older or otherwise different payload, update that exact postcode row in place with the complete current payload. Never preserve stale production content merely because its `workflow_status` is already `published`. If the complete row already equals the prepared published payload, no redundant write is needed; perform the mandatory targeted read-back instead.
+
 ## 5. Check the exact Neon row before writing
 
 Query only `public.slovakia_cap_records` for the exact requested postcode. Do not scan or count the table.
@@ -99,7 +103,7 @@ Interpret the result:
 
 1. **No row exists:** the exact postcode is eligible for one insert.
 2. **Exactly one row already has `workflow_status = 'published'` and its complete `record` JSONB is identical to the prepared payload:** do not write again. Continue to targeted read-back and treat it as already present only if every check passes.
-3. **Exactly one row exists for the exact requested postcode but is not already the identical published payload:** this is the same postcode record because `postcode` is the Slovak table's unique primary key. Update that exact row in place to the prepared V5 published payload, regardless of its previous `workflow_status` (`placeholder`, `validated` or `published`). Preserve `created_at`; update `updated_at`. This supports normal publication and an explicitly reopened record.
+3. **Exactly one row exists for the exact requested postcode but is not already the identical published payload (including an older V5/published version):** this is the same postcode record because `postcode` is the Slovak table's unique primary key. Update that exact row in place to the prepared current V5 published payload, regardless of its previous `workflow_status` (`placeholder`, `validated` or `published`) or prior `data_version`. Preserve `created_at`; update `updated_at`. This supports normal publication and an explicitly reopened record.
 4. **Multiple/ambiguous results, or a row whose key/content identity is inconsistent:** stop. Do not overwrite, delete, reassign or merge any other postcode.
 
 Never use an unscoped or broad upsert. Any update must be constrained to the exact requested postcode primary key. Never touch another postcode.
