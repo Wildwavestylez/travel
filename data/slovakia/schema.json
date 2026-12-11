@@ -331,7 +331,7 @@
           }
         },
         "location": {
-          "description": "Independent physical/map location of the subject of this fact. Do not copy representative_point or access_point automatically. Use a defensible exact, approximate, area-representative or historical-approximate point according to the Slovak Content Standard; use null only when no meaningful point can be established.",
+          "description": "Independent physical/map location of the subject of this fact. Every retained production fact must have a complete, non-null location object. Use a defensible exact, approximate, area-representative, historical-approximate or orientation point according to the Slovak Content Standard. The schema retains a structural null branch for compatibility with legacy records and validation during migration, but production prompts prohibit null or missing fact locations: remove an unlocatable fact or block the postcode if the subject is essential. Do not copy representative_point or access_point automatically.",
           "oneOf": [
             {
               "$ref": "#/$defs/fact_location"
@@ -632,7 +632,7 @@
       "description": "WGS84 coordinates for the fact's physical subject or a clearly identified representative/orientation point, following the Slovak Content Standard. The name, type and accuracy must honestly describe the actual mapped point."
     }
   },
-  "$comment": "SLOVAKIA CONTENT STANDARD: Slovak geographic PSČ only. Slovak postal authority is Slovenská pošta; RAGEO supports address geography, ŠÚ SR official administrative units, and ÚGKK SR/ZBGIS geographic corroboration. Preserve the shared TRAVEL record structure, editorial categories, A-D priorities, 17-value map_category taxonomy and seven required languages. access_point is a secondary Europe Explorer/game field and may equal representative_point. The principal geographic enrichment priority is facts[].location, where meaningful map points should be resolved under the Slovak Content Standard rather than left null by default. Slovakia has its own administrative descriptions and controlled district_type vocabulary. Do not modify Czech or German schemas or records.",
+  "$comment": "SLOVAKIA CONTENT STANDARD: Slovak geographic PSČ only. Slovak postal authority is Slovenská pošta; RAGEO supports address geography, ŠÚ SR official administrative units, and ÚGKK SR/ZBGIS geographic corroboration. Preserve the shared TRAVEL record structure, editorial categories, A-D priorities, 17-value map_category taxonomy and seven required languages. access_point is a secondary Europe Explorer/game field and may equal representative_point. PRODUCTION LOCATION RULE: every retained fact must have a complete, evidence-based, non-null facts[].location. The schema keeps a nullable branch only for legacy compatibility and migration validation; Slovak rework/audit prompts prohibit null and missing fact locations. Use the full location fallback hierarchy; if no responsible point exists, remove the fact or block the postcode when the subject is essential. Slovakia has its own administrative descriptions and controlled district_type vocabulary. Do not modify Czech or German schemas or records.",
   "allOf": [
     {
       "if": {
