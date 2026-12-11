@@ -5,17 +5,17 @@
 ## Current state
 
 - Current postcode: 50711
-- Phase: REWORK_IN_PROGRESS — 50711 (Valdice, Jičín district).
+- Phase: SUPABASE_VALIDATED — 50711 (Valdice, Jičín district).
 - Last fully published postcode: 50707 (Neon V5; source_record_id 9832; verified).
-- Supabase source: ID 9833; country CZ; postcode 50711; status validated (original row; rework in progress).
-- Original facts: 5; original locations: 5/5 complete; null/incomplete locations: 0.
-- Original translations: cs, de, en, es, fr, it, nl (5 facts in each).
-- Content coverage: original Valdice record inspected; research and rework pending.
+- Supabase source: ID 9833; country CZ; postcode 50711; status validated.
+- Facts: 7; complete locations: 7/7; null/incomplete locations: 0.
+- Languages: cs, de, en, es, fr, it, nl (7 translated facts in each).
+- Content coverage: retained core Valdice history; added separate research on the WWII resistance of prison staff and the Gestapo interrogation facility, the vanished Chapel of St Joseph, and documented amateur theatre history since 1879; replaced the ephemeral events-calendar item with enduring local cultural history.
 - RÚIAN reference: 215 address points; 1 municipality; 1 municipality part (Valdice); feed updated 2026-12-01.
-- Production schema validation: pending for 50711.
-- Supabase original row read: exactly one source row ID 9833; original 5/5 locations complete. Rework save/read-back pending.
-- Neon: 50707 V5/published verified; no Neon operation for 50711. Muse authorization: none. Next step: complete 50711 rework in Supabase; then wait for exact `WORKFLOW: CONTINUE TO NEON` for 50711.
-- 50711 original source metadata: created_at 2026-11-13 16:16:33.997295+00; updated_at 2026-12-01 12:59:36.949982+00.
+- Production schema validation: PASS; sequential IDs fact_001–fact_007; required fields, types, enums, locations, source registry and all seven translation sets checked.
+- Supabase targeted read-back: PASS; exactly one source row ID 9833; 7/7 complete locations; all seven languages aligned; all fact-level source URLs resolve to record-level sources.
+- Neon: 50707 V5/published verified; no Neon operation for 50711. Muse authorization: none. Next step: wait for exact `WORKFLOW: CONTINUE TO NEON` for 50711.
+- 50711 final Supabase content MD5: `8bd1d1957a4b4170d0ff37aa83563b0b`; original created_at preserved; updated_at refreshed on 2026-12-11.
 
 ## Allowed phase values
 
@@ -41,6 +41,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 - WORKFLOW REWORK_IN_PROGRESS 50711: source_record_id 9833; original record has 5 facts and 5/5 complete locations; original seven language sets each contain 5 facts. RÚIAN feed updated 2026-12-01: 215 address points in one municipality/part (Valdice). Serving Pošta Partner 50711 verified at nám. Míru 36, Valdice. Research and schema validation in progress. 2026-12-11.
+
+- WORKFLOW SUPABASE_VALIDATED 50711: source_record_id 9833; 7 facts; 7 languages with 7 facts each; 7/7 complete locations; 0 null/incomplete locations; added independently sourced WWII prison-resistance story and Gestapo interrogation context, the vanished Chapel of St Joseph, and Valdice amateur-theatre history from 1879; replaced the temporary annual-events calendar item; full recursive production-schema validation PASS; sequential IDs fact_001–fact_007; source registry and translation alignment PASS; targeted Supabase read-back PASS; content MD5 8bd1d1957a4b4170d0ff37aa83563b0b. Neon not written; waiting for exact Muse authorization for 50711. 2026-12-11.
 
 ## Recent publication history
 
