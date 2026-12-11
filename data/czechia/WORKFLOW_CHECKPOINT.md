@@ -4,16 +4,16 @@
 
 ## Current state
 
-- Current postcode: 50401
-- Phase: PUBLISHED — Nový Bydžov
-- Supabase ID: 9825; country CZ; status validated.
-- Facts: 23; complete locations: 23/23; null/incomplete locations: 0.
-- Languages: cs, de, en, es, fr, it, nl (23 translated facts in each).
-- Production schema validation: PASS; sequential IDs fact_001–fact_023.
-- Supabase targeted read-back: PASS; exactly one source row.
-- Final Supabase content MD5: 1acdaee5bed892de40f1683a9b710f40.
-- Neon: V5 published; exactly one INSERT after immediate exact collision check (zero matches for postcode 50401 and source_record_id 9825). Targeted Neon read-back PASS; JSONB source-to-target equality PASS; created_at and updated_at preserved.
-- Next sequence postcode: 50601.
+- Current postcode: 50601
+- Phase: REWORK_IN_PROGRESS — Jičín
+- Last fully published postcode: 50401 (Neon V5; source_record_id 9825; verified).
+- Supabase source: ID 9826; country CZ; postcode 50601; status validated before rework.
+- Initial content: 12 facts; 7 language sets with 12 facts each; 8 facts had null locations.
+- RÚIAN reference: 7,641 address points; 37 municipalities; 85 municipality parts; feed updated 2026-12-01 (archive 20261130_OB_ADR_csv.zip).
+- Production sequence: 50601 confirmed at index 1291; next sequence postcode 50702.
+- Rework in progress: research, location completion, additions, translations and schema validation pending.
+- Neon: no publication authorized or attempted for 50601.
+- Next step: finish single-postcode research and save validated content to the existing Supabase row, then targeted read-back.
 
 ## Allowed phase values
 
