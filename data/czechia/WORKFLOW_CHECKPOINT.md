@@ -25,8 +25,13 @@ WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for
 
 ## Current state
 
-- Current postcode: 50777
-- Phase: REWORK_IN_PROGRESS; sequence index 1322/2677; last fully published postcode 50773; current Supabase source ID 9856; original placeholder 0 facts, 0 language sets, 0 locations; no Supabase content update yet; Neon unchanged; Muse authorization for 50777: NONE. RÚIAN 2026-12-01 inventory: 181 address points in one municipality/part, Cerekvice nad Bystřicí; ČSÚ 0028 valid. Next: complete research and seven-language rework, schema validation, targeted Supabase update/read-back. 2026-12-11.
+- Last fully published postcode: 51203 Libštát (Supabase ID 9866; Neon V5/published; 8 facts; 7 languages; 8/8 complete locations; content MD5 8904c6c83c73c2f8b73ba1467bb7b746).
+- Current postcode: 51204 Mříčná
+- Phase: SUPABASE_VALIDATED (REWORK PASS complete; awaiting exact Muse/user gate for Neon).
+- Supabase source row ID: 9867; country_code CZ; status validated; 12 facts; 7 language sets (cs/de/en/es/fr/it/nl); 12/12 complete non-null locations; content MD5 e5946e9c5274f616c64845d2f3643781.
+- Neon: no row for postcode 51204 or source_record_id 9867; nothing published.
+- Sequence position: 1333/2677; next postcode: 51206.
+- Next action: wait for the exact instruction `WORKFLOW: CONTINUE TO NEON` for 51204. Until that instruction arrives, do not write to Neon, do not rework 51204 again, and do not process any previously published postcode.
 
 ## Allowed phase values
 
