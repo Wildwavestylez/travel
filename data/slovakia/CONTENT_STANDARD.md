@@ -705,7 +705,7 @@ This section defines the Slovak record lifecycle and is binding on the Slovak re
 
 ### 31.1 Canonical storage
 
-- GitHub repository `Wildwavestylez/travel` is the sole production source of truth for Slovak postcode records.
+- GitHub repository `Wildwavestylez/travel` is the canonical editorial and archive source of truth for Slovak postcode records; Neon is the production runtime database read by Europe Explorer.
 - Each postcode is stored as one JSON file at `data/slovakia/records/{postcode}.json`.
 - Supabase is not used for Slovak records.
 - Dropbox is a separate final backup destination, not a live data source and not a replacement for GitHub.
@@ -736,7 +736,6 @@ Never use `draft`. A placeholder is not a place to store partially written conte
 
 `data_version` is independent of `status`.
 
-- Rework must preserve the existing `data_version` exactly.
 - Rework and the transition to `validated` must preserve the existing `data_version` exactly.
 - Set `data_version = 5` only inside `Prompt_neon.md` after Muse has issued `WORKFLOW: CONTINUE TO NEON` for that exact postcode. That exact Muse instruction is the workflow authorization for V5 publication.
 - Do not set or change `data_version` merely because a record was saved as `validated`.
