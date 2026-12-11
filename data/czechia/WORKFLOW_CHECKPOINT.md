@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 50702
-- Phase: SUPABASE_VALIDATED — Žeretice
-- Last fully published postcode: 50601 (Neon V5; source_record_id 9826; verified).
+- Phase: PUBLISHED — Žeretice (Neon V5 verified)
+- Last fully published postcode: 50702 (Neon V5; source_record_id 9827; verified).
 - Supabase source: ID 9827; country CZ; postcode 50702; status validated.
 - Facts: 8; complete locations: 8/8; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (8 translated facts in each).
@@ -15,7 +15,7 @@
 - Production schema validation: PASS; sequential IDs fact_001–fact_008; category/map-category/location enums, location completeness, source references and seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row; all 8 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
 - Final Supabase content MD5: 55914c371cf526afeb00b4694c3952ed.
-- Neon: last fully published 50601; 50702 not published; no Neon INSERT performed.
+- Neon: 50702 published as V5; exactly one INSERT after immediate exact collision check returned zero rows for postcode 50702 or source_record_id 9827; targeted Neon read-back PASS; JSONB source-to-target equality PASS; timestamps preserved to microsecond precision.
 - Next sequence postcode: 50703 (not started; awaiting next instruction).
 
 ## Allowed phase values
@@ -43,7 +43,7 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 ## Recent publication history
 
-- WORKFLOW SUPABASE_VALIDATED 50702: source_record_id 9827; 8 facts; 7 languages; 8/8 complete locations; 18 record-level sources; RÚIAN 119 address points in one municipality/part; full schema/ID/translation/location/source-reference validation PASS; targeted Supabase read-back PASS; content MD5 55914c371cf526afeb00b4694c3952ed; Neon unchanged, no publication or INSERT. 2026-12-11.
+- WORKFLOW SUPABASE_VALIDATED 50702: source_record_id 9827; 8 facts; 7 languages; 8/8 complete locations; 18 record-level sources; RÚIAN 119 address points in one municipality/part; full schema/ID/translation/location/source-reference validation PASS; targeted Supabase read-back PASS; content MD5 55914c371cf526afeb00b4694c3952ed. 2026-12-11.\n- WORKFLOW PUBLISHED 50702: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50702 or source_record_id 9827; source_record_id 9827; 8 facts; 7 languages; 8/8 complete locations; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS; record.postcode MATCH; workflow_status published; content_version 5; created_at and updated_at preserved to microsecond precision. 2026-12-11.
 
 - WORKFLOW PUBLISHED 50601: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50601 or source_record_id 9826; source_record_id 9826; 19 facts; 7 languages; 19/19 complete locations; production schema/ID/translation validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS; created_at and updated_at preserved to microsecond precision; workflow_status published; content_version 5. 2026-12-11.
 
