@@ -5,20 +5,22 @@
 ## Current state
 
 - Current postcode: 50715
-- Phase: REWORK_IN_PROGRESS — 50715 (Libuň, Jičín district; source row 9836; 6 existing facts, all 6 locations null; RÚIAN 235 address points in Libuň; research and rework underway).
+- Phase: SUPABASE_VALIDATED — 50715 (Libuň, Jičín district; source row 9836; rework and targeted read-back PASS).
 - Last fully published postcode: 50713 (Neon V5; source_record_id 9835; verified).
-- Supabase source: ID 9835; country CZ; postcode 50713; status validated.
-- Facts: 13; complete locations: 13/13; null/incomplete locations: 0.
-- Languages: cs, de, en, es, fr, it, nl (13 translated facts in each).
-- Content coverage: retained the original Železnice, Dřevěnice, Bradlecká Lhota, Studeňany, Tužín, Kyje and Soběraz material; added independently checked Bradlec Castle, Dřevěnice fortress and Baroque sculpture heritage, St Giles’ Church, and the 1866 battle / former school military hospital story.
-- RÚIAN reference: 1,271 address points; 6 municipalities; 16 municipality parts; feed updated 2026-12-01. The current canonical inventory does not include Dílce.
-- Production schema validation: PASS; sequential IDs fact_001–fact_013; required fields, types, enums, all locations, source registry and all seven translation sets checked.
-- Supabase targeted read-back: PASS; exactly one source row ID 9835; 13 facts; 13/13 complete locations; all seven languages aligned; all fact-level and location source URLs resolve to the 40-entry record-level registry.
-- Supabase content MD5 (50713): be4970d82a665bc89fb6ac4af47dd8d7 (PostgreSQL md5(content::text), verified 2026-12-11).
-- Neon: 50713 V5/published verified; exactly one INSERT after immediate exact collision check returned zero rows for postcode 50713 or source_record_id 9835; targeted read-back returned exactly one row; exact JSONB equality PASS; 13 facts; all seven languages with 13 each; created_at and updated_at preserved exactly to microsecond precision. 50712 and earlier published records were not modified.
-- 50713 original created_at and updated_at preserved exactly to microsecond precision. Last fully published postcode is now 50713 after successful Neon targeted read-back.
+- Supabase source: ID 9836; country CZ; postcode 50715; status validated.
+- Facts: 15; complete locations: 15/15; null/incomplete locations: 0.
+- Languages: cs, de, en, es, fr, it, nl (15 translated facts in each).
+- Content coverage: Libuň historic core, St Martin’s Church, Antonín Marek and his monument, František Kaván, Burnatius column, 1866 battle and military graves; added verified sculptures of St John Nepomuk and St Joseph, Holy Trinity obelisk, railway junction, 1945 death marches and POW graves, Dr Václav Pařík, amateur theatre, František Zelinka, world-war memorial, and the May 1945 clash at the railway underpass.
+- RÚIAN reference: 235 address points; 1 municipality and 1 municipality part (Libuň); feed updated 2026-12-01. Other municipal parts Březka, Jivany and Libunec are assigned to 50601 and excluded from 50715.
+- Production schema validation: PASS; sequential IDs fact_001–fact_015; required fields, types, enums, all 15 complete locations, 32-entry source registry and all seven translation sets checked.
+- Supabase targeted read-back: PASS; exactly one source row ID 9836; 15 facts; 15/15 complete locations; all seven languages aligned; all fact-level and location source URLs resolve to the 32-entry record-level registry; original created_at preserved.
+- Supabase content MD5 (50715): 5a25bba3476bb44b38baaa72d5e307ea (PostgreSQL md5(content::text), verified 2026-12-11).
+- Neon: 50713 V5/published verified. No Neon write for 50715; wait for exact `WORKFLOW: CONTINUE TO NEON` for 50715. No already-published record was reprocessed.
+- 50715 original created_at preserved; updated_at refreshed on 2026-12-11. Last fully published postcode remains 50713.
 
 - WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
+
+- WORKFLOW SUPABASE VALIDATED 50715: 15 facts; 15/15 complete locations; zero null/incomplete; all seven language sets contain 15 facts; production schema validation PASS for IDs fact_001–fact_015; all fact/location source references resolve to 32 sources; targeted Supabase read-back PASS; created_at preserved; content MD5 5a25bba3476bb44b38baaa72d5e307ea. Neon untouched; await exact Muse instruction. 2026-12-11.
 
 ## Allowed phase values
 
