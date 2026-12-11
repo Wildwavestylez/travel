@@ -22,4 +22,12 @@ První společně potvrzené destinace v pořadí výroby:
 5. Hlinsko
 6. Holice
 7. Přelouč
+8. Dolní Morava
+9. Kladruby nad Labem
+10. Adršpašské skály
+11. Prachovské skály
+12. Teplické skály
+13. Krkonoše
+14. Sněžka (samostatná stránka mimo stránku Krkonoš)
+15. Kuks
 <!-- SEQUENCE_END -->
