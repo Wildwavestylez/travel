@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 50712
-- Phase: SUPABASE_VALIDATED — 50712 (Radim u Jičína, Jičín district).
-- Last fully published postcode: 50711 (Neon V5; source_record_id 9833; verified).
+- Phase: PUBLISHED — 50712 (Radim u Jičína, Jičín district).
+- Last fully published postcode: 50712 (Neon V5; source_record_id 9834; verified).
 - Supabase source: ID 9834; country CZ; postcode 50712; status validated.
 - Facts: 6; complete locations: 6/6; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (6 translated facts in each).
@@ -14,8 +14,8 @@
 - RÚIAN reference: 104 address points; 1 municipality; 1 municipality part (Radim); feed updated 2026-12-01.
 - Production schema validation: PASS; sequential IDs fact_001–fact_006; required fields, types, enums, all locations, source registry and all seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row ID 9834; 6 facts; 6/6 complete locations; all seven languages aligned; all fact-level source URLs resolve to the 19-entry record-level registry.
-- Neon: 50711 V5/published verified. Exact check for 50712 or source_record_id 9834 returned zero rows; no Neon write for 50712. Muse authorization: none. Next step: wait for exact `WORKFLOW: CONTINUE TO NEON` for 50712.
-- 50712 Supabase content MD5: `303dc992d3d7c6b2ae8edfb9b586fd17`; original created_at preserved; updated_at refreshed on 2026-12-11. Last fully published postcode remains 50711.
+- Neon: 50712 V5/published verified. Immediate exact pre-insert collision check returned zero rows for postcode 50712 or source_record_id 9834; exactly one V5 INSERT completed. Targeted Neon read-back returned exactly one row; source_record_id, status, version, postcode, all 6 facts, 6/6 complete locations, all seven translation sets, exact JSONB equality and source timestamps all PASS.
+- 50712 Supabase content MD5: `303dc992d3d7c6b2ae8edfb9b586fd17`; original created_at and updated_at preserved exactly in Neon. Publication verified 2026-12-11.
 
 ## Allowed phase values
 
@@ -45,6 +45,9 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SUPABASE_VALIDATED 50711: source_record_id 9833; 7 facts; 7 languages with 7 facts each; 7/7 complete locations; 0 null/incomplete locations; added independently sourced WWII prison-resistance story and Gestapo interrogation context, the vanished Chapel of St Joseph, and Valdice amateur-theatre history from 1879; replaced the temporary annual-events calendar item; full recursive production-schema validation PASS; sequential IDs fact_001–fact_007; source registry and translation alignment PASS; targeted Supabase read-back PASS; content MD5 8bd1d1957a4b4170d0ff37aa83563b0b. 2026-12-11.
 
 ## Recent publication history
+
+- WORKFLOW PUBLISHED 50712: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50712 or source_record_id 9834; source_record_id 9834; 6 facts; 7 languages with 6 each; 6/6 complete locations; Neon targeted read-back returned exactly one row; exact JSONB source-to-target equality PASS; record.postcode MATCH; created_at and updated_at preserved exactly to microsecond precision; workflow_status published; content_version 5. 2026-12-11.
+
 
 - WORKFLOW SUPABASE_VALIDATED 50712: source_record_id 9834; 6 facts; 7 languages with 6 facts each; 6/6 complete locations; 0 null/incomplete locations; expanded local heritage coverage with the 1700 wayside shrine; corrected the Radim manor demolition chronology to 1937–1948 using the 2010 Jičín museum catalogue; qualified Mácha's 1833 visit based on the Hradec Králové research library article; RÚIAN 104 address points in one municipality/part (Radim), feed updated 2026-12-01; production schema validation PASS; sequential IDs fact_001–fact_006; 19 record-level sources and all fact source references resolve; targeted Supabase read-back PASS; content MD5 303dc992d3d7c6b2ae8edfb9b586fd17. Neon not written; exact pre-rework Neon check returned zero rows; waiting for exact Muse authorization for 50712. 2026-12-11.
 
