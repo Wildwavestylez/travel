@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 50601
-- Phase: SUPABASE_VALIDATED — Jičín
-- Last fully published postcode: 50401 (Neon V5; source_record_id 9825; verified).
+- Phase: PUBLISHED — Jičín
+- Last fully published postcode: 50601 (Neon V5; source_record_id 9826; verified).
 - Supabase source: ID 9826; country CZ; postcode 50601; status validated.
 - Facts: 19; complete locations: 19/19; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (19 translated facts in each).
@@ -15,8 +15,8 @@
 - Production schema validation: PASS; sequential IDs fact_001–fact_019; category/map-category/location enums and seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row; all 19 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
 - Final Supabase content MD5: 703d974db48925da1e61e0f24c2848c6.
-- Neon: unchanged; no publication or INSERT performed.
-- Next sequence postcode: 50702.
+- Neon: V5 published; exact targeted read-back PASS; JSONB source-to-target equality PASS; timestamps preserved to microsecond precision.
+- Next sequence postcode: 50702 (not started; awaiting next instruction).
 
 ## Allowed phase values
 
@@ -42,6 +42,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- WORKFLOW PUBLISHED 50601: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50601 or source_record_id 9826; source_record_id 9826; 19 facts; 7 languages; 19/19 complete locations; production schema/ID/translation validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS; created_at and updated_at preserved to microsecond precision; workflow_status published; content_version 5. 2026-12-11.
 
 - WORKFLOW PUBLISHED 50401: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50401 or source_record_id 9825; source_record_id 9825; 23 facts; 7 languages; 23/23 complete locations; Supabase status validated; schema/ID/translation validation PASS; Supabase targeted read-back PASS; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS (MD5 1acdaee5bed892de40f1683a9b710f40); created_at and updated_at preserved to microsecond precision; workflow_status published; content_version 5. 2026-12-11.
 
