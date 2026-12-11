@@ -9,7 +9,8 @@ Use this prompt together with the current:
 2. `data/slovakia/COUNTRY_PROFILE.md`
 3. `data/slovakia/CONTENT_STANDARD.md`
 4. `data/slovakia/prompt_muse.md` — report-based workflow coordination only.
-5. `data/slovakia/WORKFLOW_CHECKPOINT.md` — rolling cross-session checkpoint.
+5. `data/slovakia/Prompt_neon.md` — the separate Muse-authorized V5 publication procedure.
+6. `data/slovakia/WORKFLOW_CHECKPOINT.md` — rolling cross-session checkpoint.
 
 At the start of a work session, read the Muse prompt and checkpoint. The checkpoint coordinates the active work and does not replace this prompt, the canonical sequence or the record JSON. Muse receives only a concise status report, never JSON or `facts[]`; it does not perform research or access/write GitHub or Neon. Slovakia uses the GitHub JSON archive as its validated working store and Neon as its production destination; there is no Supabase stage or separate audit stage.
 
