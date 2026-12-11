@@ -98,7 +98,7 @@ Interpret the result:
 3. **Exactly one row already has `workflow_status = 'published'` and its complete `record` JSONB is identical to the prepared payload:** do not write again. Continue to the targeted read-back and treat it as already present only if every check passes.
 4. **Any other existing row** (including `validated`, non-null conflicting content, a different published payload, multiple/ambiguous results): stop. Do not overwrite, delete, reassign or merge the row.
 
-Never use destructive upsert behavior that could overwrite an existing non-placeholder record. Never use `ON CONFLICT DO UPDATE` without the exact safe placeholder condition above.
+Never use an unscoped or broad upsert. Any update must be constrained to the exact requested postcode primary key. Never touch another postcode.
 
 ## 6. Write the one exact V5 published record
 
