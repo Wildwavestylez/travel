@@ -2,7 +2,7 @@
 
 - WORKFLOW PUBLISHED 50752: source_record_id 9849; exactly one V5 INSERT into Neon Production after immediate pre-insert collision check returned 0 rows for postcode 50752 OR source_record_id 9849; targeted Neon read-back returned exactly one row; workflow_status=published; content_version=5; source record JSONB equality PASS; MD5 642660b39e3166ea0ff89e1b76e55b01; 8 facts; 7 languages; 8/8 complete locations; 0 null locations; created_at and updated_at match Supabase source; publication verified 2026-12-11.
 
-- WORKFLOW SUPABASE_VALIDATED 50752: source_record_id 9849; reworked from an empty placeholder to 8 independently sourced facts covering the Ostroměř hillfort and 415-denarius hoard, Eduard Štorch, Karel Zeman, the local museum, Holy Trinity Chapel, local industrial history, protected sculpture heritage and railway development; RÚIAN inventory feed 2026-12-01: 440 address points in one municipality/part (Ostroměř); serving Pošta Partner 50752 verified at Zahradní 390, Ostroměř; all 8/8 fact locations complete and non-null; all seven language sets (cs/de/en/es/fr/it/nl) contain 8 aligned facts; sequential IDs fact_001–fact_008; 14 registered sources; full recursive production-schema validation PASS; targeted Supabase read-back exactly one row, status validated, 8 facts, 7 languages, 8/8 complete locations, 0 null; JSONB read-back equality PASS; content MD5 642660b39e3166ea0ff89e1b76e55b01; no Neon write or publication. 2026-12-11.
+- WORKFLOW SUPABASE_VALIDATED 50752: source_record_id 9849; reworked from an empty placeholder to 8 independently sourced facts covering the Ostroměř hillfort and 415-denarius hoard, Eduard Štorch, Karel Zeman, the local museum, Holy Trinity Chapel, local industrial history, protected sculpture heritage and railway development; RÚIAN inventory feed 2026-12-01: 440 address points in one municipality/part (Ostroměř); serving Pošta Partner 50752 verified at Zahradní 390, Ostroměř; all 8/8 fact locations complete and non-null; all seven language sets (cs/de/en/es/fr/it/nl) contain 8 aligned facts; sequential IDs fact_001–fact_008; 14 registered sources; full recursive production-schema validation PASS; targeted Supabase read-back exactly one row, status validated, 8 facts, 7 languages, 8/8 complete locations, 0 null; JSONB read-back equality PASS; content MD5 642660b39e3166ea0ff89e1b76e55b01; subsequent Neon V5 publication verified separately. 2026-12-11.
 
 > Rolling checkpoint for the single active Czech postcode workflow. Supabase and Neon remain authoritative for persisted records. Never store JSON, facts[], translations, credentials or research notes.
 
@@ -10,11 +10,11 @@ WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for
 
 ## Current state
 
-- Current postcode: 50760
-- Phase: PUBLISHED — 50745; sequence index 1314/2677; previous sequence item 50745 PUBLISHED; next sequence item 50752 (verified from sequence.json). Publication V5 PASS; Supabase source ID 9848; Neon source ID 9848; 9 facts, 7 aligned languages, 9/9 complete locations; targeted Neon read-back PASS; JSONB equality PASS; MD5 86042995a99c262219ae2ff68392ed01. Do not start the next postcode until the workflow coordinator's next instruction.
+- Current postcode: 50753
+- Phase: PUBLISHED — 50752; sequence index 1315/2677; previous sequence item 50752 PUBLISHED; next sequence item 50753 (verified from sequence.json). Publication V5 PASS; Supabase source ID 9849; Neon source ID 9849; 8 facts, 7 aligned languages, 8/8 complete locations; targeted Neon read-back PASS; JSONB equality PASS; MD5 642660b39e3166ea0ff89e1b76e55b01. Do not start the next postcode until the workflow coordinator's next instruction.
 - Supabase target 50745: ID 9848; country_code CZ; status validated; 9 facts (fact_001–fact_009); all 7 language sets contain 9 aligned facts; 9/9 complete locations, 0 null; 18 registered sources; production schema PASS; targeted Supabase read-back PASS; MD5 86042995a99c262219ae2ff68392ed01; created_at 2026-11-13 16:17:30.701065+00; updated_at 2026-12-11 08:56:59.698028+00.
 - Neon target 50745: exactly one V5 row; source_record_id 9848; workflow_status published; content_version 5; 9 facts; 7 languages; 9/9 complete locations; JSONB equality PASS; MD5 86042995a99c262219ae2ff68392ed01; created_at and updated_at preserved exactly.
-- Last fully published postcode: 50745; next sequence item 50752. No rework or publication of prior records repeated.
+- Last fully published postcode: 50752; next sequence item 50753. No rework or publication of prior records repeated.
 
 ## Allowed phase values
 
