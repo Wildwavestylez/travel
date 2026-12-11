@@ -400,7 +400,7 @@ Use a photo only if it genuinely represents the record or an important fact and 
 
 Follow the exact Slovak schema for every field, required property, type, enum and nullability. Do not add research notes, candidate lists, coverage ledgers, editorial comments or unsupported metadata to production JSON unless the schema explicitly permits them. Keep working notes outside the production record.
 
-Every fact-level source URL must resolve to exactly one matching top-level `sources[].url`, and that source must support the cited claim. Every non-null fact location must have the exact required structure and controlled values. Every translation must preserve the corresponding fact identity and order. Do not alter the shared record architecture.
+Every fact-level source URL must resolve to exactly one matching top-level `sources[].url`, and that source must support the cited claim. Every fact must have a complete, non-null location with the exact required structure and controlled values. Every translation must preserve the corresponding fact identity and order. Do not alter the shared record architecture.
 
 ## NEPŘEKROČITELNÉ PRAVIDLO: ŽÁDNÉ NULL LOKACE
 
