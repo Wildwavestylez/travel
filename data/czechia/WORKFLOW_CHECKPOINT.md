@@ -1,5 +1,8 @@
 # CZECHIA — WORKFLOW CHECKPOINT
 
+- WORKFLOW REWORK_IN_PROGRESS 50777 Cerekvice nad Bystřicí: source_record_id 9856; original Supabase placeholder has 0 facts, 0 language sets and 0 locations; RÚIAN reference feed 2026-12-01: 181 address points, one municipality (Cerekvice nad Bystřicí) and one municipality part (Cerekvice nad Bystřicí); ČSÚ code list 0028 confirms 50777 = Cerekvice nad Bystřicí, valid from 01.01.1900; serving Pošta Partner 50777 at Cerekvice nad Bystřicí č.p. 1, okres Jičín, Královéhradecký kraj. Research in progress; no Supabase write yet; Neon unchanged. Next: finish fact discovery, seven-language record, schema validation and targeted update/read-back. 2026-12-11.
+
+
 - WORKFLOW PUBLISHED 50773 Dobrá Voda u Hořic: exact authorization received for postcode 50773; immediate pre-insert Neon Production collision query for `postcode='50773' OR source_record_id=9855` returned 0 rows; exactly one V5 INSERT into `neondb.public.czechia_cap_records`; targeted Neon read-back returned exactly one row; source_record_id 9855; workflow_status=published; content_version=5; record.postcode MATCH; complete JSONB source-to-target equality PASS; 14 facts; 7 aligned languages cs/de/en/es/fr/it/nl; 14/14 complete non-null locations; Supabase content MD5 67dbaf4e85a912e93499b1314da71d46; created_at and updated_at preserved exactly to microsecond precision (2026-11-13 16:17:30.701065 UTC; 2026-12-11 10:33:59.307065 UTC). Publication verified 2026-12-11. Sequence index 1321/2677; next sequence item 50777.
 
 - WORKFLOW PUBLISHED 50771 Miletín: exact Muse authorization received for postcode 50771; immediate pre-insert Neon collision query for postcode 50771 OR source_record_id 9854 returned 0 rows; exactly one V5 INSERT into Neon Production `neondb.public.czechia_cap_records`; targeted Neon read-back returned exactly one row; source_record_id 9854; workflow_status=published; content_version=5; record.postcode MATCH; complete JSONB source-to-target equality PASS; 21 facts; 7 aligned languages cs/de/en/es/fr/it/nl; 21/21 complete non-null locations; Supabase content MD5 a3f2e8acd5dc0c1a7632c74d5bd87b51; created_at and updated_at preserved exactly to microsecond precision (2026-11-13 16:17:30.701065 UTC; 2026-12-11 10:20:41.958623 UTC). Publication verified 2026-12-11. Sequence index 1320/2677; batch 2/5; next sequence item 50773.
@@ -22,8 +25,8 @@ WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for
 
 ## Current state
 
-- Current postcode: 50773
-- Phase: PUBLISHED; sequence index 1321/2677; last fully published postcode 50773; next sequence item 50777. Supabase source ID 9855; Neon Production target `neondb.public.czechia_cap_records`; source status validated; V5 published; 14 facts; 7 aligned languages; 14/14 complete locations; 0 null; JSONB equality PASS; exact source timestamps preserved; MD5 67dbaf4e85a912e93499b1314da71d46. Publication read-back verified 2026-12-11.
+- Current postcode: 50777
+- Phase: REWORK_IN_PROGRESS; sequence index 1322/2677; last fully published postcode 50773; current Supabase source ID 9856; original placeholder 0 facts, 0 language sets, 0 locations; no Supabase content update yet; Neon unchanged; Muse authorization for 50777: NONE. RÚIAN 2026-12-01 inventory: 181 address points in one municipality/part, Cerekvice nad Bystřicí; ČSÚ 0028 valid. Next: complete research and seven-language rework, schema validation, targeted Supabase update/read-back. 2026-12-11.
 
 ## Allowed phase values
 
