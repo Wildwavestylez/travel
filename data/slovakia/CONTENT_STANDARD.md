@@ -454,11 +454,13 @@ Examples:
 
 Do not invent enum values or copy a type from a different country's schema without checking the Slovak schema. If the correct physical type is not available, stop and request a deliberate schema-level decision rather than using an unrelated value.
 
-### 22.4 Null is the last resort
+### 22.4 Absolute production rule — no NULL fact locations
 
-If a meaningful specific, approximate, representative or orientation point can be established, `location` must not be `null`. Retain `null` only when no responsible map point can be identified. Explain the reason in the working audit notes; do not invent a new JSON field to store that explanation.
+Every fact retained in a completed production record must have a complete, meaningful and evidence-based map location. `facts[].location` must never be `null` or omitted. This stricter production requirement overrides the schema's technical nullable allowance for this one property; the schema itself is not changed.
 
-Do not discard an otherwise valuable and verified fact solely because its exact location is difficult to establish. Preserve the fact and represent uncertainty honestly.
+Use the full location hierarchy in this section. A precise coordinate is not required: a defensible approximate, historical, area-representative or orientation point is acceptable when its name and accuracy honestly describe what is mapped. Do not invent coordinates, use an arbitrary town centre, or imply false precision.
+
+If no responsible point can be established after exhausting the hierarchy, the fact does not qualify for the production map and must be removed from the production JSON. If removing it would create a material content gap, the postcode remains blocked and cannot become `validated` until the issue is resolved. Never retain a fact with `location: null` merely to preserve its fact count or wording.
 
 ### 22.5 Coordinate and source checks
 
@@ -520,7 +522,7 @@ Follow the exact schema for every field, required property, type, enum and nulla
 
 Fact IDs must follow the pattern required by the schema and be unique within the record. Keep IDs stable when preserving an existing fact. Do not renumber facts casually or create duplicate IDs.
 
-Every fact-level source URL must exactly match a URL in the record's top-level `sources` registry; every registry URL must be valid and unique. Every non-null location must use the exact location object structure and controlled values. Every translation must preserve the corresponding fact identity and order.
+Every fact-level source URL must exactly match a URL in the record's top-level `sources` registry; every registry URL must be valid and unique. Every retained fact must have a complete, non-null location using the exact location object structure and controlled values. Every translation must preserve the corresponding fact identity and order.
 
 Do not add research notes, candidate lists, audit ledgers, editorial comments or unsupported metadata to production JSON unless the schema explicitly permits them. Keep working notes outside the production record.
 
@@ -639,7 +641,8 @@ Before a record is declared complete, verify all areas below.
 - Does each fact have its own meaningful location where possible?
 - Are coordinates WGS84 and within valid ranges?
 - Do location name, type, accuracy and source match the actual point?
-- Has `null` been retained only after applying the fallback hierarchy?
+- Does every retained fact have a complete, non-null location?
+- Are there zero facts with `location: null` or a missing location property?
 
 ### 28.6 Evidence
 - Does every fact cite direct source URLs that exactly match top-level `sources[].url` values?
