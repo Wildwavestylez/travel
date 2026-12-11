@@ -14,7 +14,7 @@
 - RÚIAN reference: 142 address points; 1 municipality; 1 municipality part (Úlibice); feed updated 2026-12-01.
 - Production schema validation: PASS; sequential IDs fact_001–fact_006; schema types, required fields, enums, complete locations, source references and all seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row ID 9832; all 6 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
-- Neon: 50706 V5/published verified; no Neon operation authorized or performed for 50707. Muse authorization: none. Next step: complete research, seven-language rework, schema validation and targeted Supabase read-back for 50707.
+- Neon: 50706 V5/published verified; no Neon write for 50707. Muse authorization: none. Next step: wait for exact `WORKFLOW: CONTINUE TO NEON` for 50707.
 - Final Supabase content MD5: `702fbf01db8c03410b8df1e2cc26d233` (MD5 of `content::text`, verified by targeted Supabase read-back on 2026-12-11).
 
 ## Allowed phase values
