@@ -5,15 +5,18 @@
 ## Current state
 
 - Current postcode: 50601
-- Phase: REWORK_IN_PROGRESS — Jičín
+- Phase: SUPABASE_VALIDATED — Jičín
 - Last fully published postcode: 50401 (Neon V5; source_record_id 9825; verified).
-- Supabase source: ID 9826; country CZ; postcode 50601; status validated before rework.
-- Initial content: 12 facts; 7 language sets with 12 facts each; 8 facts had null locations.
+- Supabase source: ID 9826; country CZ; postcode 50601; status validated.
+- Facts: 19; complete locations: 19/19; null/incomplete locations: 0.
+- Languages: cs, de, en, es, fr, it, nl (19 translated facts in each).
+- Content coverage: original 12 facts reviewed; 7 significant stories added; 8 previously null locations completed; Veliš history corrected.
 - RÚIAN reference: 7,641 address points; 37 municipalities; 85 municipality parts; feed updated 2026-12-01 (archive 20261130_OB_ADR_csv.zip).
-- Production sequence: 50601 confirmed at index 1291; next sequence postcode 50702.
-- Rework in progress: research, location completion, additions, translations and schema validation pending.
-- Neon: no publication authorized or attempted for 50601.
-- Next step: finish single-postcode research and save validated content to the existing Supabase row, then targeted read-back.
+- Production schema validation: PASS; sequential IDs fact_001–fact_019; category/map-category/location enums and seven translation sets checked.
+- Supabase targeted read-back: PASS; exactly one source row; all 19 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
+- Final Supabase content MD5: 703d974db48925da1e61e0f24c2848c6.
+- Neon: unchanged; no publication or INSERT performed.
+- Next sequence postcode: 50702.
 
 ## Allowed phase values
 
