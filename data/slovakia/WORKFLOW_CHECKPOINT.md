@@ -28,6 +28,12 @@
 
 These checkpoint labels do not replace GitHub JSON `status` values (`placeholder`, `validated`, `published`) or Neon `workflow_status` values.
 
+## Full-rework scope — applies to every sequence item
+
+- Every postcode in the user-authorized rework run must receive a complete rework, even when its GitHub record or `database_index.json` already says `published` and/or `data_version = 5`. Previous publication metadata never authorizes skipping or shortening rework.
+- After successful full rework, the GitHub working record and matching index entry are `validated`, regardless of their prior status. Preserve the existing `data_version` until the exact Muse-authorized Neon publication.
+- During Neon publication, if the exact existing Neon row contains an older or otherwise different payload, replace it in place with the newly prepared current V5 payload. A prior Neon `workflow_status = 'published'` is not a reason to retain stale content. Skip the write only when the exact complete row already matches the prepared payload and targeted read-back passes.
+
 ## Update rules
 
 - Maintain this one file; do not create one checkpoint per postcode.
