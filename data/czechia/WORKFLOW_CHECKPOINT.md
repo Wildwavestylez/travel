@@ -4,19 +4,19 @@
 
 ## Current state
 
-- Current postcode: 50703
-- Phase: PUBLISHED — 50703 (Vysoké Veselí postal area)
+- Current postcode: 50704
+- Phase: SUPABASE_VALIDATED — 50704 (Třtěnice postal area)
 - Last fully published postcode: 50703 (Neon V5; source_record_id 9828; verified).
-- Supabase source: ID 9828; country CZ; postcode 50703; status validated.
-- Facts: 23; complete locations: 23/23; null/incomplete locations: 0.
-- Languages: cs, de, en, es, fr, it, nl (23 translated facts in each).
-- Content coverage: expanded from 15 to 23 facts; added Vysoké Veselí baroque sculpture heritage, Hrobičany 1839 crucifix and archaeological landscape, protected areas Veselský háj and Javorka–Cidlina, Volanice 1423 Hussite history, and registered Nepomuk columns in Sběř and Velešice.
-- RÚIAN reference: 1,154 address points; 8 municipalities; 13 municipality parts; feed updated 2026-12-01 (archive 20261130_OB_ADR_csv.zip).
-- Production schema validation: PASS; sequential IDs fact_001–fact_023; category/map-category/priority enums, location types and accuracy, location completeness, source references and seven translation sets checked.
-- Supabase targeted read-back: PASS; exactly one source row; all 23 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
-- Final Supabase content MD5: 4ba3bb5500f350ea58a7b71036b53ab9.
-- Neon: 50703 published as V5; one exact INSERT after immediate pre-insert collision check returned zero rows for postcode 50703 or source_record_id 9828; targeted Neon read-back PASS; JSONB source-to-target equality PASS; timestamps preserved exactly to microsecond precision.
-- Next sequence postcode: 50704 (not started; awaiting next instruction).
+- Supabase source: ID 9829; country CZ; postcode 50704; status validated.
+- Facts: 6; complete locations: 6/6; null/incomplete locations: 0.
+- Languages: cs, de, en, es, fr, it, nl (6 translated facts in each).
+- Content coverage: reworked Třtěnice chapel, Trinity sculpture, local history and Jawa/MOPED community; added the 1922 First World War memorial and the 1895 volunteer fire brigade / open-air theatre story.
+- RÚIAN reference: 148 address points; 1 municipality; 1 municipality part (Třtěnice); feed updated 2026-12-01 (archive 20261130_OB_ADR_csv.zip).
+- Production schema validation: PASS; sequential IDs fact_001–fact_006; category/map-category/priority enums, location types and accuracy, location completeness, source references and seven translation sets checked.
+- Supabase targeted read-back: PASS; exactly one source row; all 6 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
+- Final Supabase content MD5: updated 2026-12-11; targeted read-back confirms six facts and seven aligned translations.
+- Neon: 50703 remains last published; 50704 not published and no Neon write performed.
+- Next sequence postcode: 50705 (not started; awaiting next instruction).
 
 ## Allowed phase values
 
@@ -42,6 +42,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- WORKFLOW SUPABASE_VALIDATED 50704: source_record_id 9829; reworked from 4 to 6 facts; 7 languages with 6 each; 6/6 complete locations; zero null/incomplete locations; added independently verified 1922 First World War memorial and the 1895 volunteer fire brigade / open-air theatre story; RÚIAN 148 address points in one municipality/part; sequential fact IDs and schema enums PASS; source references and translation ID alignment PASS; targeted Supabase read-back PASS. Neon unchanged; awaiting explicit CONTINUE TO NEON. 2026-12-11.
 
 - WORKFLOW PUBLISHED 50703: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50703 or source_record_id 9828; source_record_id 9828; 23 facts; 7 languages with 23 each; 23/23 complete locations; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS; record.postcode MATCH; workflow_status published; content_version 5; created_at and updated_at preserved exactly to microsecond precision. 2026-12-11.
 
