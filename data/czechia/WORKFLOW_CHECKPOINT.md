@@ -10,12 +10,12 @@
 - Supabase source: ID 9837; country CZ; postcode 50721; original status validated.
 - Original facts: 6; complete locations: 2/6; null/incomplete locations: 4.
 - Original languages: cs, de, en, es, fr, it, nl (6 translated facts in each).
-- Content coverage: Libuň historic core, St Martin’s Church, Antonín Marek and his monument, František Kaván, Burnatius column, 1866 battle and military graves; added verified sculptures of St John Nepomuk and St Joseph, Holy Trinity obelisk, railway junction, 1945 death marches and POW graves, Dr Václav Pařík, amateur theatre, František Zelinka, world-war memorial, and the May 1945 clash at the railway underpass.
-- RÚIAN reference: 235 address points; 1 municipality and 1 municipality part (Libuň); feed updated 2026-12-01. Other municipal parts Březka, Jivany and Libunec are assigned to 50601 and excluded from 50715.
-- Production schema validation: PASS; sequential IDs fact_001–fact_015; required fields, types, enums, all 15 complete locations, 32-entry source registry and all seven translation sets checked.
-- Supabase targeted read-back: PASS; exactly one source row ID 9836; 15 facts; 15/15 complete locations; all seven languages aligned; all fact-level and location source URLs resolve to the 32-entry record-level registry; original created_at preserved.
-- Supabase content MD5 (50715): fa87695446955f3338f044b2d3149d3d (PostgreSQL md5(content::text), verified 2026-12-11).
-- Neon: 50715 V5/published verified; exactly one row for postcode 50715 and source_record_id 9836; pre-insert collision check returned zero rows; targeted read-back PASS; JSONB source-to-target equality PASS. Earlier published records were not reprocessed.
+- Content coverage: 50721 Veliš and Vesec research underway; candidate monuments, local history and personalities being individually verified.
+- RÚIAN reference (50721): 96 address points; municipality Veliš; municipality parts Veliš and Vesec; feed updated 2026-12-01.
+- Production schema validation (50721): PENDING; original record has 6 facts and 4 null locations; rework validation not yet run.
+- Supabase targeted read-back (50721): original row ID 9837 read; rework write and final read-back pending.
+- Supabase content MD5 (50721): PENDING.
+- Neon: 50721 not authorized; no Neon lookup or write attempted. Last fully published postcode remains 50715.
 - 50715 original created_at and updated_at preserved exactly to microsecond precision: 2026-11-13 16:17:30.701065+00 and 2026-12-11 05:40:03.212342+00. Last fully published postcode is 50715.
 
 - WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
