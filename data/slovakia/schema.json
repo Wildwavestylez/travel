@@ -241,7 +241,7 @@
         "validated",
         "published"
       ],
-      "description": "Production lifecycle state. placeholder = intentionally empty geographic postcode record with no content fields; validated = complete reworked content waiting for the separate final audit; published = successfully audited record eligible for map display. The map must load published records only."
+      "description": "Production lifecycle state. placeholder = intentionally empty geographic postcode record with no content fields; validated = complete reworked content that passed its record-level self-check, GitHub save/read-back and Database Viewer index synchronization, awaiting Muse authorization for Neon publication; published = successfully published to Neon with V5 metadata and confirmed by targeted read-back, eligible for map display. The map must load published records only."
     },
     "data_version": {
       "type": [
@@ -249,7 +249,7 @@
         "null"
       ],
       "minimum": 1,
-      "description": "Optional manually controlled record data version. Preserve the existing value exactly during rework and audit. Change it only after the complete requested audit scope has passed and only on the user's explicit instruction. This is independent of status."
+      "description": "Optional manually controlled record data version. Preserve the existing value exactly during rework. Set it to integer 5 only during the separate Muse-authorized Neon publication for the exact postcode, using data/slovakia/Prompt_neon.md. This is independent of status."
     }
   },
   "$defs": {
@@ -632,7 +632,7 @@
       "description": "WGS84 coordinates for the fact's physical subject or a clearly identified representative/orientation point, following the Slovak Content Standard. The name, type and accuracy must honestly describe the actual mapped point."
     }
   },
-  "$comment": "SLOVAKIA CONTENT STANDARD: Slovak geographic PSČ only. Slovak postal authority is Slovenská pošta; RAGEO supports address geography, ŠÚ SR official administrative units, and ÚGKK SR/ZBGIS geographic corroboration. Preserve the shared TRAVEL record structure, editorial categories, A-D priorities, 17-value map_category taxonomy and seven required languages. access_point is a secondary Europe Explorer/game field and may equal representative_point. PRODUCTION LOCATION RULE: every retained fact must have a complete, evidence-based, non-null facts[].location. The schema keeps a nullable branch only for legacy compatibility and migration validation; Slovak rework/audit prompts prohibit null and missing fact locations. Use the full location fallback hierarchy; if no responsible point exists, remove the fact or block the postcode when the subject is essential. Slovakia has its own administrative descriptions and controlled district_type vocabulary. Do not modify Czech or German schemas or records.",
+  "$comment": "SLOVAKIA CONTENT STANDARD: Slovak geographic PSČ only. Slovak postal authority is Slovenská pošta; RAGEO supports address geography, ŠÚ SR official administrative units, and ÚGKK SR/ZBGIS geographic corroboration. Preserve the shared TRAVEL record structure, editorial categories, A-D priorities, 17-value map_category taxonomy and seven required languages. access_point is a secondary Europe Explorer/game field and may equal representative_point. PRODUCTION LOCATION RULE: every retained fact must have a complete, evidence-based, non-null facts[].location. The schema keeps a nullable branch only for legacy compatibility and migration validation; The Slovak rework prompt prohibits null and missing fact locations. Use the full location fallback hierarchy; if no responsible point exists, remove the fact or block the postcode when the subject is essential. Slovakia has its own administrative descriptions and controlled district_type vocabulary. Do not modify Czech or German schemas or records.",
   "allOf": [
     {
       "if": {
