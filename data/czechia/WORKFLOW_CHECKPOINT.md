@@ -62,16 +62,18 @@ WORKFLOW PUBLISHED 50753: source_record_id 9850; V5 insert exactly one row into 
 
 WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for postcode 50745 OR source_record_id 9848 returned 0 rows; exactly one V5 INSERT into neondb.public.czechia_cap_records; Neon targeted read-back exactly one row; 9 facts; 7 languages; 9/9 complete locations; 0 null; JSONB source-to-target equality PASS; MD5 86042995a99c262219ae2ff68392ed01; created_at and updated_at preserved exactly to microseconds; workflow_status published; content_version 5.
 
-- WORKFLOW REWORK_IN_PROGRESS 51241 Víchová nad Jizerou: sequence position 1346/2677; previous 51238 PUBLISHED; next 51242. Supabase source row ID 9880 confirmed (CZ/51241, status placeholder, data_version 1); original content 0 facts / 0 language sets / 0 locations. Official ČSÚ iSMS code list 0028 confirms 51241 = Víchová nad Jizerou; Česká pošta confirms Pošta Partner Balíkovna 51241 at Víchová nad Jizerou č.p. 220, okres Semily, Liberecký kraj. Shared ČÚZK RÚIAN inventory (feed updated 2026-12-01; imported 2026-12-03) row 51241: 358 address points; municipality Víchová nad Jizerou; municipality parts Horní Sytová and Víchová nad Jizerou; no city-district/Prague-district assignment. Municipal source identifies three cadastral areas including Víchovská Lhota; its absence from the postcode inventory row is retained as a boundary question for source review, not assumed postal coverage. Sequence/groups consistency verified. Research underway; Neon untouched and no publication authorization. Next: verify geography and individually sourced facts, complete seven languages and non-null locations, validate schema, update only Supabase row 9880, and targeted read-back. 2026-12-11.
+- WORKFLOW SUPABASE_VALIDATED 51241 Víchová nad Jizerou: sequence position 1346/2677; previous 51238 PUBLISHED; next 51242. Supabase source row ID 9880 (CZ/51241; data_version 1) updated in place from placeholder to validated. Original content was empty (0 facts/languages/locations). Final content: 6 individually sourced facts, IDs fact_001–fact_006, 7 language sets cs/de/en/es/fr/it/nl, 6/6 complete non-null locations, 0 null/missing locations. RÚIAN inventory: 358 address points; 51241 covers Víchová nad Jizerou and Horní Sytová; Víchovská Lhota is separate and carries 51401. Full JSON schema PASS against data/czechia/schema.json; targeted Supabase read-back returned exactly one matching row, status validated, all 7 translation sets and fact IDs match; MD5 8ca942793f888b1ff0c8f6f0dd305d28. Neon unchanged; no publication authorization issued. 2026-12-11.
 
 ## Current state
 
 - Last fully published postcode: 51238 Vítkovice v Krkonoších (Supabase ID 9879; Neon V5/published; 9 facts; 7 languages; 9/9 complete locations; content MD5 23d53391fff4c155ebe69380e3fc9b99).
-- Current postcode: 51241 Víchová nad Jizerou (sequence position 1346/2677; rework in progress; Supabase ID 9880).
-- Phase: REWORK_IN_PROGRESS (51241; original Supabase row confirmed; research underway).
-- Neon: 51238 published and verified; no operation started for 51241; publication not authorized.
+- Current postcode: 51241 Víchová nad Jizerou (sequence position 1346/2677; Supabase ID 9880; rework complete).
+- Phase: SUPABASE_VALIDATED (6 facts; 7 languages; 6/6 complete non-null locations; schema PASS; targeted Supabase read-back PASS).
+- Supabase: row 9880, CZ/51241, status validated, data_version 1; content MD5 8ca942793f888b1ff0c8f6f0dd305d28.
+- Neon: 51238 remains published and verified; 51241 not inserted or published; Neon unchanged.
+- Muse authorization: NOT ISSUED for 51241; await the user's exact WORKFLOW: CONTINUE TO NEON instruction.
 - Sequence position: 1346/2677; previous 51238 PUBLISHED; next 51242.
-- Next action: complete rework of 51241 only, then Supabase validated read-back; await exact WORKFLOW: CONTINUE TO NEON for 51241. Do not process any other postcode.
+- Next action: wait for explicit WORKFLOW: CONTINUE TO NEON for exactly 51241. Do not start 51242 or reprocess any previously published postcode.
 ## Allowed phase values
 
 - IDLE
