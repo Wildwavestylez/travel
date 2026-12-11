@@ -5,17 +5,17 @@
 ## Current state
 
 - Current postcode: 50712
-- Phase: REWORK_IN_PROGRESS — 50712 (Radim u Jičína, Jičín district).
+- Phase: SUPABASE_VALIDATED — 50712 (Radim u Jičína, Jičín district).
 - Last fully published postcode: 50711 (Neon V5; source_record_id 9833; verified).
-- Supabase source: ID 9834; country CZ; postcode 50712; status validated (original record awaiting rework).
-- Original facts: 5; original locations: 5/5 complete; 0 null/incomplete locations.
-- Original languages: cs, de, en, es, fr, it, nl (5 facts in each).
-- Research scope: Radim u Jičína only; sequence next after 50711. RÚIAN 104 address points in one municipality/part (Radim); feed updated 2026-12-01. Initial source review identified the vanished Carthusian manor, St George's church, timbered house no. 41, Mácha's qualified visit and local school/civic history; further discovery and individual verification in progress.
+- Supabase source: ID 9834; country CZ; postcode 50712; status validated.
+- Facts: 6; complete locations: 6/6; null/incomplete locations: 0.
+- Languages: cs, de, en, es, fr, it, nl (6 translated facts in each).
+- Content coverage: retained and verified the vanished Carthusian manor, St George's Church, timbered house no. 41, Mácha's qualified 1833 visit and local school/civic history; corrected manor demolition chronology using the 2010 Jičín museum catalogue; added the 1700 wayside shrine and documented the second historic shrine. Administrative scope is Radim only for postcode 50712.
 - RÚIAN reference: 104 address points; 1 municipality; 1 municipality part (Radim); feed updated 2026-12-01.
-- Production schema validation: PENDING for 50712; will validate sequential fact IDs and all required fields/types/enums/locations/source registry/seven translation sets before saving.
-- Supabase original row read: PASS; exactly one source row ID 9834; original 5 facts and 5/5 complete locations; all seven languages each contain 5 facts.
-- Neon: 50711 V5/published verified. Exact check for 50712 or source_record_id 9834 returned zero rows; no Neon write for 50712. Muse authorization: none. Next step: complete rework in Supabase, schema validation and targeted read-back; then wait for exact `WORKFLOW: CONTINUE TO NEON` for 50712.
-- 50712 original Supabase row: source ID 9834; created_at preserved; current updated_at 2026-12-02. Last fully published postcode remains 50711.
+- Production schema validation: PASS; sequential IDs fact_001–fact_006; required fields, types, enums, all locations, source registry and all seven translation sets checked.
+- Supabase targeted read-back: PASS; exactly one source row ID 9834; 6 facts; 6/6 complete locations; all seven languages aligned; all fact-level source URLs resolve to the 19-entry record-level registry.
+- Neon: 50711 V5/published verified. Exact check for 50712 or source_record_id 9834 returned zero rows; no Neon write for 50712. Muse authorization: none. Next step: wait for exact `WORKFLOW: CONTINUE TO NEON` for 50712.
+- 50712 Supabase content MD5: `303dc992d3d7c6b2ae8edfb9b586fd17`; original created_at preserved; updated_at refreshed on 2026-12-11. Last fully published postcode remains 50711.
 
 ## Allowed phase values
 
@@ -45,6 +45,9 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - WORKFLOW SUPABASE_VALIDATED 50711: source_record_id 9833; 7 facts; 7 languages with 7 facts each; 7/7 complete locations; 0 null/incomplete locations; added independently sourced WWII prison-resistance story and Gestapo interrogation context, the vanished Chapel of St Joseph, and Valdice amateur-theatre history from 1879; replaced the temporary annual-events calendar item; full recursive production-schema validation PASS; sequential IDs fact_001–fact_007; source registry and translation alignment PASS; targeted Supabase read-back PASS; content MD5 8bd1d1957a4b4170d0ff37aa83563b0b. 2026-12-11.
 
 ## Recent publication history
+
+- WORKFLOW SUPABASE_VALIDATED 50712: source_record_id 9834; 6 facts; 7 languages with 6 facts each; 6/6 complete locations; 0 null/incomplete locations; expanded local heritage coverage with the 1700 wayside shrine; corrected the Radim manor demolition chronology to 1937–1948 using the 2010 Jičín museum catalogue; qualified Mácha's 1833 visit based on the Hradec Králové research library article; RÚIAN 104 address points in one municipality/part (Radim), feed updated 2026-12-01; production schema validation PASS; sequential IDs fact_001–fact_006; 19 record-level sources and all fact source references resolve; targeted Supabase read-back PASS; content MD5 303dc992d3d7c6b2ae8edfb9b586fd17. Neon not written; exact pre-rework Neon check returned zero rows; waiting for exact Muse authorization for 50712. 2026-12-11.
+
 
 - WORKFLOW REWORK_IN_PROGRESS 50712: sequence order after published 50711 confirmed; source_record_id 9834; original row validated, 5 facts, 5/5 complete locations, 7 language sets with 5 facts each; RÚIAN 104 address points in one municipality/part Radim (feed updated 2026-12-01); exact Neon check for postcode 50712 or source ID 9834 returned zero rows. Rework/research underway. 2026-12-11.
 
