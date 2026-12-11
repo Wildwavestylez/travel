@@ -37,4 +37,11 @@ První společně potvrzené destinace v pořadí výroby:
 20. Náměšť nad Oslavou
 21. Velké Meziříčí
 22. Bystřice nad Pernštejnem
+23. Hrad Lipnice nad Sázavou
+24. Hrad Roštejn
+25. Zámek Jaroměřice nad Rokytnou
+26. Klášter Želiv
+27. Dalešická přehrada
+28. Mohelenská hadcová step
+29. Žďárské vrchy
 <!-- SEQUENCE_END -->
