@@ -1,5 +1,7 @@
 # CZECHIA — WORKFLOW CHECKPOINT
 
+- WORKFLOW PUBLISHED 50759 Šárovcova Lhota: Muse/user explicit authorization received for exact postcode 50759; immediate pre-insert collision query `postcode='50759' OR source_record_id=9853` returned 0 rows; exactly one V5 INSERT into Neon Production `neondb.public.czechia_cap_records`; targeted Neon read-back returned exactly one row; source_record_id 9853; workflow_status=published; content_version=5; record.postcode MATCH; complete JSONB source-to-target equality PASS; MD5 ce9d9e5c41979e65f0673df5ebd13e1f; 6 facts; 7 aligned languages; 6/6 complete locations; 0 null/missing locations; created_at and updated_at equality PASS to microsecond precision (2026-11-13 16:17:30.701065 UTC; 2026-12-11 09:56:26.914294 UTC). Publication verified 2026-12-11. Sequence index 1319/2677; next sequence item 50771; wait for Muse's next instruction.
+
 - WORKFLOW PUBLISHED 50758 Mlázovice: source_record_id 9852; immediate pre-insert collision check returned 0 rows for postcode 50758 OR source_record_id 9852; exactly one V5 INSERT into Neon Production; targeted Neon read-back returned exactly one row; workflow_status=published; content_version=5; JSONB source-to-target equality PASS; MD5 38ad384bc13d5c8166118b962afc932b; 7 facts; 7 languages; 7/7 complete locations; 0 null; created_at and updated_at match Supabase source; publication verified 2026-12-11. Sequence index 1318/2677; next 50759.
 
 - WORKFLOW PUBLISHED 50752: source_record_id 9849; exactly one V5 INSERT into Neon Production after immediate pre-insert collision check returned 0 rows for postcode 50752 OR source_record_id 9849; targeted Neon read-back returned exactly one row; workflow_status=published; content_version=5; source record JSONB equality PASS; MD5 642660b39e3166ea0ff89e1b76e55b01; 8 facts; 7 languages; 8/8 complete locations; 0 null locations; created_at and updated_at match Supabase source; publication verified 2026-12-11.
@@ -15,8 +17,8 @@ WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for
 ## Current state
 
 - Current postcode: 50759
-- Phase: SUPABASE_VALIDATED; sequence index 1319/2677; previous sequence item 50758 PUBLISHED; current item 50759. Supabase source ID 9853; status=validated; 6 facts; 7 aligned languages; 6/6 complete locations; 0 null; production schema PASS; targeted Supabase read-back PASS; sequential fact IDs PASS; MD5 ce9d9e5c41979e65f0673df5ebd13e1f. Neon unchanged; no publication authorization; awaiting exact WORKFLOW: CONTINUE TO NEON for 50759.
-- Last fully published postcode: 50758; next sequence item 50771. No prior records reworked or published again.
+- Phase: PUBLISHED; sequence index 1319/2677; previous sequence item 50758 PUBLISHED; current item 50759. Supabase source ID 9853; status=validated; 6 facts; 7 aligned languages; 6/6 complete locations; 0 null; production schema PASS; targeted Supabase read-back PASS; sequential fact IDs PASS; MD5 ce9d9e5c41979e65f0673df5ebd13e1f. Neon Production publication verified: exactly one V5 INSERT after immediate exact collision check returned 0 rows; targeted Neon read-back exactly one row; workflow_status=published; content_version=5; JSONB source-to-target equality PASS; timestamp equality PASS to microsecond precision.
+- Last fully published postcode: 50759; next sequence item 50771. Do not begin the next postcode until Muse assigns it.
 
 ## Allowed phase values
 
