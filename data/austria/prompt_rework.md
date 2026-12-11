@@ -132,3 +132,62 @@ The Austrian record uses the exact shared TRAVEL technical structure in `data/au
 ### Technical validation before save
 
 Validate the complete JSON against `data/austria/schema.json`. Check all required fields, exact data types, allowed enums, no undeclared properties, four-digit string preservation (including leading zero), stable unique fact IDs, exact seven-language parity, source references, coordinate ranges and all fact-location values. Do not claim validation passed if any check was skipped or a tool could not perform it.
+
+
+## Unified self-check, GitHub index and operating protocol — mandatory
+
+The full rework is one integrated execution. Do not insert a separate `prompt_audit.md` stage. The main assistant is responsible for every check below; Muse only coordinates from the concise report.
+
+### Final record-level self-check before save
+
+Before setting `status: "validated"`, confirm all of the following:
+
+1. Exact four-digit PLZ belongs to the committed sequence and has geographic delivery territory confirmed by competent postal/geographic evidence.
+2. The assigned postal facility/Leitort and its current physical address are verified; `city` is the political Gemeinde containing that facility. `district`, `county` and `state` are consistent with official administrative sources.
+3. The full defensible PLZ research area, including all relevant associated settlements/municipalities, has been examined; facts are not limited to the header `city`.
+4. Each material fact is individually verified, geographically relevant, non-duplicative, substantive and supported by registered sources. Important omitted local heritage, stories, people, nature, architecture, industry and visitor sites have been actively considered.
+5. Every fact has a meaningful, complete, non-null `location` with valid name, coordinates, type, accuracy and location source. If an exact historic point is unknown, use a clearly labelled, defensible public orientation point where possible; do not copy representative/access points mechanically. If no responsible point can be established, the record is BLOCKED and must not be marked validated or published.
+6. All seven languages `cs,de,en,es,fr,it,nl` are complete, natural and factually faithful. Each contains exactly the same unique fact IDs in the same order as root `facts[]`.
+7. Every source URL is real and supports the claim or location role assigned to it; no unresolved material conflict remains.
+8. The complete JSON passes recursive validation against `schema.json`, including exact fields, types, enums, coordinate ranges, fact ID format and translation parity.
+9. Existing `data_version` is preserved exactly during rework. Do not set V5 during rework.
+
+### GitHub record and Database Viewer index synchronization
+
+After the full self-check passes:
+
+1. Save the complete record to `data/austria/records/{postcode}.json` with root `status: "validated"`. Preserve the existing `data_version` value, if present.
+2. Fetch the current `data/austria/database_index.json` and its current blob SHA. Update only the matching entry's `city` to the verified canonical record `city` and `status` to `validated`. Preserve the index order, count, metadata and every unrelated entry.
+3. Fetch/read back the exact record and the exact matching index entry. Confirm record JSON equality to the intended saved content, `status=validated`, correct `city`, index `status=validated`, and unchanged sequence order/count.
+4. Never rewrite the full index from memory, never sort it independently and never modify unrelated entries. If a write result is ambiguous, fetch the exact file before retrying.
+
+Only after both exact GitHub read-backs pass may the rework report say `GITHUB_VALIDATED`. Neon remains untouched during rework.
+
+### Checkpoint and batch discipline
+
+- Maintain `data/austria/WORKFLOW_CHECKPOINT.md` as one rolling checkpoint; never store JSON, facts, translations or research notes in it.
+- Before work, read the checkpoint and current sequence. Process only the exact next item assigned by Muse/user.
+- Process one PLZ at a time. Standard batch size is five PLZ; after the fifth confirmed publication, stop and wait for the user's next batch instruction.
+- Update the checkpoint at safe milestones: `REWORK_IN_PROGRESS`, `GITHUB_VALIDATED`, `NEON_PUBLICATION_PENDING`, `PUBLISHED` or `BLOCKED`. Never claim a milestone without the corresponding exact read-back.
+- Rework never publishes to Neon and never sets GitHub `status=published`.
+- After `GITHUB_VALIDATED`, send Muse only a concise status report and wait for its exact `WORKFLOW: CONTINUE TO NEON — PLZ XXXX` authorization.
+- Do not begin the next PLZ until Muse has confirmed the preceding publication and assigned the next sequence item. Stop after five published PLZ.
+
+### Required concise rework report to Muse
+
+```text
+PLZ: XXXX
+Sequence: n/2234
+Full rework and geographic eligibility: PASS
+Facts: n
+Fact locations: n/n complete; 0 null/missing/incomplete
+Seven languages and fact-ID parity: PASS
+Schema/content self-check: PASS
+GitHub record save/read-back: PASS
+database_index city/status read-back: PASS
+Blockers: 0
+GitHub status: validated
+Neon: NOT TOUCHED
+```
+
+If any item is not confirmed, report `WORKFLOW: BLOCKED` with the exact issue. Never send Muse JSON or `facts[]`.
