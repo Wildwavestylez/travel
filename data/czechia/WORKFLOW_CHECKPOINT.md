@@ -14,13 +14,13 @@
 - RÚIAN reference: 235 address points; 1 municipality and 1 municipality part (Libuň); feed updated 2026-12-01. Other municipal parts Březka, Jivany and Libunec are assigned to 50601 and excluded from 50715.
 - Production schema validation: PASS; sequential IDs fact_001–fact_015; required fields, types, enums, all 15 complete locations, 32-entry source registry and all seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row ID 9836; 15 facts; 15/15 complete locations; all seven languages aligned; all fact-level and location source URLs resolve to the 32-entry record-level registry; original created_at preserved.
-- Supabase content MD5 (50715): 5a25bba3476bb44b38baaa72d5e307ea (PostgreSQL md5(content::text), verified 2026-12-11).
+- Supabase content MD5 (50715): f9902b3d03a8530bebc612aaeddb38af (PostgreSQL md5(content::text), verified 2026-12-11).
 - Neon: 50713 V5/published verified. No Neon write for 50715; wait for exact `WORKFLOW: CONTINUE TO NEON` for 50715. No already-published record was reprocessed.
 - 50715 original created_at preserved; updated_at refreshed on 2026-12-11. Last fully published postcode remains 50713.
 
 - WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
 
-- WORKFLOW SUPABASE VALIDATED 50715: 15 facts; 15/15 complete locations; zero null/incomplete; all seven language sets contain 15 facts; production schema validation PASS for IDs fact_001–fact_015; all fact/location source references resolve to 32 sources; targeted Supabase read-back PASS; created_at preserved; content MD5 5a25bba3476bb44b38baaa72d5e307ea. Neon untouched; await exact Muse instruction. 2026-12-11.
+- WORKFLOW SUPABASE VALIDATED 50715: 15 facts; 15/15 complete locations; zero null/incomplete; all seven language sets contain 15 facts; production schema validation PASS for IDs fact_001–fact_015; all fact/location source references resolve to 32 sources; targeted Supabase read-back PASS; created_at preserved; content MD5 f9902b3d03a8530bebc612aaeddb38af. Neon untouched; await exact Muse instruction. 2026-12-11.
 
 ## Allowed phase values
 
