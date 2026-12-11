@@ -5,17 +5,17 @@
 ## Current state
 
 - Current postcode: 50721
-- Phase: REWORK_IN_PROGRESS — 50721 (Veliš; source row 9837; research and rework started).
+- Phase: REWORK_IN_PROGRESS — 50721 (Veliš; content prepared and schema validated; Supabase write pending).
 - Last fully published postcode: 50715 (Neon V5; source_record_id 9836; verified).
 - Supabase source: ID 9837; country CZ; postcode 50721; original status validated.
-- Original facts: 6; complete locations: 2/6; null/incomplete locations: 4.
-- Original languages: cs, de, en, es, fr, it, nl (6 translated facts in each).
-- Content coverage: 50721 Veliš and Vesec research underway; candidate monuments, local history and personalities being individually verified.
+- Facts: 9; complete locations: 9/9; null/incomplete locations: 0.
+- Languages: cs, de, en, es, fr, it, nl (9 translated facts in each).
+- Content coverage (50721): Veliš and Vesec history, church and Schlik mausoleum; archaeological distinction; three Vesec crosses; Veliš Marian pillar, St Wenceslas spring and Holy Trinity chapel; Karel Pařík and Jan Knob.
 - RÚIAN reference (50721): 96 address points; municipality Veliš; municipality parts Veliš and Vesec; feed updated 2026-12-01.
-- Production schema validation (50721): PENDING; original record has 6 facts and 4 null locations; rework validation not yet run.
+- Production schema validation (50721): PASS; sequential IDs fact_001–fact_009; 9/9 complete locations; 17 record-level sources; all fact-source references resolve; seven translation sets aligned.
 - Supabase targeted read-back (50721): original row ID 9837 read; rework write and final read-back pending.
 - Supabase content MD5 (50721): PENDING.
-- Neon: 50721 not authorized; no Neon lookup or write attempted. Last fully published postcode remains 50715.
+- Neon: targeted read-only preflight for postcode 50721 or source_record_id 9837 returned zero rows; no write authorized or attempted. Last fully published postcode remains 50715.
 - 50715 original created_at and updated_at preserved exactly to microsecond precision: 2026-11-13 16:17:30.701065+00 and 2026-12-11 05:40:03.212342+00. Last fully published postcode is 50715.
 
 - WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
@@ -422,4 +422,6 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 - WORKFLOW PUBLISHED 50715: Muse explicitly authorized `WORKFLOW: CONTINUE TO NEON` for exact postcode 50715; immediate exact pre-insert collision check for postcode 50715 OR source_record_id 9836 returned zero rows; exactly one insert into `neondb.public.czechia_cap_records`; source_record_id 9836; workflow_status published; content_version 5; 15 facts; 7 languages; 15/15 complete locations; record.postcode MATCH; exact JSONB source-to-target equality PASS; source and target MD5 fa87695446955f3338f044b2d3149d3d; targeted Neon read-back returned exactly one row; created_at and updated_at preserved exactly to microsecond precision (2026-11-13 16:17:30.701065 UTC; 2026-12-11 05:40:03.212342 UTC). 2026-12-11.
 
-- WORKFLOW REWORK_IN_PROGRESS 50721: sequence successor of published 50715; source_record_id 9837; country CZ; original status validated; 6 facts; 2/6 complete locations and 4 null locations; all seven language sets contain 6 facts. RÚIAN reference row: 96 address points; municipality Veliš; municipality parts Veliš and Vesec; feed updated 2026-12-01. No Neon operation authorized or attempted. Research and rework started 2026-12-11. Next expected postcode per sequence.json: 50722.
+- WORKFLOW REWORK_IN_PROGRESS 50721: sequence successor of published 50715; source_record_id 9837; country CZ; original status validated; 6 facts; 2/6 complete locations and 4 null locations; all seven language sets contain 6 facts. RÚIAN reference row: 96 address points; municipality Veliš; municipality parts Veliš and Vesec; feed updated 2026-12-01. Targeted Neon read-only preflight returned zero rows; no write authorized or attempted. Research and rework started 2026-12-11. Next expected postcode per sequence.json: 50722.
+
+- WORKFLOW CONTENT READY 50721: source_record_id 9837; expanded from 6 to 9 facts; corrected Vesec archaeological classification; added verified Veliš sacred-monument group and the local stories of Karel Pařík and Jan Knob; added the 1840 Vesec cross detail; all 9/9 locations complete; all seven language sets contain 9 aligned facts; production schema and ID validation PASS; all fact/location sources resolve to 17 record-level sources. Supabase write pending; no Neon write. 2026-12-11.
