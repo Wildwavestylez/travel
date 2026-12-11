@@ -94,8 +94,8 @@ Do not let a website's contact postcode override stronger evidence about the phy
 
 Repository: `Wildwavestylez/travel`
 
-- Store each Slovak postcode as one standalone JSON file at `data/slovakia/records/{postcode}.json`, using the exact five-digit postcode without a space (for example, `81101.json`).
-- Production destination after Muse-authorized publication: Neon project `Europe Explorer` (`dry-rain-69965329`), database `neondb`, table `public.slovakia_cap_records`.
+- Store each Slovak postcode as one standalone JSON file at `data/slovakia/records/{postcode}.json`, using the exact five-digit postcode without a space (for example, `81101.json`.
+- Production destination after Muse-authorized publication: Neon project `Europe Explorer` (`dry-rain-69965329`, database `neondb`, table `public.slovakia_cap_records`.
 - Do not create, query, update or use Supabase rows for Slovak PSČ. Do not use `public.postal_codes`, `country_code = 'SK'` or a Supabase JSONB payload.
 - The JSON root must contain `postcode` and `status`. The only permitted lifecycle values are:
   - `placeholder` — a deliberately empty geographic postcode record. It contains only `postcode` and `status`, plus optional `data_version`. It contains no content fields and is not shown on the map.
@@ -111,7 +111,7 @@ Repository: `Wildwavestylez/travel`
 - Never overwrite an existing file without first fetching its current content and blob SHA.
 - Validate the complete JSON against `data/slovakia/schema.json` before committing.
 - After a successful GitHub archive create/update, retain the returned commit/blob identifiers. Do not fetch each file back one-by-one; perform a targeted read only if the write result is ambiguous or an error occurred.
-- Keep the derived Database Viewer index `data/slovakia/database_index.json` synchronized after every Slovak record create/update. Fetch its current content and blob SHA, update only the matching `postcode` entry's `city` and `status` from the verified canonical record (use `city: null` when the record has no city), preserve the sequence order and all other entries, then fetch the index again and verify the changed entry. This index is a read/search cache only; the individual record JSON files remain the sole source of truth. Never use the index to establish or overwrite canonical record content.
+- Keep the derived Database Viewer index `data/slovakia/database_index.json` synchronized after every Slovak record create/update. Fetch its current content and blob SHA, update only the matching `postcode` entry's `city` and `status` from the verified canonical record (use `city: null when the record has no city`, preserve the sequence order and all other entries, then fetch the index again and verify the changed entry. This index is a read/search cache only; the individual record JSON files remain the sole source of truth. Never use the index to establish or overwrite canonical record content.
 - Do not generate or maintain `explorer_index.json`, `explorer_tiles/`, map tiles, GitHub Actions workflows or other parallel Explorer delivery artifacts. Europe Explorer reads published Slovak records directly from Neon.
 - A placeholder is the sole intentional exception to the full content requirements: it must remain empty and must validate against the placeholder branch of the schema. Never commit partial content under `validated`.
 - Do not modify Czech or German record storage or workflows.
@@ -370,12 +370,12 @@ Every production record must use Czech as its original/source language in the ro
 - `es` — Spanish;
 - `fr` — French;
 - `it` — Italian;
-- `nl` — standard Netherlands Dutch (`nl-NL`), natural for readers in both the Netherlands and Flanders.
+- `nl` — standard Netherlands Dutch (`nl-NL`, natural for readers in both the Netherlands and Flanders.
 
 Follow the schema exactly:
 - all seven translation objects must exist;
 - the root `facts[]` title/text are Czech originals; never write them in Slovak;
-- `translations.cs` must match the Czech original faithfully and may be text-identical; do not create a separate Slovak (`sk`) version;
+- `translations.cs` must match the Czech original faithfully and may be text-identical; do not create a separate Slovak (`sk` version;
 - each must contain `representative_place` and `facts`;
 - each translated fact must contain `id`, `title` and `text`;
 - every language must contain exactly the same fact IDs in the same order;
@@ -464,7 +464,7 @@ Jediná `location: null`, chybějící lokace nebo neúplný location objekt zna
 Perform one final basic validation pass after the editorial, geographic and translation work. Confirm:
 
 - the postcode is a verified geographic Slovak PSČ;
-- the completed content record is saved with `status = 'validated'` (or remains `published` only if it was not substantively changed);
+- the completed content record is saved with `status = 'validated'` (or remains `published only if it was not substantively changed`;
 - `city` identifies a defensible representative municipality for the geographic PSČ;
 - `district`, `county` and `state` correspond to that same representative municipality;
 - the full defensible PSČ area, not just the representative municipality, was researched;
