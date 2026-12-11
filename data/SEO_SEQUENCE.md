@@ -30,4 +30,11 @@ První společně potvrzené destinace v pořadí výroby:
 13. Krkonoše
 14. Sněžka (samostatná stránka mimo stránku Krkonoš)
 15. Kuks
+16. Chotěboř
+17. Světlá nad Sázavou
+18. Pacov
+19. Moravské Budějovice
+20. Náměšť nad Oslavou
+21. Velké Meziříčí
+22. Bystřice nad Pernštejnem
 <!-- SEQUENCE_END -->
