@@ -4,17 +4,17 @@
 
 ## Current state
 
-- Current postcode: 50706
-- Phase: PUBLISHED — 50706 (Lužany, Jičín district; Neon V5 verified).
+- Current postcode: 50707
+- Phase: REWORK_IN_PROGRESS — 50707 (Úlibice, Jičín district).
 - Last fully published postcode: 50706 (Neon V5; source_record_id 9831; verified).
-- Supabase source: ID 9831; country CZ; postcode 50706; status validated.
+- Supabase source: ID 9832; country CZ; postcode 50707; original status validated; existing record rework in progress.
 - Facts: 5; complete locations: 5/5; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (5 translated facts in each).
 - Content coverage: retained four existing stories; updated the archaeological interpretation of Mokřice using the 2024 research published in 2025; added the two-manual Vocelka organ in St Mary Magdalene's Church.
 - RÚIAN reference: 283 address points; 1 municipality; 1 municipality part (Lužany); feed updated 2026-12-01.
 - Production schema validation: PASS; sequential IDs fact_001–fact_005; schema types, required fields, enums, complete locations, source references and all seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row; all 5 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
-- Neon: exactly one V5 INSERT after immediate pre-insert collision check returned zero rows for postcode 50706 or source_record_id 9831; targeted read-back PASS; JSONB source-to-target equality PASS; workflow_status published; content_version 5; source timestamps preserved to microsecond precision.
+- Neon: 50706 V5/published verified; no Neon operation authorized or performed for 50707. Muse authorization: none. Next step: complete research, seven-language rework, schema validation and targeted Supabase read-back for 50707.
 - Final Supabase content MD5: `cd149edc63b201920f2cebba58f58f31` (MD5 of `content::text`, verified by targeted Supabase read-back on 2026-12-11).
 
 ## Allowed phase values
