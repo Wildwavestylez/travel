@@ -15,7 +15,7 @@
 - Database Viewer index status: not checked
 - Neon publication status: not checked
 - Last confirmed operation: none recorded
-These checkpoint labels do not replace GitHub JSON `status` values (`placeholder`, `validated`, `published`) or Neon `workflow_status` values.
+- Exact next action: load the current Slovak prompts, schema, sequence, checkpoint and exact candidate record; verify its state before rework or publication.
 
 ## Allowed phase values
 
@@ -26,7 +26,7 @@ These checkpoint labels do not replace GitHub JSON `status` values (`placeholder
 - PUBLISHED
 - BLOCKED
 
-These checkpoint labels do not replace GitHub JSON `status` values (`placeholder`, `validated`, `published` or Neon `workflow_status` values.
+These checkpoint labels do not replace GitHub JSON `status` values (`placeholder`, `validated`, `published`) or Neon `workflow_status` values.
 
 ## Update rules
 
@@ -36,8 +36,8 @@ These checkpoint labels do not replace GitHub JSON `status` values (`placeholder
 - Standard batch size is five postcodes. Process one postcode at a time in the exact sequence order. After each confirmed PUBLISHED result, advance only one sequence item. Stop after the fifth published postcode in the current batch and wait for the user's next batch instruction. Never skip, sort independently, infer or invent sequence positions.
 - `REWORK_IN_PROGRESS`: rework is underway; no completion claim.
 - `GITHUB_VALIDATED`: full rework, all seven languages, all complete non-null fact locations, schema validation, exact GitHub record save/read-back and matching `database_index.json` update/read-back have passed. Neon has not yet been published.
-- `PUBLISHED`: Neon targeted read-back confirms exactly one correct row with `workflow_status = published`, JSON `record.status = published`, `record.data_version = 5`, and exact expected record content; GitHub record and Database Viewer index are also confirmed as published.
-- `PUBLISHED): Neon targeted read-back confirms exactly one correct row with workflow_status = published`, JSON record.status = published`, record.data_version = 5`, and exact expected record content; GitHub record and Database Viewer index are also confirmed as published.
+- `NEON_PUBLICATION_PENDING`: Muse has explicitly issued `WORKFLOW: CONTINUE TO NEON` for the exact postcode and publication is in progress.
+- `PUBLISHED`: Neon targeted read-back confirms exactly one correct row with `workflow_status = 'published'`, JSON `record.status = 'published'`, `record.data_version = 5`, and exact expected record content; GitHub record and Database Viewer index are also confirmed as published.
 - `BLOCKED`: any unresolved content, geographic, schema, translation, GitHub, index or Neon issue. Record the precise blocker and safe next action.
 - Rework never sets a record to `published` or changes `data_version`. Only the exact Muse publication instruction permits the V5/published operation described in `Prompt_neon.md`.
 - Never mark a phase complete based only on chat text, timeout, spinner or attempted write. Confirm with the relevant exact GitHub or Neon read-back.
