@@ -74,7 +74,7 @@ Target:
 ## 4. Inspect the exact Neon target and table schema
 
 Target:
-- Neon project: `Europe Explorer` (`dry-rain-69965329`;
+- Neon project: `Europe Explorer` (`dry-rain-69965329`);
 - database: `neondb`;
 - table: `public.slovakia_cap_records`.
 
@@ -151,9 +151,9 @@ Only after the Neon targeted read-back passes:
    - `data_version = 5`;
    - `status = "published"`.
    Preserve every other field and value exactly.
-4. Read back the exact changed record and matching index entry. Confirm the GitHub record is `published`, `data_version = 5`, and the index has the correct `city` and `status`.
+2. Fetch the current `data/slovakia/database_index.json` and its current blob SHA.
 3. Update only the matching postcode entry's `status` to `published`. Set `city` from the verified canonical record. Preserve the sequence order and every other entry.
-4. Read back the exact changed record and matching index entry. Confirm the GitHub record is published`, data_version = 5`, and the index has the correct city` and status`.
+4. Read back the exact changed record and matching index entry. Confirm the GitHub record is `published`, `data_version = 5`, and the index has the correct `city` and `status`.
 5. If either GitHub write is ambiguous or fails, inspect the exact current file/entry before retrying. Never repeat an update blindly.
 
 Do not mark the workflow PUBLISHED until both Neon read-back and GitHub record/index confirmation pass. If Neon is published but GitHub finalization fails, set the checkpoint to `BLOCKED`, preserve the Neon result, and resume only the missing GitHub finalization after verifying the exact persisted state.
@@ -190,7 +190,7 @@ After a successful report, wait for Muse's next instruction. Muse will identify 
 - Use targeted reads and one sequential write; avoid broad scans, polling and repeated full-record output.
 - Never send the full JSON to Muse. Keep all data handling inside the authorized tools.
 - Do not use Supabase for Slovak records.
-- Do not modify schema.json`, CONTENT_STANDARD.md`, COUNTRY_PROFILE.md`, sequence.json`, prompt_rework.md`, prompt_muse.md` or any other project standard as part of publication.
+- Do not modify `schema.json`, `CONTENT_STANDARD.md`, `COUNTRY_PROFILE.md`, `sequence.json`, `prompt_rework.md`, `prompt_muse.md` or any other project standard as part of publication.
 - Do not create GitHub or database branches.
 - On HTTP 429, timeout or 5xx, stop repeated calls, respect `Retry-After` if supplied, and verify the exact operation state before any retry. Never issue blind duplicate inserts or updates.
 - Never claim a successful write without a successful targeted Neon read-back and GitHub archive/index confirmation.
