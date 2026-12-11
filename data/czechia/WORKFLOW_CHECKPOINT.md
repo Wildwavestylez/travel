@@ -4,17 +4,17 @@
 
 ## Current state
 
-- Current postcode: 50712
-- Phase: PUBLISHED — 50712 (Radim u Jičína, Jičín district).
+- Current postcode: 50713
+- Phase: REWORK_IN_PROGRESS — 50713 (Železnice and associated RÚIAN localities).
 - Last fully published postcode: 50712 (Neon V5; source_record_id 9834; verified).
-- Supabase source: ID 9834; country CZ; postcode 50712; status validated.
+- Supabase source: ID 9835; country CZ; postcode 50713; original status validated; rework in progress.
 - Facts: 6; complete locations: 6/6; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (6 translated facts in each).
 - Content coverage: retained and verified the vanished Carthusian manor, St George's Church, timbered house no. 41, Mácha's qualified 1833 visit and local school/civic history; corrected manor demolition chronology using the 2010 Jičín museum catalogue; added the 1700 wayside shrine and documented the second historic shrine. Administrative scope is Radim only for postcode 50712.
 - RÚIAN reference: 104 address points; 1 municipality; 1 municipality part (Radim); feed updated 2026-12-01.
 - Production schema validation: PASS; sequential IDs fact_001–fact_006; required fields, types, enums, all locations, source registry and all seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row ID 9834; 6 facts; 6/6 complete locations; all seven languages aligned; all fact-level source URLs resolve to the 19-entry record-level registry.
-- Neon: 50712 V5/published verified. Immediate exact pre-insert collision check returned zero rows for postcode 50712 or source_record_id 9834; exactly one V5 INSERT completed. Targeted Neon read-back returned exactly one row; source_record_id, status, version, postcode, all 6 facts, 6/6 complete locations, all seven translation sets, exact JSONB equality and source timestamps all PASS.
+- Neon: 50712 V5/published verified. 50713 not published; no Neon write authorized. Next step: complete rework of 50713, validate schema and seven languages, update existing Supabase row, then wait for exact Muse authorization.
 - 50712 Supabase content MD5: `303dc992d3d7c6b2ae8edfb9b586fd17`; original created_at and updated_at preserved exactly in Neon. Publication verified 2026-12-11.
 
 ## Allowed phase values
