@@ -1,3 +1,5 @@
+- WORKFLOW PUBLISHED 51206 Benešov u Semil: exact user/Muse authorization `WORKFLOW: CONTINUE TO NEON` received for 51206. Immediate pre-insert Neon Production collision query for `postcode='51206' OR source_record_id=9868` returned 0 rows; exactly one V5 INSERT into `neondb.public.czechia_cap_records`; no upsert or overwrite. Targeted Neon read-back returned exactly one row: postcode 51206; source_record_id 9868; workflow_status published; content_version 5; record.postcode MATCH. Complete JSONB source-to-target equality PASS. Record contains 11 facts; seven aligned language sets cs/de/en/es/fr/it/nl; 11/11 complete non-null locations; 0 null/incomplete locations. Supabase source ID 9868 remains validated; content MD5 80018d16cd2133e30c936e3a3203fa4f. Source timestamps preserved exactly including microseconds: created_at 2026-11-13 16:17:30.701065 UTC; updated_at 2026-12-11 13:26:28.860433 UTC. Neon targeted read-back PASS; publication COMPLETE. Sequence position 1334/2677; next 51211. 2026-12-11.
+
 # CZECHIA — WORKFLOW CHECKPOINT
 
 - WORKFLOW PUBLISHED 50777 Cerekvice nad Bystřicí: exact Muse/user authorization `WORKFLOW: CONTINUE TO NEON` received for 50777. Immediate pre-insert Neon Production collision query for `postcode='50777' OR source_record_id=9856` returned 0 rows; exactly one insert into `neondb.public.czechia_cap_records`; targeted Neon read-back returned exactly one row. source_record_id 9856; workflow_status=published; content_version=5; record.postcode MATCH; complete JSONB source-to-target equality PASS (SQL JSONB equality and local deep comparison); 8 facts; 7 language sets cs/de/en/es/fr/it/nl with 8 aligned facts each; 8/8 complete locations; source content MD5 a0a72bbb40330c481828e9bd05202005. created_at and updated_at preserved exactly to microsecond precision: 2026-11-13 16:17:30.701065 UTC; 2026-12-11 10:46:35.470277 UTC. Publication verified 2026-12-11. Sequence index 1322/2677; next sequence item 50781; wait for Muse's next instruction.
@@ -25,14 +27,14 @@ WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for
 
 ## Current state
 
-- Last fully published postcode: 51204 Mříčná (Supabase ID 9867; Neon V5/published; 12 facts; 7 languages; 12/12 complete locations; content MD5 e5946e9c5274f616c64845d2f3643781).
+- Last fully published postcode: 51206 Benešov u Semil (Supabase ID 9868; Neon V5/published; 11 facts; 7 languages; 11/11 complete locations; content MD5 80018d16cd2133e30c936e3a3203fa4f).
 - Current postcode: 51206 Benešov u Semil.
-- Phase: SUPABASE_VALIDATED (REWORK PASS complete; awaiting exact user gate for Neon).
-- Supabase source row ID: 9868; country_code CZ; status validated; 11 facts; 7 language sets (cs/de/en/es/fr/it/nl); 11/11 complete non-null locations; 24 registered sources; content MD5 80018d16cd2133e30c936e3a3203fa4f.
+- Phase: PUBLISHED (Neon V5 targeted read-back PASS; publication complete).
+- Supabase source row ID: 9868; country_code CZ; status validated; 11 facts; 7 language sets (cs/de/en/fr/es/it/nl); 11/11 complete non-null locations; 24 registered sources; content MD5 80018d16cd2133e30c936e3a3203fa4f.
 - RÚIAN reference: official ČÚZK CSV feed updated 2026-12-01; 348 address points; municipalities Benešov u Semil, Semily and Slaná; municipality parts Benešov u Semil, Semily and Bořkov. Address-point allocation, not a continuous postal polygon.
-- Neon: untouched; no row was inserted or updated for 51206; publication not authorized.
+- Neon: exactly one V5/published row; source_record_id 9868; JSONB equality PASS; source timestamps preserved exactly to microseconds.
 - Sequence position: 1334/2677; previous 51204 PUBLISHED; next postcode 51211.
-- Next action: wait for the exact instruction WORKFLOW: CONTINUE TO NEON for 51206. Do not write to Neon or process any previously published postcode.
+- Next action: wait for the next explicit user/Muse instruction. Do not begin 51211 automatically or reprocess any previously published postcode.
 
 ## Allowed phase values
 
