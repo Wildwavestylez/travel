@@ -2,6 +2,14 @@
 
 **Version 1.2 — Neon production database + GitHub archive**
 
+## Muse coordination and rolling checkpoint
+
+Before starting or resuming an audit, read `data/slovakia/prompt_muse.md` and `data/slovakia/WORKFLOW_CHECKPOINT.md`. The checkpoint tracks only the cross-session phase and exact next action; this prompt's canonical ledger under `data/slovakia/audits/` remains authoritative for detailed findings and completed audit checks. Do not duplicate the ledger in the checkpoint.
+
+After the exact requested audit scope is complete, send Muse only a concise structured report: exact scope/count, PASS or unresolved result, affected postcode count, remaining blockers, version/status changes (if explicitly authorized), GitHub archive result, Neon batch read-back result (if publication was authorized), and next action. Never send JSON, `facts[]`, translations or source registries. Muse is not an auditor and cannot independently approve publication.
+
+A complete audit PASS does not authorize publication. Only the user's explicit V5 + `published` instruction for the exact audited scope permits the publication steps in section 6. Muse must hold and wait for that user instruction; it cannot grant authorization. Never use a Supabase step for Slovakia.
+
 ## Database Viewer index synchronization
 
 If the optional GitHub Database Viewer cache `data/slovakia/database_index.json` is still used, update only the matching entry's `city` and final `status`. It is an archive viewer cache, not a production data source; do not perform extra synchronization steps for Europe Explorer.
@@ -184,6 +192,8 @@ For each genuine defect: **find → verify → safely correct in the working JSO
 Use severities `CRITICAL`, `HIGH`, `MEDIUM`, `LOW`. Block results: `PASS`, `FIX REQUIRED`, `REVIEW REQUIRED` or `BLOCKED`. PASS requires all relevant checks to be complete and no unresolved material defect. Do not create findings from stylistic preferences.
 
 ## 5. Ledger, resumption and report
+
+The rolling `data/slovakia/WORKFLOW_CHECKPOINT.md` is separate from the detailed audit-scope ledger. Update the checkpoint only at safe phase transitions or genuine handoff; do not save it after every postcode/fact. On resume, read both files and continue from the first incomplete item. If they conflict, hold and verify the exact state.
 
 Maintain one canonical ledger for the exact audit scope, preferably under `data/slovakia/audits/`. Do not create duplicate ledgers. Keep it concise:
 - exact postcode scope and inventory;
