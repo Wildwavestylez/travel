@@ -25,13 +25,14 @@ WORKFLOW PUBLISHED 50745: Supabase ID 9848; exact pre-insert collision query for
 
 ## Current state
 
-- Last fully published postcode: 51203 Libštát (Supabase ID 9866; Neon V5/published; 8 facts; 7 languages; 8/8 complete locations; content MD5 8904c6c83c73c2f8b73ba1467bb7b746).
-- Current postcode: 51204 Mříčná
-- Phase: SUPABASE_VALIDATED (REWORK PASS complete; awaiting exact Muse/user gate for Neon).
-- Supabase source row ID: 9867; country_code CZ; status validated; 12 facts; 7 language sets (cs/de/en/es/fr/it/nl); 12/12 complete non-null locations; content MD5 e5946e9c5274f616c64845d2f3643781.
-- Neon: no row for postcode 51204 or source_record_id 9867; nothing published.
+- Last fully published postcode: 51204 Mříčná (Supabase ID 9867; Neon V5/published; 12 facts; 7 languages; 12/12 complete locations; content MD5 e5946e9c5274f616c64845d2f3643781).
+- Current postcode: 51204 Mříčná — publication complete; waiting for the next exact Muse instruction.
+- Phase: PUBLISHED.
+- Supabase source row ID: 9867; country_code CZ; status validated; 12 facts; 7 language sets (cs/de/en/es/fr/it/nl); 12/12 complete non-null locations.
+- Neon: exactly one row in neondb.public.czechia_cap_records; source_record_id 9867; workflow_status published; content_version 5; record.postcode 51204; complete JSONB equality with Supabase PASS.
+- Source timestamps preserved exactly including microseconds: created_at 2026-11-13 16:17:30.701065 UTC; updated_at 2026-12-11 13:12:11.488428 UTC.
 - Sequence position: 1333/2677; next postcode: 51206.
-- Next action: wait for the exact instruction `WORKFLOW: CONTINUE TO NEON` for 51204. Until that instruction arrives, do not write to Neon, do not rework 51204 again, and do not process any previously published postcode.
+- Next action: wait for Muse's next exact instruction. Do not start 51206 or reprocess any previously published postcode.
 
 ## Allowed phase values
 
@@ -548,3 +549,5 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 
 
 - WORKFLOW REWORK PASS 51204: sequence position 1333/2677; previous 51203 PUBLISHED; next 51206. Supabase source row ID 9867, country_code CZ, postal_code 51204. Official ČÚZK RÚIAN nationwide address-point inventory (feed updated 2026-12-01; imported 2026-12-03) assigns 397 address points to 51204 across municipalities/municipal parts Mříčná and Peřimov. This is address-point allocation, not a single continuous postcode polygon; the ČSÚ RSO postcode geography is based on dominant building postcodes in statistical districts and may contain multiple/nested polygons. ČSÚ iSMS code list 0028 is valid; delivery office Mříčná, county Semily, Liberecký kraj. Reworked 12 individually sourced facts covering Mříčná and Peřimov history, church, Smiřično fortress, Jan Buchar, Václav Vrbata, St Wenceslas statue, protected vernacular buildings and minor monuments, Peřimov bridge, Jizera giant potholes, NPP Strážník/star quartz, and Lukšův Mill. Seven aligned language sets cs/de/en/es/fr/it/nl; 12/12 facts have complete non-null locations; IDs fact_001–fact_012 conform to production schema. Full schema.json validation PASS. Targeted Supabase read-back PASS: exactly one row ID 9867, status validated, 12 facts, 7 language sets, 12/12 complete locations, 0 invalid IDs, 0 unresolved source references, 0 translation alignment errors. Content MD5 e5946e9c5274f616c64845d2f3643781. Neon untouched; no publication performed. Await exact user authorization WORKFLOW: CONTINUE TO NEON for 51204. 2026-12-11.
+
+- WORKFLOW PUBLISHED 51204: exact user/Muse authorization received for 51204. Immediate pre-insert Neon Production collision query for `postcode='51204' OR source_record_id=9867` returned 0 rows. Exactly one insert-only V5 row created in `neondb.public.czechia_cap_records`; no upsert or overwrite. Targeted Neon read-back returned exactly one row: postcode 51204; source_record_id 9867; workflow_status published; content_version 5; record.postcode MATCH. Complete JSONB source-to-target equality PASS. Record contains 12 facts, seven language sets cs/de/en/es/fr/it/nl, 12/12 complete non-null locations. Supabase source remains validated; content MD5 e5946e9c5274f616c64845d2f3643781. Source timestamps preserved exactly including microseconds: created_at 2026-11-13 16:17:30.701065 UTC; updated_at 2026-12-11 13:12:11.488428 UTC. Neon targeted read-back PASS; publication COMPLETE. Sequence position 1333/2677; next 51206. Wait for the next explicit instruction; do not begin another postcode. 2026-12-11.
