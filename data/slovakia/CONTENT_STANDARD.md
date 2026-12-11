@@ -403,7 +403,7 @@ Do not treat a source's repetition of another source as independent corroboratio
 
 The physical/map location of each fact is independent of `representative_point` and `access_point`. The question is: **where is the actual subject of this fact, or what defensible point best helps a reader locate it?**
 
-Use WGS84 coordinates with `lat` and `lon` exactly as defined by the schema. Every non-null fact location must contain:
+Use WGS84 coordinates with `lat` and `lon` exactly as defined by the schema. Every retained fact must have a complete, non-null location containing:
 - `name` — the actual mapped object, feature or orientation point;
 - `lat` and `lon` — coordinates for that point;
 - `type` — one exact permitted value from the schema's controlled vocabulary;
