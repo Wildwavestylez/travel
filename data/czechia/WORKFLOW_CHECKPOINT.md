@@ -5,8 +5,8 @@
 ## Current state
 
 - Current postcode: 50703
-- Phase: SUPABASE_VALIDATED — 50703 (Vysoké Veselí postal area)
-- Last fully published postcode: 50702 (Neon V5; source_record_id 9827; verified).
+- Phase: PUBLISHED — 50703 (Vysoké Veselí postal area)
+- Last fully published postcode: 50703 (Neon V5; source_record_id 9828; verified).
 - Supabase source: ID 9828; country CZ; postcode 50703; status validated.
 - Facts: 23; complete locations: 23/23; null/incomplete locations: 0.
 - Languages: cs, de, en, es, fr, it, nl (23 translated facts in each).
@@ -15,7 +15,7 @@
 - Production schema validation: PASS; sequential IDs fact_001–fact_023; category/map-category/priority enums, location types and accuracy, location completeness, source references and seven translation sets checked.
 - Supabase targeted read-back: PASS; exactly one source row; all 23 locations complete; all seven languages aligned; all fact-level sources resolve to record-level sources.
 - Final Supabase content MD5: 4ba3bb5500f350ea58a7b71036b53ab9.
-- Neon: 50702 remains last published; exact pre-rework check for 50703 / source_record_id 9828 returned zero rows. No Neon write for 50703.
+- Neon: 50703 published as V5; one exact INSERT after immediate pre-insert collision check returned zero rows for postcode 50703 or source_record_id 9828; targeted Neon read-back PASS; JSONB source-to-target equality PASS; timestamps preserved exactly to microsecond precision.
 - Next sequence postcode: 50704 (not started; awaiting next instruction).
 
 ## Allowed phase values
@@ -42,6 +42,8 @@ These checkpoint labels do not replace Supabase status=validated or Neon workflo
 - Keep this file short and do not store record content.
 
 ## Recent publication history
+
+- WORKFLOW PUBLISHED 50703: exactly one V5 INSERT after immediate exact pre-insert collision check returned zero rows for postcode 50703 or source_record_id 9828; source_record_id 9828; 23 facts; 7 languages with 23 each; 23/23 complete locations; Neon targeted read-back PASS; exact JSONB source-to-target equality PASS; record.postcode MATCH; workflow_status published; content_version 5; created_at and updated_at preserved exactly to microsecond precision. 2026-12-11.
 
 - WORKFLOW SUPABASE_VALIDATED 50703: source_record_id 9828; expanded from 15 to 23 facts; 7 languages with 23 each; 23/23 complete locations; zero null/incomplete locations; added verified heritage, archaeological, nature and local-history coverage; RÚIAN 1,154 address points across 8 municipalities and 13 municipality parts; full schema/ID/location/source/translation validation PASS; targeted Supabase read-back PASS; content MD5 4ba3bb5500f350ea58a7b71036b53ab9. Exact Neon check for postcode 50703 or source_record_id 9828 returned zero rows; no Neon write. 2026-12-11.
 
