@@ -4,8 +4,8 @@
 
 ## Current state
 
-- Current postcode: 50713
-- Phase: PUBLISHED — 50713 (Železnice, Jičín district; Neon V5 read-back verified).
+- Current postcode: 50715
+- Phase: REWORK_IN_PROGRESS — 50715 (Libuň, Jičín district; source row 9836; 6 existing facts, all 6 locations null; RÚIAN 235 address points in Libuň; research and rework underway).
 - Last fully published postcode: 50713 (Neon V5; source_record_id 9835; verified).
 - Supabase source: ID 9835; country CZ; postcode 50713; status validated.
 - Facts: 13; complete locations: 13/13; null/incomplete locations: 0.
@@ -17,6 +17,8 @@
 - Supabase content MD5 (50713): be4970d82a665bc89fb6ac4af47dd8d7 (PostgreSQL md5(content::text), verified 2026-12-11).
 - Neon: 50713 V5/published verified; exactly one INSERT after immediate exact collision check returned zero rows for postcode 50713 or source_record_id 9835; targeted read-back returned exactly one row; exact JSONB equality PASS; 13 facts; all seven languages with 13 each; created_at and updated_at preserved exactly to microsecond precision. 50712 and earlier published records were not modified.
 - 50713 original created_at and updated_at preserved exactly to microsecond precision. Last fully published postcode is now 50713 after successful Neon targeted read-back.
+
+- WORKFLOW START 50715: sequence.json successor of published 50713; source row 9836, country CZ, status validated; 6 facts; 6/6 fact locations null; all seven language sets contain 6 facts. Canonical RÚIAN inventory: 235 address points, municipality Libuň, municipality part Libuň; feed updated 2026-12-01. No Neon operation. 2026-12-11.
 
 ## Allowed phase values
 
