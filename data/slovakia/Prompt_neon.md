@@ -69,8 +69,8 @@ Change only these root metadata fields in the publication payload:
 
 Preserve every other field, fact ID, fact order, source URL, location, translation and metadata exactly. Do not add a `country_code`, `source_record_id`, `content_version` or any field not defined by the Slovak schema.
 
-Validate the complete resulting JSON against `data/slovakia/schema.json`. Confirm the postcode remains exact and all fact locations remain complete and non-null.
-
+Target:
+- Neon project: `Europe Explorer` (`dry-rain-69965329`);
 ## 4. Inspect the exact Neon target and table schema
 
 Target:
@@ -151,7 +151,7 @@ Only after the Neon targeted read-back passes:
    - `data_version = 5`;
    - `status = "published"`.
    Preserve every other field and value exactly.
-2. Fetch the current `data/slovakia/database_index.json` and its current blob SHA.
+4. Read back the exact changed record and matching index entry. Confirm the GitHub record is `published`, `data_version = 5`, and the index has the correct `city` and `status`.
 3. Update only the matching postcode entry's `status` to `published`. Set `city` from the verified canonical record. Preserve the sequence order and every other entry.
 4. Read back the exact changed record and matching index entry. Confirm the GitHub record is published`, data_version = 5`, and the index has the correct city` and status`.
 5. If either GitHub write is ambiguous or fails, inspect the exact current file/entry before retrying. Never repeat an update blindly.
@@ -180,7 +180,7 @@ database_index city/status read-back: PASS
 Publication: COMPLETE
 ```
 
-If any check is not confirmed, report `PUBLICATION: BLOCKED` and the exact reason. Do not use HOTOVO or COMPLETE unless every mandatory read-back check passed.
+- Do not modify `schema.json`, `CONTENT_STANDARD.md`, `COUNTRY_PROFILE.md`, `sequence.json`, `prompt_rework.md`, `prompt_muse.md` or any other project standard as part of publication.
 
 After a successful report, wait for Muse's next instruction. Muse will identify the next postcode using the current `data/slovakia/sequence.json` and latest valid checkpoint. Do not select, guess or begin the next postcode yourself before that instruction.
 
