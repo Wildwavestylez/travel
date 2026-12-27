@@ -7,6 +7,12 @@ Create new Czech postcode records for TRAVEL. This prompt works together with:
 
 **Czechia is completely separate from Germany. Never read, copy or merge German postcode content into Czechia records.**
 
+## Rozšířená návštěvnická rešerše — povinná
+
+Při tvorbě nového PSČ dodrž také `data/czechia/CONTENT_STANDARD.md` oddíly 28.9–28.10. Aktivně prověř muzea/galerie, zpřístupněné historické objekty a areály, zábavní a tematické parky, aquaparky, koupaliště, termální a rekreační areály, lyžařská střediska a další relevantní placené či organizované atrakce. Placený vstup není důvod k vyřazení; reklama a marketingové texty zůstávají zakázány. Rozsah popisu přizpůsob významu: plnohodnotný fakt pro významnou atrakci, krátký fakt pro menší jedinečnou atrakci, stručný POI pro běžný užitečný objekt — bez výplně a kvót.
+
+U relevantních míst dohledávej fotografie s ověřenou licencí, autorem/původem a atribucí, primárně Wikimedia Commons; otevírací dobu a sezónnost ověřuj z oficiálních zdrojů a nikdy neodhaduj. Kontextové affiliate nabídky prověřuj pouze přes existující Travelpayouts integraci a pouze pokud jsou skutečně relevantní; affiliate nesmí určovat redakční výběr. Schema neměň ad hoc: pokud pro fotografii, hodiny nebo affiliate nejsou odpovídající pole, zaznamenej potřebu samostatné technické revize místo vymyšlení nových datových polí.
+
 ## Authoritative rules
 Load `schema.json` and `CONTENT_STANDARD.md` before production. Schema is technically binding; CONTENT_STANDARD is editorially binding. Never modify either while producing records unless explicitly instructed.
 
