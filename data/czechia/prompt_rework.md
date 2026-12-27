@@ -103,6 +103,12 @@ Tato pravidla platí pro každou práci s produkční databází, nejen pro audi
 
 Treat the existing record as working material, not as truth. Rework includes its own final self-check. The assistant is responsible for the full rework, self-check and targeted Supabase read-back. **Never send Muse the full JSON, any JSON fragment, or the `facts[]` array.** This would duplicate large payloads and is not part of the workflow. Instead, send Muse only the concise status report defined in the autonomous production rhythm below. Muse is a workflow coordinator, not a data auditor: it cannot independently verify facts, locations, schema or database contents. If the report declares any unresolved issue, Muse must hold publication and instruct the assistant to fix the specific issue. If every required check is PASS and the Supabase read-back is PASS, Muse may issue the instruction to execute the separate Neon publication prompt.
 
+## Rozšířená návštěvnická rešerše podle CONTENT_STANDARD 28.9–28.10
+
+Vedle kulturních, historických a přírodních témat výslovně prověř také placené a organizované návštěvnické atrakce: muzea, galerie, zpřístupněné hrady/zámky a historické areály, zábavní a tematické parky, aquaparky, koupaliště, termální a rekreační areály, sjezdovky a lyžařská střediska i další místně relevantní placené aktivity. Placený vstup nebo komerční provoz není důvod k vyřazení. Rozhoduje doložená hodnota a geografická příslušnost; běžné objekty mohou dostat stručný POI, menší zajímavé atrakce krátký fakt a významné destinace plnohodnotný obsah. Neprodukuj reklamní katalog ani výplň.
+
+U relevantních atrakcí hledej fotografie, primárně na Wikimedia Commons, ale použij je pouze při ověřené licenci, autorovi/původu a atribuci. Zjisti otevírací dobu a sezónnost, pokud jsou dostupné z důvěryhodného zdroje; nikdy je neodhaduj a eviduj zdroj/datum podle možností existující struktury. Pro vhodná místa prověř kontextové affiliate nabídky přes existující Travelpayouts integraci; nevytvářej druhou integraci, nevymýšlej nabídky ani ID a nenech affiliate ovlivnit výběr či redakční popis. Podrobné zásady a schema omezení jsou v českém CONTENT_STANDARD 28.9–28.10.
+
 ## Re-research — systematic discovery before writing
 
 For each Czech postcode, perform a structured discovery pass before editing the JSON. Do not treat the existing record or the first search results as a complete inventory.
