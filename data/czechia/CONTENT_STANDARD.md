@@ -879,7 +879,7 @@ Výslovně prověř každou relevantní skupinu. Jde o výzkumná témata, nikol
 18. Tradice, řemesla a gastronomické dědictví: regionální zvyky, tradiční řemesla, historické trhy/jarmarky, významné slavnosti, tradiční výroba, pivovary, vinařství a lihovary s doloženou návštěvnickou či historickou hodnotou.
 19. Trasy a návštěvnický kontext: významné poutní, kulturní, průmyslové, dopravní, cyklistické a turistické trasy, hraniční kuriozity a další prvky, jejichž relevantní část leží v daném PSČ.
 
-Seznam je záměrně široký. Zařazuj pouze konkrétní, významné a geograficky správně přiřaditelné objekty či příběhy. Dočasné akce, běžná zařízení, obecná regionální témata a podniky se automaticky nestávají trvalými fakty PSČ.
+Seznam je záměrně široký. Zařazuj pouze konkrétní, významné a geograficky správně přiřaditelné objekty či příběhy. Dočasné akce, běžná zařízení, obecná regionální témata a podniky se automaticky nestávají trvalými fakty PSČ. Běžné zařízení lze zařadit jako stručný POI, pokud je užitečné pro návštěvníka; placený provoz ani komerční charakter atrakce nejsou samy o sobě důvodem k vyřazení. Rozhoduje doložená návštěvnická, historická, kulturní, sportovní, rekreační nebo jiná místní hodnota podle oddílu 28.9.
 
 ### 28.3 Vyloučení
 - Běžné hřbitovy, jednotlivé hroby a obvyklá pohřebiště nezařazuj jako turistická fakta. Výjimkou je mimořádný doložený památkový či návštěvnický areál díky architektuře, krajinářskému řešení, historické hodnotě nebo významnému souboru památníků. Samotný hrob známé osobnosti nestačí.
@@ -903,6 +903,53 @@ U každého vybraného kandidáta ověř identitu, význam, faktické podrobnost
 
 ### 28.7 Stav pokrytí a podmínka dokončení
 V pracovních poznámkách (nikoli v produkčním JSON) eviduj u každé skupiny jeden stav: **nalezeno a ověřeno**; **prověřeno — bez relevantního výsledku**; nebo **nevyřešeno**. PSČ je rešeršně dokončeno pouze tehdy, když jsou prověřeny všechny relevantní skupiny a nezůstává podstatná nevyřešená otázka. „Bez relevantního výsledku“ je platný výsledek; vymýšlení faktů a plnění kvót je zakázáno. Tyto stavy nepřidávej do JSON bez schválené změny schématu.
+
+### 28.9 Placené a organizované návštěvnické atrakce — výslovné pravidlo
+
+**Placený vstup, komerční provoz ani organizovaný návštěvnický režim nejsou samy o sobě důvodem k vyřazení atrakce.** Při rešerši aktivně prověřuj i následující typy objektů a aktivit, pokud se nacházejí v geografickém rozsahu PSČ a mají návštěvnickou nebo místní hodnotu:
+
+- muzea, galerie, specializované sbírky a návštěvnická centra;
+- hrady, zámky, historické areály a jiné zpřístupněné památkové objekty;
+- zábavní, tematické, rodinné a zážitkové parky;
+- aquaparky, koupaliště, termální, vodní a rekreační areály;
+- sjezdovky, lyžařská střediska, horské areály a organizované sportovní/rekreační atrakce;
+- další trvalé nebo sezónní placené atrakce, prohlídky a organizované návštěvnické aktivity s doložitelnou místní relevancí.
+
+O zařazení rozhoduje konkrétní hodnota, jedinečnost, kvalita důkazů, geografická vazba a užitečnost pro návštěvníka — nikoli to, zda je vstup zdarma. Nejde o povinnost vytvořit fakt pro každé komerční zařízení.
+
+**Úrovně obsahového zpracování:**
+1. Významná atrakce nebo samostatná destinace: plnohodnotný fakt s doloženým příběhem, charakterem, návštěvnickou hodnotou a konkrétními informacemi.
+2. Menší, ale užitečná či specifická atrakce: stručný fakt přibližně kolem 400 znaků, pokud lze věcně vysvětlit nabídku, komu se hodí a čím se odlišuje. Délka je orientační, nikoli kvóta; nevyráběj výplň.
+3. Běžný lokální objekt bez výrazné samostatné identity: stručný POI/katalogový záznam podle existující struktury, pokud je pro mapu a uživatele užitečný. Nenuť jej do dlouhého příběhu.
+
+Toto pravidlo **nepovoluje reklamu**. Nezařazuj slogany, prodejní výzvy, SEO texty provozovatele ani tvrzení o výjimečnosti bez odpovídajícího ověření. Placená atrakce může být neutrálně a fakticky popsána; její marketingový text nikoli.
+
+### 28.10 Fotografie, licence, otevírací doba a návštěvnická aktuálnost
+
+**Fotografie**
+- U relevantních objektů nebo atrakcí hledej vhodnou fotografii, pokud může významně pomoci s orientací nebo pochopením místa. Fotografie není povinná u každého POI.
+- Primárně prověřuj Wikimedia Commons. Další platformy nebo zdroje (např. Flickr CC či Openverse) použij pouze po ověření licence konkrétního souboru; samotná přítomnost na platformě není povolením k použití.
+- U každého použitého obrázku musí být dohledatelný původní soubor/URL, autor nebo držitel práv, konkrétní licence a požadovaná atribuce. Dodržuj podmínky licence včetně případných ShareAlike, NonCommercial nebo NoDerivatives omezení.
+- Pokud nelze ověřit práva, licenci a atribuci, obrázek nepoužívej. Nevydávej neověřenou fotografii za volně použitelnou. Před zápisem ověř, zda pro tato metadata existují pole v aktuálním schema; nepřidávej ad hoc pole.
+
+**Otevírací doba a sezónnost**
+- U návštěvnických atrakcí ověř otevírací dobu, sezónní režim a praktické podmínky, pokud jsou dostupné, spolehlivé a pro návštěvníka užitečné.
+- Přednost mají oficiální stránky provozovatele, atrakce, obce/města nebo oficiální turistické organizace. Zaznamenej zdroj a datum kontroly, pokud to aktuální datová struktura umožňuje.
+- Rozliš dny a časy, sezónní provoz, poslední vstup, přestávky, uzavírky a zvláštní režim, pokud jsou tyto údaje ověřitelné a relevantní.
+- Neodhaduj ani nevymýšlej. Neověřený údaj označ jako neznámý/neověřený nebo jej vynech podle stávající struktury. Sezónní koupaliště či lyžařský areál nikdy nepředstavuj jako celoročně otevřený.
+- Otevírací doba je proměnlivá provozní informace, nikoli trvalý historický fakt. Nezaváděj nová povinná pole bez samostatné revize schema.
+
+**Kontextová affiliate vazba**
+- Travelpayouts a další již existující projektová affiliate napojení jsou monetizační vrstva oddělená od redakčního obsahu. Nevytvářej druhou integraci ani nevymýšlej partnerská ID, nabídky nebo deep linky.
+- Pokud existující integrace umožňuje skutečně relevantní nabídku pro konkrétní místo/POI (vstupenku, prohlídku, zážitek, ubytování nebo jinou návštěvnickou službu), může být nabídka propojena kontextově s tímto místem.
+- Affiliate odkaz nesmí ovlivňovat výběr, význam, pořadí ani formulaci faktu. Žádná nabídka není důvodem k umělému vytvoření či nadhodnocení POI.
+- Odkaz musí odpovídat skutečnému místu a návštěvnickému záměru; eviduj cílové POI, kategorii služby, dostupný produkt/partner a URL podle existujícího technického řešení. Konkrétní pole a feed/API nejprve ověř v kódu a aktuální integraci.
+- Affiliate blok je volitelný. Pokud neexistuje relevantní a ověřitelná nabídka, nezobrazuj prázdný ani nesouvisející blok. Monetizaci transparentně označ podle příslušných právních a UX požadavků.
+
+**Rozlišení tří pojmů, které se nesmějí zaměňovat:**
+- placená/komerčně provozovaná atrakce = může být legitimním faktickým obsahem;
+- reklama, marketingový text nebo placená propagace = do nezávislého obsahu nepatří;
+- affiliate nabídka = samostatná, volitelná a transparentní monetizační vrstva, která nesmí řídit redakční výběr.
 
 ### 28.8 Stávající redakční pravidla zůstávají závazná
 Tato vrstva rozšiřuje objevování, nikoli pravidla významu, kvality, priority, pořadí, zdrojů, geografické příslušnosti, sedmijazyčné shody, mapové klasifikace nebo validace schématu. Turistická zajímavost automaticky nepředbíhá významnější příběh definující dané místo.
