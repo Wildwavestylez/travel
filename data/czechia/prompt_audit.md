@@ -10,6 +10,10 @@ Audit kontroluje již vytvořená česká data v `public.postal_codes` (`country
 
 Autorita: `schema.json` určuje strukturu a povolené hodnoty; `CONTENT_STANDARD.md` a `prompt_rework.md` určují pravidla tvorby a geografické definice; tento prompt určuje pouze užší rozsah auditu.
 
+## Doplnění tematického gap-checku — návštěvnické atrakce
+
+Při stávající cílené kontrole zásadních obsahových mezer zahrň také kategorii placených a organizovaných návštěvnických atrakcí podle `data/czechia/CONTENT_STANDARD.md` 28.9–28.10: muzea/galerie, zpřístupněné hrady, zámky a historické areály, zábavní/tematické parky, aquaparky, koupaliště, termální a rekreační areály, lyžařská střediska a další relevantní návštěvnické objekty. Placený vstup není důvod k vyloučení; kontroluj hodnotu, místní relevanci a geografické přiřazení, ne reklamní sdělení. Jde pouze o cílený gap-check v rozsahu auditu, nikoli o kompletní novou rešerši každého faktu nebo plošný rework. Významnou nalezenou mezeru zaznamenej jako auditní nález a postupuj podle běžných pravidel tohoto promptu.
+
 ## 2. Podklady a rozsah
 
 Před prací načti aktuální:
